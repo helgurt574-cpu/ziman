@@ -1,0 +1,629 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-tr.a0.u5.l2",
+ "courseId": "ar-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "كم الساعة؟ Saat kaç?",
+  "en": "What time is it?"
+ },
+ "objective": {
+  "ar": "السؤال عن الوقت: Saat kaç? — Saat üç؛ والفرق المهم: التركية تستعمل العدد العادي (üç) لا الترتيبي (الثالثة)؛ والنصف buçuk بعد الساعة.",
+  "en": "Ask the time; cardinal numbers; buçuk."
+ },
+ "outcomes": [
+  {
+   "ar": "أسأل: Saat kaç?",
+   "en": "I can ask the time."
+  },
+  {
+   "ar": "أقول: Saat üç. / Saat üç buçuk.",
+   "en": "I can tell the time."
+  },
+  {
+   "ar": "أعرف: sabah, öğle, akşam, gece.",
+   "en": "Parts of the day."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-tr.a0.u5.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.saat",
+  "tr.kac",
+  "tr.bucuk",
+  "tr.sabah",
+  "tr.ogle",
+  "tr.aksam",
+  "tr.gece"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدرس السابق",
+    "en": "From the last lesson"
+   },
+   "points": [
+    {
+     "ar": "Bugün pazartesi.",
+     "en": "Bugün pazartesi."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "كم الساعة؟",
+    "en": "What time is it?"
+   },
+   "paragraphs": [
+    {
+     "ar": "saat = ساعة (الكلمة العربية)، kaç = كم. السؤال: Saat kaç? (الساعة كم؟).",
+     "en": "saat, kaç."
+    },
+    {
+     "ar": "في العربية «الساعة الثالثة» بالعدد الترتيبي. في التركية العدد العادي: Saat üç (الساعة ثلاثة)، Saat on (الساعة عشرة).",
+     "en": "Cardinal numbers."
+    },
+    {
+     "ar": "النصف: buçuk بعد العدد: Saat üç buçuk = الثالثة والنصف.",
+     "en": "buçuk after."
+    },
+    {
+     "ar": "أجزاء اليوم: sabah صباح، öğle ظهر، akşam مساء، gece ليل. مثال: Akşam saat yedi (السابعة مساءً).",
+     "en": "Parts of the day."
+    }
+   ],
+   "callout": {
+    "ar": "الساعة الثالثة ← Saat üç (لا «üçüncü»)",
+    "en": "cardinal"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.saat",
+     "note": {
+      "ar": "من «ساعة».",
+      "en": "From sāʿa."
+     }
+    },
+    {
+     "entryId": "tr.kac"
+    },
+    {
+     "entryId": "tr.bucuk"
+    },
+    {
+     "entryId": "tr.sabah"
+    },
+    {
+     "entryId": "tr.ogle"
+    },
+    {
+     "entryId": "tr.aksam"
+    },
+    {
+     "entryId": "tr.gece"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "أمثلة",
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "s.ar-tr.saatkac",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Saat",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kaç",
+       "role": "question"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "ar": "كم الساعة؟",
+      "en": "What time is it?"
+     }
+    },
+    {
+     "id": "s.ar-tr.bucuk",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Saat",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "dört",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "buçuk",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "الرابعة والنصف.",
+      "en": "Half past four."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "at11.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. كم الساعة؟",
+      "en": "Listen. What time is it?"
+     },
+     "audio": {
+      "text": "Saat on iki.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Saat on iki.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Saat iki.",
+       "lang": "tr",
+       "why": {
+        "ar": "سمعتَ on iki (12).",
+        "en": "12."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Saat on buçuk.",
+       "lang": "tr",
+       "why": {
+        "ar": "هذه 10:30.",
+        "en": "10:30."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "الثانية عشرة.",
+      "en": "12 o'clock."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "at11.read.card",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«الساعة الخامسة» بالتركية:",
+      "en": "'five o'clock':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Saat beş.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Saat beşinci.",
+       "lang": "tr",
+       "why": {
+        "ar": "التركية تستعمل العدد العادي: beş.",
+        "en": "Cardinal."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Beş saat.",
+       "lang": "tr",
+       "why": {
+        "ar": "هذه «خمس ساعات» (مدة).",
+        "en": "Duration."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Saat beş.",
+      "en": "Saat beş."
+     }
+    },
+    {
+     "id": "at11.build.q",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ar": "رتّب: «كم الساعة؟»",
+      "en": "Build 'What time is it?'"
+     },
+     "tiles": [
+      "kaç",
+      "Saat",
+      "ne"
+     ],
+     "answers": [
+      [
+       "Saat",
+       "kaç"
+      ]
+     ],
+     "explanation": {
+      "ar": "Saat kaç?",
+      "en": "Saat kaç?"
+     },
+     "stimulus": {
+      "text": "كم الساعة؟",
+      "lang": "ar"
+     }
+    },
+    {
+     "id": "at11.type.night",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ar": "اكتب بالتركية: «ليل».",
+      "en": "Write 'night'."
+     },
+     "answers": [
+      "gece"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ar": "gece.",
+      "en": "gece."
+     },
+     "stimulus": {
+      "text": "ليل",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "قل الوقت الآن وسجّل.",
+    "en": "Say the time."
+   },
+   "prompts": [
+    {
+     "text": "Saat kaç? Saat sekiz buçuk, sabah.",
+     "lang": "tr",
+     "translation": {
+      "ar": "كم الساعة؟ الثامنة والنصف صباحًا.",
+      "en": "What time is it? Half past eight, morning."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى التركية",
+    "en": "Arabic → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "at11.tt.half",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ar": "ترجم: «الثانية والنصف».",
+      "en": "Translate: 'half past two'."
+     },
+     "answers": [
+      "Saat iki buçuk.",
+      "Saat iki buçuk",
+      "İki buçuk."
+     ],
+     "nearMisses": [
+      {
+       "answer": "Saat ikinci buçuk.",
+       "why": {
+        "ar": "استعمل iki لا ikinci."
+       }
+      }
+     ],
+     "keyboard": [
+      "ç"
+     ],
+     "explanation": {
+      "ar": "Saat iki buçuk.",
+      "en": "Saat iki buçuk."
+     },
+     "stimulus": {
+      "text": "الساعة الثانية والنصف",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من التركية إلى العربية",
+    "en": "Turkish → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "at11.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "sabah",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "صباح",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "öğle",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ظهر",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "akşam",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "مساء",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "gece",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ليل",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "أجزاء اليوم",
+      "en": "parts of the day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "at11.a.q",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "«كم الساعة؟» بالتركية:",
+      "en": "'What time is it?':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Saat kaç?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Ne kadar?",
+       "lang": "tr",
+       "why": {
+        "ar": "هذه للسعر.",
+        "en": "price."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bugün ne?",
+       "lang": "tr",
+       "why": {
+        "ar": "هذه لليوم.",
+        "en": "day."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Saat kaç?",
+      "en": "Saat kaç?"
+     }
+    },
+    {
+     "id": "at11.a.half",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "أين تأتي buçuk؟",
+      "en": "Where does buçuk go?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بعد الساعة: üç buçuk",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "قبل الساعة",
+       "lang": "ar",
+       "why": {
+        "ar": "لا: بعدها.",
+        "en": "After."
+       }
+      },
+      {
+       "id": "c",
+       "text": "في أول الجملة",
+       "lang": "ar",
+       "why": {
+        "ar": "لا.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "üç buçuk.",
+      "en": "after."
+     }
+    },
+    {
+     "id": "at11.a.saat",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صواب أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "التركية مثل العربية تستعمل العدد الترتيبي للساعة.",
+      "en": "Turkish uses ordinals for the hour, like Arabic."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ: Saat üç.",
+      "en": "False."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "Saat kaç? — Saat üç.",
+     "en": "What time is it?"
+    },
+    {
+     "ar": "… buçuk = … والنصف",
+     "en": "half past"
+    },
+    {
+     "ar": "sabah · öğle · akşam · gece",
+     "en": "parts of the day"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Arabic explanation text should be reviewed by an Arabic-speaking Turkish teacher."
+ }
+}

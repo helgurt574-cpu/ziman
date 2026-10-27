@@ -1,0 +1,612 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-tr.a0.u5.l2",
+ "courseId": "fa-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "ساعت چند است؟ Saat kaç?",
+  "en": "What time is it?"
+ },
+ "objective": {
+  "fa": "پرسیدن و گفتن ساعت به ترکی: Saat kaç? = ساعت چند است؟ — Saat üç buçuk = ساعت سه و نیم؛ ترتیب تقریباً مثل فارسی است.",
+  "en": "Ask and tell the time; same order as Persian."
+ },
+ "outcomes": [
+  {
+   "fa": "می‌پرسم: Saat kaç?",
+   "en": "I can ask the time."
+  },
+  {
+   "fa": "می‌گویم: Saat üç. / Saat üç buçuk.",
+   "en": "I can tell the time."
+  },
+  {
+   "fa": "می‌دانم: sabah, öğle, akşam, gece.",
+   "en": "Parts of the day."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "fa-tr.a0.u5.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.saat",
+  "tr.kac",
+  "tr.bucuk",
+  "tr.sabah",
+  "tr.ogle",
+  "tr.aksam",
+  "tr.gece"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس پیش",
+    "en": "From the last lesson"
+   },
+   "points": [
+    {
+     "fa": "Bugün pazartesi.",
+     "en": "Bugün pazartesi."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "ساعت چند است؟",
+    "en": "What time is it?"
+   },
+   "paragraphs": [
+    {
+     "fa": "saat = ساعت (همان واژه)، kaç = چند. Saat kaç? = ساعت چند (است)؟ — ساختار مثل فارسی است، فقط «است» لازم نیست.",
+     "en": "Same structure."
+    },
+    {
+     "fa": "پاسخ: Saat üç. = ساعت سه است. نیم: buçuk پس از عدد: Saat üç buçuk = ساعت سه و نیم — ترتیب همان فارسی!",
+     "en": "buçuk = o nim."
+    },
+    {
+     "fa": "بخش‌های روز: sabah صبح (هر دو از عربی «صباح»)، öğle ظهر، akşam عصر/شب، gece شب. مثال: Akşam saat yedi (ساعت هفت عصر).",
+     "en": "Parts of the day."
+    }
+   ],
+   "callout": {
+    "fa": "ساعت سه و نیم = Saat üç buçuk",
+    "en": "same order"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌ها",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.saat"
+    },
+    {
+     "entryId": "tr.kac"
+    },
+    {
+     "entryId": "tr.bucuk"
+    },
+    {
+     "entryId": "tr.sabah"
+    },
+    {
+     "entryId": "tr.ogle"
+    },
+    {
+     "entryId": "tr.aksam"
+    },
+    {
+     "entryId": "tr.gece"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه‌ها",
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "s.fa-tr.saatkac",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Saat",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kaç",
+       "role": "question"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "fa": "ساعت چند است؟",
+      "en": "What time is it?"
+     }
+    },
+    {
+     "id": "s.fa-tr.half",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Saat",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "beş",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "buçuk",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "fa": "ساعت پنج و نیم است.",
+      "en": "Half past five."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ft11.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کنید. ساعت چند است؟",
+      "en": "Listen. What time is it?"
+     },
+     "audio": {
+      "text": "Saat dokuz buçuk.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Saat dokuz buçuk.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Saat dokuz.",
+       "lang": "tr",
+       "why": {
+        "fa": "buçuk شنیدید.",
+        "en": "half."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Saat sekiz buçuk.",
+       "lang": "tr",
+       "why": {
+        "fa": "sekiz = ۸.",
+        "en": "8."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "ساعت نه و نیم.",
+      "en": "Half past nine."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ft11.read.half",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«ساعت دو و نیم» به ترکی:",
+      "en": "'half past two':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Saat iki buçuk.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Saat buçuk iki.",
+       "lang": "tr",
+       "why": {
+        "fa": "buçuk پس از عدد.",
+        "en": "After."
+       }
+      },
+      {
+       "id": "c",
+       "text": "İki saat buçuk.",
+       "lang": "tr",
+       "why": {
+        "fa": "نه.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "Saat iki buçuk.",
+      "en": "Saat iki buçuk."
+     }
+    },
+    {
+     "id": "ft11.build.q",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "fa": "بسازید: «ساعت چند است؟»",
+      "en": "Build 'What time is it?'"
+     },
+     "tiles": [
+      "kaç",
+      "Saat",
+      "ne"
+     ],
+     "answers": [
+      [
+       "Saat",
+       "kaç"
+      ]
+     ],
+     "explanation": {
+      "fa": "Saat kaç?",
+      "en": "Saat kaç?"
+     },
+     "stimulus": {
+      "text": "ساعت چند است؟",
+      "lang": "fa"
+     }
+    },
+    {
+     "id": "ft11.type.morning",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "fa": "به ترکی بنویسید: «صبح».",
+      "en": "Write 'morning'."
+     },
+     "answers": [
+      "sabah"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "fa": "sabah.",
+      "en": "sabah."
+     },
+     "stimulus": {
+      "text": "صبح",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار",
+    "en": "Speaking"
+   },
+   "intro": {
+    "fa": "ساعت کنونی را بگویید و ضبط کنید.",
+    "en": "Say the time."
+   },
+   "prompts": [
+    {
+     "text": "Saat kaç? Saat sekiz buçuk, sabah.",
+     "lang": "tr",
+     "translation": {
+      "fa": "ساعت چند است؟ هشت و نیم صبح.",
+      "en": "What time is it? Half past eight, morning."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "فارسی به ترکی",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ft11.tt.ten",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "fa": "ترجمه کنید: «ساعت ده است».",
+      "en": "Translate: 'It's ten o'clock'."
+     },
+     "answers": [
+      "Saat on.",
+      "Saat on",
+      "Saat ondur."
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "fa": "Saat on.",
+      "en": "Saat on."
+     },
+     "stimulus": {
+      "text": "ساعت ده است.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "ترکی به فارسی",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "ft11.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "وصل کنید.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "sabah",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "صبح",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "öğle",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ظهر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "akşam",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "عصر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "gece",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "شب",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "بخش‌های روز",
+      "en": "parts of the day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ft11.a.q",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "«ساعت چند است؟» به ترکی:",
+      "en": "'What time is it?':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Saat kaç?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Ne kadar?",
+       "lang": "tr",
+       "why": {
+        "fa": "این برای قیمت است.",
+        "en": "price."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bugün ne?",
+       "lang": "tr",
+       "why": {
+        "fa": "این برای روز است.",
+        "en": "day."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "Saat kaç?",
+      "en": "Saat kaç?"
+     }
+    },
+    {
+     "id": "ft11.a.bucuk",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "buçuk یعنی…",
+      "en": "buçuk means…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "و نیم",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ربع",
+       "lang": "fa",
+       "why": {
+        "fa": "نه.",
+        "en": "No."
+       }
+      },
+      {
+       "id": "c",
+       "text": "شب",
+       "lang": "fa",
+       "why": {
+        "fa": "شب = gece.",
+        "en": "night."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "و نیم.",
+      "en": "half."
+     }
+    },
+    {
+     "id": "ft11.a.same",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست یا نادرست؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "fa": "Saat üç buçuk همان ترتیب «ساعت سه و نیم» را دارد.",
+      "en": "Saat üç buçuk has the same order as Persian."
+     },
+     "answer": true,
+     "explanation": {
+      "fa": "درست.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "fa": "Saat kaç? — Saat üç.",
+     "en": "What time is it?"
+    },
+    {
+     "fa": "… buçuk = … و نیم",
+     "en": "half past"
+    },
+    {
+     "fa": "sabah · öğle · akşam · gece",
+     "en": "parts of the day"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Persian explanation text should be reviewed by a Persian-speaking teacher of Turkish."
+ }
+}

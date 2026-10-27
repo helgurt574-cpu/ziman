@@ -186,6 +186,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 2 · 3. Tanışma | ad-ım = اسم-ي; öğrenci-yim (Arapçada fiilsiz); talebe/muallim; **memnun = sevinçli (Arapça ممنون'dan farklı)** | |
 | | Ünite 3 · 1–2. Aile; Renkler | annem ↔ أمّي (-m ↔ ـي); kardeş = أخ/أخت; tek 'bu'; aile ← عائلة; renk isimden önce ve değişmez (kırmızı gül ↔ وردة حمراء); beyaz ← بياض | |
 | | Ünite 4 · 1–2. Yiyecek; Lokanta | **fiil sonda** (Ekmek istiyorum ↔ أريد خبزًا), -an yok; olumsuzluk fiilin içinde (iste-me-yorum ↔ لا أريد); Acıktım; on bir…yirmi düzenli; lütfen ← لطفًا, hesap ← حساب; iki çay (tekil) | |
+| | Ünite 5 · 1–2. Günler; Saat | cuma ← الجمعة, cumartesi = cuma-ertesi; çarşamba/perşembe 'dördüncü/beşinci' (الأربعاء/الخميس gibi); Bugün pazartesi (fiilsiz, Arapça isim cümlesi gibi); **Saat üç — sıra sayısı değil** (الثالثة'nın tersine); buçuk | |
 | Farsça → Türkçe | Ünite 1 · 1. Sekiz ünlü ve tanıdık harfler | Farsçada kısa ünlüler yazılmaz, Türkçede hepsi yazılır; a kısa (â değil); **p ç j g Farsçada da var**; çay, pencere, peynir | |
 | | Ünite 1 · 2. Diğer harfler ve ünlü uyumu | bir ses bir harf (s = س ث ص, z = ز ذ ض ظ, h = ه ح); oda ↔ اتاق (Türkçeden Farsçaya); -lar/-ler | **29/29** |
 | | Ünite 2 · 1. Selamlaşma | iyi-yim ↔ خوب-م; hoş geldin ↔ خوش آمدی (hoş = خوش); Hoş bulduk; Hoşça kal / Güle güle | |
@@ -193,6 +194,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 2 · 3. Tanışma | ad-ım ↔ اسم-م; öğrenci-yim ↔ دانشجو-ام; fiil sonda; **memnun ≠ ممنون** | |
 | | Ünite 3 · 1–2. Aile; Renkler | annem ↔ مادرم (aynı -m); kardeş = برادر/خواهر; renk önce, izafe yok (kırmızı gül ↔ گلِ قرمز); siyah = سیاه | |
 | | Ünite 4 · 1–2. Yiyecek; Lokanta | Ekmek istiyorum = نان می‌خواهم (aynı sıra); mi- önek ↔ -iyor- sonek; iste-me-yorum ↔ نمی‌خواهم; 11–19 iki kelime (یازده tek); lütfen = لطفاً, hesap = حساب | |
+| | Ünite 5 · 1–2. Günler; Saat | çarşamba = چهارشنبه, perşembe = پنجشنبه, cuma = جمعه; Türk haftası pazartesi başlar (İran'da شنبه); Saat kaç? = ساعت چند است؟; Saat üç buçuk = ساعت سه و نیم (aynı sıra) | |
 
 İngilizce kaynaklı kurslar İngilizce konuşan öğrencinin bakış açısıyla yazıldı (İngilizce yazım alışkanlıklarının yarattığı tuzaklar, İngilizcedeki Farsça/Arapça alıntılar); Türkçe kaynaklı kursların çevirisi değildir.
 

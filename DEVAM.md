@@ -152,10 +152,13 @@
 ## Döngü turu 39 (2026-10-27)
 - ar-tr ve fa-tr ünite 4 (yiyecek, lokanta). 155 ders. Testler 238/238 + 9/9.
 
+## Döngü turu 40 (2026-10-27)
+- ar-tr ve fa-tr ünite 5 (günler, saat): bu iki yeni kurs da artık A0 ünite 1–5'e sahip. 159 ders. Testler 242/242 + 9/9.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Sıradaki turlar: (a) ar-tr ve fa-tr ünite 5 (günler, saat); (b) kmr-ckb / ckb-kmr (Kürtçe lehçeler arası); (c) A1 üniteleri; (d) dil uzmanı incelemesi için açık noktalar listesi.
+3. Sıradaki turlar: (a) kmr-ckb / ckb-kmr (Kürtçe lehçeler arası) — önce alfabe ünitesi; (b) A1 üniteleri (geçmiş zaman, yol sorma, alışveriş); (c) dil uzmanı incelemesi için açık noktalar listesi.
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.
