@@ -26,13 +26,27 @@ const VOICES: Record<string, string> = { kmr: 'ku', tr: 'tr', en: 'en', fa: 'fa'
  *   en_US-ljspeech-medium — LJ Speech, kamu malı
  *   fa_IR-amir-medium     — CC0
  * Kurmancî (berfin_renas, CC BY-NC) ve Türkçe (dfki, CC BY-NC-SA) sesleri ticari
- * olmayan lisanslıdır; proje sahibi onaylamadan eklenmez (bkz. LICENSES.md).
+ * olmayan lisanslıdır; proje sahibinin onayıyla eklendi (bkz. LICENSES.md).
  * PIPER_BIN ve PIPER_VOICES ortam değişkenleri yoksa eSpeak kullanılır.
  */
-const PIPER_VOICES: Record<string, { model: string; license: string; credit: string }> = {
+const PIPER_VOICES: Record<string, { model: string; license: string; credit: string; speakers?: string[] }> = {
   en: { model: 'en_US-ljspeech-medium', license: 'cc0-1.0', credit: 'Piper en_US-ljspeech-medium (LJ Speech, public domain)' },
   fa: { model: 'fa_IR-amir-medium', license: 'cc0-1.0', credit: 'Piper fa_IR-amir-medium (dataset CC0)' },
+  // Ticari olmayan lisanslı sesler: proje sahibi 2026-10-27'de onayladı (uygulama ücretsiz ve ticari değil).
+  // Uygulama ticari kullanılırsa bu iki ses değiştirilmelidir (bkz. LICENSES.md).
+  kmr: { model: 'ku_TR-berfin_renas-medium', license: 'cc-by-nc-4.0', credit: 'Piper ku_TR-berfin_renas-medium (speakers Berfin & Renas, CC BY-NC 4.0)', speakers: ['Berfin', 'Renas'] },
+  tr: { model: 'tr_TR-dfki-medium', license: 'cc-by-nc-sa-4.0', credit: 'Piper tr_TR-dfki-medium (DFKI dataset, CC BY-NC-SA 4.0)' },
 };
+/**
+ * Çok konuşmacılı seste: harfler ve tek kelimeler hep ilk konuşmacı; birden çok
+ * kelimeli ifade ve cümleler metne göre sabit biçimde iki konuşmacı arasında dağıtılır
+ * (aynı metin her üretimde aynı sesi alır).
+ */
+function speakerIndex(v: { speakers?: string[] }, text: string, key: string): number {
+  if (!v.speakers || v.speakers.length < 2) return 0;
+  if (!/\s/.test(text.trim())) return 0;
+  return createHash('sha1').update(key).digest()[0] % v.speakers.length;
+}
 const piperBin = process.env.PIPER_BIN;
 const piperDir = process.env.PIPER_VOICES;
 const piperFor = (lang: string) => {
@@ -103,13 +117,14 @@ try {
         const single = [...key].length <= 3;
         if (piper) {
           // Tek harf/hece için biraz yavaş konuş (length_scale > 1)
-          execFileSync(piperBin!, ['-m', piper.path, '-f', wav, '--length-scale', single ? '1.25' : '1.05'], { input: text, stdio: ['pipe', 'ignore', 'ignore'] });
+          execFileSync(piperBin!, ['-m', piper.path, '-f', wav, '--length-scale', single ? '1.25' : '1.05', '-s', String(speakerIndex(piper, text, key))], { input: text, stdio: ['pipe', 'ignore', 'ignore'] });
         } else {
           execFileSync(espeak, ['-v', VOICES[lang], '-s', single ? '110' : '135', '-w', wav, text]);
         }
         execFileSync('lame', ['--quiet', '-m', 'm', '-b', piper ? '48' : '40', '--resample', '22.05', wav, out]);
       }
-      assets.push({ id: `${lang}.${hash}`, text, file, origin: 'synthetic', voice: voiceId });
+      const speaker = piper?.speakers?.[speakerIndex(piper, text, key)];
+      assets.push({ id: `${lang}.${hash}`, text, file, origin: 'synthetic', voice: voiceId, ...(speaker ? { speaker } : {}) });
     }
     const manifest: AudioManifest = {
       kind: 'audio', formatVersion: 1, language: lang, assets,

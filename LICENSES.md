@@ -7,7 +7,7 @@
 | Uygulama kodu (`src/`, `scripts/`, `tests/`) | **GPL-3.0-or-later** ([LICENSE](LICENSE)) | Uygulamanın ve türevlerinin özgür kalmasını sağlar. Kullanılan bütün bağımlılıklar (MIT, Apache-2.0, MPL-2.0, OFL-1.1) GPL-3.0 ile uyumludur |
 | Ders içerikleri (`content/courses`, `content/lexicon`) | **CC BY-SA 4.0** | Wikimedia/Wiktionary ile aynı lisans; öğretmenler içeriği uyarlayıp paylaşabilir, türevler de açık kalır. CC BY-SA 4.0, GPL-3.0 ile tek yönlü uyumludur |
 | Dil verileri (alfabe, harf adları) | **CC0 1.0** | Standart alfabeler olgusal bilgidir; serbestçe kullanılabilmeli |
-| Yapay sesler (`public/audio`) | **CC0 1.0** | İngilizce: Piper en_US-ljspeech (LJ Speech, kamu malı). Farsça: Piper fa_IR-amir (veri seti CC0). Kurmancî ve Türkçe: eSpeak (kural tabanlı; çıktısı programın GPL lisansına tabi değildir) |
+| Yapay sesler (`public/audio`) | Dile göre değişir | İngilizce (Piper ljspeech) ve Farsça (Piper amir): **CC0**. Kurmancî (Piper berfin_renas): **CC BY-NC 4.0**. Türkçe (Piper dfki): **CC BY-NC-SA 4.0**. Her ses listesi (`content/audio/*.json`) kendi lisansını taşır |
 
 Uygulama Google Play'e konacaksa GPL-3.0 bir engel değildir. App Store dağıtımında GPL ile ilgili bilinen uyumsuzluklar nedeniyle bu karar yeniden değerlendirilmelidir. Daha esnek bir kod lisansı istenirse (ör. MPL-2.0 ya da Apache-2.0), bütün kod şimdilik tek bir yazara ait olduğundan değişiklik hâlâ kolaydır.
 
@@ -37,11 +37,13 @@ TypeScript (Apache-2.0), Vite, Vitest, ESLint, typescript-eslint, @vitejs/plugin
 |---|---|---|---|
 | İngilizce | en_US-ljspeech-medium | Kamu malı (LJ Speech) | ✅ Kullanılıyor |
 | Farsça | fa_IR-amir-medium | CC0 | ✅ Kullanılıyor |
-| Kurmancî | ku_TR-berfin_renas-medium | CC BY-NC 4.0 (temel model Blizzard 2013 lisanslı) | ⏸ Ticari olmayan lisans — proje sahibinin kararı bekleniyor |
-| Türkçe | tr_TR-dfki-medium | CC BY-NC-SA 4.0 | ⏸ Aynı nedenle bekliyor |
+| Kurmancî | ku_TR-berfin_renas-medium (Berfin & Renas) | CC BY-NC 4.0 (temel model Blizzard 2013 lisanslı) | ✅ Kullanılıyor — proje sahibinin onayıyla (2026-10-27) |
+| Türkçe | tr_TR-dfki-medium | CC BY-NC-SA 4.0 | ✅ Kullanılıyor — proje sahibinin onayıyla (2026-10-27) |
 | Türkçe | fahrettin, fettah | — | ❌ Piper deposundan kaldırılmış |
 | Arapça | ar_JO-kareem-medium | Belirtilmemiş | ❌ Lisans netleşmeden kullanılmaz |
 | Soranî | — | — | Ses yok |
+
+**Önemli:** Kurmancî ve Türkçe ses dosyaları **ticari olmayan** lisanslıdır. Uygulama ücretsiz dağıtıldığı sürece kullanılabilir; uygulama satılırsa, reklamla gelir elde edilirse ya da ticari bir kuruma verilirse bu iki dilin sesleri açık lisanslı seslerle ya da anadili kayıtlarıyla değiştirilmelidir. Atıf: "Kurmancî sesler: Piper berfin_renas (Berfin, Renas), CC BY-NC 4.0; Türkçe sesler: Piper dfki, CC BY-NC-SA 4.0".
 
 Uzun vadeli seçenek: Mozilla Common Voice'un CC0 lisanslı Kurmancî ve Soranî kayıtlarıyla açık lisanslı bir ses eğitmek.
 
