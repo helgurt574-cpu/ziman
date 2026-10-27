@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { loadBuiltinContent } from './builtin';
+import { loadAllBuiltinLessons } from './builtin';
 import { validateBundle } from './validate';
 import { cloneBundle } from './packages';
 import { bundleToPackage, emptyBundle, mergePackage } from './bundle';
@@ -8,7 +8,7 @@ import { checkPackage, readPackageBytes } from './packages';
 import { strToU8, zipSync } from 'fflate';
 import type { Lesson } from './schema';
 
-const { bundle, issues } = loadBuiltinContent();
+const { bundle, issues } = await loadAllBuiltinLessons();
 
 describe('yerleşik içerik', () => {
   it('şema hatası yok', () => {

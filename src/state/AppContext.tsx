@@ -3,7 +3,8 @@ import { useLiveQuery } from 'dexie-react-hooks';
 import { db, type Enrollment, type LearnerProfile } from '../db/db';
 import { DEFAULT_SETTINGS, loadSettings, saveSetting, type AppSettings } from '../db/repo';
 import type { ContentBundle } from '../content/bundle';
-import { loadBuiltinContent } from '../content/builtin';
+import { addLoadedBuiltinLessons, builtinLessonsLoaded, loadBuiltinContent, loadBuiltinCourseLessons, loadedBuiltinCourses } from '../content/builtin';
+import { cloneBundle } from '../content/packages';
 import { loadAllContent } from '../content/packages';
 import { AudioService } from '../audio/AudioService';
 import { applyUiLanguage, pickInitialUiLanguage } from '../i18n';
@@ -20,6 +21,9 @@ interface AppState {
   setActiveCourse: (courseId: string) => Promise<void>;
   audio: AudioService;
   ready: boolean;
+  /** Ders dosyaları yüklenmiş kurslar (yerleşik dersler kurs başına sonradan yüklenir). */
+  loadedCourses: ReadonlySet<string>;
+  ensureLessons: (courseId: string) => Promise<void>;
 }
 
 const Ctx = createContext<AppState | null>(null);
@@ -30,11 +34,25 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const [settingsLoaded, setSettingsLoaded] = useState(false);
   const [audio] = useState(() => new AudioService(bundle, DEFAULT_SETTINGS.syntheticAudio));
 
+  const [loadedCourses, setLoadedCourses] = useState<ReadonlySet<string>>(() => loadedBuiltinCourses());
+
   const reloadContent = useCallback(async () => {
     const b = await loadAllContent();
     setBundle(b);
-    audio.setBundle(b);
-  }, [audio]);
+  }, []);
+
+  const ensureLessons = useCallback(async (courseId: string) => {
+    await loadBuiltinCourseLessons(courseId);
+    const builtin = loadBuiltinContent().bundle;
+    setBundle((b) => {
+      if (b === builtin) return cloneBundle(b); // yerinde büyüdü; yeni başvuru ki useMemo'lar yenilensin
+      const missing = [...builtin.lessons.values()].some((l) => l.courseId === courseId && !b.lessons.has(l.id));
+      return missing ? addLoadedBuiltinLessons(cloneBundle(b), courseId) : b;
+    });
+    setLoadedCourses((s) => (s.has(courseId) ? s : new Set(s).add(courseId)));
+  }, []);
+
+  useEffect(() => { audio.setBundle(bundle); }, [audio, bundle]);
 
   useEffect(() => {
     void reloadContent();
@@ -51,6 +69,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
     [] as Enrollment[],
   );
   const activeCourseId = [...enrollments].sort((a, b) => b.lastActiveAt - a.lastActiveAt)[0]?.courseId;
+
+  // Kayıtlı kursların dersleri açılışta yüklensin (önce etkin kurs)
+  useEffect(() => {
+    if (activeCourseId) void ensureLessons(activeCourseId);
+    for (const e of enrollments) void ensureLessons(e.courseId);
+  }, [enrollments, activeCourseId, ensureLessons]);
 
   // Arayüz dili ve yön
   useEffect(() => {
@@ -79,7 +103,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const value = useMemo<AppState>(() => ({
     bundle, reloadContent, settings, setSetting, profiles: profiles ?? [], profile, enrollments,
     activeCourseId, setActiveCourse, audio, ready: settingsLoaded && profiles !== undefined,
-  }), [bundle, reloadContent, settings, setSetting, profiles, profile, enrollments, activeCourseId, setActiveCourse, audio, settingsLoaded]);
+    loadedCourses, ensureLessons,
+  }), [bundle, reloadContent, settings, setSetting, profiles, profile, enrollments, activeCourseId, setActiveCourse, audio, settingsLoaded, loadedCourses, ensureLessons]);
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
@@ -88,6 +113,13 @@ export function useApp(): AppState {
   const v = useContext(Ctx);
   if (!v) throw new Error('useApp, AppProvider içinde kullanılmalı');
   return v;
+}
+
+/** Kursun ders dosyalarını (gerekirse) yükler; yüklenince true döner. */
+export function useCourseLessons(courseId: string | undefined): boolean {
+  const { loadedCourses, ensureLessons } = useApp();
+  useEffect(() => { if (courseId) void ensureLessons(courseId); }, [courseId, ensureLessons]);
+  return !courseId || loadedCourses.has(courseId) || builtinLessonsLoaded(courseId);
 }
 
 /** Aktif kurs ve ilgili diller (yoksa undefined). */

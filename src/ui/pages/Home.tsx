@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useApp, useActiveCourse } from '../../state/AppContext';
+import { useApp, useActiveCourse, useCourseLessons } from '../../state/AppContext';
 import { db, type LessonProgress } from '../../db/db';
 import { activitySummary } from '../../db/repo';
 import { courseIdFor } from '../../lib/pairs';
@@ -31,6 +31,7 @@ export function Home() {
   const { t } = useTranslation();
   const { bundle, profile, settings, activeCourseId } = useApp();
   const { course } = useActiveCourse();
+  const lessonsReady = useCourseLessons(course?.id);
   const { l } = useLText();
   const langName = useLanguageName();
   const progress = useLiveQuery(
@@ -45,7 +46,7 @@ export function Home() {
   );
   const activity = useLiveQuery(() => (profile ? activitySummary(profile.id) : Promise.resolve({ todayCount: 0, streak: 0 })), [profile?.id], { todayCount: 0, streak: 0 });
 
-  const states = course ? lessonStates(course, bundle, progress, settings.unlockAll) : new Map();
+  const states = course && lessonsReady ? lessonStates(course, bundle, progress, settings.unlockAll) : new Map();
   const next = course ? nextLessonId(course, states) : undefined;
   const nextLesson = next ? bundle.lessons.get(next) : undefined;
   const completed = [...states.values()].filter((s) => s.state === 'completed').length;
@@ -63,6 +64,7 @@ export function Home() {
         <Notice kind="info">{t('courses.noContentYet')}</Notice>
       )}
 
+      {course && !lessonsReady && <p role="status" className="muted">{t('common.loading')}</p>}
       {nextLesson && (
         <Link to={`/lesson/${nextLesson.id}`} className="card continue-card">
           <span className="small muted">{completed ? t('home.continue') : t('home.start')}</span>

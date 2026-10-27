@@ -6,8 +6,9 @@ import { useApp } from '../../state/AppContext';
 import { db } from '../../db/db';
 import { deleteProfile, saveSetting, unenroll, updateProfile } from '../../db/repo';
 import { exportBackup, parseBackup, restoreBackup } from '../../db/backup';
-import { importPackage, removePackage } from '../../content/packages';
+import { cloneBundle, importPackage, removePackage } from '../../content/packages';
 import { bundleToPackage } from '../../content/bundle';
+import { addLoadedBuiltinLessons } from '../../content/builtin';
 import { files, detectPlatform } from '../../platform/platform';
 import { UI_LANGUAGES } from '../../i18n';
 import { orderedLanguageCodes } from '../../lib/pairs';
@@ -17,7 +18,7 @@ import { Notice } from '../components/common';
 export function SettingsPage() {
   const { t } = useTranslation();
   const navigate = useNavigate();
-  const { bundle, profile, profiles, enrollments, settings, setSetting, reloadContent, audio } = useApp();
+  const { bundle, profile, profiles, enrollments, settings, setSetting, reloadContent, audio, ensureLessons } = useApp();
   const langName = useLanguageName();
   const packages = useLiveQuery(() => db.packages.toArray(), [], []);
   const [msg, setMsg] = useState<{ kind: 'ok' | 'error' | 'warn'; text: string }>();
@@ -69,7 +70,8 @@ export function SettingsPage() {
   const exportCoursePack = async (courseId: string) => {
     const course = bundle.courses.get(courseId);
     if (!course) return;
-    const pkg = bundleToPackage(bundle, { id: `pack.${courseId}`, version: course.version, title: course.title, courseIds: [courseId] });
+    await ensureLessons(courseId);
+    const pkg = bundleToPackage(addLoadedBuiltinLessons(cloneBundle(bundle), courseId), { id: `pack.${courseId}`, version: course.version, title: course.title, courseIds: [courseId] });
     await files.save(`${courseId}.ziman.json`, new Blob([JSON.stringify(pkg)], { type: 'application/json' }));
   };
   const requestPersist = async () => setPersisted(await navigator.storage?.persist?.());

@@ -5,9 +5,9 @@ import {
   recordAttempt, saveSetting, skillStats, weakExercises,
 } from './repo';
 import { exportBackup, parseBackup, restoreBackup } from './backup';
-import { loadBuiltinContent } from '../content/builtin';
+import { loadAllBuiltinLessons } from '../content/builtin';
 
-const { bundle } = loadBuiltinContent();
+const { bundle } = await loadAllBuiltinLessons();
 const lessonKmr = bundle.lessons.get('tr-kmr.a0.u1.l1')!;
 const lessonCkb = bundle.lessons.get('tr-ckb.a0.u1.l1')!;
 

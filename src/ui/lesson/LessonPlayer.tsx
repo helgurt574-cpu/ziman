@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { useApp } from '../../state/AppContext';
+import { useApp, useCourseLessons } from '../../state/AppContext';
 import { completeLesson, enroll, recordAttempt } from '../../db/repo';
 import { LBlock, Notice, ProgressBar, ReviewBadge } from '../components/common';
 import { ExerciseView, Feedback, type Verdict } from './exercises';
@@ -60,10 +60,12 @@ export function markUnanswered(lesson: Lesson, outcomes: Map<string, Outcome>): 
 }
 
 export function LessonPlayer() {
+  const { t } = useTranslation();
   const { lessonId = '' } = useParams();
   const { bundle } = useApp();
+  const ready = useCourseLessons(lessonId.split('.')[0] || undefined);
   const lesson = bundle.lessons.get(lessonId);
-  if (!lesson) return <Notice kind="error">404</Notice>;
+  if (!lesson) return ready ? <Notice kind="error">404</Notice> : <p role="status" className="muted">{t('common.loading')}</p>;
   const source = bundle.courses.get(lesson.courseId)?.source;
   return (
     <ExplanationLang.Provider value={source}>

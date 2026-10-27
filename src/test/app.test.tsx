@@ -8,10 +8,10 @@ import axe from 'axe-core';
 import App from '../App';
 import { ZimanDB, db, useDatabase } from '../db/db';
 import { createProfile, enroll, saveSetting } from '../db/repo';
-import { loadBuiltinContent } from '../content/builtin';
+import { loadAllBuiltinLessons } from '../content/builtin';
 import { playLesson } from './lessonBot';
 
-const { bundle } = loadBuiltinContent();
+const { bundle } = await loadAllBuiltinLessons();
 beforeEach(async () => {
   // Tek veri tabanı, her testten önce boşaltılır (örnek değiştirmek arka plandaki
   // canlı sorguları eski bağlantıda bırakıyordu)

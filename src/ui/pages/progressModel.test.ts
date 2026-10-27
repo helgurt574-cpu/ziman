@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { lessonStates, nextLessonId } from './progressModel';
-import { loadBuiltinContent } from '../../content/builtin';
+import { loadAllBuiltinLessons } from '../../content/builtin';
 
-const { bundle } = loadBuiltinContent();
+const { bundle } = await loadAllBuiltinLessons();
 const course = bundle.courses.get('tr-kmr')!;
 
 describe('öğrenme haritası kilitleri', () => {

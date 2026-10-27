@@ -34,7 +34,8 @@ export function languagePairs(bundle: ContentBundle): LanguagePair[] {
       let available = 0;
       let planned = 0;
       course?.levels.forEach((lv) => lv.units.forEach((u) => u.lessons.forEach((l) => {
-        if (l.status === 'available' && bundle.lessons.has(l.id)) available++;
+        // Ders dosyaları kurs açılınca yüklenir; hazır sayısı kurs haritasından gelir (dosya varlığını içerik doğrulaması garanti eder).
+        if (l.status === 'available') available++;
         else planned++;
       })));
       pairs.push({ source, target, courseId, course, status: available > 0 ? 'available' : 'planned', availableLessons: available, plannedLessons: planned });

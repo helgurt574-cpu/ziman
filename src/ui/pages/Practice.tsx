@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useParams } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useApp, useActiveCourse } from '../../state/AppContext';
+import { useApp, useActiveCourse, useCourseLessons } from '../../state/AppContext';
 import { db, type LessonProgress } from '../../db/db';
 import { recordAttempt, weakExercises } from '../../db/repo';
 import { shuffle } from '../../lib/text';
@@ -31,6 +31,7 @@ export function PracticePage() {
   const { t } = useTranslation();
   const { bundle, profile, settings } = useApp();
   const { course } = useActiveCourse();
+  const lessonsReady = useCourseLessons(course?.id);
   const progress = useLiveQuery(
     () => (profile && course ? db.lessonProgress.where('[profileId+courseId]').equals([profile.id, course.id]).toArray() : Promise.resolve([] as LessonProgress[])),
     [profile?.id, course?.id],
@@ -40,7 +41,7 @@ export function PracticePage() {
   const [timed, setTimed] = useState(false);
 
   const pool = useMemo<Item[]>(() => {
-    if (!course || !progress) return [];
+    if (!course || !progress || !lessonsReady) return [];
     const states = lessonStates(course, bundle, progress, settings.unlockAll);
     const filter = MODES[mode];
     if (!filter) return [];
@@ -51,7 +52,7 @@ export function PracticePage() {
       for (const s of lesson.sections) if (s.type === 'exercises') for (const ex of s.exercises) if (filter(ex, s.assessment)) items.push({ exercise: ex, lessonId: id });
     }
     return items;
-  }, [bundle, course, progress, mode, settings.unlockAll]);
+  }, [bundle, course, progress, mode, settings.unlockAll, lessonsReady]);
 
   if (!course || !profile) return <Notice kind="info">{t('common.chooseCourse')}</Notice>;
   if (!MODES[mode]) return <Notice kind="error">404</Notice>;

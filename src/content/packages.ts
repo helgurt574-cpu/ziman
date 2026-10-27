@@ -7,7 +7,7 @@ import { unzipSync, strFromU8 } from 'fflate';
 import { ContentPackage } from './schema';
 import { emptyBundle, mergePackage, type ContentBundle } from './bundle';
 import { validateBundle, type ValidationIssue } from './validate';
-import { loadBuiltinContent } from './builtin';
+import { addLoadedBuiltinLessons, loadAllBuiltinLessons, loadBuiltinContent } from './builtin';
 import { db } from '../db/db';
 
 export interface ImportReport {
@@ -38,6 +38,7 @@ export function readPackageBytes(bytes: Uint8Array): { pkg: unknown; assets: Map
 
 /** Paketi yerleşik içerikle birlikte doğrular; hata varsa kurulmaz. */
 export function checkPackage(raw: unknown, base: ContentBundle = loadBuiltinContent().bundle) {
+  // Not: çağıran, doğrulama için bütün yerleşik dersleri önceden yüklemeli (bkz. importPackage).
   const parsed = ContentPackage.safeParse(raw);
   if (!parsed.success) {
     return {
@@ -53,7 +54,7 @@ export function checkPackage(raw: unknown, base: ContentBundle = loadBuiltinCont
 
 export async function importPackage(bytes: Uint8Array): Promise<ImportReport> {
   const { pkg: raw, assets } = readPackageBytes(bytes);
-  const { pkg, issues } = checkPackage(raw);
+  const { pkg, issues } = checkPackage(raw, (await loadAllBuiltinLessons()).bundle);
   const errors = issues.filter((i) => i.severity === 'error');
   if (!pkg || errors.length) return { ok: false, courses: [], issues, assetCount: 0 };
   const referenced = new Set(pkg.audio.flatMap((m) => m.assets.map((a) => a.file)));
@@ -82,7 +83,8 @@ export async function loadAllContent(): Promise<ContentBundle> {
   const bundle = cloneBundle(loadBuiltinContent().bundle);
   const pkgs = await db.packages.toArray();
   for (const p of pkgs) mergePackage(bundle, p.data);
-  return bundle;
+  // Beklerken yüklenen yerleşik dersler de girsin (paketteki aynı kimlikli ders önceliklidir)
+  return addLoadedBuiltinLessons(bundle);
 }
 
 export function cloneBundle(b: ContentBundle): ContentBundle {

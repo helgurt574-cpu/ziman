@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useApp, useActiveCourse } from '../../state/AppContext';
+import { useApp, useActiveCourse, useCourseLessons } from '../../state/AppContext';
 import { db, type LessonProgress, type ReviewCard } from '../../db/db';
 import { activitySummary, skillStats, weakExercises } from '../../db/repo';
 import { lessonStates } from './progressModel';
@@ -17,12 +17,14 @@ export function ProgressPage() {
   const { l } = useLText();
   const pid = profile?.id;
   const cid = course?.id;
+  const lessonsReady = useCourseLessons(cid);
   const progress = useLiveQuery(() => (pid && cid ? db.lessonProgress.where('[profileId+courseId]').equals([pid, cid]).toArray() : Promise.resolve([] as LessonProgress[])), [pid, cid], []);
   const stats = useLiveQuery(() => (pid && cid ? skillStats(pid, cid) : Promise.resolve([])), [pid, cid], []);
   const weak = useLiveQuery(() => (pid && cid ? weakExercises(pid, cid) : Promise.resolve([])), [pid, cid], []);
   const cards = useLiveQuery(() => (pid && cid ? db.reviewCards.where('[profileId+courseId]').equals([pid, cid]).toArray() : Promise.resolve([] as ReviewCard[])), [pid, cid], []);
   const activity = useLiveQuery(() => (pid ? activitySummary(pid) : Promise.resolve({ todayCount: 0, streak: 0 })), [pid], { todayCount: 0, streak: 0 });
   if (!course || !profile) return <Notice kind="info">{t('common.chooseCourse')}</Notice>;
+  if (!lessonsReady) return <p role="status" className="muted">{t('common.loading')}</p>;
 
   const states = lessonStates(course, bundle, progress, settings.unlockAll);
   const done = [...states.values()].filter((s) => s.state === 'completed').length;

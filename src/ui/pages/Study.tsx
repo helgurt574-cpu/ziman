@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useParams } from 'react-router-dom';
-import { useApp, useActiveCourse } from '../../state/AppContext';
+import { useApp, useActiveCourse, useCourseLessons } from '../../state/AppContext';
 import { foldMarks } from '../../lib/text';
 import { GrammarTopicView, LetterCard, WordCard } from '../components/content';
 import { LBlock, Notice, Recorder, AudioButton, Txt } from '../components/common';
@@ -14,6 +14,7 @@ export function AlphabetPage() {
   const { lang: langParam } = useParams();
   const { bundle } = useApp();
   const { course } = useActiveCourse();
+  useCourseLessons(course?.id); // kursa özgü harf notları derslerden gelir
   const langName = useLanguageName();
   const code = langParam ?? course?.target;
   const language = code ? bundle.languages.get(code) : undefined;
@@ -123,7 +124,9 @@ export function SpeakingPage() {
   const { bundle } = useApp();
   const { course } = useActiveCourse();
   const { l } = useLText();
+  const lessonsReady = useCourseLessons(course?.id);
   if (!course) return <Notice kind="info">{t('common.chooseCourse')}</Notice>;
+  if (!lessonsReady) return <p role="status" className="muted">{t('common.loading')}</p>;
   const lessons = [...bundle.lessons.values()].filter((x) => x.courseId === course.id);
   return (
     <div>

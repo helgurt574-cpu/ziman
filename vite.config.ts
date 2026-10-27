@@ -18,7 +18,8 @@ export default defineConfig({
         // değişince yalnız o parça yeniden indirilir; her parça precache sınırının altında kalır.
         manualChunks: (id) => {
           if (!(id.includes('/content/') && id.endsWith('.json'))) return undefined;
-          const course = id.match(/\/content\/courses\/([a-z]+-[a-z]+)\//);
+          // Ders dosyaları kurs başına ayrı (tembel yüklenen) parça; kurs haritaları (course.json) çekirdekte
+          const course = id.match(/\/content\/courses\/([a-z]+-[a-z]+)\/lessons\//);
           if (course) return `content-${course[1]}`;
           const audio = id.match(/\/content\/audio\/([a-z]+)/);
           if (audio) return `content-audio-${audio[1]}`;

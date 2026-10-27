@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
-import { useApp } from '../../state/AppContext';
+import { useApp, useCourseLessons } from '../../state/AppContext';
 import { db, type LessonProgress } from '../../db/db';
 import { enroll } from '../../db/repo';
 import { languagePairs, orderedLanguageCodes } from '../../lib/pairs';
@@ -73,6 +73,7 @@ function CourseMapInner() {
   const course = bundle.courses.get(courseId);
   const [source, target] = courseId.split('-');
   const enrolled = enrollments.some((e) => e.courseId === courseId);
+  const lessonsReady = useCourseLessons(course ? courseId : undefined);
   const progress = useLiveQuery(
     () => (profile ? db.lessonProgress.where('[profileId+courseId]').equals([profile.id, courseId]).toArray() : Promise.resolve([] as LessonProgress[])),
     [profile?.id, courseId], [],
@@ -109,6 +110,7 @@ function CourseMapInner() {
     );
   }
 
+  if (!lessonsReady) return <div>{header}<p role="status" className="muted">{t('common.loading')}</p></div>;
   const states = lessonStates(course, bundle, progress, settings.unlockAll);
   const coverage = alphabetCoverage(course, bundle);
   return (
