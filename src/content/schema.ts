@@ -133,6 +133,8 @@ export type Sense = z.infer<typeof Sense>;
 export const Example = z.object({
   text: z.string(),
   translations: LText,
+  /** Dış kaynak kimliği, örn. "tatoeba:12345" (CC BY 2.0 FR; atıf LICENSES.md) */
+  source: z.string().optional(),
 });
 
 export const VocabularyEntry = z.object({

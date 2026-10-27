@@ -12,6 +12,9 @@ test('Service Worker kurulduktan sonra uygulama internetsiz çalışır (ders, s
   await page.reload();
   await expect.poll(() => page.evaluate(() => !!navigator.serviceWorker.controller)).toBe(true);
 
+  // Sesler çalındıkça önbelleğe girer: çevrimiçiyken bir kez çalınmış gibi iste
+  await page.evaluate(async (file) => { await fetch(`audio/${file}`); }, trAudio.assets[0].file);
+
   await context.setOffline(true);
   await page.reload();
   // Gerçekten çevrimdışı mıyız? Ön bellekte olmayan bir adres ağ hatası vermeli.

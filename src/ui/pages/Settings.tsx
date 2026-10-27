@@ -176,6 +176,7 @@ export function SettingsPage() {
           {codes.map((c) => <li key={c}>{langName(c)}: {t(`settings.audioSupport.${audio.languageSupport(c)}`)}</li>)}
         </ul>
         <p className="small muted">{t('settings.micPrivacy')}</p>
+        {detectPlatform() === 'web' && <OfflineAudio />}
       </section>
 
       <section className="card" aria-labelledby="s-data">
@@ -226,6 +227,50 @@ export function SettingsPage() {
           {[...bundle.licenses.values()].map((l) => <li key={l.id}>{l.spdx} — {l.name}</li>)}
         </ul>
       </section>
+    </div>
+  );
+}
+
+/** Web/PWA'da sesler çalındıkça önbelleğe girer; buradan hepsi tek seferde indirilebilir. */
+function OfflineAudio() {
+  const { t } = useTranslation();
+  const { bundle } = useApp();
+  const [state, setState] = useState<{ done: number; total: number; running: boolean; failed: number }>();
+  const urls = [...bundle.audio.values()].flatMap((m) => [...m.values()])
+    .filter((a) => a.origin_package === 'builtin')
+    .map((a) => `${import.meta.env.BASE_URL}audio/${a.file}`);
+  const unique = [...new Set(urls)];
+  useEffect(() => {
+    if (!('caches' in window)) return;
+    caches.open('ziman-audio').then(async (c) => {
+      const keys = new Set((await c.keys()).map((r) => new URL(r.url).pathname));
+      const done = unique.filter((u) => keys.has(new URL(u, location.href).pathname)).length;
+      setState({ done, total: unique.length, running: false, failed: 0 });
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [unique.length]);
+  if (!('caches' in window) || !state) return null;
+  const download = async () => {
+    const c = await caches.open('ziman-audio');
+    const have = new Set((await c.keys()).map((r) => new URL(r.url).pathname));
+    const todo = unique.filter((u) => !have.has(new URL(u, location.href).pathname));
+    let done = state.done, failed = 0;
+    setState({ ...state, running: true });
+    for (let i = 0; i < todo.length; i += 8) {
+      await Promise.all(todo.slice(i, i + 8).map(async (u) => {
+        try { await c.add(u); done++; } catch { failed++; }
+      }));
+      setState({ done, total: unique.length, running: true, failed });
+    }
+    setState({ done, total: unique.length, running: false, failed });
+  };
+  return (
+    <div className="offline-audio">
+      <p className="small">{t('settings.offlineAudio.status', { done: state.done, total: state.total })}</p>
+      {state.failed > 0 && <p className="small muted">{t('settings.offlineAudio.failed', { count: state.failed })}</p>}
+      <button type="button" className="btn btn-secondary btn-small" disabled={state.running || state.done >= state.total} onClick={download}>
+        {state.running ? t('settings.offlineAudio.running') : t('settings.offlineAudio.download')}
+      </button>
     </div>
   );
 }

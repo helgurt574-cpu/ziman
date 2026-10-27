@@ -152,6 +152,7 @@ const tr = {
     open: 'Dosya aç', notInDictionary: 'Bu kelime kurs sözlüğünde henüz yok.',
   },
   settings: {
+    offlineAudio: { status: 'Çevrimdışı için hazır sesler: {{done}} / {{total}}. Sesler çalındıkça kendiliğinden kaydedilir.', download: 'Tüm sesleri çevrimdışı için indir (~80 MB)', running: 'İndiriliyor…', failed_one: '{{count}} ses indirilemedi; bağlantı varken yeniden dene.', failed_other: '{{count}} ses indirilemedi; bağlantı varken yeniden dene.' },
     reviewMode: { title: 'İnceleme modu', unlockAll: 'Bütün dersleri aç (ön koşul kilitlerini kaldır)', help: 'İçerik inceleme aşamasında açık tutulur; öğretmen ve dil uzmanları istedikleri derse doğrudan gidebilir. Kapatınca dersler sırayla açılır.' },
     profile: 'Profil', uiLanguage: 'Arayüz dili', nativeLanguage: 'Bildiğim dil (açıklama dili)', extraExplanation: 'Ek açıklama dili (isteğe bağlı)', none: 'Yok',
     myCourses: 'Kurslarım', addCourse: 'Yeni kurs ekle', unenroll: 'Kurstan çık', confirmUnenroll: 'Kurstan çıkılsın mı? İlerleme verin silinmez.',

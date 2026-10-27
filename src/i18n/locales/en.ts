@@ -154,6 +154,7 @@ const en: Messages = {
     open: 'Open file', notInDictionary: 'This word is not in the course dictionary yet.',
   },
   settings: {
+    offlineAudio: { status: 'Audio ready offline: {{done}} / {{total}}. Audio is saved automatically as you play it.', download: 'Download all audio for offline use (~80 MB)', running: 'Downloading…', failed_one: '{{count}} audio file could not be downloaded; try again while online.', failed_other: '{{count}} audio files could not be downloaded; try again while online.' },
     reviewMode: { title: 'Review mode', unlockAll: 'Unlock all lessons (ignore prerequisites)', help: 'On during the content review phase so teachers and language experts can open any lesson. Turn off to unlock lessons in order.' },
     profile: 'Profile', uiLanguage: 'Interface language', nativeLanguage: 'Language I know (explanations)', extraExplanation: 'Extra explanation language (optional)', none: 'None',
     myCourses: 'My courses', addCourse: 'Add a course', unenroll: 'Leave course', confirmUnenroll: 'Leave this course? Your progress is kept.',

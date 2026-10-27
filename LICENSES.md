@@ -47,6 +47,22 @@ TypeScript (Apache-2.0), Vite, Vitest, ESLint, typescript-eslint, @vitejs/plugin
 
 Uzun vadeli seçenek: Mozilla Common Voice'un CC0 lisanslı Kurmancî ve Soranî kayıtlarıyla açık lisanslı bir ses eğitmek.
 
+## Örnek cümleler: Tatoeba
+
+Sözlük kayıtlarındaki `source: "tatoeba:<id>"` taşıyan örnek cümleler [Tatoeba](https://tatoeba.org) projesinden alınmıştır. Lisans: **CC BY 2.0 FR** (bazı cümleler CC0). Atıf: "Tatoeba (tatoeba.org), CC BY 2.0 FR". Her cümlenin kimliği kayıtta durur ve uygulamada cümlenin Tatoeba sayfasına bağlanır. İçe aktarma: `python3 -I scripts/import_tatoeba.py <indirme-klasörü>` (2026-10-27, ~1.230 cümle). Cümleler gönüllülerce yazılmıştır ve anadili incelemesinden geçmemiştir; Arapçada harekesiz eşleme yüzünden eş yazımlı farklı biçimler (ör. كَتَبْتُ / كُتبت) eşleşmiş olabilir.
+
+## Kurmancî kelime listesi: Kurdîzan
+
+`kmr.kz.*` kimlikli 1.912 sözlük kaydı [Kurdîzan](https://kurdizan.net)'ın 2.000 kelimelik listesinden (`/vocabulary/words.json`) aktarılmıştır. Site sahipleri proje sahibine **kaynak gösterilerek kullanım** izni vermiştir (2026-10-27). Lisans kimliği: `kurdizan-permission`. Atıf: "Kelime listesi: Kurdîzan (kurdizan.net)". Kayıtların kendi `provenance` alanı vardır ve anadili incelemesi bekler. İçe aktarma: `python3 -I scripts/import_kurdizan.py <words.json>`. Bu izin yalnız Kurdîzan için geçerlidir; içerik başka bir lisansla yeniden dağıtılacaksa sahiplerine yeniden danışılmalıdır.
+
+## Farsça kelime listesi: Langosphere
+
+`fa.ls.*` kimlikli 562 sözlük kaydı [Langosphere](https://github.com/Idea-atmosphere/Langosphere) projesinin `app/src/main/assets/default_dict.txt` İngilizce–Farsça sözlüğünden aktarılmıştır. Lisans: **MIT** (atıf: "Farsça kelime listesi: Langosphere, MIT"). İlk Farsça karşılık lemma alındı; Türkçe karşılık yoktur. İçe aktarma: `python3 -I scripts/import_langosphere.py <default_dict.txt>`.
+
+## Başvuru kaynakları (uygulamaya kopyalanmaz)
+
+Kullanıcının indirdiği AnkiWeb desteleri (Kurmancî/Soranî; lisansları belirtilmemiş) yalnız yazım ve anlam **doğrulaması** için okunur; içerikleri depoya aktarılmaz.
+
 ## Harici araçlar
 
 | Araç | Lisans | Kullanım |

@@ -202,6 +202,17 @@
 ## Döngü turu 55 (2026-10-27)
 - A1 geçmiş zaman: fa-tr, kmr-ckb, ckb-kmr — **15 kursun hepsinde A1 ünite 2 (geçmiş zaman) var.** 212 ders. Testler 298/298 + 9/9. Ses bu turda yeniden üretilmedi (ana oturumun Tatoeba sözlük değişiklikleri işlenirken karışmasın diye); birkaç yeni cümlenin sesi sonraki üretimde gelecek.
 
+## Hazır kaynaklardan içe aktarma (2026-10-27)
+- **Tatoeba (CC BY 2.0 FR):** ~2.000 örnek cümle sözlük kayıtlarına eklendi (`scripts/import_tatoeba.py`; indirmeler /tmp/zb/tatoeba_dl). Kelime sayfasında her cümlede Tatoeba bağlantısı.
+- **Kurdîzan (kaynak gösterilerek kullanım izni):** 1.912 Kurmancî kelime (`kmr.kz.*`, `kz-level-1..4` etiketleri; `scripts/import_kurdizan.py`). Sözlük 2.611 kayda çıktı. Örnek cümleleri ayrı bir dosyadan yüklendiği için henüz alınmadı.
+- **Kendi içeriğim:** Tekrarlar → CSV / ZIP (CSV + MP3) içe aktarma; sesler yalnız cihazda (assets).
+- **Langosphere (MIT):** 562 Farsça kelime (`fa.ls.*`) + 572 Tatoeba örnek cümle.
+- **Kelime dersleri:** `scripts/generate_vocab_lessons.py` Kurdîzan seviye 1 → A1, seviye 2 → A2; tr-kmr ve en-kmr'de 92'şer ders (toplam 184). Otomatik üretilmiş, inceleme bekliyor.
+- **Ses:** `scripts/piper_batch.py` ile Piper modeli bir kez yüklenir (eskiden her metin için ayrı süreç); ~5.000 ses 9,5 dakikada.
+- **PWA önbelleği:** Sesler artık ilk kurulumda indirilmiyor (73 MB → 7 MB); çalındıkça önbelleğe giriyor, Ayarlar → Ses → "Tüm sesleri çevrimdışı için indir". İçerik hâlâ JS paketine gömülü (6,6 MB): sıradaki iş kurs başına ayrı JSON.
+- **Anki desteleri** (kullanıcının indirdikleri, lisanssız) yalnız doğrulama için /tmp/zb/anki_ref'te; Soranî 11–20 Bildetema ile doğrulandı.
+- Sıradaki: Kurdîzan seviye 3–4 (B1 kelime), Farsça kelime dersleri (en-fa), Common Voice gerçek sesleri.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.

@@ -29,8 +29,15 @@ export default defineConfig({
       },
       workbox: {
         // Ders içerikleri JS paketine gömülü olduğu için tüm uygulama + yazı tipleri önbelleğe alınır.
-        globPatterns: ['**/*.{js,css,html,svg,woff2,woff,json,mp3,ogg,webp,png}'],
-        maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
+        // Sesler (~80 MB) ilk kurulumda indirilmez: çalındıkça önbelleğe girer; Ayarlar'dan hepsi indirilebilir.
+        globPatterns: ['**/*.{js,css,html,svg,woff2,woff,json,webp,png}'],
+        runtimeCaching: [{
+          urlPattern: ({ url }) => /\/audio\/[a-z]+\/[0-9a-f]+\.(mp3|ogg)$/.test(url.pathname),
+          handler: 'CacheFirst',
+          options: { cacheName: 'ziman-audio' },
+        }],
+        // İçerik şimdilik JS paketine gömülü (~7 MB); sınır aşılırsa uygulama sessizce çevrimdışı çalışmaz
+        maximumFileSizeToCacheInBytes: 24 * 1024 * 1024,
         navigateFallback: 'index.html',
         // Yeni sürüm beklemeden etkinleşsin; açık sayfa bellekteki sürümle devam eder,
         // yeni içerik bir sonraki açılışta gelir.

@@ -130,7 +130,7 @@ export function WordCard({ entry, lang, note, courseId, expanded: initiallyExpan
               <h3>{t('words.examples')}</h3>
               <ul>{entry.examples.map((x) => {
                 const tr = resolve(x.translations);
-                return <li key={x.text}><Txt text={x.text} lang={lang} /> <AudioButton text={x.text} lang={lang} /> — <Txt text={tr.text} lang={tr.lang} /></li>;
+                return <li key={x.text}><Txt text={x.text} lang={lang} /> <AudioButton text={x.text} lang={lang} /> — <Txt text={tr.text} lang={tr.lang} />{x.source?.startsWith('tatoeba:') && <a className="small muted source-credit" href={`https://tatoeba.org/sentences/show/${x.source.slice(8)}`} target="_blank" rel="noreferrer"> · Tatoeba</a>}</li>;
               })}</ul>
             </section>
           )}

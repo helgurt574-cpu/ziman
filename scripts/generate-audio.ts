@@ -13,7 +13,7 @@ import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { mkdirSync, mkdtempSync, readdirSync, rmSync, unlinkSync, writeFileSync, existsSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { dirname, join } from 'node:path';
 import { loadContentFromDisk, CONTENT_DIR } from './content-fs';
 import { audioKey } from '../src/content/bundle';
 import type { AudioManifest, Exercise } from '../src/content/schema';
@@ -104,6 +104,8 @@ try {
     const assets: AudioManifest['assets'] = [];
     const piper = piperFor(lang);
     const voiceId = piper ? `piper:${piper.model}` : `espeak-${espeakVersion}:${VOICES[lang]}`;
+    // Piper işleri toplanır ve tek süreçte (model bir kez yüklenerek) sentezlenir
+    const piperJobs: { text: string; wav: string; out: string; speaker: number; length_scale: number }[] = [];
     for (const text of [...set].sort()) {
       const key = audioKey(text);
       if (!key || seen.has(key)) continue;
@@ -117,14 +119,22 @@ try {
         const single = [...key].length <= 3;
         if (piper) {
           // Tek harf/hece için biraz yavaş konuş (length_scale > 1)
-          execFileSync(piperBin!, ['-m', piper.path, '-f', wav, '--length-scale', single ? '1.25' : '1.05', '-s', String(speakerIndex(piper, text, key))], { input: text, stdio: ['pipe', 'ignore', 'ignore'] });
+          piperJobs.push({ text, wav, out, speaker: speakerIndex(piper, text, key), length_scale: single ? 1.25 : 1.05 });
         } else {
           execFileSync(espeak, ['-v', VOICES[lang], '-s', single ? '110' : '135', '-w', wav, text]);
+          execFileSync('lame', ['--quiet', '-m', 'm', '-b', '40', '--resample', '22.05', wav, out]);
         }
-        execFileSync('lame', ['--quiet', '-m', 'm', '-b', piper ? '48' : '40', '--resample', '22.05', wav, out]);
       }
       const speaker = piper?.speakers?.[speakerIndex(piper, text, key)];
       assets.push({ id: `${lang}.${hash}`, text, file, origin: 'synthetic', voice: voiceId, ...(speaker ? { speaker } : {}) });
+    }
+    if (piper && piperJobs.length) {
+      const jobsFile = join(tmp, `${lang}-jobs.jsonl`);
+      writeFileSync(jobsFile, piperJobs.map(({ out: _out, ...j }) => JSON.stringify(j)).join('\n') + '\n');
+      const python = join(dirname(piperBin!), 'python');
+      console.log(`${lang}: ${piperJobs.length} yeni ses sentezleniyor…`);
+      execFileSync(python, [join(import.meta.dirname, 'piper_batch.py'), piper.path, jobsFile], { stdio: ['ignore', 'ignore', 'inherit'] });
+      for (const j of piperJobs) execFileSync('lame', ['--quiet', '-m', 'm', '-b', '48', '--resample', '22.05', j.wav, j.out]);
     }
     const manifest: AudioManifest = {
       kind: 'audio', formatVersion: 1, language: lang, assets,
