@@ -128,6 +128,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 5 · 1. Günler | الْأَحَد…الْخَمِيس sayı köklerinden; الْجُمُعَة (cuma), السَّبْت (sebt); الْيَوْم، غَدًا، أَمْسِ | |
 | | Ünite 5 · 2. Saat kaç? | كَمِ السَّاعَةُ؟; **saat sıra sayısıyla** (السَّاعَةُ الثَّالِثَةُ = 'üçüncü saat'); وَالنِّصْفُ (nısıf); صَبَاحًا / مَسَاءً | |
 | | **A1** · Ünite 1 · 1. Yawmī | muzari: **kişi başta** (أَ/تَ/يَ/نَ) ↔ Türkçede sonda; üç harfli kök; aqraʾu/aktubu (kök ünlüsü); آكُلُ; olumsuz لا | |
+| | **A1** · Ünite 2 · 1. Ams | mazi: kişi **sonda** (katab-tu ↔ yaz-dı-m), muzariden farkı; -tu/-ta/-ti/-at/-nā; olumsuz ما (لَمْ ileride) | |
 | Türkçe → Farsça | 1. Tanıdık kelimeler | yazılmayan kısa ünlüler; پ; â niteliği; **abdest = âb + dast** | |
 | | 2. چ ژ گ ve ilk cümle | Farsça ک/ی; sondaki ه = e; این ... است; Nevruz, mert, gül | |
 | | 3. Aynı sesi yazan harfler | s: ث س ص, z: ذ ز ض ظ, t: ت ط, h: ح ه, ğ: غ ق; ج خ ع ف; can, aşk, hamam | **32/32** |
@@ -141,6 +142,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 5 · 1. Günler | hafta شنبه ile başlar; sayı + شنبه; çarşamba ← چهارشنبه, perşembe ← پنجشنبه; امروز چندشنبه است؟ | |
 | | Ünite 5 · 2. Saat kaç? | ساعت چند است؟; ساعت سه است; و نیم (buçuk; 'nim'); صبح، ظهر، عصر، شب | |
 | | **A1** · Ünite 1 · 1. Yek ruz-e man | şimdiki zaman می‌ + kök + kişi eki (-am/-i/-ad…); yarım boşluk; kökler ezber (رفتن → رو); olumsuz نمی‌; konuşma biçimleri (miram) | |
+| | **A1** · Ünite 2 · 1. Diruz | geçmiş kök = mastar − ن (رفتن → رفت); رفتم = gittim, 3. tekil eksiz (رفت ↔ gitti); را (belirli nesne); olumsuz نـ | |
 
 | İngilizce → Kurmancî | 3. The ezafe | roja baş, bavê min, diya min | |
 | | Unit 3 · 1. Family and colours | diya min, xwişka min; sêva sor / Sêv sor e | |
@@ -153,6 +155,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | 1. Familiar letters, unfamiliar sounds | c = j, ç = ch, ş = sh, j = s (measure), x = loch; pure vowels, tapped r | |
 | | 2. Long and short vowels, q, w | e/ê, i/î, u/û (kur ≠ kûr), q, w, kalan ünsüzler | **31/31** |
 | | **A1** · Unit 1 · 1. My day | di- + stem + ending; one form for "I read / I am reading"; every person has an ending (pronoun droppable); na- negative; têm, radibim | |
+| | **A1** · Unit 2 · 1. Yesterday | intransitive Ez çûm ↔ **ergative Min nan xwar** (oblique subject, verb agrees with object); "min ≈ me" mnemonic; negative ne- | |
 | İngilizce → Türkçe | Unit 2 · 2. Family and home | iyelik -(ı)m, dörtlü ünlü uyumu (evim, okulum, gözüm, oğlum) | |
 | | Unit 2 · 3. Colours | colour before noun (as in English); kırmızı ~ crimson, mavi, beyaz, siyah borrowed; kara (Karadeniz); no plural on colours | |
 | | Unit 3 · 1. Food | istiyorum / istemiyorum (-me- inside the verb); verb last; Acıktım = I'm hungry | |
@@ -175,6 +178,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Unit 5 · 1. Days of the week | week starts on şemme; dû-şemme = 'two after Saturday'; heynî; emřo / sbeynê / dwênê | |
 | | Unit 5 · 2. What time is it? | katjimêr = 'time-counter'; katjimêr sê û nîwe = 'three and a half'; parts of the day | |
 | | **A1** · Unit 1 · 1. My day | دە + stem + ending; one form for "I read / I am reading"; -ات after vowels (دەخوات); irregular دێم; negative نا; کار دەکەم | |
+| | **A1** · Unit 2 · 1. Yesterday | intransitive چووم ↔ transitive **نانم خوارد** (marker on object); کارم کرد; negative نە (not نا) | |
 | İngilizce → Arapça | 1–4 | harekeler; ج ح خ / د ذ ر ز (ذ = 'this'); kalın sesler; hemze, ة, güneş/ay harfleri (algebra, as-salāmu ʿalaykum) | **33/33** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | ḥāluka/ḥāluki; call-and-reply greetings; ٠–٩ and 'Arabic numerals'; plural after 3–10, dual -āni | |
 | | Unit 2 · 3. Introductions | mā smuka/smuki? — ismī ...; no 'am/is' in the present (anā ṭālibun); m/f nouns | |

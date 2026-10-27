@@ -1,0 +1,635 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-kmr.a1.u2.l1",
+ "courseId": "en-kmr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Yesterday: Ez çûm, min nan xwar"
+ },
+ "objective": {
+  "en": "Kurmanji past tense is split. Verbs without an object work like English: Ez çûm 'I went'. Verbs with an object are ergative: 'I' becomes min and the verb agrees with the object: Min nan xwar 'I ate bread'."
+ },
+ "outcomes": [
+  {
+   "en": "I can say Ez çûm, tu çûyî, ew çû."
+  },
+  {
+   "en": "I can use min/te/wî/wê with transitive verbs: Min nan xwar."
+  },
+  {
+   "en": "I can make it negative with ne-."
+  }
+ ],
+ "estimatedMinutes": 35,
+ "difficulty": 4,
+ "prerequisites": [
+  "en-kmr.a1.u1.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.cum",
+  "kmr.hatim",
+  "kmr.rabum",
+  "kmr.xwar",
+  "kmr.xwend",
+  "kmr.dit"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "Present"
+   },
+   "points": [
+    {
+     "en": "Ez diçim, ez nan dixwim — in the present the subject is always ez."
+    },
+    {
+     "en": "duh = yesterday"
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Two kinds of past"
+   },
+   "paragraphs": [
+    {
+     "en": "1) Intransitive verbs (go, come, get up): subject ez, verb takes a person ending: Ez çûm 'I went', Tu çûyî, Ew çû, Em çûn. Ez hatim 'I came', Ez rabûm 'I got up'."
+    },
+    {
+     "en": "2) Transitive verbs (eat, read, see): the subject switches to its oblique form — ez → min, tu → te, ew → wî (he) / wê (she), em → me — and the verb no longer agrees with it: Min nan xwar 'I ate bread', Te nan xwar 'you ate bread'."
+    },
+    {
+     "en": "This is called ergativity. Think of it as 'by me, bread was eaten'. The verb agrees with the object instead: Min sêv xwarin 'I ate (the) apples' (plural object → -in). English 'me' vs 'I' is a rough mnemonic: min looks like 'me'."
+    },
+    {
+     "en": "Negative: ne- on the verb: Ez neçûm 'I didn't go', Min nan nexwar 'I didn't eat bread'."
+    }
+   ],
+   "callout": {
+    "en": "I went = Ez çûm · I ate = Min … xwar"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Past verbs"
+   },
+   "words": [
+    {
+     "entryId": "kmr.cum"
+    },
+    {
+     "entryId": "kmr.hatim"
+    },
+    {
+     "entryId": "kmr.rabum"
+    },
+    {
+     "entryId": "kmr.xwar"
+    },
+    {
+     "entryId": "kmr.xwend"
+    },
+    {
+     "entryId": "kmr.dit"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Yesterday"
+   },
+   "sentences": [
+    {
+     "id": "a1.ek3.cum",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Duh",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ez",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çû",
+       "role": "root"
+      },
+      {
+       "text": "m",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bazarê",
+       "role": "place"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Yesterday I went to the market."
+     }
+    },
+    {
+     "id": "a1.ek3.min",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Min",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "nan",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "xwar",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I ate bread."
+     },
+     "literal": {
+      "en": "by-me bread eaten"
+     },
+     "note": {
+      "en": "Min is the oblique form of ez; the verb has no ending."
+     }
+    },
+    {
+     "id": "a1.ek3.we",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Wê",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "pirtûk",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "xwend",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "She read a book."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1.ek3.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen."
+     },
+     "audio": {
+      "text": "Ez hatim.",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I came.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I went.",
+       "lang": "en",
+       "why": {
+        "en": "'went' is çûm."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I come.",
+       "lang": "en",
+       "why": {
+        "en": "Present is têm."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "hatim = I came."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1.ek3.read.erg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Which is 'I ate bread'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Min nan xwar.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Ez nan xwarim.",
+       "lang": "kmr",
+       "why": {
+        "en": "Transitive: subject min, no ending."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Min nan xwarim.",
+       "lang": "kmr",
+       "why": {
+        "en": "The verb doesn't agree with min."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Min nan xwar."
+     }
+    },
+    {
+     "id": "a1.ek3.read.int",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Which is 'I went'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ez çûm.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Min çû.",
+       "lang": "kmr",
+       "why": {
+        "en": "çûn has no object: keep ez."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Min çûm.",
+       "lang": "kmr",
+       "why": {
+        "en": "No min with intransitive verbs."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Ez çûm."
+     }
+    },
+    {
+     "id": "a1.ek3.type",
+     "type": "type_answer",
+     "skill": "grammar",
+     "mode": "fill_blank",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Fill in: ___ pirtûk xwend. (I read a book.)"
+     },
+     "answers": [
+      "Min",
+      "min"
+     ],
+     "nearMisses": [
+      {
+       "answer": "Ez",
+       "why": {
+        "en": "xwendin takes an object: ez → min."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "en": "Transitive → min."
+     },
+     "stimulus": {
+      "text": "___ pirtûk xwend.",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Tell about yesterday: one intransitive and one transitive sentence."
+   },
+   "prompts": [
+    {
+     "text": "Duh ez zû rabûm. Min nan xwar. Ez çûm kar. Êvarê min pirtûk xwend.",
+     "lang": "kmr",
+     "translation": {
+      "en": "Yesterday I got up early. I ate bread. I went to work. In the evening I read a book."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "a1.ek3.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Build: 'I saw you.'"
+     },
+     "tiles": [
+      "Min",
+      "tu",
+      "dît",
+      "Ez",
+      "dîtim"
+     ],
+     "answers": [
+      [
+       "Min",
+       "tu",
+       "dît"
+      ]
+     ],
+     "explanation": {
+      "en": "dîtin is transitive: Min tu dît."
+     },
+     "stimulus": {
+      "text": "I saw you.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Kurmanji → English"
+   },
+   "exercises": [
+    {
+     "id": "a1.ek3.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Ez çûm",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "I went",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Ez hatim",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "I came",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Min xwar",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "I ate",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Min dît",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "I saw",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "past"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "a1.ek3.a.te",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'You ate bread' is:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Te nan xwar.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Tu nan xwarî.",
+       "lang": "kmr",
+       "why": {
+        "en": "Transitive: tu → te."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Te nan xwarî.",
+       "lang": "kmr",
+       "why": {
+        "en": "No ending on the verb."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "te."
+     }
+    },
+    {
+     "id": "a1.ek3.a.neg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'I didn't go' is:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ez neçûm.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Ez naçûm.",
+       "lang": "kmr",
+       "why": {
+        "en": "na- is for the present; past uses ne-."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Min neçû.",
+       "lang": "kmr",
+       "why": {
+        "en": "çûn: ez."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "neçûm."
+     }
+    },
+    {
+     "id": "a1.ek3.a.erg",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In the Kurmanji past, transitive verbs take min/te/wî/wê as subject."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: ergativity."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "Intransitive: Ez çûm / hatim / rabûm"
+    },
+    {
+     "en": "Transitive: Min / Te / Wî / Wê … xwar"
+    },
+    {
+     "en": "Negative ne-: neçûm, nexwar"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Ergative examples should be checked by a Kurmanji teacher."
+ }
+}

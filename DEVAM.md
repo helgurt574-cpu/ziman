@@ -192,10 +192,13 @@
 ## Döngü turu 52 (2026-10-27)
 - A1 ünite 2 (geçmiş zaman): tr-kmr (ergatif yapı), kmr-tr (Türkçe ergatif değil), tr-ckb (kişi eki nesnede), en-tr (düzensiz fiil yok). Sözlüğe 6 kmr, 6 tr, 5 ckb geçmiş zaman kaydı. 201 ders. Testler 284/284 + 9/9.
 
+## Döngü turu 53 (2026-10-27)
+- A1 geçmiş zaman: en-kmr (ergatif), en-ckb, tr-fa (mastar − ن), tr-ar (mazi). Sözlüğe 5 fa, 6 ar geçmiş zaman kaydı. 205 ders. Testler 288/288 + 9/9.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Sıradaki turlar: (a) A1 geçmiş zaman kalan kurslar: en-kmr, tr-fa, tr-ar, en-ckb, en-fa, en-ar, ar-en, ar-tr, fa-tr, kmr-ckb, ckb-kmr; (b) A1 ünite 1 için ikinci dersler (yer/yön); (c) dil uzmanı incelemesi için açık noktalar listesi (öncelik: Soranî açıklamalı ckb-kmr; Kurmancî ergatif örnekleri).
+3. Sıradaki turlar: (a) A1 geçmiş zaman kalan kurslar: en-fa, en-ar, ar-en, ar-tr, fa-tr, kmr-ckb, ckb-kmr; (b) A1 ünite 1 için ikinci dersler (yer/yön); (c) dil uzmanı incelemesi için açık noktalar listesi (öncelik: Soranî açıklamalı ckb-kmr; Kurmancî ergatif örnekleri).
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.
