@@ -1,0 +1,692 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.b1.tbu1.l4",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "ar": "تدريب على الجمل B1 · 4"
+ },
+ "objective": {
+  "ar": "قراءة 8 جمل قصيرة باللغة الإنجليزية وفهمها وتركيبها."
+ },
+ "outcomes": [
+  {
+   "ar": "أقرأ هذه الجمل وأفهمها."
+  },
+  {
+   "ar": "أركّب الجملة بترتيب الكلمات."
+  }
+ ],
+ "estimatedMinutes": 10,
+ "difficulty": 4,
+ "prerequisites": [
+  "ar-en.b1.tbu1.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ابحث عن الكلمات التي تعرفها داخل الجمل."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "الجمل"
+   },
+   "paragraphs": [
+    {
+     "ar": "هذه الجمل من مشروع Tatoeba، كتبها وترجمها متطوعون. اقرأها أولًا ثم انتقل إلى التمارين."
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "جمل مثال"
+   },
+   "sentences": [
+    {
+     "id": "b1-tbu1-l4.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "He is making spare parts in a car factory."
+      }
+     ],
+     "translations": {
+      "ar": "هو يصنع قطع غيار في مصنع للسيارات."
+     },
+     "note": {
+      "ar": "Tatoeba #2731373"
+     }
+    },
+    {
+     "id": "b1-tbu1-l4.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I don't know whether he was honest or not."
+      }
+     ],
+     "translations": {
+      "ar": "لا أعرف إذا كان صادقاً أم لا."
+     },
+     "note": {
+      "ar": "Tatoeba #3944813"
+     }
+    },
+    {
+     "id": "b1-tbu1-l4.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I didn't expect so many people to be here."
+      }
+     ],
+     "translations": {
+      "ar": "لم أتوقع أن يكون هناك هذا الحشد من الناس."
+     },
+     "note": {
+      "ar": "Tatoeba #4187526"
+     }
+    },
+    {
+     "id": "b1-tbu1-l4.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My family moved to a new house in Kabylie."
+      }
+     ],
+     "translations": {
+      "ar": "انتقلت عائلتي إلى منزل جديد في منطقة القبائل."
+     },
+     "note": {
+      "ar": "Tatoeba #7841978"
+     }
+    },
+    {
+     "id": "b1-tbu1-l4.s4",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I don't want to talk about this right now."
+      }
+     ],
+     "translations": {
+      "ar": "لا أريد أن أتحدث بشأن هذا الآن."
+     },
+     "note": {
+      "ar": "Tatoeba #2028367"
+     }
+    },
+    {
+     "id": "b1-tbu1-l4.s5",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Your house is three times as large as mine."
+      }
+     ],
+     "translations": {
+      "ar": "بيتك أكبر من بيتي ثلاث مرات."
+     },
+     "note": {
+      "ar": "Tatoeba #17288"
+     }
+    },
+    {
+     "id": "b1-tbu1-l4.s6",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Why don't you come to work for this clinic?"
+      }
+     ],
+     "translations": {
+      "ar": "لماذا لا تأتي كي تعمل في هذه العيادة؟"
+     },
+     "note": {
+      "ar": "Tatoeba #5832619"
+     }
+    },
+    {
+     "id": "b1-tbu1-l4.s7",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Advice isn't much good to me. I need money."
+      }
+     ],
+     "translations": {
+      "ar": "النصيحة ليست شيئًا ينفعني كثيرًا. أحتاج المال."
+     },
+     "note": {
+      "ar": "Tatoeba #267192"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "b1-tbu1-l4.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "He is making spare parts in a car factory.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "He is making spare parts in a car factory.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I don't want to talk about this right now.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'لا أريد أن أتحدث بشأن هذا الآن.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "This dog is more attached to us than this cat.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'هذا الكلب أكثر تعلقا بنا من ذا القط.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "He is making spare parts in a car factory. = هو يصنع قطع غيار في مصنع للسيارات."
+     }
+    },
+    {
+     "id": "b1-tbu1-l4.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "I don't know whether he was honest or not.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I don't know whether he was honest or not.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Tell us what to do and we will do it.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'أخبرنا بما يجب القيام به وسنفعله.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "I do not have an account in these forums.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'ليس عندي حساب في هذه المنتديات.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I don't know whether he was honest or not. = لا أعرف إذا كان صادقاً أم لا."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "b1-tbu1-l4.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "I didn't expect so many people to be here.",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "لم أتوقع أن يكون هناك هذا الحشد من الناس.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ما المبلغ الذي كان عليك دفعه للتذاكر؟",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'How much did you have to pay for the tickets?'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "قل شيئا حتى إن لم تعلم الإجابة الصحيحة.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Say something even if you don't know the right answer.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I didn't expect so many people to be here. = لم أتوقع أن يكون هناك هذا الحشد من الناس."
+     }
+    },
+    {
+     "id": "b1-tbu1-l4.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "انتقلت عائلتي إلى منزل جديد في منطقة القبائل.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "moved",
+      "in",
+      "new",
+      "My",
+      "house",
+      "to",
+      "Kabylie.",
+      "family",
+      "a",
+      "come"
+     ],
+     "answers": [
+      [
+       "My",
+       "family",
+       "moved",
+       "to",
+       "a",
+       "new",
+       "house",
+       "in",
+       "Kabylie."
+      ]
+     ],
+     "explanation": {
+      "ar": "My family moved to a new house in Kabylie. = انتقلت عائلتي إلى منزل جديد في منطقة القبائل."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "اقرأ الجمل بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "He is making spare parts in a car factory.",
+     "lang": "en",
+     "translation": {
+      "ar": "هو يصنع قطع غيار في مصنع للسيارات."
+     }
+    },
+    {
+     "text": "I don't know whether he was honest or not.",
+     "lang": "en",
+     "translation": {
+      "ar": "لا أعرف إذا كان صادقاً أم لا."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية"
+   },
+   "exercises": [
+    {
+     "id": "b1-tbu1-l4.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "لا أريد أن أتحدث بشأن هذا الآن.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I don't want to talk about this right now.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Will I get to the station if I take this road?",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'هل سأصل إلى المحطة إن أخذت هذا الطريق؟'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "It seems to me that the train is late.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'يظهر لي أن القطار متأخر.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "لا أريد أن أتحدث بشأن هذا الآن. = I don't want to talk about this right now."
+     }
+    },
+    {
+     "id": "b1-tbu1-l4.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "بيتك أكبر من بيتي ثلاث مرات.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "three",
+      "house",
+      "times",
+      "large",
+      "Your",
+      "mine.",
+      "as",
+      "than",
+      "as",
+      "is"
+     ],
+     "answers": [
+      [
+       "Your",
+       "house",
+       "is",
+       "three",
+       "times",
+       "as",
+       "large",
+       "as",
+       "mine."
+      ]
+     ],
+     "explanation": {
+      "ar": "Your house is three times as large as mine. = بيتك أكبر من بيتي ثلاث مرات."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "b1-tbu1-l4.ts.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "I don't know whether he was honest or not.",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "لا أعرف إذا كان صادقاً أم لا.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "يغادرون القاهرة اليوم متوجهين الى تل أبيب.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'They are leaving Cairo today, heading for Tel Aviv.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "هل لديك أي فكرة عن من يستطيع فعل مِثل هذا الشيء؟",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Do you have any idea who would do this kind of thing?'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I don't know whether he was honest or not. = لا أعرف إذا كان صادقاً أم لا."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "b1-tbu1-l4.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Why don't you come to work for this clinic?",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "لماذا لا تأتي كي تعمل في هذه العيادة؟",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "لم يكن لدي ثقة كبيرة في استخدام اللغة الأمازيغيّة مع الناطقين بها.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'I had very little confidence to use Berber with native speakers.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "لقد أعجبني ذلك الفستان القبائلي حقا.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'I just really liked that Kabyle dress a lot.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Why don't you come to work for this clinic? = لماذا لا تأتي كي تعمل في هذه العيادة؟"
+     }
+    },
+    {
+     "id": "b1-tbu1-l4.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "النصيحة ليست شيئًا ينفعني كثيرًا. أحتاج المال.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Advice isn't much good to me. I need money.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Achievement is founded on diligence and wasted upon recklessness.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'الإنجازُ يُبْنى بالاجتهاد ويضيع بالاستهتار'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "You should read such books as will benefit you.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'ينبغي أن تقرأ كتبًا مشابهةً إذ أنها نافعة لك.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "النصيحة ليست شيئًا ينفعني كثيرًا. أحتاج المال. = Advice isn't much good to me. I need money."
+     }
+    },
+    {
+     "id": "b1-tbu1-l4.a.2",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "هو يصنع قطع غيار في مصنع للسيارات.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "factory.",
+      "making",
+      "car",
+      "spare",
+      "Aviv.",
+      "in",
+      "a",
+      "is",
+      "He",
+      "parts"
+     ],
+     "answers": [
+      [
+       "He",
+       "is",
+       "making",
+       "spare",
+       "parts",
+       "in",
+       "a",
+       "car",
+       "factory."
+      ]
+     ],
+     "explanation": {
+      "ar": "He is making spare parts in a car factory. = هو يصنع قطع غيار في مصنع للسيارات."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص"
+   },
+   "points": [
+    {
+     "ar": "تدرّبت على 8 جمل."
+    },
+    {
+     "ar": "أعد تركيب الجمل الصعبة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman (otomatik)",
+   "Tatoeba katkıcıları"
+  ],
+  "source": "https://tatoeba.org",
+  "license": "cc-by-2.0-fr",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Automatically generated from Tatoeba sentence pairs; Arabic interface text and translations should be reviewed."
+ }
+}

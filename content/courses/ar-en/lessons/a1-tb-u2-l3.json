@@ -1,0 +1,676 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a1.tbu2.l3",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "تدريب على الجمل A1 · 13"
+ },
+ "objective": {
+  "ar": "قراءة 8 جمل قصيرة باللغة الإنجليزية وفهمها وتركيبها."
+ },
+ "outcomes": [
+  {
+   "ar": "أقرأ هذه الجمل وأفهمها."
+  },
+  {
+   "ar": "أركّب الجملة بترتيب الكلمات."
+  }
+ ],
+ "estimatedMinutes": 10,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-en.a1.tbu2.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ابحث عن الكلمات التي تعرفها داخل الجمل."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "الجمل"
+   },
+   "paragraphs": [
+    {
+     "ar": "هذه الجمل من مشروع Tatoeba، كتبها وترجمها متطوعون. اقرأها أولًا ثم انتقل إلى التمارين."
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "جمل مثال"
+   },
+   "sentences": [
+    {
+     "id": "a1-tbu2-l3.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Don't touch the grass."
+      }
+     ],
+     "translations": {
+      "ar": "لا تلمس العشب."
+     },
+     "note": {
+      "ar": "Tatoeba #63535"
+     }
+    },
+    {
+     "id": "a1-tbu2-l3.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Why aren't you eating?"
+      }
+     ],
+     "translations": {
+      "ar": "لماذا لا تأكلين؟"
+     },
+     "note": {
+      "ar": "Tatoeba #1830484"
+     }
+    },
+    {
+     "id": "a1-tbu2-l3.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Algeria produces cars."
+      }
+     ],
+     "translations": {
+      "ar": "تنتج الجزائر السيارات."
+     },
+     "note": {
+      "ar": "Tatoeba #8166878"
+     }
+    },
+    {
+     "id": "a1-tbu2-l3.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I was already leaving."
+      }
+     ],
+     "translations": {
+      "ar": "كنت قد شرعت في الرّحيل."
+     },
+     "note": {
+      "ar": "Tatoeba #5836186"
+     }
+    },
+    {
+     "id": "a1-tbu2-l3.s4",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "No one knows his name."
+      }
+     ],
+     "translations": {
+      "ar": "لا أحد يعرف اسمه."
+     },
+     "note": {
+      "ar": "Tatoeba #276664"
+     }
+    },
+    {
+     "id": "a1-tbu2-l3.s5",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "He didn't even notice."
+      }
+     ],
+     "translations": {
+      "ar": "لم يلاحظ حتّى."
+     },
+     "note": {
+      "ar": "Tatoeba #8400878"
+     }
+    },
+    {
+     "id": "a1-tbu2-l3.s6",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Where did Yidir study?"
+      }
+     ],
+     "translations": {
+      "ar": "أين درس ييدير؟"
+     },
+     "note": {
+      "ar": "Tatoeba #7485224"
+     }
+    },
+    {
+     "id": "a1-tbu2-l3.s7",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Rima knew the airport."
+      }
+     ],
+     "translations": {
+      "ar": "كانت ريمة تعرف المطار."
+     },
+     "note": {
+      "ar": "Tatoeba #11116834"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu2-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "Don't touch the grass.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Don't touch the grass.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I prefer coffee to tea.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'أفضل شرب القهوة على شرب الشاي.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "They are inseparable.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: '.لا يفرقهم شيء'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Don't touch the grass. = لا تلمس العشب."
+     }
+    },
+    {
+     "id": "a1-tbu2-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "Why aren't you eating?",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Why aren't you eating?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "You were really cold.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'كنت باردا للغاية.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "You were a teacher there.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'كنت مدرّسا هناك.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Why aren't you eating? = لماذا لا تأكلين؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu2-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Algeria produces cars.",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تنتج الجزائر السيارات.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "الجزائر بحاجة لحظائر صناعية.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Algeria needs industrial parks.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ضع سلاحك على الأرض.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Put your weapons down.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Algeria produces cars. = تنتج الجزائر السيارات."
+     }
+    },
+    {
+     "id": "a1-tbu2-l3.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "كنت قد شرعت في الرّحيل.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "Is",
+      "was",
+      "leaving.",
+      "already",
+      "I"
+     ],
+     "answers": [
+      [
+       "I",
+       "was",
+       "already",
+       "leaving."
+      ]
+     ],
+     "explanation": {
+      "ar": "I was already leaving. = كنت قد شرعت في الرّحيل."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "اقرأ الجمل بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "Don't touch the grass.",
+     "lang": "en",
+     "translation": {
+      "ar": "لا تلمس العشب."
+     }
+    },
+    {
+     "text": "Why aren't you eating?",
+     "lang": "en",
+     "translation": {
+      "ar": "لماذا لا تأكلين؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu2-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "لا أحد يعرف اسمه.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "No one knows his name.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I promised him.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'وعدته.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "That movie is ace.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'ذلك الفيلم رائع جدا.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "لا أحد يعرف اسمه. = No one knows his name."
+     }
+    },
+    {
+     "id": "a1-tbu2-l3.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "لم يلاحظ حتّى.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "He",
+      "to",
+      "even",
+      "notice.",
+      "didn't"
+     ],
+     "answers": [
+      [
+       "He",
+       "didn't",
+       "even",
+       "notice."
+      ]
+     ],
+     "explanation": {
+      "ar": "He didn't even notice. = لم يلاحظ حتّى."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu2-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Don't touch the grass.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "لا تلمس العشب.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Why aren't you eating?",
+        "lang": "en"
+       },
+       "right": {
+        "text": "لماذا لا تأكلين؟",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Algeria produces cars.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "تنتج الجزائر السيارات.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "I was already leaving.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "كنت قد شرعت في الرّحيل.",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "Don't touch the grass. = لا تلمس العشب. · Why aren't you eating? = لماذا لا تأكلين؟ · Algeria produces cars. = تنتج الجزائر السيارات. · I was already leaving. = كنت قد شرعت في الرّحيل."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu2-l3.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Where did Yidir study?",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أين درس ييدير؟",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ذلك الكلب ضخم.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'That dog is big.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ما معنى الإسلام؟",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'What does Islam mean?'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Where did Yidir study? = أين درس ييدير؟"
+     }
+    },
+    {
+     "id": "a1-tbu2-l3.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "كانت ريمة تعرف المطار.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Rima knew the airport.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I am all ears.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'كلّي آذانٌ صاغية.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "What makes a good picture?",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'ماذا يجعل صورة تبدو جميلة؟'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "كانت ريمة تعرف المطار. = Rima knew the airport."
+     }
+    },
+    {
+     "id": "a1-tbu2-l3.a.2",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "لا تلمس العشب.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "Don't",
+      "grass.",
+      "nauseous.",
+      "the",
+      "touch"
+     ],
+     "answers": [
+      [
+       "Don't",
+       "touch",
+       "the",
+       "grass."
+      ]
+     ],
+     "explanation": {
+      "ar": "Don't touch the grass. = لا تلمس العشب."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص"
+   },
+   "points": [
+    {
+     "ar": "تدرّبت على 8 جمل."
+    },
+    {
+     "ar": "أعد تركيب الجمل الصعبة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman (otomatik)",
+   "Tatoeba katkıcıları"
+  ],
+  "source": "https://tatoeba.org",
+  "license": "cc-by-2.0-fr",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Automatically generated from Tatoeba sentence pairs; Arabic interface text and translations should be reviewed."
+ }
+}

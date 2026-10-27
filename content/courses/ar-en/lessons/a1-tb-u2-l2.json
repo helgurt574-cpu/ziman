@@ -1,0 +1,678 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a1.tbu2.l2",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "تدريب على الجمل A1 · 12"
+ },
+ "objective": {
+  "ar": "قراءة 8 جمل قصيرة باللغة الإنجليزية وفهمها وتركيبها."
+ },
+ "outcomes": [
+  {
+   "ar": "أقرأ هذه الجمل وأفهمها."
+  },
+  {
+   "ar": "أركّب الجملة بترتيب الكلمات."
+  }
+ ],
+ "estimatedMinutes": 10,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-en.a1.tbu2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ابحث عن الكلمات التي تعرفها داخل الجمل."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "الجمل"
+   },
+   "paragraphs": [
+    {
+     "ar": "هذه الجمل من مشروع Tatoeba، كتبها وترجمها متطوعون. اقرأها أولًا ثم انتقل إلى التمارين."
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "جمل مثال"
+   },
+   "sentences": [
+    {
+     "id": "a1-tbu2-l2.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Nobody owns the moon."
+      }
+     ],
+     "translations": {
+      "ar": "لا أحد يملك القمر."
+     },
+     "note": {
+      "ar": "Tatoeba #477352"
+     }
+    },
+    {
+     "id": "a1-tbu2-l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "What does Islam mean?"
+      }
+     ],
+     "translations": {
+      "ar": "ما معنى الإسلام؟"
+     },
+     "note": {
+      "ar": "Tatoeba #8271570"
+     }
+    },
+    {
+     "id": "a1-tbu2-l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "You were really cold."
+      }
+     ],
+     "translations": {
+      "ar": "كنت باردا للغاية."
+     },
+     "note": {
+      "ar": "Tatoeba #1821577"
+     }
+    },
+    {
+     "id": "a1-tbu2-l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Do you still love me?"
+      }
+     ],
+     "translations": {
+      "ar": "ألا تزال تحبني؟"
+     },
+     "note": {
+      "ar": "Tatoeba #1816774"
+     }
+    },
+    {
+     "id": "a1-tbu2-l2.s4",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The room key, please."
+      }
+     ],
+     "translations": {
+      "ar": "مفتاح الغرفة من فضلك."
+     },
+     "note": {
+      "ar": "Tatoeba #554603"
+     }
+    },
+    {
+     "id": "a1-tbu2-l2.s5",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Leon hit the monster."
+      }
+     ],
+     "translations": {
+      "ar": "ضرب ليون الوحش."
+     },
+     "note": {
+      "ar": "Tatoeba #11639408"
+     }
+    },
+    {
+     "id": "a1-tbu2-l2.s6",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Look at the boy jump!"
+      }
+     ],
+     "translations": {
+      "ar": "أنظر إلى الولد و هو يقفز!"
+     },
+     "note": {
+      "ar": "Tatoeba #267928"
+     }
+    },
+    {
+     "id": "a1-tbu2-l2.s7",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Put your weapons down."
+      }
+     ],
+     "translations": {
+      "ar": "ضع سلاحك على الأرض."
+     },
+     "note": {
+      "ar": "Tatoeba #3155584"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu2-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "Nobody owns the moon.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Nobody owns the moon.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "She lives in Dubai.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'هي تسكن في دبي.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "I am watching television.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'أشاهد التلفاز.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Nobody owns the moon. = لا أحد يملك القمر."
+     }
+    },
+    {
+     "id": "a1-tbu2-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "What does Islam mean?",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "What does Islam mean?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I love Tarzan.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'أحب طرزان.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "What triggered this?",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'ماذا تسبب بذلك؟'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "What does Islam mean? = ما معنى الإسلام؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu2-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "You were really cold.",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "كنت باردا للغاية.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ماذا تسبب بذلك؟",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'What triggered this?'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أين درس ييدير؟",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Where did Yidir study?'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "You were really cold. = كنت باردا للغاية."
+     }
+    },
+    {
+     "id": "a1-tbu2-l2.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "ألا تزال تحبني؟",
+      "lang": "ar"
+     },
+     "tiles": [
+      "you",
+      "me?",
+      "moon.",
+      "love",
+      "still",
+      "Do"
+     ],
+     "answers": [
+      [
+       "Do",
+       "you",
+       "still",
+       "love",
+       "me?"
+      ]
+     ],
+     "explanation": {
+      "ar": "Do you still love me? = ألا تزال تحبني؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "اقرأ الجمل بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "Nobody owns the moon.",
+     "lang": "en",
+     "translation": {
+      "ar": "لا أحد يملك القمر."
+     }
+    },
+    {
+     "text": "What does Islam mean?",
+     "lang": "en",
+     "translation": {
+      "ar": "ما معنى الإسلام؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu2-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "مفتاح الغرفة من فضلك.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "The room key, please.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Travel broadens one's horizons.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'السفر يوسع آفاق تفكير المرء.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "The doctor came back.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'عاد الطبيب.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "مفتاح الغرفة من فضلك. = The room key, please."
+     }
+    },
+    {
+     "id": "a1-tbu2-l2.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "ضرب ليون الوحش.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "hit",
+      "the",
+      "Leon",
+      "monster.",
+      "me?"
+     ],
+     "answers": [
+      [
+       "Leon",
+       "hit",
+       "the",
+       "monster."
+      ]
+     ],
+     "explanation": {
+      "ar": "Leon hit the monster. = ضرب ليون الوحش."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu2-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Nobody owns the moon.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "لا أحد يملك القمر.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "What does Islam mean?",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ما معنى الإسلام؟",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "You were really cold.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "كنت باردا للغاية.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Do you still love me?",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ألا تزال تحبني؟",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "Nobody owns the moon. = لا أحد يملك القمر. · What does Islam mean? = ما معنى الإسلام؟ · You were really cold. = كنت باردا للغاية. · Do you still love me? = ألا تزال تحبني؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu2-l2.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Look at the boy jump!",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أنظر إلى الولد و هو يقفز!",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "زوجته مسلمة.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'His wife is Muslim.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "يجب ان تبقي الي الخلف.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'You should stay back.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Look at the boy jump! = أنظر إلى الولد و هو يقفز!"
+     }
+    },
+    {
+     "id": "a1-tbu2-l2.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "ضع سلاحك على الأرض.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Put your weapons down.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "She lives in Dubai.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'هي تسكن في دبي.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Let's look for your glasses.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'لِنبحث عن نظّاراتِك.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "ضع سلاحك على الأرض. = Put your weapons down."
+     }
+    },
+    {
+     "id": "a1-tbu2-l2.a.2",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "لا أحد يملك القمر.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "the",
+      "it.",
+      "Nobody",
+      "moon.",
+      "owns"
+     ],
+     "answers": [
+      [
+       "Nobody",
+       "owns",
+       "the",
+       "moon."
+      ]
+     ],
+     "explanation": {
+      "ar": "Nobody owns the moon. = لا أحد يملك القمر."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص"
+   },
+   "points": [
+    {
+     "ar": "تدرّبت على 8 جمل."
+    },
+    {
+     "ar": "أعد تركيب الجمل الصعبة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman (otomatik)",
+   "Tatoeba katkıcıları"
+  ],
+  "source": "https://tatoeba.org",
+  "license": "cc-by-2.0-fr",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Automatically generated from Tatoeba sentence pairs; Arabic interface text and translations should be reviewed."
+ }
+}

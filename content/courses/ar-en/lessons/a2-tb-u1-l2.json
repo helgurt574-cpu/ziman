@@ -1,0 +1,690 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a2.tbu1.l2",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "ar": "تدريب على الجمل A2 · 2"
+ },
+ "objective": {
+  "ar": "قراءة 8 جمل قصيرة باللغة الإنجليزية وفهمها وتركيبها."
+ },
+ "outcomes": [
+  {
+   "ar": "أقرأ هذه الجمل وأفهمها."
+  },
+  {
+   "ar": "أركّب الجملة بترتيب الكلمات."
+  }
+ ],
+ "estimatedMinutes": 10,
+ "difficulty": 3,
+ "prerequisites": [
+  "ar-en.a2.tbu1.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ابحث عن الكلمات التي تعرفها داخل الجمل."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "الجمل"
+   },
+   "paragraphs": [
+    {
+     "ar": "هذه الجمل من مشروع Tatoeba، كتبها وترجمها متطوعون. اقرأها أولًا ثم انتقل إلى التمارين."
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "جمل مثال"
+   },
+   "sentences": [
+    {
+     "id": "a2-tbu1-l2.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I say this from my heart."
+      }
+     ],
+     "translations": {
+      "ar": "أقول ذلك من قلبي."
+     },
+     "note": {
+      "ar": "Tatoeba #33525"
+     }
+    },
+    {
+     "id": "a2-tbu1-l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My uncle gave me his car."
+      }
+     ],
+     "translations": {
+      "ar": "أعطاني عمي سيارته."
+     },
+     "note": {
+      "ar": "Tatoeba #490358"
+     }
+    },
+    {
+     "id": "a2-tbu1-l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I had nothing else to do."
+      }
+     ],
+     "translations": {
+      "ar": "لم يكن لديّ أيّ شيء آخر أقوم به."
+     },
+     "note": {
+      "ar": "Tatoeba #2478787"
+     }
+    },
+    {
+     "id": "a2-tbu1-l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I was hoping I was wrong."
+      }
+     ],
+     "translations": {
+      "ar": "أملت أن أكون مخطئا."
+     },
+     "note": {
+      "ar": "Tatoeba #2545567"
+     }
+    },
+    {
+     "id": "a2-tbu1-l2.s4",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "He decided to be a lawyer."
+      }
+     ],
+     "translations": {
+      "ar": "قرر أن يصبح محامياً"
+     },
+     "note": {
+      "ar": "Tatoeba #303596"
+     }
+    },
+    {
+     "id": "a2-tbu1-l2.s5",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Who told you to buy a car?"
+      }
+     ],
+     "translations": {
+      "ar": "من قال لك أن نشتري سيارة؟"
+     },
+     "note": {
+      "ar": "Tatoeba #1673237"
+     }
+    },
+    {
+     "id": "a2-tbu1-l2.s6",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I might have lost my keys."
+      }
+     ],
+     "translations": {
+      "ar": "أظنني أضعت مفاتيحي."
+     },
+     "note": {
+      "ar": "Tatoeba #10761592"
+     }
+    },
+    {
+     "id": "a2-tbu1-l2.s7",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "You needn't do it at once."
+      }
+     ],
+     "translations": {
+      "ar": "لست مضطرّا للقيام بذلك للتّو."
+     },
+     "note": {
+      "ar": "Tatoeba #16556"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "a2-tbu1-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "I say this from my heart.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I say this from my heart.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I'm going to Kabylie with him.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'سأذهب على منطقة القبائل معه.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "You're just a bunch of cowards.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'لستم إلا مجموعة من الأوغاد.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I say this from my heart. = أقول ذلك من قلبي."
+     }
+    },
+    {
+     "id": "a2-tbu1-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "My uncle gave me his car.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "My uncle gave me his car.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "May I ask a couple of questions?",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'هل يمكنني أن أطرح بعض الأسئلة؟'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "What is missing in this car?",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'ماذا ينقص هذه السيارة؟'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "My uncle gave me his car. = أعطاني عمي سيارته."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "a2-tbu1-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "I had nothing else to do.",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "لم يكن لديّ أيّ شيء آخر أقوم به.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "يمكنك اختيار أيا كان ما تريد.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'You may choose whichever you want.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ما هي الخطوة التالية ليصبح جاهز؟",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'What's the next step to be done?'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I had nothing else to do. = لم يكن لديّ أيّ شيء آخر أقوم به."
+     }
+    },
+    {
+     "id": "a2-tbu1-l2.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "أملت أن أكون مخطئا.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "was",
+      "hoping",
+      "I",
+      "was",
+      "I",
+      "wrong.",
+      "house."
+     ],
+     "answers": [
+      [
+       "I",
+       "was",
+       "hoping",
+       "I",
+       "was",
+       "wrong."
+      ]
+     ],
+     "explanation": {
+      "ar": "I was hoping I was wrong. = أملت أن أكون مخطئا."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "اقرأ الجمل بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "I say this from my heart.",
+     "lang": "en",
+     "translation": {
+      "ar": "أقول ذلك من قلبي."
+     }
+    },
+    {
+     "text": "My uncle gave me his car.",
+     "lang": "en",
+     "translation": {
+      "ar": "أعطاني عمي سيارته."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية"
+   },
+   "exercises": [
+    {
+     "id": "a2-tbu1-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "قرر أن يصبح محامياً",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "He decided to be a lawyer.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I promise I'll talk to him.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'أعدك أنّي سأتكلّم معه.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Please refer to the tourist information office.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'يرجى استشارة مكتب المعلومات السياحية .'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "قرر أن يصبح محامياً = He decided to be a lawyer."
+     }
+    },
+    {
+     "id": "a2-tbu1-l2.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "من قال لك أن نشتري سيارة؟",
+      "lang": "ar"
+     },
+     "tiles": [
+      "told",
+      "you",
+      "Who",
+      "buy",
+      "a",
+      "I",
+      "car?",
+      "to"
+     ],
+     "answers": [
+      [
+       "Who",
+       "told",
+       "you",
+       "to",
+       "buy",
+       "a",
+       "car?"
+      ]
+     ],
+     "explanation": {
+      "ar": "Who told you to buy a car? = من قال لك أن نشتري سيارة؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "a2-tbu1-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "I say this from my heart.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "أقول ذلك من قلبي.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "My uncle gave me his car.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "أعطاني عمي سيارته.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "I had nothing else to do.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "لم يكن لديّ أيّ شيء آخر أقوم به.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "I was hoping I was wrong.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "أملت أن أكون مخطئا.",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "I say this from my heart. = أقول ذلك من قلبي. · My uncle gave me his car. = أعطاني عمي سيارته. · I had nothing else to do. = لم يكن لديّ أيّ شيء آخر أقوم به. · I was hoping I was wrong. = أملت أن أكون مخطئا."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "a2-tbu1-l2.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "I might have lost my keys.",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أظنني أضعت مفاتيحي.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بإمكانك استعارة سيارتي إن شئت.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'You can borrow my car if you want.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "من فضلك اتصل بي قبل أن تأتي.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Please phone me before you come.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I might have lost my keys. = أظنني أضعت مفاتيحي."
+     }
+    },
+    {
+     "id": "a2-tbu1-l2.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "لست مضطرّا للقيام بذلك للتّو.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "You needn't do it at once.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "His clothes are out of fashion.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'ثيابه لا تتماشى مع الموضة.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "\"Did you kiss him?\" \"Yes, I kissed him.\"",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: '\"هل قبلته؟\" \"نعم قبلته\".'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "لست مضطرّا للقيام بذلك للتّو. = You needn't do it at once."
+     }
+    },
+    {
+     "id": "a2-tbu1-l2.a.2",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "أقول ذلك من قلبي.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "this",
+      "heart.",
+      "Boston.",
+      "I",
+      "say",
+      "from",
+      "my"
+     ],
+     "answers": [
+      [
+       "I",
+       "say",
+       "this",
+       "from",
+       "my",
+       "heart."
+      ]
+     ],
+     "explanation": {
+      "ar": "I say this from my heart. = أقول ذلك من قلبي."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص"
+   },
+   "points": [
+    {
+     "ar": "تدرّبت على 8 جمل."
+    },
+    {
+     "ar": "أعد تركيب الجمل الصعبة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman (otomatik)",
+   "Tatoeba katkıcıları"
+  ],
+  "source": "https://tatoeba.org",
+  "license": "cc-by-2.0-fr",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Automatically generated from Tatoeba sentence pairs; Arabic interface text and translations should be reviewed."
+ }
+}

@@ -1,0 +1,668 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-tr.a1.tbu1.l7",
+ "courseId": "ar-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "تدريب على الجمل A1 · 7"
+ },
+ "objective": {
+  "ar": "قراءة 8 جمل قصيرة باللغة التركية وفهمها وتركيبها."
+ },
+ "outcomes": [
+  {
+   "ar": "أقرأ هذه الجمل وأفهمها."
+  },
+  {
+   "ar": "أركّب الجملة بترتيب الكلمات."
+  }
+ ],
+ "estimatedMinutes": 10,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-tr.a1.tbu1.l6"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ابحث عن الكلمات التي تعرفها داخل الجمل."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "الجمل"
+   },
+   "paragraphs": [
+    {
+     "ar": "هذه الجمل من مشروع Tatoeba، كتبها وترجمها متطوعون. اقرأها أولًا ثم انتقل إلى التمارين."
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "جمل مثال"
+   },
+   "sentences": [
+    {
+     "id": "a1-tbu1-l7.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "O nerede çalışıyor?"
+      }
+     ],
+     "translations": {
+      "ar": "أين تعمل؟"
+     },
+     "note": {
+      "ar": "Tatoeba #3765517"
+     }
+    },
+    {
+     "id": "a1-tbu1-l7.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ne yapmak istersin?"
+      }
+     ],
+     "translations": {
+      "ar": "ماذا يريد أن يفعل؟"
+     },
+     "note": {
+      "ar": "Tatoeba #1296862"
+     }
+    },
+    {
+     "id": "a1-tbu1-l7.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Beni anlıyor musun?"
+      }
+     ],
+     "translations": {
+      "ar": "هل تفهمني؟"
+     },
+     "note": {
+      "ar": "Tatoeba #2073431"
+     }
+    },
+    {
+     "id": "a1-tbu1-l7.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Susuz yaşayamazsın."
+      }
+     ],
+     "translations": {
+      "ar": "لا تستطيع العيش بدون ماء."
+     },
+     "note": {
+      "ar": "Tatoeba #485228"
+     }
+    },
+    {
+     "id": "a1-tbu1-l7.s4",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Yanlış trendesiniz."
+      }
+     ],
+     "translations": {
+      "ar": "أنتم في القطار الخطأ."
+     },
+     "note": {
+      "ar": "Tatoeba #2715039"
+     }
+    },
+    {
+     "id": "a1-tbu1-l7.s5",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Allah sizi korusun."
+      }
+     ],
+     "translations": {
+      "ar": "حفظكم الله."
+     },
+     "note": {
+      "ar": "Tatoeba #5813799"
+     }
+    },
+    {
+     "id": "a1-tbu1-l7.s6",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Sürprizleri severim."
+      }
+     ],
+     "translations": {
+      "ar": "أحب المفاجئات."
+     },
+     "note": {
+      "ar": "Tatoeba #3900905"
+     }
+    },
+    {
+     "id": "a1-tbu1-l7.s7",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu kızı tanımıyorum."
+      }
+     ],
+     "translations": {
+      "ar": "أنا لا أعرف هذه البنت."
+     },
+     "note": {
+      "ar": "Tatoeba #13893094"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l7.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "O nerede çalışıyor?",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "O nerede çalışıyor?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Yalnız olduğumu söyledim, değil mi?",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'قلت أني كنت وحيدا، أليس كذلك؟'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Ben kulumun zannı üzereyim.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'أنا عند ظن عبدي بي.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "O nerede çalışıyor? = أين تعمل؟"
+     }
+    },
+    {
+     "id": "a1-tbu1-l7.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "Ne yapmak istersin?",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ne yapmak istersin?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Ben görüşmem.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'أنا لا أفاوض.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bana işinden bahset.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'حدثني عن عملك.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Ne yapmak istersin? = ماذا يريد أن يفعل؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l7.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Beni anlıyor musun?",
+      "lang": "tr"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هل تفهمني؟",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "هل فهموا؟",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Anladılar mı?'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "كانت شاشة ليون سوداء.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Lyon'un ekranı siyahtı.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Beni anlıyor musun? = هل تفهمني؟"
+     }
+    },
+    {
+     "id": "a1-tbu1-l7.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "لا تستطيع العيش بدون ماء.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "Susuz",
+      "yaşayamazsın.",
+      "gözlüğü"
+     ],
+     "answers": [
+      [
+       "Susuz",
+       "yaşayamazsın."
+      ]
+     ],
+     "explanation": {
+      "ar": "Susuz yaşayamazsın. = لا تستطيع العيش بدون ماء."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "اقرأ الجمل بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "O nerede çalışıyor?",
+     "lang": "tr",
+     "translation": {
+      "ar": "أين تعمل؟"
+     }
+    },
+    {
+     "text": "Ne yapmak istersin?",
+     "lang": "tr",
+     "translation": {
+      "ar": "ماذا يريد أن يفعل؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى التركية"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l7.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "أنتم في القطار الخطأ.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة التركية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Yanlış trendesiniz.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Düşünüyorum, öyleyse varım.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'أفكر، إذن أنا موجود.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Finlandiya'da ne kadar zaman geçireceksin?",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'كم من الوقت ستُمضي في فنلندا؟'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "أنتم في القطار الخطأ. = Yanlış trendesiniz."
+     }
+    },
+    {
+     "id": "a1-tbu1-l7.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "حفظكم الله.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "kimim?",
+      "sizi",
+      "korusun.",
+      "Allah"
+     ],
+     "answers": [
+      [
+       "Allah",
+       "sizi",
+       "korusun."
+      ]
+     ],
+     "explanation": {
+      "ar": "Allah sizi korusun. = حفظكم الله."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من التركية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l7.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "O nerede çalışıyor?",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "أين تعمل؟",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Ne yapmak istersin?",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ماذا يريد أن يفعل؟",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Beni anlıyor musun?",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "هل تفهمني؟",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Susuz yaşayamazsın.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "لا تستطيع العيش بدون ماء.",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "O nerede çalışıyor? = أين تعمل؟ · Ne yapmak istersin? = ماذا يريد أن يفعل؟ · Beni anlıyor musun? = هل تفهمني؟ · Susuz yaşayamazsın. = لا تستطيع العيش بدون ماء."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l7.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Sürprizleri severim.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أحب المفاجئات.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أنا بخير.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Ben iyiyim.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أود تغيير حجزي",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Rezervasyonumu değiştirmek istiyorum.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Sürprizleri severim. = أحب المفاجئات."
+     }
+    },
+    {
+     "id": "a1-tbu1-l7.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "أنا لا أعرف هذه البنت.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة التركية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu kızı tanımıyorum.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "O tüm müşterilerinin adlarını bilir.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'إنه يعرف أسماء كل زبائنه.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Kimse bilmiyor.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'لا أحد يعرف.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "أنا لا أعرف هذه البنت. = Bu kızı tanımıyorum."
+     }
+    },
+    {
+     "id": "a1-tbu1-l7.a.2",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "أين تعمل؟",
+      "lang": "ar"
+     },
+     "tiles": [
+      "için",
+      "çalışıyor?",
+      "O",
+      "nerede"
+     ],
+     "answers": [
+      [
+       "O",
+       "nerede",
+       "çalışıyor?"
+      ]
+     ],
+     "explanation": {
+      "ar": "O nerede çalışıyor? = أين تعمل؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص"
+   },
+   "points": [
+    {
+     "ar": "تدرّبت على 8 جمل."
+    },
+    {
+     "ar": "أعد تركيب الجمل الصعبة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman (otomatik)",
+   "Tatoeba katkıcıları"
+  ],
+  "source": "https://tatoeba.org",
+  "license": "cc-by-2.0-fr",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Automatically generated from Tatoeba sentence pairs; Arabic interface text and translations should be reviewed."
+ }
+}

@@ -1,0 +1,664 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-tr.a1.tbu1.l1",
+ "courseId": "ar-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "تدريب على الجمل A1 · 1"
+ },
+ "objective": {
+  "ar": "قراءة 8 جمل قصيرة باللغة التركية وفهمها وتركيبها."
+ },
+ "outcomes": [
+  {
+   "ar": "أقرأ هذه الجمل وأفهمها."
+  },
+  {
+   "ar": "أركّب الجملة بترتيب الكلمات."
+  }
+ ],
+ "estimatedMinutes": 10,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-tr.a1.u2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ابحث عن الكلمات التي تعرفها داخل الجمل."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "الجمل"
+   },
+   "paragraphs": [
+    {
+     "ar": "هذه الجمل من مشروع Tatoeba، كتبها وترجمها متطوعون. اقرأها أولًا ثم انتقل إلى التمارين."
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "جمل مثال"
+   },
+   "sentences": [
+    {
+     "id": "a1-tbu1-l1.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ben açım."
+      }
+     ],
+     "translations": {
+      "ar": "أنا جائع."
+     },
+     "note": {
+      "ar": "Tatoeba #475606"
+     }
+    },
+    {
+     "id": "a1-tbu1-l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "O okuyor."
+      }
+     ],
+     "translations": {
+      "ar": "هو يقرأ."
+     },
+     "note": {
+      "ar": "Tatoeba #2000350"
+     }
+    },
+    {
+     "id": "a1-tbu1-l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ben kimim?"
+      }
+     ],
+     "translations": {
+      "ar": "من أنا؟"
+     },
+     "note": {
+      "ar": "Tatoeba #3290180"
+     }
+    },
+    {
+     "id": "a1-tbu1-l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ben iyiyim."
+      }
+     ],
+     "translations": {
+      "ar": "أنا بخير."
+     },
+     "note": {
+      "ar": "Tatoeba #1071067"
+     }
+    },
+    {
+     "id": "a1-tbu1-l1.s4",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Tuzluk boş."
+      }
+     ],
+     "translations": {
+      "ar": "شاكر الملح فارغ."
+     },
+     "note": {
+      "ar": "Tatoeba #13734085"
+     }
+    },
+    {
+     "id": "a1-tbu1-l1.s5",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bekle beni!"
+      }
+     ],
+     "translations": {
+      "ar": "انتظرني"
+     },
+     "note": {
+      "ar": "Tatoeba #3428956"
+     }
+    },
+    {
+     "id": "a1-tbu1-l1.s6",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ben katıyım."
+      }
+     ],
+     "translations": {
+      "ar": "أنا قاس"
+     },
+     "note": {
+      "ar": "Tatoeba #2650397"
+     }
+    },
+    {
+     "id": "a1-tbu1-l1.s7",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Fırını açın."
+      }
+     ],
+     "translations": {
+      "ar": "افتح الفرن"
+     },
+     "note": {
+      "ar": "Tatoeba #6736074"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "Ben açım.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ben açım.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Lütfen bana yalan söyleme.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'رجاءً لا تكذب علي.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Ben bir yetişkinim.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'أنا بالغ'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Ben açım. = أنا جائع."
+     }
+    },
+    {
+     "id": "a1-tbu1-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "O okuyor.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "O okuyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Çocuklarınız nerede yaşıyor?",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'اين يعيش اطفالك؟'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Tren hareket halindeyken atlamak tehlikelidir.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'من الخطر أن تقفز من قطار يتحرك.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "O okuyor. = هو يقرأ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Ben kimim?",
+      "lang": "tr"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "من أنا؟",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بلال أطول من كرم.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Bilal, Karam'dan daha uzundur.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "هيا, أرنا ما يمكنك ان تفعل.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Hadi yapabildiğini bize göster.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Ben kimim? = من أنا؟"
+     }
+    },
+    {
+     "id": "a1-tbu1-l1.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "أنا بخير.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "kullanmaktan",
+      "iyiyim.",
+      "Ben"
+     ],
+     "answers": [
+      [
+       "Ben",
+       "iyiyim."
+      ]
+     ],
+     "explanation": {
+      "ar": "Ben iyiyim. = أنا بخير."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "اقرأ الجمل بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "Ben açım.",
+     "lang": "tr",
+     "translation": {
+      "ar": "أنا جائع."
+     }
+    },
+    {
+     "text": "O okuyor.",
+     "lang": "tr",
+     "translation": {
+      "ar": "هو يقرأ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى التركية"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "شاكر الملح فارغ.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة التركية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Tuzluk boş.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Çocuklarınız nerede yaşıyor?",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'اين يعيش اطفالك؟'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Kahve içiyorum.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'أنا أشرب القهوة'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "شاكر الملح فارغ. = Tuzluk boş."
+     }
+    },
+    {
+     "id": "a1-tbu1-l1.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "انتظرني",
+      "lang": "ar"
+     },
+     "tiles": [
+      "Bekle",
+      "yol",
+      "beni!"
+     ],
+     "answers": [
+      [
+       "Bekle",
+       "beni!"
+      ]
+     ],
+     "explanation": {
+      "ar": "Bekle beni! = انتظرني"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من التركية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Ben açım.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "أنا جائع.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "O okuyor.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "هو يقرأ.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Ben kimim?",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "من أنا؟",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Ben iyiyim.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "أنا بخير.",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "Ben açım. = أنا جائع. · O okuyor. = هو يقرأ. · Ben kimim? = من أنا؟ · Ben iyiyim. = أنا بخير."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l1.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Ben katıyım.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أنا قاس",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "كل إنسان هو كتاب.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Her insan bir kitaptır.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أنا بخير.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Ben iyiyim.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Ben katıyım. = أنا قاس"
+     }
+    },
+    {
+     "id": "a1-tbu1-l1.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "افتح الفرن",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة التركية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Fırını açın.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Hepiniz giremezsiniz.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'لا تستطيعون أن تدخلوا جميعكم.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hiç gelmediler.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'لم يأتوا أبدا.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "افتح الفرن = Fırını açın."
+     }
+    },
+    {
+     "id": "a1-tbu1-l1.a.2",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "أنا جائع.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "Büyük",
+      "açım.",
+      "Ben"
+     ],
+     "answers": [
+      [
+       "Ben",
+       "açım."
+      ]
+     ],
+     "explanation": {
+      "ar": "Ben açım. = أنا جائع."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص"
+   },
+   "points": [
+    {
+     "ar": "تدرّبت على 8 جمل."
+    },
+    {
+     "ar": "أعد تركيب الجمل الصعبة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman (otomatik)",
+   "Tatoeba katkıcıları"
+  ],
+  "source": "https://tatoeba.org",
+  "license": "cc-by-2.0-fr",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Automatically generated from Tatoeba sentence pairs; Arabic interface text and translations should be reviewed."
+ }
+}

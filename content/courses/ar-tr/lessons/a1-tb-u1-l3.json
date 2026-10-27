@@ -1,0 +1,666 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-tr.a1.tbu1.l3",
+ "courseId": "ar-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "تدريب على الجمل A1 · 3"
+ },
+ "objective": {
+  "ar": "قراءة 8 جمل قصيرة باللغة التركية وفهمها وتركيبها."
+ },
+ "outcomes": [
+  {
+   "ar": "أقرأ هذه الجمل وأفهمها."
+  },
+  {
+   "ar": "أركّب الجملة بترتيب الكلمات."
+  }
+ ],
+ "estimatedMinutes": 10,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-tr.a1.tbu1.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ابحث عن الكلمات التي تعرفها داخل الجمل."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "الجمل"
+   },
+   "paragraphs": [
+    {
+     "ar": "هذه الجمل من مشروع Tatoeba، كتبها وترجمها متطوعون. اقرأها أولًا ثم انتقل إلى التمارين."
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "جمل مثال"
+   },
+   "sentences": [
+    {
+     "id": "a1-tbu1-l3.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Aslan et yiyor."
+      }
+     ],
+     "translations": {
+      "ar": "يأكل الأسد اللحم."
+     },
+     "note": {
+      "ar": "Tatoeba #3998558"
+     }
+    },
+    {
+     "id": "a1-tbu1-l3.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "İslam güzeldir."
+      }
+     ],
+     "translations": {
+      "ar": "الإسلام جميل."
+     },
+     "note": {
+      "ar": "Tatoeba #8831728"
+     }
+    },
+    {
+     "id": "a1-tbu1-l3.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Özgürlük nedir?"
+      }
+     ],
+     "translations": {
+      "ar": "ما هي الحرية؟"
+     },
+     "note": {
+      "ar": "Tatoeba #13525337"
+     }
+    },
+    {
+     "id": "a1-tbu1-l3.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Nefes alamıyor."
+      }
+     ],
+     "translations": {
+      "ar": "لا يستطيع التنفس."
+     },
+     "note": {
+      "ar": "Tatoeba #8629735"
+     }
+    },
+    {
+     "id": "a1-tbu1-l3.s4",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hiç gelmediler."
+      }
+     ],
+     "translations": {
+      "ar": "لم يأتوا أبدا."
+     },
+     "note": {
+      "ar": "Tatoeba #13454366"
+     }
+    },
+    {
+     "id": "a1-tbu1-l3.s5",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kimse bilmiyor."
+      }
+     ],
+     "translations": {
+      "ar": "لا أحد يعرف."
+     },
+     "note": {
+      "ar": "Tatoeba #1982490"
+     }
+    },
+    {
+     "id": "a1-tbu1-l3.s6",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Tuvalet nerede?"
+      }
+     ],
+     "translations": {
+      "ar": "أين الحمام؟"
+     },
+     "note": {
+      "ar": "Tatoeba #698004"
+     }
+    },
+    {
+     "id": "a1-tbu1-l3.s7",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kahve içiyorum."
+      }
+     ],
+     "translations": {
+      "ar": "أنا أشرب القهوة"
+     },
+     "note": {
+      "ar": "Tatoeba #2080497"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "Aslan et yiyor.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Aslan et yiyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "O nerede çalışıyor?",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'أين تعمل؟'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Törene gitmek istiyorum.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'أود أن أذهب إلى الحفل.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Aslan et yiyor. = يأكل الأسد اللحم."
+     }
+    },
+    {
+     "id": "a1-tbu1-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "İslam güzeldir.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "İslam güzeldir.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Hiç gelmediler.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'لم يأتوا أبدا.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bekle beni!",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'انتظرني'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "İslam güzeldir. = الإسلام جميل."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Özgürlük nedir?",
+      "lang": "tr"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ما هي الحرية؟",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "هل رخصتك معك؟",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Ehliyetin yanında mı?'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "هل يوجد ماء هنا؟",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Orada su var mı?'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Özgürlük nedir? = ما هي الحرية؟"
+     }
+    },
+    {
+     "id": "a1-tbu1-l3.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "لا يستطيع التنفس.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "doğar.",
+      "alamıyor.",
+      "Nefes"
+     ],
+     "answers": [
+      [
+       "Nefes",
+       "alamıyor."
+      ]
+     ],
+     "explanation": {
+      "ar": "Nefes alamıyor. = لا يستطيع التنفس."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "اقرأ الجمل بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "Aslan et yiyor.",
+     "lang": "tr",
+     "translation": {
+      "ar": "يأكل الأسد اللحم."
+     }
+    },
+    {
+     "text": "İslam güzeldir.",
+     "lang": "tr",
+     "translation": {
+      "ar": "الإسلام جميل."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى التركية"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "لم يأتوا أبدا.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة التركية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hiç gelmediler.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Her üyeyi adıyla dile getir.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'اذكر كل عضو باسمه.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Uzun zaman önce söyledim.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'قلت ذلك منذ وقت طويل.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "لم يأتوا أبدا. = Hiç gelmediler."
+     }
+    },
+    {
+     "id": "a1-tbu1-l3.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "لا أحد يعرف.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "Kimse",
+      "bilmiyor.",
+      "Kedi"
+     ],
+     "answers": [
+      [
+       "Kimse",
+       "bilmiyor."
+      ]
+     ],
+     "explanation": {
+      "ar": "Kimse bilmiyor. = لا أحد يعرف."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من التركية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Aslan et yiyor.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "يأكل الأسد اللحم.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "İslam güzeldir.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "الإسلام جميل.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Özgürlük nedir?",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ما هي الحرية؟",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Nefes alamıyor.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "لا يستطيع التنفس.",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "Aslan et yiyor. = يأكل الأسد اللحم. · İslam güzeldir. = الإسلام جميل. · Özgürlük nedir? = ما هي الحرية؟ · Nefes alamıyor. = لا يستطيع التنفس."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l3.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Tuvalet nerede?",
+      "lang": "tr"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أين الحمام؟",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ولم يبق عنده من ماله إلا القليل.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Yanında malından çok azı kaldı.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "توقفت لوحة المفاتيح عن العمل.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Klavye çalışmayı durdurdu.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Tuvalet nerede? = أين الحمام؟"
+     }
+    },
+    {
+     "id": "a1-tbu1-l3.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "أنا أشرب القهوة",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة التركية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Kahve içiyorum.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Trendeki kim?",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'من الذي في القطار؟'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Üniversitede tarih bölümünde okuyor.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'يدرس التاريخ في الجامعة.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "أنا أشرب القهوة = Kahve içiyorum."
+     }
+    },
+    {
+     "id": "a1-tbu1-l3.a.2",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "يأكل الأسد اللحم.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "et",
+      "tarih",
+      "Aslan",
+      "yiyor."
+     ],
+     "answers": [
+      [
+       "Aslan",
+       "et",
+       "yiyor."
+      ]
+     ],
+     "explanation": {
+      "ar": "Aslan et yiyor. = يأكل الأسد اللحم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص"
+   },
+   "points": [
+    {
+     "ar": "تدرّبت على 8 جمل."
+    },
+    {
+     "ar": "أعد تركيب الجمل الصعبة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman (otomatik)",
+   "Tatoeba katkıcıları"
+  ],
+  "source": "https://tatoeba.org",
+  "license": "cc-by-2.0-fr",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Automatically generated from Tatoeba sentence pairs; Arabic interface text and translations should be reviewed."
+ }
+}

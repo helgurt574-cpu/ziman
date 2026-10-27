@@ -1,0 +1,688 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a2.tbu1.l3",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "ar": "تدريب على الجمل A2 · 3"
+ },
+ "objective": {
+  "ar": "قراءة 8 جمل قصيرة باللغة الإنجليزية وفهمها وتركيبها."
+ },
+ "outcomes": [
+  {
+   "ar": "أقرأ هذه الجمل وأفهمها."
+  },
+  {
+   "ar": "أركّب الجملة بترتيب الكلمات."
+  }
+ ],
+ "estimatedMinutes": 10,
+ "difficulty": 3,
+ "prerequisites": [
+  "ar-en.a2.tbu1.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ابحث عن الكلمات التي تعرفها داخل الجمل."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "الجمل"
+   },
+   "paragraphs": [
+    {
+     "ar": "هذه الجمل من مشروع Tatoeba، كتبها وترجمها متطوعون. اقرأها أولًا ثم انتقل إلى التمارين."
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "جمل مثال"
+   },
+   "sentences": [
+    {
+     "id": "a2-tbu1-l3.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Hear and see and be still."
+      }
+     ],
+     "translations": {
+      "ar": "أنصت و شاهد وابقَ هادئاً."
+     },
+     "note": {
+      "ar": "Tatoeba #320088"
+     }
+    },
+    {
+     "id": "a2-tbu1-l3.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The meat has begun to rot."
+      }
+     ],
+     "translations": {
+      "ar": "اللحم بدأ يتعفن."
+     },
+     "note": {
+      "ar": "Tatoeba #1926410"
+     }
+    },
+    {
+     "id": "a2-tbu1-l3.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I went out with my friends."
+      }
+     ],
+     "translations": {
+      "ar": "خرجت مع أصدقائي."
+     },
+     "note": {
+      "ar": "Tatoeba #844668"
+     }
+    },
+    {
+     "id": "a2-tbu1-l3.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Don't let him take the car."
+      }
+     ],
+     "translations": {
+      "ar": "لا تدعه يأخذ السيارة."
+     },
+     "note": {
+      "ar": "Tatoeba #1741813"
+     }
+    },
+    {
+     "id": "a2-tbu1-l3.s4",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "He sends us to the factory."
+      }
+     ],
+     "translations": {
+      "ar": "هو يرسلنا إلى المصنع."
+     },
+     "note": {
+      "ar": "Tatoeba #1816920"
+     }
+    },
+    {
+     "id": "a2-tbu1-l3.s5",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "He went back to that store."
+      }
+     ],
+     "translations": {
+      "ar": "عاد إلى ذلك المتجر."
+     },
+     "note": {
+      "ar": "Tatoeba #12662392"
+     }
+    },
+    {
+     "id": "a2-tbu1-l3.s6",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I went to the museum today."
+      }
+     ],
+     "translations": {
+      "ar": "ذهبت إلى المتحف اليوم."
+     },
+     "note": {
+      "ar": "Tatoeba #12888814"
+     }
+    },
+    {
+     "id": "a2-tbu1-l3.s7",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Did you ask him his number?"
+      }
+     ],
+     "translations": {
+      "ar": "هل سألته عن رقمه؟"
+     },
+     "note": {
+      "ar": "Tatoeba #5826168"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "a2-tbu1-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "Hear and see and be still.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hear and see and be still.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I want to see you again.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'أريد أن أراك مرة أخرى.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "I went out with my friends.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'خرجت مع أصدقائي.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Hear and see and be still. = أنصت و شاهد وابقَ هادئاً."
+     }
+    },
+    {
+     "id": "a2-tbu1-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "The meat has begun to rot.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "The meat has begun to rot.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "What time does this train reach Yokohama?",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'متى يصل هذا القطار إلى يوكوهاما؟'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Tripoli is the capital of Libya.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'طرابلس هي عاصمة ليبيا.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "The meat has begun to rot. = اللحم بدأ يتعفن."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "a2-tbu1-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "I went out with my friends.",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خرجت مع أصدقائي.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "لا تنس إقفال الأبواب عند مغادرتك.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Don't forget to lock up when you leave.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تم إطلاق فيلمين جديدين أمس.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Two new films were released yesterday.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I went out with my friends. = خرجت مع أصدقائي."
+     }
+    },
+    {
+     "id": "a2-tbu1-l3.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "لا تدعه يأخذ السيارة.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "the",
+      "her",
+      "car.",
+      "let",
+      "Don't",
+      "him",
+      "take"
+     ],
+     "answers": [
+      [
+       "Don't",
+       "let",
+       "him",
+       "take",
+       "the",
+       "car."
+      ]
+     ],
+     "explanation": {
+      "ar": "Don't let him take the car. = لا تدعه يأخذ السيارة."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "اقرأ الجمل بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "Hear and see and be still.",
+     "lang": "en",
+     "translation": {
+      "ar": "أنصت و شاهد وابقَ هادئاً."
+     }
+    },
+    {
+     "text": "The meat has begun to rot.",
+     "lang": "en",
+     "translation": {
+      "ar": "اللحم بدأ يتعفن."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية"
+   },
+   "exercises": [
+    {
+     "id": "a2-tbu1-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "هو يرسلنا إلى المصنع.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "He sends us to the factory.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Mennad doesn't know anything about cars.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'لا يعرف منّاد شيئا عن السّيّارات.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "This is the shape of the ankle joint.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'هذا هو شكل مفصل الكاحل.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "هو يرسلنا إلى المصنع. = He sends us to the factory."
+     }
+    },
+    {
+     "id": "a2-tbu1-l3.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "عاد إلى ذلك المتجر.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "you",
+      "that",
+      "back",
+      "went",
+      "to",
+      "store.",
+      "He"
+     ],
+     "answers": [
+      [
+       "He",
+       "went",
+       "back",
+       "to",
+       "that",
+       "store."
+      ]
+     ],
+     "explanation": {
+      "ar": "He went back to that store. = عاد إلى ذلك المتجر."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "a2-tbu1-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Hear and see and be still.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "أنصت و شاهد وابقَ هادئاً.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "The meat has begun to rot.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "اللحم بدأ يتعفن.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "I went out with my friends.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "خرجت مع أصدقائي.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Don't let him take the car.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "لا تدعه يأخذ السيارة.",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "Hear and see and be still. = أنصت و شاهد وابقَ هادئاً. · The meat has begun to rot. = اللحم بدأ يتعفن. · I went out with my friends. = خرجت مع أصدقائي. · Don't let him take the car. = لا تدعه يأخذ السيارة."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "a2-tbu1-l3.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "I went to the museum today.",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ذهبت إلى المتحف اليوم.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "كان اللعب في الحديقة ممتعا.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'It was fun playing in the park.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "قررا الزواج الشهر المقبل.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'They've decided to get married next month.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I went to the museum today. = ذهبت إلى المتحف اليوم."
+     }
+    },
+    {
+     "id": "a2-tbu1-l3.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "هل سألته عن رقمه؟",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Did you ask him his number?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Why did she come here so early?",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'لماذا أتت إلى هنا في هذا الوقت المبكر؟'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Kabyle dresses are usually white or yellow.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'عادة ما تكون الفساتين القبائلية بيضاءا او صفراء.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "هل سألته عن رقمه؟ = Did you ask him his number?"
+     }
+    },
+    {
+     "id": "a2-tbu1-l3.a.2",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "أنصت و شاهد وابقَ هادئاً.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "be",
+      "to",
+      "and",
+      "still.",
+      "and",
+      "see",
+      "Hear"
+     ],
+     "answers": [
+      [
+       "Hear",
+       "and",
+       "see",
+       "and",
+       "be",
+       "still."
+      ]
+     ],
+     "explanation": {
+      "ar": "Hear and see and be still. = أنصت و شاهد وابقَ هادئاً."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص"
+   },
+   "points": [
+    {
+     "ar": "تدرّبت على 8 جمل."
+    },
+    {
+     "ar": "أعد تركيب الجمل الصعبة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman (otomatik)",
+   "Tatoeba katkıcıları"
+  ],
+  "source": "https://tatoeba.org",
+  "license": "cc-by-2.0-fr",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Automatically generated from Tatoeba sentence pairs; Arabic interface text and translations should be reviewed."
+ }
+}

@@ -213,7 +213,9 @@
 - **Anki desteleri** (kullanıcının indirdikleri, lisanssız) yalnız doğrulama için /tmp/zb/anki_ref'te; Soranî 11–20 Bildetema ile doğrulandı.
 - **Kelime dersleri genişletildi** (`generate_vocab_lessons.py` artık kurs tablosuyla çalışır): tr-kmr/en-kmr Kurdîzan 1–4 → A1, A2, B1 (192'şer ders); Kurdîzan'ın Türkçe karşılıklarından 1.585 `tr.kz.*` kaydı (`scripts/import_kurdizan_tr.py`) → kmr-tr (Kurmancî açıklamalı) ve en-tr A1–A2 (85'er ders); Langosphere → en-fa A1–A2 (48 ders) ve tr-fa A1–A2 (30 ders; Türkçe karşılıklar Kurdîzan İngilizce–Türkçe çiftleri üzerinden, 562 kelimenin 359'u). Toplam 838 ders. Tatoeba'dan Türkçe kelimelere 2.671 örnek cümle.
 - İçerik artık ayrı `content-*.js` parçasında (10,6 MB, gzip 1,6 MB) ve `json.stringify` ile JSON.parse olarak gömülü (daha hızlı ayrıştırma); uygulama kodu 0,8 MB. Tam tembel yükleme (kurs başına) içerik erişiminin her yerde eşzamanlı olması nedeniyle daha büyük bir yeniden düzenleme gerektiriyor. Sesler 133 MB (depoda).
-- Sıradaki: Soranî/Arapça kelime listeleri (açık kaynak bulunursa), tr-fa için Türkçe karşılıklar, dil bilgisi derslerini A1–A2'de derinleştirmek, Common Voice gerçek sesleri.
+- **Cümle pratiği dersleri** (`scripts/generate_sentence_lessons.py`, Tatoeba CC BY 2.0 FR): 12 kursta A1/A2/B1 (cümle uzunluğuna göre), kurs ve seviye başına en çok 20 ders, toplam ~614 ders. Uygunsuz içerik filtresi (şiddet, suç, hakaret, içki; Tatoeba suç hikâyesi adları) yalnız İngilizce/Türkçe tarafta çalışır. Arapça ve Farsça yönerge metinleri gözden geçirilmeli.
+- Toplam 1.452 ders. İçerik parçası 17,7 MB (gzip 2,6 MB); sesler 242 MB — APK ve masaüstü paketi bu boyutta olur. Sıradaki teknik iş: içeriği kurs başına tembel yüklemek ve sesleri isteğe bağlı paketlere ayırmak.
+- Sıradaki içerik: dil bilgisi derslerini A1–A2'de derinleştirmek (şimdiki/geçmiş zamandan sonra: gelecek zaman, emir, soru kalıpları), Soranî/Arapça kelime listeleri, Common Voice gerçek sesleri.
 
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.

@@ -1,0 +1,668 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-tr.a1.tbu1.l4",
+ "courseId": "ar-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "تدريب على الجمل A1 · 4"
+ },
+ "objective": {
+  "ar": "قراءة 8 جمل قصيرة باللغة التركية وفهمها وتركيبها."
+ },
+ "outcomes": [
+  {
+   "ar": "أقرأ هذه الجمل وأفهمها."
+  },
+  {
+   "ar": "أركّب الجملة بترتيب الكلمات."
+  }
+ ],
+ "estimatedMinutes": 10,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-tr.a1.tbu1.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ابحث عن الكلمات التي تعرفها داخل الجمل."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "الجمل"
+   },
+   "paragraphs": [
+    {
+     "ar": "هذه الجمل من مشروع Tatoeba، كتبها وترجمها متطوعون. اقرأها أولًا ثم انتقل إلى التمارين."
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "جمل مثال"
+   },
+   "sentences": [
+    {
+     "id": "a1-tbu1-l4.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu kitap ilginç."
+      }
+     ],
+     "translations": {
+      "ar": "هذا كتابٌ شَيّق."
+     },
+     "note": {
+      "ar": "Tatoeba #10858049"
+     }
+    },
+    {
+     "id": "a1-tbu1-l4.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Boston'a gittik."
+      }
+     ],
+     "translations": {
+      "ar": "نحن ذاهبون إلى بوسطن."
+     },
+     "note": {
+      "ar": "Tatoeba #3107839"
+     }
+    },
+    {
+     "id": "a1-tbu1-l4.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Orada su var mı?"
+      }
+     ],
+     "translations": {
+      "ar": "هل يوجد ماء هنا؟"
+     },
+     "note": {
+      "ar": "Tatoeba #4555723"
+     }
+    },
+    {
+     "id": "a1-tbu1-l4.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Tişörtünü çıkar."
+      }
+     ],
+     "translations": {
+      "ar": "اخلع قميصك."
+     },
+     "note": {
+      "ar": "Tatoeba #13454417"
+     }
+    },
+    {
+     "id": "a1-tbu1-l4.s4",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Güzel görünüyor."
+      }
+     ],
+     "translations": {
+      "ar": "تبدين جميلة."
+     },
+     "note": {
+      "ar": "Tatoeba #1440899"
+     }
+    },
+    {
+     "id": "a1-tbu1-l4.s5",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kimliğin var mı?"
+      }
+     ],
+     "translations": {
+      "ar": "هل لديه بطاقة شخصية (هوية شخصية - بطاقة تعريف)"
+     },
+     "note": {
+      "ar": "Tatoeba #2039720"
+     }
+    },
+    {
+     "id": "a1-tbu1-l4.s6",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ellerine sağlık."
+      }
+     ],
+     "translations": {
+      "ar": "تسلم إيدك."
+     },
+     "note": {
+      "ar": "Tatoeba #1329273"
+     }
+    },
+    {
+     "id": "a1-tbu1-l4.s7",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kızları severim."
+      }
+     ],
+     "translations": {
+      "ar": "احب البنات"
+     },
+     "note": {
+      "ar": "Tatoeba #4194229"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l4.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "Bu kitap ilginç.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu kitap ilginç.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "İstediğin gibi yapacağım.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'سأفعل ما طلبته.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Yanlış trendesiniz.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'أنتم في القطار الخطأ.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Bu kitap ilginç. = هذا كتابٌ شَيّق."
+     }
+    },
+    {
+     "id": "a1-tbu1-l4.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "Boston'a gittik.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Boston'a gittik.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Hadi yapabildiğini bize göster.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'هيا, أرنا ما يمكنك ان تفعل.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "İsmimi hatırlamıyor musun?",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'ألا تتذكر إسمي؟'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Boston'a gittik. = نحن ذاهبون إلى بوسطن."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l4.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Orada su var mı?",
+      "lang": "tr"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هل يوجد ماء هنا؟",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "لا تجلب لي زهورا بعد الآن.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Artık bana çiçek alma.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "هيا, أرنا ما يمكنك ان تفعل.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Hadi yapabildiğini bize göster.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Orada su var mı? = هل يوجد ماء هنا؟"
+     }
+    },
+    {
+     "id": "a1-tbu1-l4.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "اخلع قميصك.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "yaşlı",
+      "Tişörtünü",
+      "çıkar."
+     ],
+     "answers": [
+      [
+       "Tişörtünü",
+       "çıkar."
+      ]
+     ],
+     "explanation": {
+      "ar": "Tişörtünü çıkar. = اخلع قميصك."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "اقرأ الجمل بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "Bu kitap ilginç.",
+     "lang": "tr",
+     "translation": {
+      "ar": "هذا كتابٌ شَيّق."
+     }
+    },
+    {
+     "text": "Boston'a gittik.",
+     "lang": "tr",
+     "translation": {
+      "ar": "نحن ذاهبون إلى بوسطن."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى التركية"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l4.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "تبدين جميلة.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة التركية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Güzel görünüyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Arabada seni bekleyeceğim.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'سأنتظرك في السيارة.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Açıklama için teşekkürler.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'شكراً على الشرح.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "تبدين جميلة. = Güzel görünüyor."
+     }
+    },
+    {
+     "id": "a1-tbu1-l4.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "هل لديه بطاقة شخصية (هوية شخصية - بطاقة تعريف)",
+      "lang": "ar"
+     },
+     "tiles": [
+      "Futbolcular",
+      "Kimliğin",
+      "mı?",
+      "var"
+     ],
+     "answers": [
+      [
+       "Kimliğin",
+       "var",
+       "mı?"
+      ]
+     ],
+     "explanation": {
+      "ar": "Kimliğin var mı? = هل لديه بطاقة شخصية (هوية شخصية - بطاقة تعريف)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من التركية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l4.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Bu kitap ilginç.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "هذا كتابٌ شَيّق.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Boston'a gittik.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "نحن ذاهبون إلى بوسطن.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Orada su var mı?",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "هل يوجد ماء هنا؟",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Tişörtünü çıkar.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "اخلع قميصك.",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "Bu kitap ilginç. = هذا كتابٌ شَيّق. · Boston'a gittik. = نحن ذاهبون إلى بوسطن. · Orada su var mı? = هل يوجد ماء هنا؟ · Tişörtünü çıkar. = اخلع قميصك."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l4.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Ellerine sağlık.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تسلم إيدك.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أنا بالغ",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Ben bir yetişkinim.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "هل تفهمني؟",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Beni anlıyor musun?'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Ellerine sağlık. = تسلم إيدك."
+     }
+    },
+    {
+     "id": "a1-tbu1-l4.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "احب البنات",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة التركية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Kızları severim.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bekle beni!",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'انتظرني'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Evde doğum yapmak istiyor.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الجملة: 'تريد أن تلِد في المنزل.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "احب البنات = Kızları severim."
+     }
+    },
+    {
+     "id": "a1-tbu1-l4.a.2",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "هذا كتابٌ شَيّق.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "ilginç.",
+      "Bu",
+      "masanın",
+      "kitap"
+     ],
+     "answers": [
+      [
+       "Bu",
+       "kitap",
+       "ilginç."
+      ]
+     ],
+     "explanation": {
+      "ar": "Bu kitap ilginç. = هذا كتابٌ شَيّق."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص"
+   },
+   "points": [
+    {
+     "ar": "تدرّبت على 8 جمل."
+    },
+    {
+     "ar": "أعد تركيب الجمل الصعبة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman (otomatik)",
+   "Tatoeba katkıcıları"
+  ],
+  "source": "https://tatoeba.org",
+  "license": "cc-by-2.0-fr",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Automatically generated from Tatoeba sentence pairs; Arabic interface text and translations should be reviewed."
+ }
+}

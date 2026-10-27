@@ -1,0 +1,692 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.b1.tbu2.l1",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "ar": "تدريب على الجمل B1 · 11"
+ },
+ "objective": {
+  "ar": "قراءة 8 جمل قصيرة باللغة الإنجليزية وفهمها وتركيبها."
+ },
+ "outcomes": [
+  {
+   "ar": "أقرأ هذه الجمل وأفهمها."
+  },
+  {
+   "ar": "أركّب الجملة بترتيب الكلمات."
+  }
+ ],
+ "estimatedMinutes": 10,
+ "difficulty": 4,
+ "prerequisites": [
+  "ar-en.b1.tbu1.l10"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ابحث عن الكلمات التي تعرفها داخل الجمل."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "الجمل"
+   },
+   "paragraphs": [
+    {
+     "ar": "هذه الجمل من مشروع Tatoeba، كتبها وترجمها متطوعون. اقرأها أولًا ثم انتقل إلى التمارين."
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "جمل مثال"
+   },
+   "sentences": [
+    {
+     "id": "b1-tbu2-l1.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "You must pay attention when swimming in the sea."
+      }
+     ],
+     "translations": {
+      "ar": "عليك أن تنتبه عندما تسبح في البحر."
+     },
+     "note": {
+      "ar": "Tatoeba #1176293"
+     }
+    },
+    {
+     "id": "b1-tbu2-l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "There are at least thirty students in our class."
+      }
+     ],
+     "translations": {
+      "ar": "هناك على الأقل ثلاثون طالب في صفنا."
+     },
+     "note": {
+      "ar": "Tatoeba #3378106"
+     }
+    },
+    {
+     "id": "b1-tbu2-l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I'm controlling myself so as not to lose my head."
+      }
+     ],
+     "translations": {
+      "ar": "أنا متحكم في نفسي كي لا أفقد صوابي."
+     },
+     "note": {
+      "ar": "Tatoeba #1360052"
+     }
+    },
+    {
+     "id": "b1-tbu2-l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I called my friend after arriving at the station."
+      }
+     ],
+     "translations": {
+      "ar": "اتصلت بصديقي بعد أن وصلتُ إلى المحطة."
+     },
+     "note": {
+      "ar": "Tatoeba #414954"
+     }
+    },
+    {
+     "id": "b1-tbu2-l1.s4",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "It is important to remember who your friends are."
+      }
+     ],
+     "translations": {
+      "ar": "من المهم أن تتذكر من هم أصدقاؤك."
+     },
+     "note": {
+      "ar": "Tatoeba #371583"
+     }
+    },
+    {
+     "id": "b1-tbu2-l1.s5",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "If William sees Sandra, he won't leave her alone."
+      }
+     ],
+     "translations": {
+      "ar": "إن رأى ويليام ساندرا فلن يدعها و شأنها."
+     },
+     "note": {
+      "ar": "Tatoeba #11602232"
+     }
+    },
+    {
+     "id": "b1-tbu2-l1.s6",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I'll see you in the meeting room in half an hour."
+      }
+     ],
+     "translations": {
+      "ar": "سأراك بعد نصف ساعة في قاعة الاجتماع."
+     },
+     "note": {
+      "ar": "Tatoeba #3044108"
+     }
+    },
+    {
+     "id": "b1-tbu2-l1.s7",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The Berber language has an academy in Algeria now."
+      }
+     ],
+     "translations": {
+      "ar": "اللّغة الأمازيغيّة لديها الآن أكاديميّة في الجزائر."
+     },
+     "note": {
+      "ar": "Tatoeba #7707308"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "b1-tbu2-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "You must pay attention when swimming in the sea.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "You must pay attention when swimming in the sea.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Anything you say can be used against you in court.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'يمكن استخدام أي شيء تقوله ضدك في المحكمة.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "I want you to go to your rooms and lock the doors.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'أردتُ أن تذهب إلي غُرَفَكَ وتَقفِل الأبواب.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "You must pay attention when swimming in the sea. = عليك أن تنتبه عندما تسبح في البحر."
+     }
+    },
+    {
+     "id": "b1-tbu2-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "There are at least thirty students in our class.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "There are at least thirty students in our class.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "She talks as if she knew everything about it.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'تتكلم كأنها تعرف كل شيء عنه.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "I've always wondered what it'd be like to have siblings.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'تساءلتُ دائمًا عمّا سيكون الأمر عليه لو كان عندي إخوة.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "There are at least thirty students in our class. = هناك على الأقل ثلاثون طالب في صفنا."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "b1-tbu2-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "I'm controlling myself so as not to lose my head.",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أنا متحكم في نفسي كي لا أفقد صوابي.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "لا تنسى إطفاء كل المصابيح قبل النوم.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Don't forget to turn off all the lights before going to bed.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تتكلم كأنها تعرف كل شيء عنه.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'She talks as if she knew everything about it.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I'm controlling myself so as not to lose my head. = أنا متحكم في نفسي كي لا أفقد صوابي."
+     }
+    },
+    {
+     "id": "b1-tbu2-l1.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "اتصلت بصديقي بعد أن وصلتُ إلى المحطة.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "my",
+      "station.",
+      "called",
+      "at",
+      "friend",
+      "I",
+      "the",
+      "arriving",
+      "felt",
+      "after"
+     ],
+     "answers": [
+      [
+       "I",
+       "called",
+       "my",
+       "friend",
+       "after",
+       "arriving",
+       "at",
+       "the",
+       "station."
+      ]
+     ],
+     "explanation": {
+      "ar": "I called my friend after arriving at the station. = اتصلت بصديقي بعد أن وصلتُ إلى المحطة."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "اقرأ الجمل بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "You must pay attention when swimming in the sea.",
+     "lang": "en",
+     "translation": {
+      "ar": "عليك أن تنتبه عندما تسبح في البحر."
+     }
+    },
+    {
+     "text": "There are at least thirty students in our class.",
+     "lang": "en",
+     "translation": {
+      "ar": "هناك على الأقل ثلاثون طالب في صفنا."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية"
+   },
+   "exercises": [
+    {
+     "id": "b1-tbu2-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "من المهم أن تتذكر من هم أصدقاؤك.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "It is important to remember who your friends are.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "If you ironed Switzerland, it would be bigger than Germany.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'إِذَا كَوَيْتَ سُويسْرَا ، لَأَصْبَحَتْ أَكْبَرَ مِنْ أَلْمَانِيَا.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "If you can silence the king, you are the king.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'إن تمكنت من إسكات الملك، فأنت هو الملك.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "من المهم أن تتذكر من هم أصدقاؤك. = It is important to remember who your friends are."
+     }
+    },
+    {
+     "id": "b1-tbu2-l1.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "إن رأى ويليام ساندرا فلن يدعها و شأنها.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "won't",
+      "alone.",
+      "the",
+      "he",
+      "Sandra,",
+      "William",
+      "her",
+      "If",
+      "sees",
+      "leave"
+     ],
+     "answers": [
+      [
+       "If",
+       "William",
+       "sees",
+       "Sandra,",
+       "he",
+       "won't",
+       "leave",
+       "her",
+       "alone."
+      ]
+     ],
+     "explanation": {
+      "ar": "If William sees Sandra, he won't leave her alone. = إن رأى ويليام ساندرا فلن يدعها و شأنها."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "b1-tbu2-l1.ts.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "There are at least thirty students in our class.",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هناك على الأقل ثلاثون طالب في صفنا.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "النصيحة ليست شيئًا ينفعني كثيرًا. أحتاج المال.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Advice isn't much good to me. I need money.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "لا يهم ما تفعله, يجب عليك أن تفعل أفضل ما لديك.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'No matter what you do, you have to do your best.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "There are at least thirty students in our class. = هناك على الأقل ثلاثون طالب في صفنا."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "b1-tbu2-l1.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "I'll see you in the meeting room in half an hour.",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سأراك بعد نصف ساعة في قاعة الاجتماع.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "كل ما عليك فعله هو قراءة هاتين الصفحتين.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'All you have to do is read these two pages.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ليس عندي حساب في هذه المنتديات.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'I do not have an account in these forums.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I'll see you in the meeting room in half an hour. = سأراك بعد نصف ساعة في قاعة الاجتماع."
+     }
+    },
+    {
+     "id": "b1-tbu2-l1.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "اللّغة الأمازيغيّة لديها الآن أكاديميّة في الجزائر.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "The Berber language has an academy in Algeria now.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Don't forget to turn off all the lights before going to bed.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'لا تنسى إطفاء كل المصابيح قبل النوم.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "We all know about the historical rivalry between Algeria and Morocco.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'نعرف جميعا المنافسة التاريخية الموجودة بين الجزائر و المغرب.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "اللّغة الأمازيغيّة لديها الآن أكاديميّة في الجزائر. = The Berber language has an academy in Algeria now."
+     }
+    },
+    {
+     "id": "b1-tbu2-l1.a.2",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "عليك أن تنتبه عندما تسبح في البحر.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "You",
+      "door?",
+      "pay",
+      "sea.",
+      "the",
+      "when",
+      "must",
+      "attention",
+      "swimming",
+      "in"
+     ],
+     "answers": [
+      [
+       "You",
+       "must",
+       "pay",
+       "attention",
+       "when",
+       "swimming",
+       "in",
+       "the",
+       "sea."
+      ]
+     ],
+     "explanation": {
+      "ar": "You must pay attention when swimming in the sea. = عليك أن تنتبه عندما تسبح في البحر."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص"
+   },
+   "points": [
+    {
+     "ar": "تدرّبت على 8 جمل."
+    },
+    {
+     "ar": "أعد تركيب الجمل الصعبة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman (otomatik)",
+   "Tatoeba katkıcıları"
+  ],
+  "source": "https://tatoeba.org",
+  "license": "cc-by-2.0-fr",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Automatically generated from Tatoeba sentence pairs; Arabic interface text and translations should be reviewed."
+ }
+}

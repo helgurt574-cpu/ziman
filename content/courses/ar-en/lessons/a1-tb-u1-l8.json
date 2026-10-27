@@ -1,0 +1,670 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a1.tbu1.l8",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "تدريب على الجمل A1 · 8"
+ },
+ "objective": {
+  "ar": "قراءة 8 جمل قصيرة باللغة الإنجليزية وفهمها وتركيبها."
+ },
+ "outcomes": [
+  {
+   "ar": "أقرأ هذه الجمل وأفهمها."
+  },
+  {
+   "ar": "أركّب الجملة بترتيب الكلمات."
+  }
+ ],
+ "estimatedMinutes": 10,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-en.a1.tbu1.l7"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ابحث عن الكلمات التي تعرفها داخل الجمل."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "الجمل"
+   },
+   "paragraphs": [
+    {
+     "ar": "هذه الجمل من مشروع Tatoeba، كتبها وترجمها متطوعون. اقرأها أولًا ثم انتقل إلى التمارين."
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "جمل مثال"
+   },
+   "sentences": [
+    {
+     "id": "a1-tbu1-l8.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "How lucky you are!"
+      }
+     ],
+     "translations": {
+      "ar": "يا لك من محظوظ!"
+     },
+     "note": {
+      "ar": "Tatoeba #16445"
+     }
+    },
+    {
+     "id": "a1-tbu1-l8.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Bill was in Japan."
+      }
+     ],
+     "translations": {
+      "ar": "كان بيل في اليابان."
+     },
+     "note": {
+      "ar": "Tatoeba #34475"
+     }
+    },
+    {
+     "id": "a1-tbu1-l8.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Take his car keys."
+      }
+     ],
+     "translations": {
+      "ar": "خذ مفاتيح سيّارته."
+     },
+     "note": {
+      "ar": "Tatoeba #1638296"
+     }
+    },
+    {
+     "id": "a1-tbu1-l8.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "He didn't succeed."
+      }
+     ],
+     "translations": {
+      "ar": "لم ينجح."
+     },
+     "note": {
+      "ar": "Tatoeba #12531640"
+     }
+    },
+    {
+     "id": "a1-tbu1-l8.s4",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I was half asleep."
+      }
+     ],
+     "translations": {
+      "ar": "كُنتُ نِصفَ نائم"
+     },
+     "note": {
+      "ar": "Tatoeba #1887922"
+     }
+    },
+    {
+     "id": "a1-tbu1-l8.s5",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Control yourselves."
+      }
+     ],
+     "translations": {
+      "ar": "تَحَكَموا بأنفُسَكُم."
+     },
+     "note": {
+      "ar": "Tatoeba #2111922"
+     }
+    },
+    {
+     "id": "a1-tbu1-l8.s6",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I really love cats."
+      }
+     ],
+     "translations": {
+      "ar": "أنا حقا احب القطط."
+     },
+     "note": {
+      "ar": "Tatoeba #1894381"
+     }
+    },
+    {
+     "id": "a1-tbu1-l8.s7",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Here's the address."
+      }
+     ],
+     "translations": {
+      "ar": "ها هو العنوان."
+     },
+     "note": {
+      "ar": "Tatoeba #56186"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l8.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "How lucky you are!",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "How lucky you are!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "It is rainy.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'الجو ممطر'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "The book is easy.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'إنّ الكتابَ سهلٌ.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "How lucky you are! = يا لك من محظوظ!"
+     }
+    },
+    {
+     "id": "a1-tbu1-l8.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "Bill was in Japan.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bill was in Japan.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Leon hit the monster.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'ضرب ليون الوحش.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "The book is easy.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'إنّ الكتابَ سهلٌ.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Bill was in Japan. = كان بيل في اليابان."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l8.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Take his car keys.",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خذ مفاتيح سيّارته.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ليس هناك ما ينقص.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Nothing is missing.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سمع المدرّس ذلك.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'The teacher overheard it.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Take his car keys. = خذ مفاتيح سيّارته."
+     }
+    },
+    {
+     "id": "a1-tbu1-l8.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "لم ينجح.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "didn't",
+      "succeed.",
+      "He",
+      "You're"
+     ],
+     "answers": [
+      [
+       "He",
+       "didn't",
+       "succeed."
+      ]
+     ],
+     "explanation": {
+      "ar": "He didn't succeed. = لم ينجح."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "اقرأ الجمل بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "How lucky you are!",
+     "lang": "en",
+     "translation": {
+      "ar": "يا لك من محظوظ!"
+     }
+    },
+    {
+     "text": "Bill was in Japan.",
+     "lang": "en",
+     "translation": {
+      "ar": "كان بيل في اليابان."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l8.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "كُنتُ نِصفَ نائم",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I was half asleep.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Leon hit the monster.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'ضرب ليون الوحش.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Jack speaks English.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'يتكلم جاك الإنجليزية.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "كُنتُ نِصفَ نائم = I was half asleep."
+     }
+    },
+    {
+     "id": "a1-tbu1-l8.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "تَحَكَموا بأنفُسَكُم.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "Control",
+      "yourselves.",
+      "this"
+     ],
+     "answers": [
+      [
+       "Control",
+       "yourselves."
+      ]
+     ],
+     "explanation": {
+      "ar": "Control yourselves. = تَحَكَموا بأنفُسَكُم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l8.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "How lucky you are!",
+        "lang": "en"
+       },
+       "right": {
+        "text": "يا لك من محظوظ!",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Bill was in Japan.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "كان بيل في اليابان.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Take his car keys.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "خذ مفاتيح سيّارته.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "He didn't succeed.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "لم ينجح.",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "How lucky you are! = يا لك من محظوظ! · Bill was in Japan. = كان بيل في اليابان. · Take his car keys. = خذ مفاتيح سيّارته. · He didn't succeed. = لم ينجح."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "a1-tbu1-l8.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "I really love cats.",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أنا حقا احب القطط.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "لعب التنس البارحة.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'He played tennis yesterday.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بدأ عدد الأشجار ينتاقص.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'The trees began to thin.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I really love cats. = أنا حقا احب القطط."
+     }
+    },
+    {
+     "id": "a1-tbu1-l8.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "ها هو العنوان.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Here's the address.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "You should stay back.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'يجب ان تبقي الي الخلف.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bill was in Japan.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'كان بيل في اليابان.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "ها هو العنوان. = Here's the address."
+     }
+    },
+    {
+     "id": "a1-tbu1-l8.a.2",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "يا لك من محظوظ!",
+      "lang": "ar"
+     },
+     "tiles": [
+      "lucky",
+      "are!",
+      "How",
+      "you",
+      "He"
+     ],
+     "answers": [
+      [
+       "How",
+       "lucky",
+       "you",
+       "are!"
+      ]
+     ],
+     "explanation": {
+      "ar": "How lucky you are! = يا لك من محظوظ!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص"
+   },
+   "points": [
+    {
+     "ar": "تدرّبت على 8 جمل."
+    },
+    {
+     "ar": "أعد تركيب الجمل الصعبة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman (otomatik)",
+   "Tatoeba katkıcıları"
+  ],
+  "source": "https://tatoeba.org",
+  "license": "cc-by-2.0-fr",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Automatically generated from Tatoeba sentence pairs; Arabic interface text and translations should be reviewed."
+ }
+}

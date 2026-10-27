@@ -1,0 +1,688 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a2.tbu1.l4",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "ar": "تدريب على الجمل A2 · 4"
+ },
+ "objective": {
+  "ar": "قراءة 8 جمل قصيرة باللغة الإنجليزية وفهمها وتركيبها."
+ },
+ "outcomes": [
+  {
+   "ar": "أقرأ هذه الجمل وأفهمها."
+  },
+  {
+   "ar": "أركّب الجملة بترتيب الكلمات."
+  }
+ ],
+ "estimatedMinutes": 10,
+ "difficulty": 3,
+ "prerequisites": [
+  "ar-en.a2.tbu1.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ابحث عن الكلمات التي تعرفها داخل الجمل."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "الجمل"
+   },
+   "paragraphs": [
+    {
+     "ar": "هذه الجمل من مشروع Tatoeba، كتبها وترجمها متطوعون. اقرأها أولًا ثم انتقل إلى التمارين."
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "جمل مثال"
+   },
+   "sentences": [
+    {
+     "id": "a2-tbu1-l4.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Don't give up your day job."
+      }
+     ],
+     "translations": {
+      "ar": "أنت لست بارعًا في هذا"
+     },
+     "note": {
+      "ar": "Tatoeba #2288937"
+     }
+    },
+    {
+     "id": "a2-tbu1-l4.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "She lost her father at sea."
+      }
+     ],
+     "translations": {
+      "ar": "هىَ فقدت والدها فىِ البحر."
+     },
+     "note": {
+      "ar": "Tatoeba #1901573"
+     }
+    },
+    {
+     "id": "a2-tbu1-l4.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I'd like to work in Boston."
+      }
+     ],
+     "translations": {
+      "ar": "أود العمل في بوستن."
+     },
+     "note": {
+      "ar": "Tatoeba #6729242"
+     }
+    },
+    {
+     "id": "a2-tbu1-l4.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "It's very cold in my house."
+      }
+     ],
+     "translations": {
+      "ar": "بيتي بارد جدا."
+     },
+     "note": {
+      "ar": "Tatoeba #1572855"
+     }
+    },
+    {
+     "id": "a2-tbu1-l4.s4",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "No one trusts him any more."
+      }
+     ],
+     "translations": {
+      "ar": "لم يعد يثق به أحد بعد الآن."
+     },
+     "note": {
+      "ar": "Tatoeba #31200"
+     }
+    },
+    {
+     "id": "a2-tbu1-l4.s5",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I promise I'll talk to him."
+      }
+     ],
+     "translations": {
+      "ar": "أعدك أنّي سأتكلّم معه."
+     },
+     "note": {
+      "ar": "Tatoeba #6311300"
+     }
+    },
+    {
+     "id": "a2-tbu1-l4.s6",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I think it's a horror movie."
+      }
+     ],
+     "translations": {
+      "ar": "أظن أن هذا فيلم رعب."
+     },
+     "note": {
+      "ar": "Tatoeba #8400789"
+     }
+    },
+    {
+     "id": "a2-tbu1-l4.s7",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The park was full of people."
+      }
+     ],
+     "translations": {
+      "ar": "كان المنتزه مليئاً بالناس."
+     },
+     "note": {
+      "ar": "Tatoeba #240448"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "a2-tbu1-l4.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "Don't give up your day job.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Don't give up your day job.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Tripoli is the capital of Libya.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'طرابلس هي عاصمة ليبيا.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Tuaregs are proud of who they are.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'التوارق فخورين بأنفسهم.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Don't give up your day job. = أنت لست بارعًا في هذا"
+     }
+    },
+    {
+     "id": "a2-tbu1-l4.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "She lost her father at sea.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "She lost her father at sea.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "What time does this train reach Yokohama?",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'متى يصل هذا القطار إلى يوكوهاما؟'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Please give me some more coffee.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'هل بإمكانك أن تعطيني المزيد من القهوة من فضلك؟'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "She lost her father at sea. = هىَ فقدت والدها فىِ البحر."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "a2-tbu1-l4.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "I'd like to work in Boston.",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أود العمل في بوستن.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "الكرسي بعيد عن الباب.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'The chair is far from the door.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "من يأكل كل ذلك الخس؟",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Who has been eating all that lettuce?'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I'd like to work in Boston. = أود العمل في بوستن."
+     }
+    },
+    {
+     "id": "a2-tbu1-l4.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "بيتي بارد جدا.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "college",
+      "cold",
+      "It's",
+      "in",
+      "very",
+      "house.",
+      "my"
+     ],
+     "answers": [
+      [
+       "It's",
+       "very",
+       "cold",
+       "in",
+       "my",
+       "house."
+      ]
+     ],
+     "explanation": {
+      "ar": "It's very cold in my house. = بيتي بارد جدا."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "اقرأ الجمل بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "Don't give up your day job.",
+     "lang": "en",
+     "translation": {
+      "ar": "أنت لست بارعًا في هذا"
+     }
+    },
+    {
+     "text": "She lost her father at sea.",
+     "lang": "en",
+     "translation": {
+      "ar": "هىَ فقدت والدها فىِ البحر."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية"
+   },
+   "exercises": [
+    {
+     "id": "a2-tbu1-l4.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "لم يعد يثق به أحد بعد الآن.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "No one trusts him any more.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "The dog attacked the little boy.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'هاجم الكلب الولد الصغير.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "I'm almost sure that that's correct.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'أنا شبه متأكد أن ذلك صحيح'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "لم يعد يثق به أحد بعد الآن. = No one trusts him any more."
+     }
+    },
+    {
+     "id": "a2-tbu1-l4.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "أعدك أنّي سأتكلّم معه.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "I",
+      "him.",
+      "He",
+      "talk",
+      "to",
+      "promise",
+      "I'll"
+     ],
+     "answers": [
+      [
+       "I",
+       "promise",
+       "I'll",
+       "talk",
+       "to",
+       "him."
+      ]
+     ],
+     "explanation": {
+      "ar": "I promise I'll talk to him. = أعدك أنّي سأتكلّم معه."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "a2-tbu1-l4.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Don't give up your day job.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "أنت لست بارعًا في هذا",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "She lost her father at sea.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "هىَ فقدت والدها فىِ البحر.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "I'd like to work in Boston.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "أود العمل في بوستن.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "It's very cold in my house.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "بيتي بارد جدا.",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "Don't give up your day job. = أنت لست بارعًا في هذا · She lost her father at sea. = هىَ فقدت والدها فىِ البحر. · I'd like to work in Boston. = أود العمل في بوستن. · It's very cold in my house. = بيتي بارد جدا."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "a2-tbu1-l4.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "I think it's a horror movie.",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذه الجملة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أظن أن هذا فيلم رعب.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ادرس بجد كي لا ترسب.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Study hard so you don't fail.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "إلى أين أنت ذاهب بدراجتي؟",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى جملة أخرى: 'Where are you going with my bicycle?'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I think it's a horror movie. = أظن أن هذا فيلم رعب."
+     }
+    },
+    {
+     "id": "a2-tbu1-l4.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "كان المنتزه مليئاً بالناس.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أي جملة باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "The park was full of people.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I'd like to work in Boston.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'أود العمل في بوستن.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Algeria exports gas to Spain and Italy.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الجملة: 'تصدر الجزائر الغاز لإسبانيا و إيطاليا.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "كان المنتزه مليئاً بالناس. = The park was full of people."
+     }
+    },
+    {
+     "id": "a2-tbu1-l4.a.2",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "أنت لست بارعًا في هذا",
+      "lang": "ar"
+     },
+     "tiles": [
+      "give",
+      "Don't",
+      "day",
+      "My",
+      "your",
+      "job.",
+      "up"
+     ],
+     "answers": [
+      [
+       "Don't",
+       "give",
+       "up",
+       "your",
+       "day",
+       "job."
+      ]
+     ],
+     "explanation": {
+      "ar": "Don't give up your day job. = أنت لست بارعًا في هذا"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص"
+   },
+   "points": [
+    {
+     "ar": "تدرّبت على 8 جمل."
+    },
+    {
+     "ar": "أعد تركيب الجمل الصعبة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman (otomatik)",
+   "Tatoeba katkıcıları"
+  ],
+  "source": "https://tatoeba.org",
+  "license": "cc-by-2.0-fr",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Automatically generated from Tatoeba sentence pairs; Arabic interface text and translations should be reviewed."
+ }
+}
