@@ -1,0 +1,683 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a1.ls1u1.l9",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Vocabulary A1 · 9: انتخاب کردن"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 10 new Persian words from the Langosphere list: انتخاب کردن, فایل, فولدر, وارد کردن, صادر کردن, خطا, موفقیت, هشدار, اطلاعات, تنظیمات."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Persian."
+  }
+ ],
+ "estimatedMinutes": 12,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-fa.a1.ls1u1.l8"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.ls.select",
+  "fa.ls.file",
+  "fa.ls.folder",
+  "fa.ls.import",
+  "fa.ls.export",
+  "fa.ls.error",
+  "fa.ls.success",
+  "fa.ls.warning",
+  "fa.ls.info",
+  "fa.ls.settings"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 10 words. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.ls.select"
+    },
+    {
+     "entryId": "fa.ls.file"
+    },
+    {
+     "entryId": "fa.ls.folder"
+    },
+    {
+     "entryId": "fa.ls.import"
+    },
+    {
+     "entryId": "fa.ls.export"
+    },
+    {
+     "entryId": "fa.ls.error"
+    },
+    {
+     "entryId": "fa.ls.success"
+    },
+    {
+     "entryId": "fa.ls.warning"
+    },
+    {
+     "entryId": "fa.ls.info"
+    },
+    {
+     "entryId": "fa.ls.settings"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences (Tatoeba)"
+   },
+   "sentences": [
+    {
+     "id": "a1-ls1u1-l9.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این جمله خطا دارد."
+      }
+     ],
+     "translations": {
+      "en": "This sentence contains an error."
+     }
+    },
+    {
+     "id": "a1-ls1u1-l9.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "کی خطا رخ داده است؟"
+      }
+     ],
+     "translations": {
+      "en": "When did the error occur?"
+     }
+    },
+    {
+     "id": "a1-ls1u1-l9.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "ایده یک موفقیت بود."
+      }
+     ],
+     "translations": {
+      "en": "The idea was a success."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-ls1u1-l9.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "صادر کردن",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صادر کردن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "انجام دادن",
+       "lang": "fa",
+       "why": {
+        "en": "'انجام دادن' = do"
+       }
+      },
+      {
+       "id": "c",
+       "text": "شروع کردن",
+       "lang": "fa",
+       "why": {
+        "en": "'شروع کردن' = start"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "صادر کردن = export"
+     }
+    },
+    {
+     "id": "a1-ls1u1-l9.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "انتخاب کردن",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "انتخاب کردن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "تماشا کردن",
+       "lang": "fa",
+       "why": {
+        "en": "'تماشا کردن' = watch"
+       }
+      },
+      {
+       "id": "c",
+       "text": "انجام دادن",
+       "lang": "fa",
+       "why": {
+        "en": "'انجام دادن' = do"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "انتخاب کردن = select"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-ls1u1-l9.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "موفقیت",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'موفقیت' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "success",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "internet",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'اینترنت'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "time",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'زمان'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "موفقیت = success"
+     }
+    },
+    {
+     "id": "a1-ls1u1-l9.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "اطلاعات",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'اطلاعات' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "info",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "menu",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'منو'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "window",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'پنجره'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "اطلاعات = info"
+     }
+    },
+    {
+     "id": "a1-ls1u1-l9.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'settings' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تنظیمات",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "گوش",
+       "lang": "fa",
+       "why": {
+        "en": "'گوش' = ear"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نرم‌افزار",
+       "lang": "fa",
+       "why": {
+        "en": "'نرم‌افزار' = software"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "تنظیمات = settings"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "انتخاب کردن, فایل, فولدر, وارد کردن, صادر کردن",
+     "lang": "fa",
+     "translation": {
+      "en": "select, file, folder, import, export"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "a1-ls1u1-l9.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'warning' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هشدار",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "انباشته کالا",
+       "lang": "fa",
+       "why": {
+        "en": "'انباشته کالا' = store"
+       }
+      },
+      {
+       "id": "c",
+       "text": "گوشت خوراکی",
+       "lang": "fa",
+       "why": {
+        "en": "'گوشت خوراکی' = meat"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "هشدار = warning"
+     }
+    },
+    {
+     "id": "a1-ls1u1-l9.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'folder' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فولدر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "قبض",
+       "lang": "fa",
+       "why": {
+        "en": "'قبض' = bill"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کارت",
+       "lang": "fa",
+       "why": {
+        "en": "'کارت' = card"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "فولدر = folder"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-ls1u1-l9.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "صادر کردن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "export",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "انتخاب کردن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "select",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "موفقیت",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "success",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "اطلاعات",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "info",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "صادر کردن = export; انتخاب کردن = select; موفقیت = success; اطلاعات = info"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-ls1u1-l9.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "فایل",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'فایل' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "file",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "mirror",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'آینه'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "local",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'محلی'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "فایل = file"
+     }
+    },
+    {
+     "id": "a1-ls1u1-l9.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "وارد کردن",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'وارد کردن' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "import",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "dry",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'خشک'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "warm",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'گرم'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "وارد کردن = import"
+     }
+    },
+    {
+     "id": "a1-ls1u1-l9.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'error' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خطا",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "داده‌ها",
+       "lang": "fa",
+       "why": {
+        "en": "'داده‌ها' = data"
+       }
+      },
+      {
+       "id": "c",
+       "text": "باران",
+       "lang": "fa",
+       "why": {
+        "en": "'باران' = rain"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خطا = error"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: انتخاب کردن, فایل, فولدر, وارد کردن, صادر کردن, خطا, موفقیت, هشدار, اطلاعات, تنظیمات"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman (otomatik)",
+   "Langosphere (Idea-atmosphere)"
+  ],
+  "source": "https://github.com/Idea-atmosphere/Langosphere",
+  "license": "mit",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Automatically generated vocabulary lesson from the Langosphere list. Glosses and example sentences should be reviewed by a native speaker."
+ }
+}

@@ -1,0 +1,683 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a1.ls1u3.l1",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Vocabulary A1 · 21: برنامه"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 10 new Persian words from the Langosphere list: برنامه, نرم‌افزار, سخت‌افزار, شبکه, سرور, مشتری, کاربر, رمز عبور, حساب بانکی/کاربری, پروفایل."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Persian."
+  }
+ ],
+ "estimatedMinutes": 12,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-fa.a1.ls1u2.l10"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.ls.program",
+  "fa.ls.software",
+  "fa.ls.hardware",
+  "fa.ls.network",
+  "fa.ls.server",
+  "fa.ls.client",
+  "fa.ls.user",
+  "fa.ls.password",
+  "fa.ls.account",
+  "fa.ls.profile"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 10 words. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.ls.program"
+    },
+    {
+     "entryId": "fa.ls.software"
+    },
+    {
+     "entryId": "fa.ls.hardware"
+    },
+    {
+     "entryId": "fa.ls.network"
+    },
+    {
+     "entryId": "fa.ls.server"
+    },
+    {
+     "entryId": "fa.ls.client"
+    },
+    {
+     "entryId": "fa.ls.user"
+    },
+    {
+     "entryId": "fa.ls.password"
+    },
+    {
+     "entryId": "fa.ls.account"
+    },
+    {
+     "entryId": "fa.ls.profile"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences (Tatoeba)"
+   },
+   "sentences": [
+    {
+     "id": "a1-ls1u3-l1.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "همه چیز طبق برنامه است."
+      }
+     ],
+     "translations": {
+      "en": "Everything is on schedule."
+     }
+    },
+    {
+     "id": "a1-ls1u3-l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "برنامه‌هایم را وِل کردم."
+      }
+     ],
+     "translations": {
+      "en": "I abandoned my plans."
+     }
+    },
+    {
+     "id": "a1-ls1u3-l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این یک شبکه است."
+      }
+     ],
+     "translations": {
+      "en": "It's a grid."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-ls1u3-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "کاربر",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کاربر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "فروشگاه",
+       "lang": "fa",
+       "why": {
+        "en": "'فروشگاه' = store"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نشانه",
+       "lang": "fa",
+       "why": {
+        "en": "'نشانه' = sign"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "کاربر = user"
+     }
+    },
+    {
+     "id": "a1-ls1u3-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "رمز عبور",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "رمز عبور",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "منو",
+       "lang": "fa",
+       "why": {
+        "en": "'منو' = menu"
+       }
+      },
+      {
+       "id": "c",
+       "text": "قهوه‌ای",
+       "lang": "fa",
+       "why": {
+        "en": "'قهوه‌ای' = brown"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "رمز عبور = password"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-ls1u3-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "نرم‌افزار",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'نرم‌افزار' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "software",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "server",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'سرور'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "century",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'قرن'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نرم‌افزار = software"
+     }
+    },
+    {
+     "id": "a1-ls1u3-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "مشتری",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'مشتری' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "client",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "bitter",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'تلخ'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "arm",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'بازو'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مشتری = client"
+     }
+    },
+    {
+     "id": "a1-ls1u3-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'hardware' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سخت‌افزار",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "واقعیت",
+       "lang": "fa",
+       "why": {
+        "en": "'واقعیت' = fact"
+       }
+      },
+      {
+       "id": "c",
+       "text": "شبکه",
+       "lang": "fa",
+       "why": {
+        "en": "'شبکه' = network"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سخت‌افزار = hardware"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "برنامه, نرم‌افزار, سخت‌افزار, شبکه, سرور",
+     "lang": "fa",
+     "translation": {
+      "en": "program, software, hardware, network, server"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "a1-ls1u3-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'program' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "برنامه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دهان",
+       "lang": "fa",
+       "why": {
+        "en": "'دهان' = mouth"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نخستین",
+       "lang": "fa",
+       "why": {
+        "en": "'نخستین' = first"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "برنامه = program"
+     }
+    },
+    {
+     "id": "a1-ls1u3-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'profile' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پروفایل",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "گربه",
+       "lang": "fa",
+       "why": {
+        "en": "'گربه' = cat"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تختخواب",
+       "lang": "fa",
+       "why": {
+        "en": "'تختخواب' = bed"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پروفایل = profile"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-ls1u3-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "کاربر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "user",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "رمز عبور",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "password",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "نرم‌افزار",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "software",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "مشتری",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "client",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "کاربر = user; رمز عبور = password; نرم‌افزار = software; مشتری = client"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-ls1u3-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "شبکه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'شبکه' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "network",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "gray",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'خاکستری'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "tool",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ابزار'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "شبکه = network"
+     }
+    },
+    {
+     "id": "a1-ls1u3-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "حساب بانکی/کاربری",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'حساب بانکی/کاربری' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "account",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "second",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'دوم'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "key",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مفتاح'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "حساب بانکی/کاربری = account"
+     }
+    },
+    {
+     "id": "a1-ls1u3-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'server' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سرور",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پوست بدن",
+       "lang": "fa",
+       "why": {
+        "en": "'پوست بدن' = skin"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دردسر",
+       "lang": "fa",
+       "why": {
+        "en": "'دردسر' = trouble"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سرور = server"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: برنامه, نرم‌افزار, سخت‌افزار, شبکه, سرور, مشتری, کاربر, رمز عبور, حساب بانکی/کاربری, پروفایل"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman (otomatik)",
+   "Langosphere (Idea-atmosphere)"
+  ],
+  "source": "https://github.com/Idea-atmosphere/Langosphere",
+  "license": "mit",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Automatically generated vocabulary lesson from the Langosphere list. Glosses and example sentences should be reviewed by a native speaker."
+ }
+}

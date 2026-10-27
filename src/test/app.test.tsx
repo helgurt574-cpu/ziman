@@ -165,8 +165,8 @@ describe('ekranlar ve erişilebilirlik', () => {
   it('içeriği olmayan seviyeler tamamlanmış gibi gösterilmez', async () => {
     const { view } = await startWith('tr', 'tr', 'tr-kmr', '#/course/tr-kmr');
     await screen.findByRole('heading', { level: 1 });
-    // A1 ve A2 kısmen hazır (tr-kmr; A2 = Kurdîzan kelime dersleri); B1–C2 planlı.
-    expect(view.container.querySelectorAll('.level-planned')).toHaveLength(4);
+    // A1, A2 ve B1 kısmen hazır (tr-kmr; Kurdîzan kelime dersleri); B2–C2 planlı.
+    expect(view.container.querySelectorAll('.level-planned')).toHaveLength(3);
     expect(view.container.querySelectorAll('.node-completed')).toHaveLength(0);
   });
 });
