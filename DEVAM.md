@@ -80,10 +80,13 @@
 ## Döngü turu 17 (2026-10-27)
 - en-ckb ve en-fa renkler (ünite 3 tamam), en-ar aile. 88 ders. Testler 170/170 + 9/9.
 
+## Döngü turu 18 (2026-10-27)
+- en-ar renkler (ünite 3 tamam), ar-en ünite 3 (aile, renkler). Böylece 11 kursun hepsinde A0 ünite 1–3 (alfabe, selamlaşma/sayılar/tanışma, aile/renkler) var; yalnız tr-kmr/en-kmr/kmr-tr/en-tr'de ev dersleri ek. 91 ders. Testler 173/173 + 9/9.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Sıradaki turlar: (a) en-ar renkler (u3.l2), ar-en ünite 3 (aile + renkler), en-tr ve kmr-tr ünite 3 devamı; tr-ckb/en-ckb/tr-fa/en-fa/tr-ar ünite 3 (aile, renkler); en-tr ve kmr-tr ünite 3 devamı; (b) A0 ünite 3 (aile, renkler) Soranî/Farsça/Arapça kurslarında; (c) kalan 19 yönden kmr-ckb ve ckb-kmr (Kürtçe lehçeler arası) ile ar-tr, fa-tr için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
+3. Sıradaki turlar: (a) Ünite 4 (yiyecek-içecek, 'istiyorum') bütün kurslarda; en-tr/kmr-tr renkler; tr-ckb/en-ckb/tr-fa/en-fa/tr-ar ünite 3 (aile, renkler); en-tr ve kmr-tr ünite 3 devamı; (b) A0 ünite 3 (aile, renkler) Soranî/Farsça/Arapça kurslarında; (c) kalan 19 yönden kmr-ckb ve ckb-kmr (Kürtçe lehçeler arası) ile ar-tr, fa-tr için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.

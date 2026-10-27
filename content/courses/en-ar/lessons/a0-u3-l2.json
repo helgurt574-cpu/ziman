@@ -1,0 +1,597 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a0.u3.l2",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Colours: aḥmar / ḥamrāʾ"
+ },
+ "objective": {
+  "en": "Learn six colours in their masculine and feminine forms; put the colour after the noun and make it agree in gender."
+ },
+ "outcomes": [
+  {
+   "en": "I know aḥmar, azraq, akhḍar, aṣfar, abyaḍ, aswad."
+  },
+  {
+   "en": "I can make the feminine: ḥamrāʾ, zarqāʾ ..."
+  },
+  {
+   "en": "I can say قَلَمٌ أَحْمَرُ (a red pen) and شَمْسٌ صَفْرَاءُ (a yellow sun)."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-ar.a0.u3.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.ahmar",
+  "ar.azraq",
+  "ar.akhdar",
+  "ar.asfar",
+  "ar.abyad",
+  "ar.aswad"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From the last lesson"
+   },
+   "points": [
+    {
+     "en": "hādhā (m) / hādhihi (f): 'this' agrees in gender."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Colours that change with the noun"
+   },
+   "paragraphs": [
+    {
+     "en": "Masculine colours share one pattern, aFʿaL: أَحْمَر aḥmar red, أَزْرَق azraq blue, أَخْضَر akhḍar green, أَصْفَر aṣfar yellow, أَبْيَض abyaḍ white, أَسْوَد aswad black."
+    },
+    {
+     "en": "Feminine colours share another, FaʿLāʾ: حَمْرَاء ḥamrāʾ, زَرْقَاء zarqāʾ, خَضْرَاء khaḍrāʾ, صَفْرَاء ṣafrāʾ, بَيْضَاء bayḍāʾ, سَوْدَاء sawdāʾ. In English 'red' never changes; in Arabic the colour follows the noun's gender."
+    },
+    {
+     "en": "The colour comes AFTER the noun: قَلَمٌ أَحْمَرُ (a red pen). شَمْس (sun) is feminine, so: شَمْسٌ صَفْرَاءُ (a yellow sun). These colour words do not take tanwīn: aḥmaru, not aḥmarun."
+    },
+    {
+     "en": "A fun link: English 'azure' and Arabic azraq are not related, but 'lazuli' (as in lapis lazuli) does come, via Arabic, from Persian lâjvard."
+    }
+   ],
+   "callout": {
+    "en": "qalamun aḥmaru (m) · shamsun ṣafrāʾu (f)"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Colours (masculine forms)"
+   },
+   "words": [
+    {
+     "entryId": "ar.ahmar"
+    },
+    {
+     "entryId": "ar.azraq"
+    },
+    {
+     "entryId": "ar.akhdar"
+    },
+    {
+     "entryId": "ar.asfar"
+    },
+    {
+     "entryId": "ar.abyad"
+    },
+    {
+     "entryId": "ar.aswad"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "eac.qalam",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "قَلَمٌ",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "أَحْمَرُ",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "en": "a red pen"
+     },
+     "literal": {
+      "en": "pen red"
+     }
+    },
+    {
+     "id": "eac.shams",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "شَمْسٌ",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "صَفْرَاءُ",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "en": "a yellow sun"
+     },
+     "note": {
+      "en": "Feminine noun → feminine colour."
+     }
+    },
+    {
+     "id": "eac.bayt",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الْبَيْتُ",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "أَبْيَضُ",
+       "role": "adjective"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "The house is white."
+     },
+     "note": {
+      "en": "Definite noun + indefinite colour = a sentence (no 'is')."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening / reading"
+   },
+   "exercises": [
+    {
+     "id": "eac.listen.akhdar",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen (or read). Which colour?"
+     },
+     "audio": {
+      "text": "أَخْضَر",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَخْضَر",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أَحْمَر",
+       "lang": "ar",
+       "why": {
+        "en": "أَحْمَر = red."
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَصْفَر",
+       "lang": "ar",
+       "why": {
+        "en": "أَصْفَر = yellow."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "أَخْضَر = green."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "eac.read.fem",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'a black cat (f)' — قِطَّة is feminine."
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "قِطَّةٌ سَوْدَاءُ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "قِطَّةٌ أَسْوَدُ",
+       "lang": "ar",
+       "why": {
+        "en": "A feminine noun needs the feminine colour."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سَوْدَاءُ قِطَّةٌ",
+       "lang": "ar",
+       "why": {
+        "en": "The colour comes after the noun."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "qiṭṭatun sawdāʾu."
+     }
+    },
+    {
+     "id": "eac.read.femform",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "The feminine of أَبْيَض (white) is…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بَيْضَاء",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أَبْيَضَة",
+       "lang": "ar",
+       "why": {
+        "en": "Colours don't use ة for the feminine."
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَبْيَض",
+       "lang": "ar",
+       "why": {
+        "en": "That is the masculine."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "bayḍāʾ."
+     }
+    },
+    {
+     "id": "eac.translit.aswad",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ar-Latn",
+     "prompt": {
+      "en": "Write it in Latin letters."
+     },
+     "answers": [
+      "aswad"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "أَ + سْ + وَ + د = aswad (black)."
+     },
+     "stimulus": {
+      "text": "أَسْوَد",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "No Arabic audio yet: read three phrases aloud with the transliteration and record them."
+   },
+   "prompts": [
+    {
+     "text": "قَلَمٌ أَحْمَرُ، شَمْسٌ صَفْرَاءُ، بَيْتٌ أَبْيَضُ",
+     "lang": "ar",
+     "translation": {
+      "en": "qalamun aḥmaru, shamsun ṣafrāʾu, baytun abyaḍu (a red pen, a yellow sun, a white house)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "eac.tt.house",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "'a white house' (بَيْت is masculine)"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بَيْتٌ أَبْيَضُ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بَيْتٌ بَيْضَاءُ",
+       "lang": "ar",
+       "why": {
+        "en": "بَيْت is masculine → أَبْيَض."
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَبْيَضُ بَيْتٌ",
+       "lang": "ar",
+       "why": {
+        "en": "Colour after the noun."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "baytun abyaḍu."
+     },
+     "stimulus": {
+      "text": "a white house",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "eac.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "أَحْمَر",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "red",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "أَزْرَق",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "blue",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "أَخْضَر",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "green",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "أَسْوَد",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "black",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "red, blue, green, black."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "eac.a.order",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Where does the colour go in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "after the noun",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "before the noun",
+       "lang": "en",
+       "why": {
+        "en": "That is English order."
+       }
+      },
+      {
+       "id": "c",
+       "text": "at the end of the sentence only",
+       "lang": "en",
+       "why": {
+        "en": "No: right after the noun."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "qalamun aḥmaru."
+     }
+    },
+    {
+     "id": "eac.a.zarqa",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "زَرْقَاء is…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "blue (feminine)",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "yellow (feminine)",
+       "lang": "en",
+       "why": {
+        "en": "Yellow (f) is ṣafrāʾ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "blue (masculine)",
+       "lang": "en",
+       "why": {
+        "en": "Masculine is azraq."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "zarqāʾ = blue (f)."
+     }
+    },
+    {
+     "id": "eac.a.agree",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Arabic colours change with the gender of the noun."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: aḥmar / ḥamrāʾ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "aḥmar · azraq · akhḍar · aṣfar · abyaḍ · aswad"
+    },
+    {
+     "en": "feminine: ḥamrāʾ · zarqāʾ · khaḍrāʾ · ṣafrāʾ · bayḍāʾ · sawdāʾ"
+    },
+    {
+     "en": "noun + colour, agreeing in gender"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "The diptote (no tanwīn) note and the lazuli etymology should be checked by an Arabic teacher; قِطَّة is not in the lexicon."
+ }
+}

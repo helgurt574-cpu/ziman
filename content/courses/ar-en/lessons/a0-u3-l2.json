@@ -1,0 +1,654 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a0.u3.l2",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "الألوان: a red car",
+  "en": "Colours: a red car"
+ },
+ "objective": {
+  "ar": "أن تتعلّم ستة ألوان بالإنجليزية، وتضع اللون قبل الاسم، وتعرف أن اللون لا يتغيّر مع المذكر والمؤنث والجمع.",
+  "en": "Six colours; adjective before the noun; no agreement."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف red, blue, green, yellow, white, black.",
+   "en": "I know six colours."
+  },
+  {
+   "ar": "أقول a red car (سيارة حمراء) واللون قبل الاسم.",
+   "en": "Colour before the noun."
+  },
+  {
+   "ar": "أعرف أن red لا تصير «حمراء»: red cars أيضًا.",
+   "en": "Colours never change."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-en.a0.u3.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.red",
+  "en.blue",
+  "en.green",
+  "en.yellow",
+  "en.white",
+  "en.black"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدرس السابق",
+    "en": "From the last lesson"
+   },
+   "points": [
+    {
+     "ar": "This is my mother — this واحدة للجنسين.",
+     "en": "One 'this'."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "اللون قبل الاسم",
+    "en": "Colour before the noun"
+   },
+   "paragraphs": [
+    {
+     "ar": "red أحمر، blue أزرق، green أخضر، yellow أصفر، white أبيض، black أسود.",
+     "en": "Six colours."
+    },
+    {
+     "ar": "في العربية نقول «سيارة حمراء»: الاسم ثم الصفة. في الإنجليزية العكس: a red car — اللون أولًا.",
+     "en": "Arabic noun + adjective; English adjective + noun."
+    },
+    {
+     "ar": "والأسهل: اللون في الإنجليزية لا يتغيّر أبدًا. أحمر/حمراء/حُمر كلها red: a red pen، a red car، red flowers.",
+     "en": "No agreement in English."
+    },
+    {
+     "ar": "وللخبر: The car is red. (السيارة حمراء) — لا تنسَ is.",
+     "en": "The car is red."
+    }
+   ],
+   "callout": {
+    "ar": "سيارة حمراء ← a red car · أقلام حمراء ← red pens",
+    "en": "a red car · red pens"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الألوان",
+    "en": "Colours"
+   },
+   "words": [
+    {
+     "entryId": "en.red"
+    },
+    {
+     "entryId": "en.blue"
+    },
+    {
+     "entryId": "en.green"
+    },
+    {
+     "entryId": "en.yellow"
+    },
+    {
+     "entryId": "en.white"
+    },
+    {
+     "entryId": "en.black"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "أمثلة",
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "aec.car",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "a",
+       "role": "particle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "red",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "car",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "ar": "سيارة حمراء",
+      "en": "a red car"
+     },
+     "literal": {
+      "ar": "أحمر سيارة",
+      "en": "red car"
+     }
+    },
+    {
+     "id": "aec.sky",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The",
+       "role": "particle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "sky",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is",
+       "role": "copula"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "blue",
+       "role": "adjective"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "السماء زرقاء.",
+      "en": "The sky is blue."
+     },
+     "note": {
+      "ar": "blue لا تتغيّر رغم أن «السماء» مؤنثة.",
+      "en": "No agreement."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "aec.listen.yellow",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي لون؟",
+      "en": "Listen. Which colour?"
+     },
+     "audio": {
+      "text": "yellow",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yellow",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "white",
+       "lang": "en",
+       "why": {
+        "ar": "white = أبيض.",
+        "en": "White."
+       }
+      },
+      {
+       "id": "c",
+       "text": "green",
+       "lang": "en",
+       "why": {
+        "ar": "green = أخضر.",
+        "en": "Green."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "yellow = أصفر.",
+      "en": "Yellow."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "aec.read.order",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«قلم أسود» بالإنجليزية:",
+      "en": "'a black pen':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "a black pen",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "a pen black",
+       "lang": "en",
+       "why": {
+        "ar": "اللون قبل الاسم.",
+        "en": "Colour first."
+       }
+      },
+      {
+       "id": "c",
+       "text": "a blacks pen",
+       "lang": "en",
+       "why": {
+        "ar": "اللون لا يأخذ s.",
+        "en": "No -s."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "a black pen.",
+      "en": "a black pen."
+     }
+    },
+    {
+     "id": "aec.read.plural",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«ورود بيضاء» بالإنجليزية:",
+      "en": "'white roses':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "white roses",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "whites roses",
+       "lang": "en",
+       "why": {
+        "ar": "اللون لا يُجمع.",
+        "en": "Colours don't take -s."
+       }
+      },
+      {
+       "id": "c",
+       "text": "roses whites",
+       "lang": "en",
+       "why": {
+        "ar": "اللون قبل الاسم ولا يُجمع.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "white roses.",
+      "en": "white roses."
+     }
+    },
+    {
+     "id": "aec.build.sky",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب: «السماء زرقاء».",
+      "en": "Build 'The sky is blue'."
+     },
+     "tiles": [
+      "blue",
+      "sky",
+      "is",
+      "The"
+     ],
+     "answers": [
+      [
+       "The",
+       "sky",
+       "is",
+       "blue"
+      ]
+     ],
+     "explanation": {
+      "ar": "The sky is blue.",
+      "en": "The sky is blue."
+     },
+     "stimulus": {
+      "text": "السماء زرقاء.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "صِف ثلاثة أشياء حولك وسجّل صوتك.",
+    "en": "Describe three things."
+   },
+   "prompts": [
+    {
+     "text": "a red car, a green apple, a black pen",
+     "lang": "en",
+     "translation": {
+      "ar": "سيارة حمراء، تفاحة خضراء، قلم أسود",
+      "en": "a red car, a green apple, a black pen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية",
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "aec.tt.white",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ar": "ترجم: «أبيض».",
+      "en": "Translate: 'white'."
+     },
+     "answers": [
+      "white"
+     ],
+     "nearMisses": [
+      {
+       "answer": "wite",
+       "why": {
+        "ar": "التهجئة: white."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ar": "white = أبيض (w ثم h صامتة تقريبًا: «وايت»).",
+      "en": "white."
+     },
+     "stimulus": {
+      "text": "أبيض",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية",
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "aec.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "red",
+        "lang": "en"
+       },
+       "right": {
+        "text": "أحمر",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "blue",
+        "lang": "en"
+       },
+       "right": {
+        "text": "أزرق",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "green",
+        "lang": "en"
+       },
+       "right": {
+        "text": "أخضر",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "black",
+        "lang": "en"
+       },
+       "right": {
+        "text": "أسود",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "red، blue، green، black.",
+      "en": "red, blue, green, black."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "aec.a.order",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "أين يأتي اللون في الإنجليزية؟",
+      "en": "Where does the colour go in English?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "قبل الاسم",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بعد الاسم",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا ترتيب العربية.",
+        "en": "Arabic order."
+       }
+      },
+      {
+       "id": "c",
+       "text": "في آخر الجملة دائمًا",
+       "lang": "ar",
+       "why": {
+        "ar": "لا.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "a red car.",
+      "en": "before."
+     }
+    },
+    {
+     "id": "aec.a.yellow",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "ما معنى yellow؟",
+      "en": "What is 'yellow'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أصفر",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أخضر",
+       "lang": "ar",
+       "why": {
+        "ar": "أخضر = green.",
+        "en": "green."
+       }
+      },
+      {
+       "id": "c",
+       "text": "أبيض",
+       "lang": "ar",
+       "why": {
+        "ar": "أبيض = white.",
+        "en": "white."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "yellow = أصفر.",
+      "en": "yellow."
+     }
+    },
+    {
+     "id": "aec.a.agree",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صواب أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "للون red صيغة مؤنثة مثل «حمراء».",
+      "en": "'red' has a feminine form."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ: red لا تتغيّر.",
+      "en": "False."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "red · blue · green · yellow · white · black",
+     "en": "six colours"
+    },
+    {
+     "ar": "اللون قبل الاسم: a red car",
+     "en": "colour first"
+    },
+    {
+     "ar": "لا تذكير ولا تأنيث ولا جمع للون",
+     "en": "no agreement"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Arabic explanation text should be reviewed by an Arabic-speaking English teacher; 'sky', 'car', 'roses', 'apple' are not in the lexicon."
+ }
+}
