@@ -1,0 +1,639 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.g1.l1",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Tomorrow: the future (gideceğim)"
+ },
+ "objective": {
+  "en": "The Turkish future: stem + -(y)acak/-(y)ecek + person ending (gel-eceğ-im = I will come); negative with -ma/-me (gelmeyeceğim)."
+ },
+ "outcomes": [
+  {
+   "en": "I can say geleceğim, gideceksin, okuyacak."
+  },
+  {
+   "en": "I know why git- becomes gid- and k becomes ğ."
+  },
+  {
+   "en": "I can talk about tomorrow."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.a1.u2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.gelmek",
+  "tr.kz.gitmek",
+  "tr.kz.okumak",
+  "tr.kz.yapmak",
+  "tr.yarin"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Present continuous: geliyorum (I am coming)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "How the future is built"
+   },
+   "paragraphs": [
+    {
+     "en": "Add -acak (after a, ı, o, u) or -ecek (after e, i, ö, ü) to the stem, then the person ending: gel-ecek-sin → geleceksin (you will come), yap-acak → yapacak (he/she will do). This is vowel harmony again."
+    },
+    {
+     "en": "Two changes: (1) before a vowel k becomes ğ: gelecek + im → geleceğim. (2) git → gid-: gideceğim. After a vowel a y is added: oku-y-acağım."
+    },
+    {
+     "en": "Negative: -ma/-me before -acak: gelmeyeceğim (I won't come), okumayacak. English needs 'will (not)'; Turkish packs everything into the verb."
+    }
+   ],
+   "callout": {
+    "en": "gel-eceğ-im = I will come · gel-me-yeceğ-im = I won't come"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.gelmek"
+    },
+    {
+     "entryId": "tr.kz.gitmek"
+    },
+    {
+     "entryId": "tr.kz.okumak"
+    },
+    {
+     "entryId": "tr.kz.yapmak"
+    },
+    {
+     "entryId": "tr.yarin"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "entg1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Yarın",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "okula",
+       "role": "place"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "gid",
+       "role": "root"
+      },
+      {
+       "text": "eceğ",
+       "role": "suffix"
+      },
+      {
+       "text": "im",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Tomorrow I will go to school."
+     }
+    },
+    {
+     "id": "entg1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Akşam",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ne",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yap",
+       "role": "root"
+      },
+      {
+       "text": "acak",
+       "role": "suffix"
+      },
+      {
+       "text": "sın",
+       "role": "suffix"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "en": "What will you do this evening?"
+     }
+    },
+    {
+     "id": "entg1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kitabı",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "oku",
+       "role": "root"
+      },
+      {
+       "text": "ma",
+       "role": "negation"
+      },
+      {
+       "text": "yacağ",
+       "role": "suffix"
+      },
+      {
+       "text": "ım",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I won't read this book."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "entg1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Geleceğim.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Geleceğim.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Geliyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "That is the present."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Gelmeyeceğim.",
+       "lang": "tr",
+       "why": {
+        "en": "That is negative."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Geleceğim = I will come."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "entg1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'I will go' in Turkish:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "gideceğim",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "gitecekim",
+       "lang": "tr",
+       "why": {
+        "en": "git → gid- and k → ğ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "gidiyorum",
+       "lang": "tr",
+       "why": {
+        "en": "That is the present."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "gid-eceğ-im."
+     }
+    },
+    {
+     "id": "entg1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build 'Tomorrow I will go to school.'"
+     },
+     "tiles": [
+      "gideceğim",
+      "Yarın",
+      "okula",
+      "gidiyorum"
+     ],
+     "answers": [
+      [
+       "Yarın",
+       "okula",
+       "gideceğim"
+      ]
+     ],
+     "explanation": {
+      "en": "Verb last."
+     },
+     "stimulus": {
+      "text": "Tomorrow I will go to school.",
+      "lang": "en"
+     }
+    },
+    {
+     "id": "entg1.type",
+     "type": "type_answer",
+     "skill": "grammar",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: 'I won't read.'"
+     },
+     "answers": [
+      "Okumayacağım.",
+      "Okumayacağım",
+      "okumayacağım"
+     ],
+     "nearMisses": [
+      {
+       "answer": "Okumacağım.",
+       "why": {
+        "en": "After -ma add y: okumayacağım."
+       }
+      }
+     ],
+     "keyboard": [
+      "ğ",
+      "ı"
+     ],
+     "explanation": {
+      "en": "oku-ma-y-acağ-ım."
+     },
+     "stimulus": {
+      "text": "I won't read.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say what you will do tomorrow and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "Yarın erken kalkacağım, çalışacağım ve kitap okuyacağım.",
+     "lang": "tr",
+     "translation": {
+      "en": "Tomorrow I will get up early, work and read."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "entg1.tt",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "'We will come.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Geleceğiz.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Geleceğim.",
+       "lang": "tr",
+       "why": {
+        "en": "-im = I; we = -iz."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Geliyoruz.",
+       "lang": "tr",
+       "why": {
+        "en": "Present."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "gel-eceğ-iz."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "entg1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "geleceğim",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "I will come",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "gideceksin",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "you will go",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "yapacak",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "he/she will do",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "okumayacağım",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "I won't read",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "-(y)acak/-(y)ecek."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entg1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'okumak' in the future, 'I':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "okuyacağım",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "okuacağım",
+       "lang": "tr",
+       "why": {
+        "en": "After a vowel add y."
+       }
+      },
+      {
+       "id": "c",
+       "text": "okuyecek",
+       "lang": "tr",
+       "why": {
+        "en": "Last vowel u: -acak."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "oku-y-acağ-ım."
+     }
+    },
+    {
+     "id": "entg1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "What is 'gelecek misin?'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Will you come?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Are you coming?",
+       "lang": "en",
+       "why": {
+        "en": "That is geliyor musun."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Did you come?",
+       "lang": "en",
+       "why": {
+        "en": "That is geldin mi."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "gelecek + misin."
+     }
+    },
+    {
+     "id": "entg1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In 'geleceğim' the k became ğ."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: before a vowel."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "stem + -(y)acak/-(y)ecek + person"
+    },
+    {
+     "en": "k → ğ · git → gid-"
+    },
+    {
+     "en": "negative: -ma-yacak"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Açıklama metni (Kurmancî/Arapça/Farsça) bir öğretmence gözden geçirilmeli; Arapça ve Farsça karşılaştırmalar sadeleştirilmiştir."
+ }
+}

@@ -1,0 +1,608 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-tr.a1.g1.l2",
+ "courseId": "ar-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Gel! Otur! The Turkish imperative",
+  "ar": "Gel! Otur! الأمر في التركية"
+ },
+ "objective": {
+  "en": "Imperative: the bare stem for 'you' (Gel!), -(y)in for plural or polite (Gelin!); negative with -ma/-me (Gelme!).",
+  "ar": "الأمر: الجذر وحده للمفرد (Gel!)، و‎-(y)in‎ للجمع أو للتأدب (Gelin!)؛ النهي بـ ‎-ma/-me‎ (Gelme!)."
+ },
+ "outcomes": [
+  {
+   "en": "I can say Gel! Otur! Yaz!",
+   "ar": "أقول: Gel! Otur! Yaz!"
+  },
+  {
+   "en": "I can ask politely: Oturun, lütfen.",
+   "ar": "أطلب بأدب: Oturun, lütfen."
+  },
+  {
+   "en": "I can say Gelme! (Don't come!)",
+   "ar": "أقول: Gelme! (لا تأتِ!)"
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-tr.a1.g1.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.gelmek",
+  "tr.kz.oturmak",
+  "tr.kz.yazmak",
+  "tr.kz.okumak"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons",
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "en": "lütfen = please.",
+     "ar": "lütfen = من فضلك."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Giving commands",
+    "ar": "كيف نأمر؟"
+   },
+   "paragraphs": [
+    {
+     "en": "For one person the command is just the stem: gel-mek → Gel! (come!), otur-mak → Otur! (sit!), yaz-mak → Yaz! (write!).",
+     "ar": "للمفرد يكون الأمر هو الجذر وحده: gel-mek → Gel! (تعالَ)، otur-mak → Otur! (اجلس)، yaz-mak → Yaz! (اكتب). وعلى عكس العربية لا يتغير الأمر بين المذكر والمؤنث: Gel! للرجل والمرأة."
+    },
+    {
+     "en": "For several people, or politely, add -in/-ın/-un/-ün (vowel harmony): Gelin! Oturun! Yazın! After a vowel, y: Okuyun!",
+     "ar": "للجمع أو للتأدب تُضاف ‎-in/-ın/-un/-ün‎ حسب انسجام الحركات: Gelin! Oturun! Yazın! وبعد حرف علّة: Okuyun!"
+    },
+    {
+     "en": "Negative: -ma/-me: Gelme! (don't come!), Yazmayın! (don't write! pl.).",
+     "ar": "النهي: ‎-ma/-me‎: Gelme! (لا تأتِ!)، Yazmayın! (لا تكتبوا!)."
+    }
+   ],
+   "callout": {
+    "en": "Gel! · Gelin! · Gelme! · Gelmeyin!",
+    "ar": "Gel! · Gelin! · Gelme! · Gelmeyin!"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words",
+    "ar": "الكلمات"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.gelmek"
+    },
+    {
+     "entryId": "tr.kz.oturmak"
+    },
+    {
+     "entryId": "tr.kz.yazmak"
+    },
+    {
+     "entryId": "tr.kz.okumak"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples",
+    "ar": "أمثلة"
+   },
+   "sentences": [
+    {
+     "id": "artg2.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Buraya",
+       "role": "place"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "gel",
+       "role": "verb"
+      },
+      {
+       "text": "!"
+      }
+     ],
+     "translations": {
+      "en": "Come here!",
+      "ar": "تعالَ إلى هنا!"
+     }
+    },
+    {
+     "id": "artg2.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Oturun",
+       "role": "verb"
+      },
+      {
+       "text": ","
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "lütfen",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Please sit down.",
+      "ar": "اجلسوا من فضلكم."
+     }
+    },
+    {
+     "id": "artg2.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kapıyı",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "aç",
+       "role": "verb"
+      },
+      {
+       "text": "ma",
+       "role": "negation"
+      },
+      {
+       "text": "!"
+      }
+     ],
+     "translations": {
+      "en": "Don't open the door!",
+      "ar": "لا تفتح الباب!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening",
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "artg2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?",
+      "ar": "استمع. أي جملة؟"
+     },
+     "audio": {
+      "text": "Oturun!",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Oturun!",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Otur!",
+       "lang": "tr",
+       "why": {
+        "en": "Otur is for one person.",
+        "ar": "Otur للمفرد."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Oturma!",
+       "lang": "tr",
+       "why": {
+        "en": "That is negative.",
+        "ar": "هذا نهي."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Oturun! = Sit down! (pl./polite)",
+      "ar": "Oturun! = اجلسوا!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing",
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "artg2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'Read!' (plural):",
+      "ar": "«اقرؤوا!» بالتركية:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Okuyun!",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Okun!",
+       "lang": "tr",
+       "why": {
+        "en": "After u add y: okuyun.",
+        "ar": "بعد u تُضاف y."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Oku!",
+       "lang": "tr",
+       "why": {
+        "en": "Oku is singular.",
+        "ar": "Oku للمفرد."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "oku-y-un.",
+      "ar": "oku-y-un."
+     }
+    },
+    {
+     "id": "artg2.type",
+     "type": "type_answer",
+     "skill": "grammar",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: 'Don't come!'",
+      "ar": "اكتب بالتركية: «لا تأتِ!»"
+     },
+     "answers": [
+      "Gelme!",
+      "Gelme"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "gel + me.",
+      "ar": "gel + me."
+     },
+     "stimulus": {
+      "text": "لا تأتِ!",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking",
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "en": "Give three commands in Turkish and record yourself.",
+    "ar": "أعطِ ثلاثة أوامر بالتركية وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "Buraya gel! Otur! Bu kitabı oku!",
+     "lang": "tr",
+     "translation": {
+      "en": "Come here! Sit down! Read this book!",
+      "ar": "تعالَ! اجلس! اقرأ هذا الكتاب!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish",
+    "ar": "من العربية إلى التركية"
+   },
+   "exercises": [
+    {
+     "id": "artg2.tt",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "'Write!' (one person):",
+      "ar": "«اكتب!»:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Yaz!",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Yazın!",
+       "lang": "tr",
+       "why": {
+        "en": "Plural/polite.",
+        "ar": "للجمع."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Yazma!",
+       "lang": "tr",
+       "why": {
+        "en": "Negative.",
+        "ar": "نهي."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Yaz!",
+      "ar": "Yaz!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English",
+    "ar": "من التركية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "artg2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match.",
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Gel!",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "تعالَ!",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Otur!",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "اجلس!",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Gelme!",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "لا تأتِ!",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Okuyun!",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "اقرؤوا!",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Gel, Otur, Gelme, Okuyun.",
+      "ar": "Gel, Otur, Gelme, Okuyun."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment",
+    "ar": "التقييم"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "artg2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Politely to your teacher: 'Sit down'",
+      "ar": "بأدب لمعلّمك: «تفضّل اجلس»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Oturun, lütfen.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Otur!",
+       "lang": "tr",
+       "why": {
+        "en": "That is informal.",
+        "ar": "هذا غير رسمي."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Oturma.",
+       "lang": "tr",
+       "why": {
+        "en": "That is negative.",
+        "ar": "هذا نهي."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "-un shows politeness.",
+      "ar": "‎-un‎ للتأدب."
+     }
+    },
+    {
+     "id": "artg2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'Gelme' means…",
+      "ar": "«Gelme» تعني…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "لا تأتِ!",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "تعالَ!",
+       "lang": "ar",
+       "why": {
+        "en": "Come = Gel!",
+        "ar": "تعالَ = Gel!"
+       }
+      },
+      {
+       "id": "c",
+       "text": "المجيء",
+       "lang": "ar",
+       "why": {
+        "en": "The infinitive is gelmek.",
+        "ar": "المصدر gelmek."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "gel-me = don't come.",
+      "ar": "gel-me = لا تأتِ."
+     }
+    },
+    {
+     "id": "artg2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?",
+      "ar": "صواب أم خطأ؟"
+     },
+     "statement": {
+      "en": "The Turkish imperative differs for men and women.",
+      "ar": "يختلف الأمر في التركية بين المذكر والمؤنث."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: Gel! for everyone.",
+      "ar": "خطأ: Gel! للجميع."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary",
+    "ar": "الملخص"
+   },
+   "points": [
+    {
+     "en": "Gel! (you) · Gelin! (pl./polite)",
+     "ar": "Gel! (أنت) · Gelin! (أنتم/تأدب)"
+    },
+    {
+     "en": "Gelme! · Gelmeyin! (don't)",
+     "ar": "Gelme! · Gelmeyin!"
+    },
+    {
+     "en": "after a vowel y: Okuyun!",
+     "ar": "بعد حرف العلّة y: Okuyun!"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Açıklama metni (Kurmancî/Arapça/Farsça) bir öğretmence gözden geçirilmeli."
+ }
+}

@@ -1,0 +1,571 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.g1.l3",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "mi? kim? ne? Turkish questions"
+ },
+ "objective": {
+  "en": "Yes/no questions with the particle mi/mı/mu/mü (harmony, written separately); question words kim, ne, nerede, ne zaman, neden, nasıl, kaç."
+ },
+ "outcomes": [
+  {
+   "en": "I can ask Kürt müsün? Geliyor musun?"
+  },
+  {
+   "en": "I know seven question words."
+  },
+  {
+   "en": "I can ask Nerede oturuyorsun?"
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.a1.g1.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.kim",
+  "tr.ne",
+  "tr.nerede",
+  "tr.kz.ne-zaman",
+  "tr.kz.neden",
+  "tr.kz.nasil",
+  "tr.kac"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Nasılsın? — your first question."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "How questions work"
+   },
+   "paragraphs": [
+    {
+     "en": "Yes/no questions use the particle mi, written as a separate word and changing with vowel harmony: mi, mı, mu, mü. The person ending moves onto it: Kürt müsün? (Are you Kurdish?), Geliyor musun? (Are you coming?). No word-order change, no 'do'."
+    },
+    {
+     "en": "Question words: kim (who), ne (what), nerede (where), ne zaman (when), neden (why), nasıl (how), kaç (how many). They stand before the verb and never take mi: Ne zaman geliyorsun? (When are you coming?)"
+    },
+    {
+     "en": "Choosing mi: after a/ı → mı, e/i → mi, o/u → mu, ö/ü → mü: Okul mu? Ev mi? Doğru mu? Türk mü?"
+    }
+   ],
+   "callout": {
+    "en": "Kürt müsün? = Are you Kurdish? · Ne zaman? = When?"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.kim"
+    },
+    {
+     "entryId": "tr.ne"
+    },
+    {
+     "entryId": "tr.nerede"
+    },
+    {
+     "entryId": "tr.kz.ne-zaman"
+    },
+    {
+     "entryId": "tr.kz.neden"
+    },
+    {
+     "entryId": "tr.kz.nasil"
+    },
+    {
+     "entryId": "tr.kac"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "entg3.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kürt",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "mü",
+       "role": "question"
+      },
+      {
+       "text": "sün",
+       "role": "suffix"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "en": "Are you Kurdish?"
+     }
+    },
+    {
+     "id": "entg3.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Nerede",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "oturuyorsun",
+       "role": "verb"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "en": "Where do you live?"
+     }
+    },
+    {
+     "id": "entg3.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Neden",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "Türkçe",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "öğreniyorsun",
+       "role": "verb"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "en": "Why are you learning Turkish?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "entg3.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Ne zaman geliyorsun?",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ne zaman geliyorsun?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Neden geliyorsun?",
+       "lang": "tr",
+       "why": {
+        "en": "neden = why."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Nasıl geliyorsun?",
+       "lang": "tr",
+       "why": {
+        "en": "nasıl = how."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Ne zaman = when."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "entg3.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'Okul ___?' (Is it a school?)"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "mu",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "mi",
+       "lang": "tr",
+       "why": {
+        "en": "Last vowel u: mu."
+       }
+      },
+      {
+       "id": "c",
+       "text": "mü",
+       "lang": "tr",
+       "why": {
+        "en": "mü after ö/ü."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Okul mu?"
+     }
+    },
+    {
+     "id": "entg3.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build 'Where do you live?'"
+     },
+     "tiles": [
+      "oturuyorsun?",
+      "Nerede",
+      "mi"
+     ],
+     "answers": [
+      [
+       "Nerede",
+       "oturuyorsun?"
+      ]
+     ],
+     "explanation": {
+      "en": "No mi with a question word."
+     },
+     "stimulus": {
+      "text": "Where do you live?",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Ask someone new three questions and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "Adın ne? Nerelisin? Türk müsün?",
+     "lang": "tr",
+     "translation": {
+      "en": "What is your name? Where are you from? Are you Turkish?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "entg3.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: 'Are you coming?'"
+     },
+     "answers": [
+      "Geliyor musun?",
+      "Geliyor musun"
+     ],
+     "nearMisses": [
+      {
+       "answer": "Geliyormusun?",
+       "why": {
+        "en": "mu is written separately."
+       }
+      }
+     ],
+     "keyboard": [
+      "ı",
+      "ü"
+     ],
+     "explanation": {
+      "en": "geliyor + mu + sun."
+     },
+     "stimulus": {
+      "text": "Are you coming?",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "entg3.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "kim",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "who",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "nerede",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "where",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "neden",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "why",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "kaç",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "how many",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "kim, nerede, neden, kaç."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entg3.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'Ev ___?' (Is it a house?)"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "mi",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "mı",
+       "lang": "tr",
+       "why": {
+        "en": "After e: mi."
+       }
+      },
+      {
+       "id": "c",
+       "text": "mu",
+       "lang": "tr",
+       "why": {
+        "en": "mu after o/u."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Ev mi?"
+     }
+    },
+    {
+     "id": "entg3.a2",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "'neden' means…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "why",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "when",
+       "lang": "en",
+       "why": {
+        "en": "when = ne zaman."
+       }
+      },
+      {
+       "id": "c",
+       "text": "how",
+       "lang": "en",
+       "why": {
+        "en": "how = nasıl."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "neden = why."
+     }
+    },
+    {
+     "id": "entg3.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "The particle mi is written joined to the verb (geliyormusun)."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: separately: geliyor musun."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "mi / mı / mu / mü + person: Kürt müsün?"
+    },
+    {
+     "en": "kim · ne · nerede · ne zaman · neden · nasıl · kaç"
+    },
+    {
+     "en": "no mi with question words"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Açıklama metni (Kurmancî/Arapça/Farsça) bir öğretmence gözden geçirilmeli."
+ }
+}
