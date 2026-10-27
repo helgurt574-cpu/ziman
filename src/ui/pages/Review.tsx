@@ -7,7 +7,8 @@ import { gradeCard } from '../../db/repo';
 import { sm2, type Grade } from '../../lib/srs';
 import { AudioButton, Notice, Txt } from '../components/common';
 import { files } from '../../platform/platform';
-import { cardsToCsv, cardsFromCsv } from './reviewIo';
+import { cardsToCsv } from './reviewIo';
+import { personalAssetId, readPersonalPack } from './personalImport';
 
 const GRADES: Grade[] = ['again', 'hard', 'good', 'easy'];
 
@@ -57,17 +58,27 @@ export function ReviewPage() {
   const exportCsv = () => files.save(`ziman-cards-${course.id}.csv`, new Blob([cardsToCsv(all, face)], { type: 'text/csv;charset=utf-8' }));
   const exportJson = () => files.save(`ziman-cards-${course.id}.json`, new Blob([JSON.stringify(all, null, 1)], { type: 'application/json' }));
   const importCsv = async () => {
-    const f = await files.pick('.csv,text/csv');
+    const f = await files.pick('.csv,.zip,text/csv,application/zip');
     if (!f) return;
-    const rows = cardsFromCsv(new TextDecoder().decode(f.bytes));
+    let pack;
+    try { pack = readPersonalPack(f.name, f.bytes); } catch { setMsg(t('review.importFailed')); return; }
+    for (const [file, blob] of pack.audio) {
+      const id = personalAssetId(profile.id, file);
+      await db.assets.put({ id, packageId: `user:${profile.id}`, blob });
+    }
     let added = 0;
-    for (const r of rows) {
+    for (const r of pack.cards) {
       const id = `${profile.id}:${course.id}:custom:${r.front}`;
-      if (await db.reviewCards.get(id)) continue;
-      await db.reviewCards.add({ id, profileId: profile.id, courseId: course.id, kind: 'custom', refId: r.front, front: r.front, back: r.back, createdAt: Date.now(), scheduler: sm2.id, ...sm2.initial(Date.now()) });
+      const audioAsset = r.audio ? personalAssetId(profile.id, r.audio) : undefined;
+      const existing = await db.reviewCards.get(id);
+      if (existing) {
+        if (audioAsset && !existing.audioAsset) await db.reviewCards.update(id, { audioAsset });
+        continue;
+      }
+      await db.reviewCards.add({ id, profileId: profile.id, courseId: course.id, kind: 'custom', refId: r.front, front: r.front, back: r.back, audioAsset, createdAt: Date.now(), scheduler: sm2.id, ...sm2.initial(Date.now()) });
       added++;
     }
-    setMsg(t('review.imported', { count: added }));
+    setMsg(t('review.imported', { count: added }) + (pack.audio.size ? ` ${t('review.importedAudio', { count: pack.audio.size })}` : ''));
   };
 
   const f = card ? face(card) : undefined;
@@ -81,6 +92,7 @@ export function ReviewPage() {
           <div className="flash-front">
             <Txt text={f.front} lang={card.kind === 'custom' ? 'und' : course.target} className="flash-text" />
             {f.audio && card.kind !== 'custom' && <AudioButton text={f.audio} lang={course.target} />}
+            {card.audioAsset && <OwnAudioButton assetId={card.audioAsset} />}
           </div>
           {revealed ? (
             <>
@@ -109,11 +121,25 @@ export function ReviewPage() {
         <div className="row gap wrap">
           <button type="button" className="btn btn-secondary" onClick={exportCsv} disabled={!all.length}>CSV ↓</button>
           <button type="button" className="btn btn-secondary" onClick={exportJson} disabled={!all.length}>JSON ↓</button>
-          <button type="button" className="btn btn-secondary" onClick={importCsv}>CSV ↑</button>
+          <button type="button" className="btn btn-secondary" onClick={importCsv}>CSV / ZIP ↑</button>
         </div>
         {msg && <p role="status">{msg}</p>}
         <p className="small muted">{t('review.ankiNote')}</p>
       </details>
     </div>
   );
+}
+
+/** Kullanıcının kendi içe aktardığı ses dosyasını çalar (cihazdan çıkmaz). */
+function OwnAudioButton({ assetId }: { assetId: string }) {
+  const { t } = useTranslation();
+  const play = async () => {
+    const a = await db.assets.get(assetId);
+    if (!a) return;
+    const url = URL.createObjectURL(a.blob);
+    const audio = new Audio(url);
+    audio.onended = () => URL.revokeObjectURL(url);
+    try { await audio.play(); } catch { URL.revokeObjectURL(url); }
+  };
+  return <button type="button" className="btn btn-small btn-ghost" onClick={play} aria-label={t('review.playOwn')}>🔊 {t('review.playOwn')}</button>;
 }

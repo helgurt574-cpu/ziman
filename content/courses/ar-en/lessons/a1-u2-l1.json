@@ -1,0 +1,717 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a1.u2.l1",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "أمس بالإنجليزية: I went, I ate",
+  "en": "Yesterday: past simple"
+ },
+ "objective": {
+  "ar": "الماضي الإنجليزي: ‎-ed للأفعال المنتظمة (worked)، وأشكال خاصة للأفعال الشاذة (go → went). وعلى عكس العربية لا يتغير الفعل مع الشخص: I went, she went (ذهبتُ، ذهبتْ).",
+  "en": "English past: no person endings."
+ },
+ "outcomes": [
+  {
+   "ar": "أقول: I went, I ate, I saw.",
+   "en": "Irregular pasts."
+  },
+  {
+   "ar": "أضيف ‎-ed: worked.",
+   "en": "Regular -ed."
+  },
+  {
+   "ar": "أنفي: I didn't go.",
+   "en": "Negative."
+  }
+ ],
+ "estimatedMinutes": 30,
+ "difficulty": 3,
+ "prerequisites": [
+  "ar-en.a1.u1.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.went",
+  "en.ate",
+  "en.saw",
+  "en.drank",
+  "en.wrote",
+  "en.worked"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "المضارع",
+    "en": "Present"
+   },
+   "points": [
+    {
+     "ar": "I go / she goes — ‎-s مع he/she فقط.",
+     "en": "present"
+    },
+    {
+     "ar": "yesterday = أمس",
+     "en": "yesterday"
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "الماضي البسيط",
+    "en": "Past simple"
+   },
+   "paragraphs": [
+    {
+     "ar": "الأفعال المنتظمة: الفعل + ‎-ed: work → worked، play → played. تُلفظ ‎-ed أحيانًا [t]: worked [wɜːrkt].",
+     "en": "Regular -ed."
+    },
+    {
+     "ar": "الأفعال الشاذة تُحفظ: go → went، eat → ate، see → saw، drink → drank، write → wrote.",
+     "en": "Irregular."
+    },
+    {
+     "ar": "لا لواحق للشخص: I went، you went، she went، we went. في العربية: ذهبتُ، ذهبتَ، ذهبتْ، ذهبنا — أما الإنجليزية فالضمير وحده يبيّن الفاعل.",
+     "en": "No person endings."
+    },
+    {
+     "ar": "النفي: didn't + الفعل الأصلي: I didn't go (لا: I didn't went). السؤال: Did you go?",
+     "en": "didn't + base."
+    }
+   ],
+   "callout": {
+    "ar": "ذهبتُ / ذهبتْ = I went / she went",
+    "en": "one form for all persons"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "أفعال الماضي",
+    "en": "Past verbs"
+   },
+   "words": [
+    {
+     "entryId": "en.went"
+    },
+    {
+     "entryId": "en.ate"
+    },
+    {
+     "entryId": "en.saw"
+    },
+    {
+     "entryId": "en.drank"
+    },
+    {
+     "entryId": "en.wrote"
+    },
+    {
+     "entryId": "en.worked"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "أمس",
+    "en": "Yesterday"
+   },
+   "sentences": [
+    {
+     "id": "a1.ae2.went",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Yesterday",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "I",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "went",
+       "role": "verb"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "to",
+       "role": "preposition"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the market",
+       "role": "place"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "أمس ذهبتُ إلى السوق.",
+      "en": "Yesterday I went to the market."
+     }
+    },
+    {
+     "id": "a1.ae2.worked",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "She",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "work",
+       "role": "root"
+      },
+      {
+       "text": "ed",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "all day",
+       "role": "time"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "عملتْ طوال اليوم.",
+      "en": "She worked all day."
+     }
+    },
+    {
+     "id": "a1.ae2.neg",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "didn't",
+       "role": "negation"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "eat",
+       "role": "verb"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bread",
+       "role": "object"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "لم آكل خبزًا.",
+      "en": "I didn't eat bread."
+     },
+     "note": {
+      "ar": "بعد didn't يأتي الفعل الأصلي: eat لا ate.",
+      "en": "Base form after didn't."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "استماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1.ae2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع.",
+      "en": "Listen."
+     },
+     "audio": {
+      "text": "She saw a cat.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "رأتْ قطة.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ترى قطة.",
+       "lang": "ar",
+       "why": {
+        "ar": "saw ماضٍ؛ see مضارع.",
+        "en": "Past."
+       }
+      },
+      {
+       "id": "c",
+       "text": "رأيتُ قطة.",
+       "lang": "ar",
+       "why": {
+        "ar": "She = هي.",
+        "en": "She."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "saw = رأى.",
+      "en": "saw."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "قراءة وكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1.ae2.read.go",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«ذهبتُ» بالإنجليزية:",
+      "en": "'I went':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I went.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I goed.",
+       "lang": "en",
+       "why": {
+        "ar": "go شاذ: went.",
+        "en": "Irregular."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I go.",
+       "lang": "en",
+       "why": {
+        "ar": "هذا مضارع.",
+        "en": "Present."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "went.",
+      "en": "went."
+     }
+    },
+    {
+     "id": "a1.ae2.read.neg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«لم أذهب»:",
+      "en": "'I didn't go':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I didn't go.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I didn't went.",
+       "lang": "en",
+       "why": {
+        "ar": "بعد didn't الفعل الأصلي.",
+        "en": "Base form."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I not went.",
+       "lang": "en",
+       "why": {
+        "ar": "النفي يحتاج didn't.",
+        "en": "Need didn't."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "didn't go.",
+      "en": "didn't go."
+     }
+    },
+    {
+     "id": "a1.ae2.type",
+     "type": "type_answer",
+     "skill": "grammar",
+     "mode": "fill_blank",
+     "lang": "en",
+     "prompt": {
+      "ar": "أكمل: Yesterday I ___ tea. (شربتُ)",
+      "en": "Fill."
+     },
+     "answers": [
+      "drank"
+     ],
+     "nearMisses": [
+      {
+       "answer": "drinked",
+       "why": {
+        "ar": "drink شاذ: drank."
+       }
+      },
+      {
+       "answer": "drink",
+       "why": {
+        "ar": "هذا مضارع؛ الماضي drank."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ar": "drink → drank.",
+      "en": "drank."
+     },
+     "stimulus": {
+      "text": "Yesterday I ___ tea.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "محادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "صف يوم أمس بأربع جمل.",
+    "en": "Tell about yesterday."
+   },
+   "prompts": [
+    {
+     "text": "Yesterday I got up early. I ate bread. I went to work. In the evening I wrote a letter.",
+     "lang": "en",
+     "translation": {
+      "ar": "أمس استيقظتُ مبكرًا. أكلتُ الخبز. ذهبتُ إلى العمل. في المساء كتبتُ رسالة.",
+      "en": "Yesterday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية",
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "a1.ae2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ar": "ترجم: «عملتُ.»",
+      "en": "Translate."
+     },
+     "answers": [
+      "I worked.",
+      "I worked"
+     ],
+     "nearMisses": [
+      {
+       "answer": "I work.",
+       "why": {
+        "ar": "هذا مضارع."
+       }
+      },
+      {
+       "answer": "I workt.",
+       "why": {
+        "ar": "التهجئة: worked."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ar": "work + ed.",
+      "en": "worked."
+     },
+     "stimulus": {
+      "text": "عملتُ.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية",
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a1.ae2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "went",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ذهب",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "ate",
+        "lang": "en"
+       },
+       "right": {
+        "text": "أكل",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "saw",
+        "lang": "en"
+       },
+       "right": {
+        "text": "رأى",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "wrote",
+        "lang": "en"
+       },
+       "right": {
+        "text": "كتب",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "أفعال شاذة",
+      "en": "irregular"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "تقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "a1.ae2.a.she",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«ذهبتْ» (هي):",
+      "en": "'She went':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "She went.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "She wents.",
+       "lang": "en",
+       "why": {
+        "ar": "لا ‎-s في الماضي.",
+        "en": "No -s."
+       }
+      },
+      {
+       "id": "c",
+       "text": "She goed.",
+       "lang": "en",
+       "why": {
+        "ar": "went.",
+        "en": "went."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "went لكل الضمائر.",
+      "en": "same form."
+     }
+    },
+    {
+     "id": "a1.ae2.a.person",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صحيح أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "في الماضي الإنجليزي يتغير الفعل حسب الشخص كما في العربية.",
+      "en": "Changes with person."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ: I went / she went.",
+      "en": "False."
+     }
+    },
+    {
+     "id": "a1.ae2.a.saw",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "ماضي see:",
+      "en": "Past of see:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "saw",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "seed",
+       "lang": "en",
+       "why": {
+        "ar": "see شاذ.",
+        "en": "Irregular."
+       }
+      },
+      {
+       "id": "c",
+       "text": "seen",
+       "lang": "en",
+       "why": {
+        "ar": "seen للتام (have seen).",
+        "en": "Participle."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "saw.",
+      "en": "saw."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "ملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "منتظم: ‎-ed (worked)",
+     "en": "regular"
+    },
+    {
+     "ar": "شاذ: went, ate, saw, drank, wrote",
+     "en": "irregular"
+    },
+    {
+     "ar": "النفي: didn't + الأصل",
+     "en": "negative"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Arabic explanation text should be checked by an Arabic-speaking English teacher."
+ }
+}

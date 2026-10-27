@@ -1,0 +1,590 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a1.u2.l1",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Yesterday: رفتم، خوردم"
+ },
+ "objective": {
+  "en": "The Persian past is very regular: drop the final ن of the infinitive to get the past stem (رفتن → رفت), then add the person ending: رفتم (raftam) 'I went'. No irregular verbs like English go/went."
+ },
+ "outcomes": [
+  {
+   "en": "I can say رفتم، آمدم، خوردم."
+  },
+  {
+   "en": "I can find the past stem from an infinitive."
+  },
+  {
+   "en": "I can make it negative: نرفتم."
+  }
+ ],
+ "estimatedMinutes": 30,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-fa.a1.u1.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.raftam",
+  "fa.amadam",
+  "fa.xordam",
+  "fa.xandam",
+  "fa.didam",
+  "fa.diruz"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "Present"
+   },
+   "points": [
+    {
+     "en": "می‌روم = I go (stem رو — had to be memorised)."
+    },
+    {
+     "en": "The past stem is easy!"
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Past tense"
+   },
+   "paragraphs": [
+    {
+     "en": "Past stem = infinitive minus ن: رفتن → رفت، آمدن → آمد، خوردن → خورد، دیدن → دید. English needs a list of irregular forms (went, came, ate, saw); Persian doesn't."
+    },
+    {
+     "en": "Endings: من -م (-am), تو -ی (-i), او — (none), ما -یم (-im), شما -ید (-id), آنها -ند (-and): رفتم, رفتی, رفت, رفتیم."
+    },
+    {
+     "en": "No می in the simple past: می‌روم 'I go' ↔ رفتم 'I went'."
+    },
+    {
+     "en": "Negative: نـ at the start: نرفتم (naraftam) 'I didn't go', نخوردم 'I didn't eat'. No helper like English 'didn't'."
+    }
+   ],
+   "callout": {
+    "en": "رفتن → رفت → رفتم = I went"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.raftam"
+    },
+    {
+     "entryId": "fa.amadam"
+    },
+    {
+     "entryId": "fa.xordam"
+    },
+    {
+     "entryId": "fa.xandam"
+    },
+    {
+     "entryId": "fa.didam"
+    },
+    {
+     "entryId": "fa.diruz"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Yesterday"
+   },
+   "sentences": [
+    {
+     "id": "a1.ef2.raftam",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "دیروز",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "به",
+       "role": "preposition"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بازار",
+       "role": "place"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "رفت",
+       "role": "root"
+      },
+      {
+       "text": "م",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Yesterday I went to the market. (diruz be bâzâr raftam)"
+     }
+    },
+    {
+     "id": "a1.ef2.xord",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "او",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "نان",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "خورد",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "She/He ate bread. (u nân xord)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1.ef2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen."
+     },
+     "audio": {
+      "text": "آمدی",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "you came",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I came",
+       "lang": "en",
+       "why": {
+        "en": "'I' = -am: âmadam."
+       }
+      },
+      {
+       "id": "c",
+       "text": "he came",
+       "lang": "en",
+       "why": {
+        "en": "'he' has no ending: âmad."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "-i = you."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1.ef2.read.stem",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "خوردن 'to eat' → 'I ate'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خوردم",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "می‌خورم",
+       "lang": "fa",
+       "why": {
+        "en": "That's present."
+       }
+      },
+      {
+       "id": "c",
+       "text": "خورنم",
+       "lang": "fa",
+       "why": {
+        "en": "Drop ن: خورد + م."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "xordam."
+     }
+    },
+    {
+     "id": "a1.ef2.read.neg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Which is 'I didn't go'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نرفتم",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نمی‌رفتم",
+       "lang": "fa",
+       "why": {
+        "en": "That's 'I wasn't going'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "رفتم نه",
+       "lang": "fa",
+       "why": {
+        "en": "نـ is a prefix."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "naraftam."
+     }
+    },
+    {
+     "id": "a1.ef2.translit",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "prompt": {
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "didam"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "دیدم = did-am."
+     },
+     "stimulus": {
+      "text": "دیدم",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Tell about yesterday."
+   },
+   "prompts": [
+    {
+     "text": "دیروز صبح نان خوردم. سر کار رفتم. عصر به خانه آمدم.",
+     "lang": "fa",
+     "translation": {
+      "en": "Yesterday morning I ate bread. I went to work. In the afternoon I came home."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "a1.ef2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "fa",
+     "prompt": {
+      "en": "Build: 'I came home.'"
+     },
+     "tiles": [
+      "به",
+      "خانه",
+      "آمدم",
+      "می‌آیم"
+     ],
+     "answers": [
+      [
+       "به",
+       "خانه",
+       "آمدم"
+      ]
+     ],
+     "explanation": {
+      "en": "be xâne âmadam."
+     },
+     "stimulus": {
+      "text": "I came home.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "a1.ef2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "رفتم",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "I went",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "آمدم",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "I came",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "خواندم",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "I read",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دیدم",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "I saw",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "past"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "a1.ef2.a.u",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'He went' is:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "رفت",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "رفتم",
+       "lang": "fa",
+       "why": {
+        "en": "-am = I."
+       }
+      },
+      {
+       "id": "c",
+       "text": "رفتی",
+       "lang": "fa",
+       "why": {
+        "en": "-i = you."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "No ending: raft."
+     }
+    },
+    {
+     "id": "a1.ef2.a.irr",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Persian past forms are as irregular as English went/ate/saw."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: infinitive − ن."
+     }
+    },
+    {
+     "id": "a1.ef2.a.yest",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "'yesterday' is:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دیروز",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "امروز",
+       "lang": "fa",
+       "why": {
+        "en": "today"
+       }
+      },
+      {
+       "id": "c",
+       "text": "فردا",
+       "lang": "fa",
+       "why": {
+        "en": "tomorrow"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "diruz."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "infinitive − ن = past stem"
+    },
+    {
+     "en": "+ م/ی/—/یم/ید/ند"
+    },
+    {
+     "en": "negative نـ: نرفتم"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Persian forms; check negative prefix vowel (na-/ne-)."
+ }
+}

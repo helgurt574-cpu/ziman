@@ -67,6 +67,8 @@ export interface ReviewCard extends SrsState {
   refId: string;
   front?: string;
   back?: string;
+  /** Kendi içeriğim: cihazdaki ses dosyası (assets tablosunda) */
+  audioAsset?: string;
   createdAt: number;
   scheduler: string;
 }

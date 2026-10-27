@@ -91,7 +91,7 @@ const tr = {
     inMinutes_one: '{{count}} dk', inMinutes_other: '{{count}} dk', inDays_one: '{{count}} gün', inDays_other: '{{count}} gün',
     empty: 'Henüz tekrar kartın yok. Bir ders bitirdiğinde ya da kelime eklediğinde kartlar burada görünür.',
     allDone: 'Şimdilik bekleyen kart yok.', next: 'Sıradaki kart: {{date}}.',
-    importExport: 'İçe / dışa aktar', ioHelp: 'Kartlarını CSV ya da JSON olarak dışa aktarabilirsin. CSV içe aktarmada ilk sütun ön yüz, ikinci sütun arka yüzdür.',
+    importExport: 'İçe / dışa aktar', ioHelp: 'Kartlarını CSV ya da JSON olarak dışa aktarabilirsin. Kendi içeriğini de ekleyebilirsin: CSV (front,back,audio sütunları) ya da içinde bir CSV ve MP3 dosyaları olan bir ZIP. Sesler yalnız bu cihazda saklanır.', importFailed: 'Dosya okunamadı: ZIP içinde bir CSV dosyası olmalı.', playOwn: 'Kendi sesin', importedAudio_one: '{{count}} ses dosyası eklendi.', importedAudio_other: '{{count}} ses dosyası eklendi.',
     imported_one: '{{count}} kart eklendi.', imported_other: '{{count}} kart eklendi.',
     ankiNote: 'Anki .apkg desteği lisans ve teknik değerlendirme sonrasına bırakıldı; Anki CSV içe aktarmayı destekler.',
   },

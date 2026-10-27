@@ -1,0 +1,627 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a1.u2.l1",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Yesterday: ذَهَبْتُ، أَكَلْتُ"
+ },
+ "objective": {
+  "en": "The Arabic perfect (الماضي): the base form means 'he did' (كَتَبَ 'he wrote'); the person is a SUFFIX: كَتَبْتُ 'I wrote'. In the imperfect it was a prefix (أَكْتُبُ)."
+ },
+ "outcomes": [
+  {
+   "en": "I can tell ذَهَبْتُ / ذَهَبْتَ / ذَهَبَ / ذَهَبَتْ apart."
+  },
+  {
+   "en": "I can talk about yesterday."
+  },
+  {
+   "en": "I can make it negative: ما ذَهَبْتُ."
+  }
+ ],
+ "estimatedMinutes": 30,
+ "difficulty": 4,
+ "prerequisites": [
+  "en-ar.a1.u1.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.dhahabtu",
+  "ar.akaltu",
+  "ar.qaratu",
+  "ar.katabtu",
+  "ar.sharibtu",
+  "ar.amiltu"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "Imperfect"
+   },
+   "points": [
+    {
+     "en": "أَذْهَبُ = I go (prefix أَ-)"
+    },
+    {
+     "en": "أَمْسِ = yesterday"
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "The perfect"
+   },
+   "paragraphs": [
+    {
+     "en": "The base form is 'he did': كَتَبَ (kataba) 'he wrote', ذَهَبَ (dhahaba) 'he went'. Dictionaries list verbs this way."
+    },
+    {
+     "en": "Person suffixes: -tu I (katabtu), -ta you m. (katabta), -ti you f. (katabti), — he (kataba), -at she (katabat), -nā we (katabnā)."
+    },
+    {
+     "en": "English marks the past with -ed or irregular forms (went, ate) but not the person: I went, she went. Arabic marks both in one word."
+    },
+    {
+     "en": "Negative: ما + perfect: ما ذَهَبْتُ 'I didn't go'. Formal writing also uses لَمْ + imperfect (لَمْ أَذْهَبْ), introduced later."
+    }
+   ],
+   "callout": {
+    "en": "I wrote = katab-TU · she wrote = katab-AT"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.dhahabtu"
+    },
+    {
+     "entryId": "ar.akaltu"
+    },
+    {
+     "entryId": "ar.qaratu"
+    },
+    {
+     "entryId": "ar.katabtu"
+    },
+    {
+     "entryId": "ar.sharibtu"
+    },
+    {
+     "entryId": "ar.amiltu"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Yesterday"
+   },
+   "sentences": [
+    {
+     "id": "a1.ea2.dhahabtu",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "ذَهَبْ",
+       "role": "root"
+      },
+      {
+       "text": "تُ",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "إِلَى",
+       "role": "preposition"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "السُّوقِ",
+       "role": "place"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "أَمْسِ",
+       "role": "time"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Yesterday I went to the market. (dhahabtu ilā s-sūqi amsi)"
+     }
+    },
+    {
+     "id": "a1.ea2.akalat",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَكَلَ",
+       "role": "root"
+      },
+      {
+       "text": "تْ",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "أُخْتِي",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "الخُبْزَ",
+       "role": "object"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "My sister ate the bread. (akalat ukhtī l-khubza)"
+     },
+     "literal": {
+      "en": "ate-she my-sister the-bread"
+     }
+    },
+    {
+     "id": "a1.ea2.neg",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "ما",
+       "role": "negation"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "شَرِبْ",
+       "role": "root"
+      },
+      {
+       "text": "تُ",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "القَهْوَةَ",
+       "role": "object"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I didn't drink the coffee. (mā sharibtu l-qahwata)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Reading (no audio)"
+   },
+   "exercises": [
+    {
+     "id": "a1.ea2.listen",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Who is كَتَبَتْ (katabat)?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "she wrote",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I wrote",
+       "lang": "en",
+       "why": {
+        "en": "'I' = -tu: katabtu."
+       }
+      },
+      {
+       "id": "c",
+       "text": "he wrote",
+       "lang": "en",
+       "why": {
+        "en": "'he' = kataba."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "-at = she."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1.ea2.read.ate",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Which is 'I ate'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَكَلْتُ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "آكُلُ",
+       "lang": "ar",
+       "why": {
+        "en": "That's imperfect: I eat."
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَكَلَ",
+       "lang": "ar",
+       "why": {
+        "en": "That's 'he ate'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "akaltu."
+     }
+    },
+    {
+     "id": "a1.ea2.read.neg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Which is 'I didn't go'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ما ذَهَبْتُ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "لا ذَهَبْتُ",
+       "lang": "ar",
+       "why": {
+        "en": "لا goes with the imperfect; the perfect takes ما."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ذَهَبْتُ ما",
+       "lang": "ar",
+       "why": {
+        "en": "ما comes first."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "mā dhahabtu."
+     }
+    },
+    {
+     "id": "a1.ea2.translit",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ar-Latn",
+     "prompt": {
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "sharibtu"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "شَرِبْتُ = sharib-tu."
+     },
+     "stimulus": {
+      "text": "شَرِبْتُ",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Tell about yesterday using the transliteration."
+   },
+   "prompts": [
+    {
+     "text": "أَمْسِ أَكَلْتُ الخُبْزَ وَشَرِبْتُ الشَّايَ وَذَهَبْتُ إِلَى العَمَلِ.",
+     "lang": "ar",
+     "translation": {
+      "en": "amsi akaltu l-khubza wa-sharibtu sh-shāya wa-dhahabtu ilā l-ʿamali. (Yesterday I ate bread, drank tea and went to work.)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a1.ea2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "en": "Build: 'I went to work.'"
+     },
+     "tiles": [
+      "ذَهَبْتُ",
+      "إِلَى",
+      "العَمَلِ",
+      "أَذْهَبُ"
+     ],
+     "answers": [
+      [
+       "ذَهَبْتُ",
+       "إِلَى",
+       "العَمَلِ"
+      ]
+     ],
+     "explanation": {
+      "en": "dhahabtu ilā l-ʿamali."
+     },
+     "stimulus": {
+      "text": "I went to work.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "a1.ea2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "ذَهَبْتُ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "I went",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "قَرَأْتُ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "I read",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "شَرِبْتُ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "I drank",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "عَمِلْتُ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "I worked",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "past"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "a1.ea2.a.we",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'We went' is:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ذَهَبْنَا",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ذَهَبْتُ",
+       "lang": "ar",
+       "why": {
+        "en": "-tu = I."
+       }
+      },
+      {
+       "id": "c",
+       "text": "نَذْهَبُ",
+       "lang": "ar",
+       "why": {
+        "en": "That's imperfect: we go."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "-nā = we."
+     }
+    },
+    {
+     "id": "a1.ea2.a.suffix",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In the Arabic perfect the person is shown by a suffix."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: katab-tu."
+     }
+    },
+    {
+     "id": "a1.ea2.a.she",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'She drank' is:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شَرِبَتْ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "شَرِبَ",
+       "lang": "ar",
+       "why": {
+        "en": "That's 'he drank'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "شَرِبْتُ",
+       "lang": "ar",
+       "why": {
+        "en": "-tu = I."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "sharibat."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "فَعَلَ = he did (base form)"
+    },
+    {
+     "en": "-tu I · -ta you · -at she · -nā we"
+    },
+    {
+     "en": "ما + perfect = not"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Fully vocalised MSA; mā + perfect taught as negative (lam deferred). Review by an Arabic teacher."
+ }
+}

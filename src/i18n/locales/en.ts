@@ -93,7 +93,7 @@ const en: Messages = {
     inMinutes_one: '{{count}} min', inMinutes_other: '{{count}} min', inDays_one: '{{count}} day', inDays_other: '{{count}} days',
     empty: 'No review cards yet. Finish a lesson or add words and they will show up here.',
     allDone: 'Nothing due right now.', next: 'Next card: {{date}}.',
-    importExport: 'Import / export', ioHelp: 'Export your cards as CSV or JSON. When importing CSV, column 1 is the front and column 2 the back.',
+    importExport: 'Import / export', ioHelp: 'Export your cards as CSV or JSON. You can also add your own content: a CSV (columns front,back,audio) or a ZIP containing a CSV plus MP3 files. Audio is stored only on this device.', importFailed: 'Could not read the file: a ZIP must contain a CSV file.', playOwn: 'Your audio', importedAudio_one: '{{count}} audio file added.', importedAudio_other: '{{count}} audio files added.',
     imported_one: '{{count}} card added.', imported_other: '{{count}} cards added.',
     ankiNote: 'Anki .apkg support is pending licence and technical review; Anki can import CSV.',
   },

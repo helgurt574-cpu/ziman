@@ -114,6 +114,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 5 · 1. Günler | Monday…Sunday (büyük harf; gezegen/tanrı adları ↔ Arapça sayı adları); Wednesday'de sessiz d; It's Monday (is gerekli) | |
 | | Ünite 5 · 2. Saat | What time is it? — It's three o'clock (**sıra sayısı değil: three, not third**); half past three (yarım önce); o'clock yalnız tam saatte | |
 | | **A1** · Unit 1 · 1. يومي | المضارع العربي ↔ present simple (عادة) / present continuous (الآن); الضمير إلزامي; ‎-s مع he/she; don't / am not | |
+| | **A1** · Unit 2 · 1. أمس | -ed / went, ate, saw…; **no person endings** (I went = she went ↔ ذهبتُ/ذهبتْ); didn't + base (not didn't went) | |
 | Türkçe → Arapça | 1. İlk harfler ve harekeler | üstün/esre/ötre/cezm; noktalar (ب ت ث ن ي); ث = th; Türkçedeki Arapça kelimeler | |
 | | 2. ج ح خ / د ذ ر ز | iki harf ailesi; ذ = /ð/; şedde; الْ ve وَ; dar, rical, zeytin bağlantıları | |
 | | 3. Kalın sesler | ص ض ط ظ (ince/kalın eşler), ع غ ق; sabır, tabip, ilim, kalem | |
@@ -189,6 +190,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Unit 5 · 1. Days of the week | al-aḥad 'the first' … al-khamīs (5); al-jumuʿa 'gathering'; as-sabt ~ Sabbath; al-yawm / ghadan / amsi | |
 | | Unit 5 · 2. What time is it? | kami s-sāʿa?; ordinal hours (as-sāʿatu th-thālitha = 'the third hour'); wa-n-niṣf; ṣabāḥan / masāʾan | |
 | | **A1** · Unit 1 · 1. My day | imperfect: person as prefix (أَ/تَ/يَ/نَ) vs English pronoun; triliteral roots; stem vowel; آكُلُ; negative لا | |
+| | **A1** · Unit 2 · 1. Yesterday | perfect: person as **suffix** (katab-tu) vs imperfect prefix; English marks tense, not person; negative ما | |
 | İngilizce → Farsça | 1–3 | yazılmayan kısa ünlüler, pajamas; چ ژ گ, شاه/checkmate, bazaar; aynı sesi yazan harfler | **32/32** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | خوب-م ↔ 'I am'; noun-first greetings; haft ~ hepta, dah ~ decem; ۱–۱۰ | |
 | | Unit 2 · 3. Introductions | اسم شما چیست؟ — اسم من ... است; ezafe esm-e man; verb last; شما/تو | |
@@ -199,6 +201,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Unit 5 · 1. Days of the week | week starts on šanbe; do-šanbe = 'two after Saturday'; jom'e; emruz čand-šanbe ast? | |
 | | Unit 5 · 2. What time is it? | sâ'at čand ast?; se o nim = 'three and a half'; sobh, zohr, asr, šab | |
 | | **A1** · Unit 1 · 1. My day | می‌ + stem + ending; ZWNJ; learn stems in pairs (رفتن / رو); negative نمی‌; colloquial miram | |
+| | **A1** · Unit 2 · 1. Yesterday | past stem = infinitive − ن (no irregulars, unlike went/ate); رفتم; 3sg no ending; negative نـ | |
 | Arapça → Türkçe | Ünite 1 · 1. Sekiz ünlü ve özel harfler | ünlüler yazılır (Arapçada 3 kısa hareke yazılmaz); **p ≠ b, v ≠ f**; ç = تش, c = ج, ş = ش, g = Mısır cimi, ğ; çay = شاي | |
 | | Ünite 1 · 2. Tanıdık harfler ve Arapça kökenli kelimeler | ح/خ → h, ق → k, ص → s, ط → t, ع düşer (حساب → hesap, ساعة → saat); -lar/-ler | **29/29** |
 | | Ünite 2 · 1. Selamlaşma | Merhaba, Selamünaleyküm, teşekkür (تشكّر); **nasılsın cinsiyetsiz**; Hoş geldin — Hoş bulduk; Hoşça kal (giden) / Güle güle (kalan) | |
@@ -208,6 +211,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 4 · 1–2. Yiyecek; Lokanta | **fiil sonda** (Ekmek istiyorum ↔ أريد خبزًا), -an yok; olumsuzluk fiilin içinde (iste-me-yorum ↔ لا أريد); Acıktım; on bir…yirmi düzenli; lütfen ← لطفًا, hesap ← حساب; iki çay (tekil) | |
 | | Ünite 5 · 1–2. Günler; Saat | cuma ← الجمعة, cumartesi = cuma-ertesi; çarşamba/perşembe 'dördüncü/beşinci' (الأربعاء/الخميس gibi); Bugün pazartesi (fiilsiz, Arapça isim cümlesi gibi); **Saat üç — sıra sayısı değil** (الثالثة'nın tersine); buçuk | |
 | | **A1** · Ünite 1 · 1. يومي | -(i)yor: Arapçada kişi başta (أَقرأ) ↔ Türkçede sonda (okuyor-um); Türkçede cinsiyet yok (okuyor = يقرأ/تقرأ); ünlü uyumu; -m- olumsuz | |
+| | **A1** · Ünite 2 · 1. أمس | -di/-ti; ذهبْ-تُ ↔ git-ti-m (iki dilde de kişi sonda); cinsiyet yok (gitti = ذهب/ذهبت); olumsuz -me- | |
 | Farsça → Türkçe | Ünite 1 · 1. Sekiz ünlü ve tanıdık harfler | Farsçada kısa ünlüler yazılmaz, Türkçede hepsi yazılır; a kısa (â değil); **p ç j g Farsçada da var**; çay, pencere, peynir | |
 | | Ünite 1 · 2. Diğer harfler ve ünlü uyumu | bir ses bir harf (s = س ث ص, z = ز ذ ض ظ, h = ه ح); oda ↔ اتاق (Türkçeden Farsçaya); -lar/-ler | **29/29** |
 | | Ünite 2 · 1. Selamlaşma | iyi-yim ↔ خوب-م; hoş geldin ↔ خوش آمدی (hoş = خوش); Hoş bulduk; Hoşça kal / Güle güle | |
