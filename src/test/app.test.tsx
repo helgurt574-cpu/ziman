@@ -156,8 +156,8 @@ describe('ekranlar ve erişilebilirlik', () => {
     await screen.findByRole('heading', { name: 'Bütün kurslar' });
     const cells = view.container.querySelectorAll('.pair-cell');
     expect(cells).toHaveLength(30);
-    expect(view.container.querySelectorAll('.pair-cell.available')).toHaveLength(11);
-    expect(view.container.querySelectorAll('.pair-cell.planned')).toHaveLength(19);
+    expect(view.container.querySelectorAll('.pair-cell.available')).toHaveLength(12);
+    expect(view.container.querySelectorAll('.pair-cell.planned')).toHaveLength(18);
   });
 
   it('içeriği olmayan seviyeler tamamlanmış gibi gösterilmez', async () => {

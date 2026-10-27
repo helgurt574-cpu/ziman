@@ -1,0 +1,778 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-tr.a0.u1.l2",
+ "courseId": "ar-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "الحروف المألوفة والكلمات العربية في التركية",
+  "en": "Familiar letters and Arabic words in Turkish"
+ },
+ "objective": {
+  "ar": "أن تكمل الأبجدية التركية بالحروف المألوفة (b d f h k l m n r s t y z)، وتفهم كيف تغيّرت الكلمات العربية في التركية (حساب ← hesap، قلم ← kalem)، وتتعلّم توافق أحرف العلّة: ‑lar / ‑ler.",
+  "en": "Complete the alphabet; Arabic loanwords; vowel harmony."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف حروف الأبجدية التركية التسعة والعشرين.",
+   "en": "I know all 29 letters."
+  },
+  {
+   "ar": "أقرأ: kitap، hesap، saat، merhaba.",
+   "en": "I read Arabic loanwords."
+  },
+  {
+   "ar": "أجمع: kitaplar، evler.",
+   "en": "I form plurals."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-tr.a0.u1.l1"
+ ],
+ "targetLetters": [
+  "tr-b",
+  "tr-d",
+  "tr-f",
+  "tr-h",
+  "tr-k",
+  "tr-l",
+  "tr-m",
+  "tr-n",
+  "tr-r",
+  "tr-s",
+  "tr-t",
+  "tr-y",
+  "tr-z"
+ ],
+ "targetWords": [
+  "tr.kitap",
+  "tr.hesap",
+  "tr.saat",
+  "tr.merhaba",
+  "tr.ev",
+  "tr.el",
+  "tr.yol",
+  "tr.okul"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدرس السابق",
+    "en": "From the last lesson"
+   },
+   "points": [
+    {
+     "ar": "ثمانية أحرف علّة؛ p ≠ b؛ ç = تش.",
+     "en": "Eight vowels; p ≠ b."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "كلماتك العربية في التركية",
+    "en": "Your Arabic words in Turkish"
+   },
+   "paragraphs": [
+    {
+     "ar": "بقية الحروف قريبة من العربية: b ب، d د، f ف، h هـ، k ك، l ل، m م، n ن، r ر (مرقّقة)، s س، t ت، y ي، z ز.",
+     "en": "Remaining letters."
+    },
+    {
+     "ar": "التركية ليس فيها ح ع خ ق ص ط ض ظ، فتُكتب الكلمات العربية بأقرب حرف: ح وخ ← h (حساب ← hesap)، ق ← k (قلم ← kalem)، ص ← s (صبر ← sabır)، ط ← t، والعين تسقط غالبًا (ساعة ← saat). والتاء المربوطة تصير t أو تسقط.",
+     "en": "How Arabic sounds were adapted."
+    },
+    {
+     "ar": "توافق أحرف العلّة: اللواحق تتبع آخر حرف علّة في الكلمة. الجمع ‑lar بعد a ı o u، و‑ler بعد e i ö ü: kitap ← kitaplar، ev ← evler.",
+     "en": "Vowel harmony: -lar / -ler."
+    }
+   ],
+   "callout": {
+    "ar": "حساب ← hesap · كتاب ← kitap · ساعة ← saat",
+    "en": "Arabic → Turkish"
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "ar": "الحروف المألوفة",
+    "en": "Familiar letters"
+   },
+   "letters": [
+    {
+     "letterId": "tr-b",
+     "relation": "same",
+     "note": {
+      "ar": "ب.",
+      "en": "ب"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-d",
+     "relation": "same",
+     "note": {
+      "ar": "د.",
+      "en": "د"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-f",
+     "relation": "same",
+     "note": {
+      "ar": "ف.",
+      "en": "ف"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-h",
+     "relation": "similar",
+     "note": {
+      "ar": "هـ، وتكتب أيضًا مكان ح وخ: hesap.",
+      "en": "h"
+     },
+     "words": [
+      "tr.hesap"
+     ]
+    },
+    {
+     "letterId": "tr-k",
+     "relation": "similar",
+     "note": {
+      "ar": "ك، وتكتب أيضًا مكان ق: kitap، kalem.",
+      "en": "k"
+     },
+     "words": [
+      "tr.kitap"
+     ]
+    },
+    {
+     "letterId": "tr-l",
+     "relation": "same",
+     "note": {
+      "ar": "ل.",
+      "en": "ل"
+     },
+     "words": [
+      "tr.el",
+      "tr.yol"
+     ]
+    },
+    {
+     "letterId": "tr-m",
+     "relation": "same",
+     "note": {
+      "ar": "م: merhaba.",
+      "en": "م"
+     },
+     "words": [
+      "tr.merhaba"
+     ]
+    },
+    {
+     "letterId": "tr-n",
+     "relation": "same",
+     "note": {
+      "ar": "ن.",
+      "en": "ن"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-r",
+     "relation": "similar",
+     "note": {
+      "ar": "راء مرقّقة خفيفة.",
+      "en": "light r"
+     },
+     "words": [
+      "tr.merhaba"
+     ]
+    },
+    {
+     "letterId": "tr-s",
+     "relation": "similar",
+     "note": {
+      "ar": "س، وتكتب مكان ص: saat، sabır.",
+      "en": "s"
+     },
+     "words": [
+      "tr.saat"
+     ]
+    },
+    {
+     "letterId": "tr-t",
+     "relation": "similar",
+     "note": {
+      "ar": "ت، وتكتب مكان ط.",
+      "en": "t"
+     },
+     "words": [
+      "tr.saat"
+     ]
+    },
+    {
+     "letterId": "tr-y",
+     "relation": "same",
+     "note": {
+      "ar": "ي (حرف صامت دائمًا): yol.",
+      "en": "y"
+     },
+     "words": [
+      "tr.yol"
+     ]
+    },
+    {
+     "letterId": "tr-z",
+     "relation": "same",
+     "note": {
+      "ar": "ز.",
+      "en": "ز"
+     },
+     "words": []
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "كلمات",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.kitap"
+    },
+    {
+     "entryId": "tr.hesap"
+    },
+    {
+     "entryId": "tr.saat"
+    },
+    {
+     "entryId": "tr.merhaba"
+    },
+    {
+     "entryId": "tr.ev"
+    },
+    {
+     "entryId": "tr.el"
+    },
+    {
+     "entryId": "tr.yol"
+    },
+    {
+     "entryId": "tr.okul"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "الجمع",
+    "en": "Plurals"
+   },
+   "sentences": [
+    {
+     "id": "s.ar-tr.kitaplar",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "kitap",
+       "role": "root"
+      },
+      {
+       "text": "lar",
+       "role": "suffix"
+      }
+     ],
+     "translations": {
+      "ar": "كتب",
+      "en": "books"
+     },
+     "note": {
+      "ar": "آخر حرف علّة a ← ‑lar.",
+      "en": "a → -lar."
+     }
+    },
+    {
+     "id": "s.ar-tr.evler",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "ev",
+       "role": "root"
+      },
+      {
+       "text": "ler",
+       "role": "suffix"
+      }
+     ],
+     "translations": {
+      "ar": "بيوت",
+      "en": "houses"
+     },
+     "note": {
+      "ar": "e ← ‑ler.",
+      "en": "e → -ler."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "at2.listen.hesap",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي كلمة؟",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "hesap",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hesap",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "hesab",
+       "lang": "tr",
+       "why": {
+        "ar": "في التركية تصير ب الأخيرة p: hesap.",
+        "en": "Final b → p."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kitap",
+       "lang": "tr",
+       "why": {
+        "ar": "kitap = كتاب.",
+        "en": "book."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "hesap = حساب.",
+      "en": "bill/account."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "at2.read.saat",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "saat أصلها العربي:",
+      "en": "The Arabic source of saat:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ساعة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "سعادة",
+       "lang": "ar",
+       "why": {
+        "ar": "لا.",
+        "en": "No."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سطر",
+       "lang": "ar",
+       "why": {
+        "ar": "لا.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "ساعة ← saat (العين سقطت).",
+      "en": "sāʿa."
+     }
+    },
+    {
+     "id": "at2.type.plural",
+     "type": "type_answer",
+     "skill": "grammar",
+     "mode": "fill_blank",
+     "lang": "tr",
+     "prompt": {
+      "ar": "اجمع: yol ← ?",
+      "en": "Plural of yol?"
+     },
+     "answers": [
+      "yollar"
+     ],
+     "nearMisses": [
+      {
+       "answer": "yoller",
+       "why": {
+        "ar": "o حرف علّة خلفي ← ‑lar."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ar": "o ← ‑lar: yollar.",
+      "en": "yollar."
+     },
+     "stimulus": {
+      "text": "yol → ?",
+      "lang": "tr"
+     }
+    },
+    {
+     "id": "at2.build.kitap",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "tr",
+     "prompt": {
+      "ar": "اكتب kitap.",
+      "en": "Write kitap."
+     },
+     "tiles": [
+      "p",
+      "a",
+      "t",
+      "i",
+      "k",
+      "b"
+     ],
+     "answers": [
+      [
+       "k",
+       "i",
+       "t",
+       "a",
+       "p"
+      ]
+     ],
+     "explanation": {
+      "ar": "k-i-t-a-p؛ ب الأخيرة صارت p.",
+      "en": "Final b → p."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "النطق",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "استمع وسجّل وقارن.",
+    "en": "Listen, record, compare."
+   },
+   "prompts": [
+    {
+     "text": "Merhaba! kitap, kitaplar; ev, evler.",
+     "lang": "tr",
+     "translation": {
+      "ar": "مرحبًا! كتاب، كتب؛ بيت، بيوت.",
+      "en": "Hello! book(s), house(s)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى التركية",
+    "en": "Arabic → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "at2.tt.book",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ar": "اكتب بالتركية: «كتاب».",
+      "en": "Write 'book'."
+     },
+     "answers": [
+      "kitap"
+     ],
+     "nearMisses": [
+      {
+       "answer": "kitab",
+       "why": {
+        "ar": "في التركية: kitap (p في الآخر)."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ar": "kitap.",
+      "en": "kitap."
+     },
+     "stimulus": {
+      "text": "كتاب",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من التركية إلى العربية",
+    "en": "Turkish → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "at2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "ev",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "بيت",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "el",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "يد",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "yol",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "طريق",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "okul",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "مدرسة",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "ev، el، yol، okul.",
+      "en": "house, hand, road, school."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "at2.a.plural",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "جمع okul:",
+      "en": "Plural of okul:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "okullar",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "okuller",
+       "lang": "tr",
+       "why": {
+        "ar": "u حرف خلفي ← ‑lar.",
+        "en": "u → -lar."
+       }
+      },
+      {
+       "id": "c",
+       "text": "okulat",
+       "lang": "tr",
+       "why": {
+        "ar": "لا جمع مؤنث سالم في التركية.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "okullar.",
+      "en": "okullar."
+     }
+    },
+    {
+     "id": "at2.a.h",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ar": "بأي حرف تُكتب ح العربية في hesap؟",
+      "en": "Which letter writes Arabic ḥ in hesap?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "h",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "k",
+       "lang": "tr",
+       "why": {
+        "ar": "k تُكتب مكان ق.",
+        "en": "k for q."
+       }
+      },
+      {
+       "id": "c",
+       "text": "—",
+       "lang": "und",
+       "why": {
+        "ar": "بل h.",
+        "en": "h."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "ح ← h.",
+      "en": "h."
+     }
+    },
+    {
+     "id": "at2.a.harmony",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صواب أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "لاحقة الجمع في التركية تتغيّر حسب آخر حرف علّة في الكلمة.",
+      "en": "The plural suffix depends on the last vowel."
+     },
+     "answer": true,
+     "explanation": {
+      "ar": "صحيح: ‑lar / ‑ler.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "29 حرفًا: الآن تعرفها كلها.",
+     "en": "all 29 letters"
+    },
+    {
+     "ar": "ح/خ ← h · ق ← k · ص ← s · ط ← t · ع تسقط",
+     "en": "Arabic sounds in Turkish"
+    },
+    {
+     "ar": "‑lar بعد a ı o u · ‑ler بعد e i ö ü",
+     "en": "vowel harmony"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Loanword sound-correspondence rules are simplified (e.g. ض, ظ, final b→p) and should be checked by an Arabic-speaking Turkish teacher."
+ }
+}

@@ -1,0 +1,808 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-tr.a0.u1.l1",
+ "courseId": "ar-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "ثمانية أحرف علّة وحروف خاصة",
+  "en": "Eight vowels and special letters"
+ },
+ "objective": {
+  "ar": "أن تقرأ التركية من اليسار إلى اليمين، وتعرف أحرف العلّة الثمانية المكتوبة دائمًا، وحروف p و v و ç و c و ş و g و ğ و j، وتميّز p من b.",
+  "en": "Read left to right; the eight written vowels; p v ç c ş g ğ j; p ≠ b."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف أن التركية تكتب كل الحركات حروفًا: a e ı i o ö u ü.",
+   "en": "I know the eight vowels."
+  },
+  {
+   "ar": "أنطق p غير b، و v غير f.",
+   "en": "I tell p from b and v from f."
+  },
+  {
+   "ar": "أقرأ: çay، göz، süt، kız، gün.",
+   "en": "I read first words."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [],
+ "targetLetters": [
+  "tr-a",
+  "tr-e",
+  "tr-idotless",
+  "tr-i",
+  "tr-o",
+  "tr-oe",
+  "tr-u",
+  "tr-ue",
+  "tr-p",
+  "tr-v",
+  "tr-cc",
+  "tr-c",
+  "tr-ss",
+  "tr-g",
+  "tr-gg",
+  "tr-j"
+ ],
+ "targetWords": [
+  "tr.cay",
+  "tr.goz",
+  "tr.sut",
+  "tr.kiz",
+  "tr.gun",
+  "tr.dag",
+  "tr.agac"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "ما تعرفه مسبقًا",
+    "en": "What you already know"
+   },
+   "points": [
+    {
+     "ar": "تعرف كلمات تركية كثيرة من أصل عربي: kitap (كتاب)، saat (ساعة)، hesap (حساب)، merhaba (مرحبًا).",
+     "en": "Turkish has many Arabic loanwords."
+    },
+    {
+     "ar": "تُكتب التركية بالحروف اللاتينية منذ 1928، من اليسار إلى اليمين.",
+     "en": "Latin script since 1928, LTR."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "الحركات تُكتب",
+    "en": "Vowels are written"
+   },
+   "paragraphs": [
+    {
+     "ar": "في العربية ثلاث حركات قصيرة لا تُكتب عادةً. في التركية ثمانية أحرف علّة، وتُكتب كلها دائمًا: a e ı i o ö u ü. لذلك تُقرأ الكلمة التركية كما تُكتب تمامًا.",
+     "en": "Eight vowels, always written."
+    },
+    {
+     "ar": "a مثل الفتحة، i مثل الكسرة، u مثل الضمة، e مثل الفتحة المُمالة (كما في «بيت» باللهجات). أما ı (بلا نقطة) و ö و ü فلا مقابل لها في العربية: ı تُنطق من وسط الفم بشفتين غير مدوّرتين، و ö و ü مثل e و i مع تدوير الشفتين.",
+     "en": "Vowel correspondences."
+    },
+    {
+     "ar": "انتبه إلى p و v: ليستا في العربية الفصحى. p ليست b: pas ≠ bas. و v ليست f.",
+     "en": "p ≠ b, v ≠ f."
+    },
+    {
+     "ar": "ç = «تش» (çay = شاي)، c = الجيم الفصيحة (cam)، ş = ش، g = جيم مصرية دائمًا (göz)، j = ژ كما في «جورنال» الفرنسية، ğ لا تُنطق تقريبًا وتطيل الحرف قبلها: dağ = «داا».",
+     "en": "ç c ş g ğ j."
+    }
+   ],
+   "callout": {
+    "ar": "çay = شاي — وهي الكلمة نفسها!",
+    "en": "çay = tea"
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "ar": "الحروف",
+    "en": "Letters"
+   },
+   "letters": [
+    {
+     "letterId": "tr-a",
+     "relation": "similar",
+     "note": {
+      "ar": "مثل الفتحة: dağ.",
+      "en": "like fatḥa"
+     },
+     "words": [
+      "tr.dag"
+     ]
+    },
+    {
+     "letterId": "tr-e",
+     "relation": "different",
+     "note": {
+      "ar": "فتحة ممالة، مثل e في bed.",
+      "en": "like English e"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-idotless",
+     "relation": "different",
+     "note": {
+      "ar": "لا مقابل لها: صوت من وسط الفم بلا تدوير: kız.",
+      "en": "no Arabic equivalent"
+     },
+     "words": [
+      "tr.kiz"
+     ]
+    },
+    {
+     "letterId": "tr-i",
+     "relation": "similar",
+     "note": {
+      "ar": "مثل الكسرة/الياء: iyi.",
+      "en": "like kasra"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-o",
+     "relation": "different",
+     "note": {
+      "ar": "o قصيرة نقية (كما في «يوم» باللهجات).",
+      "en": "pure o"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-oe",
+     "relation": "different",
+     "note": {
+      "ar": "e مع تدوير الشفتين: göz.",
+      "en": "rounded e"
+     },
+     "words": [
+      "tr.goz"
+     ]
+    },
+    {
+     "letterId": "tr-u",
+     "relation": "similar",
+     "note": {
+      "ar": "مثل الضمة/الواو.",
+      "en": "like ḍamma"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-ue",
+     "relation": "different",
+     "note": {
+      "ar": "i مع تدوير الشفتين: süt، gün.",
+      "en": "rounded i"
+     },
+     "words": [
+      "tr.sut",
+      "tr.gun"
+     ]
+    },
+    {
+     "letterId": "tr-p",
+     "relation": "different",
+     "note": {
+      "ar": "ليست b! pas ≠ bas.",
+      "en": "not b"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-v",
+     "relation": "different",
+     "note": {
+      "ar": "ليست f.",
+      "en": "not f"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-cc",
+     "relation": "different",
+     "note": {
+      "ar": "«تش»: çay.",
+      "en": "ch"
+     },
+     "words": [
+      "tr.cay",
+      "tr.agac"
+     ]
+    },
+    {
+     "letterId": "tr-c",
+     "relation": "same",
+     "note": {
+      "ar": "الجيم الفصيحة.",
+      "en": "ج"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-ss",
+     "relation": "same",
+     "note": {
+      "ar": "ش.",
+      "en": "ش"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-g",
+     "relation": "different",
+     "note": {
+      "ar": "جيم مصرية دائمًا: göz، gün.",
+      "en": "hard g"
+     },
+     "words": [
+      "tr.goz",
+      "tr.gun"
+     ]
+    },
+    {
+     "letterId": "tr-gg",
+     "relation": "different",
+     "note": {
+      "ar": "لا تُنطق تقريبًا وتطيل ما قبلها: dağ، ağaç.",
+      "en": "soft g"
+     },
+     "words": [
+      "tr.dag",
+      "tr.agac"
+     ]
+    },
+    {
+     "letterId": "tr-j",
+     "relation": "different",
+     "note": {
+      "ar": "ژ، نادرة: jet، jilet.",
+      "en": "zh"
+     },
+     "words": []
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "كلمات أولى",
+    "en": "First words"
+   },
+   "words": [
+    {
+     "entryId": "tr.cay",
+     "note": {
+      "ar": "الكلمة نفسها: شاي.",
+      "en": "Same word."
+     }
+    },
+    {
+     "entryId": "tr.goz"
+    },
+    {
+     "entryId": "tr.sut"
+    },
+    {
+     "entryId": "tr.kiz"
+    },
+    {
+     "entryId": "tr.gun"
+    },
+    {
+     "entryId": "tr.dag"
+    },
+    {
+     "entryId": "tr.agac"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "at1.listen.pas",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي كلمة؟",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "pas",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "pas",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "bas",
+       "lang": "tr",
+       "why": {
+        "ar": "سمعتَ p لا b: الشفتان تنفجران بلا صوت.",
+        "en": "You heard p."
+       }
+      },
+      {
+       "id": "c",
+       "text": "faz",
+       "lang": "tr",
+       "why": {
+        "ar": "f و z مختلفتان.",
+        "en": "Different."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "pas (صدأ) — p وليست b.",
+      "en": "p, not b."
+     }
+    },
+    {
+     "id": "at1.listen.kiz",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي كتابة صحيحة؟",
+      "en": "Listen. Which spelling?"
+     },
+     "audio": {
+      "text": "kız",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kız",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kiz",
+       "lang": "tr",
+       "why": {
+        "ar": "سمعتَ ı بلا نقطة، لا i.",
+        "en": "You heard ı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "köz",
+       "lang": "tr",
+       "why": {
+        "ar": "ö مدوّرة؛ سمعتَ ı.",
+        "en": "ö is rounded."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "kız = بنت.",
+      "en": "kız = girl."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "at1.read.cay",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ar": "كيف تُقرأ çay؟",
+      "en": "How is çay read?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "«تشاي»",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "«كاي»",
+       "lang": "ar",
+       "why": {
+        "ar": "ç = تش، لا ك.",
+        "en": "ç = ch."
+       }
+      },
+      {
+       "id": "c",
+       "text": "«ساي»",
+       "lang": "ar",
+       "why": {
+        "ar": "ç ليست s.",
+        "en": "Not s."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "çay = شاي.",
+      "en": "chay."
+     },
+     "stimulus": {
+      "text": "çay",
+      "lang": "tr"
+     }
+    },
+    {
+     "id": "at1.read.vowels",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ar": "كم حرف علّة في التركية؟",
+      "en": "How many vowels does Turkish have?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ثمانية",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ثلاثة",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا عدد الحركات القصيرة العربية.",
+        "en": "That is Arabic."
+       }
+      },
+      {
+       "id": "c",
+       "text": "خمسة",
+       "lang": "ar",
+       "why": {
+        "ar": "بل ثمانية: a e ı i o ö u ü.",
+        "en": "Eight."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "a e ı i o ö u ü.",
+      "en": "eight."
+     }
+    },
+    {
+     "id": "at1.build.gun",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "tr",
+     "prompt": {
+      "ar": "اكتب gün (يوم).",
+      "en": "Write gün."
+     },
+     "tiles": [
+      "n",
+      "ü",
+      "g",
+      "u",
+      "k"
+     ],
+     "answers": [
+      [
+       "g",
+       "ü",
+       "n"
+      ]
+     ],
+     "explanation": {
+      "ar": "g + ü + n. u بلا نقطتين حرف آخر.",
+      "en": "g + ü + n."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "النطق",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "استمع وسجّل صوتك وقارن. لا تُعطى درجة آلية.",
+    "en": "Listen, record, compare."
+   },
+   "prompts": [
+    {
+     "text": "çay, göz, süt, kız, gün",
+     "lang": "tr",
+     "translation": {
+      "ar": "شاي، عين، حليب، بنت، يوم",
+      "en": "tea, eye, milk, girl, day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى التركية",
+    "en": "Arabic → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "at1.tt.tea",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ar": "اكتب بالتركية: «شاي».",
+      "en": "Write 'tea' in Turkish."
+     },
+     "answers": [
+      "çay"
+     ],
+     "nearMisses": [
+      {
+       "answer": "cay",
+       "why": {
+        "ar": "استعمل ç (بالذيل) لا c."
+       }
+      }
+     ],
+     "keyboard": [
+      "ç"
+     ],
+     "explanation": {
+      "ar": "çay.",
+      "en": "çay."
+     },
+     "stimulus": {
+      "text": "شاي",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من التركية إلى العربية",
+    "en": "Turkish → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "at1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "göz",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "عين",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "süt",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "حليب",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "gün",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "يوم",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "dağ",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "جبل",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "göz، süt، gün، dağ.",
+      "en": "eye, milk, day, mountain."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "at1.a.p",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ar": "أي حرف لا يوجد في العربية الفصحى؟",
+      "en": "Which letter does MSA lack?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "p",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "ş",
+       "lang": "tr",
+       "why": {
+        "ar": "ş = ش.",
+        "en": "ş = sh."
+       }
+      },
+      {
+       "id": "c",
+       "text": "c",
+       "lang": "tr",
+       "why": {
+        "ar": "c = ج.",
+        "en": "c = j."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "p (وكذلك v و ç و g).",
+      "en": "p."
+     }
+    },
+    {
+     "id": "at1.a.gg",
+     "type": "true_false",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ar": "صواب أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "حرف ğ يُنطق مثل الغين العربية.",
+      "en": "ğ is pronounced like Arabic غ."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ: لا يُنطق تقريبًا ويطيل الحرف قبله.",
+      "en": "False."
+     }
+    },
+    {
+     "id": "at1.a.kiz",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ar": "اكتب بالتركية: «بنت».",
+      "en": "Write 'girl'."
+     },
+     "answers": [
+      "kız"
+     ],
+     "nearMisses": [
+      {
+       "answer": "kiz",
+       "why": {
+        "ar": "استعمل ı بلا نقطة: kız."
+       }
+      }
+     ],
+     "keyboard": [
+      "ı"
+     ],
+     "explanation": {
+      "ar": "kız — ı بلا نقطة.",
+      "en": "kız."
+     },
+     "stimulus": {
+      "text": "بنت",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "ثمانية أحرف علّة تُكتب دائمًا: a e ı i o ö u ü.",
+     "en": "eight vowels"
+    },
+    {
+     "ar": "p ≠ b · v ≠ f · ç = تش · c = ج · ş = ش · g = جيم مصرية · ğ صامتة تقريبًا",
+     "en": "consonants"
+    },
+    {
+     "ar": "çay = شاي",
+     "en": "tea"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Arabic vowel analogies (e as imāla, o as in dialects) are simplifications; an Arabic-speaking Turkish teacher should review."
+ }
+}
