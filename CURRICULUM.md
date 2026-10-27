@@ -97,6 +97,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 4 · 2. Lokantada | یازدە…بیست (-de); تکایە; ئەمە بە چەندە؟; حیساب = hesap; dinar | |
 | | Ünite 5 · 1. Günler | شەممە başlangıç; sayı + شەممە; هەینی; ئەمڕۆ، سبەینێ، دوێنێ | |
 | | Ünite 5 · 2. Saat kaç? | کاتژمێر چەندە؟ (kat + jimêr; سەعات da yaygın); کاتژمێر سێیە; و نیوە; بەیانی، نیوەڕۆ، ئێوارە، شەو | |
+| | **A1** · Ünite 1 · 1. Rojêkî min | şimdiki zaman دە + kök + kişi eki (دەخوێنم ↔ oku-yor-um: Soranî zamanı başa koyar); -ات (دەخوات); düzensiz دێم; olumsuz نا; کار دەکەم | |
 | Arapça → İngilizce | 1. P, B, F, V | yazı yönü, büyük/küçük harf, p≠b, v≠f | |
 | | 2. Kısa ünlüler | pen/pin, bed/bad; u = /ʌ/; c = k | |
 | | 3. th, sh, ch | th = ث/ذ, sh = ش, ch; h r l w y k; sıfat isimden önce | |
@@ -122,6 +123,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 4 · 2. Lokantada | أَحَدَ عَشَرَ، اِثْنَا عَشَرَ (İsnâaşeriyye)، عِشْرُونَ; مِنْ فَضْلِكَ/كِ; بِكَمْ هَذَا؟; 11–99 + tekil -an; حِسَاب = hesap | |
 | | Ünite 5 · 1. Günler | الْأَحَد…الْخَمِيس sayı köklerinden; الْجُمُعَة (cuma), السَّبْت (sebt); الْيَوْم، غَدًا، أَمْسِ | |
 | | Ünite 5 · 2. Saat kaç? | كَمِ السَّاعَةُ؟; **saat sıra sayısıyla** (السَّاعَةُ الثَّالِثَةُ = 'üçüncü saat'); وَالنِّصْفُ (nısıf); صَبَاحًا / مَسَاءً | |
+| | **A1** · Ünite 1 · 1. Yawmī | muzari: **kişi başta** (أَ/تَ/يَ/نَ) ↔ Türkçede sonda; üç harfli kök; aqraʾu/aktubu (kök ünlüsü); آكُلُ; olumsuz لا | |
 | Türkçe → Farsça | 1. Tanıdık kelimeler | yazılmayan kısa ünlüler; پ; â niteliği; **abdest = âb + dast** | |
 | | 2. چ ژ گ ve ilk cümle | Farsça ک/ی; sondaki ه = e; این ... است; Nevruz, mert, gül | |
 | | 3. Aynı sesi yazan harfler | s: ث س ص, z: ذ ز ض ظ, t: ت ط, h: ح ه, ğ: غ ق; ج خ ع ف; can, aşk, hamam | **32/32** |
@@ -134,6 +136,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 4 · 2. Lokantada | یازده…بیست (-dah); لطفاً = lütfen, حساب = hesap, تومان = tümen; چقدر است؟ | |
 | | Ünite 5 · 1. Günler | hafta شنبه ile başlar; sayı + شنبه; çarşamba ← چهارشنبه, perşembe ← پنجشنبه; امروز چندشنبه است؟ | |
 | | Ünite 5 · 2. Saat kaç? | ساعت چند است؟; ساعت سه است; و نیم (buçuk; 'nim'); صبح، ظهر، عصر، شب | |
+| | **A1** · Ünite 1 · 1. Yek ruz-e man | şimdiki zaman می‌ + kök + kişi eki (-am/-i/-ad…); yarım boşluk; kökler ezber (رفتن → رو); olumsuz نمی‌; konuşma biçimleri (miram) | |
 
 | İngilizce → Kurmancî | 3. The ezafe | roja baş, bavê min, diya min | |
 | | Unit 3 · 1. Family and colours | diya min, xwişka min; sêva sor / Sêv sor e | |
@@ -156,6 +159,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | 3. Greetings and introductions | Merhaba…İyi geceler; Hoş geldin/Hoş bulduk; Hoşça kal (giden) ↔ Güle güle (kalan) | |
 | | 1. Six special letters | c ç ş ğ ı ö ü, İ/I büyük harfleri | |
 | | 2. The other letters and vowel harmony | kalan 20 harf, -lar/-ler | **29/29** |
+| | **A1** · Unit 1 · 1. My day | -(i)yor: one word for "I am reading"; vowel harmony -ıyor/-iyor/-uyor/-üyor; git→gid, ye→yi; negative -m- | |
 | İngilizce → Soranî | 1–4 | yön ve bitişme; ünlüler; boğaz sesleri ve ڵ ('full'daki kalın l); son harfler ve ilk cümle | **33/33** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | باش-م = fine-I.am; noun-first greetings; goodbye ↔ 'God be with ye'; Hint-Avrupa akrabalığı (dû ~ two, de ~ decem); ١–١٠ rakamları; sayı + tekil isim | |
 | | Unit 2 · 3. Introductions | ناوت چییە؟ — ناوم ...ە/...یە; ـم = my / I am (English order mirrored) | |

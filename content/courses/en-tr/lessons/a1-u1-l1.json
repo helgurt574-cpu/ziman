@@ -1,0 +1,641 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.u1.l1",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "My day: okuyorum, gidiyorum"
+ },
+ "objective": {
+  "en": "Turkish present continuous: stem + -(i)yor + person ending (oku-yor-um 'I am reading'). Everything is a suffix; vowel harmony picks -ıyor/-iyor/-uyor/-üyor."
+ },
+ "outcomes": [
+  {
+   "en": "I can conjugate okuyorum, okuyorsun, okuyor."
+  },
+  {
+   "en": "I can describe my daily routine."
+  },
+  {
+   "en": "I can make it negative: okumuyorum."
+  }
+ ],
+ "estimatedMinutes": 30,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.a0.u4.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kalkiyorum",
+  "tr.yiyorum",
+  "tr.gidiyorum",
+  "tr.calisiyorum",
+  "tr.okuyorum",
+  "tr.geliyorum"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From A0"
+   },
+   "points": [
+    {
+     "en": "istiyorum = I want: ist-iyor-um."
+    },
+    {
+     "en": "Turkish puts the verb at the end."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Present continuous"
+   },
+   "paragraphs": [
+    {
+     "en": "Structure: verb stem + -(i)yor + person ending. oku- (read) → oku-yor-um 'I am reading'. English needs three words (I am reading); Turkish needs one."
+    },
+    {
+     "en": "Endings: ben -um, sen -sun, o (none), biz -uz, siz -sunuz, onlar -lar: okuyorum, okuyorsun, okuyor. The pronoun is usually dropped."
+    },
+    {
+     "en": "Vowel harmony: the i in -iyor follows the stem's last vowel: gel-iyor, kalk-ıyor, oku-yor (stem ends in a vowel: just -yor), gör-üyor. Some stems change: git- → gidiyorum, ye- → yiyorum."
+    },
+    {
+     "en": "Negative: -m(i)- before -yor: oku-mu-yor-um 'I'm not reading', git-mi-yor-um. Turkish often uses -iyor for habits too (Her gün çalışıyorum 'I work every day')."
+    }
+   ],
+   "callout": {
+    "en": "I am reading = oku-yor-um"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Daily verbs"
+   },
+   "words": [
+    {
+     "entryId": "tr.kalkiyorum"
+    },
+    {
+     "entryId": "tr.yiyorum"
+    },
+    {
+     "entryId": "tr.gidiyorum"
+    },
+    {
+     "entryId": "tr.calisiyorum"
+    },
+    {
+     "entryId": "tr.okuyorum"
+    },
+    {
+     "entryId": "tr.geliyorum"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "My day"
+   },
+   "sentences": [
+    {
+     "id": "a1.et.kalk",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Sabah",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yedide",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kalk",
+       "role": "root"
+      },
+      {
+       "text": "ıyor",
+       "role": "suffix"
+      },
+      {
+       "text": "um",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I get up at seven in the morning."
+     }
+    },
+    {
+     "id": "a1.et.is",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "İş",
+       "role": "place"
+      },
+      {
+       "text": "e",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "gid",
+       "role": "root"
+      },
+      {
+       "text": "iyor",
+       "role": "suffix"
+      },
+      {
+       "text": "um",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I'm going to work."
+     },
+     "literal": {
+      "en": "work-to go-ing-I"
+     }
+    },
+    {
+     "id": "a1.et.okumuyor",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ali",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kitap",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "oku",
+       "role": "root"
+      },
+      {
+       "text": "mu",
+       "role": "suffix"
+      },
+      {
+       "text": "yor",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Ali isn't reading a book."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1.et.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Who is working?"
+     },
+     "audio": {
+      "text": "Çalışıyorsun.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "You are working.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I am working.",
+       "lang": "en",
+       "why": {
+        "en": "-um would be 'I'; you heard -sun."
+       }
+      },
+      {
+       "id": "c",
+       "text": "He is working.",
+       "lang": "en",
+       "why": {
+        "en": "'he/she' has no ending: çalışıyor."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "-sun = you."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1.et.read.go",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'I am going' is:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Gidiyorum.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Gitiyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "git- becomes gid- before a vowel."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Gidiyor.",
+       "lang": "tr",
+       "why": {
+        "en": "That is 'he/she is going'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "gid-iyor-um."
+     }
+    },
+    {
+     "id": "a1.et.read.neg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'I'm not reading' is:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Okumuyorum.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Okuyorum değil.",
+       "lang": "tr",
+       "why": {
+        "en": "Negation is the suffix -m-, not değil."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Değil okuyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "oku-mu-yor-um."
+     }
+    },
+    {
+     "id": "a1.et.type",
+     "type": "type_answer",
+     "skill": "grammar",
+     "mode": "fill_blank",
+     "lang": "tr",
+     "prompt": {
+      "en": "Fill in: Akşam eve ___ . (I come)"
+     },
+     "answers": [
+      "geliyorum"
+     ],
+     "nearMisses": [
+      {
+       "answer": "geliyor",
+       "why": {
+        "en": "That's 'he/she comes'; add -um for 'I'."
+       }
+      }
+     ],
+     "keyboard": [
+      "ı",
+      "ş",
+      "ç",
+      "ğ",
+      "ö",
+      "ü"
+     ],
+     "explanation": {
+      "en": "gel-iyor-um."
+     },
+     "stimulus": {
+      "text": "Akşam eve ___ .",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Describe your day in four sentences."
+   },
+   "prompts": [
+    {
+     "text": "Sabah kalkıyorum. Ekmek yiyorum. İşe gidiyorum. Akşam eve geliyorum.",
+     "lang": "tr",
+     "translation": {
+      "en": "I get up in the morning. I eat bread. I go to work. In the evening I come home."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a1.et.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Translate: 'I am reading.'"
+     },
+     "answers": [
+      "Okuyorum.",
+      "Okuyorum",
+      "Ben okuyorum."
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "oku-yor-um."
+     },
+     "stimulus": {
+      "text": "I am reading.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "a1.et.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "kalkıyorum",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "I get up",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "yiyorum",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "I eat",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "geliyorum",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "I come",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "çalışıyorum",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "I work",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "daily verbs"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "a1.et.a.he",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'She is reading' is:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Okuyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Okuyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "-um = I."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Okuyorsun.",
+       "lang": "tr",
+       "why": {
+        "en": "-sun = you."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "No ending for o."
+     }
+    },
+    {
+     "id": "a1.et.a.eat",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "'I am eating' is:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Yiyorum.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Yeyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "ye- becomes yi-."
+       }
+      },
+      {
+       "id": "c",
+       "text": "İstiyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "istiyorum = I want."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "yiyorum."
+     }
+    },
+    {
+     "id": "a1.et.a.words",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Turkish needs a separate word for 'am' in 'I am reading'."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: one word, okuyorum."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "stem + -(i)yor + -um/-sun/—/-uz/-sunuz/-lar"
+    },
+    {
+     "en": "negative -m-: okumuyorum"
+    },
+    {
+     "en": "gidiyorum (t→d), yiyorum (e→i)"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Check the note on -iyor for habitual meaning vs the aorist (okurum), to be introduced later."
+ }
+}
