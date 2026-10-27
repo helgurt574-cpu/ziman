@@ -65,6 +65,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 3 · 3. Mala me | ev eşyaları; **heye/hene/tune** (var/yok) dilbilgisi konusu | |
 | | Ünite 4 · 1. Xwarin | yiyecek-içecek; **dixwazim / naxwazim** (di- / na- + kök + -im; fiil sonda, Türkçe gibi); Ez birçî me, Ez tî me | |
 | | Ünite 4 · 2. Li xwaringehê | yazdeh…bîst (11–19 tek kelime, -deh); ji kerema xwe; Bi çiqasî ye?; Hesab, ji kerema xwe | |
+| | Ünite 5 · 1. Rojên hefteyê | yekşem…pêncşem (sayı + şem) ↔ çarşamba/perşembe; în, şemî; îro, sibê, duh; Îro çi roj e? | |
 | | Ünite 3 · 1–2. Malbat; Reng | aile kelimeleri + iyelik (xwişka min, bavê min, diya min); renkler (sêva sor / Sêv sor e) | |
 | | Ünite 2 · 3. Sayılar 1–10 | yek…deh; heft ≠ heşt; sayı + tekil isim (du pirtûk); düşeş/çarşamba bağlantıları | |
 | | Ünite 2 · 2. Kendini tanıtma | Navê min ... e/ye; Navê te çi ye?; **'olmak' ek-fiili** (ez -im, tu -î, ew -e...) dilbilgisi konusu | |
@@ -76,6 +77,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 3 · 3. Reng bi tirkî | kırmızı elma (reng pêşî, izafe tune) ↔ sêva sor; Elma kırmızı; kara / siyah | |
 | | Ünite 4 · 1. Xwarin bi tirkî | ekmek, su, peynir…; istiyorum / **istemiyorum (-me- lêkerê de)**; Acıktım / Susadım (geçmiş biçimle şimdiki durum) | |
 | | Ünite 4 · 2. Li xwaringehê | on bir…yirmi (iki kelime); lütfen; Ne kadar?; Hesap, lütfen | |
+| | Ünite 5 · 1. Rojên hefteyê bi tirkî | pazar-ertesi, cuma-ertesi; çarşamba ↔ çarşem; bugün, yarın, dün | |
 | | Ünite 2 · 2–3. Hejmar; Xwe danasîn | bir…on; Benim adım…, Senin adın ne?; Türkçe ek-fiil -(y)ım/-sın (Kurmancî 'im' ile karşılaştırmalı) | |
 | Türkçe → Soranî | 1. Sağdan sola: ilk harfler | yön, bitişme, konum biçimleri, ئ, ڕ | |
 | | 2. Ünlüler | ە ێ ی و وو ۆ; yazılmayan kısa i (bizroke); شێر ≠ شیر | |
@@ -132,6 +134,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Unit 2 · 3. Colours | colour before noun (as in English); kırmızı ~ crimson, mavi, beyaz, siyah borrowed; kara (Karadeniz); no plural on colours | |
 | | Unit 3 · 1. Food | istiyorum / istemiyorum (-me- inside the verb); verb last; Acıktım = I'm hungry | |
 | | Unit 3 · 2. At the restaurant | on bir…yirmi (regular, unlike eleven/twelve); lütfen; Ne kadar?; Hesap; Afiyet olsun | |
+| | Unit 4 · 1. Days of the week | pazartesi = pazar + ertesi; cuma (gathering); Persian 4th/5th; no capitals; bugün, yarın, dün | |
 | | Unit 2 · 1. Numbers 1–10 | bir…on; sayıdan sonra çoğul yok (iki kitap) | |
 | | 3. Greetings and introductions | Merhaba…İyi geceler; Hoş geldin/Hoş bulduk; Hoşça kal (giden) ↔ Güle güle (kalan) | |
 | | 1. Six special letters | c ç ş ğ ı ö ü, İ/I büyük harfleri | |

@@ -1,0 +1,616 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a0.u4.l1",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Days of the week: pazartesi, salı …"
+ },
+ "objective": {
+  "en": "Learn the Turkish days and the stories behind them (pazar-ertesi 'the day after market day', Persian 'fourth' and 'fifth', Arabic cuma), plus bugün, yarın, dün."
+ },
+ "outcomes": [
+  {
+   "en": "I know the seven days in Turkish."
+  },
+  {
+   "en": "I can say Bugün pazartesi (Today is Monday)."
+  },
+  {
+   "en": "I know bugün, yarın, dün."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-tr.a0.u3.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.pazartesi",
+  "tr.sali",
+  "tr.carsamba",
+  "tr.persembe",
+  "tr.cuma",
+  "tr.cumartesi",
+  "tr.pazar",
+  "tr.bugun",
+  "tr.yarin",
+  "tr.dun"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Numbers bir … yirmi."
+    },
+    {
+     "en": "No 'is' needed: Ev mavi."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Where the names come from"
+   },
+   "paragraphs": [
+    {
+     "en": "pazartesi Monday, salı Tuesday, çarşamba Wednesday, perşembe Thursday, cuma Friday, cumartesi Saturday, pazar Sunday. Turkish days are not capitalised in running text."
+    },
+    {
+     "en": "The names tell stories: pazar = market day (Sunday), pazartesi = pazar + ertesi, 'the day after market day'. cuma (Friday) is Arabic for 'gathering' (the Friday prayer); cumartesi = 'the day after Friday'. çarşamba and perşembe come from Persian for 'fourth' and 'fifth' day."
+    },
+    {
+     "en": "bugün today (bu gün, 'this day'), yarın tomorrow, dün yesterday. Question: Bugün günlerden ne? (lit. 'Today is which of the days?') Answer: Bugün pazartesi. — again, no word for 'is'."
+    }
+   ],
+   "callout": {
+    "en": "pazar-ertesi = 'market-day-after' = Monday"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Days"
+   },
+   "words": [
+    {
+     "entryId": "tr.pazartesi"
+    },
+    {
+     "entryId": "tr.sali"
+    },
+    {
+     "entryId": "tr.carsamba"
+    },
+    {
+     "entryId": "tr.persembe"
+    },
+    {
+     "entryId": "tr.cuma"
+    },
+    {
+     "entryId": "tr.cumartesi"
+    },
+    {
+     "entryId": "tr.pazar"
+    },
+    {
+     "entryId": "tr.bugun"
+    },
+    {
+     "entryId": "tr.yarin"
+    },
+    {
+     "entryId": "tr.dun"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "etd.q",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bugün",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "günlerden",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ne",
+       "role": "question"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "en": "What day is it today?"
+     },
+     "literal": {
+      "en": "today from-the-days what?"
+     }
+    },
+    {
+     "id": "etd.a",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bugün",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çarşamba",
+       "role": "noun"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Today is Wednesday."
+     }
+    },
+    {
+     "id": "etd.dun",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Dün",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "pazar",
+       "role": "noun"
+      },
+      {
+       "text": "dı",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Yesterday was Sunday."
+     },
+     "note": {
+      "en": "-dı = 'was' (past), following vowel harmony."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "etd.listen.cuma",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which day?"
+     },
+     "audio": {
+      "text": "cuma",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cuma",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "cumartesi",
+       "lang": "tr",
+       "why": {
+        "en": "cumartesi = Saturday; you heard cuma (Friday)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "çarşamba",
+       "lang": "tr",
+       "why": {
+        "en": "çarşamba = Wednesday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "cuma = Friday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "etd.read.pazartesi",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "pazartesi literally means…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "the day after market day",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "the second day",
+       "lang": "en",
+       "why": {
+        "en": "No: pazar + ertesi."
+       }
+      },
+      {
+       "id": "c",
+       "text": "the day of the market",
+       "lang": "en",
+       "why": {
+        "en": "That is pazar (Sunday)."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Monday."
+     }
+    },
+    {
+     "id": "etd.build.today",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build 'Today is Friday.'"
+     },
+     "tiles": [
+      "cuma",
+      "Bugün",
+      "yarın"
+     ],
+     "answers": [
+      [
+       "Bugün",
+       "cuma"
+      ]
+     ],
+     "explanation": {
+      "en": "Bugün cuma."
+     },
+     "stimulus": {
+      "text": "Today is Friday.",
+      "lang": "en"
+     }
+    },
+    {
+     "id": "etd.type.tomorrow",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write 'tomorrow' in Turkish."
+     },
+     "answers": [
+      "yarın"
+     ],
+     "nearMisses": [
+      {
+       "answer": "yarin",
+       "why": {
+        "en": "Use ı (no dot): yarın."
+       }
+      }
+     ],
+     "keyboard": [
+      "ı"
+     ],
+     "explanation": {
+      "en": "yarın = tomorrow."
+     },
+     "stimulus": {
+      "text": "tomorrow",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say today and tomorrow, then record."
+   },
+   "prompts": [
+    {
+     "text": "Bugün salı. Yarın çarşamba.",
+     "lang": "tr",
+     "translation": {
+      "en": "Today is Tuesday. Tomorrow is Wednesday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "etd.tt.a",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Translate: 'Today is Monday.'"
+     },
+     "answers": [
+      "Bugün pazartesi.",
+      "Bugün pazartesi",
+      "Bugün pazartesidir."
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ü"
+     ],
+     "explanation": {
+      "en": "Bugün pazartesi."
+     },
+     "stimulus": {
+      "text": "Today is Monday.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "etd.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "salı",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "Tuesday",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "perşembe",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "Thursday",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "cumartesi",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "Saturday",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "pazar",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "Sunday",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Tue, Thu, Sat, Sun."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "etd.a.yesterday",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "'yesterday'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dün",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yarın",
+       "lang": "tr",
+       "why": {
+        "en": "yarın = tomorrow."
+       }
+      },
+      {
+       "id": "c",
+       "text": "bugün",
+       "lang": "tr",
+       "why": {
+        "en": "bugün = today."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "dün."
+     }
+    },
+    {
+     "id": "etd.a.cuma",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "cuma (Friday) comes from Arabic for…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "gathering",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "fifth",
+       "lang": "en",
+       "why": {
+        "en": "Fifth gave us perşembe."
+       }
+      },
+      {
+       "id": "c",
+       "text": "market",
+       "lang": "en",
+       "why": {
+        "en": "Market is pazar."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "cuma = gathering."
+     }
+    },
+    {
+     "id": "etd.a.caps",
+     "type": "true_false",
+     "skill": "writing",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Turkish day names are written with a capital letter inside a sentence, as in English."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: bugün pazartesi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "pazartesi · salı · çarşamba · perşembe · cuma · cumartesi · pazar"
+    },
+    {
+     "en": "bugün · yarın · dün"
+    },
+    {
+     "en": "Bugün günlerden ne? — Bugün …"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Etymologies (pazar, cuma, çarşamba/perşembe) and the capitalisation rule should be checked by a Turkish teacher."
+ }
+}

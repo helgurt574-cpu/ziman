@@ -1,0 +1,663 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-tr.a0.u5.l1",
+ "courseId": "kmr-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "kmr": "Rojên hefteyê bi tirkî",
+  "en": "Days of the week in Turkish"
+ },
+ "objective": {
+  "kmr": "Rojên hefteyê bi tirkî û çîroka navên wan hîn bûn: pazartesi = pazar + ertesi; çarşamba û perşembe wek çarşem û pêncşem in; bugün, yarın, dün.",
+  "en": "Turkish days and their origins."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez heft rojan bi tirkî dizanim.",
+   "en": "I know the seven days."
+  },
+  {
+   "kmr": "Ez dibêjim: Bugün pazartesi.",
+   "en": "I can say what day it is."
+  },
+  {
+   "kmr": "Ez dizanim: bugün = îro, yarın = sibê, dün = duh.",
+   "en": "today, tomorrow, yesterday."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "kmr-tr.a0.u4.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.pazartesi",
+  "tr.sali",
+  "tr.carsamba",
+  "tr.persembe",
+  "tr.cuma",
+  "tr.cumartesi",
+  "tr.pazar",
+  "tr.bugun",
+  "tr.yarin",
+  "tr.dun"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Bîranîn",
+    "en": "Review"
+   },
+   "points": [
+    {
+     "kmr": "Kurmancî: yekşem, duşem, sêşem, çarşem, pêncşem, în, şemî.",
+     "en": "Kurmanji days."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Navên rojan",
+    "en": "Day names"
+   },
+   "paragraphs": [
+    {
+     "kmr": "pazartesi (duşem), salı (sêşem), çarşamba (çarşem), perşembe (pêncşem), cuma (în), cumartesi (şemî), pazar (yekşem).",
+     "en": "Turkish days."
+    },
+    {
+     "kmr": "çarşamba û perşembe ji farisî tên û wek kurmancî ji hejmaran hatine çêkirin: çarşamba ↔ çarşem (4), perşembe ↔ pêncşem (5). Ji ber vê hêsan in!",
+     "en": "Like Kurmanji."
+    },
+    {
+     "kmr": "pazartesi = pazar + ertesi (roja piştî yekşemê); cumartesi = cuma + ertesi (roja piştî înê). cuma ji erebî ye: roja kombûnê.",
+     "en": "pazar+ertesi, cuma+ertesi."
+    },
+    {
+     "kmr": "bugün = îro, yarın = sibê, dün = duh. Pirs: Bugün günlerden ne? an jî Bugün ne? Bersiv: Bugün pazartesi.",
+     "en": "bugün, yarın, dün."
+    }
+   ],
+   "callout": {
+    "kmr": "çarşem ↔ çarşamba · pêncşem ↔ perşembe",
+    "en": "4th, 5th day"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Roj",
+    "en": "Days"
+   },
+   "words": [
+    {
+     "entryId": "tr.pazartesi"
+    },
+    {
+     "entryId": "tr.sali"
+    },
+    {
+     "entryId": "tr.carsamba"
+    },
+    {
+     "entryId": "tr.persembe"
+    },
+    {
+     "entryId": "tr.cuma"
+    },
+    {
+     "entryId": "tr.cumartesi"
+    },
+    {
+     "entryId": "tr.pazar"
+    },
+    {
+     "entryId": "tr.bugun"
+    },
+    {
+     "entryId": "tr.yarin"
+    },
+    {
+     "entryId": "tr.dun"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Mînak",
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "ktd.q",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bugün",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "günlerden",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ne",
+       "role": "question"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "kmr": "Îro çi roj e?",
+      "en": "What day is it today?"
+     }
+    },
+    {
+     "id": "ktd.a",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bugün",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "salı",
+       "role": "noun"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "kmr": "Îro sêşem e.",
+      "en": "Today is Tuesday."
+     }
+    },
+    {
+     "id": "ktd.yarin",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Yarın",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "cuma",
+       "role": "noun"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "kmr": "Sibê în e.",
+      "en": "Tomorrow is Friday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ktd.listen.persembe",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan roj?",
+      "en": "Listen. Which day?"
+     },
+     "audio": {
+      "text": "perşembe",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "perşembe",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "pazartesi",
+       "lang": "tr",
+       "why": {
+        "kmr": "pazartesi = duşem.",
+        "en": "Monday."
+       }
+      },
+      {
+       "id": "c",
+       "text": "çarşamba",
+       "lang": "tr",
+       "why": {
+        "kmr": "çarşamba = çarşem.",
+        "en": "Wednesday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "perşembe = pêncşem.",
+      "en": "Thursday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ktd.read.pazartesi",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'pazartesi' çi ye?",
+      "en": "What is pazartesi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "duşem",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "yekşem",
+       "lang": "kmr",
+       "why": {
+        "kmr": "yekşem = pazar.",
+        "en": "Sunday."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şemî",
+       "lang": "kmr",
+       "why": {
+        "kmr": "şemî = cumartesi.",
+        "en": "Saturday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "pazar + ertesi = roja piştî yekşemê = duşem.",
+      "en": "Monday."
+     }
+    },
+    {
+     "id": "ktd.build.today",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Hevokê ava bike: 'Îro în e.'",
+      "en": "Build 'Today is Friday.'"
+     },
+     "tiles": [
+      "cuma",
+      "Bugün",
+      "yarın"
+     ],
+     "answers": [
+      [
+       "Bugün",
+       "cuma"
+      ]
+     ],
+     "explanation": {
+      "kmr": "Bugün cuma.",
+      "en": "Bugün cuma."
+     },
+     "stimulus": {
+      "text": "Îro în e.",
+      "lang": "kmr"
+     }
+    },
+    {
+     "id": "ktd.type.dun",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "'duh' bi tirkî binivîse.",
+      "en": "Write 'yesterday'."
+     },
+     "answers": [
+      "dün"
+     ],
+     "nearMisses": [
+      {
+       "answer": "dun",
+       "why": {
+        "kmr": "Bi ü: dün."
+       }
+      }
+     ],
+     "keyboard": [
+      "ü"
+     ],
+     "explanation": {
+      "kmr": "duh = dün.",
+      "en": "dün."
+     },
+     "stimulus": {
+      "text": "duh",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin",
+    "en": "Speaking"
+   },
+   "intro": {
+    "kmr": "Îro û sibê bi tirkî bêje û tomar bike.",
+    "en": "Say today and tomorrow."
+   },
+   "prompts": [
+    {
+     "text": "Bugün salı. Yarın çarşamba.",
+     "lang": "tr",
+     "translation": {
+      "kmr": "Îro sêşem e. Sibê çarşem e.",
+      "en": "Today is Tuesday. Tomorrow is Wednesday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Ji kurmancî bo tirkî",
+    "en": "Kurmanji → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ktd.tt.a",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Wergerîne: 'Îro duşem e.'",
+      "en": "Translate: 'Today is Monday.'"
+     },
+     "answers": [
+      "Bugün pazartesi.",
+      "Bugün pazartesi",
+      "Bugün pazartesidir."
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ü"
+     ],
+     "explanation": {
+      "kmr": "Bugün pazartesi.",
+      "en": "Bugün pazartesi."
+     },
+     "stimulus": {
+      "text": "Îro duşem e.",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "Ji tirkî bo kurmancî",
+    "en": "Turkish → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "ktd.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "salı",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "sêşem",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "cuma",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "în",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "cumartesi",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "şemî",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "pazar",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "yekşem",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "Tue, Fri, Sat, Sun.",
+      "en": "Tue, Fri, Sat, Sun."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "kmr": "Nirxandin",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ktd.a.yarin",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'yarın' çi ye?",
+      "en": "What is 'yarın'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sibê",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "duh",
+       "lang": "kmr",
+       "why": {
+        "kmr": "duh = dün.",
+        "en": "yesterday."
+       }
+      },
+      {
+       "id": "c",
+       "text": "îro",
+       "lang": "kmr",
+       "why": {
+        "kmr": "îro = bugün.",
+        "en": "today."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "yarın = sibê.",
+      "en": "tomorrow."
+     }
+    },
+    {
+     "id": "ktd.a.cumartesi",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'cumartesi' çi ye?",
+      "en": "What is cumartesi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "roja piştî înê (şemî)",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "roja berî înê",
+       "lang": "kmr",
+       "why": {
+        "kmr": "cuma + ertesi = piştî.",
+        "en": "after."
+       }
+      },
+      {
+       "id": "c",
+       "text": "în",
+       "lang": "kmr",
+       "why": {
+        "kmr": "în = cuma.",
+        "en": "Friday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "cuma + ertesi.",
+      "en": "Saturday."
+     }
+    },
+    {
+     "id": "ktd.a.carsamba",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Rast e an şaş e?",
+      "en": "True or false?"
+     },
+     "statement": {
+      "kmr": "çarşamba û çarşem herdu jî ji hejmara 4 tên.",
+      "en": "çarşamba and çarşem both come from 4."
+     },
+     "answer": true,
+     "explanation": {
+      "kmr": "Rast e.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "kmr": "pazartesi · salı · çarşamba · perşembe · cuma · cumartesi · pazar",
+     "en": "seven days"
+    },
+    {
+     "kmr": "bugün · yarın · dün",
+     "en": "today · tomorrow · yesterday"
+    },
+    {
+     "kmr": "Bugün günlerden ne? — Bugün …",
+     "en": "What day is it?"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Kurmancî açıklama metni bir Kurmancî öğretmenince gözden geçirilmeli."
+ }
+}
