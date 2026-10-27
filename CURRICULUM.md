@@ -87,6 +87,8 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | 2. ج ح خ / د ذ ر ز | iki harf ailesi; ذ = /ð/; şedde; الْ ve وَ; dar, rical, zeytin bağlantıları | |
 | | 3. Kalın sesler | ص ض ط ظ (ince/kalın eşler), ع غ ق; sabır, tabip, ilim, kalem | |
 | | 4. Son harfler, güneş/ay harfleri | س ش ف ك ل م ه ء; aş-şams / al-qamar; Darülaceze ↔ Darüşşafaka | **29/29** |
+| | Ünite 2 · 1. Selamlaşma | merhaba ← مَرْحَبًا, selamünaleyküm; **حَالُكَ / حَالُكِ (erkeğe/kadına 'sen')**; صَبَاحُ الْخَيْرِ → صَبَاحُ النُّورِ; عَفْوًا, مَعَ السَّلَامَةِ | |
+| | Ünite 2 · 2. Sayılar ve rakamlar | وَاحِد…عَشَرَة; ١–١٠; vahdet, erbain, aşure, müselles; **3–10'dan sonra çoğul isim** (ثَلَاثَةُ كُتُبٍ) | |
 | Türkçe → Farsça | 1. Tanıdık kelimeler | yazılmayan kısa ünlüler; پ; â niteliği; **abdest = âb + dast** | |
 | | 2. چ ژ گ ve ilk cümle | Farsça ک/ی; sondaki ه = e; این ... است; Nevruz, mert, gül | |
 | | 3. Aynı sesi yazan harfler | s: ث س ص, z: ذ ز ض ظ, t: ت ط, h: ح ه, ğ: غ ق; ج خ ع ف; can, aşk, hamam | **32/32** |
@@ -111,6 +113,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | İngilizce → Arapça | 1–4 | harekeler; ج ح خ / د ذ ر ز (ذ = 'this'); kalın sesler; hemze, ة, güneş/ay harfleri (algebra, as-salāmu ʿalaykum) | **33/33** |
 | İngilizce → Farsça | 1–3 | yazılmayan kısa ünlüler, pajamas; چ ژ گ, شاه/checkmate, bazaar; aynı sesi yazan harfler | **32/32** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | خوب-م ↔ 'I am'; noun-first greetings; haft ~ hepta, dah ~ decem; ۱–۱۰ | |
+| | Unit 2 · 3. Introductions | اسم شما چیست؟ — اسم من ... است; ezafe esm-e man; verb last; شما/تو | |
 
 İngilizce kaynaklı kurslar İngilizce konuşan öğrencinin bakış açısıyla yazıldı (İngilizce yazım alışkanlıklarının yarattığı tuzaklar, İngilizcedeki Farsça/Arapça alıntılar); Türkçe kaynaklı kursların çevirisi değildir.
 
