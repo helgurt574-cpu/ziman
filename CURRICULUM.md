@@ -121,13 +121,16 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | باش-م = fine-I.am; noun-first greetings; goodbye ↔ 'God be with ye'; Hint-Avrupa akrabalığı (dû ~ two, de ~ decem); ١–١٠ rakamları; sayı + tekil isim | |
 | | Unit 2 · 3. Introductions | ناوت چییە؟ — ناوم ...ە/...یە; ـم = my / I am (English order mirrored) | |
 | | Unit 3 · 1. Family | باوکم / باوکت / باوکی (ـی = his OR her) | |
+| | Unit 3 · 2. Colours | noun + ـی + colour (گوڵی سوور); statement سێو سوورە | |
 | İngilizce → Arapça | 1–4 | harekeler; ج ح خ / د ذ ر ز (ذ = 'this'); kalın sesler; hemze, ة, güneş/ay harfleri (algebra, as-salāmu ʿalaykum) | **33/33** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | ḥāluka/ḥāluki; call-and-reply greetings; ٠–٩ and 'Arabic numerals'; plural after 3–10, dual -āni | |
 | | Unit 2 · 3. Introductions | mā smuka/smuki? — ismī ...; no 'am/is' in the present (anā ṭālibun); m/f nouns | |
+| | Unit 3 · 1. Family | abī, ummī; ة → ت (ʿāʾilatī); hādhā / hādhihi | |
 | İngilizce → Farsça | 1–3 | yazılmayan kısa ünlüler, pajamas; چ ژ گ, شاه/checkmate, bazaar; aynı sesi yazan harfler | **32/32** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | خوب-م ↔ 'I am'; noun-first greetings; haft ~ hepta, dah ~ decem; ۱–۱۰ | |
 | | Unit 2 · 3. Introductions | اسم شما چیست؟ — اسم من ... است; ezafe esm-e man; verb last; شما/تو | |
 | | Unit 3 · 1. Family | pedar ~ father, mâdar ~ mother, barâdar ~ brother, doxtar ~ daughter; مادرم = مادرِ من; او = he/she | |
+| | Unit 3 · 2. Colours | gol-e qermez; âbi ← âb (water); qermez ~ crimson | |
 
 İngilizce kaynaklı kurslar İngilizce konuşan öğrencinin bakış açısıyla yazıldı (İngilizce yazım alışkanlıklarının yarattığı tuzaklar, İngilizcedeki Farsça/Arapça alıntılar); Türkçe kaynaklı kursların çevirisi değildir.
 

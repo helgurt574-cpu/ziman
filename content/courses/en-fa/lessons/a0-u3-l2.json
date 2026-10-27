@@ -1,0 +1,588 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a0.u3.l2",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Colours: gol-e qermez"
+ },
+ "objective": {
+  "en": "Learn six colours and put them after the noun with the unwritten ezafe: گلِ قرمز (gol-e qermez)."
+ },
+ "outcomes": [
+  {
+   "en": "I know قرمز، آبی، سبز، زرد، سفید، سیاه."
+  },
+  {
+   "en": "I can say and read گلِ قرمز (a red flower)."
+  },
+  {
+   "en": "I can say این گل قرمز است (This flower is red)."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-fa.a0.u3.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.qermez",
+  "fa.abi",
+  "fa.sabz",
+  "fa.zard",
+  "fa.sefid",
+  "fa.siyah"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "مادرِ من = mâdar-e man: the ezafe -e is not written."
+    },
+    {
+     "en": "این ... است = this is ..."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Colour after the noun"
+   },
+   "paragraphs": [
+    {
+     "en": "قرمز (qermez) red — related to English 'crimson' through Arabic qirmiz; آبی (âbi) blue — literally 'watery', from آب (water); سبز (sabz) green; زرد (zard) yellow; سفید (sefid) white; سیاه (siyâh) black."
+    },
+    {
+     "en": "The colour follows the noun, joined by the ezafe -e: گلِ قرمز (gol-e qermez — flower-of red = a red flower). The -e is usually NOT written: you see گل قرمز and read gol-e qermez."
+    },
+    {
+     "en": "In a statement there is no ezafe: این گل قرمز است (in gol qermez ast — This flower is red)."
+    }
+   ],
+   "callout": {
+    "en": "a red flower ↔ gol-e qermez · The flower is red ↔ gol qermez ast"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Colours"
+   },
+   "words": [
+    {
+     "entryId": "fa.qermez"
+    },
+    {
+     "entryId": "fa.abi",
+     "note": {
+      "en": "آب (water) + ی → 'watery' → blue."
+     }
+    },
+    {
+     "entryId": "fa.sabz"
+    },
+    {
+     "entryId": "fa.zard"
+    },
+    {
+     "entryId": "fa.sefid"
+    },
+    {
+     "entryId": "fa.siyah"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "efc.gol",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "گل",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "قرمز",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "en": "a red flower"
+     },
+     "note": {
+      "en": "Read gol-e qermez."
+     }
+    },
+    {
+     "id": "efc.ketab",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "کتاب",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "آبی",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "This book is blue."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "efc.listen.siyah",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which colour?"
+     },
+     "audio": {
+      "text": "سیاه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سیاه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سفید",
+       "lang": "fa",
+       "why": {
+        "en": "سفید = white."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سبز",
+       "lang": "fa",
+       "why": {
+        "en": "سبز = green."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سیاه = black."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "efc.read.order",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'a green book'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کتاب سبز",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سبز کتاب",
+       "lang": "fa",
+       "why": {
+        "en": "English order; the noun goes first."
+       }
+      },
+      {
+       "id": "c",
+       "text": "کتاب‌ها سبز",
+       "lang": "fa",
+       "why": {
+        "en": "کتاب‌ها = books."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ketâb-e sabz."
+     }
+    },
+    {
+     "id": "efc.translit.gol",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "prompt": {
+      "en": "Write it as pronounced, with the ezafe."
+     },
+     "answers": [
+      "gol-e sefid",
+      "gole sefid",
+      "gol e sefid"
+     ],
+     "nearMisses": [
+      {
+       "answer": "gol sefid",
+       "why": {
+        "en": "Add the unwritten ezafe: gol-e sefid."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "en": "گل سفید = gol-e sefid (a white flower)."
+     },
+     "stimulus": {
+      "text": "گل سفید",
+      "lang": "fa"
+     }
+    },
+    {
+     "id": "efc.build.zard",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "fa",
+     "prompt": {
+      "en": "Write 'yellow' (zard)."
+     },
+     "tiles": [
+      "د",
+      "ر",
+      "ز",
+      "ذ"
+     ],
+     "answers": [
+      [
+       "ز",
+       "ر",
+       "د"
+      ]
+     ],
+     "explanation": {
+      "en": "ز + ر + د. ذ is also a z-sound, but زرد uses ز."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Listen, describe three things and record."
+   },
+   "prompts": [
+    {
+     "text": "گل قرمز، کتاب آبی، چای سیاه",
+     "lang": "fa",
+     "translation": {
+      "en": "gol-e qermez, ketâb-e âbi, čâi-ye siyâh (red flower, blue book, black tea)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "efc.tt.blue",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'blue'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "آبی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "آب",
+       "lang": "fa",
+       "why": {
+        "en": "آب = water."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سبز",
+       "lang": "fa",
+       "why": {
+        "en": "سبز = green."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "âbi = blue."
+     },
+     "stimulus": {
+      "text": "blue",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "efc.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "قرمز",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "red",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "زرد",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "yellow",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "سفید",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "white",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "سیاه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "black",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "red, yellow, white, black."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "efc.a.abi",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Why is 'blue' آبی?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "It comes from آب, water.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "It comes from 'azure'.",
+       "lang": "en",
+       "why": {
+        "en": "No: آبی is built from آب."
+       }
+      },
+      {
+       "id": "c",
+       "text": "It is a French loan.",
+       "lang": "en",
+       "why": {
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "âb + i = watery → blue."
+     }
+    },
+    {
+     "id": "efc.a.statement",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'This flower is yellow.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "این گل زرد است.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "این گلِ زرد.",
+       "lang": "fa",
+       "why": {
+        "en": "No verb: 'this yellow flower'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "این زرد گل است.",
+       "lang": "fa",
+       "why": {
+        "en": "Wrong order."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "in gol zard ast."
+     }
+    },
+    {
+     "id": "efc.a.ezafe",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "The ezafe -e in گلِ قرمز is normally written with its own letter."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: it is usually not written."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "قرمز · آبی · سبز · زرد · سفید · سیاه"
+    },
+    {
+     "en": "noun + -e + colour: gol-e qermez"
+    },
+    {
+     "en": "statement: in gol qermez ast"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "The qermez/crimson link (via Arabic qirmiz) is a simplification; ezafe readings should be checked by a Persian teacher."
+ }
+}

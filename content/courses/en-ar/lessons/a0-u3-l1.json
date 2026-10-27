@@ -1,0 +1,613 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a0.u3.l1",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Family: abī, ummī"
+ },
+ "objective": {
+  "en": "Learn family words, say 'my father' with the ending ـِي, and choose the right 'this': هَذَا (masculine) or هَذِهِ (feminine)."
+ },
+ "outcomes": [
+  {
+   "en": "I know أَب، أُمّ، أَخ، أُخْت، اِبْن، بِنْت، عَائِلَة."
+  },
+  {
+   "en": "I can say أَبِي (my father) and أُمِّي (my mother)."
+  },
+  {
+   "en": "I use هَذَا for masculine and هَذِهِ for feminine nouns."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-ar.a0.u2.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.ab",
+  "ar.umm",
+  "ar.akh",
+  "ar.ukht",
+  "ar.ibn",
+  "ar.bint",
+  "ar.aila"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "اِسْمِي = my name: ـِي = my."
+    },
+    {
+     "en": "ة usually marks a feminine noun."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "My father, my mother"
+   },
+   "paragraphs": [
+    {
+     "en": "أَب (ab) father, أُمّ (umm) mother, أَخ (akh) brother, أُخْت (ukht) sister, اِبْن (ibn) son — as in Ibn Battuta, 'son of Battuta' —, بِنْت (bint) daughter/girl, عَائِلَة (ʿāʾila) family."
+    },
+    {
+     "en": "'My' is the ending ـِي: أَبِي (abī), أُمِّي (ummī), أَخِي (akhī), أُخْتِي (ukhtī). When a noun ends in ة, the ة turns into ت before the ending: عَائِلَة → عَائِلَتِي (ʿāʾilatī, my family)."
+    },
+    {
+     "en": "English has one 'this'. Arabic has هَذَا (hādhā) for masculine and هَذِهِ (hādhihi) for feminine nouns: هَذَا أَبِي (This is my father), هَذِهِ أُمِّي (This is my mother). The long ā in هَذَا is pronounced but not written with an alif."
+    },
+    {
+     "en": "As before, there is no 'is': هَذِهِ أُخْتِي = this sister-my."
+    }
+   ],
+   "callout": {
+    "en": "hādhā abī · hādhihi ummī — 'this' agrees in gender."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Family words"
+   },
+   "words": [
+    {
+     "entryId": "ar.ab"
+    },
+    {
+     "entryId": "ar.umm"
+    },
+    {
+     "entryId": "ar.akh"
+    },
+    {
+     "entryId": "ar.ukht"
+    },
+    {
+     "entryId": "ar.ibn"
+    },
+    {
+     "entryId": "ar.bint"
+    },
+    {
+     "entryId": "ar.aila"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Introducing my family"
+   },
+   "sentences": [
+    {
+     "id": "eaf.abi",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "هَذَا",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "أَبِ",
+       "role": "noun"
+      },
+      {
+       "text": "ي",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "This is my father."
+     },
+     "literal": {
+      "en": "this father-my."
+     }
+    },
+    {
+     "id": "eaf.ukhti",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "هَذِهِ",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "أُخْتِ",
+       "role": "noun"
+      },
+      {
+       "text": "ي",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "This is my sister."
+     },
+     "note": {
+      "en": "Feminine noun → hādhihi."
+     }
+    },
+    {
+     "id": "eaf.aila",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "عَائِلَتِ",
+       "role": "noun"
+      },
+      {
+       "text": "ي",
+       "role": "suffix"
+      }
+     ],
+     "translations": {
+      "en": "my family"
+     },
+     "note": {
+      "en": "ة → ت before an ending."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening / reading"
+   },
+   "exercises": [
+    {
+     "id": "eaf.listen.ukhti",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen (or read). Which one?"
+     },
+     "audio": {
+      "text": "أُخْتِي",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أُخْتِي",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أَخِي",
+       "lang": "ar",
+       "why": {
+        "en": "أَخِي = my brother."
+       }
+      },
+      {
+       "id": "c",
+       "text": "أُمِّي",
+       "lang": "ar",
+       "why": {
+        "en": "أُمِّي = my mother."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "أُخْتِي = my sister."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "eaf.read.this",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'This is my mother.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هَذِهِ أُمِّي.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "هَذَا أُمِّي.",
+       "lang": "ar",
+       "why": {
+        "en": "أُمّ is feminine: هَذِهِ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "هَذِهِ أُمّ.",
+       "lang": "ar",
+       "why": {
+        "en": "Missing 'my' (ـِي)."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "hādhihi ummī."
+     }
+    },
+    {
+     "id": "eaf.read.ibn",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "In 'Ibn Battuta', ibn means…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "son",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "father",
+       "lang": "en",
+       "why": {
+        "en": "Father is أَب."
+       }
+      },
+      {
+       "id": "c",
+       "text": "brother",
+       "lang": "en",
+       "why": {
+        "en": "Brother is أَخ."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ibn = son."
+     }
+    },
+    {
+     "id": "eaf.translit.abi",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ar-Latn",
+     "prompt": {
+      "en": "Write it in Latin letters."
+     },
+     "answers": [
+      "abī",
+      "abi"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "أَبِي = abī (my father)."
+     },
+     "stimulus": {
+      "text": "أَبِي",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "No Arabic audio yet: introduce your family aloud with the transliteration and record it."
+   },
+   "prompts": [
+    {
+     "text": "هَذَا أَبِي. هَذِهِ أُمِّي. هَذِهِ أُخْتِي.",
+     "lang": "ar",
+     "translation": {
+      "en": "hādhā abī. hādhihi ummī. hādhihi ukhtī. (This is my father / mother / sister.)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "eaf.tt.family",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'my family'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عَائِلَتِي",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "عَائِلَةِي",
+       "lang": "ar",
+       "why": {
+        "en": "ة becomes ت before an ending."
+       }
+      },
+      {
+       "id": "c",
+       "text": "عَائِلَة",
+       "lang": "ar",
+       "why": {
+        "en": "Missing 'my'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ʿāʾilatī."
+     },
+     "stimulus": {
+      "text": "my family",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "eaf.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "أَب",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "father",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "أُمّ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "mother",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "أَخ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "brother",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "بِنْت",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "daughter",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "father, mother, brother, daughter."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "eaf.a.this",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Which 'this' goes with أَخِي (my brother)?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هَذَا",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "هَذِهِ",
+       "lang": "ar",
+       "why": {
+        "en": "هَذِهِ is feminine; أَخ is masculine."
+       }
+      },
+      {
+       "id": "c",
+       "text": "هُوَ",
+       "lang": "ar",
+       "why": {
+        "en": "هُوَ = he."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "hādhā akhī."
+     }
+    },
+    {
+     "id": "eaf.a.sister",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'sister'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أُخْت",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أَخ",
+       "lang": "ar",
+       "why": {
+        "en": "أَخ = brother."
+       }
+      },
+      {
+       "id": "c",
+       "text": "أُمّ",
+       "lang": "ar",
+       "why": {
+        "en": "أُمّ = mother."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ukht = sister."
+     }
+    },
+    {
+     "id": "eaf.a.ta",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Before the ending ـِي, a final ة turns into ت."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: عَائِلَتِي."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "أَب · أُمّ · أَخ · أُخْت · اِبْن · بِنْت · عَائِلَة"
+    },
+    {
+     "en": "ـِي = my · ة → ت: عَائِلَتِي"
+    },
+    {
+     "en": "هَذَا (m) / هَذِهِ (f)"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "The spelling هَذَا without dagger alif and the deliberately wrong form عَائِلَةِي (used as a distractor) should be checked by an Arabic teacher."
+ }
+}

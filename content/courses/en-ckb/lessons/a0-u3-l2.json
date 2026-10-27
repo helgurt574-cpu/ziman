@@ -1,0 +1,603 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ckb.a0.u3.l2",
+ "courseId": "en-ckb",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Colours: guḷî sûr"
+ },
+ "objective": {
+  "en": "Learn six colours and put them after the noun with the ezafe ـی; say 'X is red' with ـە."
+ },
+ "outcomes": [
+  {
+   "en": "I know سوور، شین، سەوز، زەرد، سپی، ڕەش."
+  },
+  {
+   "en": "I can say گوڵی سوور (a red flower)."
+  },
+  {
+   "en": "I can say سێو سوورە (The apple is red)."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ckb.a0.u3.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.sur",
+  "ckb.sin",
+  "ckb.sewz",
+  "ckb.zerd",
+  "ckb.spi",
+  "ckb.res"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "ـە = is: ئەمە دایکمە (This is my mother)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "The colour comes second"
+   },
+   "paragraphs": [
+    {
+     "en": "سوور (sûr) red, شین (şîn) blue, سەوز (sewz) green, زەرد (zerd) yellow, سپی (spî) white, ڕەش (řeş) black."
+    },
+    {
+     "en": "English puts the colour first: a red flower. Sorani puts the noun first and links it to the colour with the ezafe ـی (-î): گوڵی سوور (guḷî sûr — flower-of red)."
+    },
+    {
+     "en": "To say that something IS a colour, drop the ezafe and add ـە (is): سێو سوورە (sêw sûre — The apple is red). After a vowel it becomes ـیە: بەفر سپییە (befr spîye — Snow is white)."
+    }
+   ],
+   "callout": {
+    "en": "a red flower ↔ گوڵی سوور · The flower is red ↔ گوڵ سوورە"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Colours"
+   },
+   "words": [
+    {
+     "entryId": "ckb.sur"
+    },
+    {
+     "entryId": "ckb.sin"
+    },
+    {
+     "entryId": "ckb.sewz"
+    },
+    {
+     "entryId": "ckb.zerd"
+    },
+    {
+     "entryId": "ckb.spi"
+    },
+    {
+     "entryId": "ckb.res"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "ecc.gul",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "گوڵ",
+       "role": "noun"
+      },
+      {
+       "text": "ی",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "سوور",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "en": "a red flower"
+     },
+     "literal": {
+      "en": "flower-of red"
+     }
+    },
+    {
+     "id": "ecc.sew",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "سێو",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "سەوز",
+       "role": "adjective"
+      },
+      {
+       "text": "ە",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "The apple is green."
+     }
+    },
+    {
+     "id": "ecc.qelem",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "قەڵەم",
+       "role": "noun"
+      },
+      {
+       "text": "ی",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "شین",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "en": "a blue pen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening / reading"
+   },
+   "exercises": [
+    {
+     "id": "ecc.listen.sewz",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen (or read). Which colour?"
+     },
+     "audio": {
+      "text": "سەوز",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سەوز",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سوور",
+       "lang": "ckb",
+       "why": {
+        "en": "سوور = red."
+       }
+      },
+      {
+       "id": "c",
+       "text": "زەرد",
+       "lang": "ckb",
+       "why": {
+        "en": "زەرد = yellow."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سەوز = green."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ecc.read.phrase",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'a black pen'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "قەڵەمی ڕەش",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ڕەش قەڵەم",
+       "lang": "ckb",
+       "why": {
+        "en": "English order; the noun goes first."
+       }
+      },
+      {
+       "id": "c",
+       "text": "قەڵەم ڕەش",
+       "lang": "ckb",
+       "why": {
+        "en": "Missing the ezafe ـی."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "qeḷem + î + řeş."
+     }
+    },
+    {
+     "id": "ecc.read.statement",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'The apple is red.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سێو سوورە.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سێوی سوور.",
+       "lang": "ckb",
+       "why": {
+        "en": "That is the phrase 'a red apple', not a sentence."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سوور سێوە.",
+       "lang": "ckb",
+       "why": {
+        "en": "Wrong order."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "sêw sûre."
+     }
+    },
+    {
+     "id": "ecc.translit.spi",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "prompt": {
+      "en": "Write it in Latin letters."
+     },
+     "answers": [
+      "spî",
+      "spi"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "î"
+     ],
+     "explanation": {
+      "en": "س + پ + ی = spî (white)."
+     },
+     "stimulus": {
+      "text": "سپی",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "No Sorani audio yet: describe three things around you aloud and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "گوڵی سوور، سێوی سەوز، قەڵەمی ڕەش",
+     "lang": "ckb",
+     "translation": {
+      "en": "guḷî sûr, sêwî sewz, qeḷemî řeş (red flower, green apple, black pen)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ecc.tt.yellow",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'yellow'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "زەرد",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سەوز",
+       "lang": "ckb",
+       "why": {
+        "en": "سەوز = green."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سپی",
+       "lang": "ckb",
+       "why": {
+        "en": "سپی = white."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "zerd = yellow."
+     },
+     "stimulus": {
+      "text": "yellow",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Sorani → English"
+   },
+   "exercises": [
+    {
+     "id": "ecc.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "سوور",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "red",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "شین",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "blue",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "سپی",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "white",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "ڕەش",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "black",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "red, blue, white, black."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ecc.a.ezafe",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "In گوڵی سوور, the ـی…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "links the noun to the colour",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "makes it plural",
+       "lang": "en",
+       "why": {
+        "en": "Plural is a different ending."
+       }
+      },
+      {
+       "id": "c",
+       "text": "means 'my'",
+       "lang": "en",
+       "why": {
+        "en": "'my' is ـم."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "It is the ezafe."
+     }
+    },
+    {
+     "id": "ecc.a.blue",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'blue'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شین",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سوور",
+       "lang": "ckb",
+       "why": {
+        "en": "سوور = red."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ڕەش",
+       "lang": "ckb",
+       "why": {
+        "en": "ڕەش = black."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "şîn = blue."
+     }
+    },
+    {
+     "id": "ecc.a.order",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In Sorani the colour comes before the noun, as in English."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: گوڵی سوور."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "سوور · شین · سەوز · زەرد · سپی · ڕەش"
+    },
+    {
+     "en": "noun + ی + colour: گوڵی سوور"
+    },
+    {
+     "en": "statement: سێو سوورە"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "بەفر سپییە spelling and the ezafe explanation should be checked by a Sorani speaker."
+ }
+}
