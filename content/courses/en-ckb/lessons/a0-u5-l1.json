@@ -1,0 +1,604 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ckb.a0.u5.l1",
+ "courseId": "en-ckb",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Days of the week: şemme, yekşemme …"
+ },
+ "objective": {
+  "en": "Learn the Sorani days: the week starts on Saturday (شەممە) and the next five days count from it; plus today, tomorrow, yesterday."
+ },
+ "outcomes": [
+  {
+   "en": "I know the seven days in Sorani."
+  },
+  {
+   "en": "I can say ئەمڕۆ دووشەممەیە (Today is Monday)."
+  },
+  {
+   "en": "I know ئەمڕۆ، سبەینێ، دوێنێ."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ckb.a0.u4.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.semme",
+  "ckb.yeksemme",
+  "ckb.dusemme",
+  "ckb.sesemme",
+  "ckb.cwarsemme",
+  "ckb.pencsemme",
+  "ckb.heyni",
+  "ckb.emro",
+  "ckb.sbeyne",
+  "ckb.dwene"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "یەک، دوو، سێ، چوار، پێنج …"
+    },
+    {
+     "en": "ڕۆژ = day."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Days that count"
+   },
+   "paragraphs": [
+    {
+     "en": "English days honour gods and planets; Sorani counts. The week starts with شەممە (şemme, Saturday). Then: یەکشەممە (yek-şemme, 'one after Saturday') Sunday, دووشەممە (dû-şemme) Monday, سێشەممە (sê-şemme) Tuesday, چوارشەممە (çwar-şemme) Wednesday, پێنجشەممە (pênc-şemme) Thursday. Friday is هەینی (heynî)."
+    },
+    {
+     "en": "Today = ئەمڕۆ (emřo), tomorrow = سبەینێ (sbeynê), yesterday = دوێنێ (dwênê)."
+    },
+    {
+     "en": "'Today is Monday': ئەمڕۆ دووشەممەیە (emřo dûşemmeye) — the ending ـیە means 'is'."
+    }
+   ],
+   "callout": {
+    "en": "dû-şemme = 'two after Saturday' = Monday"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Days"
+   },
+   "words": [
+    {
+     "entryId": "ckb.semme"
+    },
+    {
+     "entryId": "ckb.yeksemme"
+    },
+    {
+     "entryId": "ckb.dusemme"
+    },
+    {
+     "entryId": "ckb.sesemme"
+    },
+    {
+     "entryId": "ckb.cwarsemme"
+    },
+    {
+     "entryId": "ckb.pencsemme"
+    },
+    {
+     "entryId": "ckb.heyni"
+    },
+    {
+     "entryId": "ckb.emro"
+    },
+    {
+     "entryId": "ckb.sbeyne"
+    },
+    {
+     "entryId": "ckb.dwene"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "ecd.a",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "ئەمڕۆ",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "سێشەممە",
+       "role": "noun"
+      },
+      {
+       "text": "یە",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Today is Tuesday."
+     }
+    },
+    {
+     "id": "ecd.dwene",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "دوێنێ",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "دووشەممە",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بوو",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Yesterday was Monday."
+     },
+     "note": {
+      "en": "بوو = was."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening / reading"
+   },
+   "exercises": [
+    {
+     "id": "ecd.listen.cwar",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen (or read). Which one?"
+     },
+     "audio": {
+      "text": "چوارشەممە",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "چوارشەممە",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "چوار",
+       "lang": "ckb",
+       "why": {
+        "en": "چوار = four (the number)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "پێنجشەممە",
+       "lang": "ckb",
+       "why": {
+        "en": "پێنجشەممە = Thursday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "چوارشەممە = Wednesday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ecd.read.yek",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "یەکشەممە is…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Sunday",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Monday",
+       "lang": "en",
+       "why": {
+        "en": "Monday is dûşemme."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Saturday",
+       "lang": "en",
+       "why": {
+        "en": "Saturday is şemme."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "yek (1) after Saturday = Sunday."
+     }
+    },
+    {
+     "id": "ecd.read.friday",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is Friday?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هەینی",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "شەممە",
+       "lang": "ckb",
+       "why": {
+        "en": "شەممە = Saturday."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ئەمڕۆ",
+       "lang": "ckb",
+       "why": {
+        "en": "ئەمڕۆ = today."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "heynî."
+     }
+    },
+    {
+     "id": "ecd.translit.dwene",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "prompt": {
+      "en": "Write it in Latin letters."
+     },
+     "answers": [
+      "dwênê",
+      "dwene"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ê"
+     ],
+     "explanation": {
+      "en": "د + و + ێ + ن + ێ = dwênê (yesterday)."
+     },
+     "stimulus": {
+      "text": "دوێنێ",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "No Sorani audio yet: say today and tomorrow with the transliteration and record it."
+   },
+   "prompts": [
+    {
+     "text": "ئەمڕۆ سێشەممەیە. سبەینێ چوارشەممەیە.",
+     "lang": "ckb",
+     "translation": {
+      "en": "emřo sêşemmeye. sbeynê çwarşemmeye. (Today is Tuesday. Tomorrow is Wednesday.)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ecd.tt.today",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "'Today is Friday.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ئەمڕۆ هەینییە.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سبەینێ هەینییە.",
+       "lang": "ckb",
+       "why": {
+        "en": "سبەینێ = tomorrow."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ئەمڕۆ هەینی.",
+       "lang": "ckb",
+       "why": {
+        "en": "Missing ـیە (is)."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "emřo heynîye."
+     },
+     "stimulus": {
+      "text": "Today is Friday.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Sorani → English"
+   },
+   "exercises": [
+    {
+     "id": "ecd.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "شەممە",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "Saturday",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دووشەممە",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "Monday",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "پێنجشەممە",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "Thursday",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "ئەمڕۆ",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "today",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Sat, Mon, Thu, today."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ecd.a.tomorrow",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "'tomorrow'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سبەینێ",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "دوێنێ",
+       "lang": "ckb",
+       "why": {
+        "en": "دوێنێ = yesterday."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ئەمڕۆ",
+       "lang": "ckb",
+       "why": {
+        "en": "ئەمڕۆ = today."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "sbeynê."
+     }
+    },
+    {
+     "id": "ecd.a.start",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "The Sorani week starts on…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Saturday (شەممە)",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Sunday",
+       "lang": "en",
+       "why": {
+        "en": "Sunday is 'one after Saturday'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Monday",
+       "lang": "en",
+       "why": {
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "şemme."
+     }
+    },
+    {
+     "id": "ecd.a.count",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Five Sorani day names contain a number."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: yek-, dû-, sê-, çwar-, pênc-şemme."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "شەممە · یەکشەممە · دووشەممە · سێشەممە · چوارشەممە · پێنجشەممە · هەینی"
+    },
+    {
+     "en": "ئەمڕۆ · سبەینێ · دوێنێ"
+    },
+    {
+     "en": "ئەمڕۆ دووشەممەیە."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Sorani day-name spellings, سبەینێ / دوێنێ and the past copula بوو must be checked by a native Sorani speaker."
+ }
+}

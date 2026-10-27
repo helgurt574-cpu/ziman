@@ -66,6 +66,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 4 · 1. Xwarin | yiyecek-içecek; **dixwazim / naxwazim** (di- / na- + kök + -im; fiil sonda, Türkçe gibi); Ez birçî me, Ez tî me | |
 | | Ünite 4 · 2. Li xwaringehê | yazdeh…bîst (11–19 tek kelime, -deh); ji kerema xwe; Bi çiqasî ye?; Hesab, ji kerema xwe | |
 | | Ünite 5 · 1. Rojên hefteyê | yekşem…pêncşem (sayı + şem) ↔ çarşamba/perşembe; în, şemî; îro, sibê, duh; Îro çi roj e? | |
+| | Ünite 5 · 2. Saet çend e? | saet = saat; Saet sê ye / deh e (e/ye); û nîv (buçuk); sibeh, nîvro, êvar, şev | |
 | | Ünite 3 · 1–2. Malbat; Reng | aile kelimeleri + iyelik (xwişka min, bavê min, diya min); renkler (sêva sor / Sêv sor e) | |
 | | Ünite 2 · 3. Sayılar 1–10 | yek…deh; heft ≠ heşt; sayı + tekil isim (du pirtûk); düşeş/çarşamba bağlantıları | |
 | | Ünite 2 · 2. Kendini tanıtma | Navê min ... e/ye; Navê te çi ye?; **'olmak' ek-fiili** (ez -im, tu -î, ew -e...) dilbilgisi konusu | |
@@ -90,6 +91,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 3 · 2. Renkler | سوور…ڕەش; izafe ـی: گوڵی سوور; cümle: سێو سوورە; sebze/zerde | |
 | | Ünite 4 · 1. Yemek | ئاوم دەوێت (**kişi eki istenen şeye**: su-m isteniyor), گۆشتم ناوێت, چیت دەوێت؟; برسیمە، تینوومە | |
 | | Ünite 4 · 2. Lokantada | یازدە…بیست (-de); تکایە; ئەمە بە چەندە؟; حیساب = hesap; dinar | |
+| | Ünite 5 · 1. Günler | شەممە başlangıç; sayı + شەممە; هەینی; ئەمڕۆ، سبەینێ، دوێنێ | |
 | Arapça → İngilizce | 1. P, B, F, V | yazı yönü, büyük/küçük harf, p≠b, v≠f | |
 | | 2. Kısa ünlüler | pen/pin, bed/bad; u = /ʌ/; c = k | |
 | | 3. th, sh, ch | th = ث/ذ, sh = ش, ch; h r l w y k; sıfat isimden önce | |
@@ -130,6 +132,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Unit 3 · 2. Our home | home words; heye/hene/tune at the end of the sentence (vs English 'there is' first) | |
 | | Unit 4 · 1. Food | dixwazim / naxwazim (verb last); Ez birçî me, Ez tî me | |
 | | Unit 4 · 2. At the restaurant | yazdeh…bîst (-deh ~ '-teen'); ji kerema xwe; Bi çiqasî ye?; Hesab | |
+| | Unit 5 · 1. Days of the week | week starts on şemme; dû-şemme = 'two after Saturday'; heynî; emřo / sbeynê / dwênê | |
 | | Unit 5 · 1. Days of the week | number + şem (vs English gods/planets); în, şemî; îro, sibê, duh | |
 | | Unit 2 · 1–3. Greetings; Numbers 1–10; Introducing yourself | Silav…Şevbaş, Tu çawa yî?; yek…deh, İngilizceyle akraba sayılar | |
 | | 1. Familiar letters, unfamiliar sounds | c = j, ç = ch, ş = sh, j = s (measure), x = loch; pure vowels, tapped r | |
