@@ -1,0 +1,639 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a0.u5.l1",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Days of the week: šanbe, yekšanbe …"
+ },
+ "objective": {
+  "en": "Learn the Persian days: the week starts on Saturday (šanbe) and the next five days are simply 'one-šanbe', 'two-šanbe' …; plus today, tomorrow, yesterday."
+ },
+ "outcomes": [
+  {
+   "en": "I know the seven days in Persian."
+  },
+  {
+   "en": "I can ask امروز چندشنبه است؟ and answer."
+  },
+  {
+   "en": "I know امروز، فردا، دیروز."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-fa.a0.u4.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.shanbe",
+  "fa.yekshanbe",
+  "fa.doshanbe",
+  "fa.seshanbe",
+  "fa.chaharshanbe",
+  "fa.panjshanbe",
+  "fa.jome",
+  "fa.emruz",
+  "fa.farda",
+  "fa.diruz"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "یک، دو، سه، چهار، پنج …"
+    },
+    {
+     "en": "فردا = tomorrow (from the alphabet unit)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Days that count from Saturday"
+   },
+   "paragraphs": [
+    {
+     "en": "English names days after gods and planets. Persian counts: the week begins with شنبه (šanbe, Saturday), then یکشنبه (yek-šanbe, 'one after šanbe', Sunday), دوشنبه (do-šanbe, Monday), سه‌شنبه (se-šanbe, Tuesday), چهارشنبه (čahâr-šanbe, Wednesday), پنجشنبه (panj-šanbe, Thursday). Friday is جمعه (jom'e), the weekly day off."
+    },
+    {
+     "en": "Today = امروز (emruz), tomorrow = فردا (fardâ), yesterday = دیروز (diruz)."
+    },
+    {
+     "en": "The question is charming: امروز چندشنبه است؟ (emruz čand-šanbe ast? — 'today is how-many-šanbe?'). Answer: امروز دوشنبه است. (Today is Monday.)"
+    }
+   ],
+   "callout": {
+    "en": "do-šanbe = 'two after Saturday' = Monday"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Days"
+   },
+   "words": [
+    {
+     "entryId": "fa.shanbe"
+    },
+    {
+     "entryId": "fa.yekshanbe"
+    },
+    {
+     "entryId": "fa.doshanbe"
+    },
+    {
+     "entryId": "fa.seshanbe"
+    },
+    {
+     "entryId": "fa.chaharshanbe"
+    },
+    {
+     "entryId": "fa.panjshanbe"
+    },
+    {
+     "entryId": "fa.jome"
+    },
+    {
+     "entryId": "fa.emruz"
+    },
+    {
+     "entryId": "fa.farda"
+    },
+    {
+     "entryId": "fa.diruz"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "efd.q",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "امروز",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "چند",
+       "role": "question"
+      },
+      {
+       "text": "شنبه",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است",
+       "role": "copula"
+      },
+      {
+       "text": "؟"
+      }
+     ],
+     "translations": {
+      "en": "What day is it today?"
+     },
+     "literal": {
+      "en": "today how-many-šanbe is?"
+     }
+    },
+    {
+     "id": "efd.a",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "امروز",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "چهارشنبه",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Today is Wednesday."
+     }
+    },
+    {
+     "id": "efd.farda",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "فردا",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "جمعه",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Tomorrow is Friday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "efd.listen.se",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which day?"
+     },
+     "audio": {
+      "text": "سه‌شنبه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سه‌شنبه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "شنبه",
+       "lang": "fa",
+       "why": {
+        "en": "شنبه = Saturday; you heard se-šanbe."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سه",
+       "lang": "fa",
+       "why": {
+        "en": "سه = three (just the number)."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سه‌شنبه = Tuesday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "efd.read.yek",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "یکشنبه is…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Sunday",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Monday",
+       "lang": "en",
+       "why": {
+        "en": "Monday is do-šanbe (2)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Saturday",
+       "lang": "en",
+       "why": {
+        "en": "Saturday is šanbe."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "yek (1) after šanbe = Sunday."
+     }
+    },
+    {
+     "id": "efd.read.weekend",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "The weekly day off in Iran is…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "جمعه (Friday)",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "یکشنبه (Sunday)",
+       "lang": "fa",
+       "why": {
+        "en": "Sunday is a working day in Iran."
+       }
+      },
+      {
+       "id": "c",
+       "text": "شنبه (Saturday)",
+       "lang": "fa",
+       "why": {
+        "en": "Saturday starts the week."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "jom'e."
+     }
+    },
+    {
+     "id": "efd.translit.diruz",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "prompt": {
+      "en": "Write it in Latin letters."
+     },
+     "answers": [
+      "diruz",
+      "dirooz"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "د + ی + ر + و + ز = diruz (yesterday)."
+     },
+     "stimulus": {
+      "text": "دیروز",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Listen, say today and tomorrow, and record."
+   },
+   "prompts": [
+    {
+     "text": "امروز دوشنبه است. فردا سه‌شنبه است.",
+     "lang": "fa",
+     "translation": {
+      "en": "emruz došanbe ast. fardâ sešanbe ast. (Today is Monday. Tomorrow is Tuesday.)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "efd.tt.thu",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is Thursday?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پنجشنبه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پنج",
+       "lang": "fa",
+       "why": {
+        "en": "پنج = five (the number)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "چهارشنبه",
+       "lang": "fa",
+       "why": {
+        "en": "That is Wednesday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "panj-šanbe."
+     },
+     "stimulus": {
+      "text": "Thursday",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "efd.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "شنبه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "Saturday",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دوشنبه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "Monday",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "جمعه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "Friday",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "امروز",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "today",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Sat, Mon, Fri, today."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "efd.a.tomorrow",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "'tomorrow'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فردا",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دیروز",
+       "lang": "fa",
+       "why": {
+        "en": "دیروز = yesterday."
+       }
+      },
+      {
+       "id": "c",
+       "text": "امروز",
+       "lang": "fa",
+       "why": {
+        "en": "امروز = today."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "fardâ."
+     }
+    },
+    {
+     "id": "efd.a.q",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "امروز چندشنبه است؟ literally asks…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "today is how-many-šanbe?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "how many days are there?",
+       "lang": "en",
+       "why": {
+        "en": "No: it asks which day."
+       }
+      },
+      {
+       "id": "c",
+       "text": "what time is it?",
+       "lang": "en",
+       "why": {
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "What day is it?"
+     }
+    },
+    {
+     "id": "efd.a.start",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "The Persian week starts on Monday."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: it starts on Saturday (šanbe)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "شنبه · یکشنبه · دوشنبه · سه‌شنبه · چهارشنبه · پنجشنبه · جمعه"
+    },
+    {
+     "en": "امروز · فردا · دیروز"
+    },
+    {
+     "en": "امروز چندشنبه است؟"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "The čand-šanbe question and Friday-as-day-off note should be checked by a Persian teacher."
+ }
+}

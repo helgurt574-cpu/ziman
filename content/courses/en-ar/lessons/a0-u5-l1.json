@@ -1,0 +1,628 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a0.u5.l1",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Days of the week: al-aḥad, al-ithnayn …"
+ },
+ "objective": {
+  "en": "Learn the Arabic days — five of them are built on the numbers 1–5 — plus Friday (al-jumuʿa, 'gathering') and Saturday (as-sabt, 'sabbath'); and today, tomorrow, yesterday."
+ },
+ "outcomes": [
+  {
+   "en": "I know the seven days in Arabic."
+  },
+  {
+   "en": "I can say الْيَوْمُ الْأَحَدُ (Today is Sunday)."
+  },
+  {
+   "en": "I can see the numbers inside the day names."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-ar.a0.u4.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.ahad",
+  "ar.ithnayn",
+  "ar.thulatha",
+  "ar.arbia",
+  "ar.khamis",
+  "ar.juma",
+  "ar.sabt",
+  "ar.yawm",
+  "ar.ghadan",
+  "ar.ams"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "wāḥid, ithnān, thalātha, arbaʿa, khamsa …"
+    },
+    {
+     "en": "Sun letters: ath-thulāthāʾ, as-sabt."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Days from numbers"
+   },
+   "paragraphs": [
+    {
+     "en": "The Arabic week starts on Sunday, and the first five days are numbers: الْأَحَد (al-aḥad, 'the first') Sunday, الِاثْنَيْن (al-ithnayn, 'the second') Monday, الثُّلَاثَاء (ath-thulāthāʾ, 3) Tuesday, الْأَرْبِعَاء (al-arbiʿāʾ, 4) Wednesday, الْخَمِيس (al-khamīs, 5) Thursday."
+    },
+    {
+     "en": "الْجُمُعَة (al-jumuʿa, 'gathering') is Friday, the day of congregational prayer. السَّبْت (as-sabt) is Saturday — the same word as 'Sabbath'."
+    },
+    {
+     "en": "All day names carry al-. الْيَوْم (al-yawm) means both 'the day' and 'today'; غَدًا (ghadan) tomorrow; أَمْسِ (amsi) yesterday. 'Today is Sunday': الْيَوْمُ الْأَحَدُ — no 'is', as always."
+    }
+   ],
+   "callout": {
+    "en": "al-khamīs ← khamsa (5) · as-sabt ~ Sabbath"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Days"
+   },
+   "words": [
+    {
+     "entryId": "ar.ahad"
+    },
+    {
+     "entryId": "ar.ithnayn"
+    },
+    {
+     "entryId": "ar.thulatha"
+    },
+    {
+     "entryId": "ar.arbia"
+    },
+    {
+     "entryId": "ar.khamis"
+    },
+    {
+     "entryId": "ar.juma"
+    },
+    {
+     "entryId": "ar.sabt"
+    },
+    {
+     "entryId": "ar.yawm"
+    },
+    {
+     "entryId": "ar.ghadan"
+    },
+    {
+     "entryId": "ar.ams"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "ead.today",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الْيَوْمُ",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "الْخَمِيسُ",
+       "role": "noun"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Today is Thursday."
+     }
+    },
+    {
+     "id": "ead.ams",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَمْسِ",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "كَانَ",
+       "role": "copula"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "الْأَرْبِعَاءَ",
+       "role": "noun"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Yesterday was Wednesday."
+     },
+     "note": {
+      "en": "كَانَ = was: the past needs a verb."
+     }
+    },
+    {
+     "id": "ead.q",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَيُّ",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "يَوْمٍ",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "الْيَوْمَ",
+       "role": "time"
+      },
+      {
+       "text": "؟"
+      }
+     ],
+     "translations": {
+      "en": "What day is it today?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening / reading"
+   },
+   "exercises": [
+    {
+     "id": "ead.listen.arbia",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen (or read). Which one?"
+     },
+     "audio": {
+      "text": "الْأَرْبِعَاء",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الْأَرْبِعَاء",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أَرْبَعَة",
+       "lang": "ar",
+       "why": {
+        "en": "أَرْبَعَة = four (the number)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "الْأَحَد",
+       "lang": "ar",
+       "why": {
+        "en": "الْأَحَد = Sunday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "الْأَرْبِعَاء = Wednesday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ead.read.ithnayn",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "الِاثْنَيْن is…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Monday",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Tuesday",
+       "lang": "en",
+       "why": {
+        "en": "Tuesday is ath-thulāthāʾ (3)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "two",
+       "lang": "en",
+       "why": {
+        "en": "The number two is ithnān; this is the day name."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "'the second' = Monday."
+     }
+    },
+    {
+     "id": "ead.read.sabbath",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which day is related to the word 'Sabbath'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "السَّبْت",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "الْأَحَد",
+       "lang": "ar",
+       "why": {
+        "en": "al-aḥad = 'the first'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "الْجُمُعَة",
+       "lang": "ar",
+       "why": {
+        "en": "al-jumuʿa = 'gathering'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "as-sabt = Saturday."
+     }
+    },
+    {
+     "id": "ead.translit.ghadan",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ar-Latn",
+     "prompt": {
+      "en": "Write it in Latin letters."
+     },
+     "answers": [
+      "ghadan",
+      "gadan"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "غَ + دًا = ghadan (tomorrow)."
+     },
+     "stimulus": {
+      "text": "غَدًا",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "No Arabic audio yet: say today and tomorrow with the transliteration and record it."
+   },
+   "prompts": [
+    {
+     "text": "الْيَوْمُ الْأَحَدُ. غَدًا الِاثْنَيْنُ.",
+     "lang": "ar",
+     "translation": {
+      "en": "al-yawmu l-aḥad. ghadan al-ithnayn. (Today is Sunday. Tomorrow is Monday.)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "ead.tt.friday",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "'Today is Friday.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الْيَوْمُ الْجُمُعَةُ.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "غَدًا الْجُمُعَةُ.",
+       "lang": "ar",
+       "why": {
+        "en": "غَدًا = tomorrow."
+       }
+      },
+      {
+       "id": "c",
+       "text": "الْيَوْمُ الْخَمِيسُ.",
+       "lang": "ar",
+       "why": {
+        "en": "الْخَمِيس = Thursday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "al-yawmu l-jumuʿa."
+     },
+     "stimulus": {
+      "text": "Today is Friday.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "ead.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "الْأَحَد",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "Sunday",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "الثُّلَاثَاء",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "Tuesday",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "السَّبْت",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "Saturday",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "أَمْسِ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "yesterday",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Sun, Tue, Sat, yesterday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ead.a.first",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "The first day of the Arabic week is…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الْأَحَد (Sunday)",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "السَّبْت (Saturday)",
+       "lang": "ar",
+       "why": {
+        "en": "as-sabt is the last day."
+       }
+      },
+      {
+       "id": "c",
+       "text": "الِاثْنَيْن (Monday)",
+       "lang": "ar",
+       "why": {
+        "en": "That is 'the second'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "al-aḥad."
+     }
+    },
+    {
+     "id": "ead.a.khamis",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "الْخَمِيس comes from the number…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "five",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "four",
+       "lang": "en",
+       "why": {
+        "en": "Four gives al-arbiʿāʾ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "six",
+       "lang": "en",
+       "why": {
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "khamsa = 5."
+     }
+    },
+    {
+     "id": "ead.a.verb",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "'Today is Sunday' in Arabic needs a word for 'is'."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: الْيَوْمُ الْأَحَدُ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "الْأَحَد · الِاثْنَيْن · الثُّلَاثَاء · الْأَرْبِعَاء · الْخَمِيس · الْجُمُعَة · السَّبْت"
+    },
+    {
+     "en": "الْيَوْم · غَدًا · أَمْسِ"
+    },
+    {
+     "en": "الْيَوْمُ الْأَحَدُ — no 'is'"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Case endings on day names, the كَانَ sentence and the الِاثْنَيْنُ form in the speaking prompt should be checked by an Arabic teacher."
+ }
+}

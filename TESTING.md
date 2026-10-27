@@ -27,7 +27,7 @@ Playwright, sistemde `chromium` ya da `google-chrome` varsa onu kullanır (`PW_C
 
 ## Kabul kriterleri
 
-Son çalıştırma: 2026-10-27 — `npm test`: **203/203**, `npm run test:e2e`: **9/9**, `validate:content`, `tsc`, `eslint`: temiz.
+Son çalıştırma: 2026-10-27 — `npm test`: **204/204**, `npm run test:e2e`: **9/9**, `validate:content`, `tsc`, `eslint`: temiz.
 
 | # | Kriter | Durum | Kanıt |
 |---|---|---|---|

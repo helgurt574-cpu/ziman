@@ -41,7 +41,7 @@ const tr = {
     updated: 'ders güncellendi', honesty: 'İçerik bulunmayan seviyeler tamamlanmış sayılmaz.',
   },
   lesson: {
-    exit: 'Çık', progress: 'Adım {{current}} / {{total}}', navigation: 'Ders gezinmesi', start: 'Derse başla', finish: 'Dersi bitir',
+    exit: 'Çık', jumpTo: 'Sayfaya git', skipExercise: 'Atla', answered: 'cevaplandı', progress: 'Adım {{current}} / {{total}}', navigation: 'Ders gezinmesi', start: 'Derse başla', finish: 'Dersi bitir',
     retry: 'Tekrar', outcomes: 'Bu dersin sonunda', level: 'Seviye', duration: 'Süre', difficulty: 'Zorluk', contentStatus: 'İçerik durumu',
     minutes_one: '{{count}} dakika', minutes_other: '{{count}} dakika',
     unverified: 'Bu ders henüz bir anadili konuşuru ya da dil uzmanı tarafından onaylanmadı',
@@ -70,6 +70,7 @@ const tr = {
     basis: 'Puan, değerlendirme bölümündeki {{count}} sorunun ilk denemesine göre hesaplandı (geçme sınırı %{{threshold}}).',
     skipped_one: 'Ses gerektiren {{count}} alıştırma atlandı ve puana katılmadı.', skipped_other: 'Ses gerektiren {{count}} alıştırma atlandı ve puana katılmadı.',
     points: '{{count}} puan', bySkill: 'Becerilere göre', cardsAdded: 'Dersin harf ve kelimeleri tekrar kartlarına eklendi.',
+    unanswered_one: '{{count}} alıştırma cevaplanmadan geçildi; değerlendirmedeyse yanlış sayıldı.', unanswered_other: '{{count}} alıştırma cevaplanmadan geçildi; değerlendirmedekiler yanlış sayıldı.',
     backToMap: 'Öğrenme haritası', goReview: 'Tekrar kartları', retry: 'Dersi yeniden yap',
   },
   audio: {

@@ -16,7 +16,7 @@ type Step =
   | { kind: 'section'; section: Exclude<Section, { type: 'exercises' }> }
   | { kind: 'exercise'; section: Extract<Section, { type: 'exercises' }>; exercise: Exercise; retry: boolean };
 
-interface Outcome { firstTry: boolean | null; skipped: boolean; assessment: boolean; skill: Skill; retryCorrect?: boolean }
+interface Outcome { firstTry: boolean | null; skipped: boolean; assessment: boolean; skill: Skill; retryCorrect?: boolean; unanswered?: boolean }
 
 export const TEMPLATE_SLOTS: TemplateSlot[] = [
   'objective', 'review', 'explanation', 'interactive', 'audio', 'vocabulary', 'grammar', 'sentences', 'listening',
@@ -42,6 +42,23 @@ export function computeScore(outcomes: Map<string, Outcome>) {
   return { score, points, counted: basis.length };
 }
 
+/**
+ * Öğrenci sayfalar arasında serbestçe atlayabilir. Cevaplanmadan geçilen alıştırmalar
+ * dürüstlük için yanlış sayılır (yalnız değerlendirme puanını etkiler).
+ */
+export function markUnanswered(lesson: Lesson, outcomes: Map<string, Outcome>): number {
+  let n = 0;
+  for (const s of lesson.sections) {
+    if (s.type !== 'exercises') continue;
+    for (const e of s.exercises) {
+      if (outcomes.has(e.id)) continue;
+      outcomes.set(e.id, { firstTry: false, skipped: false, assessment: s.assessment, skill: e.skill, unanswered: true });
+      n++;
+    }
+  }
+  return n;
+}
+
 export function LessonPlayer() {
   const { lessonId = '' } = useParams();
   const { bundle } = useApp();
@@ -65,7 +82,7 @@ function LessonRun({ lesson }: { lesson: Lesson }) {
   const [index, setIndex] = useState(0);
   const [verdict, setVerdict] = useState<Verdict>();
   const [outcomes] = useState(() => new Map<string, Outcome>());
-  const [result, setResult] = useState<{ progress: LessonProgress; score: number; points: number; counted: number }>();
+  const [result, setResult] = useState<{ progress: LessonProgress; score: number; points: number; counted: number; unanswered: number }>();
   const headingRef = useRef<HTMLHeadingElement>(null);
 
   const step = steps[index];
@@ -81,9 +98,10 @@ function LessonRun({ lesson }: { lesson: Lesson }) {
   const finish = async () => {
     if (!profile) return;
     await enroll(profile.id, course.id, course.version);
+    const unanswered = markUnanswered(lesson, outcomes);
     const { score, points, counted } = computeScore(outcomes);
     const progress = await completeLesson({ profileId: profile.id, courseId: course.id, lesson, score, points, attempts: [] });
-    setResult({ progress, score, points, counted });
+    setResult({ progress, score, points, counted, unanswered });
   };
 
   const onChecked = async (v: Verdict) => {
@@ -122,7 +140,18 @@ function LessonRun({ lesson }: { lesson: Lesson }) {
       <div className="lesson-top">
         <Link to={`/course/${course.id}`} className="btn btn-ghost btn-small" aria-label={t('lesson.exit')}>✕ {t('lesson.exit')}</Link>
         <ProgressBar value={progressValue} label={t('lesson.progress', { current: index + 1, total: steps.length })} />
-        <span className="small muted" aria-hidden="true">{index + 1}/{steps.length}</span>
+        <label className="page-jump small">
+          <span className="sr-only">{t('lesson.jumpTo')}</span>
+          <select value={index} onChange={(e) => go(Number(e.target.value))} title={t('lesson.jumpTo')}>
+            {steps.map((s, i) => (
+              <option key={i} value={i}>
+                {i + 1}. {s.kind === 'exercise' && s.retry ? '↻ ' : ''}{label(s).text}
+                {s.kind === 'exercise' && outcomes.has(s.exercise.id) && !s.retry ? ` ✓` : ''}
+              </option>
+            ))}
+          </select>
+          <span aria-hidden="true"> / {steps.length}</span>
+        </label>
       </div>
 
       <section className="lesson-step" aria-labelledby="step-title">
@@ -141,6 +170,15 @@ function LessonRun({ lesson }: { lesson: Lesson }) {
 
       {step.kind === 'exercise' && verdict && (
         <Feedback verdict={verdict} exercise={step.exercise} onContinue={() => (isLast ? finish() : go(index + 1))} />
+      )}
+
+      {step.kind === 'exercise' && !verdict && (
+        <nav className="lesson-nav" aria-label={t('lesson.navigation')}>
+          <button type="button" className="btn btn-ghost" disabled={index === 0} onClick={() => go(index - 1)}><span className="arrow" aria-hidden="true">←</span> {t('common.back')}</button>
+          {isLast
+            ? <button type="button" className="btn btn-secondary" onClick={finish}>{t('lesson.finish')}</button>
+            : <button type="button" className="btn btn-secondary" onClick={() => go(index + 1)}>{t('lesson.skipExercise')} <span className="arrow" aria-hidden="true">→</span></button>}
+        </nav>
       )}
 
       {step.kind !== 'exercise' && (
@@ -190,7 +228,7 @@ function LessonIntro({ lesson }: { lesson: Lesson }) {
 }
 
 function LessonResults({ lesson, result, outcomes, gamification, onRetry }: {
-  lesson: Lesson; result: { progress: LessonProgress; score: number; points: number; counted: number };
+  lesson: Lesson; result: { progress: LessonProgress; score: number; points: number; counted: number; unanswered: number };
   outcomes: Map<string, Outcome>; gamification: boolean; onRetry: () => void;
 }) {
   const { t } = useTranslation();
@@ -198,7 +236,7 @@ function LessonResults({ lesson, result, outcomes, gamification, onRetry }: {
   const skipped = [...outcomes.values()].filter((o) => o.skipped).length;
   const bySkill = new Map<Skill, { ok: number; n: number }>();
   for (const o of outcomes.values()) {
-    if (o.skipped || o.firstTry === null) continue;
+    if (o.skipped || o.firstTry === null || o.unanswered) continue;
     const s = bySkill.get(o.skill) ?? { ok: 0, n: 0 };
     s.n++; if (o.firstTry) s.ok++;
     bySkill.set(o.skill, s);
@@ -210,6 +248,7 @@ function LessonResults({ lesson, result, outcomes, gamification, onRetry }: {
       <p className="score">{Math.round(result.score * 100)}%</p>
       <p className="muted">{t('results.basis', { count: result.counted, threshold: Math.round(lesson.passThreshold * 100) })}</p>
       {skipped > 0 && <Notice kind="info">{t('results.skipped', { count: skipped })}</Notice>}
+      {result.unanswered > 0 && <Notice kind="warn">{t('results.unanswered', { count: result.unanswered })}</Notice>}
       {gamification && <p>⭐ {t('results.points', { count: result.points })}</p>}
       <h2>{t('results.bySkill')}</h2>
       <ul className="skill-list">

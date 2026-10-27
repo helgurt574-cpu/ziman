@@ -1,0 +1,699 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a0.u5.l1",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "أيام الأسبوع: Monday, Tuesday …",
+  "en": "Days of the week"
+ },
+ "objective": {
+  "ar": "أن تتعلّم أيام الأسبوع بالإنجليزية (وتكتبها بحرف كبير)، وتقول today / tomorrow / yesterday، وتجيب It's Monday مع it's.",
+  "en": "Days (capitalised), today/tomorrow/yesterday, It's Monday."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف الأيام السبعة بالإنجليزية.",
+   "en": "I know the seven days."
+  },
+  {
+   "ar": "أكتب الأيام بحرف كبير: Monday.",
+   "en": "I capitalise day names."
+  },
+  {
+   "ar": "أقول Today is Monday / It's Monday.",
+   "en": "I can say what day it is."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-en.a0.u4.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.monday",
+  "en.tuesday",
+  "en.wednesday",
+  "en.thursday",
+  "en.friday",
+  "en.saturday",
+  "en.sunday",
+  "en.today",
+  "en.tomorrow",
+  "en.yesterday"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ar": "I am fine — لا تحذف am / is.",
+     "en": "Keep the verb."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "أيام الأسبوع",
+    "en": "The days"
+   },
+   "paragraphs": [
+    {
+     "ar": "Monday الاثنين، Tuesday الثلاثاء، Wednesday الأربعاء، Thursday الخميس، Friday الجمعة، Saturday السبت، Sunday الأحد.",
+     "en": "Seven days."
+    },
+    {
+     "ar": "في العربية أسماء الأيام أرقام (الأحد = الأول، الخميس = الخامس). في الإنجليزية هي أسماء كواكب وآلهة قديمة: Sunday = يوم الشمس، Monday = يوم القمر، Saturday = يوم زُحَل.",
+     "en": "Arabic counts; English names planets/gods."
+    },
+    {
+     "ar": "مهم: الإنجليزية تكتب الأيام دائمًا بحرف كبير: Monday لا monday. والعربية لا تعرف الحروف الكبيرة. ولاحظ أن d في Wednesday لا تُنطق: «وِنزدي».",
+     "en": "Capital letters; silent d in Wednesday."
+    },
+    {
+     "ar": "today اليوم، tomorrow غدًا، yesterday أمس. السؤال: What day is it today? والجواب: It's Monday. أو Today is Monday. — لا بد من is، بخلاف «اليوم الاثنين».",
+     "en": "What day is it today? — It's Monday."
+    }
+   ],
+   "callout": {
+    "ar": "اليوم الاثنين ← Today is Monday. (is + حرف كبير)",
+    "en": "is + capital"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الأيام",
+    "en": "Days"
+   },
+   "words": [
+    {
+     "entryId": "en.monday"
+    },
+    {
+     "entryId": "en.tuesday"
+    },
+    {
+     "entryId": "en.wednesday",
+     "note": {
+      "ar": "d صامتة: «وِنزدي».",
+      "en": "Silent d."
+     }
+    },
+    {
+     "entryId": "en.thursday"
+    },
+    {
+     "entryId": "en.friday"
+    },
+    {
+     "entryId": "en.saturday"
+    },
+    {
+     "entryId": "en.sunday"
+    },
+    {
+     "entryId": "en.today"
+    },
+    {
+     "entryId": "en.tomorrow"
+    },
+    {
+     "entryId": "en.yesterday"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "أمثلة",
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "aed.q",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "What",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "day",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is",
+       "role": "copula"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "it",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "today",
+       "role": "time"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "ar": "أي يوم اليوم؟",
+      "en": "What day is it today?"
+     }
+    },
+    {
+     "id": "aed.a",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "It's",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "Monday",
+       "role": "noun"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "اليوم الاثنين.",
+      "en": "It's Monday."
+     },
+     "note": {
+      "ar": "It's = It is.",
+      "en": "It's = It is."
+     }
+    },
+    {
+     "id": "aed.tom",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Tomorrow",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is",
+       "role": "copula"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "Friday",
+       "role": "noun"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "غدًا الجمعة.",
+      "en": "Tomorrow is Friday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "aed.listen.thu",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي يوم؟",
+      "en": "Listen. Which day?"
+     },
+     "audio": {
+      "text": "Thursday",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Thursday",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Tuesday",
+       "lang": "en",
+       "why": {
+        "ar": "Tuesday = الثلاثاء؛ سمعتَ th في Thursday.",
+        "en": "Tuesday."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Saturday",
+       "lang": "en",
+       "why": {
+        "ar": "Saturday = السبت.",
+        "en": "Saturday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Thursday = الخميس.",
+      "en": "Thursday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "aed.read.cap",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "ar": "أي كتابة صحيحة؟",
+      "en": "Which spelling is correct?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Today is Sunday.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Today is sunday.",
+       "lang": "en",
+       "why": {
+        "ar": "أسماء الأيام تبدأ بحرف كبير.",
+        "en": "Capitalise days."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Today Sunday.",
+       "lang": "en",
+       "why": {
+        "ar": "ينقصها is.",
+        "en": "Missing is."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Sunday بحرف كبير.",
+      "en": "Sunday."
+     }
+    },
+    {
+     "id": "aed.read.sun",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "Sunday تعني حرفيًا…",
+      "en": "Sunday literally means…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "يوم الشمس",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "اليوم الأول",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «الأحد» العربي.",
+        "en": "That is Arabic al-aḥad."
+       }
+      },
+      {
+       "id": "c",
+       "text": "يوم القمر",
+       "lang": "ar",
+       "why": {
+        "ar": "يوم القمر = Monday.",
+        "en": "Monday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Sun-day.",
+      "en": "Sun-day."
+     }
+    },
+    {
+     "id": "aed.type.yesterday",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ar": "اكتب «أمس» بالإنجليزية.",
+      "en": "Write 'yesterday'."
+     },
+     "answers": [
+      "yesterday"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ar": "yesterday = أمس.",
+      "en": "yesterday."
+     },
+     "stimulus": {
+      "text": "أمس",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "قل اليوم وغدًا وسجّل صوتك.",
+    "en": "Say today and tomorrow."
+   },
+   "prompts": [
+    {
+     "text": "Today is Tuesday. Tomorrow is Wednesday.",
+     "lang": "en",
+     "translation": {
+      "ar": "اليوم الثلاثاء. غدًا الأربعاء.",
+      "en": "Today is Tuesday. Tomorrow is Wednesday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية",
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "aed.tt.a",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ar": "ترجم: «اليوم الجمعة».",
+      "en": "Translate: 'Today is Friday'."
+     },
+     "answers": [
+      "Today is Friday.",
+      "Today is Friday",
+      "It's Friday.",
+      "It is Friday."
+     ],
+     "nearMisses": [
+      {
+       "answer": "Today Friday.",
+       "why": {
+        "ar": "ينقصها is.",
+        "en": "Missing is."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ar": "Today is Friday.",
+      "en": "Today is Friday."
+     },
+     "stimulus": {
+      "text": "اليوم الجمعة.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية",
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "aed.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Monday",
+        "lang": "en"
+       },
+       "right": {
+        "text": "الاثنين",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Wednesday",
+        "lang": "en"
+       },
+       "right": {
+        "text": "الأربعاء",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Saturday",
+        "lang": "en"
+       },
+       "right": {
+        "text": "السبت",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "tomorrow",
+        "lang": "en"
+       },
+       "right": {
+        "text": "غدًا",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "Mon, Wed, Sat, tomorrow.",
+      "en": "Mon, Wed, Sat, tomorrow."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "aed.a.wed",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "ar": "أي حرف لا يُنطق في Wednesday؟",
+      "en": "Which letter is silent in Wednesday?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "d الأولى",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "W",
+       "lang": "ar",
+       "why": {
+        "ar": "W تُنطق.",
+        "en": "Pronounced."
+       }
+      },
+      {
+       "id": "c",
+       "text": "y",
+       "lang": "ar",
+       "why": {
+        "ar": "y تُنطق.",
+        "en": "Pronounced."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "«وِنزدي».",
+      "en": "Wenzday."
+     }
+    },
+    {
+     "id": "aed.a.today",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "ما معنى today؟",
+      "en": "What is 'today'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اليوم",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "غدًا",
+       "lang": "ar",
+       "why": {
+        "ar": "غدًا = tomorrow.",
+        "en": "tomorrow."
+       }
+      },
+      {
+       "id": "c",
+       "text": "أمس",
+       "lang": "ar",
+       "why": {
+        "ar": "أمس = yesterday.",
+        "en": "yesterday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "today = اليوم.",
+      "en": "today."
+     }
+    },
+    {
+     "id": "aed.a.caps",
+     "type": "true_false",
+     "skill": "writing",
+     "prompt": {
+      "ar": "صواب أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "أسماء الأيام في الإنجليزية تُكتب بحرف صغير.",
+      "en": "English day names are written in lower case."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ: Monday بحرف كبير.",
+      "en": "False."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "Monday · Tuesday · Wednesday · Thursday · Friday · Saturday · Sunday",
+     "en": "seven days"
+    },
+    {
+     "ar": "today · tomorrow · yesterday",
+     "en": "today, tomorrow, yesterday"
+    },
+    {
+     "ar": "It's Monday. — is + حرف كبير",
+     "en": "is + capital"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Arabic explanation text and the planet etymologies should be reviewed by an Arabic-speaking English teacher."
+ }
+}

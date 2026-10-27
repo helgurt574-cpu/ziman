@@ -43,7 +43,7 @@ const en: Messages = {
     updated: 'lesson updated', honesty: 'Levels without content never count as completed.',
   },
   lesson: {
-    exit: 'Exit', progress: 'Step {{current}} of {{total}}', navigation: 'Lesson navigation', start: 'Start lesson', finish: 'Finish lesson',
+    exit: 'Exit', jumpTo: 'Go to page', skipExercise: 'Skip', answered: 'answered', progress: 'Step {{current}} of {{total}}', navigation: 'Lesson navigation', start: 'Start lesson', finish: 'Finish lesson',
     retry: 'Retry', outcomes: 'By the end of this lesson', level: 'Level', duration: 'Duration', difficulty: 'Difficulty', contentStatus: 'Content status',
     minutes_one: '{{count}} minute', minutes_other: '{{count}} minutes',
     unverified: 'This lesson has not yet been approved by a native speaker or language expert',
@@ -72,6 +72,7 @@ const en: Messages = {
     basis: 'Score is based on first attempts at {{count}} assessment questions (pass mark {{threshold}}%).',
     skipped_one: '{{count}} audio exercise was skipped and not scored.', skipped_other: '{{count}} audio exercises were skipped and not scored.',
     points: '{{count}} points', bySkill: 'By skill', cardsAdded: 'The lesson’s letters and words were added to your review cards.',
+    unanswered_one: '{{count}} exercise was passed over without an answer; if it was in the assessment, it counted as wrong.', unanswered_other: '{{count}} exercises were passed over without an answer; those in the assessment counted as wrong.',
     backToMap: 'Learning map', goReview: 'Review cards', retry: 'Redo lesson',
   },
   audio: {

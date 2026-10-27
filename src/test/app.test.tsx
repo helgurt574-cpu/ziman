@@ -3,7 +3,7 @@
  * Kabul kriterleri: 6, 7, 8, 9, 10 ve temel erişilebilirlik.
  */
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { cleanup, render, screen, waitFor } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import axe from 'axe-core';
 import App from '../App';
 import { ZimanDB, db, useDatabase } from '../db/db';
@@ -87,6 +87,24 @@ describe('ders akışı', () => {
     expect(document.documentElement.dir).toBe('rtl');
     expect(view.container.textContent).toContain('فهم اتجاه الكتابة الإنجليزية');
     expect(await a11y(view.container)).toEqual([]);
+  }, 30_000);
+
+  it('sayfalar arasında serbestçe atlanır; cevapsız geçilen değerlendirme soruları yanlış sayılır', async () => {
+    const lesson = bundle.lessons.get('tr-kmr.a0.u1.l1')!;
+    const { p, view } = await startWith('tr', 'tr', 'tr-kmr', `#/lesson/${lesson.id}`);
+    await screen.findByRole('heading', { name: 'İlk Harfler' }, { timeout: 5_000 });
+    const select = screen.getByRole('combobox', { name: 'Sayfaya git' }) as HTMLSelectElement;
+    expect(select.options.length).toBeGreaterThan(10);
+    // 10 sayfa ileri, sonra en sona
+    fireEvent.change(select, { target: { value: '10' } });
+    expect(select.value).toBe('10');
+    fireEvent.change(select, { target: { value: String(select.options.length - 1) } });
+    fireEvent.click(await screen.findByRole('button', { name: 'Dersi bitir' }));
+    await waitFor(() => expect(view.container.querySelector('.results')).not.toBeNull());
+    const results = view.container.querySelector('.results')!;
+    expect(results.textContent).toContain('0%');
+    expect(results.textContent).toContain('cevaplanmadan geçildi');
+    await waitFor(async () => expect((await db.lessonProgress.get(`${p.id}:${lesson.id}`))?.bestScore).toBe(0));
   }, 30_000);
 
   it('Soranî dersi: ses yoksa dinleme alıştırması dürüstçe atlanır ve puana sayılmaz', async () => {

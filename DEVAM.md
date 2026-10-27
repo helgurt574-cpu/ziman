@@ -113,6 +113,12 @@
 ## Döngü turu 28 (2026-10-27)
 - Günler: en-kmr, tr-fa, tr-ar. 121 ders. Testler 203/203 + 9/9.
 
+## Esnek sayfa gezinmesi (2026-10-27, kullanıcı isteği)
+- Ders oynatıcısında üstte 'Sayfaya git' listesi: istenen sayfaya (10 ileri, en sona, geri) doğrudan atlanır.
+- Alıştırma sayfalarında 'Atla' ve 'Geri' düğmeleri; cevap vermeden geçilebilir.
+- Dürüst puan: cevapsız geçilen değerlendirme soruları yanlış sayılır, sonuç ekranında ayrıca belirtilir; beceri istatistiklerine katılmaz.
+- Test: 'sayfalar arasında serbestçe atlanır' bileşen testi.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
