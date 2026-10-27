@@ -1,0 +1,736 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-kmr.a1.u2.l1",
+ "courseId": "tr-kmr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Duh: Ez çûm, min nan xwar",
+  "en": "Yesterday: past tense & ergativity"
+ },
+ "objective": {
+  "tr": "Kurmancî geçmiş zaman iki türlüdür: nesnesiz fiillerde 'Ez çûm' (gittim), nesneli fiillerde 'Min nan xwar' (ekmek yedim) — özne ez → min olur, fiil kişi eki almaz. Türkçede böyle bir ayrım yoktur.",
+  "en": "Kurmanji past: intransitive vs transitive (ergative)."
+ },
+ "outcomes": [
+  {
+   "tr": "Nesnesiz fiilleri çekerim: Ez çûm, tu çûyî, ew çû.",
+   "en": "Intransitive past."
+  },
+  {
+   "tr": "Nesneli fiillerde min/te/wî/wê kullanırım: Min nan xwar.",
+   "en": "Ergative past."
+  },
+  {
+   "tr": "Olumsuz: Ez neçûm, Min nan nexwar.",
+   "en": "Negative ne-."
+  }
+ ],
+ "estimatedMinutes": 35,
+ "difficulty": 4,
+ "prerequisites": [
+  "tr-kmr.a1.u1.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.cum",
+  "kmr.hatim",
+  "kmr.rabum",
+  "kmr.xwar",
+  "kmr.xwend",
+  "kmr.dit"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Şimdiki zaman",
+    "en": "Present"
+   },
+   "points": [
+    {
+     "tr": "Ez diçim, ez nan dixwim — şimdiki zamanda özne hep 'ez'.",
+     "en": "Present: always ez."
+    },
+    {
+     "tr": "duh = dün",
+     "en": "duh"
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "İki tür geçmiş",
+    "en": "Two kinds of past"
+   },
+   "paragraphs": [
+    {
+     "tr": "1) Nesnesiz (geçişsiz) fiiller: gitmek, gelmek, kalkmak. Türkçeye benzer: özne 'ez', fiil kişi eki alır: Ez çûm (gittim), Tu çûyî (gittin), Ew çû (gitti), Em çûn (gittik). Ez hatim (geldim), Ez rabûm (kalktım).",
+     "en": "Intransitive: like Turkish."
+    },
+    {
+     "tr": "2) Nesneli (geçişli) fiiller: yemek, okumak, görmek. Burada özne eğik hâle geçer: ez → min, tu → te, ew → wî (erkek) / wê (kadın), em → me. Fiil özneye göre çekilmez: Min nan xwar (ekmek yedim), Te nan xwar (ekmek yedin), Wê pirtûk xwend (o kitap okudu).",
+     "en": "Transitive: ergative."
+    },
+    {
+     "tr": "Bu yapıya 'ergatif' denir. Kabaca 'benim tarafımdan ekmek yendi' gibi düşünebilirsin. Fiil nesneye uyar: Min sêv xwarin (elmaları yedim — çoğul nesne, fiil -in alır).",
+     "en": "Ergative explained."
+    },
+    {
+     "tr": "Olumsuz: fiilin başına ne-: Ez neçûm (gitmedim), Min nan nexwar (ekmek yemedim).",
+     "en": "Negative ne-."
+    }
+   ],
+   "callout": {
+    "tr": "gittim = Ez çûm · yedim = Min … xwar",
+    "en": "özne: ez ↔ min"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Geçmiş zaman fiilleri",
+    "en": "Past verbs"
+   },
+   "words": [
+    {
+     "entryId": "kmr.cum"
+    },
+    {
+     "entryId": "kmr.hatim"
+    },
+    {
+     "entryId": "kmr.rabum"
+    },
+    {
+     "entryId": "kmr.xwar"
+    },
+    {
+     "entryId": "kmr.xwend"
+    },
+    {
+     "entryId": "kmr.dit"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Dün",
+    "en": "Yesterday"
+   },
+   "sentences": [
+    {
+     "id": "a1.tk3.cum",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Duh",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ez",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çû",
+       "role": "root"
+      },
+      {
+       "text": "m",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bazarê",
+       "role": "place"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Dün pazara gittim.",
+      "en": "Yesterday I went to the market."
+     }
+    },
+    {
+     "id": "a1.tk3.min",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Min",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "nan",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "xwar",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Ekmek yedim.",
+      "en": "I ate bread."
+     },
+     "literal": {
+      "tr": "ben(-im tarafımdan) ekmek yendi",
+      "en": "by-me bread eaten"
+     },
+     "note": {
+      "tr": "Min = ez'in eğik hâli; fiil kişi eki almaz.",
+      "en": "Oblique subject."
+     }
+    },
+    {
+     "id": "a1.tk3.we",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Wê",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "pirtûk",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "xwend",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "O (kadın) kitap okudu.",
+      "en": "She read a book."
+     }
+    },
+    {
+     "id": "a1.tk3.neg",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Min",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tu",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ne",
+       "role": "negation"
+      },
+      {
+       "text": "dît",
+       "role": "root"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Seni görmedim.",
+      "en": "I didn't see you."
+     },
+     "note": {
+      "tr": "Burada 'tu' nesnedir: Min tu nedît.",
+      "en": "tu = object."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1.tk3.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle.",
+      "en": "Listen."
+     },
+     "audio": {
+      "text": "Ez hatim.",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Geldim.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Gittim.",
+       "lang": "tr",
+       "why": {
+        "tr": "gitmek = çûn: Ez çûm.",
+        "en": "çûm = went."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Geliyorum.",
+       "lang": "tr",
+       "why": {
+        "tr": "Şimdiki zaman: Ez têm.",
+        "en": "Present: têm."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "hatim = geldim.",
+      "en": "came."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1.tk3.read.erg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'Ekmek yedim' hangisi?",
+      "en": "'I ate bread'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Min nan xwar.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Ez nan xwarim.",
+       "lang": "kmr",
+       "why": {
+        "tr": "Nesneli fiil: özne min, fiil eksiz.",
+        "en": "Transitive: min."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Min nan xwarim.",
+       "lang": "kmr",
+       "why": {
+        "tr": "Fiil özneye göre çekilmez.",
+        "en": "No ending."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "min + nesne + xwar.",
+      "en": "Min nan xwar."
+     }
+    },
+    {
+     "id": "a1.tk3.read.int",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'Gittim' hangisi?",
+      "en": "'I went'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ez çûm.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Min çû.",
+       "lang": "kmr",
+       "why": {
+        "tr": "çûn nesnesiz: özne ez kalır.",
+        "en": "Intransitive: ez."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Min çûm.",
+       "lang": "kmr",
+       "why": {
+        "tr": "Nesnesiz fiilde min kullanılmaz.",
+        "en": "No min."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Ez çûm.",
+      "en": "Ez çûm."
+     }
+    },
+    {
+     "id": "a1.tk3.type",
+     "type": "type_answer",
+     "skill": "grammar",
+     "mode": "fill_blank",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "Tamamla: ___ pirtûk xwend. (Ben kitap okudum.)",
+      "en": "Fill: I read a book."
+     },
+     "answers": [
+      "Min",
+      "min"
+     ],
+     "nearMisses": [
+      {
+       "answer": "Ez",
+       "why": {
+        "tr": "xwendin nesneli: ez → min."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "tr": "Nesneli fiil → min.",
+      "en": "min."
+     },
+     "stimulus": {
+      "text": "___ pirtûk xwend.",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma",
+    "en": "Speaking"
+   },
+   "intro": {
+    "tr": "Dünü anlat: bir nesnesiz, bir nesneli cümle.",
+    "en": "Tell about yesterday."
+   },
+   "prompts": [
+    {
+     "text": "Duh ez zû rabûm. Min nan xwar. Ez çûm kar. Êvarê min pirtûk xwend.",
+     "lang": "kmr",
+     "translation": {
+      "tr": "Dün erken kalktım. Ekmek yedim. İşe gittim. Akşam kitap okudum.",
+      "en": "Yesterday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden Kurmancîye",
+    "en": "Turkish → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "a1.tk3.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "Diz: 'Seni gördüm.'",
+      "en": "Build 'I saw you.'"
+     },
+     "tiles": [
+      "Min",
+      "tu",
+      "dît",
+      "Ez",
+      "dîtim"
+     ],
+     "answers": [
+      [
+       "Min",
+       "tu",
+       "dît"
+      ]
+     ],
+     "explanation": {
+      "tr": "dîtin nesneli: Min tu dît.",
+      "en": "Min tu dît."
+     },
+     "stimulus": {
+      "text": "Seni gördüm.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Kurmancîden Türkçeye",
+    "en": "Kurmanji → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a1.tk3.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Ez çûm",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "gittim",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "Ez hatim",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "geldim",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "Min xwar",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "yedim",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "Min dît",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "gördüm",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "geçmiş zaman",
+      "en": "past"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "a1.tk3.a.te",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'(Sen) ekmek yedin' hangisi?",
+      "en": "'You ate bread'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Te nan xwar.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Tu nan xwarî.",
+       "lang": "kmr",
+       "why": {
+        "tr": "Nesneli fiil: tu → te.",
+        "en": "te."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Te nan xwarî.",
+       "lang": "kmr",
+       "why": {
+        "tr": "Fiil kişi eki almaz.",
+        "en": "No ending."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "te.",
+      "en": "te."
+     }
+    },
+    {
+     "id": "a1.tk3.a.neg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'Gitmedim' hangisi?",
+      "en": "'I didn't go'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ez neçûm.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Ez naçûm.",
+       "lang": "kmr",
+       "why": {
+        "tr": "na- şimdiki zaman içindir; geçmişte ne-.",
+        "en": "Past: ne-."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Min neçû.",
+       "lang": "kmr",
+       "why": {
+        "tr": "çûn nesnesiz: ez.",
+        "en": "ez."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "ne + çûm.",
+      "en": "neçûm."
+     }
+    },
+    {
+     "id": "a1.tk3.a.erg",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?",
+      "en": "True or false?"
+     },
+     "statement": {
+      "tr": "Kurmancî geçmiş zamanda nesneli fiillerin öznesi 'min, te, wî/wê' olur.",
+      "en": "Transitive past uses oblique subjects."
+     },
+     "answer": true,
+     "explanation": {
+      "tr": "Doğru: ergatif yapı.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "tr": "Nesnesiz: Ez çûm / hatim / rabûm",
+     "en": "intransitive"
+    },
+    {
+     "tr": "Nesneli: Min / Te / Wî / Wê … xwar",
+     "en": "transitive (ergative)"
+    },
+    {
+     "tr": "Olumsuz: ne-: neçûm, nexwar",
+     "en": "negative"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Ergative examples ('Min tu dît', 'Min sêv xwarin', 'zû rabûm') and the explanatory simplification should be checked by a Kurmanji teacher."
+ }
+}

@@ -1,0 +1,645 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.u2.l1",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Yesterday: gittim, yedim"
+ },
+ "objective": {
+  "en": "Turkish past tense: stem + -di + person ending (gel-di-m 'I came'). Unlike English, there are no irregular verbs: go → went, but git → gittim, regularly."
+ },
+ "outcomes": [
+  {
+   "en": "I can say gittim, geldim, yedim."
+  },
+  {
+   "en": "I can pick -di/-dı/-du/-dü and -ti after voiceless consonants."
+  },
+  {
+   "en": "I can make it negative: gitmedim."
+  }
+ ],
+ "estimatedMinutes": 30,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.a1.u1.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.gittim",
+  "tr.geldim",
+  "tr.kalktim",
+  "tr.yedim",
+  "tr.okudum",
+  "tr.gordum"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "Present"
+   },
+   "points": [
+    {
+     "en": "gidiyorum = I am going"
+    },
+    {
+     "en": "dün = yesterday"
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Past tense"
+   },
+   "paragraphs": [
+    {
+     "en": "Stem + -di + ending: gel-di-m 'I came', oku-du-m 'I read', ye-di-m 'I ate'. Endings: ben -m, sen -n, o — (none), biz -k, siz -niz, onlar -ler: geldim, geldin, geldi, geldik."
+    },
+    {
+     "en": "Vowel harmony: -di / -dı / -du / -dü. After a voiceless consonant (ç f h k p s ş t) d becomes t: git-ti-m, kalk-tı-m, çalış-tı-m."
+    },
+    {
+     "en": "No irregular verbs: English go/went, eat/ate, see/saw — Turkish just adds -di: gittim, yedim, gördüm."
+    },
+    {
+     "en": "Negative: -me/-ma before -di: git-me-di-m 'I didn't go', ye-me-di-m 'I didn't eat'."
+    }
+   ],
+   "callout": {
+    "en": "I went = git-ti-m"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Past verbs"
+   },
+   "words": [
+    {
+     "entryId": "tr.gittim"
+    },
+    {
+     "entryId": "tr.geldim"
+    },
+    {
+     "entryId": "tr.kalktim"
+    },
+    {
+     "entryId": "tr.yedim"
+    },
+    {
+     "entryId": "tr.okudum"
+    },
+    {
+     "entryId": "tr.gordum"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Yesterday"
+   },
+   "sentences": [
+    {
+     "id": "a1.et2.gittim",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Dün",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "pazar",
+       "role": "place"
+      },
+      {
+       "text": "a",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "git",
+       "role": "root"
+      },
+      {
+       "text": "ti",
+       "role": "suffix"
+      },
+      {
+       "text": "m",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Yesterday I went to the market."
+     },
+     "literal": {
+      "en": "yesterday market-to go-past-I"
+     }
+    },
+    {
+     "id": "a1.et2.yedim",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kahvaltı",
+       "role": "object"
+      },
+      {
+       "text": "da",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ekmek",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ye",
+       "role": "root"
+      },
+      {
+       "text": "di",
+       "role": "suffix"
+      },
+      {
+       "text": "m",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I ate bread at breakfast."
+     }
+    },
+    {
+     "id": "a1.et2.neg",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ali",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "gel",
+       "role": "root"
+      },
+      {
+       "text": "me",
+       "role": "negation"
+      },
+      {
+       "text": "di",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Ali didn't come."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1.et2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Who saw?"
+     },
+     "audio": {
+      "text": "Gördün.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "You saw.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I saw.",
+       "lang": "en",
+       "why": {
+        "en": "-m would be 'I'; you heard -n."
+       }
+      },
+      {
+       "id": "c",
+       "text": "He saw.",
+       "lang": "en",
+       "why": {
+        "en": "'he' has no ending: gördü."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "-n = you."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1.et2.read.t",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'I got up' is:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Kalktım.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Kalkdım.",
+       "lang": "tr",
+       "why": {
+        "en": "After k: -tı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Kalkıyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "That's present."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kalk-tı-m."
+     }
+    },
+    {
+     "id": "a1.et2.read.neg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'I didn't eat' is:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Yemedim.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Yedim değil.",
+       "lang": "tr",
+       "why": {
+        "en": "Negation is the suffix -me-."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Yemiyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "That's present: I'm not eating."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ye-me-di-m."
+     }
+    },
+    {
+     "id": "a1.et2.type",
+     "type": "type_answer",
+     "skill": "grammar",
+     "mode": "fill_blank",
+     "lang": "tr",
+     "prompt": {
+      "en": "Fill in: Dün kitap ___ . (I read)"
+     },
+     "answers": [
+      "okudum"
+     ],
+     "nearMisses": [
+      {
+       "answer": "okudu",
+       "why": {
+        "en": "That's 'he read'; add -m."
+       }
+      }
+     ],
+     "keyboard": [
+      "ı",
+      "ş",
+      "ç",
+      "ğ",
+      "ö",
+      "ü"
+     ],
+     "explanation": {
+      "en": "oku-du-m."
+     },
+     "stimulus": {
+      "text": "Dün kitap ___ .",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Tell about yesterday in four sentences."
+   },
+   "prompts": [
+    {
+     "text": "Dün erken kalktım. Ekmek yedim. İşe gittim. Akşam kitap okudum.",
+     "lang": "tr",
+     "translation": {
+      "en": "Yesterday I got up early. I ate bread. I went to work. In the evening I read a book."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a1.et2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Translate: 'I came.'"
+     },
+     "answers": [
+      "Geldim.",
+      "Geldim",
+      "Ben geldim."
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "gel-di-m."
+     },
+     "stimulus": {
+      "text": "I came.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "a1.et2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "gittim",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "I went",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "kalktım",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "I got up",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "yedim",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "I ate",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "gördüm",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "I saw",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "past"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "a1.et2.a.go",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'I went' is:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Gittim.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Gitdim.",
+       "lang": "tr",
+       "why": {
+        "en": "After t: -ti."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Gidiyordum.",
+       "lang": "tr",
+       "why": {
+        "en": "That's 'I was going'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "gittim."
+     }
+    },
+    {
+     "id": "a1.et2.a.irr",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Turkish has irregular past forms like English went/ate."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: always stem + -di."
+     }
+    },
+    {
+     "id": "a1.et2.a.we",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'We came' is:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Geldik.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Geldim.",
+       "lang": "tr",
+       "why": {
+        "en": "-m = I."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Geldiler.",
+       "lang": "tr",
+       "why": {
+        "en": "-ler = they."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "-k = we."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "stem + -di/-ti + -m/-n/—/-k/-niz/-ler"
+    },
+    {
+     "en": "no irregular verbs"
+    },
+    {
+     "en": "negative -me-: gitmedim"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Simple content; standard Turkish."
+ }
+}

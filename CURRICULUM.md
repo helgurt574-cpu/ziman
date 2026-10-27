@@ -72,6 +72,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 2 · 2. Kendini tanıtma | Navê min ... e/ye; Navê te çi ye?; **'olmak' ek-fiili** (ez -im, tu -î, ew -e...) dilbilgisi konusu | |
 | | **A1** · Ünite 1 · 1. Rojeke min | **şimdiki zaman** di- + kök + kişi eki (dixwînim/dixwînî/dixwîne/dixwînin) ↔ oku-yor-um; olumsuz na-; düzensiz têm (hatin), radibim (rabûn) | |
 | | **A1** · Ünite 1 · 2. Tu diçî ku derê? | Türkçe hâl ekleri ↔ Kurmancî edat + eğik hâl -ê: eve = malê, evde = li malê, evden = ji malê; ku derê; dibistan, bazar | |
+| | **A1** · Ünite 2 · 1. Duh | geçmiş zaman: geçişsiz **Ez çûm / hatim / rabûm** ↔ geçişli **ergatif Min nan xwar** (özne eğik hâl, fiil nesneye uyar: Min sêv xwarin); olumsuz ne- | |
 | Kurmancî → Türkçe | 1. ı, ö, ü, ğ | Kurmancî açıklamalarla; Türkçe ı = Kurmancî i; ğ sessiz | |
 | | 2. Ortak harfler ve ünlü uyumu | 24 ortak harf; kalın/ince ünlüler; -lar/-ler | **29/29** |
 | Kurmancî → Türkçe | Ünite 2 · 1. Silav bi tirkî | Kurmancî açıklamalı selamlaşma; Hoşça kal ↔ Güle güle | |
@@ -84,6 +85,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 5 · 2. Saat kaç? | Saat üç (e/ye yok); buçuk ↔ û nîv; sabah, öğle, akşam, gece | |
 | | Ünite 2 · 2–3. Hejmar; Xwe danasîn | bir…on; Benim adım…, Senin adın ne?; Türkçe ek-fiil -(y)ım/-sın (Kurmancî 'im' ile karşılaştırmalı) | |
 | | **A1** · Ünite 1 · 1. Rojeke min | Türkçe şimdiki zaman kök + -(i)yor + kişi eki ↔ di-…-im; ünlü uyumu (-ıyor/-uyor); git→gidiyorum, ye→yiyorum; olumsuz -m- (okumuyorum) | |
+| | **A1** · Ünite 2 · 1. Dün | -di/-ti + kişi eki; **Türkçe ergatif değil**: Min nan xwar = BEN ekmek yedim (yaygın hata: "Bana ekmek yedi"); olumsuz -me- | |
 | Türkçe → Soranî | 1. Sağdan sola: ilk harfler | yön, bitişme, konum biçimleri, ئ, ڕ | |
 | | 2. Ünlüler | ە ێ ی و وو ۆ; yazılmayan kısa i (bizroke); شێر ≠ شیر | |
 | | 3. Boğaz sesleri ve ڵ | ح ع غ خ ق; ince ل / kalın ڵ | |
@@ -98,6 +100,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 5 · 1. Günler | شەممە başlangıç; sayı + شەممە; هەینی; ئەمڕۆ، سبەینێ، دوێنێ | |
 | | Ünite 5 · 2. Saat kaç? | کاتژمێر چەندە؟ (kat + jimêr; سەعات da yaygın); کاتژمێر سێیە; و نیوە; بەیانی، نیوەڕۆ، ئێوارە، شەو | |
 | | **A1** · Ünite 1 · 1. Rojêkî min | şimdiki zaman دە + kök + kişi eki (دەخوێنم ↔ oku-yor-um: Soranî zamanı başa koyar); -ات (دەخوات); düzensiz دێم; olumsuz نا; کار دەکەم | |
+| | **A1** · Ünite 2 · 1. Dwênê | geçişsiz چووم/هاتم (ek fiilde) ↔ geçişli **نانم خوارد** (kişi eki nesnede); خواردم, کارم کرد; olumsuz نە- (نا değil) | |
 | Arapça → İngilizce | 1. P, B, F, V | yazı yönü, büyük/küçük harf, p≠b, v≠f | |
 | | 2. Kısa ünlüler | pen/pin, bed/bad; u = /ʌ/; c = k | |
 | | 3. th, sh, ch | th = ث/ذ, sh = ش, ch; h r l w y k; sıfat isimden önce | |
@@ -161,6 +164,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | 1. Six special letters | c ç ş ğ ı ö ü, İ/I büyük harfleri | |
 | | 2. The other letters and vowel harmony | kalan 20 harf, -lar/-ler | **29/29** |
 | | **A1** · Unit 1 · 1. My day | -(i)yor: one word for "I am reading"; vowel harmony -ıyor/-iyor/-uyor/-üyor; git→gid, ye→yi; negative -m- | |
+| | **A1** · Unit 2 · 1. Yesterday | -di/-ti + ending; no irregular verbs (went/ate ↔ gittim/yedim); voiceless consonant → -ti; negative -me- | |
 | İngilizce → Soranî | 1–4 | yön ve bitişme; ünlüler; boğaz sesleri ve ڵ ('full'daki kalın l); son harfler ve ilk cümle | **33/33** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | باش-م = fine-I.am; noun-first greetings; goodbye ↔ 'God be with ye'; Hint-Avrupa akrabalığı (dû ~ two, de ~ decem); ١–١٠ rakamları; sayı + tekil isim | |
 | | Unit 2 · 3. Introductions | ناوت چییە؟ — ناوم ...ە/...یە; ـم = my / I am (English order mirrored) | |

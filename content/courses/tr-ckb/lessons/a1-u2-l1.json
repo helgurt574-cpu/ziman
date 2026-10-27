@@ -1,0 +1,685 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-ckb.a1.u2.l1",
+ "courseId": "tr-ckb",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Dwênê: چووم، نانم خوارد",
+  "en": "Yesterday: past tense"
+ },
+ "objective": {
+  "tr": "Soranî geçmiş zaman: nesnesiz fiillerde kişi eki fiile gelir (چووم = gittim); nesneli fiillerde kişi eki NESNEYE gelir (نانم خوارد = ekmek yedim; -م 'benim tarafımdan').",
+  "en": "Sorani past: endings vs clitics."
+ },
+ "outcomes": [
+  {
+   "tr": "چووم، هاتم derim.",
+   "en": "Intransitive."
+  },
+  {
+   "tr": "نانم خوارد / کارم کرد derim.",
+   "en": "Transitive."
+  },
+  {
+   "tr": "Olumsuz: نەچووم, نانم نەخوارد.",
+   "en": "Negative."
+  }
+ ],
+ "estimatedMinutes": 35,
+ "difficulty": 4,
+ "prerequisites": [
+  "tr-ckb.a1.u1.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.cuwm",
+  "ckb.hatim",
+  "ckb.xward",
+  "ckb.bini",
+  "ckb.kird",
+  "ckb.dwene"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Hatırla",
+    "en": "Remember"
+   },
+   "points": [
+    {
+     "tr": "نانم دەوێت: -م nesneye eklenmişti.",
+     "en": "Clitic on object."
+    },
+    {
+     "tr": "دەچم = gidiyorum",
+     "en": "present"
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "İki tür geçmiş",
+    "en": "Two kinds of past"
+   },
+   "paragraphs": [
+    {
+     "tr": "Nesnesiz fiiller (gitmek, gelmek): geçmiş kök + kişi eki, Türkçe gibi: چووم (çûm, gittim), چوویت (gittin), چوو (gitti); هاتم (geldim).",
+     "en": "Intransitive."
+    },
+    {
+     "tr": "Nesneli fiiller (yemek, görmek, yapmak): kişi eki cümledeki ilk öğeye, çoğunlukla nesneye eklenir: نان-م خوارد (nanim xward) = ekmek yedim. نانت خوارد = yedin, نانی خوارد = yedi.",
+     "en": "Transitive: clitic on object."
+    },
+    {
+     "tr": "Nesne yoksa ek fiile gelir: خواردم (yedim), بینیم (gördüm). 'Çalıştım' = کارم کرد ('işimi yaptım').",
+     "en": "No object."
+    },
+    {
+     "tr": "Olumsuz: نە-: نەچووم (gitmedim), نانم نەخوارد (ekmek yemedim).",
+     "en": "Negative ne-."
+    }
+   ],
+   "callout": {
+    "tr": "gittim = چووم · ekmek yedim = نانم خوارد",
+    "en": "ek fiilde ↔ ek nesnede"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ckb.cuwm"
+    },
+    {
+     "entryId": "ckb.hatim"
+    },
+    {
+     "entryId": "ckb.xward"
+    },
+    {
+     "entryId": "ckb.bini"
+    },
+    {
+     "entryId": "ckb.kird"
+    },
+    {
+     "entryId": "ckb.dwene"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Dün",
+    "en": "Yesterday"
+   },
+   "sentences": [
+    {
+     "id": "a1.tc2.cuwm",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "دوێنێ",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "چوو",
+       "role": "root"
+      },
+      {
+       "text": "م",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بۆ",
+       "role": "preposition"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بازاڕ",
+       "role": "place"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Dün pazara gittim. (dwênê çûm bo bazař)",
+      "en": "Yesterday I went to the market."
+     }
+    },
+    {
+     "id": "a1.tc2.xward",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "نان",
+       "role": "object"
+      },
+      {
+       "text": "م",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "خوارد",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Ekmek yedim. (nanim xward)",
+      "en": "I ate bread."
+     },
+     "literal": {
+      "tr": "ekmek-im yendi",
+      "en": "bread-my ate"
+     },
+     "note": {
+      "tr": "-م nesneye eklenir.",
+      "en": "Clitic on object."
+     }
+    },
+    {
+     "id": "a1.tc2.kird",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "کار",
+       "role": "object"
+      },
+      {
+       "text": "م",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "نە",
+       "role": "negation"
+      },
+      {
+       "text": "کرد",
+       "role": "root"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Çalışmadım. (karim nekird)",
+      "en": "I didn't work."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Okuma (ses yok)",
+    "en": "Reading"
+   },
+   "exercises": [
+    {
+     "id": "a1.tc2.listen",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "هاتم (hatim) ne demek?",
+      "en": "هاتم?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "geldim",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "gittim",
+       "lang": "tr",
+       "why": {
+        "tr": "gittim = چووم.",
+        "en": "went."
+       }
+      },
+      {
+       "id": "c",
+       "text": "geliyorum",
+       "lang": "tr",
+       "why": {
+        "tr": "geliyorum = دێم.",
+        "en": "come."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "hatim = geldim.",
+      "en": "came."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1.tc2.read.erg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'Ekmek yedim' hangisi?",
+      "en": "'I ate bread'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نانم خوارد",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "نان خواردم",
+       "lang": "ckb",
+       "why": {
+        "tr": "Nesne varsa ek nesneye gelir.",
+        "en": "Clitic on object."
+       }
+      },
+      {
+       "id": "c",
+       "text": "من نان دەخۆم",
+       "lang": "ckb",
+       "why": {
+        "tr": "Bu şimdiki zaman.",
+        "en": "Present."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "nanim xward.",
+      "en": "nanim xward."
+     }
+    },
+    {
+     "id": "a1.tc2.read.neg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'Gitmedim' hangisi?",
+      "en": "'I didn't go'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نەچووم",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ناچووم",
+       "lang": "ckb",
+       "why": {
+        "tr": "نا şimdiki zaman içindir; geçmişte نە.",
+        "en": "Past: ne-."
+       }
+      },
+      {
+       "id": "c",
+       "text": "چووم نە",
+       "lang": "ckb",
+       "why": {
+        "tr": "Ön ek.",
+        "en": "Prefix."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "neçûm.",
+      "en": "neçûm."
+     }
+    },
+    {
+     "id": "a1.tc2.translit",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "prompt": {
+      "tr": "Latin harfleriyle yaz.",
+      "en": "Write in Latin."
+     },
+     "answers": [
+      "çûm",
+      "cum",
+      "çum"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ç",
+      "û"
+     ],
+     "explanation": {
+      "tr": "چووم = çûm (وو = û).",
+      "en": "çûm."
+     },
+     "stimulus": {
+      "text": "چووم",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma",
+    "en": "Speaking"
+   },
+   "intro": {
+    "tr": "Dünü anlat (Latin okunuşla).",
+    "en": "Tell about yesterday."
+   },
+   "prompts": [
+    {
+     "text": "دوێنێ نانم خوارد. چووم بۆ کار. ئێوارە هاتمەوە ماڵەوە.",
+     "lang": "ckb",
+     "translation": {
+      "tr": "dwênê nanim xward. çûm bo kar. êware hatmewe maławe. (Dün ekmek yedim. İşe gittim. Akşam eve döndüm.)",
+      "en": "Yesterday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden Soranîye",
+    "en": "Turkish → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "a1.tc2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "ckb",
+     "prompt": {
+      "tr": "Diz: 'Çalıştım.'",
+      "en": "Build 'I worked.'"
+     },
+     "tiles": [
+      "کارم",
+      "کرد",
+      "دەکەم"
+     ],
+     "answers": [
+      [
+       "کارم",
+       "کرد"
+      ]
+     ],
+     "explanation": {
+      "tr": "کارم کرد.",
+      "en": "karim kird."
+     },
+     "stimulus": {
+      "text": "Çalıştım.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Soranîden Türkçeye",
+    "en": "Sorani → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a1.tc2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "چووم",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "gittim",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "هاتم",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "geldim",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "خواردم",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "yedim",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "بینیم",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "gördüm",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "geçmiş zaman",
+      "en": "past"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "a1.tc2.a.you",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'(Sen) ekmek yedin' hangisi?",
+      "en": "'You ate bread'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نانت خوارد",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "نانم خوارد",
+       "lang": "ckb",
+       "why": {
+        "tr": "-م = ben.",
+        "en": "I."
+       }
+      },
+      {
+       "id": "c",
+       "text": "نان خواردیت",
+       "lang": "ckb",
+       "why": {
+        "tr": "Nesne varsa ek nesnede.",
+        "en": "Clitic on object."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "-ت = sen.",
+      "en": "-it = you."
+     }
+    },
+    {
+     "id": "a1.tc2.a.same",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?",
+      "en": "True or false?"
+     },
+     "statement": {
+      "tr": "Soranîde nesneli geçmiş zamanda kişi eki fiile değil, ilk öğeye (genelde nesneye) gelir.",
+      "en": "Clitic on first element."
+     },
+     "answer": true,
+     "explanation": {
+      "tr": "Doğru: نانم خوارد.",
+      "en": "True."
+     }
+    },
+    {
+     "id": "a1.tc2.a.yest",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'dün' hangisi?",
+      "en": "'yesterday'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دوێنێ",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ئەمڕۆ",
+       "lang": "ckb",
+       "why": {
+        "tr": "ئەمڕۆ = bugün.",
+        "en": "today."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سبەینێ",
+       "lang": "ckb",
+       "why": {
+        "tr": "سبەینێ = yarın.",
+        "en": "tomorrow."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "dwênê.",
+      "en": "dwênê."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "tr": "Nesnesiz: چووم، هاتم",
+     "en": "intransitive"
+    },
+    {
+     "tr": "Nesneli: نانم خوارد (ek nesnede)",
+     "en": "transitive"
+    },
+    {
+     "tr": "Olumsuz: نە-",
+     "en": "negative"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Sorani past forms, clitic placement with negation (کارم نەکرد) and 'هاتمەوە ماڵەوە' must be checked by a native Sorani speaker."
+ }
+}
