@@ -100,6 +100,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 3 · 1–2. Aile; Renkler | my/your/his/her isimden önce (his ≠ her, Arapça ـه/ـها gibi); th = ذ (father, mother); tek 'this'; renk isimden önce ve hiç değişmez (a red car, red cars) | |
 | | Ünite 4 · 1. Yiyecek | I want (özne I atlanmaz — 'أريد' tek kelime); I don't want; I am hungry; an egg / some water | |
 | | Ünite 4 · 2. Lokanta | eleven…twenty; **fif-TEEN / FIF-ty vurgusu**; please tek biçim; two teas (çoğul; Arapça temyizin tersine); How much is it? | |
+| | Ünite 5 · 1. Günler | Monday…Sunday (büyük harf; gezegen/tanrı adları ↔ Arapça sayı adları); Wednesday'de sessiz d; It's Monday (is gerekli) | |
 | Türkçe → Arapça | 1. İlk harfler ve harekeler | üstün/esre/ötre/cezm; noktalar (ب ت ث ن ي); ث = th; Türkçedeki Arapça kelimeler | |
 | | 2. ج ح خ / د ذ ر ز | iki harf ailesi; ذ = /ð/; şedde; الْ ve وَ; dar, rical, zeytin bağlantıları | |
 | | 3. Kalın sesler | ص ض ط ظ (ince/kalın eşler), ع غ ق; sabır, tabip, ilim, kalem | |
@@ -156,6 +157,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Unit 3 · 2. Colours | aFʿaL / FaʿLāʾ; noun + colour with gender agreement | |
 | | Unit 4 · 1. Food | urīdu khubzan (verb first like English, object -an); lā urīdu; jāʾiʿ / jāʾiʿa | |
 | | Unit 4 · 2. At the restaurant | 11, 12, 15, 20; min faḍlika / faḍliki; bikam hādhā?; ʿishrūna riyālan (singular after 11–99) | |
+| | Unit 5 · 1. Days of the week | al-aḥad 'the first' … al-khamīs (5); al-jumuʿa 'gathering'; as-sabt ~ Sabbath; al-yawm / ghadan / amsi | |
 | İngilizce → Farsça | 1–3 | yazılmayan kısa ünlüler, pajamas; چ ژ گ, شاه/checkmate, bazaar; aynı sesi yazan harfler | **32/32** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | خوب-م ↔ 'I am'; noun-first greetings; haft ~ hepta, dah ~ decem; ۱–۱۰ | |
 | | Unit 2 · 3. Introductions | اسم شما چیست؟ — اسم من ... است; ezafe esm-e man; verb last; شما/تو | |
@@ -163,6 +165,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Unit 3 · 2. Colours | gol-e qermez; âbi ← âb (water); qermez ~ crimson | |
 | | Unit 4 · 1. Food | می‌خواهم / نمی‌خواهم; naan, chai; شیر = milk / lion | |
 | | Unit 4 · 2. At the restaurant | yâzdah…bist (-dah ~ '-teen'); Sizdah Bedar; lotfan; čeqadr ast?; tomans | |
+| | Unit 5 · 1. Days of the week | week starts on šanbe; do-šanbe = 'two after Saturday'; jom'e; emruz čand-šanbe ast? | |
 
 İngilizce kaynaklı kurslar İngilizce konuşan öğrencinin bakış açısıyla yazıldı (İngilizce yazım alışkanlıklarının yarattığı tuzaklar, İngilizcedeki Farsça/Arapça alıntılar); Türkçe kaynaklı kursların çevirisi değildir.
 

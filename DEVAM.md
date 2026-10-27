@@ -119,10 +119,13 @@
 - Dürüst puan: cevapsız geçilen değerlendirme soruları yanlış sayılır, sonuç ekranında ayrıca belirtilir; beceri istatistiklerine katılmaz.
 - Test: 'sayfalar arasında serbestçe atlanır' bileşen testi.
 
+## Döngü turu 29 (2026-10-27)
+- Günler: en-fa, en-ar, ar-en. 124 ders. Testler 207/207 + 9/9 (ilk e2e çalıştırmasının özeti eksik çıktı, tekrarında 9/9).
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Sıradaki turlar: (a) Günler: tr-ckb/en-ckb, en-fa, en-ar, ar-en; sonra saat dersleri (u5.l2); ardından ünite 5 (zaman: günler, saat); tr-ckb/en-ckb/tr-fa/en-fa/tr-ar ünite 3 (aile, renkler); en-tr ve kmr-tr ünite 3 devamı; (b) A0 ünite 3 (aile, renkler) Soranî/Farsça/Arapça kurslarında; (c) kalan 19 yönden kmr-ckb ve ckb-kmr (Kürtçe lehçeler arası) ile ar-tr, fa-tr için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
+3. Sıradaki turlar: (a) Günler: tr-ckb, en-ckb (Soranî gün adları anadili doğrulamasıyla); (b) saat dersleri (u5.l2) bütün kurslarda; (c) kalan 19 yönden kmr-ckb / ckb-kmr ile ar-tr, fa-tr için A0 alfabe dersleri; (d) A1 üniteleri.
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.
