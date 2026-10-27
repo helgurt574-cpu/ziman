@@ -153,6 +153,7 @@ const en: Messages = {
     open: 'Open file', notInDictionary: 'This word is not in the course dictionary yet.',
   },
   settings: {
+    reviewMode: { title: 'Review mode', unlockAll: 'Unlock all lessons (ignore prerequisites)', help: 'On during the content review phase so teachers and language experts can open any lesson. Turn off to unlock lessons in order.' },
     profile: 'Profile', uiLanguage: 'Interface language', nativeLanguage: 'Language I know (explanations)', extraExplanation: 'Extra explanation language (optional)', none: 'None',
     myCourses: 'My courses', addCourse: 'Add a course', unenroll: 'Leave course', confirmUnenroll: 'Leave this course? Your progress is kept.',
     profiles: 'Learner profiles', active: 'active', switch: 'Switch', newProfile: 'New profile', confirmDeleteProfile: 'Delete profile "{{name}}" and all its progress?',

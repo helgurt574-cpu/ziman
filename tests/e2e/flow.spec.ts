@@ -4,7 +4,7 @@ import { loadLesson, onboard, playLesson } from './helpers';
 test('Kurmancî dersi tamamlanır, ilerleme yeniden açılışta korunur ve ikinci kurstan ayrı tutulur', async ({ page }) => {
   const lesson = loadLesson('tr-kmr', 'a0-u1-l1.json');
   await onboard(page, { ui: 'Türkçe', name: 'Ayşe', native: 'Türkçe', target: 'Kurmancî' });
-  await page.locator('.lesson-link.available').click();
+  await page.locator('.lesson-link.available').first().click();
 
   // Kriter 4: alfabe dersinde harf sesi dinlenebilir (yerel mp3)
   await page.locator('.lesson-nav .btn-primary').click(); // başla
@@ -26,13 +26,13 @@ test('Kurmancî dersi tamamlanır, ilerleme yeniden açılışta korunur ve ikin
   await page.reload();
   await page.goto('/#/course/tr-kmr');
   await expect(page.locator('.lesson-link.completed')).toHaveCount(1);
-  await expect(page.locator('.lesson-link.available')).toHaveCount(1); // 2. ders açıldı
+  await expect(page.locator('.lesson-link.locked')).toHaveCount(0);
 
   // Kriter 3: ikinci kursa kayıt, ayrı ilerleme
   await page.goto('/#/add-course');
   await page.locator('.pair-btn', { hasText: 'Soranî' }).click();
   await expect(page.locator('.lesson-link.completed')).toHaveCount(0);
-  await expect(page.locator('.lesson-link.available')).toHaveCount(1);
+  expect(await page.locator('.lesson-link.available').count()).toBeGreaterThan(0);
   await page.goto('/#/settings');
   await expect(page.locator('#s-courses + ul li')).toHaveCount(2);
 });
@@ -56,7 +56,7 @@ test('Kurmancî ve Soranî farklı yazı sistemleriyle doğru görüntülenir', 
 test('Arapça açıklamalı İngilizce dersi görüntülenir (Arapça arayüz, RTL)', async ({ page }) => {
   await onboard(page, { ui: 'العربية', name: 'Omar', native: 'العربية', target: 'English' });
   await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
-  await page.locator('.lesson-link.available').click();
+  await page.locator('.lesson-link.available').first().click();
   await expect(page.locator('#step-title')).toHaveAttribute('dir', 'rtl');
   await expect(page.locator('.intro')).toContainText('فهم اتجاه الكتابة الإنجليزية');
   // Sağdan sola düzende gezinme sağ tarafta olmalı

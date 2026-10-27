@@ -4,7 +4,7 @@ import { useNavigate } from 'react-router-dom';
 import { useApp } from '../../state/AppContext';
 import { createProfile, enroll, saveSetting } from '../../db/repo';
 import { db } from '../../db/db';
-import { applyUiLanguage, UI_LANGUAGES } from '../../i18n';
+import { applyUiLanguage, pickInitialUiLanguage, UI_LANGUAGES } from '../../i18n';
 import { languagePairs, orderedLanguageCodes } from '../../lib/pairs';
 import { useLanguageName } from '../hooks';
 import { Notice, Txt } from '../components/common';
@@ -19,7 +19,7 @@ export function Onboarding({ mode = 'new' }: { mode?: 'new' | 'add-course' }) {
   const { bundle, profile, enrollments } = useApp();
   const langName = useLanguageName();
   const [step, setStep] = useState(mode === 'new' ? 0 : 2);
-  const [uiLang, setUiLang] = useState(profile?.uiLang ?? 'tr');
+  const [uiLang, setUiLang] = useState(() => profile?.uiLang ?? pickInitialUiLanguage());
   const [name, setName] = useState('');
   const [native, setNative] = useState<string | undefined>(profile?.nativeLang);
   const [extra, setExtra] = useState<string>('');

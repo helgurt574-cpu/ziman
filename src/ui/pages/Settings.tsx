@@ -163,6 +163,12 @@ export function SettingsPage() {
         <p className="small muted">{t('settings.noNotifications')}</p>
       </section>
 
+      <section className="card" aria-labelledby="s-review-mode">
+        <h2 id="s-review-mode">{t('settings.reviewMode.title')}</h2>
+        <label className="check"><input type="checkbox" checked={settings.unlockAll} onChange={(e) => setSetting('unlockAll', e.target.checked)} /> {t('settings.reviewMode.unlockAll')}</label>
+        <p className="small muted">{t('settings.reviewMode.help')}</p>
+      </section>
+
       <section className="card" aria-labelledby="s-audio">
         <h2 id="s-audio">{t('settings.audio')}</h2>
         <label className="check"><input type="checkbox" checked={settings.syntheticAudio} onChange={(e) => setSetting('syntheticAudio', e.target.checked)} /> {t('settings.syntheticAudio')}</label>

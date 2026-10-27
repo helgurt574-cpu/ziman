@@ -29,7 +29,7 @@ interface Item { exercise: Exercise; lessonId: string }
 export function PracticePage() {
   const { mode = 'listening' } = useParams();
   const { t } = useTranslation();
-  const { bundle, profile } = useApp();
+  const { bundle, profile, settings } = useApp();
   const { course } = useActiveCourse();
   const progress = useLiveQuery(
     () => (profile && course ? db.lessonProgress.where('[profileId+courseId]').equals([profile.id, course.id]).toArray() : Promise.resolve([] as LessonProgress[])),
@@ -41,7 +41,7 @@ export function PracticePage() {
 
   const pool = useMemo<Item[]>(() => {
     if (!course || !progress) return [];
-    const states = lessonStates(course, bundle, progress);
+    const states = lessonStates(course, bundle, progress, settings.unlockAll);
     const filter = MODES[mode];
     if (!filter) return [];
     const items: Item[] = [];
@@ -51,7 +51,7 @@ export function PracticePage() {
       for (const s of lesson.sections) if (s.type === 'exercises') for (const ex of s.exercises) if (filter(ex, s.assessment)) items.push({ exercise: ex, lessonId: id });
     }
     return items;
-  }, [bundle, course, progress, mode]);
+  }, [bundle, course, progress, mode, settings.unlockAll]);
 
   if (!course || !profile) return <Notice kind="info">{t('common.chooseCourse')}</Notice>;
   if (!MODES[mode]) return <Notice kind="error">404</Notice>;

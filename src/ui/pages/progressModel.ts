@@ -12,8 +12,11 @@ export interface MapLesson {
   updated: boolean;
 }
 
-/** Öğrenme haritasındaki her dersin durumu (ön koşullara göre kilit). */
-export function lessonStates(course: Course, bundle: ContentBundle, progress: LessonProgress[]): Map<string, MapLesson> {
+/**
+ * Öğrenme haritasındaki her dersin durumu (ön koşullara göre kilit).
+ * `unlockAll`: inceleme modu — hazır her ders ön koşul aranmadan açılır.
+ */
+export function lessonStates(course: Course, bundle: ContentBundle, progress: LessonProgress[], unlockAll = false): Map<string, MapLesson> {
   const byId = new Map(progress.map((p) => [p.lessonId, p]));
   const out = new Map<string, MapLesson>();
   for (const level of course.levels) for (const unit of level.units) for (const ref of unit.lessons) {
@@ -22,7 +25,7 @@ export function lessonStates(course: Course, bundle: ContentBundle, progress: Le
     let state: LessonState;
     if (ref.status === 'planned' || !lesson) state = 'planned';
     else if (p?.status === 'completed') state = 'completed';
-    else if (lesson.prerequisites.every((pre) => byId.get(pre)?.status === 'completed')) state = 'available';
+    else if (unlockAll || lesson.prerequisites.every((pre) => byId.get(pre)?.status === 'completed')) state = 'available';
     else state = 'locked';
     out.set(ref.id, { id: ref.id, state, progress: p, updated: !!p && !!lesson && lesson.version > p.lessonVersion });
   }

@@ -67,7 +67,7 @@ function CourseMapInner() {
   const { courseId = '' } = useParams();
   const { t } = useTranslation();
   const navigate = useNavigate();
-  const { bundle, profile, enrollments, setActiveCourse, activeCourseId } = useApp();
+  const { bundle, profile, enrollments, setActiveCourse, activeCourseId, settings } = useApp();
   const { l } = useLText();
   const langName = useLanguageName();
   const course = bundle.courses.get(courseId);
@@ -109,7 +109,7 @@ function CourseMapInner() {
     );
   }
 
-  const states = lessonStates(course, bundle, progress);
+  const states = lessonStates(course, bundle, progress, settings.unlockAll);
   const coverage = alphabetCoverage(course, bundle);
   return (
     <div>

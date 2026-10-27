@@ -17,11 +17,15 @@ export interface AppSettings {
   dailyGoal: number; // günlük alıştırma hedefi
   syntheticAudio: boolean; // yapay (TTS/eSpeak) sesleri kullan
   reduceMotion: boolean;
+  /** İnceleme modu: bütün hazır dersler kilitsiz açılır (öğretmen/uzman incelemesi için). */
+  unlockAll: boolean;
 }
 
 export const DEFAULT_SETTINGS: AppSettings = {
   theme: 'system', fontScale: 1, gamification: true, streaks: true, dailyGoal: 20,
   syntheticAudio: true, reduceMotion: false,
+  // İçerik inceleme aşamasında kilitler kapalı (proje sahibinin isteği, 2026-10-27)
+  unlockAll: true,
 };
 
 export async function loadSettings(): Promise<AppSettings> {

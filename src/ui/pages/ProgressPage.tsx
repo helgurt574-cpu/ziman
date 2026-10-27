@@ -24,7 +24,7 @@ export function ProgressPage() {
   const activity = useLiveQuery(() => (pid ? activitySummary(pid) : Promise.resolve({ todayCount: 0, streak: 0 })), [pid], { todayCount: 0, streak: 0 });
   if (!course || !profile) return <Notice kind="info">{t('common.chooseCourse')}</Notice>;
 
-  const states = lessonStates(course, bundle, progress);
+  const states = lessonStates(course, bundle, progress, settings.unlockAll);
   const done = [...states.values()].filter((s) => s.state === 'completed').length;
   const available = [...states.values()].filter((s) => s.state !== 'planned').length;
   const points = progress.reduce((n, p) => n + p.points, 0);

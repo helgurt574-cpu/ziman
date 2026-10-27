@@ -45,7 +45,7 @@ export function Home() {
   );
   const activity = useLiveQuery(() => (profile ? activitySummary(profile.id) : Promise.resolve({ todayCount: 0, streak: 0 })), [profile?.id], { todayCount: 0, streak: 0 });
 
-  const states = course ? lessonStates(course, bundle, progress) : new Map();
+  const states = course ? lessonStates(course, bundle, progress, settings.unlockAll) : new Map();
   const next = course ? nextLessonId(course, states) : undefined;
   const nextLesson = next ? bundle.lessons.get(next) : undefined;
   const completed = [...states.values()].filter((s) => s.state === 'completed').length;

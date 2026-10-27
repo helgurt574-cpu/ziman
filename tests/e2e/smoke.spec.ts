@@ -7,10 +7,10 @@ test('ilk açılış: dil seçimi → kurs → öğrenme haritası; hiçbir dı�
 
   await onboard(page, { ui: 'Türkçe', name: 'Ali', native: 'Türkçe', target: 'Kurmancî' });
   await expect(page.getByRole('heading', { level: 1, name: 'Türkçe üzerinden Kurmancî' })).toBeVisible();
-  await expect(page.locator('.lesson-link.available')).toHaveCount(1);
-  // İçerik büyüdükçe kilitli ders sayısı artar; yalnızca kilitleme mantığı denetlenir
-  expect(await page.locator('.lesson-link.locked').count()).toBeGreaterThan(0);
-  await page.locator('.lesson-link.available').click();
+  // İnceleme modu varsayılan olarak açık: hiçbir ders kilitli değil
+  await expect(page.locator('.lesson-link.locked')).toHaveCount(0);
+  expect(await page.locator('.lesson-link.available').count()).toBeGreaterThan(1);
+  await page.locator('.lesson-link.available').first().click();
   await expect(page.getByRole('heading', { level: 1, name: 'İlk Harfler' })).toBeVisible();
   // Kriter 12: yazı tipi, görsel ve ses dahil hiçbir zorunlu varlık internetten çağrılmaz
   expect(external).toEqual([]);

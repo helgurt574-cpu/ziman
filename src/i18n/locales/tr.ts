@@ -151,6 +151,7 @@ const tr = {
     open: 'Dosya aç', notInDictionary: 'Bu kelime kurs sözlüğünde henüz yok.',
   },
   settings: {
+    reviewMode: { title: 'İnceleme modu', unlockAll: 'Bütün dersleri aç (ön koşul kilitlerini kaldır)', help: 'İçerik inceleme aşamasında açık tutulur; öğretmen ve dil uzmanları istedikleri derse doğrudan gidebilir. Kapatınca dersler sırayla açılır.' },
     profile: 'Profil', uiLanguage: 'Arayüz dili', nativeLanguage: 'Bildiğim dil (açıklama dili)', extraExplanation: 'Ek açıklama dili (isteğe bağlı)', none: 'Yok',
     myCourses: 'Kurslarım', addCourse: 'Yeni kurs ekle', unenroll: 'Kurstan çık', confirmUnenroll: 'Kurstan çıkılsın mı? İlerleme verin silinmez.',
     profiles: 'Öğrenci profilleri', active: 'aktif', switch: 'Geç', newProfile: 'Yeni profil', confirmDeleteProfile: '"{{name}}" profili ve bütün ilerlemesi silinsin mi?',
