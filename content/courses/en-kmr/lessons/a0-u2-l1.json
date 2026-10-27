@@ -1,0 +1,613 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-kmr.a0.u2.l1",
+ "courseId": "en-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Greetings: Silav, Rojbaş, Êvarbaş"
+ },
+ "objective": {
+  "en": "Greet people in Kurmanji by time of day, ask how they are, welcome them and say goodbye."
+ },
+ "outcomes": [
+  {
+   "en": "I use Silav, Rojbaş, Êvarbaş and Şevbaş at the right time."
+  },
+  {
+   "en": "I can answer 'Tu çawa yî?' with 'Ez baş im, spas.'"
+  },
+  {
+   "en": "I know 'Bi xêr hatî!' and its reply 'Bi xêr bimînî!'."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "en-kmr.a0.u1.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.silav",
+  "kmr.evarbas",
+  "kmr.spas",
+  "kmr.cawa",
+  "kmr.ez",
+  "kmr.bixerhati",
+  "kmr.bixerbimini",
+  "kmr.oxirbe"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Rojbaş = good morning (roj 'day' + baş 'good'); Ev ... e = This is ..."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Greeting in Kurmanji"
+   },
+   "paragraphs": [
+    {
+     "en": "Silav! is the all-purpose 'hello'. The time-of-day greetings follow one pattern, time + baş ('good'): Rojbaş (day), Êvarbaş (evening), Şevbaş (night)."
+    },
+    {
+     "en": "Tu çawa yî? = How are you? (literally 'you how are'). Answer: Ez baş im, spas. Tu? = I'm fine, thanks. You? The verb 'to be' comes last, as a short word: im (I am), yî (you are)."
+    },
+    {
+     "en": "Welcoming is a pair: Bi xêr hatî! ('you came with good') — reply Bi xêr bimînî! ('stay with good'). To say goodbye: Oxir be!"
+    }
+   ],
+   "callout": {
+    "en": "Notice the word order: Kurmanji puts the verb at the end — 'I fine am'."
+   }
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "A short dialogue"
+   },
+   "sentences": [
+    {
+     "id": "ek.d.silav",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Silav",
+       "role": "other"
+      },
+      {
+       "text": "!"
+      }
+     ],
+     "translations": {
+      "en": "Hello!"
+     }
+    },
+    {
+     "id": "ek.d.cawa",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Tu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çawa",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yî",
+       "role": "copula"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "en": "How are you?"
+     },
+     "literal": {
+      "en": "you how are"
+     }
+    },
+    {
+     "id": "ek.d.bas",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Ez",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "baş",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "im",
+       "role": "copula"
+      },
+      {
+       "text": ", "
+      },
+      {
+       "text": "spas",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I'm fine, thanks."
+     },
+     "literal": {
+      "en": "I fine am, thanks"
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "New phrases"
+   },
+   "words": [
+    {
+     "entryId": "kmr.silav"
+    },
+    {
+     "entryId": "kmr.evarbas"
+    },
+    {
+     "entryId": "kmr.spas"
+    },
+    {
+     "entryId": "kmr.cawa"
+    },
+    {
+     "entryId": "kmr.ez"
+    },
+    {
+     "entryId": "kmr.bixerhati"
+    },
+    {
+     "entryId": "kmr.bixerbimini"
+    },
+    {
+     "entryId": "kmr.oxirbe"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ekg.listen.evar",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which greeting?"
+     },
+     "audio": {
+      "text": "Êvarbaş!",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Êvarbaş!",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Rojbaş!",
+       "lang": "kmr",
+       "why": {
+        "en": "Rojbaş is for morning/daytime; you heard êvar (evening)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Şevbaş!",
+       "lang": "kmr",
+       "why": {
+        "en": "Şevbaş is for night."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Êvarbaş = good evening."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ekg.read.time",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "It's 7 p.m. and you meet a neighbour. You say…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Êvarbaş!",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Şevbaş!",
+       "lang": "kmr",
+       "why": {
+        "en": "Şevbaş is 'good night', for parting or bedtime."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Rojbaş!",
+       "lang": "kmr",
+       "why": {
+        "en": "Rojbaş is for morning/daytime."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Evening: Êvarbaş!"
+     }
+    },
+    {
+     "id": "ekg.build.cawa",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Build 'How are you?'"
+     },
+     "tiles": [
+      "yî",
+      "çawa",
+      "Tu",
+      "im"
+     ],
+     "answers": [
+      [
+       "Tu",
+       "çawa",
+       "yî"
+      ]
+     ],
+     "explanation": {
+      "en": "Tu çawa yî? — yî = 'are' (after a vowel)."
+     },
+     "stimulus": {
+      "text": "How are you?",
+      "lang": "en"
+     }
+    },
+    {
+     "id": "ekg.type.thanks",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Write it in Kurmanji."
+     },
+     "answers": [
+      "spas",
+      "Spas!",
+      "Spas"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "thanks = spas."
+     },
+     "stimulus": {
+      "text": "thanks",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say both roles and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "Silav! Tu çawa yî?",
+     "lang": "kmr",
+     "translation": {
+      "en": "Hello! How are you?"
+     }
+    },
+    {
+     "text": "Ez baş im, spas. Tu?",
+     "lang": "kmr",
+     "translation": {
+      "en": "I'm fine, thanks. You?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "ekg.tt.welcome",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Translate."
+     },
+     "answers": [
+      "Bi xêr hatî!",
+      "Bi xêr hatî",
+      "Bi xêr hatin!",
+      "Bi xêr hatin"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ê",
+      "î",
+      "û"
+     ],
+     "explanation": {
+      "en": "Welcome = Bi xêr hatî! (to several people: Bi xêr hatin!)"
+     },
+     "stimulus": {
+      "text": "Welcome!",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Kurmanji → English"
+   },
+   "exercises": [
+    {
+     "id": "ekg.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Silav!",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "Hello!",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Spas!",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "Thanks!",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Oxir be!",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "Goodbye!",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Şevbaş!",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "Good night!",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "hello, thanks, goodbye, good night."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ekg.a.reply",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Someone says 'Bi xêr hatî!'. You reply…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bi xêr bimînî!",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Bi xêr hatî!",
+       "lang": "kmr",
+       "why": {
+        "en": "The fixed reply is 'Bi xêr bimînî!'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Oxir be!",
+       "lang": "kmr",
+       "why": {
+        "en": "That's goodbye — you've only just arrived!"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Welcome → Bi xêr bimînî!"
+     }
+    },
+    {
+     "id": "ekg.a.answer",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Which answer to 'Tu çawa yî?' is correct?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ez baş im.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Ez baş e.",
+       "lang": "kmr",
+       "why": {
+        "en": "'e' is for he/she; with 'ez' (I) use 'im'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Ez im baş.",
+       "lang": "kmr",
+       "why": {
+        "en": "The verb comes last."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Ez baş im."
+     }
+    },
+    {
+     "id": "ekg.a.silav",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "'Silav!' can only be used in the morning."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: Silav works any time."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "Silav · Rojbaş · Êvarbaş · Şevbaş"
+    },
+    {
+     "en": "Tu çawa yî? — Ez baş im, spas."
+    },
+    {
+     "en": "Bi xêr hatî! — Bi xêr bimînî! · Oxir be!"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Greeting usage notes need review by a native Kurmanji speaker."
+ }
+}

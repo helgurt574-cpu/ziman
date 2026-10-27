@@ -1,0 +1,587 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a0.u2.l1",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Numbers 1–10"
+ },
+ "objective": {
+  "en": "Read, write and recognise Turkish numbers 1–10 and use them with nouns."
+ },
+ "outcomes": [
+  {
+   "en": "I know bir … on."
+  },
+  {
+   "en": "I can spell üç, dört, altı with their special letters."
+  },
+  {
+   "en": "I can say 'two books': iki kitap (no plural!)."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "en-tr.a0.u1.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.num.bir",
+  "tr.num.iki",
+  "tr.num.uc",
+  "tr.num.dort",
+  "tr.num.bes",
+  "tr.num.alti",
+  "tr.num.yedi",
+  "tr.num.sekiz",
+  "tr.num.dokuz",
+  "tr.num.on"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Merhaba! Nasılsın? — İyiyim, teşekkürler."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Turkish numbers"
+   },
+   "paragraphs": [
+    {
+     "en": "1–10: bir, iki, üç, dört, beş, altı, yedi, sekiz, dokuz, on."
+    },
+    {
+     "en": "Turkish is not related to English, so there are no familiar-looking numbers — but they are short and regular. Higher numbers are simple combinations: on bir (11) = ten one."
+    },
+    {
+     "en": "After a number the noun stays singular: iki kitap = two books (literally 'two book'). Using -lar/-ler after a number is a common learner mistake."
+    }
+   ],
+   "callout": {
+    "en": "Special letters to watch: üç (ü, ç), dört (ö), beş (ş), altı (ı)."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Numbers"
+   },
+   "words": [
+    {
+     "entryId": "tr.num.bir"
+    },
+    {
+     "entryId": "tr.num.iki"
+    },
+    {
+     "entryId": "tr.num.uc"
+    },
+    {
+     "entryId": "tr.num.dort"
+    },
+    {
+     "entryId": "tr.num.bes"
+    },
+    {
+     "entryId": "tr.num.alti"
+    },
+    {
+     "entryId": "tr.num.yedi"
+    },
+    {
+     "entryId": "tr.num.sekiz"
+    },
+    {
+     "entryId": "tr.num.dokuz"
+    },
+    {
+     "entryId": "tr.num.on"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Counting things"
+   },
+   "sentences": [
+    {
+     "id": "etn.iki-kitap",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "iki",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kitap",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "en": "two books"
+     },
+     "literal": {
+      "en": "two book"
+     }
+    },
+    {
+     "id": "etn.uc-cay",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "üç",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çay",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "en": "three teas"
+     },
+     "literal": {
+      "en": "three tea"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "etn.listen.dort",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which number?"
+     },
+     "audio": {
+      "text": "dört",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dört (4)",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "dokuz (9)",
+       "lang": "tr",
+       "why": {
+        "en": "dokuz has two syllables: do-kuz."
+       }
+      },
+      {
+       "id": "c",
+       "text": "beş (5)",
+       "lang": "tr",
+       "why": {
+        "en": "beş is 'besh'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "dört = four."
+     }
+    },
+    {
+     "id": "etn.dict.alti",
+     "type": "type_answer",
+     "skill": "listening",
+     "mode": "dictation",
+     "lang": "tr",
+     "prompt": {
+      "en": "Listen and write."
+     },
+     "answers": [
+      "altı",
+      "6"
+     ],
+     "nearMisses": [
+      {
+       "answer": "alti",
+       "why": {
+        "en": "The last vowel is the dotless ı."
+       }
+      }
+     ],
+     "keyboard": [
+      "ı",
+      "ö",
+      "ü",
+      "ç",
+      "ş",
+      "ğ"
+     ],
+     "explanation": {
+      "en": "altı = six."
+     },
+     "audio": {
+      "text": "altı",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "etn.read.yedi",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "What number is 'yedi'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "7",
+       "lang": "und"
+      },
+      {
+       "id": "b",
+       "text": "8",
+       "lang": "und",
+       "why": {
+        "en": "8 = sekiz."
+       }
+      },
+      {
+       "id": "c",
+       "text": "2",
+       "lang": "und",
+       "why": {
+        "en": "2 = iki."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "yedi = 7."
+     }
+    },
+    {
+     "id": "etn.build.uc",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "tr",
+     "prompt": {
+      "en": "Spell 'three'."
+     },
+     "tiles": [
+      "ç",
+      "u",
+      "ü",
+      "c"
+     ],
+     "answers": [
+      [
+       "ü",
+       "ç"
+      ]
+     ],
+     "explanation": {
+      "en": "üç: ü and ç, both with marks."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Count from 1 to 10 and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "bir, iki, üç, dört, beş",
+     "lang": "tr",
+     "translation": {
+      "en": "one to five"
+     }
+    },
+    {
+     "text": "altı, yedi, sekiz, dokuz, on",
+     "lang": "tr",
+     "translation": {
+      "en": "six to ten"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "etn.tt.books",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Translate."
+     },
+     "answers": [
+      "iki kitap"
+     ],
+     "nearMisses": [
+      {
+       "answer": "iki kitaplar",
+       "why": {
+        "en": "After a number the noun stays singular."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "en": "iki + kitap (singular)."
+     },
+     "stimulus": {
+      "text": "two books",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "etn.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "üç",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "three",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "altı",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "six",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "dokuz",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "nine",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "on",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ten",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "3, 6, 9, 10."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "etn.a.4",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "How do you say 4?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dört",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "dort",
+       "lang": "tr",
+       "why": {
+        "en": "Don't forget the dots: ö."
+       }
+      },
+      {
+       "id": "c",
+       "text": "dokuz",
+       "lang": "tr",
+       "why": {
+        "en": "dokuz = 9."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "4 = dört."
+     }
+    },
+    {
+     "id": "etn.a.5",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write 'five'."
+     },
+     "answers": [
+      "beş",
+      "5"
+     ],
+     "nearMisses": [
+      {
+       "answer": "bes",
+       "why": {
+        "en": "The last letter is ş (sh)."
+       }
+      }
+     ],
+     "keyboard": [
+      "ş",
+      "ç",
+      "ı",
+      "ö",
+      "ü"
+     ],
+     "explanation": {
+      "en": "beş = 5."
+     },
+     "stimulus": {
+      "text": "five",
+      "lang": "en"
+     }
+    },
+    {
+     "id": "etn.a.plural",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "'iki kitaplar' is the correct way to say 'two books'."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: iki kitap — no plural after a number."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "bir iki üç dört beş · altı yedi sekiz dokuz on"
+    },
+    {
+     "en": "iki kitap: no plural after numbers"
+    },
+    {
+     "en": "on bir = 11"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Review by a Turkish teacher."
+ }
+}

@@ -35,10 +35,13 @@
 ## Döngü turu 2 (2026-10-27)
 - kmr-tr selamlaşma (Kurmancî açıklamalı), en-tr selamlaşma, tr-kmr sayılar 1–10. Sesler artık Piper (kmr Berfin/Renas, tr dfki, en ljspeech, fa amir). 42 ders. Testler 124/124 + 9/9.
 
+## Döngü turu 3 (2026-10-27)
+- en-kmr ünite 2 (selamlaşma, sayılar), en-tr ünite 2 (sayılar). Kararsız e2e testi (harita yüklenmeden sayım) düzeltildi. 45 ders. Testler 127/127 + 9/9.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Sıradaki turlar: (a) en-kmr selamlaşma + sayılar; en-tr sayılar; kmr-tr sayılar ve tanışma; (b) tr-ckb/en-ckb selamlaşma; (c) kalan 19 yönden kmr-ckb ve ckb-kmr (Kürtçe lehçeler arası) ile ar-tr, fa-tr için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
+3. Sıradaki turlar: (a) kmr-tr sayılar ve tanışma; en-kmr tanışma (Navê min); en-tr aile ve ev; (b) tr-ckb/en-ckb selamlaşma; (c) kalan 19 yönden kmr-ckb ve ckb-kmr (Kürtçe lehçeler arası) ile ar-tr, fa-tr için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.

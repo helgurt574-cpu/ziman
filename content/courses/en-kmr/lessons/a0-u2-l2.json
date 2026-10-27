@@ -1,0 +1,580 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-kmr.a0.u2.l2",
+ "courseId": "en-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Numbers 1–10"
+ },
+ "objective": {
+  "en": "Read, write and recognise Kurmanji numbers 1–10 and use them with nouns."
+ },
+ "outcomes": [
+  {
+   "en": "I know yek … deh."
+  },
+  {
+   "en": "I can hear heft (7) vs heşt (8)."
+  },
+  {
+   "en": "I can say 'two books': du pirtûk."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "en-kmr.a0.u2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.yek",
+  "kmr.num.du",
+  "kmr.num.se",
+  "kmr.num.car",
+  "kmr.num.penc",
+  "kmr.num.ses",
+  "kmr.num.heft",
+  "kmr.num.hest",
+  "kmr.num.neh",
+  "kmr.num.deh"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From last lesson"
+   },
+   "points": [
+    {
+     "en": "Tu çawa yî? — Ez baş im, spas."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Kurmanji numbers — distant cousins of English"
+   },
+   "paragraphs": [
+    {
+     "en": "1–10: yek, du, sê, çar, pênc, şeş, heft, heşt, neh, deh."
+    },
+    {
+     "en": "Kurmanji is Indo-European, like English, so some numbers are recognisable relatives: du ~ two, sê ~ three, şeş ~ six, neh ~ nine, deh ~ ten (compare Latin decem)."
+    },
+    {
+     "en": "After a number, the noun stays singular: du pirtûk = two books (literally 'two book')."
+    }
+   ],
+   "callout": {
+    "en": "Careful: heft (7) and heşt (8) differ only in f/ş."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Numbers"
+   },
+   "words": [
+    {
+     "entryId": "kmr.yek"
+    },
+    {
+     "entryId": "kmr.num.du"
+    },
+    {
+     "entryId": "kmr.num.se"
+    },
+    {
+     "entryId": "kmr.num.car"
+    },
+    {
+     "entryId": "kmr.num.penc"
+    },
+    {
+     "entryId": "kmr.num.ses"
+    },
+    {
+     "entryId": "kmr.num.heft"
+    },
+    {
+     "entryId": "kmr.num.hest"
+    },
+    {
+     "entryId": "kmr.num.neh"
+    },
+    {
+     "entryId": "kmr.num.deh"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Counting things"
+   },
+   "sentences": [
+    {
+     "id": "ekn.du-pirtuk",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "du",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "pirtûk",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "en": "two books"
+     },
+     "literal": {
+      "en": "two book"
+     }
+    },
+    {
+     "id": "ekn.se-sev",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "sê",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "sêv",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "en": "three apples"
+     },
+     "literal": {
+      "en": "three apple"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ekn.listen.hest",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which number?"
+     },
+     "audio": {
+      "text": "heşt",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "heşt (8)",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "heft (7)",
+       "lang": "kmr",
+       "why": {
+        "en": "heft ends in -ft; you heard -şt."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şeş (6)",
+       "lang": "kmr",
+       "why": {
+        "en": "şeş starts with ş; you heard h."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "heşt = eight."
+     }
+    },
+    {
+     "id": "ekn.dict.penc",
+     "type": "type_answer",
+     "skill": "listening",
+     "mode": "dictation",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Listen and write."
+     },
+     "answers": [
+      "pênc",
+      "5"
+     ],
+     "nearMisses": [
+      {
+       "answer": "penc",
+       "why": {
+        "en": "The vowel is the long ê: pênc."
+       }
+      }
+     ],
+     "keyboard": [
+      "ê",
+      "î",
+      "û",
+      "ç",
+      "ş"
+     ],
+     "explanation": {
+      "en": "pênc = five."
+     },
+     "audio": {
+      "text": "pênc",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ekn.read.car",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "What number is 'çar'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "4",
+       "lang": "und"
+      },
+      {
+       "id": "b",
+       "text": "6",
+       "lang": "und",
+       "why": {
+        "en": "6 = şeş."
+       }
+      },
+      {
+       "id": "c",
+       "text": "3",
+       "lang": "und",
+       "why": {
+        "en": "3 = sê."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "çar = 4."
+     }
+    },
+    {
+     "id": "ekn.build.heft",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Spell 'seven'."
+     },
+     "tiles": [
+      "t",
+      "h",
+      "e",
+      "f",
+      "ş"
+     ],
+     "answers": [
+      [
+       "h",
+       "e",
+       "f",
+       "t"
+      ]
+     ],
+     "explanation": {
+      "en": "heft = 7; heşt = 8."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Count from 1 to 10 and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "yek, du, sê, çar, pênc",
+     "lang": "kmr",
+     "translation": {
+      "en": "one to five"
+     }
+    },
+    {
+     "text": "şeş, heft, heşt, neh, deh",
+     "lang": "kmr",
+     "translation": {
+      "en": "six to ten"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "ekn.tt.books",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Translate."
+     },
+     "answers": [
+      "du pirtûk"
+     ],
+     "nearMisses": [
+      {
+       "answer": "du pirtûkên",
+       "why": {
+        "en": "After a number the noun stays singular."
+       }
+      }
+     ],
+     "keyboard": [
+      "ê",
+      "î",
+      "û"
+     ],
+     "explanation": {
+      "en": "du + pirtûk (singular)."
+     },
+     "stimulus": {
+      "text": "two books",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Kurmanji → English"
+   },
+   "exercises": [
+    {
+     "id": "ekn.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "sê",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "three",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "şeş",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "six",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "neh",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "nine",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "deh",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "ten",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "3, 6, 9, 10."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ekn.a.8",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "How do you say 8?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "heşt",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "heft",
+       "lang": "kmr",
+       "why": {
+        "en": "heft = 7."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şeş",
+       "lang": "kmr",
+       "why": {
+        "en": "şeş = 6."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "8 = heşt."
+     }
+    },
+    {
+     "id": "ekn.a.10",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Write 'ten'."
+     },
+     "answers": [
+      "deh",
+      "10"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "deh = 10."
+     },
+     "stimulus": {
+      "text": "ten",
+      "lang": "en"
+     }
+    },
+    {
+     "id": "ekn.a.plural",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "After a number, Kurmanji nouns take a plural ending."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: du pirtûk — the noun stays singular."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "yek du sê çar pênc · şeş heft heşt neh deh"
+    },
+    {
+     "en": "heft (7) ≠ heşt (8)"
+    },
+    {
+     "en": "du pirtûk: singular noun after a number"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Indo-European cognate notes are simplified; review by a Kurmanji teacher."
+ }
+}

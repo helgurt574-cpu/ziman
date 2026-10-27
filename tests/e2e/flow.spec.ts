@@ -31,8 +31,9 @@ test('Kurmancî dersi tamamlanır, ilerleme yeniden açılışta korunur ve ikin
   // Kriter 3: ikinci kursa kayıt, ayrı ilerleme
   await page.goto('/#/add-course');
   await page.locator('.pair-btn', { hasText: 'Soranî' }).click();
+  // Haritanın yüklenmesini bekle (aksi halde sayım boş sayfada yapılır)
+  await expect(page.locator('.lesson-link.available').first()).toBeVisible();
   await expect(page.locator('.lesson-link.completed')).toHaveCount(0);
-  expect(await page.locator('.lesson-link.available').count()).toBeGreaterThan(0);
   await page.goto('/#/settings');
   await expect(page.locator('#s-courses + ul li')).toHaveCount(2);
 });
