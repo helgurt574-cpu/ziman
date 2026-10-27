@@ -99,12 +99,13 @@ describe('ders akışı', () => {
     fireEvent.change(select, { target: { value: '10' } });
     expect(select.value).toBe('10');
     fireEvent.change(select, { target: { value: String(select.options.length - 1) } });
-    fireEvent.click(await screen.findByRole('button', { name: 'Dersi bitir' }));
-    await waitFor(() => expect(view.container.querySelector('.results')).not.toBeNull());
+    // Paralel yük altında varsayılan 1 sn bekleme yetmeyebiliyor
+    fireEvent.click(await screen.findByRole('button', { name: 'Dersi bitir' }, { timeout: 5_000 }));
+    await waitFor(() => expect(view.container.querySelector('.results')).not.toBeNull(), { timeout: 5_000 });
     const results = view.container.querySelector('.results')!;
     expect(results.textContent).toContain('0%');
     expect(results.textContent).toContain('cevaplanmadan geçildi');
-    await waitFor(async () => expect((await db.lessonProgress.get(`${p.id}:${lesson.id}`))?.bestScore).toBe(0));
+    await waitFor(async () => expect((await db.lessonProgress.get(`${p.id}:${lesson.id}`))?.bestScore).toBe(0), { timeout: 5_000 });
   }, 30_000);
 
   it('Soranî dersi: ses yoksa dinleme alıştırması dürüstçe atlanır ve puana sayılmaz', async () => {

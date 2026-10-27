@@ -200,11 +200,13 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 2 · 1–2. Silav; Hejmar | سڵاو ↔ silav (l → ڵ); باشم = ez baş im (zamir ek olur); بەخێربێیت, خوات لەگەڵ; 1–10 neredeyse aynı (heft ↔ حەوت, neh ↔ نۆ, deh ↔ دە); سێ ≠ سێو | |
 | | Ünite 2 · 3 / 3 · 1. Nasîn; Malbat | navê min ↔ ناوم (izafe + zamir ↔ ek); من خوێندکارم; **Soranîde cinsiyet yok** (bavê/diya ↔ باوکم/دایکم); ئەمە دایکمە | |
 | | Ünite 3 · 2 / 4 · 1. Reng; Xwarin | kesk ↔ سەوز; Soranî izafe hep ـی (sêva sor / xaniyê spî ↔ سێوی سوور / خانووی سپی); **Ez nan dixwazim ↔ نانم دەوێت** (ek nesneye gelir) | |
+| | Ünite 4 · 2 / 5 · 1. Lokanta; Roj | yazdeh ↔ یازدە (-deh/-de); ji kerema xwe ↔ تکایە; Bi çiqasî ye? ↔ بە چەندە؟; günler aynı kalıp (duşem ↔ دووشەممە), în ↔ هەینی | |
 | Soranî → Kurmancî | Ünite 1 · 1. Ünlüler ve farklı harfler | soldan sağa; kısa i dahil bütün ünlüler yazılır; ê = ێ, î = ی, û = وو; c ç ş j x q; **Soranî w ↔ Kurmancî v** (شەو ↔ şev) | |
 | | Ünite 1 · 2. Kalan harfler | **Hawar'da ڵ ve ڕ ayrı yazılmaz** (mal ↔ ماڵ, roj ↔ ڕۆژ); ح/ع → h, غ → x; zarok ↔ منداڵ, pirtûk ↔ کتێب | **31/31** |
 | | Ünite 2 · 1–2. Silav; Hejmar | Tu çawa yî? ↔ چۆنی؟; **Ez baş im ↔ باشم (Kurmancîde zamir ayrı kelime)**; Bi xêr hatî, Oxir be; çar ↔ چوار, neh ↔ نۆ, deh ↔ دە | |
 | | Ünite 2 · 3 / 3 · 1. Tanışma; Aile | ناوم ↔ navê min (iki kelime); Ez xwendekar im; **izafe cinsiyete göre: bavê min (-ê) / xwişka min (-a)**, diya min düzensiz | |
 | | Ünite 3 · 2 / 4 · 1. Reng; Xwarin | سەوز ↔ kesk; **gula sor (-a) / xaniyê spî (-ê)**; نانم دەوێت ↔ Ez nan dixwazim (zamir ayrı, fiil çekimli) | |
+| | Ünite 4 · 2 / 5 · 1. Lokanta; ڕۆژ | یازدە ↔ yazdeh; تکایە ↔ ji kerema xwe; بە چەندە؟ ↔ Bi çiqasî ye?; هەینی ↔ în; ئەمڕۆ/سبەینێ/دوێنێ ↔ îro/sibê/duh | |
 
 İngilizce kaynaklı kurslar İngilizce konuşan öğrencinin bakış açısıyla yazıldı (İngilizce yazım alışkanlıklarının yarattığı tuzaklar, İngilizcedeki Farsça/Arapça alıntılar); Türkçe kaynaklı kursların çevirisi değildir.
 
