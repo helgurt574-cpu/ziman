@@ -177,10 +177,13 @@
 - kmr-ckb ve ckb-kmr: saat (u5.l2). **15 kursun hepsinde A0 ünite 1–5 tamam.**
 - İlk A1 dersi: tr-kmr.a1.u1.l1 (şimdiki zaman, günlük fiiller; kmr sözlüğüne 6 fiil). tr-kmr A1 seviyesi `partial`. 182 ders. Testler 265/265 + 9/9.
 
+## Döngü turu 48 (2026-10-27)
+- A1: tr-kmr u1.l2 (nereye/nerede/nereden: edat + -ê), en-kmr ve kmr-tr şimdiki zaman. Sözlüğe 5 kmr (dibistan, bazar, li, ji, ku derê) ve 6 tr fiil (-iyor). 185 ders. Testler 268/268 + 9/9.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Sıradaki turlar: (a) tr-kmr A1 ünite 1'i bitirmek (yer bildiren hâl -ê/-a, yol sorma) ve şimdiki zaman dersini kmr-tr, en-kmr kurslarına uyarlamak; (b) diğer kurslarda A1 şimdiki zaman (Türkçe -iyor, Soranî دە-, Farsça می‌, Arapça muzari); (c) dil uzmanı incelemesi için açık noktalar listesi (öncelik: Soranî açıklamalı ckb-kmr).
+3. Sıradaki turlar: (a) A1 şimdiki zaman: tr-ckb (Soranî دە-), tr-fa (می‌), tr-ar (muzari), en-tr (-iyor); (b) tr-kmr A1 ünite 2 (geçmiş zaman, ergatif yapı uyarısı); (c) dil uzmanı incelemesi için açık noktalar listesi (öncelik: Soranî açıklamalı ckb-kmr).
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.

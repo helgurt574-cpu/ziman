@@ -71,6 +71,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 2 · 3. Sayılar 1–10 | yek…deh; heft ≠ heşt; sayı + tekil isim (du pirtûk); düşeş/çarşamba bağlantıları | |
 | | Ünite 2 · 2. Kendini tanıtma | Navê min ... e/ye; Navê te çi ye?; **'olmak' ek-fiili** (ez -im, tu -î, ew -e...) dilbilgisi konusu | |
 | | **A1** · Ünite 1 · 1. Rojeke min | **şimdiki zaman** di- + kök + kişi eki (dixwînim/dixwînî/dixwîne/dixwînin) ↔ oku-yor-um; olumsuz na-; düzensiz têm (hatin), radibim (rabûn) | |
+| | **A1** · Ünite 1 · 2. Tu diçî ku derê? | Türkçe hâl ekleri ↔ Kurmancî edat + eğik hâl -ê: eve = malê, evde = li malê, evden = ji malê; ku derê; dibistan, bazar | |
 | Kurmancî → Türkçe | 1. ı, ö, ü, ğ | Kurmancî açıklamalarla; Türkçe ı = Kurmancî i; ğ sessiz | |
 | | 2. Ortak harfler ve ünlü uyumu | 24 ortak harf; kalın/ince ünlüler; -lar/-ler | **29/29** |
 | Kurmancî → Türkçe | Ünite 2 · 1. Silav bi tirkî | Kurmancî açıklamalı selamlaşma; Hoşça kal ↔ Güle güle | |
@@ -82,6 +83,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 5 · 1. Rojên hefteyê bi tirkî | pazar-ertesi, cuma-ertesi; çarşamba ↔ çarşem; bugün, yarın, dün | |
 | | Ünite 5 · 2. Saat kaç? | Saat üç (e/ye yok); buçuk ↔ û nîv; sabah, öğle, akşam, gece | |
 | | Ünite 2 · 2–3. Hejmar; Xwe danasîn | bir…on; Benim adım…, Senin adın ne?; Türkçe ek-fiil -(y)ım/-sın (Kurmancî 'im' ile karşılaştırmalı) | |
+| | **A1** · Ünite 1 · 1. Rojeke min | Türkçe şimdiki zaman kök + -(i)yor + kişi eki ↔ di-…-im; ünlü uyumu (-ıyor/-uyor); git→gidiyorum, ye→yiyorum; olumsuz -m- (okumuyorum) | |
 | Türkçe → Soranî | 1. Sağdan sola: ilk harfler | yön, bitişme, konum biçimleri, ئ, ڕ | |
 | | 2. Ünlüler | ە ێ ی و وو ۆ; yazılmayan kısa i (bizroke); شێر ≠ شیر | |
 | | 3. Boğaz sesleri ve ڵ | ح ع غ خ ق; ince ل / kalın ڵ | |
@@ -143,6 +145,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Unit 2 · 1–3. Greetings; Numbers 1–10; Introducing yourself | Silav…Şevbaş, Tu çawa yî?; yek…deh, İngilizceyle akraba sayılar | |
 | | 1. Familiar letters, unfamiliar sounds | c = j, ç = ch, ş = sh, j = s (measure), x = loch; pure vowels, tapped r | |
 | | 2. Long and short vowels, q, w | e/ê, i/î, u/û (kur ≠ kûr), q, w, kalan ünsüzler | **31/31** |
+| | **A1** · Unit 1 · 1. My day | di- + stem + ending; one form for "I read / I am reading"; every person has an ending (pronoun droppable); na- negative; têm, radibim | |
 | İngilizce → Türkçe | Unit 2 · 2. Family and home | iyelik -(ı)m, dörtlü ünlü uyumu (evim, okulum, gözüm, oğlum) | |
 | | Unit 2 · 3. Colours | colour before noun (as in English); kırmızı ~ crimson, mavi, beyaz, siyah borrowed; kara (Karadeniz); no plural on colours | |
 | | Unit 3 · 1. Food | istiyorum / istemiyorum (-me- inside the verb); verb last; Acıktım = I'm hungry | |

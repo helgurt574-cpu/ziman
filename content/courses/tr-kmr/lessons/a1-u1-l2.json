@@ -1,0 +1,737 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-kmr.a1.u1.l2",
+ "courseId": "tr-kmr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Tu diçî ku derê? Nereye, nerede, nereden",
+  "en": "Where to, where, where from"
+ },
+ "objective": {
+  "tr": "Türkçede yön/yer ekleri isme eklenir (eve, evde, evden); Kurmancîde ismin ÖNÜNE edat gelir, isim -ê alır: diçim malê, li malê, ji malê.",
+  "en": "Kurmanji uses prepositions + oblique -ê where Turkish uses case suffixes."
+ },
+ "outcomes": [
+  {
+   "tr": "'Nereye?' sorarım: Tu diçî ku derê?",
+   "en": "I can ask 'where to?'."
+  },
+  {
+   "tr": "Yer söylerim: Ez li malê me (evdeyim).",
+   "en": "I can say where I am."
+  },
+  {
+   "tr": "Nereden geldiğimi söylerim: Ez ji dibistanê têm.",
+   "en": "I can say where from."
+  }
+ ],
+ "estimatedMinutes": 30,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-kmr.a1.u1.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.kudere",
+  "kmr.li",
+  "kmr.ji",
+  "kmr.dibistan",
+  "kmr.bazar",
+  "kmr.mal"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki ders",
+    "en": "Last lesson"
+   },
+   "points": [
+    {
+     "tr": "diçim = gidiyorum, têm = geliyorum",
+     "en": "diçim, têm"
+    },
+    {
+     "tr": "Ez diçim dibistanê. — burada -ê ekini görmüştük.",
+     "en": "We saw -ê already."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Ek yerine edat",
+    "en": "Prepositions instead of suffixes"
+   },
+   "paragraphs": [
+    {
+     "tr": "Türkçe: ev-e, ev-de, ev-den — hepsi isme eklenen ekler. Kurmancî: yön için ek yok, yalnızca isim -ê alır: Ez diçim mal-ê (eve gidiyorum).",
+     "en": "Direction: noun + -ê."
+    },
+    {
+     "tr": "'-de' için li + isim-ê: li malê (evde), li dibistanê (okulda). '-den' için ji + isim-ê: ji malê (evden).",
+     "en": "li …-ê / ji …-ê."
+    },
+    {
+     "tr": "Soru: ku derê = nere. Tu diçî ku derê? (Nereye gidiyorsun?) — Tu li ku derê yî? / Tu li ku yî? (Neredesin?) — Tu ji ku tê? (Nereden geliyorsun?)",
+     "en": "Questions."
+    },
+    {
+     "tr": "-ê, ismin 'eğik hâl'idir. Dişil isimlerde -ê olur (mal → malê). Eril isimlerde değişiklik farklıdır (bajar → bajêr); bunu ileride göreceğiz.",
+     "en": "Oblique case preview."
+    }
+   ],
+   "callout": {
+    "tr": "ev-de = li mal-ê · ev-den = ji mal-ê",
+    "en": "edat + isim + -ê"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "kmr.kudere"
+    },
+    {
+     "entryId": "kmr.li"
+    },
+    {
+     "entryId": "kmr.ji"
+    },
+    {
+     "entryId": "kmr.dibistan"
+    },
+    {
+     "entryId": "kmr.bazar"
+    },
+    {
+     "entryId": "kmr.mal"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler",
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "a1.tk2.where",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Tu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "diçî",
+       "role": "verb"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ku derê",
+       "role": "question"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "tr": "Nereye gidiyorsun?",
+      "en": "Where are you going?"
+     }
+    },
+    {
+     "id": "a1.tk2.bazar",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Ez",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "diçim",
+       "role": "verb"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bazar",
+       "role": "place"
+      },
+      {
+       "text": "ê",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Pazara gidiyorum.",
+      "en": "I'm going to the market."
+     }
+    },
+    {
+     "id": "a1.tk2.li",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Dayika min",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "li",
+       "role": "particle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "mal",
+       "role": "place"
+      },
+      {
+       "text": "ê",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "e",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Annem evde.",
+      "en": "My mother is at home."
+     },
+     "literal": {
+      "tr": "anne-m de ev-(ê) dir",
+      "en": "mother my at home is"
+     }
+    },
+    {
+     "id": "a1.tk2.ji",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Ez",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ji",
+       "role": "particle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "dibistan",
+       "role": "place"
+      },
+      {
+       "text": "ê",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "têm",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Okuldan geliyorum.",
+      "en": "I'm coming from school."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1.tk2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Nerede?",
+      "en": "Listen. Where?"
+     },
+     "audio": {
+      "text": "Ez li dibistanê me.",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Okuldayım.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Okula gidiyorum.",
+       "lang": "tr",
+       "why": {
+        "tr": "Gitmek için diçim olurdu; li = -de.",
+        "en": "li = at."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Okuldan geliyorum.",
+       "lang": "tr",
+       "why": {
+        "tr": "-den için ji gerekir.",
+        "en": "ji = from."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "li dibistanê = okulda.",
+      "en": "at school."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1.tk2.read.from",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'Evden geliyorum' hangisi?",
+      "en": "'I come from home'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ez ji malê têm.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Ez li malê têm.",
+       "lang": "kmr",
+       "why": {
+        "tr": "li = -de; -den için ji.",
+        "en": "li = at."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Ez malê ji têm.",
+       "lang": "kmr",
+       "why": {
+        "tr": "Edat ismin önüne gelir.",
+        "en": "Preposition goes first."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "ji + malê.",
+      "en": "ji malê."
+     }
+    },
+    {
+     "id": "a1.tk2.read.q",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'Tu li ku yî?' ne demek?",
+      "en": "What does 'Tu li ku yî?' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Neredesin?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Nereye gidiyorsun?",
+       "lang": "tr",
+       "why": {
+        "tr": "O, Tu diçî ku derê?",
+        "en": "That's diçî."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Nasılsın?",
+       "lang": "tr",
+       "why": {
+        "tr": "O, Tu çawa yî?",
+        "en": "That's çawa."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "li ku = nerede.",
+      "en": "where."
+     }
+    },
+    {
+     "id": "a1.tk2.type.li",
+     "type": "type_answer",
+     "skill": "grammar",
+     "mode": "fill_blank",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "Tamamla: Ez ___ malê me. (Evdeyim.)",
+      "en": "Fill in: I'm at home."
+     },
+     "answers": [
+      "li"
+     ],
+     "nearMisses": [
+      {
+       "answer": "ji",
+       "why": {
+        "tr": "ji = -den; -de için li."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "tr": "li = -de.",
+      "en": "li."
+     },
+     "stimulus": {
+      "text": "Ez ___ malê me.",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma",
+    "en": "Speaking"
+   },
+   "intro": {
+    "tr": "Bir arkadaşınla kısa diyalog: nereye, nereden?",
+    "en": "Short dialogue."
+   },
+   "prompts": [
+    {
+     "text": "— Tu diçî ku derê? — Ez diçim bazarê. — Tu ji ku têyî? — Ez ji malê têm.",
+     "lang": "kmr",
+     "translation": {
+      "tr": "— Nereye gidiyorsun? — Pazara. — Nereden geliyorsun? — Evden.",
+      "en": "Where to? Market. Where from? Home."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden Kurmancîye",
+    "en": "Turkish → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "a1.tk2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "Diz: 'Okula gidiyorum.'",
+      "en": "Build 'I go to school.'"
+     },
+     "tiles": [
+      "Ez",
+      "diçim",
+      "dibistanê",
+      "li"
+     ],
+     "answers": [
+      [
+       "Ez",
+       "diçim",
+       "dibistanê"
+      ]
+     ],
+     "explanation": {
+      "tr": "Yön için edat yok: diçim dibistanê.",
+      "en": "No preposition for direction."
+     },
+     "stimulus": {
+      "text": "Okula gidiyorum.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Kurmancîden Türkçeye",
+    "en": "Kurmanji → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a1.tk2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "malê",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "eve",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "li malê",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "evde",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "ji malê",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "evden",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "ku derê",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "nereye",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "edat + -ê",
+      "en": "preposition + -ê"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "a1.tk2.a.de",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'Pazarda' hangisi?",
+      "en": "'at the market'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "li bazarê",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "ji bazarê",
+       "lang": "kmr",
+       "why": {
+        "tr": "ji = -den.",
+        "en": "from."
+       }
+      },
+      {
+       "id": "c",
+       "text": "bazarli",
+       "lang": "kmr",
+       "why": {
+        "tr": "Kurmancîde -de eki yok.",
+        "en": "No suffix."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "li bazarê.",
+      "en": "li bazarê."
+     }
+    },
+    {
+     "id": "a1.tk2.a.q",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'Nereye gidiyorsun?'",
+      "en": "'Where are you going?'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Tu diçî ku derê?",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Tu ji ku têyî?",
+       "lang": "kmr",
+       "why": {
+        "tr": "Bu 'nereden'.",
+        "en": "where from."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Tu çawa yî?",
+       "lang": "kmr",
+       "why": {
+        "tr": "Bu 'nasılsın'.",
+        "en": "how are you."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "ku derê.",
+      "en": "ku derê."
+     }
+    },
+    {
+     "id": "a1.tk2.a.pre",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?",
+      "en": "True or false?"
+     },
+     "statement": {
+      "tr": "Kurmancîde 'li' ve 'ji' ismin önüne gelir.",
+      "en": "li/ji precede the noun."
+     },
+     "answer": true,
+     "explanation": {
+      "tr": "Doğru: li malê, ji malê.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "tr": "eve = malê · evde = li malê · evden = ji malê",
+     "en": "cases"
+    },
+    {
+     "tr": "ku derê? = nere?",
+     "en": "where"
+    },
+    {
+     "tr": "Edat önde, -ê isimde.",
+     "en": "preposition + -ê"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Check: 'Tu ji ku têyî?' vs 'Tu ji ku tê?' (2sg of hatin), gender/oblique of 'bazar' (bazarê used here), and 'li ku derê yî' phrasing."
+ }
+}
