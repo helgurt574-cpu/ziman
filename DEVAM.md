@@ -161,10 +161,13 @@
 ## Döngü turu 42 (2026-10-27)
 - **Yeni kurs: Soranî → Kurmancî (ckb-kmr)**, ünite 1: Kurmancî alfabesi 31/31, Soranî harfleriyle eşleştirmeli. Soranî açıklamalar anadili konuşuru olmadan yazıldı — öncelikli inceleme gerekli. Katalog testleri 15 hazır / 15 planlı. 163 ders, 15 kurs. Testler 246/246 + 9/9.
 
+## Döngü turu 43 (2026-10-27)
+- kmr-ckb ve ckb-kmr ünite 2 (selamlaşma, sayılar). 167 ders. Testler 250/250 + 9/9.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Sıradaki turlar: (a) kmr-ckb ve ckb-kmr ünite 2 (silav, hejmar, nasîn); (b) A1 üniteleri; (c) dil uzmanı incelemesi için açık noktalar listesi (öncelik: Soranî açıklamalı ckb-kmr).
+3. Sıradaki turlar: (a) kmr-ckb / ckb-kmr ünite 2 · 3 (nasîn / تەعارف) ve ünite 3 (aile, renkler); (b) A1 üniteleri; (c) dil uzmanı incelemesi için açık noktalar listesi (öncelik: Soranî açıklamalı ckb-kmr).
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.

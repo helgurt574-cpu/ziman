@@ -1,0 +1,603 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-kmr.a0.u2.l2",
+ "courseId": "ckb-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ckb": "ژمارە بە کورمانجی: yek, du, sê",
+  "en": "Numbers in Kurmanji"
+ },
+ "objective": {
+  "ckb": "ژمارەکانی ١ تا ١٠ بە کورمانجی؛ زۆر لە سۆرانی نزیکن: یەک ↔ yek، حەوت ↔ heft، نۆ ↔ neh، دە ↔ deh.",
+  "en": "Kurmanji 1–10; nearly identical."
+ },
+ "outcomes": [
+  {
+   "ckb": "دەژمێرم: yek … deh.",
+   "en": "I can count."
+  },
+  {
+   "ckb": "جیاوازییەکان دەزانم: چوار ↔ çar، نۆ ↔ neh.",
+   "en": "Differences."
+  },
+  {
+   "ckb": "دەڵێم: sê keç (سێ کچ).",
+   "en": "Number + noun."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "ckb-kmr.a0.u2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.yek",
+  "kmr.num.du",
+  "kmr.num.se",
+  "kmr.num.car",
+  "kmr.num.penc",
+  "kmr.num.ses",
+  "kmr.num.heft",
+  "kmr.num.hest",
+  "kmr.num.neh",
+  "kmr.num.deh"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەی پێشوو",
+    "en": "From the last lesson"
+   },
+   "points": [
+    {
+     "ckb": "Silav, tu çawa yî? — Ez baş im.",
+     "en": "Greetings."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "ژمارە ناسراوەکان",
+    "en": "Familiar numbers"
+   },
+   "paragraphs": [
+    {
+     "ckb": "yek ١، du ٢، sê ٣، çar ٤، pênc ٥، şeş ٦، heft ٧، heşt ٨، neh ٩، deh ١٠.",
+     "en": "1–10."
+    },
+    {
+     "ckb": "جیاوازییەکان: دوو ← du (u ی کورت)، چوار ← çar، حەوت ← heft، نۆ ← neh، دە ← deh.",
+     "en": "Differences."
+    },
+    {
+     "ckb": "وەک سۆرانی، دوای ژمارە ناو تاک دەمێنێتەوە: sê keç = سێ کچ.",
+     "en": "Singular after numbers."
+    }
+   ],
+   "callout": {
+    "ckb": "حەوت ← heft · نۆ ← neh · دە ← deh",
+    "en": "differences"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "ژمارەکان",
+    "en": "Numbers"
+   },
+   "words": [
+    {
+     "entryId": "kmr.yek"
+    },
+    {
+     "entryId": "kmr.num.du"
+    },
+    {
+     "entryId": "kmr.num.se"
+    },
+    {
+     "entryId": "kmr.num.car"
+    },
+    {
+     "entryId": "kmr.num.penc"
+    },
+    {
+     "entryId": "kmr.num.ses"
+    },
+    {
+     "entryId": "kmr.num.heft"
+    },
+    {
+     "entryId": "kmr.num.hest"
+    },
+    {
+     "entryId": "kmr.num.neh"
+    },
+    {
+     "entryId": "kmr.num.deh"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "ژمارە + ناو",
+    "en": "Number + noun"
+   },
+   "sentences": [
+    {
+     "id": "s.ckb-kmr.sekec",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "sê",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "keç",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "ckb": "سێ کچ",
+      "en": "three girls"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ck4.listen.heft",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام ژمارە؟",
+      "en": "Listen. Which number?"
+     },
+     "audio": {
+      "text": "heft",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "heft",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "heşt",
+       "lang": "kmr",
+       "why": {
+        "ckb": "heşt = هەشت.",
+        "en": "eight."
+       }
+      },
+      {
+       "id": "c",
+       "text": "deh",
+       "lang": "kmr",
+       "why": {
+        "ckb": "deh = دە.",
+        "en": "ten."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "heft = حەوت.",
+      "en": "seven."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ck4.read.car",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "«چوار» بە کورمانجی:",
+      "en": "'four':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "çar",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "çwar",
+       "lang": "kmr",
+       "why": {
+        "ckb": "لە کورمانجیدا: çar.",
+        "en": "çar."
+       }
+      },
+      {
+       "id": "c",
+       "text": "çav",
+       "lang": "kmr",
+       "why": {
+        "ckb": "çav = چاو.",
+        "en": "eye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "çar.",
+      "en": "çar."
+     }
+    },
+    {
+     "id": "ck4.type.nine",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "ckb": "بە کورمانجی بنووسە: «نۆ».",
+      "en": "Write 'nine'."
+     },
+     "answers": [
+      "neh"
+     ],
+     "nearMisses": [
+      {
+       "answer": "no",
+       "why": {
+        "ckb": "لە کورمانجیدا: neh."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "neh.",
+      "en": "neh."
+     },
+     "stimulus": {
+      "text": "نۆ",
+      "lang": "ckb"
+     }
+    },
+    {
+     "id": "ck4.build.three",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "ckb": "بنووسە: «سێ کچ».",
+      "en": "Build 'three girls'."
+     },
+     "tiles": [
+      "keç",
+      "sê",
+      "keçan",
+      "du"
+     ],
+     "answers": [
+      [
+       "sê",
+       "keç"
+      ]
+     ],
+     "explanation": {
+      "ckb": "sê keç.",
+      "en": "sê keç."
+     },
+     "stimulus": {
+      "text": "سێ کچ",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ckb": "لە ١ تا ١٠ بژمێرە و تۆمار بکە.",
+    "en": "Count and record."
+   },
+   "prompts": [
+    {
+     "text": "yek, du, sê, çar, pênc, şeş, heft, heşt, neh, deh",
+     "lang": "kmr",
+     "translation": {
+      "ckb": "یەک … دە",
+      "en": "1–10"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "سۆرانی بۆ کورمانجی",
+    "en": "Sorani → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "ck4.tt.ten",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "ckb": "بە کورمانجی بنووسە: «دە».",
+      "en": "Write 'ten'."
+     },
+     "answers": [
+      "deh"
+     ],
+     "nearMisses": [
+      {
+       "answer": "de",
+       "why": {
+        "ckb": "لە کورمانجیدا: deh."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "deh.",
+      "en": "deh."
+     },
+     "stimulus": {
+      "text": "دە",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "کورمانجی بۆ سۆرانی",
+    "en": "Kurmanji → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ck4.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "پێکیان بەستەوە.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "yek",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "یەک",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "du",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "دوو",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "pênc",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "پێنج",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "heşt",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "هەشت",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "١، ٢، ٥، ٨.",
+      "en": "1, 2, 5, 8."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ck4.a.seven",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "«حەوت» بە کورمانجی:",
+      "en": "'seven':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "heft",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "hewt",
+       "lang": "kmr",
+       "why": {
+        "ckb": "لە کورمانجیدا f: heft.",
+        "en": "f."
+       }
+      },
+      {
+       "id": "c",
+       "text": "heşt",
+       "lang": "kmr",
+       "why": {
+        "ckb": "heşt = هەشت.",
+        "en": "eight."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "heft.",
+      "en": "heft."
+     }
+    },
+    {
+     "id": "ck4.a.six",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "şeş کام ژمارەیە؟",
+      "en": "Which is şeş?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "٦",
+       "lang": "und"
+      },
+      {
+       "id": "b",
+       "text": "٣",
+       "lang": "und",
+       "why": {
+        "ckb": "٣ = sê.",
+        "en": "3."
+       }
+      },
+      {
+       "id": "c",
+       "text": "٧",
+       "lang": "und",
+       "why": {
+        "ckb": "٧ = heft.",
+        "en": "7."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "şeş = شەش.",
+      "en": "6."
+     }
+    },
+    {
+     "id": "ck4.a.close",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ckb": "ژمارەکانی کورمانجی و سۆرانی زۆر لە یەک نزیکن.",
+      "en": "Kurmanji and Sorani numbers are very close."
+     },
+     "answer": true,
+     "explanation": {
+      "ckb": "ڕاستە.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ckb": "yek du sê çar pênc şeş heft heşt neh deh",
+     "en": "1–10"
+    },
+    {
+     "ckb": "چوار ← çar · حەوت ← heft · نۆ ← neh · دە ← deh",
+     "en": "differences"
+    },
+    {
+     "ckb": "sê keç = سێ کچ",
+     "en": "number + noun"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Sorani explanation text was drafted without a native speaker and must be checked by a teacher of both dialects."
+ }
+}
