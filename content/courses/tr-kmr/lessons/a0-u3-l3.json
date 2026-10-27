@@ -1,0 +1,638 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-kmr.a0.u3.l3",
+ "courseId": "tr-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "tr": "Mala me: ev ve eşyalar",
+  "en": "Our home"
+ },
+ "objective": {
+  "tr": "Evdeki odaları ve eşyaları adlandırmak; 'var/yok' (heye/hene/tune) yapısıyla evini anlatmak.",
+  "en": "Name rooms and furniture; describe your home with heye/hene/tune."
+ },
+ "outcomes": [
+  {
+   "tr": "derî, pencere, mase, kursî, nivîn, ode, mitbax kelimelerini bilirim.",
+   "en": "I know home words."
+  },
+  {
+   "tr": "'Li mala me du ode hene.' gibi cümleler kurarım.",
+   "en": "I can say what there is."
+  },
+  {
+   "tr": "Tekilde heye, çoğulda hene, yoklukta tune kullanırım.",
+   "en": "I use heye/hene/tune correctly."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-kmr.a0.u3.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.mal",
+  "kmr.deri",
+  "kmr.pencere",
+  "kmr.mase",
+  "kmr.kursi",
+  "kmr.nivin",
+  "kmr.ode",
+  "kmr.mitbax",
+  "kmr.heye",
+  "kmr.tune"
+ ],
+ "grammarTopics": [
+  "kmr.heye"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "mala me = bizim evimiz (izafe)"
+    },
+    {
+     "tr": "Sayılar: du, sê, çar..."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Evde neler var?"
+   },
+   "paragraphs": [
+    {
+     "tr": "Birçok ev kelimesi Türkçeyle ortak kökenlidir: pencere (pencere), mase (masa), ode (oda), mitbax (mutfak), kursî (kürsü → burada sandalye)."
+    },
+    {
+     "tr": "'Var' için heye (tekil) / hene (çoğul), 'yok' için tune: Mitbax heye. (Mutfak var.) Du ode hene. (İki oda var.) Kursî tune. (Sandalye yok.)"
+    },
+    {
+     "tr": "Yer belirtmek için 'li': Li mala me ... (Bizim evde ...)."
+    }
+   ],
+   "callout": {
+    "tr": "Türkçe gibi 'var/yok' sona gelir; tek fark çoğulda 'hene'."
+   }
+  },
+  {
+   "id": "grammar",
+   "type": "grammar",
+   "slot": "grammar",
+   "title": {
+    "tr": "Dilbilgisi: heye / hene / tune"
+   },
+   "topicId": "kmr.heye"
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Ev kelimeleri"
+   },
+   "words": [
+    {
+     "entryId": "kmr.mal"
+    },
+    {
+     "entryId": "kmr.deri"
+    },
+    {
+     "entryId": "kmr.pencere"
+    },
+    {
+     "entryId": "kmr.mase"
+    },
+    {
+     "entryId": "kmr.kursi",
+     "note": {
+      "tr": "Türkçe 'kürsü' ile aynı kökten; Kurmancîde sandalye."
+     }
+    },
+    {
+     "entryId": "kmr.nivin"
+    },
+    {
+     "entryId": "kmr.ode"
+    },
+    {
+     "entryId": "kmr.mitbax"
+    },
+    {
+     "entryId": "kmr.heye"
+    },
+    {
+     "entryId": "kmr.tune"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Evimi anlatıyorum"
+   },
+   "sentences": [
+    {
+     "id": "home.mitbax",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Li",
+       "role": "preposition"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "mala me",
+       "role": "place"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "mitbax",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "heye",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Bizim evde mutfak var."
+     }
+    },
+    {
+     "id": "home.se-ode",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Sê",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ode",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "hene",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Üç oda var."
+     }
+    },
+    {
+     "id": "home.tune",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Nivîn",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tune",
+       "role": "negation"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Yatak yok."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "home.listen.hene",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi cümle?"
+     },
+     "audio": {
+      "text": "Du ode hene.",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Du ode hene.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Du ode tune.",
+       "lang": "kmr",
+       "why": {
+        "tr": "tune 'yok' demek; duyduğun 'hene' (var) idi."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Ode heye.",
+       "lang": "kmr",
+       "why": {
+        "tr": "Bu tekil; duyduğun cümlede 'du' (iki) vardı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Du ode hene = İki oda var."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "home.read.hene",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'Dört sandalye var.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Çar kursî hene.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Çar kursî heye.",
+       "lang": "kmr",
+       "why": {
+        "tr": "Birden çok şey: hene."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Çar kursî tune.",
+       "lang": "kmr",
+       "why": {
+        "tr": "tune = yok."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Çoğul: hene."
+     }
+    },
+    {
+     "id": "home.build.mitbax",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "'Mutfak yok.' cümlesini kur."
+     },
+     "tiles": [
+      "tune",
+      "Mitbax",
+      "heye"
+     ],
+     "answers": [
+      [
+       "Mitbax",
+       "tune"
+      ]
+     ],
+     "explanation": {
+      "tr": "Mitbax tune."
+     },
+     "stimulus": {
+      "text": "Mutfak yok.",
+      "lang": "tr"
+     }
+    },
+    {
+     "id": "home.type.pencere",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "transcribe",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "Resimdekinin Kurmancîsini yaz."
+     },
+     "answers": [
+      "pencere"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "tr": "pencere = pencere (aynı kelime)."
+     },
+     "stimulus": {
+      "text": "🪟",
+      "lang": "und"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kendi evini anlat ve kaydet."
+   },
+   "prompts": [
+    {
+     "text": "Li mala me sê ode hene. Mitbax heye.",
+     "lang": "kmr",
+     "translation": {
+      "tr": "Bizim evde üç oda var. Mutfak var."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden Kurmancîye"
+   },
+   "exercises": [
+    {
+     "id": "home.tt.kapi",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "Kurmancîye çevir: 'Kapı var.'"
+     },
+     "answers": [
+      "Derî heye.",
+      "Derî heye"
+     ],
+     "nearMisses": [
+      {
+       "answer": "Derî hene.",
+       "why": {
+        "tr": "Tek kapı: heye."
+       }
+      }
+     ],
+     "keyboard": [
+      "ê",
+      "î",
+      "û"
+     ],
+     "explanation": {
+      "tr": "Derî heye."
+     },
+     "stimulus": {
+      "text": "Kapı var.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Kurmancîden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "home.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "derî",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "kapı",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "mase",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "masa",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "nivîn",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "yatak",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "mitbax",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "mutfak",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "derî kapı, mase masa, nivîn yatak, mitbax mutfak."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "home.a.kursi",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'kursî' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sandalye",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kürsü",
+       "lang": "tr",
+       "why": {
+        "tr": "Aynı kökten ama Kurmancîde günlük anlamı 'sandalye'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "masa",
+       "lang": "tr",
+       "why": {
+        "tr": "Masa 'mase'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "kursî = sandalye."
+     }
+    },
+    {
+     "id": "home.a.tune",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'Yatak yok.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Nivîn tune.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Nivîn heye.",
+       "lang": "kmr",
+       "why": {
+        "tr": "heye = var."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Tune nivîn.",
+       "lang": "kmr",
+       "why": {
+        "tr": "tune sona gelir."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Nivîn tune."
+     }
+    },
+    {
+     "id": "home.a.plural",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "'İki oda var' Kurmancîde 'Du ode heye' olur."
+     },
+     "answer": false,
+     "explanation": {
+      "tr": "Yanlış: çoğulda 'hene': Du ode hene."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "derî · pencere · mase · kursî · nivîn · ode · mitbax"
+    },
+    {
+     "tr": "heye (var) · hene (var, çoğul) · tune (yok)"
+    },
+    {
+     "tr": "Li mala me ... = Bizim evde ..."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "heye/hene uyumu, 'li mala me' kullanımı ve kursî/kürsü notu bir Kurmancî öğretmenince doğrulanmalı."
+ }
+}

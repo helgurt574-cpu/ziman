@@ -1,0 +1,530 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-tr.a0.u3.l1",
+ "courseId": "kmr-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "kmr": "Malbat bi tirkî: annem, babam",
+  "en": "Family in Turkish"
+ },
+ "objective": {
+  "kmr": "Navên endamên malbatê bi tirkî û paşgira xwedîtiyê '-(ı)m' (-ê min) hîn bûn.",
+  "en": "Learn Turkish family words and the possessive -(ı)m."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez dibêjim: annem, babam, kardeşim, ailem.",
+   "en": "I can say my mother, father..."
+  },
+  {
+   "kmr": "Ez dizanim ku 'yê min' di tirkî de paşgir e, ne peyveke cuda.",
+   "en": "I know 'my' is a suffix."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "kmr-tr.a0.u2.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.anne",
+  "tr.baba",
+  "tr.kardes",
+  "tr.aile",
+  "tr.ogul",
+  "tr.kiz",
+  "tr.ev"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Bîranîn"
+   },
+   "points": [
+    {
+     "kmr": "Benim adım ... — 'adım' jixwe paşgira xwedîtiyê bû: ad-ım = navê min."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "'Yê min' wek paşgir"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Di kurmancî de em dibêjin 'diya min', 'bavê min' (izafe + min). Di tirkî de paşgir bi navê ve tê: anne → annem, baba → babam."
+    },
+    {
+     "kmr": "Piştî dengdêrê tenê '-m': annem, babam, ailem. Piştî dengdarê '-ım/-im/-um/-üm' li gorî ahenga dengdêran: evim, okulum, gözüm, kardeşim."
+    },
+    {
+     "kmr": "'benim' (yê min) dikare bê gotin, lê paşgir mecbûr e: benim annem. 'benim anne' şaş e."
+    }
+   ],
+   "callout": {
+    "kmr": "Kurmancî: bav-ê min · Tirkî: baba-m"
+   }
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Mînak"
+   },
+   "sentences": [
+    {
+     "id": "ktf.annem",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "anne",
+       "role": "root"
+      },
+      {
+       "text": "m",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "kmr": "Ev diya min e."
+     }
+    },
+    {
+     "id": "ktf.kardesim",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kardeş",
+       "role": "root"
+      },
+      {
+       "text": "im",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "kmr": "Ev birayê / xwişka min e."
+     },
+     "note": {
+      "kmr": "'kardeş' hem bira hem xwişk e."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyv"
+   },
+   "words": [
+    {
+     "entryId": "tr.anne"
+    },
+    {
+     "entryId": "tr.baba"
+    },
+    {
+     "entryId": "tr.kardes"
+    },
+    {
+     "entryId": "tr.aile"
+    },
+    {
+     "entryId": "tr.ogul"
+    },
+    {
+     "entryId": "tr.kiz"
+    },
+    {
+     "entryId": "tr.ev"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "ktf.listen.babam",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan hevok?"
+     },
+     "audio": {
+      "text": "Bu babam.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu babam.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bu annem.",
+       "lang": "tr",
+       "why": {
+        "kmr": "anne = dê; te 'baba' (bav) bihîst."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "Bu babam = Ev bavê min e."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "ktf.read.evim",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "'mala min' bi tirkî:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "evim",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "evum",
+       "lang": "tr",
+       "why": {
+        "kmr": "Piştî 'e' paşgir '-im' e."
+       }
+      },
+      {
+       "id": "c",
+       "text": "benim ev",
+       "lang": "tr",
+       "why": {
+        "kmr": "Paşgir mecbûr e: (benim) evim."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "ev + im."
+     }
+    },
+    {
+     "id": "ktf.type.annem",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Bi tirkî binivîse: 'diya min'."
+     },
+     "answers": [
+      "annem",
+      "benim annem"
+     ],
+     "nearMisses": [
+      {
+       "answer": "annim",
+       "why": {
+        "kmr": "Piştî dengdêrê tenê '-m'."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "kmr": "anne + m = annem."
+     },
+     "stimulus": {
+      "text": "diya min",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Malbata xwe bi tirkî bide nasîn."
+   },
+   "prompts": [
+    {
+     "text": "Bu annem. Bu babam. Bu kardeşim.",
+     "lang": "tr",
+     "translation": {
+      "kmr": "Ev diya min e. Ev bavê min e. Ev bira/xwişka min e."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Ji kurmancî bo tirkî"
+   },
+   "exercises": [
+    {
+     "id": "ktf.tt.ailem",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Wergerîne: 'malbata min'."
+     },
+     "answers": [
+      "ailem",
+      "benim ailem"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "kmr": "aile + m = ailem."
+     },
+     "stimulus": {
+      "text": "malbata min",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "Ji tirkî bo kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "ktf.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "annem",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "diya min",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "babam",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "bavê min",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "ailem",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "malbata min",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "evim",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "mala min",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "-m / -im = yê min."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ktf.a.goz",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "'çavê min' (göz):"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "gözüm",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "gözim",
+       "lang": "tr",
+       "why": {
+        "kmr": "Piştî ö: -üm."
+       }
+      },
+      {
+       "id": "c",
+       "text": "gözum",
+       "lang": "tr",
+       "why": {
+        "kmr": "Piştî ö: ü, ne u."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "gözüm."
+     }
+    },
+    {
+     "id": "ktf.a.benim",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "Rast e an şaş e?"
+     },
+     "statement": {
+      "kmr": "'benim anne' rast e."
+     },
+     "answer": false,
+     "explanation": {
+      "kmr": "Şaş e: (benim) annem."
+     }
+    },
+    {
+     "id": "ktf.a.kardes",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'kardeş' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bira an xwişk",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "tenê bira",
+       "lang": "kmr",
+       "why": {
+        "kmr": "kardeş ji bo herduyan e."
+       }
+      },
+      {
+       "id": "c",
+       "text": "dê",
+       "lang": "kmr",
+       "why": {
+        "kmr": "dê = anne."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "kardeş = bira/xwişk."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "annem · babam · ailem · kardeşim · evim"
+    },
+    {
+     "kmr": "Paşgira xwedîtiyê mecbûr e."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Kurmancî açıklama metni bir Kurmancî öğretmenince gözden geçirilmeli."
+ }
+}

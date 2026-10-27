@@ -66,6 +66,29 @@
        "status": "available"
       }
      ]
+    },
+    {
+     "id": "en-kmr.a0.u3",
+     "icon": "👨‍👩‍👧",
+     "title": {
+      "en": "Family, colours and home"
+     },
+     "description": {
+      "en": "Family words, 'my ...', colours, home."
+     },
+     "lessons": [
+      {
+       "id": "en-kmr.a0.u3.l1",
+       "status": "available"
+      },
+      {
+       "id": "en-kmr.a0.u3.l2",
+       "status": "planned",
+       "title": {
+        "en": "Our home: heye / tune"
+       }
+      }
+     ]
     }
    ]
   },
@@ -449,6 +472,131 @@
      ]
     ]
    }
+  },
+  {
+   "id": "kmr.heye",
+   "title": {
+    "tr": "Var / yok: heye, hene, tune",
+    "en": "There is / there isn't: heye, hene, tune"
+   },
+   "explanation": {
+    "tr": "Bir şeyin var olduğunu söylemek için cümle sonuna 'heye' (tekil) ya da 'hene' (çoğul), yokluğu için 'tune' gelir. Yer 'li' ile başlar: Li mala me ... (Bizim evde ...).",
+    "en": "Put heye (singular) or hene (plural) at the end to say something exists, tune to say it doesn't. Location starts with 'li': Li mala me ... (In our home ...)."
+   },
+   "rule": {
+    "tr": "[li + yer] + şey + heye/hene/tune",
+    "en": "[li + place] + thing + heye/hene/tune"
+   },
+   "examples": [
+    {
+     "id": "hy.mitbax",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Li",
+       "role": "preposition"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "mala me",
+       "role": "place"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "mitbax",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "heye",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Bizim evde mutfak var.",
+      "en": "There is a kitchen in our home."
+     }
+    },
+    {
+     "id": "hy.du-ode",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Du",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ode",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "hene",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "İki oda var.",
+      "en": "There are two rooms."
+     }
+    },
+    {
+     "id": "hy.tune",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Kursî",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tune",
+       "role": "negation"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Sandalye yok.",
+      "en": "There is no chair."
+     }
+    }
+   ],
+   "comparison": {
+    "tr": "Türkçedeki 'var/yok' gibi sona gelir. Fark: çoğulda 'hene' kullanılır; Türkçede 'var' değişmez.",
+    "en": "Like Turkish var/yok it goes last; unlike English 'there is', it comes at the end."
+   },
+   "commonMistakes": [
+    {
+     "wrong": "Du ode heye.",
+     "right": "Du ode hene.",
+     "why": {
+      "tr": "Birden çok şey için 'hene'.",
+      "en": "Plural: hene."
+     }
+    }
+   ],
+   "exceptions": []
   }
  ],
  "provenance": {

@@ -1,0 +1,598 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-kmr.a0.u3.l1",
+ "courseId": "en-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Family and colours"
+ },
+ "objective": {
+  "en": "Name family members, say 'my ...' with the ezafe, and use colours after the noun."
+ },
+ "outcomes": [
+  {
+   "en": "I can say diya min, bavê min, xwişka min, birayê min."
+  },
+  {
+   "en": "I know six colours."
+  },
+  {
+   "en": "I can say 'the red apple' (sêva sor) and 'The apple is red' (Sêv sor e)."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-kmr.a0.u2.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.malbat",
+  "kmr.de",
+  "kmr.bav",
+  "kmr.bira",
+  "kmr.xwisk",
+  "kmr.kec",
+  "kmr.sor",
+  "kmr.sin",
+  "kmr.kesk",
+  "kmr.spi",
+  "kmr.res"
+ ],
+ "grammarTopics": [
+  "kmr.izafe.intro"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Ezafe: feminine -a, masculine -ê; noun first."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Family and colours"
+   },
+   "paragraphs": [
+    {
+     "en": "'My' = noun + ezafe + min: xwişka min (my sister), keça min (my daughter) — feminine; bavê min (my father), birayê min (my brother) — masculine. Irregular: dê → diya min (my mother)."
+    },
+    {
+     "en": "Colours: sor red, şîn blue, kesk green, zer yellow, spî white, reş black."
+    },
+    {
+     "en": "A colour describing a noun follows it with the ezafe: sêva sor (the red apple). As a statement there is no ezafe: Sêv sor e (The apple is red)."
+    }
+   ],
+   "callout": {
+    "en": "English: adjective + noun. Kurmanji: noun + ezafe + adjective."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "kmr.malbat"
+    },
+    {
+     "entryId": "kmr.de"
+    },
+    {
+     "entryId": "kmr.bav"
+    },
+    {
+     "entryId": "kmr.bira"
+    },
+    {
+     "entryId": "kmr.xwisk"
+    },
+    {
+     "entryId": "kmr.kec"
+    },
+    {
+     "entryId": "kmr.sor"
+    },
+    {
+     "entryId": "kmr.sin"
+    },
+    {
+     "entryId": "kmr.kesk"
+    },
+    {
+     "entryId": "kmr.spi"
+    },
+    {
+     "entryId": "kmr.res"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "ekf.xwiska",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Ev",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "xwişk",
+       "role": "noun"
+      },
+      {
+       "text": "a",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "min",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "e",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "This is my sister."
+     }
+    },
+    {
+     "id": "ekf.sev-sor",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "sêv",
+       "role": "noun"
+      },
+      {
+       "text": "a",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "sor",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "en": "the red apple"
+     }
+    },
+    {
+     "id": "ekf.sir-spi",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Şîr",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "spî",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ye",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Milk is white."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ekf.listen.keca",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. What did you hear?"
+     },
+     "audio": {
+      "text": "keça min",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "keça min",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "kurê min",
+       "lang": "kmr",
+       "why": {
+        "en": "That is 'my son'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "keça min = my daughter."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ekf.read.order",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'the yellow apple'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sêva zer",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "zer sêv",
+       "lang": "kmr",
+       "why": {
+        "en": "English order."
+       }
+      },
+      {
+       "id": "c",
+       "text": "sêv zer",
+       "lang": "kmr",
+       "why": {
+        "en": "Missing ezafe."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "sêv + a + zer."
+     }
+    },
+    {
+     "id": "ekf.build.brother",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Build 'my brother'."
+     },
+     "tiles": [
+      "min",
+      "birayê",
+      "biraya",
+      "me"
+     ],
+     "answers": [
+      [
+       "birayê",
+       "min"
+      ]
+     ],
+     "explanation": {
+      "en": "bira is masculine and ends in a vowel: birayê."
+     },
+     "stimulus": {
+      "text": "my brother",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Describe your family and three coloured objects."
+   },
+   "prompts": [
+    {
+     "text": "Ev diya min e. Ev bavê min e. Sêv sor e.",
+     "lang": "kmr",
+     "translation": {
+      "en": "This is my mother. This is my father. The apple is red."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "ekf.tt.blue",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Translate: 'the blue book'."
+     },
+     "answers": [
+      "pirtûka şîn"
+     ],
+     "nearMisses": [
+      {
+       "answer": "şîn pirtûk",
+       "why": {
+        "en": "Colour comes after the noun."
+       }
+      }
+     ],
+     "keyboard": [
+      "ê",
+      "î",
+      "û",
+      "ş"
+     ],
+     "explanation": {
+      "en": "pirtûk (feminine) + a + şîn."
+     },
+     "stimulus": {
+      "text": "the blue book",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Kurmanji → English"
+   },
+   "exercises": [
+    {
+     "id": "ekf.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "sor",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "red",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "kesk",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "green",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "reş",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "black",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "malbat",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "family",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "red, green, black, family."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ekf.a.mother",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'my mother'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "diya min",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "dêya min",
+       "lang": "kmr",
+       "why": {
+        "en": "Irregular: diya."
+       }
+      },
+      {
+       "id": "c",
+       "text": "dêa min",
+       "lang": "kmr",
+       "why": {
+        "en": "Irregular: diya."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "diya min."
+     }
+    },
+    {
+     "id": "ekf.a.sentence",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'The bread is white.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Nan spî ye.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Nanê spî ye.",
+       "lang": "kmr",
+       "why": {
+        "en": "In a statement there is no ezafe."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Spî nan e.",
+       "lang": "kmr",
+       "why": {
+        "en": "Wrong order."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Nan spî ye."
+     }
+    },
+    {
+     "id": "ekf.a.order",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In Kurmanji, colours come before the noun, as in English."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: after the noun, with the ezafe."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "xwişka min · bavê min · birayê min · diya min"
+    },
+    {
+     "en": "sor şîn kesk zer spî reş"
+    },
+    {
+     "en": "sêva sor (phrase) · Sêv sor e (sentence)"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Review by a Kurmanji teacher."
+ }
+}
