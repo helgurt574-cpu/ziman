@@ -1,0 +1,626 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a0.u2.l3",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Colours: kırmızı, mavi ..."
+ },
+ "objective": {
+  "en": "Learn seven colour words; put them before the noun as in English; meet the borrowed colours (kırmızı, mavi, beyaz, siyah) and the two words for black."
+ },
+ "outcomes": [
+  {
+   "en": "I know kırmızı, mavi, yeşil, sarı, beyaz, siyah, kara."
+  },
+  {
+   "en": "I can say kırmızı elma (a red apple) and Elma kırmızı (The apple is red)."
+  },
+  {
+   "en": "I know colours do not take plural endings: kırmızı elmalar."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-tr.a0.u2.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kirmizi",
+  "tr.mavi",
+  "tr.yesil",
+  "tr.sari",
+  "tr.beyaz",
+  "tr.siyah",
+  "tr.kara"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Vowel harmony: evler, okullar."
+    },
+    {
+     "en": "No plural after numbers: iki kitap."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Colours before the noun — just like English"
+   },
+   "paragraphs": [
+    {
+     "en": "kırmızı red, mavi blue, yeşil green, sarı yellow, beyaz white, siyah black. As in English, the colour comes first: kırmızı elma (a red apple), mavi ev (a blue house)."
+    },
+    {
+     "en": "Several colours are borrowed: kırmızı from Arabic qirmiz (the same source as English 'crimson'), mavi from Arabic 'watery', beyaz from Arabic, siyah from Persian. yeşil and sarı are native Turkic."
+    },
+    {
+     "en": "Turkish also has kara, an old native word for 'black/dark': Karadeniz (the Black Sea). siyah is the everyday colour word; kara appears in names and fixed phrases."
+    },
+    {
+     "en": "The colour never changes: kırmızı elmalar (red apples) — only the noun takes -lar/-ler. To say 'The apple is red', just put the colour last: Elma kırmızı. (Formal: Elma kırmızıdır.)"
+    }
+   ],
+   "callout": {
+    "en": "kırmızı elma = a red apple · Elma kırmızı. = The apple is red."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Colours"
+   },
+   "words": [
+    {
+     "entryId": "tr.kirmizi"
+    },
+    {
+     "entryId": "tr.mavi"
+    },
+    {
+     "entryId": "tr.yesil"
+    },
+    {
+     "entryId": "tr.sari"
+    },
+    {
+     "entryId": "tr.beyaz"
+    },
+    {
+     "entryId": "tr.siyah"
+    },
+    {
+     "entryId": "tr.kara",
+     "note": {
+      "en": "Older word for black/dark: Karadeniz."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "etc.elma",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "kırmızı",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "elma",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "en": "a red apple"
+     }
+    },
+    {
+     "id": "etc.evler",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "beyaz",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ev",
+       "role": "root"
+      },
+      {
+       "text": "ler",
+       "role": "suffix"
+      }
+     ],
+     "translations": {
+      "en": "white houses"
+     },
+     "note": {
+      "en": "Only the noun is plural."
+     }
+    },
+    {
+     "id": "etc.cay",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Çay",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "sıcak",
+       "role": "adjective"
+      },
+      {
+       "text": ","
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "süt",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "beyaz",
+       "role": "adjective"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "The tea is hot, the milk is white."
+     },
+     "note": {
+      "en": "No word for 'is' needed in simple descriptions."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "etc.listen.sari",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which colour?"
+     },
+     "audio": {
+      "text": "sarı",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sarı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "siyah",
+       "lang": "tr",
+       "why": {
+        "en": "siyah = black."
+       }
+      },
+      {
+       "id": "c",
+       "text": "yeşil",
+       "lang": "tr",
+       "why": {
+        "en": "yeşil = green."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "sarı = yellow."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "etc.read.plural",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'red apples'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kırmızı elmalar",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kırmızılar elmalar",
+       "lang": "tr",
+       "why": {
+        "en": "The colour never takes -lar."
+       }
+      },
+      {
+       "id": "c",
+       "text": "elmalar kırmızı",
+       "lang": "tr",
+       "why": {
+        "en": "That means 'The apples are red'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Only the noun is plural."
+     }
+    },
+    {
+     "id": "etc.read.kara",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Karadeniz is the…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Black Sea",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Red Sea",
+       "lang": "en",
+       "why": {
+        "en": "The Red Sea is Kızıldeniz."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Dead Sea",
+       "lang": "en",
+       "why": {
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kara = black (old word)."
+     }
+    },
+    {
+     "id": "etc.type.white",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write 'white' in Turkish."
+     },
+     "answers": [
+      "beyaz"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ı",
+      "ş",
+      "ç",
+      "ğ",
+      "ö",
+      "ü"
+     ],
+     "explanation": {
+      "en": "beyaz = white."
+     },
+     "stimulus": {
+      "text": "white",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Listen, then describe three things around you."
+   },
+   "prompts": [
+    {
+     "text": "kırmızı elma, mavi ev, siyah kedi",
+     "lang": "tr",
+     "translation": {
+      "en": "a red apple, a blue house, a black cat"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "etc.tt.green",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Translate: 'a green book'."
+     },
+     "answers": [
+      "yeşil kitap",
+      "yeşil bir kitap",
+      "bir yeşil kitap"
+     ],
+     "nearMisses": [
+      {
+       "answer": "kitap yeşil",
+       "why": {
+        "en": "That means 'The book is green'."
+       }
+      }
+     ],
+     "keyboard": [
+      "ş"
+     ],
+     "explanation": {
+      "en": "yeşil kitap."
+     },
+     "stimulus": {
+      "text": "a green book",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "etc.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "kırmızı",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "red",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "mavi",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "blue",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "yeşil",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "green",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "beyaz",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "white",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "red, blue, green, white."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "etc.a.order",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'The house is blue.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ev mavi.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Mavi ev.",
+       "lang": "tr",
+       "why": {
+        "en": "That is 'a blue house' (a phrase)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Evler mavi.",
+       "lang": "tr",
+       "why": {
+        "en": "That is 'The houses are blue'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Ev mavi."
+     }
+    },
+    {
+     "id": "etc.a.crimson",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which Turkish colour shares its origin with English 'crimson'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kırmızı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "sarı",
+       "lang": "tr",
+       "why": {
+        "en": "sarı is native Turkic."
+       }
+      },
+      {
+       "id": "c",
+       "text": "yeşil",
+       "lang": "tr",
+       "why": {
+        "en": "yeşil is native Turkic."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Both go back to Arabic qirmiz."
+     }
+    },
+    {
+     "id": "etc.a.agree",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In 'kırmızı elmalar', the colour also takes the plural ending."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: only elma-lar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "kırmızı · mavi · yeşil · sarı · beyaz · siyah (kara)"
+    },
+    {
+     "en": "colour + noun, as in English"
+    },
+    {
+     "en": "Elma kırmızı. = The apple is red."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Etymologies (mavi < Arabic māʾī, kırmızı/crimson) should be checked by a Turkish teacher; 'sıcak', 'elma', 'kedi' are not in the lexicon."
+ }
+}
