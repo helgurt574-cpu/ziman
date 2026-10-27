@@ -1,0 +1,817 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-tr.a0.u1.l1",
+ "courseId": "fa-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "هشت مصوّت و حروف آشنا",
+  "en": "Eight vowels and familiar letters"
+ },
+ "objective": {
+  "fa": "خواندن ترکی از چپ به راست؛ هشت مصوّتی که همیشه نوشته می‌شوند؛ حروفی که در فارسی هم هست (پ چ ژ گ ش)؛ و واژه‌های فارسی در ترکی (çay، pencere، peynir).",
+  "en": "LTR; eight written vowels; p ç j g ş; Persian words in Turkish."
+ },
+ "outcomes": [
+  {
+   "fa": "می‌دانم ترکی همهٔ مصوّت‌ها را می‌نویسد: a e ı i o ö u ü.",
+   "en": "I know the eight vowels."
+  },
+  {
+   "fa": "ç = چ، ş = ش، j = ژ، c = ج را می‌شناسم.",
+   "en": "I know the special consonants."
+  },
+  {
+   "fa": "می‌خوانم: çay، pencere، peynir، göz، süt.",
+   "en": "I read first words."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [],
+ "targetLetters": [
+  "tr-a",
+  "tr-e",
+  "tr-idotless",
+  "tr-i",
+  "tr-o",
+  "tr-oe",
+  "tr-u",
+  "tr-ue",
+  "tr-p",
+  "tr-cc",
+  "tr-c",
+  "tr-ss",
+  "tr-j",
+  "tr-g",
+  "tr-gg",
+  "tr-v"
+ ],
+ "targetWords": [
+  "tr.cay",
+  "tr.pencere",
+  "tr.peynir",
+  "tr.goz",
+  "tr.sut",
+  "tr.kiz",
+  "tr.gun",
+  "tr.dag"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "آنچه از پیش می‌دانید",
+    "en": "What you already know"
+   },
+   "points": [
+    {
+     "fa": "ترکی واژه‌های فارسی زیادی دارد: çay (چای)، pencere (پنجره)، peynir (پنیر)، hafta (هفته)، dost (دوست).",
+     "en": "Persian words in Turkish."
+    },
+    {
+     "fa": "و فارسی هم واژه‌های ترکی دارد: اتاق (oda)، خانم (hanım)، قاشق (kaşık)، آقا (ağa).",
+     "en": "Turkish words in Persian."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "مصوّت‌ها نوشته می‌شوند",
+    "en": "Vowels are written"
+   },
+   "paragraphs": [
+    {
+     "fa": "ترکی از ۱۹۲۸ با حروف لاتین و از چپ به راست نوشته می‌شود. در فارسی مصوّت‌های کوتاه (ـَ ـِ ـُ) معمولاً نوشته نمی‌شوند؛ در ترکی هر هشت مصوّت همیشه نوشته می‌شوند: a e ı i o ö u ü.",
+     "en": "Latin script; all eight vowels written."
+    },
+    {
+     "fa": "a در ترکی کوتاه است، نه «آ»ی کشیدهٔ فارسی: dağ. e، i، o، u تقریباً مثل فارسی‌اند. ı (بی‌نقطه)، ö و ü در فارسی معیار نیستند: ö مثل «اِ» با لب‌های گرد، ü مثل «ای» با لب‌های گرد؛ ı از وسط دهان و بی‌گردی لب.",
+     "en": "Vowel correspondences."
+    },
+    {
+     "fa": "خبر خوب: پ، چ، ژ، گ که عربی ندارد، در فارسی هست؛ پس p، ç (چ)، j (ژ) و g (گ) برایتان آسان است. c = ج، ş = ش، v = و. ğ تقریباً تلفظ نمی‌شود و مصوّت پیش از خود را می‌کشد: dağ = «داا».",
+     "en": "p ç j g are easy for Persian speakers."
+    }
+   ],
+   "callout": {
+    "fa": "çay = چای · pencere = پنجره · peynir = پنیر",
+    "en": "shared words"
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "fa": "حروف",
+    "en": "Letters"
+   },
+   "letters": [
+    {
+     "letterId": "tr-a",
+     "relation": "different",
+     "note": {
+      "fa": "a کوتاه، نه «آ»: dağ.",
+      "en": "short a"
+     },
+     "words": [
+      "tr.dag"
+     ]
+    },
+    {
+     "letterId": "tr-e",
+     "relation": "similar",
+     "note": {
+      "fa": "مثل «اِ»: pencere.",
+      "en": "like e"
+     },
+     "words": [
+      "tr.pencere"
+     ]
+    },
+    {
+     "letterId": "tr-idotless",
+     "relation": "different",
+     "note": {
+      "fa": "بی‌نقطه؛ در فارسی معیار نیست: kız.",
+      "en": "new vowel"
+     },
+     "words": [
+      "tr.kiz"
+     ]
+    },
+    {
+     "letterId": "tr-i",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «ای» کوتاه: peynir.",
+      "en": "like i"
+     },
+     "words": [
+      "tr.peynir"
+     ]
+    },
+    {
+     "letterId": "tr-o",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «اُ».",
+      "en": "like o"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-oe",
+     "relation": "different",
+     "note": {
+      "fa": "«اِ» با لب گرد: göz.",
+      "en": "rounded e"
+     },
+     "words": [
+      "tr.goz"
+     ]
+    },
+    {
+     "letterId": "tr-u",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «او».",
+      "en": "like u"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-ue",
+     "relation": "different",
+     "note": {
+      "fa": "«ای» با لب گرد: süt، gün.",
+      "en": "rounded i"
+     },
+     "words": [
+      "tr.sut",
+      "tr.gun"
+     ]
+    },
+    {
+     "letterId": "tr-p",
+     "relation": "same",
+     "note": {
+      "fa": "پ: pencere، peynir.",
+      "en": "پ"
+     },
+     "words": [
+      "tr.pencere",
+      "tr.peynir"
+     ]
+    },
+    {
+     "letterId": "tr-cc",
+     "relation": "same",
+     "note": {
+      "fa": "چ: çay.",
+      "en": "چ"
+     },
+     "words": [
+      "tr.cay"
+     ]
+    },
+    {
+     "letterId": "tr-c",
+     "relation": "same",
+     "note": {
+      "fa": "ج (و نه چ!): cam.",
+      "en": "ج"
+     },
+     "words": [
+      "tr.pencere"
+     ]
+    },
+    {
+     "letterId": "tr-ss",
+     "relation": "same",
+     "note": {
+      "fa": "ش.",
+      "en": "ش"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-j",
+     "relation": "same",
+     "note": {
+      "fa": "ژ، کمیاب: jilet.",
+      "en": "ژ"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-g",
+     "relation": "same",
+     "note": {
+      "fa": "گ: göz، gün.",
+      "en": "گ"
+     },
+     "words": [
+      "tr.goz",
+      "tr.gun"
+     ]
+    },
+    {
+     "letterId": "tr-gg",
+     "relation": "different",
+     "note": {
+      "fa": "تقریباً خوانده نمی‌شود؛ مصوّت قبل را می‌کشد: dağ.",
+      "en": "soft g"
+     },
+     "words": [
+      "tr.dag"
+     ]
+    },
+    {
+     "letterId": "tr-v",
+     "relation": "same",
+     "note": {
+      "fa": "و (v).",
+      "en": "و"
+     },
+     "words": []
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "نخستین واژه‌ها",
+    "en": "First words"
+   },
+   "words": [
+    {
+     "entryId": "tr.cay",
+     "note": {
+      "fa": "همان واژهٔ فارسی.",
+      "en": "Same word."
+     }
+    },
+    {
+     "entryId": "tr.pencere",
+     "note": {
+      "fa": "همان واژهٔ فارسی.",
+      "en": "Same word."
+     }
+    },
+    {
+     "entryId": "tr.peynir",
+     "note": {
+      "fa": "همان واژهٔ فارسی.",
+      "en": "Same word."
+     }
+    },
+    {
+     "entryId": "tr.goz"
+    },
+    {
+     "entryId": "tr.sut"
+    },
+    {
+     "entryId": "tr.kiz"
+    },
+    {
+     "entryId": "tr.gun"
+    },
+    {
+     "entryId": "tr.dag"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ft1.listen.kiz",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کنید. کدام املا درست است؟",
+      "en": "Listen. Which spelling?"
+     },
+     "audio": {
+      "text": "kız",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kız",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kiz",
+       "lang": "tr",
+       "why": {
+        "fa": "ı بی‌نقطه شنیدید، نه i.",
+        "en": "You heard ı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "köz",
+       "lang": "tr",
+       "why": {
+        "fa": "ö گرد است؛ ı شنیدید.",
+        "en": "ö is rounded."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "kız = دختر.",
+      "en": "kız = girl."
+     }
+    },
+    {
+     "id": "ft1.listen.dag",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کنید. کدام واژه؟",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "dağ",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dağ",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "dak",
+       "lang": "tr",
+       "why": {
+        "fa": "ğ مثل k نیست؛ تقریباً خوانده نمی‌شود.",
+        "en": "ğ is not k."
+       }
+      },
+      {
+       "id": "c",
+       "text": "daş",
+       "lang": "tr",
+       "why": {
+        "fa": "ş = ش.",
+        "en": "ş."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "dağ = کوه.",
+      "en": "mountain."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ft1.read.c",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "fa": "c در ترکی کدام صداست؟",
+      "en": "What sound is Turkish c?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ج",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "چ",
+       "lang": "fa",
+       "why": {
+        "fa": "چ = ç (با دُم).",
+        "en": "ç."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ک",
+       "lang": "fa",
+       "why": {
+        "fa": "ک = k.",
+        "en": "k."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "c = ج.",
+      "en": "c = j."
+     }
+    },
+    {
+     "id": "ft1.read.a",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "fa": "a در dağ چگونه است؟",
+      "en": "How is a in dağ?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کوتاه، مثل «اَ»",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "کشیده، مثل «آ» فارسی",
+       "lang": "fa",
+       "why": {
+        "fa": "a ترکی کوتاه است.",
+        "en": "Short."
+       }
+      },
+      {
+       "id": "c",
+       "text": "مثل «اِ»",
+       "lang": "fa",
+       "why": {
+        "fa": "آن e است.",
+        "en": "That is e."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "a کوتاه.",
+      "en": "short a."
+     }
+    },
+    {
+     "id": "ft1.build.cay",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "tr",
+     "prompt": {
+      "fa": "بنویسید: çay (چای).",
+      "en": "Write çay."
+     },
+     "tiles": [
+      "y",
+      "a",
+      "ç",
+      "c",
+      "i"
+     ],
+     "answers": [
+      [
+       "ç",
+       "a",
+       "y"
+      ]
+     ],
+     "explanation": {
+      "fa": "ç + a + y؛ c بدون دُم = ج.",
+      "en": "ç + a + y."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار",
+    "en": "Speaking"
+   },
+   "intro": {
+    "fa": "گوش کنید، صدایتان را ضبط و مقایسه کنید.",
+    "en": "Listen, record, compare."
+   },
+   "prompts": [
+    {
+     "text": "çay, pencere, peynir, göz, süt",
+     "lang": "tr",
+     "translation": {
+      "fa": "چای، پنجره، پنیر، چشم، شیر",
+      "en": "tea, window, cheese, eye, milk"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "فارسی به ترکی",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ft1.tt.window",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "fa": "به ترکی بنویسید: «پنجره».",
+      "en": "Write 'window'."
+     },
+     "answers": [
+      "pencere"
+     ],
+     "nearMisses": [
+      {
+       "answer": "pençere",
+       "why": {
+        "fa": "«ج» = c (بی‌دُم): pencere."
+       }
+      }
+     ],
+     "keyboard": [
+      "ç"
+     ],
+     "explanation": {
+      "fa": "pencere — همان پنجره.",
+      "en": "pencere."
+     },
+     "stimulus": {
+      "text": "پنجره",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "ترکی به فارسی",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "ft1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "وصل کنید.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "göz",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "چشم",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "süt",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "شیر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "gün",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "روز",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "dağ",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "کوه",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "göz، süt، gün، dağ.",
+      "en": "eye, milk, day, mountain."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ft1.a.vowels",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "fa": "ترکی چند مصوّت دارد؟",
+      "en": "How many vowels?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هشت",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "شش",
+       "lang": "fa",
+       "why": {
+        "fa": "فارسی شش مصوّت دارد؛ ترکی هشت.",
+        "en": "Persian has six."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سه",
+       "lang": "fa",
+       "why": {
+        "fa": "نه.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "a e ı i o ö u ü.",
+      "en": "eight."
+     }
+    },
+    {
+     "id": "ft1.a.gg",
+     "type": "true_false",
+     "skill": "letter_recognition",
+     "prompt": {
+      "fa": "درست یا نادرست؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "fa": "ğ مثل «غ» فارسی تلفظ می‌شود.",
+      "en": "ğ is pronounced like Persian غ."
+     },
+     "answer": false,
+     "explanation": {
+      "fa": "نادرست: تقریباً خوانده نمی‌شود.",
+      "en": "False."
+     }
+    },
+    {
+     "id": "ft1.a.cheese",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "fa": "به ترکی بنویسید: «پنیر».",
+      "en": "Write 'cheese'."
+     },
+     "answers": [
+      "peynir"
+     ],
+     "nearMisses": [
+      {
+       "answer": "panir",
+       "why": {
+        "fa": "در ترکی: peynir."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "fa": "peynir.",
+      "en": "peynir."
+     },
+     "stimulus": {
+      "text": "پنیر",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "fa": "هشت مصوّت همیشه نوشته می‌شوند: a e ı i o ö u ü.",
+     "en": "eight vowels"
+    },
+    {
+     "fa": "ç = چ · c = ج · ş = ش · j = ژ · g = گ · ğ تقریباً بی‌صدا",
+     "en": "consonants"
+    },
+    {
+     "fa": "çay، pencere، peynir — واژه‌های مشترک",
+     "en": "shared words"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Persian vowel analogies (Turkish a vs Persian â/a) are simplified; a Persian-speaking teacher of Turkish should review."
+ }
+}

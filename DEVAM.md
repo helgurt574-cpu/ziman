@@ -140,10 +140,13 @@
 ## Döngü turu 35 (2026-10-27)
 - ar-tr ünite 2: selamlaşma, sayılar, tanışma. 142 ders. Testler 225/225 + 9/9.
 
+## Döngü turu 36 (2026-10-27)
+- **Yeni kurs: Farsça → Türkçe (fa-tr)**, ünite 1 (alfabe 29/29; ortak kelimeler çay/چای, pencere/پنجره, oda/اتاق). Katalog testleri 13 hazır / 17 planlı. 144 ders, 13 kurs. Testler 227/227 + 9/9.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Sıradaki turlar: (a) fa-tr kursu (Farsça açıklamalı Türkçe): A0 alfabe ünitesi; (b) ar-tr ünite 3 (aile, renkler); (c) kmr-ckb / ckb-kmr; (d) A1 üniteleri; (e) dil uzmanı incelemesi için açık noktalar listesi.
+3. Sıradaki turlar: (a) fa-tr ünite 2 (selamlaşma, sayılar, tanışma); (b) ar-tr ünite 3 (aile, renkler); (c) kmr-ckb / ckb-kmr; (d) A1 üniteleri; (e) dil uzmanı incelemesi için açık noktalar listesi.
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.

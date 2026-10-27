@@ -184,6 +184,8 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 2 · 1. Selamlaşma | Merhaba, Selamünaleyküm, teşekkür (تشكّر); **nasılsın cinsiyetsiz**; Hoş geldin — Hoş bulduk; Hoşça kal (giden) / Güle güle (kalan) | |
 | | Ünite 2 · 2. Sayılar 1–10 | sayıdan sonra tekil (üç kitap ↔ ثلاثة كتب); ikil ve cinsiyet uyumu yok | |
 | | Ünite 2 · 3. Tanışma | ad-ım = اسم-ي; öğrenci-yim (Arapçada fiilsiz); talebe/muallim; **memnun = sevinçli (Arapça ممنون'dan farklı)** | |
+| Farsça → Türkçe | Ünite 1 · 1. Sekiz ünlü ve tanıdık harfler | Farsçada kısa ünlüler yazılmaz, Türkçede hepsi yazılır; a kısa (â değil); **p ç j g Farsçada da var**; çay, pencere, peynir | |
+| | Ünite 1 · 2. Diğer harfler ve ünlü uyumu | bir ses bir harf (s = س ث ص, z = ز ذ ض ظ, h = ه ح); oda ↔ اتاق (Türkçeden Farsçaya); -lar/-ler | **29/29** |
 
 İngilizce kaynaklı kurslar İngilizce konuşan öğrencinin bakış açısıyla yazıldı (İngilizce yazım alışkanlıklarının yarattığı tuzaklar, İngilizcedeki Farsça/Arapça alıntılar); Türkçe kaynaklı kursların çevirisi değildir.
 

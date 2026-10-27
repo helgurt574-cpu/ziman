@@ -1,0 +1,788 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-tr.a0.u1.l2",
+ "courseId": "fa-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "حروف دیگر و هماهنگی مصوّت‌ها",
+  "en": "Other letters and vowel harmony"
+ },
+ "objective": {
+  "fa": "کامل کردن الفبای ترکی با حروف آشنا؛ دیدن اینکه یک حرف ترکی جای چند حرف فارسی را می‌گیرد (s = س ث ص، z = ز ذ ض ظ، h = ه ح، k = ک ق)؛ و آموختن هماهنگی مصوّت‌ها با جمع ‑lar / ‑ler.",
+  "en": "Complete the alphabet; one Turkish letter for several Persian ones; vowel harmony."
+ },
+ "outcomes": [
+  {
+   "fa": "هر ۲۹ حرف ترکی را می‌شناسم.",
+   "en": "I know all 29 letters."
+  },
+  {
+   "fa": "می‌خوانم: kitap، hesap، saat، oda.",
+   "en": "I read words."
+  },
+  {
+   "fa": "جمع می‌بندم: kitaplar، evler.",
+   "en": "I form plurals."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "fa-tr.a0.u1.l1"
+ ],
+ "targetLetters": [
+  "tr-b",
+  "tr-d",
+  "tr-f",
+  "tr-h",
+  "tr-k",
+  "tr-l",
+  "tr-m",
+  "tr-n",
+  "tr-r",
+  "tr-s",
+  "tr-t",
+  "tr-y",
+  "tr-z"
+ ],
+ "targetWords": [
+  "tr.kitap",
+  "tr.hesap",
+  "tr.saat",
+  "tr.merhaba",
+  "tr.ev",
+  "tr.el",
+  "tr.yol",
+  "tr.okul",
+  "tr.oda"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس پیش",
+    "en": "From the last lesson"
+   },
+   "points": [
+    {
+     "fa": "هشت مصوّت؛ ç = چ، c = ج.",
+     "en": "Eight vowels; ç, c."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "یک حرف، یک صدا",
+    "en": "One letter, one sound"
+   },
+   "paragraphs": [
+    {
+     "fa": "در فارسی برای یک صدا چند حرف داریم: س ث ص، ز ذ ض ظ، ت ط، ه ح. ترکی برای هر صدا فقط یک حرف دارد: s، z، t، h. پس hesap (حساب)، saat (ساعت)، kitap (کتاب) را همان‌طور که می‌شنوید می‌نویسید.",
+     "en": "One letter per sound."
+    },
+    {
+     "fa": "ق و غ هم در ترکی معمولاً k و ğ/g می‌شوند، و «ع» نوشته نمی‌شود: ساعت ← saat.",
+     "en": "q → k; ʿ dropped."
+    },
+    {
+     "fa": "هماهنگی مصوّت‌ها: پسوندها با آخرین مصوّت واژه هماهنگ می‌شوند. جمع پس از a ı o u ‏‑lar و پس از e i ö ü ‏‑ler است: kitap ← kitaplar، ev ← evler، oda ← odalar. (در فارسی ‑ها همیشه یکی است.)",
+     "en": "Vowel harmony: -lar / -ler."
+    }
+   ],
+   "callout": {
+    "fa": "حساب ← hesap · ساعت ← saat · اتاق ← oda",
+    "en": "shared words"
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "fa": "حروف آشنا",
+    "en": "Familiar letters"
+   },
+   "letters": [
+    {
+     "letterId": "tr-b",
+     "relation": "same",
+     "note": {
+      "fa": "ب.",
+      "en": "ب"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-d",
+     "relation": "same",
+     "note": {
+      "fa": "د.",
+      "en": "د"
+     },
+     "words": [
+      "tr.oda"
+     ]
+    },
+    {
+     "letterId": "tr-f",
+     "relation": "same",
+     "note": {
+      "fa": "ف.",
+      "en": "ف"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-h",
+     "relation": "same",
+     "note": {
+      "fa": "ه و ح هر دو: hesap.",
+      "en": "ه / ح"
+     },
+     "words": [
+      "tr.hesap"
+     ]
+    },
+    {
+     "letterId": "tr-k",
+     "relation": "same",
+     "note": {
+      "fa": "ک و اغلب ق: kitap.",
+      "en": "ک / ق"
+     },
+     "words": [
+      "tr.kitap"
+     ]
+    },
+    {
+     "letterId": "tr-l",
+     "relation": "same",
+     "note": {
+      "fa": "ل.",
+      "en": "ل"
+     },
+     "words": [
+      "tr.el",
+      "tr.yol"
+     ]
+    },
+    {
+     "letterId": "tr-m",
+     "relation": "same",
+     "note": {
+      "fa": "م: merhaba.",
+      "en": "م"
+     },
+     "words": [
+      "tr.merhaba"
+     ]
+    },
+    {
+     "letterId": "tr-n",
+     "relation": "same",
+     "note": {
+      "fa": "ن.",
+      "en": "ن"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-r",
+     "relation": "same",
+     "note": {
+      "fa": "ر.",
+      "en": "ر"
+     },
+     "words": [
+      "tr.merhaba"
+     ]
+    },
+    {
+     "letterId": "tr-s",
+     "relation": "same",
+     "note": {
+      "fa": "س، ث، ص: saat.",
+      "en": "س"
+     },
+     "words": [
+      "tr.saat"
+     ]
+    },
+    {
+     "letterId": "tr-t",
+     "relation": "same",
+     "note": {
+      "fa": "ت و ط.",
+      "en": "ت"
+     },
+     "words": [
+      "tr.saat"
+     ]
+    },
+    {
+     "letterId": "tr-y",
+     "relation": "same",
+     "note": {
+      "fa": "ی (همخوان): yol.",
+      "en": "ی"
+     },
+     "words": [
+      "tr.yol"
+     ]
+    },
+    {
+     "letterId": "tr-z",
+     "relation": "same",
+     "note": {
+      "fa": "ز، ذ، ض، ظ.",
+      "en": "ز"
+     },
+     "words": []
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌ها",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.kitap"
+    },
+    {
+     "entryId": "tr.hesap"
+    },
+    {
+     "entryId": "tr.saat"
+    },
+    {
+     "entryId": "tr.merhaba"
+    },
+    {
+     "entryId": "tr.ev"
+    },
+    {
+     "entryId": "tr.el"
+    },
+    {
+     "entryId": "tr.yol"
+    },
+    {
+     "entryId": "tr.okul"
+    },
+    {
+     "entryId": "tr.oda",
+     "note": {
+      "fa": "فارسی «اتاق» از همین واژهٔ ترکی است.",
+      "en": "Persian otâq is from Turkish."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "جمع",
+    "en": "Plurals"
+   },
+   "sentences": [
+    {
+     "id": "s.fa-tr.kitaplar",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "kitap",
+       "role": "root"
+      },
+      {
+       "text": "lar",
+       "role": "suffix"
+      }
+     ],
+     "translations": {
+      "fa": "کتاب‌ها",
+      "en": "books"
+     },
+     "note": {
+      "fa": "آخرین مصوّت a ← ‑lar.",
+      "en": "a → -lar."
+     }
+    },
+    {
+     "id": "s.fa-tr.evler",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "ev",
+       "role": "root"
+      },
+      {
+       "text": "ler",
+       "role": "suffix"
+      }
+     ],
+     "translations": {
+      "fa": "خانه‌ها",
+      "en": "houses"
+     },
+     "note": {
+      "fa": "e ← ‑ler.",
+      "en": "e → -ler."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ft2.listen.saat",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کنید. کدام واژه؟",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "saat",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "saat",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "sahat",
+       "lang": "tr",
+       "why": {
+        "fa": "«ع» در ترکی نوشته نمی‌شود: saat.",
+        "en": "No ʿ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "hesap",
+       "lang": "tr",
+       "why": {
+        "fa": "hesap = حساب.",
+        "en": "bill."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "saat = ساعت.",
+      "en": "saat."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ft2.read.s",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "fa": "ص و ث و س در ترکی با کدام حرف نوشته می‌شوند؟",
+      "en": "Which letter writes س ث ص?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "s",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "z",
+       "lang": "tr",
+       "why": {
+        "fa": "z برای ز ذ ض ظ است.",
+        "en": "z is for ز."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ş",
+       "lang": "tr",
+       "why": {
+        "fa": "ş = ش.",
+        "en": "ş = ش."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "همه s.",
+      "en": "s."
+     }
+    },
+    {
+     "id": "ft2.type.plural",
+     "type": "type_answer",
+     "skill": "grammar",
+     "mode": "fill_blank",
+     "lang": "tr",
+     "prompt": {
+      "fa": "جمع ببندید: oda ← ?",
+      "en": "Plural of oda?"
+     },
+     "answers": [
+      "odalar"
+     ],
+     "nearMisses": [
+      {
+       "answer": "odaler",
+       "why": {
+        "fa": "a مصوّت پسین است ← ‑lar."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "fa": "آخرین مصوّت a ← ‑lar: odalar.",
+      "en": "odalar."
+     },
+     "stimulus": {
+      "text": "oda → ?",
+      "lang": "tr"
+     }
+    },
+    {
+     "id": "ft2.build.hesap",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "tr",
+     "prompt": {
+      "fa": "بنویسید: hesap (حساب).",
+      "en": "Write hesap."
+     },
+     "tiles": [
+      "p",
+      "a",
+      "s",
+      "e",
+      "h",
+      "b"
+     ],
+     "answers": [
+      [
+       "h",
+       "e",
+       "s",
+       "a",
+       "p"
+      ]
+     ],
+     "explanation": {
+      "fa": "h-e-s-a-p؛ ب پایانی در ترکی p می‌شود.",
+      "en": "Final b → p."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار",
+    "en": "Speaking"
+   },
+   "intro": {
+    "fa": "گوش کنید، ضبط و مقایسه کنید.",
+    "en": "Listen, record, compare."
+   },
+   "prompts": [
+    {
+     "text": "Merhaba! oda, odalar; ev, evler.",
+     "lang": "tr",
+     "translation": {
+      "fa": "سلام! اتاق، اتاق‌ها؛ خانه، خانه‌ها.",
+      "en": "Hello! room(s), house(s)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "فارسی به ترکی",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ft2.tt.book",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "fa": "به ترکی بنویسید: «کتاب».",
+      "en": "Write 'book'."
+     },
+     "answers": [
+      "kitap"
+     ],
+     "nearMisses": [
+      {
+       "answer": "ketab",
+       "why": {
+        "fa": "در ترکی: kitap."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "fa": "kitap.",
+      "en": "kitap."
+     },
+     "stimulus": {
+      "text": "کتاب",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "ترکی به فارسی",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "ft2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "وصل کنید.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "ev",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "خانه",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "el",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "دست",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "yol",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "راه",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "okul",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "مدرسه",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "ev، el، yol، okul.",
+      "en": "house, hand, road, school."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ft2.a.plural",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "جمع okul:",
+      "en": "Plural of okul:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "okullar",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "okuller",
+       "lang": "tr",
+       "why": {
+        "fa": "u پسین است ← ‑lar.",
+        "en": "u → -lar."
+       }
+      },
+      {
+       "id": "c",
+       "text": "okulha",
+       "lang": "tr",
+       "why": {
+        "fa": "‑ها فارسی است.",
+        "en": "-hâ is Persian."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "okullar.",
+      "en": "okullar."
+     }
+    },
+    {
+     "id": "ft2.a.oda",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "واژهٔ فارسی «اتاق» از کدام زبان آمده است؟",
+      "en": "Persian otâq comes from…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ترکی (oda)",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "عربی",
+       "lang": "fa",
+       "why": {
+        "fa": "نه؛ از ترکی.",
+        "en": "No."
+       }
+      },
+      {
+       "id": "c",
+       "text": "فرانسوی",
+       "lang": "fa",
+       "why": {
+        "fa": "نه.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "otâq ← oda.",
+      "en": "Turkish."
+     }
+    },
+    {
+     "id": "ft2.a.harmony",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست یا نادرست؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "fa": "پسوند جمع ترکی بسته به آخرین مصوّت واژه تغییر می‌کند.",
+      "en": "The Turkish plural depends on the last vowel."
+     },
+     "answer": true,
+     "explanation": {
+      "fa": "درست: ‑lar / ‑ler.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "fa": "هر ۲۹ حرف را می‌شناسید.",
+     "en": "all 29 letters"
+    },
+    {
+     "fa": "یک حرف برای یک صدا: s، z، t، h، k",
+     "en": "one letter per sound"
+    },
+    {
+     "fa": "‑lar پس از a ı o u · ‑ler پس از e i ö ü",
+     "en": "vowel harmony"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Sound-correspondence notes (q → k/ğ, the otâq/oda etymology) should be checked by a Persian-speaking teacher of Turkish."
+ }
+}
