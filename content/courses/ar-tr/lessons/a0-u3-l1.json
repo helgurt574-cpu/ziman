@@ -1,0 +1,651 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-tr.a0.u3.l1",
+ "courseId": "ar-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "العائلة: annem, babam",
+  "en": "Family: annem, babam"
+ },
+ "objective": {
+  "ar": "أن تتعلّم كلمات العائلة بالتركية، وتقول «أمّي، أبي» باللاحقة ‑m (مثل ـي العربية)، وتعرف أن kardeş للأخ والأخت معًا، وأن bu (هذا) واحدة للمذكر والمؤنث.",
+  "en": "Family words; possessive -m like Arabic -ī; kardeş for both; one 'bu'."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف: anne, baba, kardeş, aile, oğul, kız.",
+   "en": "I know family words."
+  },
+  {
+   "ar": "أقول: Bu annem. Bu babam.",
+   "en": "I can introduce my family."
+  },
+  {
+   "ar": "أعرف أن kardeş = أخ أو أخت.",
+   "en": "kardeş = brother or sister."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-tr.a0.u2.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.anne",
+  "tr.baba",
+  "tr.kardes",
+  "tr.aile",
+  "tr.ogul",
+  "tr.kiz"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ar": "ad-ım = اسم-ي.",
+     "en": "ad-ım."
+    },
+    {
+     "ar": "لا تذكير ولا تأنيث في التركية.",
+     "en": "No gender."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "أمّي، أبي",
+    "en": "My mother, my father"
+   },
+   "paragraphs": [
+    {
+     "ar": "anne أم، baba أب، kardeş أخ/أخت، aile عائلة (الكلمة العربية نفسها)، oğul ابن، kız بنت.",
+     "en": "Family words."
+    },
+    {
+     "ar": "الملكية لاحقة مثل العربية: anne + m = annem (أمّي)، baba + m = babam (أبي)، aile + m = ailem (عائلتي). بعد الحرف الساكن: kardeş + im = kardeşim.",
+     "en": "Possessive suffix -m / -im."
+    },
+    {
+     "ar": "kardeş كلمة واحدة للأخ والأخت. للتحديد: erkek kardeş (أخ)، kız kardeş (أخت).",
+     "en": "kardeş for both."
+    },
+    {
+     "ar": "«هذه أمّي / هذا أبي»: Bu annem. / Bu babam. — bu واحدة للمذكر والمؤنث، ولا فعل «يكون» هنا.",
+     "en": "One bu, no verb."
+    }
+   ],
+   "callout": {
+    "ar": "أمّ-ي = anne-m · عائلت-ي = aile-m",
+    "en": "suffix -m"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "كلمات العائلة",
+    "en": "Family words"
+   },
+   "words": [
+    {
+     "entryId": "tr.anne"
+    },
+    {
+     "entryId": "tr.baba"
+    },
+    {
+     "entryId": "tr.kardes"
+    },
+    {
+     "entryId": "tr.aile",
+     "note": {
+      "ar": "الكلمة العربية «عائلة».",
+      "en": "Arabic ʿāʾila."
+     }
+    },
+    {
+     "entryId": "tr.ogul"
+    },
+    {
+     "entryId": "tr.kiz"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "أعرّف بعائلتي",
+    "en": "Introducing my family"
+   },
+   "sentences": [
+    {
+     "id": "s.ar-tr.annem",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "anne",
+       "role": "root"
+      },
+      {
+       "text": "m",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "هذه أمّي.",
+      "en": "This is my mother."
+     },
+     "literal": {
+      "ar": "هذا أم-ي",
+      "en": "this mother-my"
+     }
+    },
+    {
+     "id": "s.ar-tr.kardesim",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kardeş",
+       "role": "root"
+      },
+      {
+       "text": "im",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "هذا أخي / هذه أختي.",
+      "en": "This is my brother/sister."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "at6.listen.babam",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟",
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Bu babam.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu babam.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bu annem.",
+       "lang": "tr",
+       "why": {
+        "ar": "anne = أم؛ سمعتَ baba.",
+        "en": "mother."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bu ailem.",
+       "lang": "tr",
+       "why": {
+        "ar": "aile = عائلة.",
+        "en": "family."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Bu babam = هذا أبي.",
+      "en": "This is my father."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "at6.read.ailem",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«عائلتي» بالتركية:",
+      "en": "'my family':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ailem",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "aile benim",
+       "lang": "tr",
+       "why": {
+        "ar": "الملكية لاحقة: aile-m.",
+        "en": "Suffix."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ailemi",
+       "lang": "tr",
+       "why": {
+        "ar": "لا.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "aile + m.",
+      "en": "ailem."
+     }
+    },
+    {
+     "id": "at6.read.sister",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "«أختي» بالتركية:",
+      "en": "'my sister':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kız kardeşim",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kardeşa",
+       "lang": "tr",
+       "why": {
+        "ar": "لا تأنيث بـ ‑a في التركية.",
+        "en": "No feminine -a."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kızım",
+       "lang": "tr",
+       "why": {
+        "ar": "kızım = ابنتي.",
+        "en": "my daughter."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "kız kardeş + im.",
+      "en": "kız kardeşim."
+     }
+    },
+    {
+     "id": "at6.type.mother",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ar": "اكتب بالتركية: «أمّي».",
+      "en": "Write 'my mother'."
+     },
+     "answers": [
+      "annem"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ar": "anne + m.",
+      "en": "annem."
+     },
+     "stimulus": {
+      "text": "أمّي",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "عرّف بعائلتك وسجّل صوتك.",
+    "en": "Introduce your family."
+   },
+   "prompts": [
+    {
+     "text": "Bu annem. Bu babam. Bu kardeşim.",
+     "lang": "tr",
+     "translation": {
+      "ar": "هذه أمّي. هذا أبي. هذا أخي.",
+      "en": "This is my mother, father, brother."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى التركية",
+    "en": "Arabic → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "at6.tt.this",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "«هذه أمّي» بالتركية:",
+      "en": "'This is my mother':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu annem.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bunu annem.",
+       "lang": "tr",
+       "why": {
+        "ar": "لا: Bu.",
+        "en": "No."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Annem bu değil.",
+       "lang": "tr",
+       "why": {
+        "ar": "هذه «ليست أمّي».",
+        "en": "Not my mother."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Bu annem.",
+      "en": "Bu annem."
+     },
+     "stimulus": {
+      "text": "هذه أمّي.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من التركية إلى العربية",
+    "en": "Turkish → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "at6.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "anne",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "أم",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "baba",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "أب",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "oğul",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ابن",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "aile",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "عائلة",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "anne، baba، oğul، aile.",
+      "en": "mother, father, son, family."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "at6.a.kardes",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "kardeş تعني…",
+      "en": "kardeş means…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أخ أو أخت",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أخ فقط",
+       "lang": "ar",
+       "why": {
+        "ar": "للاثنين.",
+        "en": "Both."
+       }
+      },
+      {
+       "id": "c",
+       "text": "صديق",
+       "lang": "ar",
+       "why": {
+        "ar": "صديق = arkadaş.",
+        "en": "friend."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "أخ/أخت.",
+      "en": "sibling."
+     }
+    },
+    {
+     "id": "at6.a.bu",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«هذه أختي» — أي «هذا/هذه»؟",
+      "en": "Which 'this'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu (للجميع)",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bunu",
+       "lang": "tr",
+       "why": {
+        "ar": "لا.",
+        "en": "No."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bue",
+       "lang": "tr",
+       "why": {
+        "ar": "لا مؤنث.",
+        "en": "No feminine."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Bu.",
+      "en": "Bu."
+     }
+    },
+    {
+     "id": "at6.a.aile",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صواب أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "كلمة aile التركية من العربية «عائلة».",
+      "en": "Turkish aile comes from Arabic ʿāʾila."
+     },
+     "answer": true,
+     "explanation": {
+      "ar": "صحيح.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "anne · baba · kardeş · aile · oğul · kız",
+     "en": "family"
+    },
+    {
+     "ar": "annem، babam، kardeşim — اللاحقة ‑m / ‑im",
+     "en": "my"
+    },
+    {
+     "ar": "kardeş = أخ/أخت · bu للجميع",
+     "en": "no gender"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Arabic explanation text should be reviewed by an Arabic-speaking Turkish teacher."
+ }
+}

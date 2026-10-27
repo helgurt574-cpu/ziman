@@ -1,0 +1,639 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-tr.a0.u3.l1",
+ "courseId": "fa-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "خانواده: annem, babam",
+  "en": "Family"
+ },
+ "objective": {
+  "fa": "واژه‌های خانواده به ترکی؛ «مادرم، پدرم» با پسوند ‑m — درست مثل فارسی!؛ kardeş برای برادر و خواهر هر دو.",
+  "en": "Family words; -m like Persian; kardeş for both."
+ },
+ "outcomes": [
+  {
+   "fa": "می‌دانم: anne, baba, kardeş, aile, oğul, kız.",
+   "en": "I know family words."
+  },
+  {
+   "fa": "می‌گویم: Bu annem. Bu babam.",
+   "en": "I can introduce my family."
+  },
+  {
+   "fa": "می‌دانم kardeş = برادر یا خواهر.",
+   "en": "kardeş = sibling."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "fa-tr.a0.u2.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.anne",
+  "tr.baba",
+  "tr.kardes",
+  "tr.aile",
+  "tr.ogul",
+  "tr.kiz"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های پیش",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "fa": "ad-ım = اسم-م.",
+     "en": "ad-ım."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "مادرم، پدرم",
+    "en": "My mother, my father"
+   },
+   "paragraphs": [
+    {
+     "fa": "anne مادر، baba پدر (بابا!)، kardeş برادر/خواهر، aile خانواده (از عربی «عائله»)، oğul پسر، kız دختر.",
+     "en": "Family words."
+    },
+    {
+     "fa": "ملکیت مثل فارسی پسوند است: anne + m = annem (مادرم)، baba + m = babam (بابام)، aile + m = ailem. پس از همخوان: kardeş + im = kardeşim.",
+     "en": "Suffix -m like Persian."
+    },
+    {
+     "fa": "kardeş یک واژه برای برادر و خواهر است. برای دقت: erkek kardeş (برادر)، kız kardeş (خواهر).",
+     "en": "kardeş for both."
+    },
+    {
+     "fa": "«این مادرم است»: Bu annem. — «است» لازم نیست.",
+     "en": "Bu annem."
+    }
+   ],
+   "callout": {
+    "fa": "مادر-م = anne-m · بابا-م = baba-m",
+    "en": "same suffix"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌های خانواده",
+    "en": "Family words"
+   },
+   "words": [
+    {
+     "entryId": "tr.anne"
+    },
+    {
+     "entryId": "tr.baba"
+    },
+    {
+     "entryId": "tr.kardes"
+    },
+    {
+     "entryId": "tr.aile"
+    },
+    {
+     "entryId": "tr.ogul"
+    },
+    {
+     "entryId": "tr.kiz"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "خانواده‌ام را معرفی می‌کنم",
+    "en": "Introducing my family"
+   },
+   "sentences": [
+    {
+     "id": "s.fa-tr.annem",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "anne",
+       "role": "root"
+      },
+      {
+       "text": "m",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "fa": "این مادرم است.",
+      "en": "This is my mother."
+     }
+    },
+    {
+     "id": "s.fa-tr.kardesim",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kardeş",
+       "role": "root"
+      },
+      {
+       "text": "im",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "fa": "این برادرم / خواهرم است.",
+      "en": "This is my sibling."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ft6.listen.ailem",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کنید. کدام جمله؟",
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Bu ailem.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu ailem.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bu annem.",
+       "lang": "tr",
+       "why": {
+        "fa": "anne = مادر.",
+        "en": "mother."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bu babam.",
+       "lang": "tr",
+       "why": {
+        "fa": "baba = پدر.",
+        "en": "father."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "Bu ailem = این خانواده‌ام است.",
+      "en": "This is my family."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ft6.read.sister",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "«خواهرم» به ترکی:",
+      "en": "'my sister':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kız kardeşim",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kızım",
+       "lang": "tr",
+       "why": {
+        "fa": "kızım = دخترم.",
+        "en": "my daughter."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kardeşa",
+       "lang": "tr",
+       "why": {
+        "fa": "نه.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "kız kardeş + im.",
+      "en": "kız kardeşim."
+     }
+    },
+    {
+     "id": "ft6.read.suffix",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "در annem، ‑m یعنی…",
+      "en": "In annem, -m means…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ـَم (مالکیت) — مثل مادرم",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "هستم",
+       "lang": "fa",
+       "why": {
+        "fa": "اینجا مالکیت است.",
+        "en": "Possession."
+       }
+      },
+      {
+       "id": "c",
+       "text": "جمع",
+       "lang": "fa",
+       "why": {
+        "fa": "جمع ‑lar است.",
+        "en": "Plural is -lar."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "anne-m = مادر-م.",
+      "en": "my."
+     }
+    },
+    {
+     "id": "ft6.type.father",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "fa": "به ترکی بنویسید: «پدرم».",
+      "en": "Write 'my father'."
+     },
+     "answers": [
+      "babam"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "fa": "baba + m.",
+      "en": "babam."
+     },
+     "stimulus": {
+      "text": "پدرم",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار",
+    "en": "Speaking"
+   },
+   "intro": {
+    "fa": "خانواده‌تان را معرفی و ضبط کنید.",
+    "en": "Introduce your family."
+   },
+   "prompts": [
+    {
+     "text": "Bu annem. Bu babam. Bu kız kardeşim.",
+     "lang": "tr",
+     "translation": {
+      "fa": "این مادرم است. این پدرم است. این خواهرم است.",
+      "en": "This is my mother, father, sister."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "فارسی به ترکی",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ft6.tt.family",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«خانواده‌ام» به ترکی:",
+      "en": "'my family':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ailem",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "aile benim",
+       "lang": "tr",
+       "why": {
+        "fa": "مالکیت پسوند است.",
+        "en": "Suffix."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ailemiz",
+       "lang": "tr",
+       "why": {
+        "fa": "ailemiz = خانواده‌مان.",
+        "en": "our family."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "aile + m.",
+      "en": "ailem."
+     },
+     "stimulus": {
+      "text": "خانواده‌ام",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "ترکی به فارسی",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "ft6.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "وصل کنید.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "anne",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "مادر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "baba",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "پدر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "oğul",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "پسر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "aile",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "خانواده",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "anne، baba، oğul، aile.",
+      "en": "family words."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ft6.a.kardes",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "kardeş یعنی…",
+      "en": "kardeş means…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "برادر یا خواهر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "فقط برادر",
+       "lang": "fa",
+       "why": {
+        "fa": "برای هر دو.",
+        "en": "Both."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دوست",
+       "lang": "fa",
+       "why": {
+        "fa": "دوست = arkadaş.",
+        "en": "friend."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "sibling.",
+      "en": "sibling."
+     }
+    },
+    {
+     "id": "ft6.a.bu",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«این پدرم است» به ترکی:",
+      "en": "'This is my father':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu babam.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bu babam var.",
+       "lang": "tr",
+       "why": {
+        "fa": "var یعنی «هست/وجود دارد»؛ اینجا لازم نیست.",
+        "en": "No var."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Babam bu değil.",
+       "lang": "tr",
+       "why": {
+        "fa": "این «پدرم این نیست» است.",
+        "en": "Negative."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "Bu babam.",
+      "en": "Bu babam."
+     }
+    },
+    {
+     "id": "ft6.a.same",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست یا نادرست؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "fa": "پسوند ملکی ترکی ‑m (annem) شبیه ‑م فارسی (مادرم) است.",
+      "en": "Turkish -m works like Persian -am."
+     },
+     "answer": true,
+     "explanation": {
+      "fa": "درست.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "fa": "anne · baba · kardeş · aile · oğul · kız",
+     "en": "family"
+    },
+    {
+     "fa": "annem، babam، kardeşim = مادرم، پدرم، برادرم",
+     "en": "my"
+    },
+    {
+     "fa": "kardeş = برادر/خواهر",
+     "en": "sibling"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Persian explanation text should be reviewed by a Persian-speaking teacher of Turkish."
+ }
+}

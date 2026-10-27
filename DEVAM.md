@@ -146,10 +146,13 @@
 ## Döngü turu 37 (2026-10-27)
 - fa-tr ünite 2: selamlaşma, sayılar, tanışma. 147 ders. Testler 230/230 + 9/9.
 
+## Döngü turu 38 (2026-10-27)
+- ar-tr ve fa-tr ünite 3 (aile, renkler). 151 ders. Testler 234/234 + 9/9.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Sıradaki turlar: (a) ar-tr ve fa-tr ünite 3 (aile, renkler); (b) kmr-ckb / ckb-kmr (Kürtçe lehçeler arası); (c) A1 üniteleri; (d) dil uzmanı incelemesi için açık noktalar listesi.
+3. Sıradaki turlar: (a) ar-tr ve fa-tr ünite 4 (yiyecek, lokanta); (b) kmr-ckb / ckb-kmr (Kürtçe lehçeler arası); (c) A1 üniteleri; (d) dil uzmanı incelemesi için açık noktalar listesi.
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.
