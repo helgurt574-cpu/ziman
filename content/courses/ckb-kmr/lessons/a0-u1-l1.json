@@ -1,0 +1,784 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-kmr.a0.u1.l1",
+ "courseId": "ckb-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ckb": "بزوێنەکان و پیتە جیاوازەکان",
+  "en": "Vowels and the special letters"
+ },
+ "objective": {
+  "ckb": "خوێندنەوەی کورمانجی بە پیتی لاتینی لە چەپەوە بۆ ڕاست؛ بزوێنەکان (a e ê i î o u û) و پیتەکانی c ç ş j x q w y؛ و وشە هاوبەشەکان: nan، roj، şev.",
+  "en": "Read Kurmanji in Latin letters; vowels; c ç ş j x q w y; shared words."
+ },
+ "outcomes": [
+  {
+   "ckb": "دەزانم ê = ێ، î = ی، û = وو.",
+   "en": "I know ê, î, û."
+  },
+  {
+   "ckb": "دەزانم c = ج، ç = چ، ş = ش، x = خ.",
+   "en": "I know c, ç, ş, x."
+  },
+  {
+   "ckb": "دەخوێنمەوە: nan، roj، şev، av.",
+   "en": "I read shared words."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [],
+ "targetLetters": [
+  "kmr-a",
+  "kmr-e",
+  "kmr-ee",
+  "kmr-i",
+  "kmr-ii",
+  "kmr-o",
+  "kmr-u",
+  "kmr-uu",
+  "kmr-c",
+  "kmr-cc",
+  "kmr-ss",
+  "kmr-j",
+  "kmr-x",
+  "kmr-q",
+  "kmr-w",
+  "kmr-y"
+ ],
+ "targetWords": [
+  "kmr.nan",
+  "kmr.roj",
+  "kmr.sev",
+  "kmr.av",
+  "kmr.sir",
+  "kmr.sev-apple",
+  "kmr.kec",
+  "kmr.cav",
+  "kmr.ciya",
+  "kmr.xani",
+  "kmr.qelem"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "ئەوەی پێشتر دەیزانیت",
+    "en": "What you already know"
+   },
+   "points": [
+    {
+     "ckb": "سۆرانی و کورمانجی دوو شێوەزاری کوردین؛ زۆر وشە هاوبەشن: نان، ڕۆژ، باش.",
+     "en": "Two Kurdish dialects; shared words."
+    },
+    {
+     "ckb": "کورمانجی بە پیتی لاتینی دەنووسرێت (ئەلفوبێی هاوار).",
+     "en": "Kurmanji uses the Latin Hawar alphabet."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "لە چەپەوە بۆ ڕاست",
+    "en": "Left to right"
+   },
+   "paragraphs": [
+    {
+     "ckb": "کورمانجی لە چەپەوە بۆ ڕاست دەنووسرێت و پیتەکان بە یەکەوە نالکێن. هەموو بزوێنەکان دەنووسرێن، تەنانەت i ی کورتیش: kiç ← keç.",
+     "en": "LTR; all vowels written, even short i."
+    },
+    {
+     "ckb": "بزوێنەکان: a = ا، e = ە، ê = ێ، i = بزوێنی کورت (لە سۆرانیدا نانووسرێت)، î = ی، o = ۆ، u = و، û = وو. نیشانەی ^ دەنگ درێژ دەکات: e/ê، i/î، u/û.",
+     "en": "Vowel equivalents; the hat."
+    },
+    {
+     "ckb": "پیتە جیاوازەکان: c = ج، ç = چ، ş = ش، j = ژ، x = خ، q = ق، w = و، y = ی.",
+     "en": "Consonant equivalents."
+    },
+    {
+     "ckb": "لە زۆر وشەدا کورمانجی v بەکاردەهێنێت لە شوێنی w ی سۆرانی: av ↔ ئاو، şev ↔ شەو، sêv ↔ سێو.",
+     "en": "v ↔ w."
+    }
+   ],
+   "callout": {
+    "ckb": "şev = شەو · av = ئاو · sêv = سێو",
+    "en": "v ↔ w"
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "ckb": "پیتەکان",
+    "en": "Letters"
+   },
+   "letters": [
+    {
+     "letterId": "kmr-a",
+     "relation": "same",
+     "note": {
+      "ckb": "ا: nan.",
+      "en": "a: nan."
+     },
+     "words": [
+      "kmr.nan"
+     ]
+    },
+    {
+     "letterId": "kmr-e",
+     "relation": "same",
+     "note": {
+      "ckb": "ە: şev.",
+      "en": "e: şev."
+     },
+     "words": [
+      "kmr.sev"
+     ]
+    },
+    {
+     "letterId": "kmr-ee",
+     "relation": "same",
+     "note": {
+      "ckb": "ێ: sêv.",
+      "en": "ê: sêv."
+     },
+     "words": [
+      "kmr.sev-apple"
+     ]
+    },
+    {
+     "letterId": "kmr-i",
+     "relation": "different",
+     "note": {
+      "ckb": "بزوێنی کورت کە لە سۆرانیدا نانووسرێت.",
+      "en": "short i, unwritten in Sorani."
+     },
+     "words": []
+    },
+    {
+     "letterId": "kmr-ii",
+     "relation": "same",
+     "note": {
+      "ckb": "ی (بزوێن): şîr.",
+      "en": "î: şîr."
+     },
+     "words": [
+      "kmr.sir"
+     ]
+    },
+    {
+     "letterId": "kmr-o",
+     "relation": "same",
+     "note": {
+      "ckb": "ۆ: roj.",
+      "en": "o: roj."
+     },
+     "words": [
+      "kmr.roj"
+     ]
+    },
+    {
+     "letterId": "kmr-u",
+     "relation": "same",
+     "note": {
+      "ckb": "و (کورت).",
+      "en": "u."
+     },
+     "words": []
+    },
+    {
+     "letterId": "kmr-uu",
+     "relation": "same",
+     "note": {
+      "ckb": "وو: dûr.",
+      "en": "û."
+     },
+     "words": []
+    },
+    {
+     "letterId": "kmr-c",
+     "relation": "same",
+     "note": {
+      "ckb": "ج: ciya.",
+      "en": "c: ciya."
+     },
+     "words": [
+      "kmr.ciya"
+     ]
+    },
+    {
+     "letterId": "kmr-cc",
+     "relation": "same",
+     "note": {
+      "ckb": "چ: çav.",
+      "en": "ç: çav."
+     },
+     "words": [
+      "kmr.cav"
+     ]
+    },
+    {
+     "letterId": "kmr-ss",
+     "relation": "same",
+     "note": {
+      "ckb": "ش: şev.",
+      "en": "ş: şev."
+     },
+     "words": [
+      "kmr.sev"
+     ]
+    },
+    {
+     "letterId": "kmr-j",
+     "relation": "same",
+     "note": {
+      "ckb": "ژ: roj.",
+      "en": "j: roj."
+     },
+     "words": [
+      "kmr.roj"
+     ]
+    },
+    {
+     "letterId": "kmr-x",
+     "relation": "same",
+     "note": {
+      "ckb": "خ: xanî.",
+      "en": "x: xanî."
+     },
+     "words": [
+      "kmr.xani"
+     ]
+    },
+    {
+     "letterId": "kmr-q",
+     "relation": "same",
+     "note": {
+      "ckb": "ق: qelem.",
+      "en": "q: qelem."
+     },
+     "words": [
+      "kmr.qelem"
+     ]
+    },
+    {
+     "letterId": "kmr-w",
+     "relation": "same",
+     "note": {
+      "ckb": "و (نەبزوێن).",
+      "en": "w."
+     },
+     "words": []
+    },
+    {
+     "letterId": "kmr-y",
+     "relation": "same",
+     "note": {
+      "ckb": "ی (نەبزوێن).",
+      "en": "y."
+     },
+     "words": []
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشە هاوبەشەکان",
+    "en": "Shared words"
+   },
+   "words": [
+    {
+     "entryId": "kmr.nan"
+    },
+    {
+     "entryId": "kmr.roj"
+    },
+    {
+     "entryId": "kmr.sev"
+    },
+    {
+     "entryId": "kmr.av",
+     "note": {
+      "ckb": "سۆرانی: ئاو.",
+      "en": "Sorani aw."
+     }
+    },
+    {
+     "entryId": "kmr.sir"
+    },
+    {
+     "entryId": "kmr.sev-apple"
+    },
+    {
+     "entryId": "kmr.kec",
+     "note": {
+      "ckb": "سۆرانی: کچ.",
+      "en": "Sorani kiç."
+     }
+    },
+    {
+     "entryId": "kmr.cav"
+    },
+    {
+     "entryId": "kmr.ciya"
+    },
+    {
+     "entryId": "kmr.xani"
+    },
+    {
+     "entryId": "kmr.qelem"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ck1.listen.sev",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "şev",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "şev",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "sêv",
+       "lang": "kmr",
+       "why": {
+        "ckb": "sêv = سێو؛ گوێت لە şev بوو.",
+        "en": "apple."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şîr",
+       "lang": "kmr",
+       "why": {
+        "ckb": "şîr = شیر.",
+        "en": "milk."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "şev = شەو.",
+      "en": "night."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ck1.read.ee",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ckb": "ێ لە کورمانجیدا چۆن دەنووسرێت؟",
+      "en": "How is ێ written?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ê",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "e",
+       "lang": "kmr",
+       "why": {
+        "ckb": "e = ە.",
+        "en": "e."
+       }
+      },
+      {
+       "id": "c",
+       "text": "î",
+       "lang": "kmr",
+       "why": {
+        "ckb": "î = ی.",
+        "en": "î."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "ê = ێ.",
+      "en": "ê."
+     }
+    },
+    {
+     "id": "ck1.read.c",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ckb": "c لە کورمانجیدا کام دەنگە؟",
+      "en": "What sound is c?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ج",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "چ",
+       "lang": "ckb",
+       "why": {
+        "ckb": "چ = ç.",
+        "en": "ç."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ک",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ک = k.",
+        "en": "k."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "c = ج.",
+      "en": "c = j."
+     }
+    },
+    {
+     "id": "ck1.type.roj",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "ckb": "بە پیتی لاتینی بنووسە: «ڕۆژ».",
+      "en": "Write 'day'."
+     },
+     "answers": [
+      "roj"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "r + o + j = roj.",
+      "en": "roj."
+     },
+     "stimulus": {
+      "text": "ڕۆژ",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ckb": "گوێ بگرە، دەنگی خۆت تۆمار بکە و بەراوردی بکە.",
+    "en": "Listen, record, compare."
+   },
+   "prompts": [
+    {
+     "text": "nan, roj, şev, av",
+     "lang": "kmr",
+     "translation": {
+      "ckb": "نان، ڕۆژ، شەو، ئاو",
+      "en": "bread, day, night, water"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "سۆرانی بۆ کورمانجی",
+    "en": "Sorani → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "ck1.tt.av",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "ckb": "بە کورمانجی بنووسە: «ئاو».",
+      "en": "Write 'water'."
+     },
+     "answers": [
+      "av"
+     ],
+     "nearMisses": [
+      {
+       "answer": "aw",
+       "why": {
+        "ckb": "لە کورمانجیدا: av."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "ئاو ← av (w ← v).",
+      "en": "av."
+     },
+     "stimulus": {
+      "text": "ئاو",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "کورمانجی بۆ سۆرانی",
+    "en": "Kurmanji → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ck1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "پێکیان بەستەوە.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "nan",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "نان",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "çav",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "چاو",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "keç",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "کچ",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "xanî",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "خانوو",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "nan، çav، keç، xanî.",
+      "en": "bread, eye, girl, house."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ck1.a.ss",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ckb": "ش بە کورمانجی:",
+      "en": "ش in Kurmanji:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ş",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "s",
+       "lang": "kmr",
+       "why": {
+        "ckb": "s = س.",
+        "en": "s."
+       }
+      },
+      {
+       "id": "c",
+       "text": "x",
+       "lang": "kmr",
+       "why": {
+        "ckb": "x = خ.",
+        "en": "x."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "ş = ش.",
+      "en": "ş."
+     }
+    },
+    {
+     "id": "ck1.a.sev",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "«شەو» بە کورمانجی:",
+      "en": "'night':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "şev",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "şew",
+       "lang": "kmr",
+       "why": {
+        "ckb": "لە کورمانجیدا v: şev.",
+        "en": "v."
+       }
+      },
+      {
+       "id": "c",
+       "text": "sêv",
+       "lang": "kmr",
+       "why": {
+        "ckb": "sêv = سێو.",
+        "en": "apple."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "şev.",
+      "en": "şev."
+     }
+    },
+    {
+     "id": "ck1.a.dir",
+     "type": "true_false",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ckb": "کورمانجی وەک سۆرانی لە ڕاستەوە بۆ چەپ دەنووسرێت.",
+      "en": "Kurmanji is written right to left like Sorani."
+     },
+     "answer": false,
+     "explanation": {
+      "ckb": "هەڵەیە: لە چەپەوە بۆ ڕاست.",
+      "en": "False."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ckb": "a e ê i î o u û — هەموو بزوێنەکان دەنووسرێن",
+     "en": "all vowels"
+    },
+    {
+     "ckb": "c = ج · ç = چ · ş = ش · j = ژ · x = خ · q = ق",
+     "en": "consonants"
+    },
+    {
+     "ckb": "şev = شەو · av = ئاو",
+     "en": "v ↔ w"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Sorani explanation text was drafted without a native speaker; it must be checked for naturalness and spelling by a teacher who knows both dialects."
+ }
+}

@@ -197,6 +197,8 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 5 · 1–2. Günler; Saat | çarşamba = چهارشنبه, perşembe = پنجشنبه, cuma = جمعه; Türk haftası pazartesi başlar (İran'da شنبه); Saat kaç? = ساعت چند است؟; Saat üç buçuk = ساعت سه و نیم (aynı sıra) | |
 | Kurmancî → Soranî | Ünite 1 · 1. Yekem tîp | sağdan sola, bitişmeyen harfler; tüm ünlüler yazılır (kısa i hariç); **Kurmancî v ↔ Soranî w** (şev ↔ شەو, av ↔ ئاو); ڕ | |
 | | Ünite 1 · 2. Tîpên mayî | **l ↔ ڵ** (mal ↔ ماڵ, gul ↔ گوڵ, qelem ↔ قەڵەم); ح ع غ خ ق; sahte eş زۆر (pir) | **33/33** |
+| Soranî → Kurmancî | Ünite 1 · 1. Ünlüler ve farklı harfler | soldan sağa; kısa i dahil bütün ünlüler yazılır; ê = ێ, î = ی, û = وو; c ç ş j x q; **Soranî w ↔ Kurmancî v** (شەو ↔ şev) | |
+| | Ünite 1 · 2. Kalan harfler | **Hawar'da ڵ ve ڕ ayrı yazılmaz** (mal ↔ ماڵ, roj ↔ ڕۆژ); ح/ع → h, غ → x; zarok ↔ منداڵ, pirtûk ↔ کتێب | **31/31** |
 
 İngilizce kaynaklı kurslar İngilizce konuşan öğrencinin bakış açısıyla yazıldı (İngilizce yazım alışkanlıklarının yarattığı tuzaklar, İngilizcedeki Farsça/Arapça alıntılar); Türkçe kaynaklı kursların çevirisi değildir.
 

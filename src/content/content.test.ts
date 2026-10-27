@@ -28,7 +28,7 @@ describe('yerleşik içerik', () => {
 
   it('hazır kurslar beklenen yönlerde, diğerleri planlanıyor olarak görünür', () => {
     const ready = languagePairs(bundle).filter((p) => p.status === 'available').map((p) => p.courseId).sort();
-    expect(ready).toEqual(['ar-en', 'ar-tr', 'en-ar', 'en-ckb', 'en-fa', 'en-kmr', 'en-tr', 'fa-tr', 'kmr-ckb', 'kmr-tr', 'tr-ar', 'tr-ckb', 'tr-fa', 'tr-kmr']);
+    expect(ready).toEqual(['ar-en', 'ar-tr', 'ckb-kmr', 'en-ar', 'en-ckb', 'en-fa', 'en-kmr', 'en-tr', 'fa-tr', 'kmr-ckb', 'kmr-tr', 'tr-ar', 'tr-ckb', 'tr-fa', 'tr-kmr']);
     const planned = languagePairs(bundle).find((p) => p.courseId === 'fa-ckb')!;
     expect(planned.status).toBe('planned');
     expect(planned.availableLessons).toBe(0);
