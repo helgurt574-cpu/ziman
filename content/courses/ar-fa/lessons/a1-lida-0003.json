@@ -1,0 +1,668 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-fa.a1.lida.s0003",
+ "courseId": "ar-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "قصة: پرسش و پاسخ (الأسئلة والإجابة)"
+ },
+ "objective": {
+  "ar": "الاستماع إلى القصة «پرسش و پاسخ» باللغة الفارسية وقراءتها وفهمها."
+ },
+ "outcomes": [
+  {
+   "ar": "أفهم قصة قصيرة باللغة الفارسية سماعًا وقراءةً."
+  },
+  {
+   "ar": "أطابق جمل القصة مع معانيها."
+  }
+ ],
+ "estimatedMinutes": 14,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-fa.a1.lida.s0002"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ابحث في القصة عن كلمات تعرفها."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "عن القصة"
+   },
+   "paragraphs": [
+    {
+     "ar": "هذه القصة من مشروع LIDA Stories (lidastories.net). الصوت ليس اصطناعيًا: قرأ القصةَ متحدثٌ أصلي. استمع إلى كل صفحة واقرأها أولًا، ثم انتقل إلى التمارين."
+    },
+    {
+     "ar": "تأليف: Espen Stranger-Johannessen · رسوم: Aakanee · الترجمة إلى الفارسية: Sam Saf · قراءة: Soheil Rezazadeh · الترخيص: CC BY-NC-SA 4.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "القصة: پرسش و پاسخ"
+   },
+   "sentences": [
+    {
+     "id": "a1-lida-s0003.p02",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "«من از اون یکی خوشم میاد.»"
+      }
+     ],
+     "translations": {
+      "ar": "“أريد من تلك، لو سمحت.”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.p03",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "«شما … دارین؟»"
+      }
+     ],
+     "translations": {
+      "ar": "“هل لديك…؟”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.p04",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "«اشکالی نداره اینجا بشینم؟»"
+      }
+     ],
+     "translations": {
+      "ar": "“هل يمكنني الجلوس هنا؟”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.p05",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "«مشکلی نیست.»"
+      }
+     ],
+     "translations": {
+      "ar": "“لا مشكلة.”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.p06",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "«کمی از این می‌خوای؟»"
+      }
+     ],
+     "translations": {
+      "ar": "“هل تريد بعضاً من هذا؟”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.p07",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "«بله، لطفا!»"
+      }
+     ],
+     "translations": {
+      "ar": "“أجل، من فضلك!”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.p08",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "«میشه لطفا اون یکی رو ببینم؟»"
+      }
+     ],
+     "translations": {
+      "ar": "“من فضلك، هل يمكنني رؤية هذه؟”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.p09",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "«بفرمایید.»"
+      }
+     ],
+     "translations": {
+      "ar": "“تفضلي.”"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0003.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي صفحة هذه؟"
+     },
+     "audio": {
+      "text": "«بفرمایید.»",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "«بفرمایید.»",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "«بله، لطفا!»",
+       "lang": "fa",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“أجل، من فضلك!”'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "«اشکالی نداره اینجا بشینم؟»",
+       "lang": "fa",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“هل يمكنني الجلوس هنا؟”'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "«بفرمایید.» = “تفضلي.”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي صفحة هذه؟"
+     },
+     "audio": {
+      "text": "«بله، لطفا!»",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "«مشکلی نیست.»",
+       "lang": "fa",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“لا مشكلة.”'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "«بله، لطفا!»",
+       "lang": "fa"
+      },
+      {
+       "id": "c",
+       "text": "«کمی از این می‌خوای؟»",
+       "lang": "fa",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“هل تريد بعضاً من هذا؟”'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "ar": "«بله، لطفا!» = “أجل، من فضلك!”"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0003.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "«مشکلی نیست.»",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "“أجل، من فضلك!”",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: '«بله، لطفا!»'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "“لا مشكلة.”",
+       "lang": "ar"
+      },
+      {
+       "id": "c",
+       "text": "“تفضلي.”",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: '«بفرمایید.»'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "ar": "«مشکلی نیست.» = “لا مشكلة.”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "fa",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "“هل لديك…؟”",
+      "lang": "ar"
+     },
+     "tiles": [
+      "دارین؟»",
+      "از",
+      "…",
+      "«شما"
+     ],
+     "answers": [
+      [
+       "«شما",
+       "…",
+       "دارین؟»"
+      ]
+     ],
+     "explanation": {
+      "ar": "«شما … دارین؟» = “هل لديك…؟”"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "استمع إلى الصفحات، ثم اقرأها بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "«بفرمایید.»",
+     "lang": "fa",
+     "translation": {
+      "ar": "“تفضلي.”"
+     }
+    },
+    {
+     "text": "«بله، لطفا!»",
+     "lang": "fa",
+     "translation": {
+      "ar": "“أجل، من فضلك!”"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الفارسية"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0003.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "“هل تريد بعضاً من هذا؟”",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أيّها باللغة الفارسية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "«بله، لطفا!»",
+       "lang": "fa",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“أجل، من فضلك!”'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "«میشه لطفا اون یکی رو ببینم؟»",
+       "lang": "fa",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“من فضلك، هل يمكنني رؤية هذه؟”'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "«کمی از این می‌خوای؟»",
+       "lang": "fa"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "ar": "“هل تريد بعضاً من هذا؟” = «کمی از این می‌خوای؟»"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "fa",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "“أريد من تلك، لو سمحت.”",
+      "lang": "ar"
+     },
+     "tiles": [
+      "اون",
+      "یکی",
+      "«کمی",
+      "میاد.»",
+      "از",
+      "خوشم",
+      "«من"
+     ],
+     "answers": [
+      [
+       "«من",
+       "از",
+       "اون",
+       "یکی",
+       "خوشم",
+       "میاد.»"
+      ]
+     ],
+     "explanation": {
+      "ar": "«من از اون یکی خوشم میاد.» = “أريد من تلك، لو سمحت.”"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الفارسية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0003.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "«بفرمایید.»",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "“تفضلي.”",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "«بله، لطفا!»",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "“أجل، من فضلك!”",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "«مشکلی نیست.»",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "“لا مشكلة.”",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "«شما … دارین؟»",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "“هل لديك…؟”",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "«بفرمایید.» = “تفضلي.” · «بله، لطفا!» = “أجل، من فضلك!” · «مشکلی نیست.» = “لا مشكلة.” · «شما … دارین؟» = “هل لديك…؟”"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0003.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "«اشکالی نداره اینجا بشینم؟»",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "“من فضلك، هل يمكنني رؤية هذه؟”",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: '«میشه لطفا اون یکی رو ببینم؟»'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "“هل يمكنني الجلوس هنا؟”",
+       "lang": "ar"
+      },
+      {
+       "id": "c",
+       "text": "“أريد من تلك، لو سمحت.”",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: '«من از اون یکی خوشم میاد.»'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "ar": "«اشکالی نداره اینجا بشینم؟» = “هل يمكنني الجلوس هنا؟”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "“من فضلك، هل يمكنني رؤية هذه؟”",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أيّها باللغة الفارسية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "«شما … دارین؟»",
+       "lang": "fa",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“هل لديك…؟”'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "«کمی از این می‌خوای؟»",
+       "lang": "fa",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“هل تريد بعضاً من هذا؟”'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "«میشه لطفا اون یکی رو ببینم؟»",
+       "lang": "fa"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "ar": "“من فضلك، هل يمكنني رؤية هذه؟” = «میشه لطفا اون یکی رو ببینم؟»"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.a.2",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "«کمی از این می‌خوای؟»",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "“تفضلي.”",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: '«بفرمایید.»'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "“هل تريد بعضاً من هذا؟”",
+       "lang": "ar"
+      },
+      {
+       "id": "c",
+       "text": "“هل يمكنني الجلوس هنا؟”",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: '«اشکالی نداره اینجا بشینم؟»'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "ar": "«کمی از این می‌خوای؟» = “هل تريد بعضاً من هذا؟”"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص"
+   },
+   "points": [
+    {
+     "ar": "قرأت قصة «پرسش و پاسخ» واستمعت إليها (8 صفحات)."
+    },
+    {
+     "ar": "استمع إلى القصة مرة أخرى دون النظر إلى الترجمة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "LIDA Stories — Written by: Espen Stranger-Johannessen",
+   "LIDA Stories — Illustrated by: Aakanee",
+   "LIDA Stories — Translated by: Sam Saf",
+   "LIDA Stories — Read by: Soheil Rezazadeh",
+   "LIDA Stories — Arabic translation: Zahraa",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://lidastories.net/uk/stories/fa/0003/",
+  "license": "cc-by-nc-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "LIDA Stories metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve Arapça için gözden geçirilmeli. Farsça metinler LIDA'da konuşma diliyle (Tahran ağzı, ör. \"منه\" = \"من است\") yazılmıştır; yazı dilinden farklı biçimler olabilir."
+ }
+}

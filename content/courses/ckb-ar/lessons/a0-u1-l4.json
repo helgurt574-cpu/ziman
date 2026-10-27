@@ -1,0 +1,840 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-ar.a0.u1.l4",
+ "courseId": "ckb-ar",
+ "version": 2,
+ "level": "A0",
+ "title": {
+  "ckb": "دوایین پیتەکان و پیتەکانی خۆر/مانگ",
+  "en": "The last letters and sun/moon letters"
+ },
+ "objective": {
+  "ckb": "تەواوکردنی ئەلفوبێی عەرەبی بە فێربوونی هەشت پیتی ماوە (س ش ف ك ل م ه ء) و تێگەیشتن لەوەی الْ چۆن لە پێش 'پیتەکانی خۆر' دەگۆڕێت.",
+  "en": "Complete the alphabet and learn how al- assimilates before sun letters."
+ },
+ "outcomes": [
+  {
+   "ckb": "٢٨ پیتی ئەلفوبێی عەرەبی و هەمزە دەناسمەوە.",
+   "en": "I know all 28 letters and hamza."
+  },
+  {
+   "ckb": "دەزانم الشَّمْس 'aş-şams' و الْقَمَر 'al-qamar' دەخوێنرێنەوە.",
+   "en": "I know ash-shams vs al-qamar."
+  },
+  {
+   "ckb": "جیاوازی لە ناوەکانی عەبدولقادر و سەلاحەددین ڕوون دەکەمەوە.",
+   "en": "I can explain Darüşşafaka vs Darülaceze."
+  }
+ ],
+ "estimatedMinutes": 30,
+ "difficulty": 3,
+ "prerequisites": [
+  "ckb-ar.a0.u1.l3"
+ ],
+ "targetLetters": [
+  "ar-s",
+  "ar-sh",
+  "ar-f",
+  "ar-k",
+  "ar-l",
+  "ar-m",
+  "ar-h",
+  "ar-hamza",
+  "ar-ta-marbuta",
+  "ar-alif-hamza-above",
+  "ar-alif-hamza-below",
+  "ar-alif-madda"
+ ],
+ "targetWords": [
+  "ar.shams",
+  "ar.qamar",
+  "ar.salam",
+  "ar.kitab",
+  "ar.ma",
+  "ar.fil",
+  "ar.hawa"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەی پێشوو",
+    "en": "From last lesson"
+   },
+   "points": [
+    {
+     "ckb": "تەنک → قەڵەو: س→ص، د→ض، ت→ط، ذ→ظ؛ ع، غ، ق.",
+     "en": "Emphatics."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "دوایین پیتەکان و الْ",
+    "en": "Last letters and al-"
+   },
+   "paragraphs": [
+    {
+     "ckb": "دەنگی پیتەکانی ئەم وانەیە لە کوردیدا هەن: س، ش، ف، ك (ک)، ل، م، ه. ء (هەمزە) پچڕانێکی کورتی قوڕگە؛ وەک وەستانی نێوان دوو بزوێنی 'سەعات'.",
+     "en": "Familiar sounds; hamza is a glottal stop."
+    },
+    {
+     "ckb": "الْ (al-) نیشانەی ناسراوییە، وەک «ـەکە»ی کوردی بەڵام لە پێشەوە. نیوەی پیتەکان 'پیتی مانگ'ن: ل دەخوێنرێتەوە: الْقَمَر = al-qamar. نیوەکەی تر 'پیتی خۆر'ن: ل ناخوێنرێتەوە، پیتی دواتر دووجار دەخوێنرێتەوە (شەدە): الشَّمْس = aş-şams.",
+     "en": "Moon letters keep l; sun letters absorb it."
+    },
+    {
+     "ckb": "نموونە لە ناوە کوردییەکان: عەبدولقادر (ʿabd al-qādir): ق پیتی مانگە، ل دەمێنێتەوە. سەلاحەددین (ṣalāḥ ad-dīn): د پیتی خۆرە، ل دەکەوێت و د دووجار دەبێت. لە نووردین و عەلائەددین یش هەمان یاسا.",
+     "en": "Turkish examples: Darülaceze vs Darüşşafaka."
+    },
+    {
+     "ckb": "پیتەکانی خۆر ئەوانەن کە لە ددان و سەری زماندا دروست دەبن: ت ث د ذ ر ز س ش ص ض ط ظ ل ن. ئەوانی تر پیتی مانگن.",
+     "en": "Sun letters are dental/alveolar."
+    }
+   ],
+   "callout": {
+    "ckb": "پیرۆزە: بەم وانەیە هەموو پیتەکانی ئەلفوبێی عەرەبیت بینیوە.",
+    "en": "All letters after this lesson."
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "ckb": "دوایین پیتەکان",
+    "en": "Last letters"
+   },
+   "letters": [
+    {
+     "letterId": "ar-s",
+     "relation": "same",
+     "note": {
+      "ckb": "وەک «س»ی کوردی. لاشەی دداندار: سَلَام (سەلام).",
+      "en": "s."
+     },
+     "words": [
+      "ar.salam"
+     ]
+    },
+    {
+     "letterId": "ar-sh",
+     "relation": "same",
+     "note": {
+      "ckb": "وەک «ش»ی کوردی. سێ خاڵ لە سەرەوە: شَمْس (خۆر).",
+      "en": "ş."
+     },
+     "words": [
+      "ar.shams"
+     ]
+    },
+    {
+     "letterId": "ar-f",
+     "relation": "same",
+     "note": {
+      "ckb": "وەک «ف»ی کوردی. یەک خاڵ لە سەرەوە: فِيل (فیل).",
+      "en": "f."
+     },
+     "words": [
+      "ar.fil"
+     ]
+    },
+    {
+     "letterId": "ar-k",
+     "relation": "same",
+     "note": {
+      "ckb": "وەک «ک»ی کوردی، بەڵام لە عەرەبیدا شێوەی ك بەکاردێت (نەک ک).",
+      "en": "k; Arabic ك."
+     },
+     "words": [
+      "ar.kitab"
+     ]
+    },
+    {
+     "letterId": "ar-l",
+     "relation": "same",
+     "note": {
+      "ckb": "وەک «ل»ی کوردی؛ عەرەبی «ڵ»ی نییە. پیتی الْ.",
+      "en": "l."
+     },
+     "words": [
+      "ar.salam",
+      "ar.fil"
+     ]
+    },
+    {
+     "letterId": "ar-m",
+     "relation": "same",
+     "note": {
+      "ckb": "وەک «م»ی کوردی.",
+      "en": "m."
+     },
+     "words": [
+      "ar.shams",
+      "ar.qamar"
+     ]
+    },
+    {
+     "letterId": "ar-h",
+     "relation": "same",
+     "note": {
+      "ckb": "وەک «ه»ی کوردی. لە ح جیای بکەرەوە: هَوَاء (هەوا).",
+      "en": "Light h."
+     },
+     "words": [
+      "ar.hawa"
+     ]
+    },
+    {
+     "letterId": "ar-hamza",
+     "relation": "new",
+     "note": {
+      "ckb": "پچڕانی قوڕگ: مَاء (māʾ، ئاو). بە تەنیا یان لەسەر ا، و، ي دەنووسرێت.",
+      "en": "Glottal stop."
+     },
+     "words": [
+      "ar.ma"
+     ]
+    },
+    {
+     "letterId": "ar-ta-marbuta",
+     "relation": "new",
+     "note": {
+      "ckb": "تای مەربووتە (ت ی خڕ): تەنیا لە کۆتایی وشە، زۆرجار لە ناوی مێدا. لە وەستاندا 'a'، لە لکاندا 'at' دەخوێنرێتەوە: غُرْفَة (ghurfa، ژوور). لە کوردیدا وەک «ـەت» یان «ـە» هاتووە: سەعات، جەماعەت.",
+      "en": "Ta marbuta: word-final, read -a / -at."
+     },
+     "words": [
+      "ar.ghurfa"
+     ]
+    },
+    {
+     "letterId": "ar-alif-hamza-above",
+     "relation": "new",
+     "note": {
+      "ckb": "هەمزە لەسەر ئەلیف: هەمزەی سەرەتای وشە بە 'a' یان 'u': أَب (ab، باوک).",
+      "en": "Hamza on alif (a/u)."
+     },
+     "words": []
+    },
+    {
+     "letterId": "ar-alif-hamza-below",
+     "relation": "new",
+     "note": {
+      "ckb": "هەمزە لە ژێر ئەلیف: هەمزە بە 'i': إِسْلَام (islām).",
+      "en": "Hamza under alif (i)."
+     },
+     "words": []
+    },
+    {
+     "letterId": "ar-alif-madda",
+     "relation": "new",
+     "note": {
+      "ckb": "ئەلیفی مەد: هەمزە + ā ی درێژ پێکەوە: آمِين (āmīn، ئامین).",
+      "en": "Alif madda: ʾā."
+     },
+     "words": []
+    }
+   ]
+  },
+  {
+   "id": "anatomy",
+   "type": "word_anatomy",
+   "slot": "audio",
+   "title": {
+    "ckb": "لە پیتەوە بۆ وشە",
+    "en": "From letters to words"
+   },
+   "intro": {
+    "ckb": "لە ڕاستەوە بۆ چەپ بیخوێنەوە.",
+    "en": "Read right to left."
+   },
+   "words": [
+    {
+     "entryId": "ar.shams",
+     "letters": [
+      "ar-sh",
+      "ar-m",
+      "ar-s"
+     ],
+     "note": {
+      "ckb": "شَ (şa) + مْ (m) + س = şams.",
+      "en": "sha-m-s."
+     }
+    },
+    {
+     "entryId": "ar.ma",
+     "letters": [
+      "ar-m",
+      "ar-alif",
+      "ar-hamza"
+     ],
+     "note": {
+      "ckb": "م + ا (ā) + ء = māʾ: پچڕانی کورتی کۆتایی هەمزەیە.",
+      "en": "Final hamza."
+     }
+    },
+    {
+     "entryId": "ar.kitab",
+     "letters": [
+      "ar-k",
+      "ar-t",
+      "ar-alif",
+      "ar-b"
+     ],
+     "note": {
+      "ckb": "كِ (ki) + تَا (tā) + ب = kitāb.",
+      "en": "ki-tā-b."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.shams"
+    },
+    {
+     "entryId": "ar.qamar"
+    },
+    {
+     "entryId": "ar.salam"
+    },
+    {
+     "entryId": "ar.kitab"
+    },
+    {
+     "entryId": "ar.ma"
+    },
+    {
+     "entryId": "ar.fil"
+    },
+    {
+     "entryId": "ar.hawa"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "خۆر و مانگ",
+    "en": "Sun and moon"
+   },
+   "sentences": [
+    {
+     "id": "s.ar.ash-shams",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "ال",
+       "role": "particle"
+      },
+      {
+       "text": "شَّمْس",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "ckb": "خۆرەکە (ناسراو) — خوێندنەوە: aş-şams",
+      "en": "the sun — ash-shams"
+     },
+     "note": {
+      "ckb": "ل دەنووسرێت بەڵام ناخوێنرێتەوە؛ شەدەی سەر ش دووجاری دەکات.",
+      "en": "l written, not pronounced."
+     }
+    },
+    {
+     "id": "s.ar.al-qamar",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الْ",
+       "role": "particle"
+      },
+      {
+       "text": "قَمَر",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "ckb": "مانگەکە (ناسراو) — خوێندنەوە: al-qamar",
+      "en": "the moon — al-qamar"
+     },
+     "note": {
+      "ckb": "ق پیتی مانگە: ل دەخوێنرێتەوە و سوکوونی لەسەرە.",
+      "en": "Moon letter: l pronounced."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ta4.read.sun",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "الشَّمْس",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ckb": "چۆن دەخوێنرێتەوە؟",
+      "en": "How is it read?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "aş-şams",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "al-şams",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ش پیتی خۆرە: ل ناخوێنرێتەوە، ش دووجار دەبێت.",
+        "en": "Sun letter: l assimilates."
+       }
+      },
+      {
+       "id": "c",
+       "text": "aş-sams",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ش ی سێ خاڵ = ş، نەک s.",
+        "en": "ش is ş."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "الشَّمْس = aş-şams.",
+      "en": "ash-shams."
+     }
+    },
+    {
+     "id": "ta4.read.daru",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "بۆچی لە ناوی 'سەلاحەددین'دا 'ed-d' هەیە نەک 'el-d'؟",
+      "en": "Why 'üşş' in Darüşşafaka?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "چونکە د پیتی خۆرە؛ ل دەبێتە ئەو.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "چونکە ئاهەنگی دەنگی کوردی وا دەخوازێت.",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە یاسایەکی عەرەبییە (پیتەکانی خۆر)، نەک یاسایەکی کوردی.",
+        "en": "It is an Arabic rule."
+       }
+      },
+      {
+       "id": "c",
+       "text": "چونکە dīn بە د دەست پێناکات.",
+       "lang": "ckb",
+       "why": {
+        "ckb": "بە پێچەوانەوە: چونکە بە د دەست پێدەکات، ل دەبێتە د.",
+        "en": "It does start with ş."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "ṣalāḥ ad-dīn: ل + د → دد.",
+      "en": "Sun-letter assimilation."
+     }
+    },
+    {
+     "id": "ta4.build.salam",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "ar",
+     "prompt": {
+      "ckb": "وشەی 'سەلام' بە پیت بنووسە: salām.",
+      "en": "Write salām."
+     },
+     "tiles": [
+      "م",
+      "ل",
+      "س",
+      "ا",
+      "ش"
+     ],
+     "answers": [
+      [
+       "س",
+       "ل",
+       "ا",
+       "م"
+      ]
+     ],
+     "explanation": {
+      "ckb": "س + ل + ا + م = سلام. ش سێ خاڵی هەیە (ş).",
+      "en": "سلام."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ckb": "شێوە ناسراوەکان بە دەنگی بەرز بخوێنەوە و تۆمار بکە.",
+    "en": "Read the definite forms aloud."
+   },
+   "prompts": [
+    {
+     "text": "الشَّمْس — الْقَمَر",
+     "lang": "ar",
+     "translation": {
+      "ckb": "aş-şams — al-qamar",
+      "en": "ash-shams — al-qamar"
+     }
+    },
+    {
+     "text": "السَّلَامُ عَلَيْكُم",
+     "lang": "ar",
+     "translation": {
+      "ckb": "as-salāmu ʿalaykum — سەلامون عەلەیکوم (س پیتی خۆرە!)",
+      "en": "as-salāmu ʿalaykum"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە کوردییەوە بۆ عەرەبی",
+    "en": "Turkish → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "ta4.tt.moon",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "مانگ (لە ئاسمان، ناسراو)",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "ckb": "عەرەبیی دروست کامەیە؟",
+      "en": "Which is correct?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الْقَمَر",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "القَّمَر",
+       "lang": "ar",
+       "why": {
+        "ckb": "ق پیتی مانگە؛ شەدە وەرناگرێت، ل دەخوێنرێتەوە.",
+        "en": "No shadda on moon letters."
+       }
+      },
+      {
+       "id": "c",
+       "text": "الشَّمْس",
+       "lang": "ar",
+       "why": {
+        "ckb": "ئەمە خۆرە.",
+        "en": "That is the sun."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "الْقَمَر = al-qamar.",
+      "en": "al-qamar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە عەرەبییەوە بۆ کوردی",
+    "en": "Arabic → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ta4.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "كِتَاب",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "کتێب",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "فِيل",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "فیل",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "هَوَاء",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "هەوا",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "مَاء",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "ئاو",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "لە چواریان سێیان لە کوردیشدا هەن: کتێب، فیل، هەوا.",
+      "en": "Three are Turkish loans."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ckb": "هەڵسەنگاندن",
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "ta4.a.sunletter",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "کامیان پیتی خۆرە؟",
+      "en": "Which is a sun letter?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "س",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ق",
+       "lang": "ar",
+       "why": {
+        "ckb": "ق پیتی مانگە (al-qamar).",
+        "en": "Moon letter."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ب",
+       "lang": "ar",
+       "why": {
+        "ckb": "ب لە لێودا دروست دەبێت؛ پیتی مانگە.",
+        "en": "Moon letter."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "س پیتی خۆرە: as-salām.",
+      "en": "as-salām."
+     }
+    },
+    {
+     "id": "ta4.a.hamza-tf",
+     "type": "true_false",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ckb": "ء ی کۆتایی مَاء پچڕانێکی قوڕگە.",
+      "en": "The final ء in مَاء is a glottal stop."
+     },
+     "answer": true,
+     "explanation": {
+      "ckb": "ڕاستە: māʾ.",
+      "en": "True."
+     }
+    },
+    {
+     "id": "ta4.a.kitab",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ar-Latn",
+     "stimulus": {
+      "text": "كِتَاب",
+      "lang": "ar"
+     },
+     "keyboard": [
+      "ā",
+      "ī",
+      "ū"
+     ],
+     "prompt": {
+      "ckb": "بە پیتی لاتینی بنووسە.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "kitāb",
+      "kitab",
+      "kitaab"
+     ],
+     "nearMisses": [
+      {
+       "answer": "kitap",
+       "why": {
+        "ckb": "لە کوردیدا 'کتێب'ـە؛ لە عەرەبیدا بزوێنەکان کورتن: kitāb.",
+        "en": "Arabic keeps b."
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "كِ + تَا + ب = kitāb.",
+      "en": "kitāb."
+     }
+    },
+    {
+     "id": "ta4.a.hawa",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "هَوَاء",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ckb": "واتای چییە؟",
+      "en": "What does it mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هەوا",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ئاو",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئاو مَاء ـە.",
+        "en": "Water is ماء."
+       }
+      },
+      {
+       "id": "c",
+       "text": "خۆر",
+       "lang": "ckb",
+       "why": {
+        "ckb": "خۆر شَمْس ـە.",
+        "en": "Sun is شمس."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "هَوَاء = hawāʾ = هەوا.",
+      "en": "air."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ckb": "پیرۆزە: هەموو پیتەکانی ئەلفوبێی عەرەبیت بینی.",
+     "en": "All letters done."
+    },
+    {
+     "ckb": "پیتی مانگ: الْقَمَر (al-qamar). پیتی خۆر: الشَّمْس (aş-şams).",
+     "en": "Moon vs sun letters."
+    },
+    {
+     "ckb": "جیاوازیی عەبدولقادر / سەلاحەددین لەم یاسایەوە دێت.",
+     "en": "Turkish examples."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Arapça kursunun (tr-ar) ders yapısı ve Arapça içeriği temel alındı; açıklamalar Soranî konuşan öğrenciye göre yeniden yazıldı (aynı yazı yönü, ح/ع/ق/غ Soranîde de var, bizroke ve hareke, ئایا ↔ هَلْ, gün adlarında sayı kökleri). Soranî metinler bir Soranî öğretmenince, Arapça–Soranî karşılaştırmalar bir Arapça öğretmenince gözden geçirilmeli."
+ }
+}

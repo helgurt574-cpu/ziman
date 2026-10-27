@@ -1,0 +1,680 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-fa.a0.u3.l1",
+ "courseId": "ckb-fa",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ckb": "خێزان: مادرم، پدرم",
+  "en": "Family: my mother, my father"
+ },
+ "objective": {
+  "ckb": "فێربوونی وشەکانی خێزان بە فارسی و گوتنی «دایکم، باوکم» بە دوو ڕێگا: بە پاشگر (مادرم) و بە ئیزافە (مادرِ من)؛ ناسینی و ی نەخوێنراو لە خواهر دا.",
+  "en": "Learn family words; say 'my mother' with -am or the ezafe; meet the silent و in خواهر."
+ },
+ "outcomes": [
+  {
+   "ckb": "دەناسم: پدر، مادر، برادر، خواهر، پسر، دختر.",
+   "en": "I know family words."
+  },
+  {
+   "ckb": "دەزانم مادرم = مادرِ من = دایکم.",
+   "en": "I know mâdaram = mâdar-e man."
+  },
+  {
+   "ckb": "خواهر بە «xâhar» دەخوێنمەوە.",
+   "en": "I read خواهر as xâhar."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "ckb-fa.a0.u2.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.pedar",
+  "fa.madar",
+  "fa.baradar",
+  "fa.xahar",
+  "fa.pesar",
+  "fa.doxtar",
+  "fa.xanevade"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ckb": "اسم من = esm-e man (ئیزافە).",
+     "en": "ezafe."
+    },
+    {
+     "ckb": "خوبم = باش-م: ـم = من.",
+     "en": "ـم = I."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "دایکم، باوکم",
+    "en": "My mother, my father"
+   },
+   "paragraphs": [
+    {
+     "ckb": "پدر (pedar) باوک، مادر (mâdar) دایک، برادر (barâdar) برا، خواهر (xâhar) خوشک، پسر (pesar) کوڕ، دختر (doxtar) کچ، خانواده (xânevâde) خێزان. زۆریان لە کوردی نزیکن: برادر ≈ برا، خواهر ≈ خوشک، دختر ≈ دۆت (لە هەندێک شێوەزاری کوردیدا).",
+     "en": "Family words; Turkish birader, hane."
+    },
+    {
+     "ckb": "«دایکم» بە دوو ڕێگا دەگوترێت: بە پاشگر مادرم (mâdaram — mâdar + am)، وەک «دایکم»ی سۆرانی؛ یان بە ئیزافە مادرِ من (mâdar-e man)، وەک «دایکی من». هەردووکیان ڕاستن؛ لە قسەکردندا پاشگر زیاتر بەکاردێت.",
+     "en": "mâdaram or mâdar-e man."
+    },
+    {
+     "ckb": "لە خواهر دا و ناخوێنرێتەوە: «xâhar». ئەم و ـە شوێنەواری خوێندنەوەیەکی کۆنە؛ لە خواستن (ویستن) یشدا دەیبینیت.",
+     "en": "The و in خواهر is silent."
+    },
+    {
+     "ckb": "«ئەمە دایکمە»: این مادرم است (in mâdaram ast) — هەمان ڕیزبەندیی ئەمە دایکمە.",
+     "en": "This is my mother."
+    }
+   ],
+   "callout": {
+    "ckb": "مادرم = مادرِ من = دایکم",
+    "en": "mâdaram = mâdar-e man"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکانی خێزان",
+    "en": "Family words"
+   },
+   "words": [
+    {
+     "entryId": "fa.pedar"
+    },
+    {
+     "entryId": "fa.madar"
+    },
+    {
+     "entryId": "fa.baradar",
+     "note": {
+      "ckb": "برا.",
+      "en": "Turkish birader."
+     }
+    },
+    {
+     "entryId": "fa.xahar",
+     "note": {
+      "ckb": "و ناخوێنرێتەوە: xâhar.",
+      "en": "Silent و."
+     }
+    },
+    {
+     "entryId": "fa.pesar"
+    },
+    {
+     "entryId": "fa.doxtar"
+    },
+    {
+     "entryId": "fa.xanevade"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "خێزانەکەم دەناسێنم",
+    "en": "Introducing my family"
+   },
+   "sentences": [
+    {
+     "id": "tff.madar",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "مادر",
+       "role": "noun"
+      },
+      {
+       "text": "م",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ckb": "ئەمە دایکمە.",
+      "en": "This is my mother."
+     }
+    },
+    {
+     "id": "tff.pedar",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "پدر",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "من",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ckb": "ئەمە باوکی منە.",
+      "en": "This is my father."
+     },
+     "note": {
+      "ckb": "خوێندنەوە: pedar-e man — ئیزافە نانووسرێت.",
+      "en": "Read pedar-e man."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "tff.listen.xahar",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشەیە؟",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "خواهر",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خواهر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "برادر",
+       "lang": "fa",
+       "why": {
+        "ckb": "برادر = برا.",
+        "en": "Brother."
+       }
+      },
+      {
+       "id": "c",
+       "text": "مادر",
+       "lang": "fa",
+       "why": {
+        "ckb": "مادر = دایک.",
+        "en": "Mother."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "خواهر = خوشک (xâhar).",
+      "en": "Sister."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "tff.read.both",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "کامەیان بۆ «باوکم» هەڵەیە؟",
+      "en": "Which is WRONG for 'my father'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "من پدر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پدرم",
+       "lang": "fa",
+       "why": {
+        "ckb": "ئەمە ڕاستە: pedaram.",
+        "en": "Correct."
+       }
+      },
+      {
+       "id": "c",
+       "text": "پدر من",
+       "lang": "fa",
+       "why": {
+        "ckb": "ئەمە ڕاستە: pedar-e man.",
+        "en": "Correct."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "من پدر واتە «من باوکم» (من باوکێکم)؛ خاوەن دوای ناو دێت.",
+      "en": "Owner comes after."
+     }
+    },
+    {
+     "id": "tff.translit.xahar",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "prompt": {
+      "ckb": "وەک دەخوێنرێتەوە بە پیتی لاتینی بینووسە.",
+      "en": "Write as pronounced."
+     },
+     "answers": [
+      "xâhar",
+      "xahar",
+      "khahar"
+     ],
+     "nearMisses": [
+      {
+       "answer": "xvâhar",
+       "why": {
+        "ckb": "و ناخوێنرێتەوە."
+       }
+      }
+     ],
+     "keyboard": [
+      "â"
+     ],
+     "explanation": {
+      "ckb": "و ناخوێنرێتەوە: xâhar.",
+      "en": "Silent و."
+     },
+     "stimulus": {
+      "text": "خواهر",
+      "lang": "fa"
+     }
+    },
+    {
+     "id": "tff.build.madaram",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "fa",
+     "prompt": {
+      "ckb": "وشەی «دایکم» (مادرم) بنووسە.",
+      "en": "Write 'my mother'."
+     },
+     "tiles": [
+      "م",
+      "ر",
+      "د",
+      "ا",
+      "م",
+      "پ"
+     ],
+     "answers": [
+      [
+       "م",
+       "ا",
+       "د",
+       "ر",
+       "م"
+      ]
+     ],
+     "explanation": {
+      "ckb": "مادر + م.",
+      "en": "مادر + م."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ckb": "گوێ بگرە، خێزانەکەت بناسێنە و تۆمار بکە.",
+    "en": "Introduce your family and record."
+   },
+   "prompts": [
+    {
+     "text": "این پدرم است. این مادرم است. این خواهرم است.",
+     "lang": "fa",
+     "translation": {
+      "ckb": "in pedaram ast. in mâdaram ast. in xâharam ast. (ئەمە باوکمە. ئەمە دایکمە. ئەمە خوشکمە.)",
+      "en": "This is my father, my mother, my sister."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە کوردییەوە بۆ فارسی",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "tff.tt.brother",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "«برام» کامەیە؟",
+      "en": "Which is 'my brother'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "برادرم",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "خواهرم",
+       "lang": "fa",
+       "why": {
+        "ckb": "خواهر = خوشک.",
+        "en": "Sister."
+       }
+      },
+      {
+       "id": "c",
+       "text": "برادرت",
+       "lang": "fa",
+       "why": {
+        "ckb": "ـت = ـت (هی تۆ).",
+        "en": "Your."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "برادر + م.",
+      "en": "barâdaram."
+     },
+     "stimulus": {
+      "text": "برام",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە فارسییەوە بۆ کوردی",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "tff.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "پدر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "باوک",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "دختر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "کچ",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "پسر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "کوڕ",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "خانواده",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "خێزان",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "pedar، doxtar، pesar، xânevâde.",
+      "en": "father, daughter, son, family."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tff.a.birader",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "برادر چ واتایەکی هەیە؟",
+      "en": "Turkish 'birader' comes from…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "برادر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پدر",
+       "lang": "fa",
+       "why": {
+        "ckb": "پدر = باوک.",
+        "en": "Father."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دختر",
+       "lang": "fa",
+       "why": {
+        "ckb": "دختر = کچ.",
+        "en": "Girl."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "barâdar = برا.",
+      "en": "barâdar."
+     }
+    },
+    {
+     "id": "tff.a.silent",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "ckb": "خواهر چۆن دەخوێنرێتەوە؟",
+      "en": "How is خواهر read?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "xâhar",
+       "lang": "fa-Latn"
+      },
+      {
+       "id": "b",
+       "text": "xvâhar",
+       "lang": "fa-Latn",
+       "why": {
+        "ckb": "و ناخوێنرێتەوە.",
+        "en": "Silent و."
+       }
+      },
+      {
+       "id": "c",
+       "text": "xuhar",
+       "lang": "fa-Latn",
+       "why": {
+        "ckb": "و لێرەدا u نییە، ناخوێنرێتەوە.",
+        "en": "Not u."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "xâhar.",
+      "en": "xâhar."
+     }
+    },
+    {
+     "id": "tff.a.two-ways",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ckb": "مادرم و مادرِ من هەردووکیان واتای «دایکم»ن.",
+      "en": "مادرم and مادرِ من both mean 'my mother'."
+     },
+     "answer": true,
+     "explanation": {
+      "ckb": "ڕاستە: پاشگر یان ئیزافە.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ckb": "پدر · مادر · برادر · خواهر · پسر · دختر · خانواده",
+     "en": "family words"
+    },
+    {
+     "ckb": "مادرم = مادرِ من",
+     "en": "two ways to say 'my'"
+    },
+    {
+     "ckb": "خواهر = xâhar (و ناخوێنرێتەوە)",
+     "en": "silent و"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Farsça kursunun (tr-fa) yapısı ve Farsça içeriği temel alındı; açıklamalar Soranî konuşan öğrenciye göre yeniden yazıldı (iki İran dili: ortak kelimeler, aynı پ چ ژ گ ve sayıyla kurulan gün adları; Farsçada kısa ünlülerin yazılmaması, و = v, izafe -e ↔ Soranî -î, دە- ↔ می‌، Farsça geçmişin ergatif olmaması). Soranî açıklamalar bir Soranî öğretmenince, Farsça–Soranî karşılaştırmalar bir Farsça öğretmenince gözden geçirilmeli."
+ }
+}

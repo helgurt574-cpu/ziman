@@ -1,0 +1,937 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-ckb.a0.u1.l4",
+ "courseId": "fa-ckb",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "حروف آشنا و نخستین خواندن",
+  "en": "Familiar letters and first reading"
+ },
+ "objective": {
+  "fa": "کامل کردن الفبای سورانی با هفت حرف باقی‌مانده (پ، ج، ز، ف، ڤ، گ، م) و خواندن دو جملهٔ کوتاه.",
+  "en": "Complete the Sorani alphabet with the last seven letters and read two short sentences."
+ },
+ "outcomes": [
+  {
+   "fa": "همهٔ ۳۳ حرف الفبای سورانی را می‌شناسم.",
+   "en": "I recognise all 33 letters."
+  },
+  {
+   "fa": "حروفی را که با یک نقطه یا سرکش فرق دارند جدا می‌کنم: پ/ب، ج/چ، ف/ڤ، گ/ک.",
+   "en": "I tell apart letters that differ by dots or a stroke."
+  },
+  {
+   "fa": "جملهٔ «ئەم گوڵە زۆر جوانە» را می‌خوانم و می‌فهمم.",
+   "en": "I can read 'This flower is very beautiful'."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "fa-ckb.a0.u1.l3"
+ ],
+ "targetLetters": [
+  "ckb-p",
+  "ckb-c",
+  "ckb-z",
+  "ckb-f",
+  "ckb-v",
+  "ckb-g",
+  "ckb-m"
+ ],
+ "targetWords": [
+  "ckb.pyaw",
+  "ckb.cwan",
+  "ckb.zor",
+  "ckb.frroke",
+  "ckb.gewre",
+  "ckb.mang",
+  "ckb.gul",
+  "ckb.video"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "تا اینجا",
+    "en": "So far"
+   },
+   "points": [
+    {
+     "fa": "جهت و قاعدهٔ اتصال، مصوت‌ها و صداهای حلقی را یاد گرفتی: ۲۶ حرف.",
+     "en": "You know 26 letters."
+    },
+    {
+     "fa": "از هفت حرف باقی‌مانده شش‌تا را از فارسی می‌شناسی؛ فقط ڤ تازه است.",
+     "en": "The last seven sounds exist in Turkish."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "نقطه و سرکش حرف را عوض می‌کنند",
+    "en": "Dots and strokes change the letter"
+   },
+   "paragraphs": [
+    {
+     "fa": "بیشتر حروف این درس حروف آشنایی‌اند با نقطه یا سرکشِ دیگر: ب (b) ← پ (p، سه نقطه زیر)؛ چ (ç) ← ج (c، یک نقطه)؛ ف (f) ← ڤ (v، سه نقطه بالا)؛ ک (k) ← گ (g، سرکش دوم).",
+     "en": "Many new letters are known shapes with different dots or strokes."
+    },
+    {
+     "fa": "ڤ در سورانی کم‌کاربرد است و بیشتر در واژه‌های بیگانه دیده می‌شود: ڤیدیۆ (vîdyo). مهم: چون و در سورانی w است، صدای v فقط با ڤ نوشته می‌شود.",
+     "en": "ڤ is rare in Sorani, mostly in loanwords."
+    },
+    {
+     "fa": "نخستین قالب جمله: ئەم ... ـە = «این ...». اسم با ئەم (این) آغاز می‌شود و ـە به آخرش می‌چسبد: ئەم گوڵە = این گل. ـە در پایان جمله کارِ «است» را می‌کند: جوانە = زیباست — مثل «ـه» در «خوبه»ی فارسی محاوره!",
+     "en": "ئەم ... ـە = this ...; final ـە also works as 'is'."
+    }
+   ],
+   "callout": {
+    "fa": "آشنا: زۆر (zor) در سورانی یعنی «خیلی، بسیار»؛ «زور» فارسی هم به معنای نیرو از همین ریشه است.",
+    "en": "False friend: زۆر = very."
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "fa": "هفت حرف پایانی",
+    "en": "The last seven letters"
+   },
+   "letters": [
+    {
+     "letterId": "ckb-p",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «پ» فارسی: پیاو (pyaw، مرد).",
+      "en": "p: three dots below."
+     },
+     "words": [
+      "ckb.pyaw"
+     ]
+    },
+    {
+     "letterId": "ckb-c",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «ج» فارسی. یک نقطه زیر. چ (ç) سه نقطه دارد. جوان (cwan، زیبا) — «جوان» فارسی!",
+      "en": "c: one dot below."
+     },
+     "words": [
+      "ckb.cwan"
+     ]
+    },
+    {
+     "letterId": "ckb-z",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «ز» فارسی. به چپ نمی‌چسبد: زۆر.",
+      "en": "z: dot above; non-joining."
+     },
+     "words": [
+      "ckb.zor"
+     ]
+    },
+    {
+     "letterId": "ckb-f",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «ف» فارسی. یک نقطه بالا: فڕۆکە (fřoke، هواپیما).",
+      "en": "f: one dot above."
+     },
+     "words": [
+      "ckb.frroke"
+     ]
+    },
+    {
+     "letterId": "ckb-v",
+     "relation": "same",
+     "note": {
+      "fa": "v (حرف تازه). ف با سه نقطه بالا. کم‌کاربرد: ڤیدیۆ.",
+      "en": "v: three dots; rare."
+     },
+     "words": [
+      "ckb.video"
+     ]
+    },
+    {
+     "letterId": "ckb-g",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «گ» فارسی: گەورە (gewre، بزرگ).",
+      "en": "g: ک with an extra stroke."
+     },
+     "words": [
+      "ckb.gewre",
+      "ckb.gul"
+     ]
+    },
+    {
+     "letterId": "ckb-m",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «م» فارسی. در پایان کلمه دمش پایین می‌رود: مانگ (mang، ماه).",
+      "en": "m."
+     },
+     "words": [
+      "ckb.mang"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anatomy",
+   "type": "word_anatomy",
+   "slot": "audio",
+   "title": {
+    "fa": "از حرف تا کلمه",
+    "en": "From letters to words"
+   },
+   "intro": {
+    "fa": "از راست به چپ بخوان؛ حروف تازه را پیدا کن.",
+    "en": "Read right to left."
+   },
+   "words": [
+    {
+     "entryId": "ckb.mang",
+     "letters": [
+      "ckb-m",
+      "ckb-alif",
+      "ckb-n",
+      "ckb-g"
+     ],
+     "note": {
+      "fa": "m + a + n + g: «ng» با هم، از بینی خوانده می‌شود.",
+      "en": "ng is nasal."
+     }
+    },
+    {
+     "entryId": "ckb.gewre",
+     "letters": [
+      "ckb-g",
+      "ckb-e",
+      "ckb-w",
+      "ckb-r",
+      "ckb-e"
+     ],
+     "note": {
+      "fa": "g + e + w + r + e",
+      "en": "g-e-w-r-e"
+     }
+    },
+    {
+     "entryId": "ckb.frroke",
+     "letters": [
+      "ckb-f",
+      "ckb-rr",
+      "ckb-o",
+      "ckb-k",
+      "ckb-e"
+     ],
+     "note": {
+      "fa": "میان f و ř مصوتی نیست: fřo-ke.",
+      "en": "No vowel between f and ř."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "کلمه‌های تازه",
+    "en": "New words"
+   },
+   "words": [
+    {
+     "entryId": "ckb.pyaw"
+    },
+    {
+     "entryId": "ckb.cwan"
+    },
+    {
+     "entryId": "ckb.zor",
+     "note": {
+      "fa": "در سورانی یعنی «خیلی».",
+      "en": "False friend: very."
+     }
+    },
+    {
+     "entryId": "ckb.frroke"
+    },
+    {
+     "entryId": "ckb.gewre"
+    },
+    {
+     "entryId": "ckb.mang",
+     "note": {
+      "fa": "هم ماهِ آسمان، هم ماهِ تقویم (فارسی میانه: māh؛ کردی: mang).",
+      "en": "Both moon and month."
+     }
+    },
+    {
+     "entryId": "ckb.gul"
+    },
+    {
+     "entryId": "ckb.video"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نخستین جمله‌ها",
+    "en": "First sentences"
+   },
+   "sentences": [
+    {
+     "id": "s.ckb.gul-cwan",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "ئەم",
+       "role": "particle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "گوڵ",
+       "role": "noun"
+      },
+      {
+       "text": "ە",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "زۆر",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "جوان",
+       "role": "adjective"
+      },
+      {
+       "text": "ە",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "fa": "این گل خیلی زیباست.",
+      "en": "This flower is very beautiful."
+     },
+     "literal": {
+      "fa": "این گل-ـه خیلی زیبا-ست",
+      "en": "this flower very beautiful-is"
+     }
+    },
+    {
+     "id": "s.ckb.mang-gewre",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "مانگ",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "گەورە",
+       "role": "adjective"
+      },
+      {
+       "text": "یە",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "fa": "ماه بزرگ است.",
+      "en": "The moon is big."
+     },
+     "note": {
+      "fa": "پس از کلمهٔ مختوم به مصوت، «است» به شکل یە درمی‌آید.",
+      "en": "After a vowel: یە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ck4.listen.mang",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام کلمه؟",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "مانگ",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مانگ",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ماڵ",
+       "lang": "ckb",
+       "why": {
+        "fa": "ماڵ «maḷ» (خانه) خوانده می‌شود؛ آخرش لِ ستبر است.",
+        "en": "That is maḷ."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "مانگ = mang = ماه.",
+      "en": "moon."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ck4.read.g",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "fa": "کدام حرف g است؟",
+      "en": "Which letter is g?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "گ",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ک",
+       "lang": "ckb",
+       "why": {
+        "fa": "یک سرکش: ک (k). در g سرکش دوم هست.",
+        "en": "One stroke: k."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ڵ",
+       "lang": "ckb",
+       "why": {
+        "fa": "این لِ ستبر (ł) است.",
+        "en": "Dark l."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "گ = g.",
+      "en": "گ = g."
+     }
+    },
+    {
+     "id": "ck4.read.zor",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "زۆر",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "fa": "این کلمه یعنی چه؟",
+      "en": "What does it mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خیلی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "زور، نیرو",
+       "lang": "fa",
+       "why": {
+        "fa": "در سورانی معنایش «خیلی» است، نه «نیرو».",
+        "en": "False friend."
+       }
+      },
+      {
+       "id": "c",
+       "text": "بزرگ",
+       "lang": "fa",
+       "why": {
+        "fa": "بزرگ گەورە است.",
+        "en": "Big is گەورە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "زۆر = zor = خیلی.",
+      "en": "very."
+     }
+    },
+    {
+     "id": "ck4.translit.cwan",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "stimulus": {
+      "text": "جوان",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "fa": "با حروف لاتین بنویس.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "cwan"
+     ],
+     "nearMisses": [
+      {
+       "answer": "çwan",
+       "why": {
+        "fa": "زیر حرف اول یک نقطه است: ج = c. چ (ç) سه نقطه دارد.",
+        "en": "One dot: c."
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "ج (c) + و (w) + ا (a) + ن (n) = cwan.",
+      "en": "cwan."
+     }
+    },
+    {
+     "id": "ck4.build.pyaw",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "ckb",
+     "prompt": {
+      "fa": "کلمهٔ «مرد» را بنویس: pyaw.",
+      "en": "Write 'man': pyaw."
+     },
+     "tiles": [
+      "و",
+      "ی",
+      "پ",
+      "ا",
+      "ب"
+     ],
+     "answers": [
+      [
+       "پ",
+       "ی",
+       "ا",
+       "و"
+      ]
+     ],
+     "explanation": {
+      "fa": "پ + ی + ا + و = پیاو. ب یک نقطه دارد (b).",
+      "en": "پیاو."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار",
+    "en": "Speaking"
+   },
+   "intro": {
+    "fa": "جمله را با تلفظ لاتین بخوان و ضبط کن: Em guḷe zor cwane.",
+    "en": "Read it aloud: Em guḷe zor cwane."
+   },
+   "prompts": [
+    {
+     "text": "ئەم گوڵە زۆر جوانە.",
+     "lang": "ckb",
+     "translation": {
+      "fa": "Em guḷe zor cwane. — این گل خیلی زیباست.",
+      "en": "This flower is very beautiful."
+     }
+    },
+    {
+     "text": "مانگ گەورەیە.",
+     "lang": "ckb",
+     "translation": {
+      "fa": "Mang gewreye. — ماه بزرگ است.",
+      "en": "The moon is big."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به سورانی",
+    "en": "Turkish → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ck4.tt.gewre",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "بزرگ",
+      "lang": "fa"
+     },
+     "prompt": {
+      "fa": "معادل سورانی کدام است؟",
+      "en": "Which is the Sorani word?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "گەورە",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "کەورە",
+       "lang": "ckb",
+       "why": {
+        "fa": "حرف اول ک با یک سرکش است (k)؛ کلمهٔ بزرگ با g آغاز می‌شود: گ.",
+        "en": "Needs گ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "جوان",
+       "lang": "ckb",
+       "why": {
+        "fa": "جوان یعنی زیبا.",
+        "en": "جوان = beautiful."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "بزرگ = گەورە (gewre).",
+      "en": "big."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از سورانی به فارسی",
+    "en": "Sorani → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ck4.ts.sentence",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_source",
+     "lang": "fa",
+     "stimulus": {
+      "text": "ئەم گوڵە زۆر جوانە.",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "fa": "به فارسی ترجمه کن.",
+      "en": "Translate into Turkish."
+     },
+     "answers": [
+      "این گل خیلی زیباست.",
+      "این گل خیلی زیبا است.",
+      "این گل خیلی قشنگ است.",
+      "این گل بسیار زیباست."
+     ],
+     "nearMisses": [
+      {
+       "answer": "این گل به زور زیباست.",
+       "why": {
+        "fa": "زۆر یعنی «خیلی».",
+        "en": "زۆر = very."
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "ئەم (این) گوڵە (گل) زۆر (خیلی) جوانە (زیباست).",
+      "en": "This flower is very beautiful."
+     }
+    },
+    {
+     "id": "ck4.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جور کن.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "پیاو",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "مرد",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "فڕۆکە",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "هواپیما",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "مانگ",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "ماه",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "گوڵ",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "گل",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "پیاو مرد، فڕۆکە هواپیما، مانگ ماه، گوڵ گل.",
+      "en": "man, plane, moon, flower."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "fa": "ارزیابی",
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "ck4.a.p",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "fa": "کدام حرف صدای p را نشان می‌دهد؟",
+      "en": "Which letter is p?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پ",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ب",
+       "lang": "ckb",
+       "why": {
+        "fa": "یک نقطه: b.",
+        "en": "One dot: b."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ت",
+       "lang": "ckb",
+       "why": {
+        "fa": "نقطه‌ها بالا: t.",
+        "en": "Dots above: t."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "پ: سه نقطه زیر.",
+      "en": "پ."
+     }
+    },
+    {
+     "id": "ck4.a.zor-tf",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "درست یا نادرست؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "fa": "زۆر در سورانی فقط به معنای «زور، نیرو» است.",
+      "en": "Sorani زۆر means 'difficult'."
+     },
+     "answer": false,
+     "explanation": {
+      "fa": "نادرست. معنای اصلی‌اش «خیلی، بسیار» است: زۆر جوانە = خیلی زیباست.",
+      "en": "False: very."
+     }
+    },
+    {
+     "id": "ck4.a.copula",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "stimulus": {
+      "text": "ماه بزرگ است.",
+      "lang": "fa"
+     },
+     "prompt": {
+      "fa": "کدام جملهٔ سورانی درست است؟",
+      "en": "Which is correct?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مانگ گەورەیە.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "مانگ گەورەە.",
+       "lang": "ckb",
+       "why": {
+        "fa": "گەورە به مصوت ختم می‌شود، پس «است» یە می‌شود نه ە.",
+        "en": "After a vowel: یە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "گەورە مانگ.",
+       "lang": "ckb",
+       "why": {
+        "fa": "فقط ترتیب عوض شده و «است» جا افتاده.",
+        "en": "Wrong order, no copula."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "مانگ گەورەیە = ماه بزرگ است.",
+      "en": "The moon is big."
+     }
+    },
+    {
+     "id": "ck4.a.translit-mang",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "stimulus": {
+      "text": "مانگ",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "fa": "با حروف لاتین بنویس.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "mang"
+     ],
+     "explanation": {
+      "fa": "م + ا + ن + گ = mang.",
+      "en": "mang."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "fa": "آفرین: ۳۳ حرف الفبای سورانی را کامل کردی.",
+     "en": "All 33 letters done."
+    },
+    {
+     "fa": "فرق نقطه/سرکش: ب/پ، ج/چ، ف/ڤ، ک/گ.",
+     "en": "Dot and stroke contrasts."
+    },
+    {
+     "fa": "ئەم ... ـە = این ...؛ پس از مصوت «است» = یە.",
+     "en": "ئەم ... ـە; یە after vowels."
+    },
+    {
+     "fa": "زۆر = خیلی؛ و = w، ڤ = v.",
+     "en": "False friend: زۆر."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Soranî kursunun (tr-ckb) yapısı ve Soranî içeriği temel alındı; açıklamalar Farsça konuşan öğrenciye göre yeniden yazıldı (iki İran dili: aynı yazı ama Soranîde ünlüler yazılır, yeni harfler ڕ ڵ ێ ۆ ە ڤ, و = w; Farsçada birleşen ح/ه, ع, غ/ق Soranîde ayrı; izafe -î ↔ -e; دە- ↔ می‌; gelecek eki yok; ergatif geçmiş). Farsça açıklamalar bir Farsça öğretmenince, Soranî–Farsça karşılaştırmalar bir Soranî öğretmenince gözden geçirilmeli."
+ }
+}

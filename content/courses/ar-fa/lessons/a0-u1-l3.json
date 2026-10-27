@@ -1,0 +1,920 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-fa.a0.u1.l3",
+ "courseId": "ar-fa",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "حروف تُنطق صوتًا واحدًا والحروف الأخيرة",
+  "en": "Several letters, one sound — and the last letters"
+ },
+ "objective": {
+  "ar": "أن تعرف عائلات الحروف التي تُنطق في الفارسية صوتًا واحدًا (s: ث س ص؛ z: ذ ز ض ظ؛ t: ت ط؛ h: ح ه؛ gh: غ ق)، وأن تتعلم ج خ ع ف، وتُكمل الأبجدية الفارسية.",
+  "en": "Learn the letter families that share a sound in Persian and complete the alphabet."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف أن ث وس وص تُقرأ كلها «s» في الفارسية.",
+   "en": "ث س ص all read s."
+  },
+  {
+   "ar": "أعرف أن هذه الحروف تظهر غالبًا في كلمات عربية الأصل.",
+   "en": "They mostly appear in Arabic loans."
+  },
+  {
+   "ar": "أعرف حروف الأبجدية الفارسية الاثنين والثلاثين كلها.",
+   "en": "I know all 32 letters."
+  }
+ ],
+ "estimatedMinutes": 30,
+ "difficulty": 3,
+ "prerequisites": [
+  "ar-fa.a0.u1.l2"
+ ],
+ "targetLetters": [
+  "fa-se",
+  "fa-sad",
+  "fa-zal",
+  "fa-zad",
+  "fa-za",
+  "fa-ta",
+  "fa-he",
+  "fa-gh",
+  "fa-q",
+  "fa-ain",
+  "fa-j",
+  "fa-kh",
+  "fa-f"
+ ],
+ "targetWords": [
+  "fa.sobh",
+  "fa.sabet",
+  "fa.zorrat",
+  "fa.zaif",
+  "fa.zohr",
+  "fa.tala",
+  "fa.hammam",
+  "fa.ghaza",
+  "fa.ghand",
+  "fa.eshgh",
+  "fa.jan",
+  "fa.khub",
+  "fa.farda"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ar": "حروف خاصة بالفارسية پ چ ژ گ؛ ک وی الفارسيتان؛ الهاء الأخيرة = e.",
+     "en": "Persian-specific letters."
+    },
+    {
+     "ar": "این ... است = هذا ....",
+     "en": "in ... ast."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "صوت واحد وحروف عدّة",
+    "en": "One sound, several letters"
+   },
+   "paragraphs": [
+    {
+     "ar": "أخذت الفارسية الكلمات العربية بإملائها العربي، لكن بعض أصوات العربية غير موجود في الفارسية؛ فتُقرأ حروف مختلفة بصوت واحد:",
+     "en": "Persian kept Arabic spellings but merged some sounds."
+    },
+    {
+     "ar": "s: ث، س، ص — z: ذ، ز، ض، ظ — t: ت، ط — h: ح، ه — gh: غ، ق (في فارسية إيران كلاهما صوت واحد قريب من الغين).",
+     "en": "s, z, t, h, gh families."
+    },
+    {
+     "ar": "أنت تكتب هذه الكلمات صحيحة وتعرف أصلها؛ المهم أن تتعلم نطقها الفارسي: ثابت = sâbet (لا thâbit)، ضعیف = za'if، طلا = talâ، حمام = hammâm بهاء خفيفة. لا تُفخّم ولا تُحلّق في الفارسية!",
+     "en": "Like Ottoman Turkish spelling."
+    },
+    {
+     "ar": "ع في الفارسية غالبًا وقفة قصيرة أو لا تُسمع أصلًا: عشق (eshq). أما ج (j)، خ (x)، ف (f) فأصوات تعرفها.",
+     "en": "ع is a slight pause or silent; ج خ ف are familiar."
+    }
+   ],
+   "callout": {
+    "ar": "تلميح: إذا كانت الكلمة عربية الأصل (صبح، ثابت، ضعیف، حمام، عشق)، فاكتبها بإملائها العربي وانطقها بالحروف الفارسية البسيطة.",
+    "en": "Familiar Turkish word → likely an Arabic letter."
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "ar": "عائلات الحروف",
+    "en": "Letter families"
+   },
+   "letters": [
+    {
+     "letterId": "fa-se",
+     "relation": "similar",
+     "note": {
+      "ar": "تُقرأ s (لا th كما في العربية): ثابت (sâbet، ثابت).",
+      "en": "Read s."
+     },
+     "words": [
+      "fa.sabet"
+     ]
+    },
+    {
+     "letterId": "fa-sad",
+     "relation": "similar",
+     "note": {
+      "ar": "تُقرأ s بلا تفخيم: صبح (sobh، صباح).",
+      "en": "Read s."
+     },
+     "words": [
+      "fa.sobh"
+     ]
+    },
+    {
+     "letterId": "fa-zal",
+     "relation": "similar",
+     "note": {
+      "ar": "تُقرأ z (لا dh): ذرت (zorrat، ذُرة).",
+      "en": "Read z."
+     },
+     "words": [
+      "fa.zorrat"
+     ]
+    },
+    {
+     "letterId": "fa-zad",
+     "relation": "similar",
+     "note": {
+      "ar": "تُقرأ z (لا ضاد): ضعیف (za'if، ضعيف).",
+      "en": "Read z."
+     },
+     "words": [
+      "fa.zaif"
+     ]
+    },
+    {
+     "letterId": "fa-za",
+     "relation": "similar",
+     "note": {
+      "ar": "تُقرأ z (لا ظاء): ظهر (zohr، ظُهر).",
+      "en": "Read z."
+     },
+     "words": [
+      "fa.zohr"
+     ]
+    },
+    {
+     "letterId": "fa-ta",
+     "relation": "similar",
+     "note": {
+      "ar": "تُقرأ t بلا تفخيم: طلا (talâ، ذهب).",
+      "en": "Read t."
+     },
+     "words": [
+      "fa.tala"
+     ]
+    },
+    {
+     "letterId": "fa-he",
+     "relation": "similar",
+     "note": {
+      "ar": "تُقرأ h خفيفة (كالهاء): حمام (hammâm، حمّام).",
+      "en": "Read h."
+     },
+     "words": [
+      "fa.hammam"
+     ]
+    },
+    {
+     "letterId": "fa-gh",
+     "relation": "different",
+     "note": {
+      "ar": "صوت قريب من الغين: غذا (ghazâ، طعام).",
+      "en": "Uvular gh."
+     },
+     "words": [
+      "fa.ghaza"
+     ]
+    },
+    {
+     "letterId": "fa-q",
+     "relation": "different",
+     "note": {
+      "ar": "تُقرأ كالغين: قند (ghand، سكّر مكعّب).",
+      "en": "Same as غ."
+     },
+     "words": [
+      "fa.ghand"
+     ]
+    },
+    {
+     "letterId": "fa-ain",
+     "relation": "different",
+     "note": {
+      "ar": "غالبًا وقفة قصيرة: عشق (eshq، عشق).",
+      "en": "Pause or silent."
+     },
+     "words": [
+      "fa.eshgh"
+     ]
+    },
+    {
+     "letterId": "fa-j",
+     "relation": "same",
+     "note": {
+      "ar": "كالجيم العربية: جان (jân، روح، عزيزي).",
+      "en": "c."
+     },
+     "words": [
+      "fa.jan"
+     ]
+    },
+    {
+     "letterId": "fa-kh",
+     "relation": "new",
+     "note": {
+      "ar": "كالخاء العربية: خوب (xub، جيد).",
+      "en": "x."
+     },
+     "words": [
+      "fa.khub"
+     ]
+    },
+    {
+     "letterId": "fa-f",
+     "relation": "same",
+     "note": {
+      "ar": "كالفاء العربية: فردا (fardâ، غدًا).",
+      "en": "f."
+     },
+     "words": [
+      "fa.farda"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anatomy",
+   "type": "word_anatomy",
+   "slot": "audio",
+   "title": {
+    "ar": "من الحروف إلى الكلمة",
+    "en": "From letters to words"
+   },
+   "intro": {
+    "ar": "اقرأ من اليمين إلى اليسار؛ أكمل الحركات القصيرة.",
+    "en": "Read right to left."
+   },
+   "words": [
+    {
+     "entryId": "fa.sobh",
+     "letters": [
+      "fa-sad",
+      "fa-b",
+      "fa-he"
+     ],
+     "note": {
+      "ar": "s(o)bh: ص = s، ح = h.",
+      "en": "s-o-b-h."
+     }
+    },
+    {
+     "entryId": "fa.jan",
+     "letters": [
+      "fa-j",
+      "fa-alef",
+      "fa-n"
+     ],
+     "note": {
+      "ar": "jân: «روح، عزيزي».",
+      "en": "jân → can."
+     }
+    },
+    {
+     "entryId": "fa.eshgh",
+     "letters": [
+      "fa-ain",
+      "fa-sh",
+      "fa-q"
+     ],
+     "note": {
+      "ar": "ع + ش + ق = eshq (عشق).",
+      "en": "ešq."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.sobh"
+    },
+    {
+     "entryId": "fa.sabet"
+    },
+    {
+     "entryId": "fa.zorrat"
+    },
+    {
+     "entryId": "fa.zaif"
+    },
+    {
+     "entryId": "fa.zohr"
+    },
+    {
+     "entryId": "fa.tala"
+    },
+    {
+     "entryId": "fa.hammam"
+    },
+    {
+     "entryId": "fa.ghaza"
+    },
+    {
+     "entryId": "fa.ghand"
+    },
+    {
+     "entryId": "fa.eshgh"
+    },
+    {
+     "entryId": "fa.jan",
+     "note": {
+      "ar": "تُقال للتحبّب: «جانم» = يا عزيزي.",
+      "en": "Turkish can."
+     }
+    },
+    {
+     "entryId": "fa.khub"
+    },
+    {
+     "entryId": "fa.farda"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "الجمل",
+    "en": "Sentences"
+   },
+   "sentences": [
+    {
+     "id": "s.fa.sobh-bexeyr",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "صبح",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بخیر",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "ar": "صباح الخير (sobh bexeyr)",
+      "en": "Good morning"
+     },
+     "literal": {
+      "ar": "صباح بالخير",
+      "en": "morning with good"
+     }
+    },
+    {
+     "id": "s.fa.in-khub-ast",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "خوب",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "هذا جيد. (in xub ast)",
+      "en": "This is good."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "tf3.listen.farda",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ كلمة؟",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "فردا",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فردا",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "غذا",
+       "lang": "fa",
+       "why": {
+        "ar": "غذا تُقرأ «ghazâ» (طعام).",
+        "en": "That is ğazâ."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "فردا = fardâ = غدًا.",
+      "en": "tomorrow."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "tf3.read.s",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ar": "أيّ حرف لا يُقرأ «s» في الفارسية؟",
+      "en": "Which letter is NOT read s?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ش",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ث",
+       "lang": "fa",
+       "why": {
+        "ar": "ث تُقرأ في الفارسية s.",
+        "en": "ث = s."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ص",
+       "lang": "fa",
+       "why": {
+        "ar": "ص تُقرأ في الفارسية s.",
+        "en": "ص = s."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "ش = sh. أما ث وس وص فثلاثتها s.",
+      "en": "ش = sh."
+     }
+    },
+    {
+     "id": "tf3.translit.zaif",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "stimulus": {
+      "text": "ضعیف",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ar": "اكتب بالحروف اللاتينية.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "za'if",
+      "zaif",
+      "zaʿif",
+      "za’if"
+     ],
+     "explanation": {
+      "ar": "ض (z) + ع (وقفة قصيرة) + ی (î) + ف (f) = za'if (ضعيف).",
+      "en": "za'if."
+     }
+    },
+    {
+     "id": "tf3.build.jan",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "fa",
+     "prompt": {
+      "ar": "اكتب كلمة «جان» بالفارسية: jân.",
+      "en": "Write jân."
+     },
+     "tiles": [
+      "ن",
+      "ا",
+      "ج",
+      "چ"
+     ],
+     "answers": [
+      [
+       "ج",
+       "ا",
+       "ن"
+      ]
+     ],
+     "explanation": {
+      "ar": "ج + ا + ن = جان. چ بثلاث نقاط (ch).",
+      "en": "جان."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "استمع وكرّر وسجّل.",
+    "en": "Listen, repeat, record."
+   },
+   "prompts": [
+    {
+     "text": "صبح بخیر",
+     "lang": "fa",
+     "translation": {
+      "ar": "sobh bexeyr — صباح الخير",
+      "en": "Good morning"
+     }
+    },
+    {
+     "text": "این خوب است.",
+     "lang": "fa",
+     "translation": {
+      "ar": "in xub ast — هذا جيد.",
+      "en": "This is good."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الفارسية",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "tf3.tt.sobh",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "صباح",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أيّ كتابة فارسية صحيحة؟",
+      "en": "Which spelling?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صبح",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سبح",
+       "lang": "fa",
+       "why": {
+        "ar": "النطق سيكون واحدًا، لكن الكلمة عربية الأصل فتُكتب بالصاد.",
+        "en": "Spelt with ص."
+       }
+      },
+      {
+       "id": "c",
+       "text": "صبه",
+       "lang": "fa",
+       "why": {
+        "ar": "الحاء في آخرها هنا ح؛ والهاء في آخر الكلمة تُقرأ غالبًا e.",
+        "en": "Final h is ح."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "صباح = صبح (sobh).",
+      "en": "sobh."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الفارسية إلى العربية",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "tf3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "طابِق.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "عشق",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "عشق",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "حمام",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "حمّام",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "خوب",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "جيد",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "فردا",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "غدًا",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "عشق عشق، حمام حمّام، خوب جيد، فردا غدًا.",
+      "en": "love, bath, good, tomorrow."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "tf3.a.z",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ar": "أيّ عائلة حروف تُقرأ «z» في الفارسية؟",
+      "en": "Which family is read z?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ذ ز ض ظ",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ث س ص",
+       "lang": "fa",
+       "why": {
+        "ar": "هذه تُقرأ s.",
+        "en": "These are s."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ت ط",
+       "lang": "fa",
+       "why": {
+        "ar": "هذه تُقرأ t.",
+        "en": "These are t."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "ذ ز ض ظ = z.",
+      "en": "z family."
+     }
+    },
+    {
+     "id": "tf3.a.arabic-tf",
+     "type": "true_false",
+     "skill": "reading",
+     "prompt": {
+      "ar": "صح أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "تُقرأ ث في الفارسية «th» كما في العربية.",
+      "en": "Persian ث is read th."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ. تُقرأ في الفارسية s.",
+      "en": "False: s."
+     }
+    },
+    {
+     "id": "tf3.a.jan",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "جان",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ar": "ماذا تعني هذه الكلمة؟",
+      "en": "Which Turkish word comes from it?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "روح، عزيزي",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "جرس",
+       "lang": "ar",
+       "why": {
+        "ar": "الحرف الأول ج بنقطة واحدة (j)؛ وچ بثلاث نقاط.",
+        "en": "ج = c."
+       }
+      },
+      {
+       "id": "c",
+       "text": "خان",
+       "lang": "ar",
+       "why": {
+        "ar": "«خان» تُكتب بالخاء.",
+        "en": "That would be خان."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "جان (jân) = روح؛ عزيزي.",
+      "en": "can."
+     }
+    },
+    {
+     "id": "tf3.a.translit-xub",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "stimulus": {
+      "text": "خوب",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ar": "اكتب بالحروف اللاتينية.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "xub",
+      "khub",
+      "xûb",
+      "khoob"
+     ],
+     "nearMisses": [
+      {
+       "answer": "hub",
+       "why": {
+        "ar": "الحرف الأول خ (x)، لا ه ولا ح.",
+        "en": "It is x."
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "خ (x) + و (û) + ب (b) = xub (جيد).",
+      "en": "xub."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "تهانينا: رأيت الحروف الاثنين والثلاثين للأبجدية الفارسية.",
+     "en": "All 32 letters done."
+    },
+    {
+     "ar": "s: ث س ص · z: ذ ز ض ظ · t: ت ط · h: ح ه · gh: غ ق.",
+     "en": "Letter families."
+    },
+    {
+     "ar": "الكلمات العربية في الفارسية تُكتب بإملائها العربي وتُنطق بلا تفخيم ولا أصوات حلقية.",
+     "en": "Turkish loans help."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Farsça kursunun (tr-fa) yapısı ve Farsça içeriği temel alındı; açıklamalar Arapça konuşan öğrenciye göre yeniden yazıldı (aynı yazı + پ چ ژ گ, ک/ی ↔ ك/ي, Farsçada birleşen Arapça sesler, Arapça alıntılar ve Arapçadaki Farsça alıntılar, fiil sonda, cinsiyet yok, sayıdan sonra tekil). Arapça açıklamalar bir Arapça öğretmenince, Farsça–Arapça karşılaştırmalar bir Farsça öğretmenince gözden geçirilmeli."
+ }
+}

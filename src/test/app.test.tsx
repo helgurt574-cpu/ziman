@@ -154,13 +154,13 @@ describe('ekranlar ve erişilebilirlik', () => {
     expect(await a11y(view.container)).toEqual([]);
   }, 90_000);
 
-  it('kurs kataloğu 30 yönü gösterir; içeriksiz kurslar "hazırlanıyor" olarak işaretlidir', async () => {
+  it('kurs kataloğu 30 yönü gösterir; hepsinde içerik var, "hazırlanıyor" kartı kalmadı', async () => {
     const { view } = await startWith('tr', 'tr', 'tr-kmr', '#/courses');
     await screen.findByRole('heading', { name: 'Bütün kurslar' });
     const cells = view.container.querySelectorAll('.pair-cell');
     expect(cells).toHaveLength(30);
-    expect(view.container.querySelectorAll('.pair-cell.available')).toHaveLength(22);
-    expect(view.container.querySelectorAll('.pair-cell.planned')).toHaveLength(8);
+    expect(view.container.querySelectorAll('.pair-cell.available')).toHaveLength(30);
+    expect(view.container.querySelectorAll('.pair-cell.planned')).toHaveLength(0);
   });
 
   it('içeriği olmayan seviyeler tamamlanmış gibi gösterilmez', async () => {

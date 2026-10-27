@@ -1,0 +1,920 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-fa.a0.u1.l3",
+ "courseId": "kmr-fa",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "kmr": "Tîpên ku heman dengî dinivîsin û tîpên dawî",
+  "en": "Several letters, one sound — and the last letters"
+ },
+ "objective": {
+  "kmr": "Malbatên tîpan ên ku di farisî de heman dengî nîşan didin (s: ث س ص; z: ذ ز ض ظ; t: ت ط; h: ح ه; ẍ: غ ق) nas bike, tîpên ج خ ع ف hîn bibe û alfabeya farisî temam bike.",
+  "en": "Learn the letter families that share a sound in Persian and complete the alphabet."
+ },
+ "outcomes": [
+  {
+   "kmr": "Dizanim ku di farisî de ث، س، ص her sê jî 's' tên xwendin.",
+   "en": "ث س ص all read s."
+  },
+  {
+   "kmr": "Dizanim ku ev tîp bi piranî di peyvên bi koka erebî de xuya dikin.",
+   "en": "They mostly appear in Arabic loans."
+  },
+  {
+   "kmr": "Hemû 32 tîpên alfabeya farisî nas dikim.",
+   "en": "I know all 32 letters."
+  }
+ ],
+ "estimatedMinutes": 30,
+ "difficulty": 3,
+ "prerequisites": [
+  "kmr-fa.a0.u1.l2"
+ ],
+ "targetLetters": [
+  "fa-se",
+  "fa-sad",
+  "fa-zal",
+  "fa-zad",
+  "fa-za",
+  "fa-ta",
+  "fa-he",
+  "fa-gh",
+  "fa-q",
+  "fa-ain",
+  "fa-j",
+  "fa-kh",
+  "fa-f"
+ ],
+ "targetWords": [
+  "fa.sobh",
+  "fa.sabet",
+  "fa.zorrat",
+  "fa.zaif",
+  "fa.zohr",
+  "fa.tala",
+  "fa.hammam",
+  "fa.ghaza",
+  "fa.ghand",
+  "fa.eshgh",
+  "fa.jan",
+  "fa.khub",
+  "fa.farda"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "kmr": "پ چ ژ گ taybetî farisî ne; ک û ی yên farisî; ه ya dawiyê = e.",
+     "en": "Persian-specific letters."
+    },
+    {
+     "kmr": "این ... است = ev ... e.",
+     "en": "in ... ast."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Yek deng, çend tîp",
+    "en": "One sound, several letters"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Farisî peyvên erebî bi nivîsa wan a erebî re wergirtine. Lê hin dengên erebî di farisî de tune ne; ji ber vê tîpên cuda bi heman dengî tên xwendin:",
+     "en": "Persian kept Arabic spellings but merged some sounds."
+    },
+    {
+     "kmr": "s: ث، س، ص — z: ذ، ز، ض، ظ — t: ت، ط — h: ح، ه — ẍ/q: غ، ق (di farisiya Îranê de her du wek hev in, dengekî nêzîkî qirikê).",
+     "en": "s, z, t, h, gh families."
+    },
+    {
+     "kmr": "Ji bo axêverê kurmancî ev rewş nas e: kurmancî jî van peyvan bi tîpekê dinivîse (sibeh, sabit, zeîf). Lê di farisî de divê tu nivîsa wan a erebî bi naskirina peyvê hîn bibî. Hişyar: kurmancî q û ẍ ji hev cuda dike, farisî na.",
+     "en": "Like Ottoman Turkish spelling."
+    },
+    {
+     "kmr": "ع di farisî de bi gelemperî rawestaneke kurt e an qet nayê bihîstin: عشق (ešq, eşq). ج (c), خ (x, wek x ya kurmancî), ف (f) dengên nas in.",
+     "en": "ع is a slight pause or silent; ج خ ف are familiar."
+    }
+   ],
+   "callout": {
+    "kmr": "Şîret: heke peyv di kurmancî de jî hebe (sibeh, sabit, zeîf, hemam, eşq), di farisî de bi îhtimaleke mezin bi koka erebî ye û bi yek ji van tîpên 'taybet' tê nivîsandin.",
+    "en": "Familiar Turkish word → likely an Arabic letter."
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "kmr": "Malbatên tîpan",
+    "en": "Letter families"
+   },
+   "letters": [
+    {
+     "letterId": "fa-se",
+     "relation": "similar",
+     "note": {
+      "kmr": "s tê xwendin (ne th ya erebî): ثابت (sâbet, sabit).",
+      "en": "Read s."
+     },
+     "words": [
+      "fa.sabet"
+     ]
+    },
+    {
+     "letterId": "fa-sad",
+     "relation": "similar",
+     "note": {
+      "kmr": "s tê xwendin: صبح (sobh, sibeh).",
+      "en": "Read s."
+     },
+     "words": [
+      "fa.sobh"
+     ]
+    },
+    {
+     "letterId": "fa-zal",
+     "relation": "similar",
+     "note": {
+      "kmr": "z tê xwendin: ذرت (zorrat, garis).",
+      "en": "Read z."
+     },
+     "words": [
+      "fa.zorrat"
+     ]
+    },
+    {
+     "letterId": "fa-zad",
+     "relation": "similar",
+     "note": {
+      "kmr": "z tê xwendin: ضعیف (za'if, zeîf).",
+      "en": "Read z."
+     },
+     "words": [
+      "fa.zaif"
+     ]
+    },
+    {
+     "letterId": "fa-za",
+     "relation": "similar",
+     "note": {
+      "kmr": "z tê xwendin: ظهر (zohr, nîvro).",
+      "en": "Read z."
+     },
+     "words": [
+      "fa.zohr"
+     ]
+    },
+    {
+     "letterId": "fa-ta",
+     "relation": "similar",
+     "note": {
+      "kmr": "t tê xwendin: طلا (talâ, zêr).",
+      "en": "Read t."
+     },
+     "words": [
+      "fa.tala"
+     ]
+    },
+    {
+     "letterId": "fa-he",
+     "relation": "similar",
+     "note": {
+      "kmr": "h tê xwendin (wek ه): حمام (hammâm, hemam).",
+      "en": "Read h."
+     },
+     "words": [
+      "fa.hammam"
+     ]
+    },
+    {
+     "letterId": "fa-gh",
+     "relation": "different",
+     "note": {
+      "kmr": "Dengê ẍ/q yê nêzîkî qirikê: غذا (ğazâ, xwarin).",
+      "en": "Uvular gh."
+     },
+     "words": [
+      "fa.ghaza"
+     ]
+    },
+    {
+     "letterId": "fa-q",
+     "relation": "different",
+     "note": {
+      "kmr": "Wek غ tê xwendin: قند (ğand, qend).",
+      "en": "Same as غ."
+     },
+     "words": [
+      "fa.ghand"
+     ]
+    },
+    {
+     "letterId": "fa-ain",
+     "relation": "different",
+     "note": {
+      "kmr": "Pir caran rawestaneke kurt: عشق (ešq, eşq).",
+      "en": "Pause or silent."
+     },
+     "words": [
+      "fa.eshgh"
+     ]
+    },
+    {
+     "letterId": "fa-j",
+     "relation": "same",
+     "note": {
+      "kmr": "Wek c ya kurmancî: جان (jân, can).",
+      "en": "c."
+     },
+     "words": [
+      "fa.jan"
+     ]
+    },
+    {
+     "letterId": "fa-kh",
+     "relation": "new",
+     "note": {
+      "kmr": "Wek x ya kurmancî: خوب (xub, baş).",
+      "en": "x."
+     },
+     "words": [
+      "fa.khub"
+     ]
+    },
+    {
+     "letterId": "fa-f",
+     "relation": "same",
+     "note": {
+      "kmr": "Wek f ya kurmancî: فردا (fardâ, sibê).",
+      "en": "f."
+     },
+     "words": [
+      "fa.farda"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anatomy",
+   "type": "word_anatomy",
+   "slot": "audio",
+   "title": {
+    "kmr": "Ji tîpan ber bi peyvê",
+    "en": "From letters to words"
+   },
+   "intro": {
+    "kmr": "Ji rastê ber bi çepê bixwîne; dengdêrên kurt ên nenivîsandî temam bike.",
+    "en": "Read right to left."
+   },
+   "words": [
+    {
+     "entryId": "fa.sobh",
+     "letters": [
+      "fa-sad",
+      "fa-b",
+      "fa-he"
+     ],
+     "note": {
+      "kmr": "s(o)bh: ص = s, ح = h.",
+      "en": "s-o-b-h."
+     }
+    },
+    {
+     "entryId": "fa.jan",
+     "letters": [
+      "fa-j",
+      "fa-alef",
+      "fa-n"
+     ],
+     "note": {
+      "kmr": "jân → 'can' a kurmancî.",
+      "en": "jân → can."
+     }
+    },
+    {
+     "entryId": "fa.eshgh",
+     "letters": [
+      "fa-ain",
+      "fa-sh",
+      "fa-q"
+     ],
+     "note": {
+      "kmr": "ع + ش + ق = ešq (eşq).",
+      "en": "ešq."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyv",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.sobh"
+    },
+    {
+     "entryId": "fa.sabet"
+    },
+    {
+     "entryId": "fa.zorrat"
+    },
+    {
+     "entryId": "fa.zaif"
+    },
+    {
+     "entryId": "fa.zohr"
+    },
+    {
+     "entryId": "fa.tala"
+    },
+    {
+     "entryId": "fa.hammam"
+    },
+    {
+     "entryId": "fa.ghaza"
+    },
+    {
+     "entryId": "fa.ghand"
+    },
+    {
+     "entryId": "fa.eshgh"
+    },
+    {
+     "entryId": "fa.jan",
+     "note": {
+      "kmr": "'Can, canê min' a kurmancî ji vir e.",
+      "en": "Turkish can."
+     }
+    },
+    {
+     "entryId": "fa.khub"
+    },
+    {
+     "entryId": "fa.farda"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Hevok",
+    "en": "Sentences"
+   },
+   "sentences": [
+    {
+     "id": "s.fa.sobh-bexeyr",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "صبح",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بخیر",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "kmr": "Sibeh baş (sobh bexeyr)",
+      "en": "Good morning"
+     },
+     "literal": {
+      "kmr": "sibeh bi xêr",
+      "en": "morning with good"
+     }
+    },
+    {
+     "id": "s.fa.in-khub-ast",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "خوب",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "kmr": "Ev baş e. (in xub ast)",
+      "en": "This is good."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "tf3.listen.farda",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv e?",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "فردا",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فردا",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "غذا",
+       "lang": "fa",
+       "why": {
+        "kmr": "غذا 'ğazâ' (xwarin) tê xwendin.",
+        "en": "That is ğazâ."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "فردا = fardâ = sibê.",
+      "en": "tomorrow."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "tf3.read.s",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "kmr": "Kîjan tîp di farisî de 's' NAYÊ xwendin?",
+      "en": "Which letter is NOT read s?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ش",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ث",
+       "lang": "fa",
+       "why": {
+        "kmr": "ث di farisî de s tê xwendin.",
+        "en": "ث = s."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ص",
+       "lang": "fa",
+       "why": {
+        "kmr": "ص di farisî de s tê xwendin.",
+        "en": "ص = s."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "ش = š (ş). ث س ص her sê jî s in.",
+      "en": "ش = sh."
+     }
+    },
+    {
+     "id": "tf3.translit.zaif",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "stimulus": {
+      "text": "ضعیف",
+      "lang": "fa"
+     },
+     "prompt": {
+      "kmr": "Bi tîpên latînî binivîse.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "za'if",
+      "zaif",
+      "zaʿif",
+      "za’if"
+     ],
+     "explanation": {
+      "kmr": "ض (z) + ع (rawestana kurt) + ی (î) + ف (f) = za'if (zeîf).",
+      "en": "za'if."
+     }
+    },
+    {
+     "id": "tf3.build.jan",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "fa",
+     "prompt": {
+      "kmr": "Peyva 'can' bi farisî binivîse: jân.",
+      "en": "Write jân."
+     },
+     "tiles": [
+      "ن",
+      "ا",
+      "ج",
+      "چ"
+     ],
+     "answers": [
+      [
+       "ج",
+       "ا",
+       "ن"
+      ]
+     ],
+     "explanation": {
+      "kmr": "ج + ا + ن = جان. چ sê xal e (č).",
+      "en": "جان."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin",
+    "en": "Speaking"
+   },
+   "intro": {
+    "kmr": "Guhdarî bike, dubare bike û tomar bike.",
+    "en": "Listen, repeat, record."
+   },
+   "prompts": [
+    {
+     "text": "صبح بخیر",
+     "lang": "fa",
+     "translation": {
+      "kmr": "sobh bexeyr — Sibeh baş",
+      "en": "Good morning"
+     }
+    },
+    {
+     "text": "این خوب است.",
+     "lang": "fa",
+     "translation": {
+      "kmr": "in xub ast — Ev baş e.",
+      "en": "This is good."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Ji kurmancî bo farisî",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "tf3.tt.sobh",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "sibeh",
+      "lang": "kmr"
+     },
+     "prompt": {
+      "kmr": "Nivîsa farisî kîjan e?",
+      "en": "Which spelling?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صبح",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سبح",
+       "lang": "fa",
+       "why": {
+        "kmr": "Xwendin dê wek hev bûya, lê ji ber ku ev peyv bi koka erebî ye bi ص tê nivîsandin.",
+        "en": "Spelt with ص."
+       }
+      },
+      {
+       "id": "c",
+       "text": "صبه",
+       "lang": "fa",
+       "why": {
+        "kmr": "h ya dawiyê li vir bi ح tê nivîsandin; ه di dawiya peyvê de pir caran 'e' tê xwendin.",
+        "en": "Final h is ح."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "sibeh = صبح (sobh).",
+      "en": "sobh."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "Ji farisî bo kurmancî",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "tf3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "عشق",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "eşq",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "حمام",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "hemam",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "خوب",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "baş",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "فردا",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "sibê",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "عشق eşq, حمام hemam, خوب baş, فردا sibê.",
+      "en": "love, bath, good, tomorrow."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "kmr": "Nirxandin",
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "tf3.a.z",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "kmr": "Di farisî de kîjan malbata tîpan 'z' tê xwendin?",
+      "en": "Which family is read z?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ذ ز ض ظ",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ث س ص",
+       "lang": "fa",
+       "why": {
+        "kmr": "Ev s tên xwendin.",
+        "en": "These are s."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ت ط",
+       "lang": "fa",
+       "why": {
+        "kmr": "Ev t tên xwendin.",
+        "en": "These are t."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "ذ ز ض ظ = z.",
+      "en": "z family."
+     }
+    },
+    {
+     "id": "tf3.a.arabic-tf",
+     "type": "true_false",
+     "skill": "reading",
+     "prompt": {
+      "kmr": "Rast e an şaş e?",
+      "en": "True or false?"
+     },
+     "statement": {
+      "kmr": "Tîpa ث di farisî de jî wek erebî 'th' tê xwendin.",
+      "en": "Persian ث is read th."
+     },
+     "answer": false,
+     "explanation": {
+      "kmr": "Şaş e. Di farisî de (û di kurmancî de) s tê xwendin.",
+      "en": "False: s."
+     }
+    },
+    {
+     "id": "tf3.a.jan",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "جان",
+      "lang": "fa"
+     },
+     "prompt": {
+      "kmr": "Kîjan peyva kurmancî ji vê peyvê tê?",
+      "en": "Which Turkish word comes from it?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "can",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "çan",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Tîpa pêşîn ج ya bi yek xal e (c). ç ya 'çan' dê چ bûya.",
+        "en": "ج = c."
+       }
+      },
+      {
+       "id": "c",
+       "text": "xan",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Xan dê خان bûya.",
+        "en": "That would be خان."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "جان (jân) → can.",
+      "en": "can."
+     }
+    },
+    {
+     "id": "tf3.a.translit-xub",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "stimulus": {
+      "text": "خوب",
+      "lang": "fa"
+     },
+     "prompt": {
+      "kmr": "Bi tîpên latînî binivîse.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "xub",
+      "khub",
+      "xûb",
+      "khoob"
+     ],
+     "nearMisses": [
+      {
+       "answer": "hub",
+       "why": {
+        "kmr": "Tîpa pêşîn خ (x) e; ne ه ne ح.",
+        "en": "It is x."
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "خ (x) + و (û) + ب (b) = xub (baş).",
+      "en": "xub."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "kmr": "Pîroz be: te 32 tîpên alfabeya farisî dîtin.",
+     "en": "All 32 letters done."
+    },
+    {
+     "kmr": "s: ث س ص · z: ذ ز ض ظ · t: ت ط · h: ح ه · ẍ: غ ق.",
+     "en": "Letter families."
+    },
+    {
+     "kmr": "Peyvên kurmancî sibeh, sabit, zeîf, hemam, eşq, can alîkariya te dikin ku nivîsê bi bîr bînî.",
+     "en": "Turkish loans help."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Farsça kursunun (tr-fa) yapısı ve Farsça içeriği temel alındı; açıklamalar Kurmancî konuşan öğrenciye göre yeniden yazıldı (ortak İran dili kelimeleri, di- ≈ mî-, bi- ≈ be-, ezafe ↔ izafe, Farsça geçmiş zamanın ergatif olmaması). Kurmancî açıklamalar bir Kurmancî öğretmenince, Farsça–Kurmancî karşılaştırmalar bir Farsça öğretmenince gözden geçirilmeli."
+ }
+}

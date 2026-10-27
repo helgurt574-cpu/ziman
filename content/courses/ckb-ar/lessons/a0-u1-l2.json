@@ -1,0 +1,836 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-ar.a0.u1.l2",
+ "courseId": "ckb-ar",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ckb": "ج، ح، خ و د، ذ، ر، ز: هەمان لاشە، خاڵی جیاواز",
+  "en": "ج ح خ and د ذ ر ز: same shape, different dots"
+ },
+ "objective": {
+  "ckb": "فێربوونی دوو خێزانی پیت کە هەمان لاشەیان هەیە (ج ح خ و د ذ / ر ز)؛ جیاکردنەوەی ح لە خ و ذ لە ز؛ خوێندنەوەی یەکەم دەستەواژە دوو وشەییەکان.",
+  "en": "Learn two letter families sharing a shape and read first phrases."
+ },
+ "outcomes": [
+  {
+   "ckb": "پیتەکانی ج (c)، ح (ḥ)، خ (kh) بە خاڵەکانیان جیا دەکەمەوە.",
+   "en": "I can tell ج ح خ apart."
+  },
+  {
+   "ckb": "دەزانم ذ وەک th ی ئینگلیزی لە 'this' ـە، و لە کوردیدا وەک «ز» دەگوترێت.",
+   "en": "I know ذ is /ð/."
+  },
+  {
+   "ckb": "دەزانم د، ذ، ر، ز بە چەپەوە نالکێن.",
+   "en": "I know these four never join left."
+  },
+  {
+   "ckb": "وشەکانی جَمَل، حَلِيب، خُبْز، دَار، ذَهَب، رَجُل، زَيْت دەخوێنمەوە.",
+   "en": "I can read the words."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "ckb-ar.a0.u1.l1"
+ ],
+ "targetLetters": [
+  "ar-j",
+  "ar-hh",
+  "ar-kh",
+  "ar-d",
+  "ar-dh",
+  "ar-r",
+  "ar-z"
+ ],
+ "targetWords": [
+  "ar.jamal",
+  "ar.halib",
+  "ar.khubz",
+  "ar.dar",
+  "ar.dhahab",
+  "ar.rajul",
+  "ar.zayt"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەی پێشوو",
+    "en": "From last lesson"
+   },
+   "points": [
+    {
+     "ckb": "حەرەکەکان: فەتحە = a، کەسرە = i، زەممە = u، سوکوون = بێ بزوێن.",
+     "en": "Harakat."
+    },
+    {
+     "ckb": "ب ت ث ن ي هەمان لاشەیان هەیە؛ خاڵەکان پیت دیاری دەکەن.",
+     "en": "Dots identify letters."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "دوو خێزانی پیت",
+    "en": "Two letter families"
+   },
+   "paragraphs": [
+    {
+     "ckb": "ج ح خ هەمان لاشەن: ح بێ خاڵە، ج یەک خاڵی لە ناوەوە لە خوارەوە هەیە، خ یەک خاڵی لە سەرەوە هەیە — هەروەک کوردی.",
+     "en": "ج ح خ share a shape."
+    },
+    {
+     "ckb": "ج: لە عەرەبیی ستانداردا وەک «ج»ی کوردی. (لە شێوەزاری میسری 'g' دەخوێنرێتەوە.) ح: وەک «ح»ی کوردی (حەوت) — بۆ تۆ ئاسانە! خ: وەک «خ»ی کوردی (خواردن).",
+     "en": "ج = c; ح = tight h; خ = rough x."
+    },
+    {
+     "ckb": "د و ذ خێزانێکن، ر و ز خێزانێکی تر. هەر چواریان بە چەپەوە نالکێن. ذ ئەو th ـە دەنگدارەیە کە سەری زمان لە نێوان ددانەکاندایە (ئینگلیزی 'this'). لە وشە وەرگیراوەکانی کوردیدا دەبێتە «ز»: زیکر.",
+     "en": "د/ذ and ر/ز; ذ = /ð/, Turkish z."
+    },
+    {
+     "ckb": "پەیوەندییەکان: 'دار' (ماڵ، وەک دار السلام)، 'ڕەجول' (پیاو)، 'زەیتوون' (لە هەمان ڕەگی زەیت = ڕۆن).",
+     "en": "Turkish links."
+    }
+   ],
+   "callout": {
+    "ckb": "شەدە: نیشانەی بچووکی ـّ لەسەر پیت نیشان دەدات کە پیتەکە دووجار دەخوێنرێتەوە. لە کوردیشدا دووپاتی هەیە: «ئەللا».",
+    "en": "Shadda doubles a consonant."
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "ckb": "پیتەکان",
+    "en": "Letters"
+   },
+   "letters": [
+    {
+     "letterId": "ar-j",
+     "relation": "same",
+     "note": {
+      "ckb": "وەک «ج»ی کوردی. خاڵێک لە ناوەوە لە خوارەوە: جَمَل (jamal، وشتر).",
+      "en": "c; dot inside below."
+     },
+     "words": [
+      "ar.jamal"
+     ]
+    },
+    {
+     "letterId": "ar-hh",
+     "relation": "new",
+     "note": {
+      "ckb": "وەک «ح»ی کوردی. بێ خاڵ: حَلِيب (ḥalīb، شیر). لە ه جیای بکەرەوە.",
+      "en": "Strong h; no dot."
+     },
+     "words": [
+      "ar.halib"
+     ]
+    },
+    {
+     "letterId": "ar-kh",
+     "relation": "new",
+     "note": {
+      "ckb": "وەک «خ»ی کوردی. خاڵێک لە سەرەوە: خُبْز (khubz، نان).",
+      "en": "kh; dot above."
+     },
+     "words": [
+      "ar.khubz"
+     ]
+    },
+    {
+     "letterId": "ar-d",
+     "relation": "same",
+     "note": {
+      "ckb": "وەک «د»ی کوردی. بە چەپەوە نالکێت: دَار.",
+      "en": "d; non-joining."
+     },
+     "words": [
+      "ar.dar"
+     ]
+    },
+    {
+     "letterId": "ar-dh",
+     "relation": "new",
+     "note": {
+      "ckb": "th ی دەنگدار (this). خاڵێک لەسەر د: ذَهَب (dhahab، ئاڵتوون).",
+      "en": "/ð/; dot above د."
+     },
+     "words": [
+      "ar.dhahab"
+     ]
+    },
+    {
+     "letterId": "ar-r",
+     "relation": "similar",
+     "note": {
+      "ckb": "وەک «ر»ی کوردی؛ عەرەبی «ڕ»ی جیای نییە. بە چەپەوە نالکێت: رَجُل.",
+      "en": "Trilled r."
+     },
+     "words": [
+      "ar.rajul"
+     ]
+    },
+    {
+     "letterId": "ar-z",
+     "relation": "same",
+     "note": {
+      "ckb": "وەک «ز»ی کوردی. خاڵێک لەسەر ر: زَيْت.",
+      "en": "z; dot above ر."
+     },
+     "words": [
+      "ar.zayt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anatomy",
+   "type": "word_anatomy",
+   "slot": "audio",
+   "title": {
+    "ckb": "لە پیتەوە بۆ وشە",
+    "en": "From letters to words"
+   },
+   "intro": {
+    "ckb": "لە ڕاستەوە بۆ چەپ بیخوێنەوە؛ چاو لە حەرەکەکان بکە.",
+    "en": "Read right to left."
+   },
+   "words": [
+    {
+     "entryId": "ar.khubz",
+     "letters": [
+      "ar-kh",
+      "ar-b",
+      "ar-z"
+     ],
+     "note": {
+      "ckb": "خُ (khu) + بْ (b، سوکوون) + ز (z) = khubz.",
+      "en": "khu-b-z."
+     }
+    },
+    {
+     "entryId": "ar.rajul",
+     "letters": [
+      "ar-r",
+      "ar-j",
+      "ar-l"
+     ],
+     "note": {
+      "ckb": "رَ (ra) + جُ (ju) + ل (l) = rajul. چونکە ر بە چەپەوە نالکێت، ج دووبارە دەست پێدەکات.",
+      "en": "ra-ju-l."
+     }
+    },
+    {
+     "entryId": "ar.dhahab",
+     "letters": [
+      "ar-dh",
+      "ar-h",
+      "ar-b"
+     ],
+     "note": {
+      "ckb": "ذَ (dha) + هَ (ha) + ب (b) = dhahab.",
+      "en": "dha-ha-b."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.jamal"
+    },
+    {
+     "entryId": "ar.halib"
+    },
+    {
+     "entryId": "ar.khubz"
+    },
+    {
+     "entryId": "ar.dar",
+     "note": {
+      "ckb": "'دار' = ماڵ، شوێن.",
+      "en": "Cf. Darülaceze."
+     }
+    },
+    {
+     "entryId": "ar.dhahab"
+    },
+    {
+     "entryId": "ar.rajul",
+     "note": {
+      "ckb": "'ڕیجال' (پیاوان) کۆکەیەتی.",
+      "en": "Turkish rical."
+     }
+    },
+    {
+     "entryId": "ar.zayt",
+     "note": {
+      "ckb": "zayt = ڕۆن؛ zaytūn = زەیتوون.",
+      "en": "zayt = oil."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "یەکەم دەستەواژەکان",
+    "en": "First phrases"
+   },
+   "sentences": [
+    {
+     "id": "s.ar.khubz-wa-halib",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "خُبْز",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "وَ",
+       "role": "particle"
+      },
+      {
+       "text": "حَلِيب",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "ckb": "نان و شیر",
+      "en": "bread and milk"
+     },
+     "note": {
+      "ckb": "وَ (wa، 'و') بە وشەی دوای خۆیەوە دەلکێت.",
+      "en": "wa is written joined to the next word."
+     }
+    },
+    {
+     "id": "s.ar.al-bayt",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الْ",
+       "role": "particle"
+      },
+      {
+       "text": "بَيْت",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "ckb": "ماڵەکە (ناسراو)",
+      "en": "the house"
+     },
+     "note": {
+      "ckb": "الْ (al-) نیشانەی ناسراوییە؛ وەک «ـەکە»ی کوردی، بەڵام لە پێشەوە.",
+      "en": "al- is the definite article."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ta2.read.kh",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ckb": "کامیان پیتی 'kh'ـە؟",
+      "en": "Which letter is kh?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ح",
+       "lang": "ar",
+       "why": {
+        "ckb": "بێ خاڵ: ح (ḥ).",
+        "en": "No dot: ḥ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ج",
+       "lang": "ar",
+       "why": {
+        "ckb": "خاڵ لە ناوەوە، لە خوارەوە: ج (c).",
+        "en": "Dot below: j."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "خ: خاڵێک لە سەرەوە.",
+      "en": "خ: dot above."
+     }
+    },
+    {
+     "id": "ta2.read.dh",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "ذَهَب",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ckb": "چۆن دەخوێنرێتەوە و واتای چییە؟",
+      "en": "How is it read, and what does it mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dhahab — ئاڵتوون",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "dahab — ئاڵتوون",
+       "lang": "ckb",
+       "why": {
+        "ckb": "خاڵ لەسەر پیتی یەکەم هەیە: ذ (dh)، نەک د.",
+        "en": "The first letter is ذ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "dhahab — نان",
+       "lang": "ckb",
+       "why": {
+        "ckb": "خوێندنەوە دروستە بەڵام واتا هەڵەیە: نان خُبْز ـە.",
+        "en": "Right reading, wrong meaning."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "ذَهَب = dhahab = ئاڵتوون.",
+      "en": "gold."
+     }
+    },
+    {
+     "id": "ta2.translit.dar",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ar-Latn",
+     "stimulus": {
+      "text": "دَار",
+      "lang": "ar"
+     },
+     "keyboard": [
+      "ā",
+      "ī",
+      "ū",
+      "ḥ"
+     ],
+     "prompt": {
+      "ckb": "بە پیتی لاتینی بنووسە.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "dār",
+      "dar",
+      "daar"
+     ],
+     "explanation": {
+      "ckb": "د + ا (ā) + ر = dār.",
+      "en": "dār."
+     }
+    },
+    {
+     "id": "ta2.build.khubz",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "ar",
+     "prompt": {
+      "ckb": "وشەی 'نان' بە پیت بنووسە: khubz.",
+      "en": "Write 'bread': khubz."
+     },
+     "tiles": [
+      "ز",
+      "خ",
+      "ح",
+      "ب"
+     ],
+     "answers": [
+      [
+       "خ",
+       "ب",
+       "ز"
+      ]
+     ],
+     "explanation": {
+      "ckb": "خ + ب + ز = خبز. ح بێ خاڵە (ḥ).",
+      "en": "خبز."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ckb": "ئەگەر دەنگی عەرەبی لە ئامێرەکەتدا نییە، بە خوێندنەوەی لاتینی تۆمار بکە. ح و خ زیاد لە پێویست جیا بکەرەوە.",
+    "en": "Use the transliteration; exaggerate ḥ vs kh."
+   },
+   "prompts": [
+    {
+     "text": "حَلِيب — خُبْز",
+     "lang": "ar",
+     "translation": {
+      "ckb": "ḥalīb (ح) — khubz (خ)",
+      "en": "ḥ vs kh"
+     }
+    },
+    {
+     "text": "ذَهَب — زَيْت",
+     "lang": "ar",
+     "translation": {
+      "ckb": "dhahab (زمان لە نێوان ددانەکان) — zayt (ز ی سادە)",
+      "en": "dh vs z"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە کوردییەوە بۆ عەرەبی",
+    "en": "Turkish → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "ta2.tt.halib",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "شیر",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "ckb": "بەرامبەری عەرەبی کامەیە؟",
+      "en": "Which is the Arabic word?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "حَلِيب",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "خَلِيب",
+       "lang": "ar",
+       "why": {
+        "ckb": "پیتی یەکەم دەبێت ح ی بێ خاڵ بێت؛ خ دەنگێکی ترە.",
+        "en": "Should be ح."
+       }
+      },
+      {
+       "id": "c",
+       "text": "زَيْت",
+       "lang": "ar",
+       "why": {
+        "ckb": "زَيْت ڕۆنە.",
+        "en": "That is oil."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "شیر = حَلِيب (ḥalīb).",
+      "en": "milk."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە عەرەبییەوە بۆ کوردی",
+    "en": "Arabic → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ta2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "جَمَل",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "وشتر",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "خُبْز",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "نان",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "رَجُل",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "پیاو",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "ذَهَب",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "ئاڵتوون",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "جَمَل وشتر، خُبْز نان، رَجُل پیاو، ذَهَب ئاڵتوون.",
+      "en": "camel, bread, man, gold."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ckb": "هەڵسەنگاندن",
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "ta2.a.nonjoin",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ckb": "کام کۆمەڵە بە تەواوی لە پیتانێک پێکهاتووە کە بە چەپەوە نالکێن؟",
+      "en": "Which group never joins left?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "د ذ ر ز",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ج ح خ",
+       "lang": "ar",
+       "why": {
+        "ckb": "ئەمانە بە هەردوو لاوە دەلکێن.",
+        "en": "These join both sides."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ب ت ث",
+       "lang": "ar",
+       "why": {
+        "ckb": "ئەمانەش بە هەردوو لاوە دەلکێن.",
+        "en": "These join both sides."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "د ذ ر ز (و ا، و) بە چەپەوە نالکێن.",
+      "en": "د ذ ر ز never join left."
+     }
+    },
+    {
+     "id": "ta2.a.dh-tf",
+     "type": "true_false",
+     "skill": "pronunciation",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ckb": "لە عەرەبیی ستانداردا ذ وەک «ز»ی سادە دەخوێنرێتەوە.",
+      "en": "In MSA ذ is a plain z."
+     },
+     "answer": false,
+     "explanation": {
+      "ckb": "هەڵەیە. ذ هەمان th ی 'this'ـە؛ خوێندنەوەی بە ز تایبەتە بە وشە وەرگیراوەکان (و هەندێک شێوەزار).",
+      "en": "False: /ð/."
+     }
+    },
+    {
+     "id": "ta2.a.rajul",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "رَجُل",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ckb": "واتای چییە؟",
+      "en": "What does it mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پیاو",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "وشتر",
+       "lang": "ckb",
+       "why": {
+        "ckb": "وشتر جَمَل ـە.",
+        "en": "Camel is جمل."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ماڵ",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ماڵ دَار یان بَيْت ـە.",
+        "en": "House is دار."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "رَجُل = rajul = پیاو.",
+      "en": "man."
+     }
+    },
+    {
+     "id": "ta2.a.translit-jamal",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ar-Latn",
+     "stimulus": {
+      "text": "جَمَل",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ckb": "بە پیتی لاتینی بنووسە.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "jamal",
+      "camal"
+     ],
+     "nearMisses": [
+      {
+       "answer": "hamal",
+       "why": {
+        "ckb": "خاڵ لە ناوی پیتی یەکەمدایە: ج (c). ح بێ خاڵە.",
+        "en": "The dot makes it ج."
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "جَ (ja) + مَ (ma) + ل (l) = jamal (وشتر).",
+      "en": "jamal."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ckb": "ج (c) · ح (ḥ) · خ (kh): خاڵ لە خوارەوە / نییە / لە سەرەوە.",
+     "en": "ج ح خ by dots."
+    },
+    {
+     "ckb": "د/ذ و ر/ز: خاڵی سەرەوە دەنگ دەگۆڕێت؛ هەر چواریان بە چەپەوە نالکێن.",
+     "en": "د ذ ر ز."
+    },
+    {
+     "ckb": "ذ = th ی دەنگدار (this).",
+     "en": "ذ = /ð/."
+    },
+    {
+     "ckb": "الْ = ناسراوی (ـەکە)، وَ = و.",
+     "en": "al- and wa-."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Arapça kursunun (tr-ar) ders yapısı ve Arapça içeriği temel alındı; açıklamalar Soranî konuşan öğrenciye göre yeniden yazıldı (aynı yazı yönü, ح/ع/ق/غ Soranîde de var, bizroke ve hareke, ئایا ↔ هَلْ, gün adlarında sayı kökleri). Soranî metinler bir Soranî öğretmenince, Arapça–Soranî karşılaştırmalar bir Arapça öğretmenince gözden geçirilmeli."
+ }
+}

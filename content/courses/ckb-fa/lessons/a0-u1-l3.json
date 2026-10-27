@@ -1,0 +1,920 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-fa.a0.u1.l3",
+ "courseId": "ckb-fa",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ckb": "پیتی جیاواز بۆ یەک دەنگ و پیتەکانی کۆتایی",
+  "en": "Several letters, one sound — and the last letters"
+ },
+ "objective": {
+  "ckb": "ناسینی ئەو خێزانە پیتانەی لە فارسیدا یەک دەنگیان هەیە (s: ث س ص؛ z: ذ ز ض ظ؛ t: ت ط؛ h: ح ه؛ gh: غ ق)، فێربوونی ج خ ع ف و تەواوکردنی ئەلفوبێی فارسی.",
+  "en": "Learn the letter families that share a sound in Persian and complete the alphabet."
+ },
+ "outcomes": [
+  {
+   "ckb": "دەزانم ث و س و ص لە فارسیدا هەرسێکیان «s» دەخوێنرێنەوە.",
+   "en": "ث س ص all read s."
+  },
+  {
+   "ckb": "دەزانم ئەم پیتانە زۆربەی جار لە وشەی عەرەبیی ڕەسەندا دەردەکەون.",
+   "en": "They mostly appear in Arabic loans."
+  },
+  {
+   "ckb": "هەموو ٣٢ پیتەکەی ئەلفوبێی فارسی دەناسم.",
+   "en": "I know all 32 letters."
+  }
+ ],
+ "estimatedMinutes": 30,
+ "difficulty": 3,
+ "prerequisites": [
+  "ckb-fa.a0.u1.l2"
+ ],
+ "targetLetters": [
+  "fa-se",
+  "fa-sad",
+  "fa-zal",
+  "fa-zad",
+  "fa-za",
+  "fa-ta",
+  "fa-he",
+  "fa-gh",
+  "fa-q",
+  "fa-ain",
+  "fa-j",
+  "fa-kh",
+  "fa-f"
+ ],
+ "targetWords": [
+  "fa.sobh",
+  "fa.sabet",
+  "fa.zorrat",
+  "fa.zaif",
+  "fa.zohr",
+  "fa.tala",
+  "fa.hammam",
+  "fa.ghaza",
+  "fa.ghand",
+  "fa.eshgh",
+  "fa.jan",
+  "fa.khub",
+  "fa.farda"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ckb": "پ چ ژ گ وەک سۆرانی؛ ک و ی؛ ه ی کۆتایی = e.",
+     "en": "Persian-specific letters."
+    },
+    {
+     "ckb": "این ... است = ئەمە ...ـە.",
+     "en": "in ... ast."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "یەک دەنگ، چەند پیت",
+    "en": "One sound, several letters"
+   },
+   "paragraphs": [
+    {
+     "ckb": "فارسی وشە عەرەبییەکانی لەگەڵ ڕێنووسە عەرەبییەکەیان وەرگرتووە؛ بەڵام هەندێک دەنگی عەرەبی لە فارسیدا نییە، بۆیە چەند پیتێک بە یەک دەنگ دەخوێنرێنەوە:",
+     "en": "Persian kept Arabic spellings but merged some sounds."
+    },
+    {
+     "ckb": "s: ث، س، ص — z: ذ، ز، ض، ظ — t: ت، ط — h: ح، ه — gh: غ، ق (لە فارسیی ئێراندا هەردووکیان یەک دەنگن).",
+     "en": "s, z, t, h, gh families."
+    },
+    {
+     "ckb": "سۆرانیی ستاندارد ئەم وشانە زۆربەی جار بە پیتی کوردی دەنووسێت (سابیت، زەعیف، تەڵا)؛ فارسی ڕێنووسی عەرەبی دەپارێزێت: ثابت، ضعیف، طلا. خوێندنەوەیان ئاسانە — ح و ع و ق ی کوردی لێرەدا نەرمتر دەبن.",
+     "en": "Like Ottoman Turkish spelling."
+    },
+    {
+     "ckb": "ع لە فارسیدا زۆربەی جار وەستانێکی کورتە یان هیچ نابیسترێت: عشق (eshq، عەشق). ج (j)، خ (x)، ف (f) دەنگی ناسراون.",
+     "en": "ع is a slight pause or silent; ج خ ف are familiar."
+    }
+   ],
+   "callout": {
+    "ckb": "تێبینی: ئەگەر وشەکە لە کوردیشدا هەبێت و ڕەسەنی عەرەبی بێت (سوبح، حەمام، عەشق)، لە فارسیدا بە ڕێنووسی عەرەبی دەنووسرێت.",
+    "en": "Familiar Turkish word → likely an Arabic letter."
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "ckb": "خێزانە پیتەکان",
+    "en": "Letter families"
+   },
+   "letters": [
+    {
+     "letterId": "fa-se",
+     "relation": "similar",
+     "note": {
+      "ckb": "s دەخوێنرێتەوە: ثابت (sâbet، جێگیر).",
+      "en": "Read s."
+     },
+     "words": [
+      "fa.sabet"
+     ]
+    },
+    {
+     "letterId": "fa-sad",
+     "relation": "similar",
+     "note": {
+      "ckb": "s دەخوێنرێتەوە: صبح (sobh، بەیانی).",
+      "en": "Read s."
+     },
+     "words": [
+      "fa.sobh"
+     ]
+    },
+    {
+     "letterId": "fa-zal",
+     "relation": "similar",
+     "note": {
+      "ckb": "z دەخوێنرێتەوە: ذرت (zorrat، گەنمەشامی).",
+      "en": "Read z."
+     },
+     "words": [
+      "fa.zorrat"
+     ]
+    },
+    {
+     "letterId": "fa-zad",
+     "relation": "similar",
+     "note": {
+      "ckb": "z دەخوێنرێتەوە: ضعیف (za'if، لاواز).",
+      "en": "Read z."
+     },
+     "words": [
+      "fa.zaif"
+     ]
+    },
+    {
+     "letterId": "fa-za",
+     "relation": "similar",
+     "note": {
+      "ckb": "z دەخوێنرێتەوە: ظهر (zohr، نیوەڕۆ).",
+      "en": "Read z."
+     },
+     "words": [
+      "fa.zohr"
+     ]
+    },
+    {
+     "letterId": "fa-ta",
+     "relation": "similar",
+     "note": {
+      "ckb": "t دەخوێنرێتەوە: طلا (talâ، ئاڵتوون).",
+      "en": "Read t."
+     },
+     "words": [
+      "fa.tala"
+     ]
+    },
+    {
+     "letterId": "fa-he",
+     "relation": "similar",
+     "note": {
+      "ckb": "h دەخوێنرێتەوە (وەک ه): حمام (hammâm، حەمام).",
+      "en": "Read h."
+     },
+     "words": [
+      "fa.hammam"
+     ]
+    },
+    {
+     "letterId": "fa-gh",
+     "relation": "different",
+     "note": {
+      "ckb": "دەنگێکی نزیک لە غ: غذا (ghazâ، خواردن).",
+      "en": "Uvular gh."
+     },
+     "words": [
+      "fa.ghaza"
+     ]
+    },
+    {
+     "letterId": "fa-q",
+     "relation": "different",
+     "note": {
+      "ckb": "وەک غ دەخوێنرێتەوە: قند (ghand، قەند).",
+      "en": "Same as غ."
+     },
+     "words": [
+      "fa.ghand"
+     ]
+    },
+    {
+     "letterId": "fa-ain",
+     "relation": "different",
+     "note": {
+      "ckb": "زۆربەی جار وەستانێکی کورت: عشق (eshq، عەشق).",
+      "en": "Pause or silent."
+     },
+     "words": [
+      "fa.eshgh"
+     ]
+    },
+    {
+     "letterId": "fa-j",
+     "relation": "same",
+     "note": {
+      "ckb": "وەک «ج»ی سۆرانی: جان (jân، گیان).",
+      "en": "c."
+     },
+     "words": [
+      "fa.jan"
+     ]
+    },
+    {
+     "letterId": "fa-kh",
+     "relation": "new",
+     "note": {
+      "ckb": "وەک «خ»ی سۆرانی: خوب (xub، باش).",
+      "en": "x."
+     },
+     "words": [
+      "fa.khub"
+     ]
+    },
+    {
+     "letterId": "fa-f",
+     "relation": "same",
+     "note": {
+      "ckb": "وەک «ف»ی سۆرانی: فردا (fardâ، سبەینێ).",
+      "en": "f."
+     },
+     "words": [
+      "fa.farda"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anatomy",
+   "type": "word_anatomy",
+   "slot": "audio",
+   "title": {
+    "ckb": "لە پیتەوە بۆ وشە",
+    "en": "From letters to words"
+   },
+   "intro": {
+    "ckb": "لە ڕاستەوە بۆ چەپ بخوێنەوە؛ بزوێنی کورت تەواو بکە.",
+    "en": "Read right to left."
+   },
+   "words": [
+    {
+     "entryId": "fa.sobh",
+     "letters": [
+      "fa-sad",
+      "fa-b",
+      "fa-he"
+     ],
+     "note": {
+      "ckb": "s(o)bh: ص = s، ح = h.",
+      "en": "s-o-b-h."
+     }
+    },
+    {
+     "entryId": "fa.jan",
+     "letters": [
+      "fa-j",
+      "fa-alef",
+      "fa-n"
+     ],
+     "note": {
+      "ckb": "jân = گیان.",
+      "en": "jân → can."
+     }
+    },
+    {
+     "entryId": "fa.eshgh",
+     "letters": [
+      "fa-ain",
+      "fa-sh",
+      "fa-q"
+     ],
+     "note": {
+      "ckb": "ع + ش + ق = eshq (عەشق).",
+      "en": "ešq."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.sobh"
+    },
+    {
+     "entryId": "fa.sabet"
+    },
+    {
+     "entryId": "fa.zorrat"
+    },
+    {
+     "entryId": "fa.zaif"
+    },
+    {
+     "entryId": "fa.zohr"
+    },
+    {
+     "entryId": "fa.tala"
+    },
+    {
+     "entryId": "fa.hammam"
+    },
+    {
+     "entryId": "fa.ghaza"
+    },
+    {
+     "entryId": "fa.ghand"
+    },
+    {
+     "entryId": "fa.eshgh"
+    },
+    {
+     "entryId": "fa.jan",
+     "note": {
+      "ckb": "«گیان»ی کوردی هەمان ڕەگە.",
+      "en": "Turkish can."
+     }
+    },
+    {
+     "entryId": "fa.khub"
+    },
+    {
+     "entryId": "fa.farda"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "ڕستەکان",
+    "en": "Sentences"
+   },
+   "sentences": [
+    {
+     "id": "s.fa.sobh-bexeyr",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "صبح",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بخیر",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "ckb": "بەیانیت باش (sobh bexeyr)",
+      "en": "Good morning"
+     },
+     "literal": {
+      "ckb": "بەیانی بە خێر",
+      "en": "morning with good"
+     }
+    },
+    {
+     "id": "s.fa.in-khub-ast",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "خوب",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ckb": "ئەمە باشە. (in xub ast)",
+      "en": "This is good."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "tf3.listen.farda",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشەیە؟",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "فردا",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فردا",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "غذا",
+       "lang": "fa",
+       "why": {
+        "ckb": "غذا «ghazâ» (خواردن) دەخوێنرێتەوە.",
+        "en": "That is ğazâ."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "فردا = fardâ = سبەینێ.",
+      "en": "tomorrow."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "tf3.read.s",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ckb": "کام پیت لە فارسیدا «s» ناخوێنرێتەوە؟",
+      "en": "Which letter is NOT read s?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ش",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ث",
+       "lang": "fa",
+       "why": {
+        "ckb": "ث لە فارسیدا s دەخوێنرێتەوە.",
+        "en": "ث = s."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ص",
+       "lang": "fa",
+       "why": {
+        "ckb": "ص لە فارسیدا s دەخوێنرێتەوە.",
+        "en": "ص = s."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "ش = sh. ث س ص هەرسێکیان s ن.",
+      "en": "ش = sh."
+     }
+    },
+    {
+     "id": "tf3.translit.zaif",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "stimulus": {
+      "text": "ضعیف",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ckb": "بە پیتی لاتینی بینووسە.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "za'if",
+      "zaif",
+      "zaʿif",
+      "za’if"
+     ],
+     "explanation": {
+      "ckb": "ض (z) + ع (وەستانی کورت) + ی (î) + ف (f) = za'if (لاواز).",
+      "en": "za'if."
+     }
+    },
+    {
+     "id": "tf3.build.jan",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "fa",
+     "prompt": {
+      "ckb": "وشەی «گیان» بە فارسی بنووسە: jân.",
+      "en": "Write jân."
+     },
+     "tiles": [
+      "ن",
+      "ا",
+      "ج",
+      "چ"
+     ],
+     "answers": [
+      [
+       "ج",
+       "ا",
+       "ن"
+      ]
+     ],
+     "explanation": {
+      "ckb": "ج + ا + ن = جان. چ سێ خاڵی هەیە (ch).",
+      "en": "جان."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ckb": "گوێ بگرە، دووبارە بکەرەوە و تۆمار بکە.",
+    "en": "Listen, repeat, record."
+   },
+   "prompts": [
+    {
+     "text": "صبح بخیر",
+     "lang": "fa",
+     "translation": {
+      "ckb": "sobh bexeyr — بەیانیت باش",
+      "en": "Good morning"
+     }
+    },
+    {
+     "text": "این خوب است.",
+     "lang": "fa",
+     "translation": {
+      "ckb": "in xub ast — ئەمە باشە.",
+      "en": "This is good."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە کوردییەوە بۆ فارسی",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "tf3.tt.sobh",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "بەیانی",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "ckb": "ڕێنووسی فارسی کامەیە؟",
+      "en": "Which spelling?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صبح",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سبح",
+       "lang": "fa",
+       "why": {
+        "ckb": "خوێندنەوە وەک یەک دەبوو، بەڵام ئەم وشەیە عەرەبییە و بە ص دەنووسرێت.",
+        "en": "Spelt with ص."
+       }
+      },
+      {
+       "id": "c",
+       "text": "صبه",
+       "lang": "fa",
+       "why": {
+        "ckb": "h ی کۆتایی لێرەدا بە ح دەنووسرێت؛ ه لە کۆتاییدا زۆربەی جار e دەخوێنرێتەوە.",
+        "en": "Final h is ح."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "بەیانی = صبح (sobh).",
+      "en": "sobh."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە فارسییەوە بۆ کوردی",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "tf3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "عشق",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "عەشق",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "حمام",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "حەمام",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "خوب",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "باش",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "فردا",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "سبەینێ",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "عشق عەشق، حمام حەمام، خوب باش، فردا سبەینێ.",
+      "en": "love, bath, good, tomorrow."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ckb": "هەڵسەنگاندن",
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "tf3.a.z",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ckb": "کام خێزانە پیت لە فارسیدا «z» دەخوێنرێتەوە؟",
+      "en": "Which family is read z?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ذ ز ض ظ",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ث س ص",
+       "lang": "fa",
+       "why": {
+        "ckb": "ئەمانە s دەخوێنرێنەوە.",
+        "en": "These are s."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ت ط",
+       "lang": "fa",
+       "why": {
+        "ckb": "ئەمانە t دەخوێنرێنەوە.",
+        "en": "These are t."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "ذ ز ض ظ = z.",
+      "en": "z family."
+     }
+    },
+    {
+     "id": "tf3.a.arabic-tf",
+     "type": "true_false",
+     "skill": "reading",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ckb": "ث لە فارسیدا وەک عەرەبی «th» دەخوێنرێتەوە.",
+      "en": "Persian ث is read th."
+     },
+     "answer": false,
+     "explanation": {
+      "ckb": "هەڵەیە. لە فارسیدا s دەخوێنرێتەوە.",
+      "en": "False: s."
+     }
+    },
+    {
+     "id": "tf3.a.jan",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "جان",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ckb": "ئەم وشەیە چ واتایەکی هەیە؟",
+      "en": "Which Turkish word comes from it?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "گیان",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "زەنگ",
+       "lang": "ckb",
+       "why": {
+        "ckb": "پیتی یەکەم ج ی یەک خاڵییە (j)؛ چ سێ خاڵی هەیە.",
+        "en": "ج = c."
+       }
+      },
+      {
+       "id": "c",
+       "text": "خان",
+       "lang": "ckb",
+       "why": {
+        "ckb": "«خان» بە خ دەنووسرێت.",
+        "en": "That would be خان."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "جان (jân) = گیان.",
+      "en": "can."
+     }
+    },
+    {
+     "id": "tf3.a.translit-xub",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "stimulus": {
+      "text": "خوب",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ckb": "بە پیتی لاتینی بینووسە.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "xub",
+      "khub",
+      "xûb",
+      "khoob"
+     ],
+     "nearMisses": [
+      {
+       "answer": "hub",
+       "why": {
+        "ckb": "پیتی یەکەم خ ـە (x)، نەک ه یان ح.",
+        "en": "It is x."
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "خ (x) + و (û) + ب (b) = xub (باش).",
+      "en": "xub."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ckb": "پیرۆزە: هەموو ٣٢ پیتەکەی ئەلفوبێی فارسیت بینی.",
+     "en": "All 32 letters done."
+    },
+    {
+     "ckb": "s: ث س ص · z: ذ ز ض ظ · t: ت ط · h: ح ه · gh: غ ق.",
+     "en": "Letter families."
+    },
+    {
+     "ckb": "وشە عەرەبییەکان لە فارسیدا بە ڕێنووسی عەرەبی دەنووسرێن، بەڵام بێ دەنگی قورگ دەخوێنرێنەوە.",
+     "en": "Turkish loans help."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Farsça kursunun (tr-fa) yapısı ve Farsça içeriği temel alındı; açıklamalar Soranî konuşan öğrenciye göre yeniden yazıldı (iki İran dili: ortak kelimeler, aynı پ چ ژ گ ve sayıyla kurulan gün adları; Farsçada kısa ünlülerin yazılmaması, و = v, izafe -e ↔ Soranî -î, دە- ↔ می‌، Farsça geçmişin ergatif olmaması). Soranî açıklamalar bir Soranî öğretmenince, Farsça–Soranî karşılaştırmalar bir Farsça öğretmenince gözden geçirilmeli."
+ }
+}

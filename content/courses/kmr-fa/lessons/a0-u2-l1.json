@@ -1,0 +1,685 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-fa.a0.u2.l1",
+ "courseId": "kmr-fa",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "kmr": "Silav: سلام، خوبی؟",
+  "en": "Greetings: salâm, xubi?"
+ },
+ "objective": {
+  "kmr": "Bi farisî silav dan, pirsîna rewşê û xatir xwestin; peyvên silavê yên hevpar bi kurmancî re (silav, xweş) û hevpîşeyekî derewîn (ممنون) nas bike.",
+  "en": "Greet, ask how someone is and say goodbye in Persian."
+ },
+ "outcomes": [
+  {
+   "kmr": "Axaftina سلام، خوبی؟ — خوبم، ممنون dikim.",
+   "en": "I can greet and answer."
+  },
+  {
+   "kmr": "صبح بخیر، عصر بخیر، شب بخیر dibêjim.",
+   "en": "I know time-of-day greetings."
+  },
+  {
+   "kmr": "Dizanim ku ممنون tê wateya 'spas'.",
+   "en": "I know the false friend ممنون."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "kmr-fa.a0.u1.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.salam",
+  "fa.xubi",
+  "fa.xubam",
+  "fa.mamnun",
+  "fa.motashakkeram",
+  "fa.sobhbexeyr",
+  "fa.asrbexeyr",
+  "fa.shabbexeyr",
+  "fa.xoshamadid",
+  "fa.xodahafez"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "kmr": "خوب (xub) = baş; صبح (sobh) = sibeh; شب = şev.",
+     "en": "خوب = good; صبح = morning."
+    },
+    {
+     "kmr": "Dengdêrên kurt nayên nivîsandin: سلام = salâm.",
+     "en": "Short vowels are not written."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Silavên nas",
+    "en": "Familiar greetings"
+   },
+   "paragraphs": [
+    {
+     "kmr": "سلام (salâm) wek 'silav/selam' a kurmancî ye. Pirsa rewşê ya xwemalî خوبی؟ (xubi? — tu baş î?): خوب (baş) + ی (î). Bersiv خوبم (xubam): خوب + م (-im) = baş-im — tam wek 'ez baş im'!",
+     "en": "سلام = hello. خوبی؟ = are you well? (xub + i). خوبم = I'm fine."
+    },
+    {
+     "kmr": "Ji bo spasiyê ممنون (mamnun) an متشکرم (motešakkeram) tê gotin. ممنون di farisî de 'minetdar im, spas' e; متشکرم jî ji koka erebî ya 'şukir' e.",
+     "en": "Thanks: ممنون or متشکرم."
+    },
+    {
+     "kmr": "Li gorî demê: صبح بخیر (sobh bexeyr — sibeh bi xêr), عصر بخیر (piştî nîvro), شب بخیر (şev bi xêr). بخیر = 'bi xêr' — heman wekî kurmancî!",
+     "en": "صبح بخیر / عصر بخیر / شب بخیر; بخیر = 'with good'."
+    },
+    {
+     "kmr": "خوش آمدید (xoš âmadid) = bi xêr hatin. 'xweş' a kurmancî û خوش a farisî heman peyv in. Xatir xwestin: خداحافظ (xodâhâfez) — 'Xweda parêzerê te be'.",
+     "en": "خوش آمدید = welcome; خداحافظ = goodbye."
+    }
+   ],
+   "callout": {
+    "kmr": "خوب-م = baş-im · بخیر = bi xêr",
+    "en": "خوب-م = good-I.am"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyvên silavê",
+    "en": "Greeting words"
+   },
+   "words": [
+    {
+     "entryId": "fa.salam"
+    },
+    {
+     "entryId": "fa.xubi"
+    },
+    {
+     "entryId": "fa.xubam"
+    },
+    {
+     "entryId": "fa.mamnun",
+     "note": {
+      "kmr": "ممنون = spas (minetdar).",
+      "en": "Means 'thanks'."
+     }
+    },
+    {
+     "entryId": "fa.motashakkeram"
+    },
+    {
+     "entryId": "fa.sobhbexeyr"
+    },
+    {
+     "entryId": "fa.asrbexeyr"
+    },
+    {
+     "entryId": "fa.shabbexeyr"
+    },
+    {
+     "entryId": "fa.xoshamadid"
+    },
+    {
+     "entryId": "fa.xodahafez"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Axaftineke kurt",
+    "en": "A short dialogue"
+   },
+   "sentences": [
+    {
+     "id": "tfg.salam",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "سلام",
+       "role": "other"
+      },
+      {
+       "text": "، "
+      },
+      {
+       "text": "خوب",
+       "role": "root"
+      },
+      {
+       "text": "ی",
+       "role": "suffix"
+      },
+      {
+       "text": "؟"
+      }
+     ],
+     "translations": {
+      "kmr": "Silav, tu baş î?",
+      "en": "Hello, are you well?"
+     },
+     "literal": {
+      "kmr": "silav, baş-î?",
+      "en": "hello, good-you.are?"
+     }
+    },
+    {
+     "id": "tfg.xubam",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "خوب",
+       "role": "root"
+      },
+      {
+       "text": "م",
+       "role": "suffix"
+      },
+      {
+       "text": "، "
+      },
+      {
+       "text": "ممنون",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "kmr": "Ez baş im, spas.",
+      "en": "I'm fine, thanks."
+     }
+    },
+    {
+     "id": "tfg.xosh",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "خوش",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "آمدید",
+       "role": "verb"
+      },
+      {
+       "text": "!"
+      }
+     ],
+     "translations": {
+      "kmr": "Bi xêr hatin!",
+      "en": "Welcome!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "tfg.listen.shab",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan silav e?",
+      "en": "Listen. Which greeting?"
+     },
+     "audio": {
+      "text": "شب بخیر",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شب بخیر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "صبح بخیر",
+       "lang": "fa",
+       "why": {
+        "kmr": "صبح = sibeh; te 'šab' (şev) bihîst.",
+        "en": "صبح = morning."
+       }
+      },
+      {
+       "id": "c",
+       "text": "عصر بخیر",
+       "lang": "fa",
+       "why": {
+        "kmr": "عصر = piştî nîvro.",
+        "en": "عصر = afternoon."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "شب بخیر = şev bi xêr.",
+      "en": "Good night."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "tfg.read.mamnun",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "ممنون a farisî tê çi wateyê?",
+      "en": "What does ممنون mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "spas",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "kêfxweş, razî",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Wateya wê 'kêfxweş' nîne, 'spas' e.",
+        "en": "False friend."
+       }
+      },
+      {
+       "id": "c",
+       "text": "bi xêr hatî",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Bi xêr hatin = خوش آمدید.",
+        "en": "Welcome = خوش آمدید."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "ممنون = spas.",
+      "en": "ممنون = thanks."
+     }
+    },
+    {
+     "id": "tfg.translit.salam",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "prompt": {
+      "kmr": "Bi tîpên latînî binivîse.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "salâm",
+      "salam"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "â"
+     ],
+     "explanation": {
+      "kmr": "س + ل + ا + م: a ya kurt nayê nivîsandin, ا â ya dirêj e.",
+      "en": "salâm."
+     },
+     "stimulus": {
+      "text": "سلام",
+      "lang": "fa"
+     }
+    },
+    {
+     "id": "tfg.build.xubam",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "fa",
+     "prompt": {
+      "kmr": "Peyva 'ez baş im' (خوبم) binivîse.",
+      "en": "Write 'I'm fine' (خوبم)."
+     },
+     "tiles": [
+      "م",
+      "ب",
+      "و",
+      "خ",
+      "ح"
+     ],
+     "answers": [
+      [
+       "خ",
+       "و",
+       "ب",
+       "م"
+      ]
+     ],
+     "explanation": {
+      "kmr": "خوب + م. ح bê xal e; li ser خ xal heye.",
+      "en": "خوب + م."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin",
+    "en": "Speaking"
+   },
+   "intro": {
+    "kmr": "Guhdarî bike, xwe tomar bike û bide ber hev.",
+    "en": "Listen, record, compare."
+   },
+   "prompts": [
+    {
+     "text": "سلام، خوبی؟ — خوبم، ممنون.",
+     "lang": "fa",
+     "translation": {
+      "kmr": "salâm, xubi? — xubam, mamnun. (Silav, tu baş î? — Ez baş im, spas.)",
+      "en": "Hello, are you well? — I'm fine, thanks."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Ji kurmancî bo farisî",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "tfg.tt.welcome",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "Beramberê farisî kîjan e?",
+      "en": "Which is the Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خوش آمدید",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "خداحافظ",
+       "lang": "fa",
+       "why": {
+        "kmr": "Ev xatir xwestin e.",
+        "en": "That is goodbye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "خوبم",
+       "lang": "fa",
+       "why": {
+        "kmr": "Ev 'ez baş im' e.",
+        "en": "That is 'I'm fine'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "خوش آمدید = bi xêr hatin.",
+      "en": "Welcome."
+     },
+     "stimulus": {
+      "text": "bi xêr hatin",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "Ji farisî bo kurmancî",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "tfg.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "سلام",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "silav",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "صبح بخیر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "sibeh baş",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "خداحافظ",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "bi xatirê te",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "متشکرم",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "spas dikim",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "salâm, sobh bexeyr, xodâhâfez, motešakkeram.",
+      "en": "hello, good morning, goodbye, thank you."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "kmr": "Nirxandin",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tfg.a.reply",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Bersiva pirsa 'خوبی؟':",
+      "en": "A reply to خوبی؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خوبم، ممنون.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "خوش آمدید.",
+       "lang": "fa",
+       "why": {
+        "kmr": "Ev 'bi xêr hatin' e.",
+        "en": "Welcome."
+       }
+      },
+      {
+       "id": "c",
+       "text": "شب بخیر.",
+       "lang": "fa",
+       "why": {
+        "kmr": "Ev 'şev bi xêr' e.",
+        "en": "Good night."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "Ez baş im, spas.",
+      "en": "I'm fine, thanks."
+     }
+    },
+    {
+     "id": "tfg.a.m",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "م di خوبم de çi nîşan dide?",
+      "en": "What does م in خوبم mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ez (-im)",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "tu (-î)",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Paşgira 'tu' ی ye: خوبی.",
+        "en": "'you' is ی."
+       }
+      },
+      {
+       "id": "c",
+       "text": "em (-in)",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Paşgira 'em' cuda ye.",
+        "en": "Not 'we'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "خوب-م = baş-im.",
+      "en": "good-I.am."
+     }
+    },
+    {
+     "id": "tfg.a.hosh",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Rast e an şaş e?",
+      "en": "True or false?"
+     },
+     "statement": {
+      "kmr": "Peyva 'xweş' a kurmancî û خوش a farisî heman peyv in.",
+      "en": "Turkish 'hoş' comes from Persian خوش."
+     },
+     "answer": true,
+     "explanation": {
+      "kmr": "Rast e: xweş, bi xêr — her du zimanên îranî.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "kmr": "سلام · خوبی؟ · خوبم، ممنون",
+     "en": "hello · are you well? · I'm fine, thanks"
+    },
+    {
+     "kmr": "صبح / عصر / شب بخیر (bi xêr)",
+     "en": "morning / afternoon / night"
+    },
+    {
+     "kmr": "خوش آمدید · خداحافظ · ممنون = spas",
+     "en": "welcome · goodbye"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Farsça kursunun (tr-fa) yapısı ve Farsça içeriği temel alındı; açıklamalar Kurmancî konuşan öğrenciye göre yeniden yazıldı (ortak İran dili kelimeleri, di- ≈ mî-, bi- ≈ be-, ezafe ↔ izafe, Farsça geçmiş zamanın ergatif olmaması). Kurmancî açıklamalar bir Kurmancî öğretmenince, Farsça–Kurmancî karşılaştırmalar bir Farsça öğretmenince gözden geçirilmeli."
+ }
+}

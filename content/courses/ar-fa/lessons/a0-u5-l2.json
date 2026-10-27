@@ -1,0 +1,694 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-fa.a0.u5.l2",
+ "courseId": "ar-fa",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "كم الساعة؟ ساعت چند است؟",
+  "en": "What time is it?"
+ },
+ "objective": {
+  "ar": "أن تسأل عن الوقت وتقوله بالفارسية: ساعت چند است؟ — ساعت سه است — ساعت سه و نیم است؛ وأجزاء اليوم. «ساعة» و«صبح» و«ظهر» و«عصر» من العربية.",
+  "en": "Ask and tell the time in Persian."
+ },
+ "outcomes": [
+  {
+   "ar": "أسأل: ساعت چند است؟",
+   "en": "I can ask the time."
+  },
+  {
+   "ar": "أقول: ساعت سه است / ساعت سه و نیم است.",
+   "en": "I can tell the time."
+  },
+  {
+   "ar": "أعرف: صبح، ظهر، عصر، شب.",
+   "en": "Parts of the day."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-fa.a0.u5.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.saat",
+  "fa.chand",
+  "fa.nim",
+  "fa.sobh",
+  "fa.zohr",
+  "fa.asr",
+  "fa.shab"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ar": "یک … بیست (١–٢٠).",
+     "en": "Numbers."
+    },
+    {
+     "ar": "چند = كم (چندشنبه).",
+     "en": "čand = how many."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "كم الساعة؟",
+    "en": "What time is it?"
+   },
+   "paragraphs": [
+    {
+     "ar": "ساعت (sâ'at) = «ساعة» العربية، چند (chand) = كم. السؤال: ساعت چند است؟ (sâ'at chand ast؟ — كم الساعة؟).",
+     "en": "sâ'at čand ast?"
+    },
+    {
+     "ar": "الجواب: ساعت + العدد + است: ساعت سه است (sâ'at se ast — الساعة الثالثة). العدد عادي لا ترتيبي (لا «الثالثة»)، والفعل في الآخر.",
+     "en": "sâ'at se ast."
+    },
+    {
+     "ar": "النصف: و نیم (o nim — «ونصف»): ساعت سه و نیم است (الثالثة والنصف). نیم = نصف.",
+     "en": "o nim = half past."
+    },
+    {
+     "ar": "أجزاء اليوم: صبح (sobh، صباح)، ظهر (zohr، ظهر)، عصر (asr، العصر / بعد الظهر)، شب (shab، ليل). ثلاثة منها عربية الأصل، تُنطق بلا أصوات حلقية.",
+     "en": "sobh, zohr, asr, šab."
+    }
+   ],
+   "callout": {
+    "ar": "ساعت سه و نیم است = الساعة الثالثة والنصف.",
+    "en": "half past three"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.saat"
+    },
+    {
+     "entryId": "fa.chand"
+    },
+    {
+     "entryId": "fa.nim"
+    },
+    {
+     "entryId": "fa.sobh"
+    },
+    {
+     "entryId": "fa.zohr"
+    },
+    {
+     "entryId": "fa.asr"
+    },
+    {
+     "entryId": "fa.shab"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "أمثلة",
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "tft.q",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "ساعت",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "چند",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است",
+       "role": "copula"
+      },
+      {
+       "text": "؟"
+      }
+     ],
+     "translations": {
+      "ar": "كم الساعة؟",
+      "en": "What time is it?"
+     }
+    },
+    {
+     "id": "tft.a",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "ساعت",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "هفت",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "الساعة السابعة.",
+      "en": "It's seven o'clock."
+     }
+    },
+    {
+     "id": "tft.half",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "ساعت",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ده",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "و",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "نیم",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "الساعة العاشرة والنصف.",
+      "en": "It's half past ten."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "tft.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. كم الساعة؟",
+      "en": "Listen. What time is it?"
+     },
+     "audio": {
+      "text": "ساعت چهار و نیم است.",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ساعت چهار و نیم است.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ساعت چهار است.",
+       "lang": "fa",
+       "why": {
+        "ar": "«و نیم» (والنصف) ناقصة.",
+        "en": "Missing half."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ساعت پنج و نیم است.",
+       "lang": "fa",
+       "why": {
+        "ar": "پنج = خمسة؛ ما سمعته چهار.",
+        "en": "five."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "الساعة الرابعة والنصف.",
+      "en": "Half past four."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "tft.read.nim",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "ماذا تعني نیم؟",
+      "en": "What does نیم mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نصف",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "تسعة",
+       "lang": "ar",
+       "why": {
+        "ar": "تسعة = نه.",
+        "en": "nine."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ليل",
+       "lang": "ar",
+       "why": {
+        "ar": "ليل = شب.",
+        "en": "night."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "nim = نصف.",
+      "en": "half."
+     }
+    },
+    {
+     "id": "tft.build.q",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "fa",
+     "prompt": {
+      "ar": "كوّن سؤال «كم الساعة؟».",
+      "en": "Build 'What time is it?'"
+     },
+     "tiles": [
+      "است",
+      "ساعت",
+      "چند",
+      "چه"
+     ],
+     "answers": [
+      [
+       "ساعت",
+       "چند",
+       "است"
+      ]
+     ],
+     "explanation": {
+      "ar": "ساعت چند است؟",
+      "en": "sâ'at čand ast?"
+     },
+     "stimulus": {
+      "text": "كم الساعة؟",
+      "lang": "ar"
+     }
+    },
+    {
+     "id": "tft.translit.saat",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "prompt": {
+      "ar": "اكتب بالحروف اللاتينية.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "sâ'at",
+      "saat",
+      "sa'at",
+      "sâat"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ar": "س + ا + ع + ت = sâ'at.",
+      "en": "sâ'at."
+     },
+     "stimulus": {
+      "text": "ساعت",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "استمع، قل الوقت الآن، وسجّل.",
+    "en": "Say the current time."
+   },
+   "prompts": [
+    {
+     "text": "ساعت چند است؟ ساعت هشت و نیم است، صبح.",
+     "lang": "fa",
+     "translation": {
+      "ar": "sâ'at chand ast? sâ'at hasht o nim ast, sobh. (كم الساعة؟ الثامنة والنصف صباحًا.)",
+      "en": "What time is it? Half past eight, morning."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الفارسية",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "tft.tt.two",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "أيّها «الساعة الثانية.»؟",
+      "en": "Which is 'It's two o'clock'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ساعت دو است.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دو ساعت است.",
+       "lang": "fa",
+       "why": {
+        "ar": "هذه «ساعتان» (مدة).",
+        "en": "Two hours."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ساعت دو و نیم است.",
+       "lang": "fa",
+       "why": {
+        "ar": "هذه «الثانية والنصف».",
+        "en": "Half past two."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "sâ'at do ast.",
+      "en": "sâ'at do ast."
+     },
+     "stimulus": {
+      "text": "الساعة الثانية.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الفارسية إلى العربية",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "tft.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "طابِق.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "صبح",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "صباح",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "ظهر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "ظهر",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "عصر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "عصر",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "شب",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "ليل",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "sobh، zohr، asr، shab.",
+      "en": "morning, noon, afternoon, night."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tft.a.q",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "أيّها «كم الساعة؟»؟",
+      "en": "Which is 'What time is it?'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ساعت چند است؟",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "چقدر است؟",
+       "lang": "fa",
+       "why": {
+        "ar": "هذه تسأل عن السعر.",
+        "en": "Price."
+       }
+      },
+      {
+       "id": "c",
+       "text": "امروز چندشنبه است؟",
+       "lang": "fa",
+       "why": {
+        "ar": "هذه تسأل عن اليوم.",
+        "en": "Day."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "sâ'at chand ast؟",
+      "en": "sâ'at čand ast?"
+     }
+    },
+    {
+     "id": "tft.a.asr",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "ماذا تعني عصر؟",
+      "en": "What does عصر mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "العصر، بعد الظهر",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "صباح",
+       "lang": "ar",
+       "why": {
+        "ar": "صباح = صبح.",
+        "en": "morning."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ليل",
+       "lang": "ar",
+       "why": {
+        "ar": "ليل = شب.",
+        "en": "night."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "asr = العصر، بعد الظهر.",
+      "en": "afternoon."
+     }
+    },
+    {
+     "id": "tft.a.verb",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صح أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "في جملة ساعت سه است يأتي الفعل (است) في الآخر.",
+      "en": "In ساعت سه است the verb is last."
+     },
+     "answer": true,
+     "explanation": {
+      "ar": "صحيح.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "ساعت چند است؟ — ساعت سه است.",
+     "en": "What time is it?"
+    },
+    {
+     "ar": "… و نیم = … والنصف",
+     "en": "half past"
+    },
+    {
+     "ar": "صبح · ظهر · عصر · شب",
+     "en": "parts of the day"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Farsça kursunun (tr-fa) yapısı ve Farsça içeriği temel alındı; açıklamalar Arapça konuşan öğrenciye göre yeniden yazıldı (aynı yazı + پ چ ژ گ, ک/ی ↔ ك/ي, Farsçada birleşen Arapça sesler, Arapça alıntılar ve Arapçadaki Farsça alıntılar, fiil sonda, cinsiyet yok, sayıdan sonra tekil). Arapça açıklamalar bir Arapça öğretmenince, Farsça–Arapça karşılaştırmalar bir Farsça öğretmenince gözden geçirilmeli."
+ }
+}

@@ -1,0 +1,800 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-ckb.a0.u1.l2",
+ "courseId": "fa-ckb",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "مصوت‌های سورانی: ە، ێ، ی، و، ۆ",
+  "en": "Sorani vowels"
+ },
+ "objective": {
+  "fa": "یاد گرفتن اینکه مصوت‌ها در سورانی چگونه نوشته می‌شوند؛ جدا کردن ە/ێ و ی/وو؛ شناختن i کوتاهِ نانوشته.",
+  "en": "Learn how Sorani writes vowels, tell similar vowels apart and notice the unwritten short i."
+ },
+ "outcomes": [
+  {
+   "fa": "ە (e)، ێ (ê)، ی (î/y)، و (u/w)، وو (û)، ۆ (o) را می‌خوانم.",
+   "en": "I can read the Sorani vowel letters."
+  },
+  {
+   "fa": "فرق شێر (شیرِ درنده) و شیر (شیرِ خوراکی) را می‌دانم.",
+   "en": "I know şêr vs şîr."
+  },
+  {
+   "fa": "می‌دانم در کلمه‌هایی مثل کچ صدای i کوتاه نوشته نمی‌شود.",
+   "en": "I know short i is not written."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "fa-ckb.a0.u1.l1"
+ ],
+ "targetLetters": [
+  "ckb-e",
+  "ckb-ee",
+  "ckb-y",
+  "ckb-s",
+  "ckb-t",
+  "ckb-k",
+  "ckb-cc"
+ ],
+ "targetWords": [
+  "ckb.sew",
+  "ckb.sew-apple",
+  "ckb.ser",
+  "ckb.sir",
+  "ckb.dur",
+  "ckb.kur",
+  "ckb.dost",
+  "ckb.kic"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس پیش",
+    "en": "From last lesson"
+   },
+   "points": [
+    {
+     "fa": "سورانی از راست به چپ نوشته می‌شود؛ ا، د، ر، ڕ، ز، ژ، و، ۆ، ە به چپ نمی‌چسبند.",
+     "en": "RTL; some letters never join left."
+    },
+    {
+     "fa": "کلمهٔ آغازشده با مصوت ئ می‌گیرد: ئاو.",
+     "en": "Initial vowels take ئ."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "مصوت‌ها نوشته می‌شوند — جز یکی",
+    "en": "Vowels are written — except one"
+   },
+   "paragraphs": [
+    {
+     "fa": "در فارسی مصوت‌های کوتاه (a، e، o) معمولاً نوشته نمی‌شوند. سورانی تقریباً همهٔ مصوت‌ها را با حرف می‌نویسد؛ پس همان‌طور که نوشته شده خوانده می‌شود.",
+     "en": "Unlike Arabic, Sorani writes almost all vowels."
+    },
+    {
+     "fa": "حروف مصوت: ا = a (بلند)، ە = e (کوتاه، باز)، ێ = ê (e بلند و بسته)، ی = î (i بلند) یا y، و = u (کوتاه) یا w، وو = û (u بلند)، ۆ = o.",
+     "en": "Vowel letters: ا a, ە e, ێ ê, ی î/y, و u/w, وو û, ۆ o."
+    },
+    {
+     "fa": "تنها استثنا: i کوتاه و مبهم (به کردی «بزرۆکە») نوشته نمی‌شود. کچ نوشته و «kiç» (دختر) خوانده می‌شود. این صدا را با شنیدن و شناختن کلمه یاد می‌گیری.",
+     "en": "The short i is not written: کچ = kiç."
+    },
+    {
+     "fa": "ی و و دو کار دارند: پیش از صامت یا در پایان کلمه مصوت‌اند (î، u)، پیش از مصوت صامت (y، w). برای û بلند دو و پشت هم می‌آید: دوور (dûr، دور).",
+     "en": "ی and و are vowels or consonants by position; û is written وو."
+    }
+   ],
+   "callout": {
+    "fa": "برای فارسی‌زبان: ە همان «ـه»ی پایانی فارسی (e) است ولی هر جای کلمه می‌آید؛ ێ صدای ê است که در فارسی معیار نیست (مثل «شێر» در برابر «شیر»)؛ ۆ مثل o در «تو».",
+    "en": "If you know Kurmanji: same ê/î/û distinction, different letters."
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "fa": "مصوت‌ها و صامت‌های تازه",
+    "en": "Vowels and new consonants"
+   },
+   "letters": [
+    {
+     "letterId": "ckb-e",
+     "relation": "similar",
+     "note": {
+      "fa": "e کوتاه و باز: شەو (şew، شب). به چپ نمی‌چسبد. شبیه ه است ولی حرف دیگری است.",
+      "en": "Short e; non-joining; distinct from ه."
+     },
+     "words": [
+      "ckb.sew"
+     ]
+    },
+    {
+     "letterId": "ckb-ee",
+     "relation": "new",
+     "note": {
+      "fa": "ê بلند و بسته: ی با کلاهک کوچک (V) زیرش: سێو (sêw، سیب)، شێر (şêr، شیرِ درنده).",
+      "en": "Long ê: ی with a small v."
+     },
+     "words": [
+      "ckb.sew-apple",
+      "ckb.ser"
+     ]
+    },
+    {
+     "letterId": "ckb-y",
+     "relation": "similar",
+     "note": {
+      "fa": "به‌عنوان مصوت î بلند (مثل «ی» در «شیر»): شیر (şîr، شیرِ خوراکی). به‌عنوان صامت y.",
+      "en": "î as a vowel, y as a consonant."
+     },
+     "words": [
+      "ckb.sir"
+     ]
+    },
+    {
+     "letterId": "ckb-s",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «س» فارسی: س = s، ش = ş.",
+      "en": "s; ش has three dots."
+     },
+     "words": [
+      "ckb.sew-apple"
+     ]
+    },
+    {
+     "letterId": "ckb-t",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «ت» فارسی. ب با دو نقطه بالا.",
+      "en": "t: two dots above."
+     },
+     "words": [
+      "ckb.dost"
+     ]
+    },
+    {
+     "letterId": "ckb-k",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «ک» فارسی: ک.",
+      "en": "k, written ک (not Arabic ك)."
+     },
+     "words": [
+      "ckb.kur",
+      "ckb.kic"
+     ]
+    },
+    {
+     "letterId": "ckb-cc",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «چ» فارسی. سه نقطه زیر: چ.",
+      "en": "ç: three dots below."
+     },
+     "words": [
+      "ckb.kic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anatomy",
+   "type": "word_anatomy",
+   "slot": "audio",
+   "title": {
+    "fa": "از حرف تا کلمه",
+    "en": "From letters to words"
+   },
+   "intro": {
+    "fa": "از راست به چپ بخوان. ببین هر مصوت با کدام حرف نوشته شده.",
+    "en": "Read right to left; watch the vowel letters."
+   },
+   "words": [
+    {
+     "entryId": "ckb.sew-apple",
+     "letters": [
+      "ckb-s",
+      "ckb-ee",
+      "ckb-w"
+     ],
+     "note": {
+      "fa": "s + ê + w = sêw",
+      "en": "s + ê + w"
+     }
+    },
+    {
+     "entryId": "ckb.dur",
+     "letters": [
+      "ckb-d",
+      "ckb-w",
+      "ckb-w",
+      "ckb-r"
+     ],
+     "note": {
+      "fa": "دو و کنار هم = û بلند: dûr",
+      "en": "وو = û"
+     }
+    },
+    {
+     "entryId": "ckb.kic",
+     "letters": [
+      "ckb-k",
+      "ckb-cc"
+     ],
+     "note": {
+      "fa": "فقط دو حرف، ولی «kiç» خوانده می‌شود: i کوتاه نوشته نمی‌شود.",
+      "en": "Short i unwritten."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "کلمه‌های تازه",
+    "en": "New words"
+   },
+   "words": [
+    {
+     "entryId": "ckb.sew"
+    },
+    {
+     "entryId": "ckb.sew-apple"
+    },
+    {
+     "entryId": "ckb.ser",
+     "note": {
+      "fa": "شێر (ê) شیرِ درنده، شیر (î) شیرِ خوراکی: یک حرف فرق. در فارسی هر دو «شیر» نوشته می‌شوند!",
+      "en": "şêr lion vs şîr milk."
+     }
+    },
+    {
+     "entryId": "ckb.sir"
+    },
+    {
+     "entryId": "ckb.dur"
+    },
+    {
+     "entryId": "ckb.kur"
+    },
+    {
+     "entryId": "ckb.dost",
+     "note": {
+      "fa": "همان «دوست» فارسی.",
+      "en": "Same root as Turkish dost."
+     }
+    },
+    {
+     "entryId": "ckb.kic"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ck2.listen.sir",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام کلمه؟",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "شیر",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شیر",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "شێر",
+       "lang": "ckb",
+       "why": {
+        "fa": "شێر «şêr» (شیرِ درنده) خوانده می‌شود؛ صدایی که شنیدی î بلند بود.",
+        "en": "That is şêr."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "شیر = şîr = شیرِ خوراکی.",
+      "en": "milk."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ck2.read.ser",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "شێر",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "fa": "این کلمه چگونه خوانده می‌شود و یعنی چه؟",
+      "en": "How is it read and what does it mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "şêr — شیرِ درنده",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "şîr — شیرِ خوراکی",
+       "lang": "fa",
+       "why": {
+        "fa": "زیر حرف وسط کلاهک است: ێ = ê. شیرِ خوراکی با ی (î) نوشته می‌شود: شیر.",
+        "en": "The middle letter is ێ (ê)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şer — بدی، دعوا",
+       "lang": "fa",
+       "why": {
+        "fa": "e کوتاه با ە نوشته می‌شد. اینجا ê بلند (ێ) است.",
+        "en": "Short e would be ە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "ش + ێ + ر = şêr (شیرِ درنده).",
+      "en": "şêr = lion."
+     }
+    },
+    {
+     "id": "ck2.translit.dur",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "stimulus": {
+      "text": "دوور",
+      "lang": "ckb"
+     },
+     "keyboard": [
+      "ê",
+      "î",
+      "û"
+     ],
+     "prompt": {
+      "fa": "با حروف لاتین بنویس.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "dûr",
+      "dur"
+     ],
+     "explanation": {
+      "fa": "وو û بلند است: dûr (دور). در کردیِ لاتین با û نشان داده می‌شود.",
+      "en": "وو = û."
+     }
+    },
+    {
+     "id": "ck2.build.sew",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "ckb",
+     "prompt": {
+      "fa": "کلمهٔ «شب» را بنویس: şew.",
+      "en": "Write 'night': şew."
+     },
+     "tiles": [
+      "و",
+      "ش",
+      "ە",
+      "ێ",
+      "س"
+     ],
+     "answers": [
+      [
+       "ش",
+       "ە",
+       "و"
+      ]
+     ],
+     "explanation": {
+      "fa": "ش (ş) + ە (e کوتاه) + و (w) = شەو. ێ می‌شد ê بلند و س می‌شد s.",
+      "en": "ش + ە + و."
+     }
+    },
+    {
+     "id": "ck2.type.kic",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "ckb",
+     "stimulus": {
+      "text": "دختر",
+      "lang": "fa"
+     },
+     "keyboard": [
+      "ک",
+      "چ",
+      "ی",
+      "ە"
+     ],
+     "prompt": {
+      "fa": "سورانی بنویس.",
+      "en": "Write in Sorani."
+     },
+     "answers": [
+      "کچ"
+     ],
+     "nearMisses": [
+      {
+       "answer": "کیچ",
+       "why": {
+        "fa": "i کوتاه نوشته نمی‌شود! ی i بلند است و «kîç» خوانده می‌شد.",
+        "en": "Short i is not written."
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "کچ (kiç): i کوتاه نوشته نمی‌شود.",
+      "en": "کچ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار",
+    "en": "Speaking"
+   },
+   "intro": {
+    "fa": "اگر صدا نیست، از تلفظ لاتین کمک بگیر و خودت را ضبط کن.",
+    "en": "Use the transliteration if there is no audio."
+   },
+   "prompts": [
+    {
+     "text": "شێر — شیر",
+     "lang": "ckb",
+     "translation": {
+      "fa": "şêr (شیرِ درنده) — şîr (شیرِ خوراکی)",
+      "en": "şêr — şîr"
+     }
+    },
+    {
+     "text": "دۆست",
+     "lang": "ckb",
+     "translation": {
+      "fa": "dost (دوست)",
+      "en": "dost (friend)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از سورانی به فارسی",
+    "en": "Sorani → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ck2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جور کن.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "سێو",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "سیب",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "شەو",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "شب",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "کوڕ",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "پسر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "دۆست",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "دوست",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "سێو سیب، شەو شب، کوڕ پسر، دۆست دوست.",
+      "en": "apple, night, boy, friend."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به سورانی",
+    "en": "Turkish → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ck2.tt.sir",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "شیرِ خوراکی",
+      "lang": "fa"
+     },
+     "prompt": {
+      "fa": "معادل سورانی کدام است؟",
+      "en": "Which is the Sorani word?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شیر",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "شێر",
+       "lang": "ckb",
+       "why": {
+        "fa": "این شیرِ درنده است (şêr). شیرِ خوراکی با î بلند: شیر.",
+        "en": "That is lion."
+       }
+      },
+      {
+       "id": "c",
+       "text": "شير",
+       "lang": "ar",
+       "why": {
+        "fa": "این با یای عربی (با دو نقطه زیر) نوشته شده. در سورانی مثل فارسی یای بی‌نقطه به کار می‌رود.",
+        "en": "Arabic ي, not Sorani ی."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "شیرِ خوراکی = شیر (şîr).",
+      "en": "milk = شیر."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "fa": "ارزیابی",
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "ck2.a.hidden-i",
+     "type": "true_false",
+     "skill": "reading",
+     "prompt": {
+      "fa": "درست یا نادرست؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "fa": "در سورانی همهٔ مصوت‌ها، حتی i کوتاه، با حرف نوشته می‌شوند.",
+      "en": "In Sorani all vowels, including short i, are written."
+     },
+     "answer": false,
+     "explanation": {
+      "fa": "نادرست. i کوتاه نوشته نمی‌شود: کچ = kiç.",
+      "en": "False: short i is unwritten."
+     }
+    },
+    {
+     "id": "ck2.a.uu",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "fa": "û بلند در سورانی چگونه نوشته می‌شود؟",
+      "en": "How is long û written?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "وو",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ۆ",
+       "lang": "ckb",
+       "why": {
+        "fa": "ۆ صدای o است.",
+        "en": "ۆ is o."
+       }
+      },
+      {
+       "id": "c",
+       "text": "و",
+       "lang": "ckb",
+       "why": {
+        "fa": "یک و، u کوتاه یا w است. برای û بلند دو و لازم است.",
+        "en": "One و is short u or w."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "وو = û: دوور (dûr).",
+      "en": "وو = û."
+     }
+    },
+    {
+     "id": "ck2.a.sew",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "سێو",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "fa": "این کلمه یعنی چه؟",
+      "en": "What does it mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سیب",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "شب",
+       "lang": "fa",
+       "why": {
+        "fa": "شب شەو (şew) است: با ş آغاز می‌شود و e کوتاه (ە) دارد.",
+        "en": "Night is شەو."
+       }
+      },
+      {
+       "id": "c",
+       "text": "شیرِ درنده",
+       "lang": "fa",
+       "why": {
+        "fa": "شیرِ درنده شێر (şêr) است: با ş آغاز و به ر ختم می‌شود.",
+        "en": "Lion is شێر."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "سێو = sêw = سیب.",
+      "en": "apple."
+     }
+    },
+    {
+     "id": "ck2.a.translit-dost",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "stimulus": {
+      "text": "دۆست",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "fa": "با حروف لاتین بنویس.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "dost"
+     ],
+     "explanation": {
+      "fa": "د (d) + ۆ (o) + س (s) + ت (t) = dost.",
+      "en": "dost."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "fa": "ە = e، ێ = ê، ی = î/y، و = u/w، وو = û، ۆ = o، ا = a.",
+     "en": "Vowel letters."
+    },
+    {
+     "fa": "i کوتاه نوشته نمی‌شود: کچ = kiç.",
+     "en": "Short i is unwritten."
+    },
+    {
+     "fa": "سورانی مثل فارسی ک و ی به کار می‌برد.",
+     "en": "Use ک and ی."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Soranî kursunun (tr-ckb) yapısı ve Soranî içeriği temel alındı; açıklamalar Farsça konuşan öğrenciye göre yeniden yazıldı (iki İran dili: aynı yazı ama Soranîde ünlüler yazılır, yeni harfler ڕ ڵ ێ ۆ ە ڤ, و = w; Farsçada birleşen ح/ه, ع, غ/ق Soranîde ayrı; izafe -î ↔ -e; دە- ↔ می‌; gelecek eki yok; ergatif geçmiş). Farsça açıklamalar bir Farsça öğretmenince, Soranî–Farsça karşılaştırmalar bir Soranî öğretmenince gözden geçirilmeli."
+ }
+}

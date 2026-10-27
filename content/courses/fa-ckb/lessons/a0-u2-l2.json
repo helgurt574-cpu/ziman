@@ -1,0 +1,667 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-ckb.a0.u2.l2",
+ "courseId": "fa-ckb",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "عددهای ۱ تا ۱۰",
+  "en": "Numbers 1–10"
+ },
+ "objective": {
+  "fa": "خواندن و نوشتن عددهای سورانی ۱ تا ۱۰ و به کار بردن قالب عدد + اسم (سێ کچ = سه دختر).",
+  "en": "Read and write Sorani numbers 1–10 and use number + noun."
+ },
+ "outcomes": [
+  {
+   "fa": "از یەک تا دە می‌شمارم.",
+   "en": "I can count 1–10."
+  },
+  {
+   "fa": "می‌دانم پس از عدد اسم مفرد می‌ماند: دوو کوڕ = دو پسر.",
+   "en": "After a number the noun stays singular."
+  },
+  {
+   "fa": "عددی را که با حروف نوشته شده می‌خوانم.",
+   "en": "I can read numbers written as words."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "fa-ckb.a0.u2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.num.1",
+  "ckb.num.2",
+  "ckb.num.3",
+  "ckb.num.4",
+  "ckb.num.5",
+  "ckb.num.6",
+  "ckb.hewt",
+  "ckb.num.8",
+  "ckb.num.9",
+  "ckb.num.10"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس پیش",
+    "en": "From the last lesson"
+   },
+   "points": [
+    {
+     "fa": "سڵاو، چۆنی؟ — باشم، سوپاس.",
+     "en": "سڵاو، چۆنی؟ — باشم، سوپاس."
+    },
+    {
+     "fa": "حەوت (ḧewt، هفت) را در درس الفبا دیدی.",
+     "en": "You met حەوت (seven) in the alphabet unit."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "از یک تا ده",
+    "en": "One to ten"
+   },
+   "paragraphs": [
+    {
+     "fa": "یەک (yek) ۱ · دوو (dû) ۲ · سێ (sê) ۳ · چوار (çwar) ۴ · پێنج (pênc) ۵ · شەش (şeş) ۶ · حەوت (ḧewt) ۷ · هەشت (heşt) ۸ · نۆ (no) ۹ · دە (de) ۱۰.",
+     "en": "1 yek · 2 dû · 3 sê · 4 çwar · 5 pênc · 6 şeş · 7 ḧewt · 8 heşt · 9 no · 10 de."
+    },
+    {
+     "fa": "بسیار نزدیک به فارسی: یک/یەک، دو/دوو، سه/سێ، چهار/چوار، پنج/پێنج، شش/شەش، هفت/حەوت، هشت/هەشت، نه/نۆ، ده/دە. و مثل فارسی پس از عدد اسم مفرد می‌ماند: سێ کچ (سه دختر)، دوو کوڕ (دو پسر)، پێنج سێو (پنج سیب).",
+     "en": "As in Turkish, the noun after a number stays singular: سێ کچ (three girls)."
+    },
+    {
+     "fa": "دقت کن: سێ (sê، سه) و سێو (sêw، سیب) فقط با و ی آخر فرق دارند. و در چوار مصوت نیست، صدای w است: çwar. و هفت در سورانی با ح نوشته می‌شود: حەوت.",
+     "en": "Careful: سێ (three) vs سێو (apple). In چوار the و is a w."
+    }
+   ],
+   "callout": {
+    "fa": "سێ کچ = سه دختر — عدد + اسم مفرد، درست مثل فارسی.",
+    "en": "سێ کچ = three girls — number + singular noun."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "عددها",
+    "en": "Numbers"
+   },
+   "words": [
+    {
+     "entryId": "ckb.num.1"
+    },
+    {
+     "entryId": "ckb.num.2"
+    },
+    {
+     "entryId": "ckb.num.3"
+    },
+    {
+     "entryId": "ckb.num.4"
+    },
+    {
+     "entryId": "ckb.num.5"
+    },
+    {
+     "entryId": "ckb.num.6"
+    },
+    {
+     "entryId": "ckb.hewt"
+    },
+    {
+     "entryId": "ckb.num.8"
+    },
+    {
+     "entryId": "ckb.num.9"
+    },
+    {
+     "entryId": "ckb.num.10"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "عدد + اسم",
+    "en": "Number + noun"
+   },
+   "sentences": [
+    {
+     "id": "ckn.se-kic",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "سێ",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "کچ",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "fa": "سه دختر",
+      "en": "three girls"
+     }
+    },
+    {
+     "id": "ckn.du-kur",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "دوو",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "کوڕ",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "fa": "دو پسر",
+      "en": "two boys"
+     }
+    },
+    {
+     "id": "ckn.penc-sew",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "پێنج",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "سێو",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "fa": "پنج سیب",
+      "en": "five apples"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ckn.listen.hest",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام عدد؟",
+      "en": "Listen. Which number?"
+     },
+     "audio": {
+      "text": "هەشت",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هەشت",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "شەش",
+       "lang": "ckb",
+       "why": {
+        "fa": "شەش = شش؛ آنچه شنیدی «heşt» (هشت) بود.",
+        "en": "شەش = six."
+       }
+      },
+      {
+       "id": "c",
+       "text": "حەوت",
+       "lang": "ckb",
+       "why": {
+        "fa": "حەوت = هفت.",
+        "en": "حەوت = seven."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "هەشت = هشت.",
+      "en": "هەشت = eight."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ckn.read.four",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "fa": "این عدد چند است؟",
+      "en": "Which number is this?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "4",
+       "lang": "und"
+      },
+      {
+       "id": "b",
+       "text": "40",
+       "lang": "und",
+       "why": {
+        "fa": "این فقط «çwar» (۴) است.",
+        "en": "Just 4."
+       }
+      },
+      {
+       "id": "c",
+       "text": "6",
+       "lang": "und",
+       "why": {
+        "fa": "۶ = شەش.",
+        "en": "6 = شەش."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "چوار = ۴.",
+      "en": "چوار = 4."
+     },
+     "stimulus": {
+      "text": "چوار",
+      "lang": "ckb"
+     }
+    },
+    {
+     "id": "ckn.translit.penc",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "prompt": {
+      "fa": "با حروف لاتین بنویس.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "pênc",
+      "penc"
+     ],
+     "nearMisses": [
+      {
+       "answer": "pênç",
+       "why": {
+        "fa": "ج = c (صدای «ج»)؛ برای ç (چ) چ به کار می‌رود."
+       }
+      }
+     ],
+     "keyboard": [
+      "ê",
+      "î",
+      "û"
+     ],
+     "explanation": {
+      "fa": "پ + ێ + ن + ج = pênc (۵).",
+      "en": "pênc = 5."
+     },
+     "stimulus": {
+      "text": "پێنج",
+      "lang": "ckb"
+     }
+    },
+    {
+     "id": "ckn.build.du",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "ckb",
+     "prompt": {
+      "fa": "عدد «دو» را بنویس: dû.",
+      "en": "Write 'two': dû."
+     },
+     "tiles": [
+      "و",
+      "د",
+      "ۆ",
+      "و"
+     ],
+     "answers": [
+      [
+       "د",
+       "و",
+       "و"
+      ]
+     ],
+     "explanation": {
+      "fa": "د + و + و: û بلند با دو و نوشته می‌شود.",
+      "en": "Long û is written with two و."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار",
+    "en": "Speaking"
+   },
+   "intro": {
+    "fa": "صدای ضبط‌شده هنوز نیست؛ با تلفظ لاتین از ۱ تا ۱۰ بشمار و ضبط کن.",
+    "en": "Count 1–10 aloud using the transliteration and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "یەک، دوو، سێ، چوار، پێنج، شەش، حەوت، هەشت، نۆ، دە",
+     "lang": "ckb",
+     "translation": {
+      "fa": "yek, dû, sê, çwar, pênc, şeş, ḧewt, heşt, no, de",
+      "en": "yek, dû, sê, çwar, pênc, şeş, ḧewt, heşt, no, de"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به سورانی",
+    "en": "Turkish → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ckn.tt.three-girls",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "معادل سورانی کدام است؟",
+      "en": "Which is the Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سێ کچ",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سێو کچ",
+       "lang": "ckb",
+       "why": {
+        "fa": "سێو = سیب؛ سه = سێ.",
+        "en": "سێو = apple."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سێ کوڕ",
+       "lang": "ckb",
+       "why": {
+        "fa": "کوڕ = پسر؛ دختر = کچ.",
+        "en": "کوڕ = boy."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "سێ (سه) + کچ (دختر).",
+      "en": "three + girl."
+     },
+     "stimulus": {
+      "text": "سه دختر",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از سورانی به فارسی",
+    "en": "Sorani → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ckn.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جور کن.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "یەک",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "یک",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "نۆ",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "نه",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "دە",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "ده",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "شەش",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "شش",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "yek ۱، no ۹، de ۱۰، şeş ۶.",
+      "en": "1, 9, 10, 6."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ckn.a.ten",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "«ده» کدام است؟",
+      "en": "Which is 'ten'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دە",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "نۆ",
+       "lang": "ckb",
+       "why": {
+        "fa": "نۆ = نه.",
+        "en": "نۆ = nine."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دوو",
+       "lang": "ckb",
+       "why": {
+        "fa": "دوو = دو.",
+        "en": "دوو = two."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "دە = ۱۰.",
+      "en": "دە = 10."
+     }
+    },
+    {
+     "id": "ckn.a.plural",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«دو پسر» کدام است؟",
+      "en": "Which is 'two boys'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دوو کوڕ",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "کوڕ دوو",
+       "lang": "ckb",
+       "why": {
+        "fa": "عدد پیش از اسم می‌آید، مثل فارسی.",
+        "en": "The number comes first."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دە کوڕ",
+       "lang": "ckb",
+       "why": {
+        "fa": "دە = ده.",
+        "en": "دە = ten."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "دوو کوڕ.",
+      "en": "دوو کوڕ."
+     }
+    },
+    {
+     "id": "ckn.a.se-sew",
+     "type": "true_false",
+     "skill": "reading",
+     "prompt": {
+      "fa": "درست یا نادرست؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "fa": "سێ و سێو یک کلمه‌اند.",
+      "en": "سێ and سێو are the same word."
+     },
+     "answer": false,
+     "explanation": {
+      "fa": "نادرست: سێ = سه، سێو = سیب.",
+      "en": "False: three vs apple."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "fa": "یەک دوو سێ چوار پێنج شەش حەوت هەشت نۆ دە",
+     "en": "1–10"
+    },
+    {
+     "fa": "عدد + اسم مفرد: سێ کچ",
+     "en": "number + singular noun"
+    },
+    {
+     "fa": "سێ (سه) ≠ سێو (سیب)",
+     "en": "سێ ≠ سێو"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Soranî kursunun (tr-ckb) yapısı ve Soranî içeriği temel alındı; açıklamalar Farsça konuşan öğrenciye göre yeniden yazıldı (iki İran dili: aynı yazı ama Soranîde ünlüler yazılır, yeni harfler ڕ ڵ ێ ۆ ە ڤ, و = w; Farsçada birleşen ح/ه, ع, غ/ق Soranîde ayrı; izafe -î ↔ -e; دە- ↔ می‌; gelecek eki yok; ergatif geçmiş). Farsça açıklamalar bir Farsça öğretmenince, Soranî–Farsça karşılaştırmalar bir Soranî öğretmenince gözden geçirilmeli."
+ }
+}

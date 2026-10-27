@@ -1,0 +1,800 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-ckb.a0.u1.l2",
+ "courseId": "ar-ckb",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "حركات السورانية: ە، ێ، ی، و، ۆ",
+  "en": "Sorani vowels"
+ },
+ "objective": {
+  "ar": "أن تتعلم كيف تُكتب الحركات في السورانية؛ أن تميّز بين ە/ێ و ی/وو؛ أن تلاحظ الكسرة القصيرة غير المكتوبة.",
+  "en": "Learn how Sorani writes vowels, tell similar vowels apart and notice the unwritten short i."
+ },
+ "outcomes": [
+  {
+   "ar": "أقرأ الحروف ە (e)، ێ (ê)، ی (î/y)، و (u/w)، وو (û)، ۆ (o).",
+   "en": "I can read the Sorani vowel letters."
+  },
+  {
+   "ar": "أعرف الفرق بين شێر (أسد) وشیر (حليب).",
+   "en": "I know şêr vs şîr."
+  },
+  {
+   "ar": "أعرف أن صوت i القصير لا يُكتب في كلمات مثل کچ.",
+   "en": "I know short i is not written."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-ckb.a0.u1.l1"
+ ],
+ "targetLetters": [
+  "ckb-e",
+  "ckb-ee",
+  "ckb-y",
+  "ckb-s",
+  "ckb-t",
+  "ckb-k",
+  "ckb-cc"
+ ],
+ "targetWords": [
+  "ckb.sew",
+  "ckb.sew-apple",
+  "ckb.ser",
+  "ckb.sir",
+  "ckb.dur",
+  "ckb.kur",
+  "ckb.dost",
+  "ckb.kic"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدرس السابق",
+    "en": "From last lesson"
+   },
+   "points": [
+    {
+     "ar": "السورانية تُكتب من اليمين إلى اليسار؛ ا، د، ر، ڕ، ز، ژ، و، ۆ، ە لا تتصل بما بعدها.",
+     "en": "RTL; some letters never join left."
+    },
+    {
+     "ar": "الكلمة التي تبدأ بحركة تُكتب قبلها ئ: ئاو.",
+     "en": "Initial vowels take ئ."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "الحركات تُكتب — إلا واحدة",
+    "en": "Vowels are written — except one"
+   },
+   "paragraphs": [
+    {
+     "ar": "في العربية لا تُكتب الحركات القصيرة عادةً (الفتحة والضمة والكسرة). أما السورانية فتكتب كل الحركات تقريبًا حروفًا، فتُقرأ كما تُكتب.",
+     "en": "Unlike Arabic, Sorani writes almost all vowels."
+    },
+    {
+     "ar": "حروف الحركات: ا = a (طويلة)، ە = e (قصيرة مفتوحة)، ێ = ê (e طويلة مغلقة)، ی = î (ياء مدّ) أو y، و = u (قصيرة) أو w، وو = û (واو مدّ)، ۆ = o.",
+     "en": "Vowel letters: ا a, ە e, ێ ê, ی î/y, و u/w, وو û, ۆ o."
+    },
+    {
+     "ar": "الاستثناء الوحيد: صوت i القصير المبهم (يسمّى بالكردية «بزرۆکە») لا يُكتب. تُكتب کچ وتُقرأ «kiç» (بنت). تتعلّم هذا الصوت بالسماع ومعرفة الكلمة.",
+     "en": "The short i is not written: کچ = kiç."
+    },
+    {
+     "ar": "ی و و لهما وظيفتان كما في العربية: قبل ساكن أو في آخر الكلمة تكونان حرف مدّ (î، u)، وقبل حركة تكونان ساكنتين (y، w). وللـ û الطويلة تُكتب واوان متتاليتان: دوور (dûr، بعيد).",
+     "en": "ی and و are vowels or consonants by position; û is written وو."
+    }
+   ],
+   "callout": {
+    "ar": "للعارف بالعربية: ی = ياء المدّ في «فيل»، وو = واو المدّ في «نور»؛ ە وێ وۆ أصوات جديدة ليست في الفصحى (ۆ مثل o في «يوم» باللهجات).",
+    "en": "If you know Kurmanji: same ê/î/û distinction, different letters."
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "ar": "الحركات وحروف ساكنة جديدة",
+    "en": "Vowels and new consonants"
+   },
+   "letters": [
+    {
+     "letterId": "ckb-e",
+     "relation": "similar",
+     "note": {
+      "ar": "e قصيرة مفتوحة: شەو (şew، ليل). لا تتصل بما بعدها. تشبه الهاء لكنها حرف مختلف عن ه.",
+      "en": "Short e; non-joining; distinct from ه."
+     },
+     "words": [
+      "ckb.sew"
+     ]
+    },
+    {
+     "letterId": "ckb-ee",
+     "relation": "new",
+     "note": {
+      "ar": "ê طويلة مغلقة: ياء تحتها علامة صغيرة (V): سێو (sêw، تفاحة)، شێر (şêr، أسد).",
+      "en": "Long ê: ی with a small v."
+     },
+     "words": [
+      "ckb.sew-apple",
+      "ckb.ser"
+     ]
+    },
+    {
+     "letterId": "ckb-y",
+     "relation": "similar",
+     "note": {
+      "ar": "حركةً: î طويلة كياء المدّ: شیر (şîr، حليب). وساكنةً: y.",
+      "en": "î as a vowel, y as a consonant."
+     },
+     "words": [
+      "ckb.sir"
+     ]
+    },
+    {
+     "letterId": "ckb-s",
+     "relation": "same",
+     "note": {
+      "ar": "مثل السين العربية: س = s، ش = ş.",
+      "en": "s; ش has three dots."
+     },
+     "words": [
+      "ckb.sew-apple"
+     ]
+    },
+    {
+     "letterId": "ckb-t",
+     "relation": "same",
+     "note": {
+      "ar": "مثل التاء العربية: باء فوقها نقطتان.",
+      "en": "t: two dots above."
+     },
+     "words": [
+      "ckb.dost"
+     ]
+    },
+    {
+     "letterId": "ckb-k",
+     "relation": "same",
+     "note": {
+      "ar": "مثل الكاف: k. يُكتب في السورانية بالشكل ک (لا ك العربية).",
+      "en": "k, written ک (not Arabic ك)."
+     },
+     "words": [
+      "ckb.kur",
+      "ckb.kic"
+     ]
+    },
+    {
+     "letterId": "ckb-cc",
+     "relation": "same",
+     "note": {
+      "ar": "حرف جديد: چ = ç (تش، كما في «ـتش» الإنجليزية ch). ثلاث نقاط تحته.",
+      "en": "ç: three dots below."
+     },
+     "words": [
+      "ckb.kic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anatomy",
+   "type": "word_anatomy",
+   "slot": "audio",
+   "title": {
+    "ar": "من الحروف إلى الكلمة",
+    "en": "From letters to words"
+   },
+   "intro": {
+    "ar": "اقرأ من اليمين إلى اليسار، وانتبه إلى الحرف الذي يكتب كل حركة.",
+    "en": "Read right to left; watch the vowel letters."
+   },
+   "words": [
+    {
+     "entryId": "ckb.sew-apple",
+     "letters": [
+      "ckb-s",
+      "ckb-ee",
+      "ckb-w"
+     ],
+     "note": {
+      "ar": "s + ê + w = sêw",
+      "en": "s + ê + w"
+     }
+    },
+    {
+     "entryId": "ckb.dur",
+     "letters": [
+      "ckb-d",
+      "ckb-w",
+      "ckb-w",
+      "ckb-r"
+     ],
+     "note": {
+      "ar": "واوان متتاليتان = û طويلة: dûr",
+      "en": "وو = û"
+     }
+    },
+    {
+     "entryId": "ckb.kic",
+     "letters": [
+      "ckb-k",
+      "ckb-cc"
+     ],
+     "note": {
+      "ar": "حرفان فقط، لكنها تُقرأ «kiç»: الـ i القصيرة لا تُكتب.",
+      "en": "Short i unwritten."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "كلمات جديدة",
+    "en": "New words"
+   },
+   "words": [
+    {
+     "entryId": "ckb.sew"
+    },
+    {
+     "entryId": "ckb.sew-apple"
+    },
+    {
+     "entryId": "ckb.ser",
+     "note": {
+      "ar": "شێر (ê) أسد، شیر (î) حليب: فرق حرف واحد.",
+      "en": "şêr lion vs şîr milk."
+     }
+    },
+    {
+     "entryId": "ckb.sir"
+    },
+    {
+     "entryId": "ckb.dur"
+    },
+    {
+     "entryId": "ckb.kur"
+    },
+    {
+     "entryId": "ckb.dost",
+     "note": {
+      "ar": "الكلمة نفسها «دوست» الفارسية بمعنى صديق.",
+      "en": "Same root as Turkish dost."
+     }
+    },
+    {
+     "entryId": "ckb.kic"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ck2.listen.sir",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي كلمة؟",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "شیر",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شیر",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "شێر",
+       "lang": "ckb",
+       "why": {
+        "ar": "شێر تُقرأ «şêr» (أسد)؛ الصوت الذي سمعته كان î طويلة.",
+        "en": "That is şêr."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "شیر = şîr = حليب.",
+      "en": "milk."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ck2.read.ser",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "شێر",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "ar": "كيف تُقرأ هذه الكلمة وماذا تعني؟",
+      "en": "How is it read and what does it mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "şêr — أسد",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "şîr — حليب",
+       "lang": "ar",
+       "why": {
+        "ar": "الحرف في الوسط تحته علامة: ێ = ê. الحليب يُكتب شیر (î).",
+        "en": "The middle letter is ێ (ê)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şer — شرّ",
+       "lang": "ar",
+       "why": {
+        "ar": "الـ e القصيرة تُكتب بـ ە. هنا ê طويلة (ێ).",
+        "en": "Short e would be ە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "ش + ێ + ر = şêr (أسد).",
+      "en": "şêr = lion."
+     }
+    },
+    {
+     "id": "ck2.translit.dur",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "stimulus": {
+      "text": "دوور",
+      "lang": "ckb"
+     },
+     "keyboard": [
+      "ê",
+      "î",
+      "û"
+     ],
+     "prompt": {
+      "ar": "اكتب بالحروف اللاتينية.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "dûr",
+      "dur"
+     ],
+     "explanation": {
+      "ar": "وو هي û طويلة: dûr (بعيد). في الكتابة الكردية اللاتينية تُكتب û.",
+      "en": "وو = û."
+     }
+    },
+    {
+     "id": "ck2.build.sew",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "ckb",
+     "prompt": {
+      "ar": "اكتب كلمة «ليل»: şew.",
+      "en": "Write 'night': şew."
+     },
+     "tiles": [
+      "و",
+      "ش",
+      "ە",
+      "ێ",
+      "س"
+     ],
+     "answers": [
+      [
+       "ش",
+       "ە",
+       "و"
+      ]
+     ],
+     "explanation": {
+      "ar": "ش (ş) + ە (e قصيرة) + و (w) = شەو. ێ تكون ê طويلة، وس هي s.",
+      "en": "ش + ە + و."
+     }
+    },
+    {
+     "id": "ck2.type.kic",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "ckb",
+     "stimulus": {
+      "text": "بنت",
+      "lang": "ar"
+     },
+     "keyboard": [
+      "ک",
+      "چ",
+      "ی",
+      "ە"
+     ],
+     "prompt": {
+      "ar": "اكتب بالسورانية.",
+      "en": "Write in Sorani."
+     },
+     "answers": [
+      "کچ"
+     ],
+     "nearMisses": [
+      {
+       "answer": "کیچ",
+       "why": {
+        "ar": "الـ i القصيرة لا تُكتب! ی تكون î طويلة فتُقرأ «kîç».",
+        "en": "Short i is not written."
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "کچ (kiç): الـ i القصيرة لا تُكتب.",
+      "en": "کچ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "إن لم يتوفر صوت فاستعن بالنطق اللاتيني وسجّل نفسك.",
+    "en": "Use the transliteration if there is no audio."
+   },
+   "prompts": [
+    {
+     "text": "شێر — شیر",
+     "lang": "ckb",
+     "translation": {
+      "ar": "şêr (أسد) — şîr (حليب)",
+      "en": "şêr — şîr"
+     }
+    },
+    {
+     "text": "دۆست",
+     "lang": "ckb",
+     "translation": {
+      "ar": "dost (صديق)",
+      "en": "dost (friend)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من السورانية إلى العربية",
+    "en": "Sorani → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ck2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "طابِق.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "سێو",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "تفاحة",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "شەو",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "ليل",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "کوڕ",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "ولد",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "دۆست",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "صديق",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "سێو تفاحة، شەو ليل، کوڕ ولد، دۆست صديق.",
+      "en": "apple, night, boy, friend."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى السورانية",
+    "en": "Turkish → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ck2.tt.sir",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "حليب",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "ما المقابل السوراني؟",
+      "en": "Which is the Sorani word?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شیر",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "شێر",
+       "lang": "ckb",
+       "why": {
+        "ar": "هذه أسد (şêr). الحليب بـ î طويلة: شیر.",
+        "en": "That is lion."
+       }
+      },
+      {
+       "id": "c",
+       "text": "شير",
+       "lang": "ar",
+       "why": {
+        "ar": "هذه مكتوبة بالياء العربية ي (تحتها نقطتان). في السورانية تُستعمل ی بلا نقاط.",
+        "en": "Arabic ي, not Sorani ی."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "حليب = شیر (şîr).",
+      "en": "milk = شیر."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "ck2.a.hidden-i",
+     "type": "true_false",
+     "skill": "reading",
+     "prompt": {
+      "ar": "صح أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "في السورانية تُكتب كل الحركات حروفًا، بما فيها الـ i القصيرة.",
+      "en": "In Sorani all vowels, including short i, are written."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ. الـ i القصيرة لا تُكتب: کچ = kiç.",
+      "en": "False: short i is unwritten."
+     }
+    },
+    {
+     "id": "ck2.a.uu",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ar": "كيف تُكتب û الطويلة في السورانية؟",
+      "en": "How is long û written?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "وو",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ۆ",
+       "lang": "ckb",
+       "why": {
+        "ar": "ۆ هي صوت o.",
+        "en": "ۆ is o."
+       }
+      },
+      {
+       "id": "c",
+       "text": "و",
+       "lang": "ckb",
+       "why": {
+        "ar": "الواو الواحدة u قصيرة أو w. للـ û الطويلة تحتاج واوين.",
+        "en": "One و is short u or w."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "وو = û: دوور (dûr).",
+      "en": "وو = û."
+     }
+    },
+    {
+     "id": "ck2.a.sew",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "سێو",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "ar": "ماذا تعني هذه الكلمة؟",
+      "en": "What does it mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تفاحة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ليل",
+       "lang": "ar",
+       "why": {
+        "ar": "الليل شەو (şew): تبدأ بـ ş وفيها e قصيرة (ە).",
+        "en": "Night is شەو."
+       }
+      },
+      {
+       "id": "c",
+       "text": "أسد",
+       "lang": "ar",
+       "why": {
+        "ar": "الأسد شێر (şêr): تبدأ بـ ş وآخرها ر.",
+        "en": "Lion is شێر."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "سێو = sêw = تفاحة.",
+      "en": "apple."
+     }
+    },
+    {
+     "id": "ck2.a.translit-dost",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "stimulus": {
+      "text": "دۆست",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "ar": "اكتب بالحروف اللاتينية.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "dost"
+     ],
+     "explanation": {
+      "ar": "د (d) + ۆ (o) + س (s) + ت (t) = dost.",
+      "en": "dost."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "ە = e، ێ = ê، ی = î/y، و = u/w، وو = û، ۆ = o، ا = a.",
+     "en": "Vowel letters."
+    },
+    {
+     "ar": "الـ i القصيرة لا تُكتب: کچ = kiç.",
+     "en": "Short i is unwritten."
+    },
+    {
+     "ar": "في السورانية تُستعمل ک وی، لا ك وي العربيتان.",
+     "en": "Use ک and ی."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Soranî kursunun (tr-ckb) yapısı ve Soranî içeriği temel alındı; açıklamalar Arapça konuşan öğrenciye göre yeniden yazıldı (aynı yazı ve boğaz sesleri, yeni harfler پ چ ژ گ ڤ ڕ ڵ ێ ۆ ە, yazılan ünlüler, sayıdan sonra tekil isim, ergatif geçmiş, gelecek eki olmaması). Arapça açıklamalar bir Arapça öğretmenince, Soranî–Arapça karşılaştırmalar bir Soranî öğretmenince gözden geçirilmeli."
+ }
+}

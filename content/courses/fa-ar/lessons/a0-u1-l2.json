@@ -1,0 +1,836 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-ar.a0.u1.l2",
+ "courseId": "fa-ar",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "ج، ح، خ و د، ذ، ر، ز: یک بدنه، نقطه‌های گوناگون",
+  "en": "ج ح خ and د ذ ر ز: same shape, different dots"
+ },
+ "objective": {
+  "fa": "شناختن دو خانوادهٔ حرف با بدنهٔ مشترک (ج ح خ و د ذ / ر ز)؛ جدا کردن ح از ه و ذ از ز در تلفظ عربی؛ خواندن نخستین ترکیب‌های دوکلمه‌ای.",
+  "en": "Learn two letter families sharing a shape and read first phrases."
+ },
+ "outcomes": [
+  {
+   "fa": "ج (j)، ح (ḥ) و خ (kh) را از روی نقطه‌هایشان تشخیص می‌دهم.",
+   "en": "I can tell ج ح خ apart."
+  },
+  {
+   "fa": "می‌دانم ذ مثل th در this انگلیسی است و در فارسی «ز» خوانده می‌شود.",
+   "en": "I know ذ is /ð/."
+  },
+  {
+   "fa": "می‌دانم د، ذ، ر، ز به چپ نمی‌چسبند.",
+   "en": "I know these four never join left."
+  },
+  {
+   "fa": "جَمَل، حَلِيب، خُبْز، دَار، ذَهَب، رَجُل، زَيْت را می‌خوانم.",
+   "en": "I can read the words."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "fa-ar.a0.u1.l1"
+ ],
+ "targetLetters": [
+  "ar-j",
+  "ar-hh",
+  "ar-kh",
+  "ar-d",
+  "ar-dh",
+  "ar-r",
+  "ar-z"
+ ],
+ "targetWords": [
+  "ar.jamal",
+  "ar.halib",
+  "ar.khubz",
+  "ar.dar",
+  "ar.dhahab",
+  "ar.rajul",
+  "ar.zayt"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس پیش",
+    "en": "From last lesson"
+   },
+   "points": [
+    {
+     "fa": "حرکت‌ها: فتحه = a، کسره = i، ضمه = u، سکون = بی‌مصوت.",
+     "en": "Harakat."
+    },
+    {
+     "fa": "ب ت ث ن ي بدنهٔ مشترک دارند؛ نقطه‌ها حرف را تعیین می‌کنند.",
+     "en": "Dots identify letters."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "دو خانوادهٔ حرف",
+    "en": "Two letter families"
+   },
+   "paragraphs": [
+    {
+     "fa": "ج ح خ را از فارسی می‌شناسی: ح بی‌نقطه، ج با نقطه‌ای در زیر، خ با نقطه‌ای در بالا. (چ عربی ندارد.)",
+     "en": "ج ح خ share a shape."
+    },
+    {
+     "fa": "ج در عربی معیار مثل «ج» فارسی است (در لهجهٔ مصری g). خ همان «خ» فارسی است — خوشبختانه آشنا. اما ح: در فارسی مثل ه خوانده می‌شود، در عربی هِ حلقیِ فشرده و قوی است؛ «حَلِيب» را با «هلیب» یکی نکن.",
+     "en": "ج = c; ح = tight h; خ = rough x."
+    },
+    {
+     "fa": "د و ذ یک خانواده‌اند، ر و ز خانوادهٔ دیگر. هر چهار به چپ نمی‌چسبند. ذ در عربی صدای th واکدار است (this انگلیسی)، نوک زبان میان دندان‌ها. در فارسی «ز» شده است: ذکر، لذت.",
+     "en": "د/ذ and ر/ز; ذ = /ð/, Turkish z."
+    },
+    {
+     "fa": "پیوندهای فارسی: «دار» در دارالفنون و دارالترجمه (خانه، سرا)، «رجال» جمعِ رَجُل است، و «زیتون» از همان ریشهٔ زَيْت (روغن).",
+     "en": "Turkish links."
+    }
+   ],
+   "callout": {
+    "fa": "تشدید: نشانهٔ کوچک ـّ روی حرف یعنی حرف دو بار خوانده می‌شود — همان تشدید فارسی در «اوّل» و «خطّاط».",
+    "en": "Shadda doubles a consonant."
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "fa": "حروف",
+    "en": "Letters"
+   },
+   "letters": [
+    {
+     "letterId": "ar-j",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «ج» فارسی. یک نقطه درون، پایین: جَمَل (jamal، شتر).",
+      "en": "c; dot inside below."
+     },
+     "words": [
+      "ar.jamal"
+     ]
+    },
+    {
+     "letterId": "ar-hh",
+     "relation": "new",
+     "note": {
+      "fa": "هِ قوی از گلو. بی‌نقطه: حَلِيب (ḥalīb، شیر). آن را از هِ معمولی (ه) جدا کن.",
+      "en": "Strong h; no dot."
+     },
+     "words": [
+      "ar.halib"
+     ]
+    },
+    {
+     "letterId": "ar-kh",
+     "relation": "new",
+     "note": {
+      "fa": "همان «خ» فارسی. یک نقطه بالا: خُبْز (khubz، نان).",
+      "en": "kh; dot above."
+     },
+     "words": [
+      "ar.khubz"
+     ]
+    },
+    {
+     "letterId": "ar-d",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «د» فارسی. به چپ نمی‌چسبد: دَار.",
+      "en": "d; non-joining."
+     },
+     "words": [
+      "ar.dar"
+     ]
+    },
+    {
+     "letterId": "ar-dh",
+     "relation": "new",
+     "note": {
+      "fa": "th واکدار (this). نقطه‌ای روی د: ذَهَب (dhahab، طلا).",
+      "en": "/ð/; dot above د."
+     },
+     "words": [
+      "ar.dhahab"
+     ]
+    },
+    {
+     "letterId": "ar-r",
+     "relation": "similar",
+     "note": {
+      "fa": "ر لرزان، قوی‌تر از ر فارسی. به چپ نمی‌چسبد: رَجُل.",
+      "en": "Trilled r."
+     },
+     "words": [
+      "ar.rajul"
+     ]
+    },
+    {
+     "letterId": "ar-z",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «ز» فارسی. نقطه‌ای روی ر: زَيْت.",
+      "en": "z; dot above ر."
+     },
+     "words": [
+      "ar.zayt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anatomy",
+   "type": "word_anatomy",
+   "slot": "audio",
+   "title": {
+    "fa": "از حرف تا کلمه",
+    "en": "From letters to words"
+   },
+   "intro": {
+    "fa": "از راست به چپ بخوان؛ حرکت‌ها را دنبال کن.",
+    "en": "Read right to left."
+   },
+   "words": [
+    {
+     "entryId": "ar.khubz",
+     "letters": [
+      "ar-kh",
+      "ar-b",
+      "ar-z"
+     ],
+     "note": {
+      "fa": "خُ (khu) + بْ (b، سکون) + ز (z) = khubz.",
+      "en": "khu-b-z."
+     }
+    },
+    {
+     "entryId": "ar.rajul",
+     "letters": [
+      "ar-r",
+      "ar-j",
+      "ar-l"
+     ],
+     "note": {
+      "fa": "رَ (ra) + جُ (ju) + ل (l) = rajul. چون ر به چپ نمی‌چسبد، ج از نو شروع می‌شود.",
+      "en": "ra-ju-l."
+     }
+    },
+    {
+     "entryId": "ar.dhahab",
+     "letters": [
+      "ar-dh",
+      "ar-h",
+      "ar-b"
+     ],
+     "note": {
+      "fa": "ذَ (dha) + هَ (ha) + ب (b) = dhahab.",
+      "en": "dha-ha-b."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌ها",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.jamal"
+    },
+    {
+     "entryId": "ar.halib"
+    },
+    {
+     "entryId": "ar.khubz"
+    },
+    {
+     "entryId": "ar.dar",
+     "note": {
+      "fa": "دارالفنون، دارالترجمه: «دار» = خانه، سرا.",
+      "en": "Cf. Darülaceze."
+     }
+    },
+    {
+     "entryId": "ar.dhahab"
+    },
+    {
+     "entryId": "ar.rajul",
+     "note": {
+      "fa": "«رجال» در فارسی جمع همین واژه است.",
+      "en": "Turkish rical."
+     }
+    },
+    {
+     "entryId": "ar.zayt",
+     "note": {
+      "fa": "zayt = روغن؛ zaytūn = زیتون.",
+      "en": "zayt = oil."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نخستین ترکیب‌ها",
+    "en": "First phrases"
+   },
+   "sentences": [
+    {
+     "id": "s.ar.khubz-wa-halib",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "خُبْز",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "وَ",
+       "role": "particle"
+      },
+      {
+       "text": "حَلِيب",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "fa": "نان و شیر",
+      "en": "bread and milk"
+     },
+     "note": {
+      "fa": "وَ (wa، «و») در عربی به واژهٔ بعدی چسبیده نوشته می‌شود، برخلاف فارسی.",
+      "en": "wa is written joined to the next word."
+     }
+    },
+    {
+     "id": "s.ar.al-bayt",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الْ",
+       "role": "particle"
+      },
+      {
+       "text": "بَيْت",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "fa": "خانه (معرفه)",
+      "en": "the house"
+     },
+     "note": {
+      "fa": "الْ (al-) حرف تعریف است؛ همان «ال» در «دارالفنون». فارسی حرف تعریف ندارد.",
+      "en": "al- is the definite article."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ta2.read.kh",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "fa": "کدام حرف «kh» است؟",
+      "en": "Which letter is kh?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ح",
+       "lang": "ar",
+       "why": {
+        "fa": "بی‌نقطه: ح (ḥ)، هِ قوی.",
+        "en": "No dot: ḥ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ج",
+       "lang": "ar",
+       "why": {
+        "fa": "نقطه درون، پایین: ج (j).",
+        "en": "Dot below: j."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "خ: یک نقطه بالا.",
+      "en": "خ: dot above."
+     }
+    },
+    {
+     "id": "ta2.read.dh",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "ذَهَب",
+      "lang": "ar"
+     },
+     "prompt": {
+      "fa": "چگونه خوانده می‌شود و معنی‌اش چیست؟",
+      "en": "How is it read, and what does it mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dhahab — طلا",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "dahab — طلا",
+       "lang": "fa",
+       "why": {
+        "fa": "روی حرف اول نقطه هست: ذ (dh)، نه د.",
+        "en": "The first letter is ذ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "dhahab — نان",
+       "lang": "fa",
+       "why": {
+        "fa": "تلفظ درست است ولی معنی نه: نان خُبْز است.",
+        "en": "Right reading, wrong meaning."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "ذَهَب = dhahab = طلا.",
+      "en": "gold."
+     }
+    },
+    {
+     "id": "ta2.translit.dar",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ar-Latn",
+     "stimulus": {
+      "text": "دَار",
+      "lang": "ar"
+     },
+     "keyboard": [
+      "ā",
+      "ī",
+      "ū",
+      "ḥ"
+     ],
+     "prompt": {
+      "fa": "با حروف لاتین بنویس.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "dār",
+      "dar",
+      "daar"
+     ],
+     "explanation": {
+      "fa": "د + ا (ā) + ر = dār.",
+      "en": "dār."
+     }
+    },
+    {
+     "id": "ta2.build.khubz",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "ar",
+     "prompt": {
+      "fa": "واژهٔ «نان» را با حروف بنویس: khubz.",
+      "en": "Write 'bread': khubz."
+     },
+     "tiles": [
+      "ز",
+      "خ",
+      "ح",
+      "ب"
+     ],
+     "answers": [
+      [
+       "خ",
+       "ب",
+       "ز"
+      ]
+     ],
+     "explanation": {
+      "fa": "خ + ب + ز = خبز. ح بی‌نقطه است (ḥ).",
+      "en": "خبز."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار",
+    "en": "Speaking"
+   },
+   "intro": {
+    "fa": "اگر صدای عربی روی دستگاهت نیست، با تلفظ لاتین ضبط کن. ح و خ را اغراق‌آمیز تلفظ کن.",
+    "en": "Use the transliteration; exaggerate ḥ vs kh."
+   },
+   "prompts": [
+    {
+     "text": "حَلِيب — خُبْز",
+     "lang": "ar",
+     "translation": {
+      "fa": "ḥalīb (هِ قوی) — khubz (خ)",
+      "en": "ḥ vs kh"
+     }
+    },
+    {
+     "text": "ذَهَب — زَيْت",
+     "lang": "ar",
+     "translation": {
+      "fa": "dhahab (زبان میان دندان‌ها) — zayt (ز ساده)",
+      "en": "dh vs z"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به عربی",
+    "en": "Turkish → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "ta2.tt.halib",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "شیر (خوراکی)",
+      "lang": "fa"
+     },
+     "prompt": {
+      "fa": "معادل عربی کدام است؟",
+      "en": "Which is the Arabic word?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "حَلِيب",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "خَلِيب",
+       "lang": "ar",
+       "why": {
+        "fa": "حرف اول باید ح بی‌نقطه باشد؛ خ صدای دیگری است.",
+        "en": "Should be ح."
+       }
+      },
+      {
+       "id": "c",
+       "text": "زَيْت",
+       "lang": "ar",
+       "why": {
+        "fa": "زَيْت روغن است.",
+        "en": "That is oil."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "شیر (خوراکی) = حَلِيب (ḥalīb).",
+      "en": "milk."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از عربی به فارسی",
+    "en": "Arabic → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ta2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جور کن.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "جَمَل",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "شتر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "خُبْز",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "نان",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "رَجُل",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "مرد",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "ذَهَب",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "طلا",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "جَمَل شتر، خُبْز نان، رَجُل مرد، ذَهَب طلا.",
+      "en": "camel, bread, man, gold."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "fa": "ارزیابی",
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "ta2.a.nonjoin",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "fa": "کدام گروه فقط از حروفی است که به چپ نمی‌چسبند؟",
+      "en": "Which group never joins left?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "د ذ ر ز",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ج ح خ",
+       "lang": "ar",
+       "why": {
+        "fa": "این‌ها از دو طرف می‌چسبند.",
+        "en": "These join both sides."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ب ت ث",
+       "lang": "ar",
+       "why": {
+        "fa": "این‌ها هم از دو طرف می‌چسبند.",
+        "en": "These join both sides."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "د ذ ر ز (و ا، و) به چپ نمی‌چسبند.",
+      "en": "د ذ ر ز never join left."
+     }
+    },
+    {
+     "id": "ta2.a.dh-tf",
+     "type": "true_false",
+     "skill": "pronunciation",
+     "prompt": {
+      "fa": "درست یا نادرست؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "fa": "در عربی معیار ذ مثل فارسی «ز» ساده خوانده می‌شود.",
+      "en": "In MSA ذ is a plain z."
+     },
+     "answer": false,
+     "explanation": {
+      "fa": "نادرست. ذ همان th در this انگلیسی است؛ خواندنش به‌صورت z ویژهٔ فارسی (و برخی لهجه‌ها) است.",
+      "en": "False: /ð/."
+     }
+    },
+    {
+     "id": "ta2.a.rajul",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "رَجُل",
+      "lang": "ar"
+     },
+     "prompt": {
+      "fa": "معنی‌اش چیست؟",
+      "en": "What does it mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مرد",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "شتر",
+       "lang": "fa",
+       "why": {
+        "fa": "شتر جَمَل است.",
+        "en": "Camel is جمل."
+       }
+      },
+      {
+       "id": "c",
+       "text": "خانه",
+       "lang": "fa",
+       "why": {
+        "fa": "خانه دَار یا بَيْت است.",
+        "en": "House is دار."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "رَجُل = rajul = مرد.",
+      "en": "man."
+     }
+    },
+    {
+     "id": "ta2.a.translit-jamal",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ar-Latn",
+     "stimulus": {
+      "text": "جَمَل",
+      "lang": "ar"
+     },
+     "prompt": {
+      "fa": "با حروف لاتین بنویس.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "jamal",
+      "camal"
+     ],
+     "nearMisses": [
+      {
+       "answer": "hamal",
+       "why": {
+        "fa": "درون حرف اول نقطه هست: ج (j). ح بی‌نقطه است.",
+        "en": "The dot makes it ج."
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "جَ (ja) + مَ (ma) + ل (l) = jamal (شتر).",
+      "en": "jamal."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "fa": "ج (j) · ح (هِ قوی) · خ (kh): نقطه پایین / بی‌نقطه / بالا.",
+     "en": "ج ح خ by dots."
+    },
+    {
+     "fa": "د/ذ و ر/ز: نقطهٔ بالا صدا را عوض می‌کند؛ هر چهار به چپ نمی‌چسبند.",
+     "en": "د ذ ر ز."
+    },
+    {
+     "fa": "ذ = th واکدار (this).",
+     "en": "ذ = /ð/."
+    },
+    {
+     "fa": "الْ = حرف تعریف (al-)، وَ = و (چسبیده).",
+     "en": "al- and wa-."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Arapça kursunun (tr-ar) yapısı ve Arapça içeriği temel alındı; açıklamalar Farsça konuşan öğrenciye göre yeniden yazıldı (aynı yazı, Farsçadaki Arapça alıntılar, Farsçada birleşen sesler ث/س/ص, ذ/ز/ض/ظ, ت/ط, ح/ه, غ/ق; ي/ك ↔ ی/ک; ٤٥٦ ↔ ۴۵۶; fiil başta; cinsiyet; sayıdan sonra çoğul). Farsça açıklamalar bir Farsça öğretmenince, Arapça–Farsça karşılaştırmalar bir Arapça öğretmenince gözden geçirilmeli."
+ }
+}

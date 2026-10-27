@@ -1,0 +1,658 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-ckb.a0.u5.l1",
+ "courseId": "ar-ckb",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "أيام الأسبوع: شەممە، یەکشەممە …",
+  "en": "Days of the week"
+ },
+ "objective": {
+  "ar": "أن تتعلم أيام الأسبوع بالسورانية: يبدأ الأسبوع بالسبت (شەممە)، والأيام الخمسة التالية عدد + شەممە — بالمنطق نفسه الذي في الأحد والاثنين والثلاثاء العربية؛ ئەمڕۆ، سبەینێ، دوێنێ.",
+  "en": "Sorani days; today/tomorrow/yesterday."
+ },
+ "outcomes": [
+  {
+   "ar": "أقول الأيام السبعة بالسورانية.",
+   "en": "I know the seven days."
+  },
+  {
+   "ar": "أقول ئەمڕۆ دووشەممەیە (اليوم الاثنين).",
+   "en": "I can say what day it is."
+  },
+  {
+   "ar": "أعرف: ئەمڕۆ، سبەینێ، دوێنێ.",
+   "en": "today, tomorrow, yesterday."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-ckb.a0.u4.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.semme",
+  "ckb.yeksemme",
+  "ckb.dusemme",
+  "ckb.sesemme",
+  "ckb.cwarsemme",
+  "ckb.pencsemme",
+  "ckb.heyni",
+  "ckb.emro",
+  "ckb.sbeyne",
+  "ckb.dwene"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ar": "یەک، دوو، سێ، چوار، پێنج …",
+     "en": "Numbers."
+    },
+    {
+     "ar": "ڕۆژ = يوم (ڕۆژباش).",
+     "en": "řoj = day."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "أيام تُعَدّ",
+    "en": "Counting days"
+   },
+   "paragraphs": [
+    {
+     "ar": "يبدأ الأسبوع بالسبت: شەممە (şemme). والأيام التالية عدد + شەممە: یەکشەممە (yek-şemme) الأحد، دووشەممە (dû-şemme) الاثنين، سێشەممە (sê-şemme) الثلاثاء، چوارشەممە (çwar-şemme) الأربعاء، پێنجشەممە (pênc-şemme) الخميس. والجمعة: هەینی (heynî).",
+     "en": "Week starts with şemme; number + şemme; heynî."
+    },
+    {
+     "ar": "أنت تعرف هذا المنطق: الأحد (واحد)، الاثنين (اثنان)، الثلاثاء (ثلاثة)، الأربعاء (أربعة)، الخميس (خمسة). فقط في السورانية: «اليوم الأول بعد السبت» = یەکشەممە. وكلمة شەممە نفسها من «شنبه» الفارسية، وأصلها «سبت».",
+     "en": "Same pattern as çarşamba/perşembe."
+    },
+    {
+     "ar": "ئەمڕۆ (emřo) اليوم، سبەینێ (sbeynê) غدًا، دوێنێ (dwênê) أمس. «اليوم الاثنين»: ئەمڕۆ دووشەممەیە (emřo dûşemmeye) — ـیە في الآخر = «هو».",
+     "en": "emřo dûşemmeye."
+    }
+   ],
+   "callout": {
+    "ar": "چوار-شەممە ↔ الأربعاء (أربعة)",
+    "en": "4th day"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الأيام",
+    "en": "Days"
+   },
+   "words": [
+    {
+     "entryId": "ckb.semme"
+    },
+    {
+     "entryId": "ckb.yeksemme"
+    },
+    {
+     "entryId": "ckb.dusemme"
+    },
+    {
+     "entryId": "ckb.sesemme"
+    },
+    {
+     "entryId": "ckb.cwarsemme"
+    },
+    {
+     "entryId": "ckb.pencsemme"
+    },
+    {
+     "entryId": "ckb.heyni"
+    },
+    {
+     "entryId": "ckb.emro"
+    },
+    {
+     "entryId": "ckb.sbeyne"
+    },
+    {
+     "entryId": "ckb.dwene"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "أمثلة",
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "ckd.a",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "ئەمڕۆ",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "دووشەممە",
+       "role": "noun"
+      },
+      {
+       "text": "یە",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "اليوم الاثنين.",
+      "en": "Today is Monday."
+     }
+    },
+    {
+     "id": "ckd.sbeyne",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "سبەینێ",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "هەینی",
+       "role": "noun"
+      },
+      {
+       "text": "یە",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "غدًا الجمعة.",
+      "en": "Tomorrow is Friday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع / القراءة",
+    "en": "Listening / reading"
+   },
+   "exercises": [
+    {
+     "id": "ckd.listen.heyni",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع (أو اقرأ النص إن لم يتوفر صوت). أيّ يوم؟",
+      "en": "Listen (or read). Which day?"
+     },
+     "audio": {
+      "text": "هەینی",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هەینی",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "شەممە",
+       "lang": "ckb",
+       "why": {
+        "ar": "شەممە = السبت.",
+        "en": "Saturday."
+       }
+      },
+      {
+       "id": "c",
+       "text": "یەکشەممە",
+       "lang": "ckb",
+       "why": {
+        "ar": "یەکشەممە = الأحد.",
+        "en": "Sunday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "هەینی = الجمعة.",
+      "en": "Friday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ckd.read.semme",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "شەممە (وحدها) أيّ يوم؟",
+      "en": "What is شەممە on its own?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "السبت",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "الأحد",
+       "lang": "ar",
+       "why": {
+        "ar": "الأحد = یەکشەممە.",
+        "en": "Sunday."
+       }
+      },
+      {
+       "id": "c",
+       "text": "الأربعاء",
+       "lang": "ar",
+       "why": {
+        "ar": "الأربعاء = چوارشەممە.",
+        "en": "Wednesday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "şemme = السبت، أول الأسبوع.",
+      "en": "Saturday."
+     }
+    },
+    {
+     "id": "ckd.read.yesterday",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "أيّها «أمس»؟",
+      "en": "Which is 'yesterday'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دوێنێ",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سبەینێ",
+       "lang": "ckb",
+       "why": {
+        "ar": "سبەینێ = غدًا.",
+        "en": "tomorrow."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ئەمڕۆ",
+       "lang": "ckb",
+       "why": {
+        "ar": "ئەمڕۆ = اليوم.",
+        "en": "today."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "dwênê.",
+      "en": "yesterday."
+     }
+    },
+    {
+     "id": "ckd.translit.emro",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "prompt": {
+      "ar": "اكتب بالحروف اللاتينية.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "emřo",
+      "emro"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ř"
+     ],
+     "explanation": {
+      "ar": "ئ + ە + م + ڕ + ۆ = emřo (اليوم).",
+      "en": "emřo."
+     },
+     "stimulus": {
+      "text": "ئەمڕۆ",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "لا صوت؛ قل اليوم وغدًا بالنطق اللاتيني وسجّل.",
+    "en": "Say today and tomorrow."
+   },
+   "prompts": [
+    {
+     "text": "ئەمڕۆ سێشەممەیە. سبەینێ چوارشەممەیە.",
+     "lang": "ckb",
+     "translation": {
+      "ar": "emřo sêşemmeye. sbeynê çwarşemmeye. (اليوم الثلاثاء. غدًا الأربعاء.)",
+      "en": "Today is Tuesday. Tomorrow is Wednesday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى السورانية",
+    "en": "Turkish → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ckd.tt.thu",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "أيّها «الخميس»؟",
+      "en": "Which is Thursday?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پێنجشەممە",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "پێنج",
+       "lang": "ckb",
+       "why": {
+        "ar": "پێنج = خمسة (عدد).",
+        "en": "five."
+       }
+      },
+      {
+       "id": "c",
+       "text": "چوارشەممە",
+       "lang": "ckb",
+       "why": {
+        "ar": "هذا الأربعاء.",
+        "en": "Wednesday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "pênc-şemme.",
+      "en": "Thursday."
+     },
+     "stimulus": {
+      "text": "الخميس",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من السورانية إلى العربية",
+    "en": "Sorani → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ckd.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "طابِق.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "یەکشەممە",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "الأحد",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "دووشەممە",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "الاثنين",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "هەینی",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "الجمعة",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "سبەینێ",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "غدًا",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "الأحد، الاثنين، الجمعة، غدًا.",
+      "en": "Sun, Mon, Fri, tomorrow."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ckd.a.sesemme",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "أيّ يوم سێشەممە؟",
+      "en": "Which day is سێشەممە?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الثلاثاء",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "السبت",
+       "lang": "ar",
+       "why": {
+        "ar": "السبت = شەممە.",
+        "en": "Saturday."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ثلاثة أيام",
+       "lang": "ar",
+       "why": {
+        "ar": "اسم يوم: الثلاثاء.",
+        "en": "Day name."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "sê (٣) + şemme = الثلاثاء، كـ«ثلاثة» في الثلاثاء.",
+      "en": "Tuesday."
+     }
+    },
+    {
+     "id": "ckd.a.today",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "أيّها «اليوم الجمعة.»؟",
+      "en": "Which is 'Today is Friday'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ئەمڕۆ هەینییە.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سبەینێ هەینییە.",
+       "lang": "ckb",
+       "why": {
+        "ar": "سبەینێ = غدًا.",
+        "en": "tomorrow."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ئەمڕۆ هەینی.",
+       "lang": "ckb",
+       "why": {
+        "ar": "لاحقة «هو» ـیە ناقصة.",
+        "en": "Missing ـیە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "emřo heynîye.",
+      "en": "emřo heynîye."
+     }
+    },
+    {
+     "id": "ckd.a.start",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صح أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "في السورانية أول أيام الأسبوع الاثنين.",
+      "en": "The Sorani week starts on Monday."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ: شەممە (السبت).",
+      "en": "False: Saturday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "شەممە · یەکشەممە · دووشەممە · سێشەممە · چوارشەممە · پێنجشەممە · هەینی",
+     "en": "seven days"
+    },
+    {
+     "ar": "ئەمڕۆ · سبەینێ · دوێنێ",
+     "en": "today · tomorrow · yesterday"
+    },
+    {
+     "ar": "ئەمڕۆ دووشەممەیە.",
+     "en": "Today is Monday."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Soranî kursunun (tr-ckb) yapısı ve Soranî içeriği temel alındı; açıklamalar Arapça konuşan öğrenciye göre yeniden yazıldı (aynı yazı ve boğaz sesleri, yeni harfler پ چ ژ گ ڤ ڕ ڵ ێ ۆ ە, yazılan ünlüler, sayıdan sonra tekil isim, ergatif geçmiş, gelecek eki olmaması). Arapça açıklamalar bir Arapça öğretmenince, Soranî–Arapça karşılaştırmalar bir Soranî öğretmenince gözden geçirilmeli."
+ }
+}

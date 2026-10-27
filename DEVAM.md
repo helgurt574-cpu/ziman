@@ -242,7 +242,18 @@
 - Yeni kurs **kmr-ar** (Erebî bi kurmancî): tr-ar'nin 18 el yazımı dersi Kurmancî öğrenciye uyarlandı (`/tmp/zb/build_adapt.py tr-ar kmr-ar tr kmr`; q/x/ẍ, gelo ↔ هَلْ, yek-şem ↔ الْأَحَد, ergatif). Arapça sözlüğe 135 Kurmancî karşılık. LIDA 30.
 - Uyarlama araçları: `/tmp/zb/extract_adapt.py SRC DST OLD` + `/tmp/zb/build_adapt.py SRC DST OLD NEW` (metinler `/tmp/zb/adapt/<DST>/`).
 - Yeni kurs **ar-kmr** (الكرمانجية للناطقين بالعربية): ckb-kmr'nin 16 dersi Arapça konuşana uyarlandı (`build_adapt.py ckb-kmr ar-kmr ckb ar`). Kurmancî sözlüğe 114 Arapça karşılık. LIDA 30.
-- Sıradaki: kurs başına tembel içerik yükleme; eksik 8 yön (ar-ckb, ckb-ar, ar-fa, fa-ar, kmr-fa, fa-kmr, ckb-fa, fa-ckb); Kurmancî/Soranî için B2+ kaynak arayışı.
+- Yeni kurs **ckb-ar** (عەرەبی بۆ سۆرانی‌ئاخێوەران): tr-ar'nin 18 dersi Soranîye uyarlandı (Arapça hedefli kurslarda ي/ك normalizasyonu kapalı). Arapça sözlüğe 135 Soranî karşılık. LIDA 30 + Storybooks 40.
+- İçerik kurs başına JS parçalarına bölündü (`vite.config.ts` manualChunks): tek parça 51 MB'a çıkmıştı; şimdi en büyüğü ~3 MB. Hepsi yine açılışta yükleniyor.
+- Yeni kurs **fa-kmr** (کرمانجی برای فارسی‌زبانان): ckb-kmr'nin 16 dersi Farsçaya uyarlandı. Kurmancî sözlüğe 114 Farsça karşılık. LIDA 30.
+- Yeni kurs **kmr-fa** (Farisî ji bo kurmancîaxêvan): tr-fa'nın 17 dersi Kurmancîye uyarlandı (di- ↔ می‌، ergatif olmayan Farsça geçmiş). Farsça sözlüğe 127 Kurmancî karşılık. LIDA 30.
+- Yeni kurs **ar-ckb** (الكردية السورانية للناطقين بالعربية): tr-ckb'nin 18 dersi Arapçaya uyarlandı (Arapça kaynaklı kurslarda da ي/ك normalizasyonu kapalı). Soranî sözlüğe 123 Arapça karşılık. LIDA 30 + Storybooks 40.
+- Yeni kurs **fa-ar** (عربی برای فارسی‌زبانان): tr-ar'nin 18 dersi Farsçaya uyarlandı (Farsçada birleşen Arapça sesler, ٤٥٦/۴۵۶, fiil başta). Arapça sözlüğe 135 Farsça karşılık. LIDA 30 + Storybooks 40.
+- Yeni kurs **ar-fa** (الفارسية للناطقين بالعربية): tr-fa'nın 17 dersi Arapçaya uyarlandı (Arapçadaki Farsça alıntılar, Farsçada sadeleşen Arapça sesler). Farsça sözlüğe 127 Arapça karşılık. LIDA 30 + Storybooks 40.
+- Yeni kurs **ckb-fa** (فارسی بۆ سۆرانی‌ئاخێوەران): tr-fa'nın 17 dersi Soranîye uyarlandı (دە- ↔ می‌، izafe -î ↔ -e, ergatif olmayan Farsça geçmiş). Farsça sözlüğe 127 Soranî karşılık. LIDA 30 + Storybooks 40.
+- Yeni kurs **fa-ckb** (کردی سورانی برای فارسی‌زبانان): tr-ckb'nin 18 dersi Farsçaya uyarlandı (Farsçada birleşen gırtlak sesleri Soranîde ayrı, دە- ↔ می‌، ergatif geçmiş). Soranî sözlüğe 123 Farsça karşılık. LIDA 30 + Storybooks 40.
+- **30 yönün hepsi artık içerikli** (en az A0–A1 + hikâyeler). Bu turdaki 7 yeni yön (kmr-fa, ar-ckb, fa-ar, ar-fa, ckb-fa, fa-ckb; önceki turda ckb-ar, fa-kmr) Türkçe kaynaklı kursların uyarlamasıdır; her biri anadili konuşuru incelemesi bekliyor.
+- Sıradaki: kurs başına tembel içerik yükleme; yeni 8 yönü A2 dilbilgisi ve kelime dersleriyle derinleştirmek; Kurmancî/Soranî için B2+ kaynak arayışı; Kurmancî/Soranî için B2+ kaynak arayışı.
+
 
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.

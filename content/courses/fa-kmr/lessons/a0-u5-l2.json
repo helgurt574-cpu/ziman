@@ -1,0 +1,661 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-kmr.a0.u5.l2",
+ "courseId": "fa-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "ساعت به کرمانجی: Saet çend e?",
+  "en": "Time in Kurmanji"
+ },
+ "objective": {
+  "fa": "پرسیدن و گفتن ساعت به کرمانجی: Saet çend e? — Saet sê ye — Saet sê û nîv e؛ همان ترتیب فارسی: «ساعت چند است؟ — سه و نیم».",
+  "en": "Ask and tell the time."
+ },
+ "outcomes": [
+  {
+   "fa": "می‌پرسم: Saet çend e?",
+   "en": "I can ask the time."
+  },
+  {
+   "fa": "می‌گویم: Saet sê ye / Saet sê û nîv e.",
+   "en": "I can tell the time."
+  },
+  {
+   "fa": "می‌دانم: sibeh، nîvro، êvar، şev.",
+   "en": "Parts of the day."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "fa-kmr.a0.u5.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.saet",
+  "kmr.cend",
+  "kmr.niv",
+  "kmr.sibeh",
+  "kmr.nivro",
+  "kmr.evar",
+  "kmr.sev"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس قبل",
+    "en": "From the last lesson"
+   },
+   "points": [
+    {
+     "fa": "Îro duşem e = امروز دوشنبه است.",
+     "en": "Îro duşem e."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "ساعت چند است؟",
+    "en": "What time is it?"
+   },
+   "paragraphs": [
+    {
+     "fa": "saet = ساعت؛ çend = چند. Saet çend e? = ساعت چند است؟ — کاملاً مثل فارسی.",
+     "en": "saet, çend."
+    },
+    {
+     "fa": "پاسخ: Saet + عدد + e/ye: Saet sê ye، Saet deh e. بعد از مصوت ye، بعد از صامت e.",
+     "en": "e / ye."
+    },
+    {
+     "fa": "نیم: û nîv: Saet sê û nîv e = ساعت سه و نیم است — همان ترتیب.",
+     "en": "û nîv."
+    },
+    {
+     "fa": "صبح ← sibeh، ظهر ← nîvro (نیم‌روز!)، عصر/شب ← êvar، شب ← şev.",
+     "en": "Parts of the day."
+    }
+   ],
+   "callout": {
+    "fa": "ساعت سه و نیم است ← Saet sê û nîv e",
+    "en": "same order"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌ها",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "kmr.saet"
+    },
+    {
+     "entryId": "kmr.cend"
+    },
+    {
+     "entryId": "kmr.niv"
+    },
+    {
+     "entryId": "kmr.sibeh"
+    },
+    {
+     "entryId": "kmr.nivro"
+    },
+    {
+     "entryId": "kmr.evar"
+    },
+    {
+     "entryId": "kmr.sev"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه",
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "s.ckb-kmr.q",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Saet",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çend",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "e",
+       "role": "copula"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "fa": "ساعت چند است؟",
+      "en": "What time is it?"
+     }
+    },
+    {
+     "id": "s.ckb-kmr.half",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Saet",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "du",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "û",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "nîv",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "e",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "fa": "ساعت دو و نیم است.",
+      "en": "Half past two."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ck11.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. ساعت چند است؟",
+      "en": "Listen."
+     },
+     "audio": {
+      "text": "Saet heft û nîv e.",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Saet heft û nîv e.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Saet heft e.",
+       "lang": "kmr",
+       "why": {
+        "fa": "û nîv بود.",
+        "en": "half."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Saet heşt û nîv e.",
+       "lang": "kmr",
+       "why": {
+        "fa": "heşt = ۸.",
+        "en": "8."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "ساعت هفت و نیم.",
+      "en": "Half past seven."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ck11.read.ye",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«ساعت دو است» به کرمانجی:",
+      "en": "'It's two o'clock':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Saet du ye.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Saet du e.",
+       "lang": "kmr",
+       "why": {
+        "fa": "du با مصوت تمام می‌شود: ye.",
+        "en": "After a vowel: ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Du saet e.",
+       "lang": "kmr",
+       "why": {
+        "fa": "این «دو ساعت» است.",
+        "en": "Duration."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "Saet du ye.",
+      "en": "Saet du ye."
+     }
+    },
+    {
+     "id": "ck11.read.evening",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "«عصر» به کرمانجی:",
+      "en": "'evening':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "êvar",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "sibeh",
+       "lang": "kmr",
+       "why": {
+        "fa": "sibeh = صبح.",
+        "en": "morning."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şev",
+       "lang": "kmr",
+       "why": {
+        "fa": "şev = شب.",
+        "en": "night."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "êvar.",
+      "en": "êvar."
+     }
+    },
+    {
+     "id": "ck11.type.half",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "fa": "به کرمانجی بنویس: «نیم».",
+      "en": "Write 'half'."
+     },
+     "answers": [
+      "nîv"
+     ],
+     "nearMisses": [
+      {
+       "answer": "niv",
+       "why": {
+        "fa": "با î: nîv."
+       }
+      }
+     ],
+     "keyboard": [
+      "î"
+     ],
+     "explanation": {
+      "fa": "nîv.",
+      "en": "nîv."
+     },
+     "stimulus": {
+      "text": "نیم",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار",
+    "en": "Speaking"
+   },
+   "intro": {
+    "fa": "ساعت الان را به کرمانجی بگو.",
+    "en": "Say the time."
+   },
+   "prompts": [
+    {
+     "text": "Saet çend e? Saet heşt û nîv e, sibeh e.",
+     "lang": "kmr",
+     "translation": {
+      "fa": "ساعت چند است؟ هشت و نیم صبح.",
+      "en": "What time is it? Half past eight, morning."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به کرمانجی",
+    "en": "Sorani → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "ck11.tt.ten",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "fa": "ترجمه کن: «ساعت ده است».",
+      "en": "Translate: 'It's ten o'clock'."
+     },
+     "answers": [
+      "Saet deh e.",
+      "Saet deh e"
+     ],
+     "nearMisses": [
+      {
+       "answer": "Saet deh ye.",
+       "why": {
+        "fa": "deh: e."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "fa": "deh با صامت تمام می‌شود: e.",
+      "en": "Saet deh e."
+     },
+     "stimulus": {
+      "text": "ساعت ده است.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از کرمانجی به فارسی",
+    "en": "Kurmanji → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ck11.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جفت کن.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "sibeh",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "صبح",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "nîvro",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "ظهر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "êvar",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "عصر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "şev",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "شب",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "بخش‌های روز",
+      "en": "parts of the day"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ck11.a.q",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "«ساعت چند است؟» به کرمانجی:",
+      "en": "'What time is it?':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Saet çend e?",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Bi çiqasî ye?",
+       "lang": "kmr",
+       "why": {
+        "fa": "این قیمت را می‌پرسد.",
+        "en": "price."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Navê te çi ye?",
+       "lang": "kmr",
+       "why": {
+        "fa": "این اسم را می‌پرسد.",
+        "en": "name."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "Saet çend e?",
+      "en": "Saet çend e?"
+     }
+    },
+    {
+     "id": "ck11.a.niv",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "nîv یعنی چه؟",
+      "en": "What is nîv?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نیم",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نه",
+       "lang": "fa",
+       "why": {
+        "fa": "نه = neh.",
+        "en": "nine."
+       }
+      },
+      {
+       "id": "c",
+       "text": "نام",
+       "lang": "fa",
+       "why": {
+        "fa": "نام = nav.",
+        "en": "name."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "nîv = نیم.",
+      "en": "half."
+     }
+    },
+    {
+     "id": "ck11.a.same",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست یا نادرست؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "fa": "Saet sê û nîv e همان ترتیب «ساعت سه و نیم است» را دارد.",
+      "en": "Same order."
+     },
+     "answer": true,
+     "explanation": {
+      "fa": "درست.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "fa": "Saet çend e? — Saet sê ye.",
+     "en": "time"
+    },
+    {
+     "fa": "… û nîv e = … و نیم است",
+     "en": "half past"
+    },
+    {
+     "fa": "sibeh · nîvro · êvar · şev",
+     "en": "parts of the day"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Soranî→Kurmancî kursunun (ckb-kmr) yapısı ve Kurmancî içeriği temel alındı; açıklamalar Farsça konuşan öğrenciye göre yeniden yazıldı (ortak İran dili kelimeleri, izafe ↔ Farsça kesre-i izafe ama cinsiyetli, di- ≈ mî-, bi- ≈ be-, me- ≈ eski Farsça ma-, w ≠ v, ergatif geçmiş). Farsça metinler bir Farsça öğretmenince, Kurmancî–Farsça karşılaştırmalar bir Kurmancî öğretmenince gözden geçirilmeli."
+ }
+}

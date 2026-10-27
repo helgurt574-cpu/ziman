@@ -1,0 +1,683 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-fa.a0.u4.l2",
+ "courseId": "ckb-fa",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ckb": "لە چێشتخانە: چقدر است؟",
+  "en": "At the restaurant: čeqadr ast?"
+ },
+ "objective": {
+  "ckb": "داواکردن، پرسینی نرخ و داوای حیساب بە فارسی؛ فێربوونی ژمارەکانی ١١–٢٠؛ ناسینی وشە هاوبەشەکان (تکایە ↔ لطفاً، حیساب ↔ حساب).",
+  "en": "Order, ask prices, numbers 11–20; shared words."
+ },
+ "outcomes": [
+  {
+   "ckb": "ژمارەکانی یازده … بیست دەناسم.",
+   "en": "I know 11–20."
+  },
+  {
+   "ckb": "دەڵێم: دو چای، لطفاً.",
+   "en": "I can order."
+  },
+  {
+   "ckb": "دەپرسم چقدر است؟ و وەڵامی «پانزده تومان» تێدەگەم.",
+   "en": "I can ask a price."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "ckb-fa.a0.u4.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.num.11",
+  "fa.num.12",
+  "fa.num.13",
+  "fa.num.14",
+  "fa.num.15",
+  "fa.num.20",
+  "fa.lotfan",
+  "fa.cheqadr",
+  "fa.surathesab",
+  "fa.toman"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ckb": "یک … ده (١–١٠)؛ دوای ژمارە تاک: دو چای.",
+     "en": "1–10."
+    },
+    {
+     "ckb": "چای می‌خواهم.",
+     "en": "I want tea."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "داواکردن و حیساب",
+    "en": "Ordering and paying"
+   },
+   "paragraphs": [
+    {
+     "ckb": "١١ تا ١٩ یەک وشەن و بە -dah (دە) کۆتاییان دێت، وەک کوردی: یازده yâzdah ١١ (یازدە)، دوازده davâzdah ١٢ (دوازدە)، سیزده sizdah ١٣، چهارده chahârdah ١٤، پانزده pânzdah ١٥ (پازدە)، شانزده shânzdah ١٦، هفده hefdah ١٧، هجده hejdah ١٨، نوزده nuzdah ١٩؛ بیست bist ٢٠ (بیست).",
+     "en": "11–19 end in -dah."
+    },
+    {
+     "ckb": "داوای ڕێزدار: دو چای، لطفاً (do châi, lotfan). لطفاً = تکایە (لە عەرەبییەوە)؛ نیشانەی ً لە کۆتاییدا -an دەخوێنرێتەوە.",
+     "en": "lotfan = lütfen."
+    },
+    {
+     "ckb": "نرخ: چقدر است؟ (cheqadr ast؟ — بە چەندە؟). وەڵام وەک پانزده هزار تومان؛ لە ئێران نرخ زۆربەی جار بە تمەن دەگوترێت. حیساب: صورت‌حساب، لطفاً (surat-hesâb, lotfan) — حساب = حیساب.",
+     "en": "čeqadr ast? — surat-hesâb, lotfan."
+    },
+    {
+     "ckb": "سوپاس: ممنون / مرسی. گارسۆن دەتوانێت بڵێت: نوش جان! (nush-e jân — نۆشی گیان بێت).",
+     "en": "Thanks; nuš-e jân."
+    }
+   ],
+   "callout": {
+    "ckb": "لطفاً = تکایە · حساب = حیساب · تومان = تمەن",
+    "en": "shared words"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.num.11"
+    },
+    {
+     "entryId": "fa.num.12"
+    },
+    {
+     "entryId": "fa.num.13"
+    },
+    {
+     "entryId": "fa.num.14"
+    },
+    {
+     "entryId": "fa.num.15"
+    },
+    {
+     "entryId": "fa.num.20"
+    },
+    {
+     "entryId": "fa.lotfan"
+    },
+    {
+     "entryId": "fa.cheqadr"
+    },
+    {
+     "entryId": "fa.surathesab"
+    },
+    {
+     "entryId": "fa.toman"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "لە چێشتخانە",
+    "en": "At the restaurant"
+   },
+   "sentences": [
+    {
+     "id": "tfr.order",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "دو",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "چای",
+       "role": "noun"
+      },
+      {
+       "text": "، "
+      },
+      {
+       "text": "لطفاً",
+       "role": "other"
+      }
+     ],
+     "translations": {
+      "ckb": "دوو چا، تکایە.",
+      "en": "Two teas, please."
+     }
+    },
+    {
+     "id": "tfr.price",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "چقدر",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است",
+       "role": "copula"
+      },
+      {
+       "text": "؟"
+      }
+     ],
+     "translations": {
+      "ckb": "ئەمە بە چەندە؟",
+      "en": "How much is this?"
+     }
+    },
+    {
+     "id": "tfr.bill",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "صورت‌حساب",
+       "role": "noun"
+      },
+      {
+       "text": "، "
+      },
+      {
+       "text": "لطفاً",
+       "role": "other"
+      }
+     ],
+     "translations": {
+      "ckb": "حیساب، تکایە.",
+      "en": "The bill, please."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "tfr.listen.12",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام ژمارەیە؟",
+      "en": "Listen. Which number?"
+     },
+     "audio": {
+      "text": "دوازده",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دوازده",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دو",
+       "lang": "fa",
+       "why": {
+        "ckb": "دو = دوو؛ ئەوەی بیستت «davâzdah» (١٢) بوو.",
+        "en": "two."
+       }
+      },
+      {
+       "id": "c",
+       "text": "بیست",
+       "lang": "fa",
+       "why": {
+        "ckb": "بیست = بیست.",
+        "en": "twenty."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "دوازده = دوازدە.",
+      "en": "twelve."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "tfr.read.14",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "ckb": "چهارده چەندە؟",
+      "en": "Which number is چهارده?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "14",
+       "lang": "und"
+      },
+      {
+       "id": "b",
+       "text": "4",
+       "lang": "und",
+       "why": {
+        "ckb": "٤ = چهار.",
+        "en": "4."
+       }
+      },
+      {
+       "id": "c",
+       "text": "40",
+       "lang": "und",
+       "why": {
+        "ckb": "٤٠ = چهل.",
+        "en": "40."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "chahâr + dah = ١٤.",
+      "en": "14."
+     }
+    },
+    {
+     "id": "tfr.read.lotfan",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "لطفاً بەرامبەری کام وشەی کوردییە؟",
+      "en": "لطفاً is the same word as Turkish…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تکایە",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "لوتف، چاکە",
+       "lang": "ckb",
+       "why": {
+        "ckb": "هەمان ڕەگی عەرەبییە، بەڵام واتاکەی «تکایە»یە.",
+        "en": "Same root, but 'lütfen'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "حیساب",
+       "lang": "ckb",
+       "why": {
+        "ckb": "حیساب = حساب.",
+        "en": "bill."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "lotfan = تکایە.",
+      "en": "please."
+     }
+    },
+    {
+     "id": "tfr.translit.bist",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "prompt": {
+      "ckb": "بە پیتی لاتینی بینووسە.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "bist"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "ب + ی + س + ت = bist (٢٠).",
+      "en": "bist."
+     },
+     "stimulus": {
+      "text": "بیست",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ckb": "گوێ بگرە، لەگەڵ گارسۆن قسە بکە و تۆمار بکە.",
+    "en": "Role-play and record."
+   },
+   "prompts": [
+    {
+     "text": "دو چای و نان، لطفاً. چقدر است؟ ممنون!",
+     "lang": "fa",
+     "translation": {
+      "ckb": "do châi o nân, lotfan. cheqadr ast? mamnun! (دوو چا و نان، تکایە. بە چەندە؟ سوپاس!)",
+      "en": "Two teas and bread, please. How much? Thanks!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە کوردییەوە بۆ فارسی",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "tfr.tt.bill",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "«حیساب، تکایە.» کامەیە؟",
+      "en": "Which is 'The bill, please'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صورت‌حساب، لطفاً",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "چقدر است؟",
+       "lang": "fa",
+       "why": {
+        "ckb": "ئەمە «بە چەندە؟»ـیە.",
+        "en": "How much?"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نوش جان",
+       "lang": "fa",
+       "why": {
+        "ckb": "ئەمە «نۆشی گیان»ـە.",
+        "en": "Enjoy."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "surat-hesâb, lotfan.",
+      "en": "surat-hesâb, lotfan."
+     },
+     "stimulus": {
+      "text": "حیساب، تکایە.",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە فارسییەوە بۆ کوردی",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "tfr.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "یازده",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "یازدە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "پانزده",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "پازدە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "بیست",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "بیست",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "لطفاً",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "تکایە",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "١١، ١٥، ٢٠، تکایە.",
+      "en": "11, 15, 20, please."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tfr.a.howmuch",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "«بە چەندە؟» کامەیە؟",
+      "en": "Which is 'How much?'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "چقدر است؟",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "چه می‌خواهید؟",
+       "lang": "fa",
+       "why": {
+        "ckb": "ئەمە «چیتان دەوێت؟»ـە.",
+        "en": "What would you like?"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خوبی؟",
+       "lang": "fa",
+       "why": {
+        "ckb": "ئەمە «باشی؟»ـە.",
+        "en": "Are you well?"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "cheqadr ast؟",
+      "en": "How much?"
+     }
+    },
+    {
+     "id": "tfr.a.13",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "ckb": "١٣ کامەیە؟",
+      "en": "Which is 13?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سیزده",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سه",
+       "lang": "fa",
+       "why": {
+        "ckb": "سه = ٣.",
+        "en": "3."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سی",
+       "lang": "fa",
+       "why": {
+        "ckb": "سی = ٣٠.",
+        "en": "30."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "sizdah = ١٣.",
+      "en": "13."
+     }
+    },
+    {
+     "id": "tfr.a.hesab",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ckb": "حساب لە صورت‌حساب دا هەمان «حیساب»ی کوردییە.",
+      "en": "حساب is the same word as Turkish 'hesap'."
+     },
+     "answer": true,
+     "explanation": {
+      "ckb": "ڕاستە: هەردووکیان لە عەرەبییەوەن.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ckb": "یازده … نوزده · بیست",
+     "en": "11–20"
+    },
+    {
+     "ckb": "… لطفاً · چقدر است؟ · صورت‌حساب، لطفاً",
+     "en": "please · how much · bill"
+    },
+    {
+     "ckb": "ممنون · نوش جان",
+     "en": "thanks · enjoy"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Farsça kursunun (tr-fa) yapısı ve Farsça içeriği temel alındı; açıklamalar Soranî konuşan öğrenciye göre yeniden yazıldı (iki İran dili: ortak kelimeler, aynı پ چ ژ گ ve sayıyla kurulan gün adları; Farsçada kısa ünlülerin yazılmaması, و = v, izafe -e ↔ Soranî -î, دە- ↔ می‌، Farsça geçmişin ergatif olmaması). Soranî açıklamalar bir Soranî öğretmenince, Farsça–Soranî karşılaştırmalar bir Farsça öğretmenince gözden geçirilmeli."
+ }
+}

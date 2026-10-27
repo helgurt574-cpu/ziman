@@ -1,0 +1,603 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-kmr.a0.u2.l2",
+ "courseId": "fa-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "عددها به کرمانجی: yek, du, sê",
+  "en": "Numbers in Kurmanji"
+ },
+ "objective": {
+  "fa": "عددهای ۱ تا ۱۰ به کرمانجی؛ بسیار شبیه فارسی: یک ↔ yek، دو ↔ du، سه ↔ sê، شش ↔ şeş، هفت ↔ heft، هشت ↔ heşt.",
+  "en": "Kurmanji 1–10; nearly identical."
+ },
+ "outcomes": [
+  {
+   "fa": "می‌شمارم: yek … deh.",
+   "en": "I can count."
+  },
+  {
+   "fa": "تفاوت‌ها را می‌دانم: چهار ↔ çar، نه ↔ neh.",
+   "en": "Differences."
+  },
+  {
+   "fa": "می‌گویم: sê keç (سه دختر).",
+   "en": "Number + noun."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "fa-kmr.a0.u2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.yek",
+  "kmr.num.du",
+  "kmr.num.se",
+  "kmr.num.car",
+  "kmr.num.penc",
+  "kmr.num.ses",
+  "kmr.num.heft",
+  "kmr.num.hest",
+  "kmr.num.neh",
+  "kmr.num.deh"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس قبل",
+    "en": "From the last lesson"
+   },
+   "points": [
+    {
+     "fa": "Silav, tu çawa yî? — Ez baş im.",
+     "en": "Greetings."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "عددهای آشنا",
+    "en": "Familiar numbers"
+   },
+   "paragraphs": [
+    {
+     "fa": "yek ۱، du ۲، sê ۳، çar ۴، pênc ۵، şeş ۶، heft ۷، heşt ۸، neh ۹، deh ۱۰.",
+     "en": "1–10."
+    },
+    {
+     "fa": "تفاوت‌ها: چهار ← çar، پنج ← pênc، نه ← neh، ده ← deh.",
+     "en": "Differences."
+    },
+    {
+     "fa": "مثل فارسی، اسم بعد از عدد مفرد می‌ماند: sê keç = سه دختر.",
+     "en": "Singular after numbers."
+    }
+   ],
+   "callout": {
+    "fa": "هفت ← heft · نه ← neh · ده ← deh",
+    "en": "differences"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "عددها",
+    "en": "Numbers"
+   },
+   "words": [
+    {
+     "entryId": "kmr.yek"
+    },
+    {
+     "entryId": "kmr.num.du"
+    },
+    {
+     "entryId": "kmr.num.se"
+    },
+    {
+     "entryId": "kmr.num.car"
+    },
+    {
+     "entryId": "kmr.num.penc"
+    },
+    {
+     "entryId": "kmr.num.ses"
+    },
+    {
+     "entryId": "kmr.num.heft"
+    },
+    {
+     "entryId": "kmr.num.hest"
+    },
+    {
+     "entryId": "kmr.num.neh"
+    },
+    {
+     "entryId": "kmr.num.deh"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "عدد + اسم",
+    "en": "Number + noun"
+   },
+   "sentences": [
+    {
+     "id": "s.ckb-kmr.sekec",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "sê",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "keç",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "fa": "سه دختر",
+      "en": "three girls"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ck4.listen.heft",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام عدد؟",
+      "en": "Listen. Which number?"
+     },
+     "audio": {
+      "text": "heft",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "heft",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "heşt",
+       "lang": "kmr",
+       "why": {
+        "fa": "heşt = هشت.",
+        "en": "eight."
+       }
+      },
+      {
+       "id": "c",
+       "text": "deh",
+       "lang": "kmr",
+       "why": {
+        "fa": "deh = ده.",
+        "en": "ten."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "heft = هفت.",
+      "en": "seven."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ck4.read.car",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "«چهار» به کرمانجی:",
+      "en": "'four':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "çar",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "çwar",
+       "lang": "kmr",
+       "why": {
+        "fa": "در کرمانجی: çar.",
+        "en": "çar."
+       }
+      },
+      {
+       "id": "c",
+       "text": "çav",
+       "lang": "kmr",
+       "why": {
+        "fa": "çav = چشم.",
+        "en": "eye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "çar.",
+      "en": "çar."
+     }
+    },
+    {
+     "id": "ck4.type.nine",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "fa": "به کرمانجی بنویس: «نه».",
+      "en": "Write 'nine'."
+     },
+     "answers": [
+      "neh"
+     ],
+     "nearMisses": [
+      {
+       "answer": "no",
+       "why": {
+        "fa": "در کرمانجی: neh."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "fa": "neh.",
+      "en": "neh."
+     },
+     "stimulus": {
+      "text": "نه",
+      "lang": "fa"
+     }
+    },
+    {
+     "id": "ck4.build.three",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "fa": "بنویس: «سه دختر».",
+      "en": "Build 'three girls'."
+     },
+     "tiles": [
+      "keç",
+      "sê",
+      "keçan",
+      "du"
+     ],
+     "answers": [
+      [
+       "sê",
+       "keç"
+      ]
+     ],
+     "explanation": {
+      "fa": "sê keç.",
+      "en": "sê keç."
+     },
+     "stimulus": {
+      "text": "سه دختر",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار",
+    "en": "Speaking"
+   },
+   "intro": {
+    "fa": "از ۱ تا ۱۰ بشمار و ضبط کن.",
+    "en": "Count and record."
+   },
+   "prompts": [
+    {
+     "text": "yek, du, sê, çar, pênc, şeş, heft, heşt, neh, deh",
+     "lang": "kmr",
+     "translation": {
+      "fa": "یک … ده",
+      "en": "1–10"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به کرمانجی",
+    "en": "Sorani → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "ck4.tt.ten",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "fa": "به کرمانجی بنویس: «ده».",
+      "en": "Write 'ten'."
+     },
+     "answers": [
+      "deh"
+     ],
+     "nearMisses": [
+      {
+       "answer": "de",
+       "why": {
+        "fa": "در کرمانجی: deh."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "fa": "deh.",
+      "en": "deh."
+     },
+     "stimulus": {
+      "text": "ده",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از کرمانجی به فارسی",
+    "en": "Kurmanji → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ck4.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جفت کن.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "yek",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "یک",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "du",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "دو",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "pênc",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "پنج",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "heşt",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "هشت",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "۱، ۲، ۵، ۸.",
+      "en": "1, 2, 5, 8."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ck4.a.seven",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "«هفت» به کرمانجی:",
+      "en": "'seven':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "heft",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "hewt",
+       "lang": "kmr",
+       "why": {
+        "fa": "در کرمانجی با f: heft.",
+        "en": "f."
+       }
+      },
+      {
+       "id": "c",
+       "text": "heşt",
+       "lang": "kmr",
+       "why": {
+        "fa": "heşt = هشت.",
+        "en": "eight."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "heft.",
+      "en": "heft."
+     }
+    },
+    {
+     "id": "ck4.a.six",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "şeş کدام عدد است؟",
+      "en": "Which is şeş?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "٦",
+       "lang": "und"
+      },
+      {
+       "id": "b",
+       "text": "٣",
+       "lang": "und",
+       "why": {
+        "fa": "۳ = sê.",
+        "en": "3."
+       }
+      },
+      {
+       "id": "c",
+       "text": "٧",
+       "lang": "und",
+       "why": {
+        "fa": "۷ = heft.",
+        "en": "7."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "şeş = شش.",
+      "en": "6."
+     }
+    },
+    {
+     "id": "ck4.a.close",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "درست یا نادرست؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "fa": "عددهای کرمانجی و فارسی بسیار به هم نزدیک‌اند.",
+      "en": "Kurmanji and Sorani numbers are very close."
+     },
+     "answer": true,
+     "explanation": {
+      "fa": "درست.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "fa": "yek du sê çar pênc şeş heft heşt neh deh",
+     "en": "1–10"
+    },
+    {
+     "fa": "چهار ← çar · هفت ← heft · نه ← neh · ده ← deh",
+     "en": "differences"
+    },
+    {
+     "fa": "sê keç = سه دختر",
+     "en": "number + noun"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Soranî→Kurmancî kursunun (ckb-kmr) yapısı ve Kurmancî içeriği temel alındı; açıklamalar Farsça konuşan öğrenciye göre yeniden yazıldı (ortak İran dili kelimeleri, izafe ↔ Farsça kesre-i izafe ama cinsiyetli, di- ≈ mî-, bi- ≈ be-, me- ≈ eski Farsça ma-, w ≠ v, ergatif geçmiş). Farsça metinler bir Farsça öğretmenince, Kurmancî–Farsça karşılaştırmalar bir Kurmancî öğretmenince gözden geçirilmeli."
+ }
+}

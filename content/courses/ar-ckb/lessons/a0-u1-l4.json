@@ -1,0 +1,937 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-ckb.a0.u1.l4",
+ "courseId": "ar-ckb",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "حروف مألوفة وأول قراءة",
+  "en": "Familiar letters and first reading"
+ },
+ "objective": {
+  "ar": "أن تُكمل الأبجدية السورانية بتعلّم الحروف السبعة الباقية (پ، ج، ز، ف، ڤ، گ، م) وأن تقرأ جملتين قصيرتين.",
+  "en": "Complete the Sorani alphabet with the last seven letters and read two short sentences."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف حروف الأبجدية السورانية الثلاثة والثلاثين كلها.",
+   "en": "I recognise all 33 letters."
+  },
+  {
+   "ar": "أميّز الحروف التي تفرق بينها نقطة أو شَرطة: پ/ب، ج/چ، ف/ڤ، گ/ک.",
+   "en": "I tell apart letters that differ by dots or a stroke."
+  },
+  {
+   "ar": "أقرأ وأفهم جملة «ئەم گوڵە زۆر جوانە».",
+   "en": "I can read 'This flower is very beautiful'."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-ckb.a0.u1.l3"
+ ],
+ "targetLetters": [
+  "ckb-p",
+  "ckb-c",
+  "ckb-z",
+  "ckb-f",
+  "ckb-v",
+  "ckb-g",
+  "ckb-m"
+ ],
+ "targetWords": [
+  "ckb.pyaw",
+  "ckb.cwan",
+  "ckb.zor",
+  "ckb.frroke",
+  "ckb.gewre",
+  "ckb.mang",
+  "ckb.gul",
+  "ckb.video"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "حتى الآن",
+    "en": "So far"
+   },
+   "points": [
+    {
+     "ar": "تعلّمت الاتجاه وقواعد الوصل والحركات وأصوات الحلق: ٢٦ حرفًا.",
+     "en": "You know 26 letters."
+    },
+    {
+     "ar": "من الحروف السبعة الباقية: ج وز وف وم تعرفها من العربية؛ والجديد پ وڤ وگ.",
+     "en": "The last seven sounds exist in Turkish."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "النقطة والشَّرطة تغيّران الحرف",
+    "en": "Dots and strokes change the letter"
+   },
+   "paragraphs": [
+    {
+     "ar": "معظم حروف هذا الدرس حروف تعرفها مع تغيير النقاط أو الشَّرطة: ب (b) ← پ (p، ثلاث نقاط تحت)؛ چ (ç) ← ج (c، نقطة واحدة)؛ ف (f) ← ڤ (v، ثلاث نقاط فوق)؛ ک (k) ← گ (g، شَرطة ثانية فوق).",
+     "en": "Many new letters are known shapes with different dots or strokes."
+    },
+    {
+     "ar": "ج في السورانية تُنطق دائمًا c كالجيم الشامية المعطّشة (dj)، لا كالجيم المصرية. والـ g (كالجيم المصرية) لها حرف خاص: گ.",
+     "en": "ڤ is rare in Sorani, mostly in loanwords."
+    },
+    {
+     "ar": "أول قالب جملة: ئەم ... ـە = «هذا/هذه ...». يبدأ الاسم بـ ئەم (هذا) ويُضاف في آخره ـە: ئەم گوڵە = هذه الوردة. وـە في آخر الجملة تعمل عمل فعل الكون («هو/هي»): جوانە = جميلة (هي).",
+     "en": "ئەم ... ـە = this ...; final ـە also works as 'is'."
+    }
+   ],
+   "callout": {
+    "ar": "انتبه: زۆر في السورانية تعني «كثيرًا / جدًّا»، ولا علاقة لها بـ«الزُّور» العربية.",
+    "en": "False friend: زۆر = very."
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "ar": "الحروف السبعة الأخيرة",
+    "en": "The last seven letters"
+   },
+   "letters": [
+    {
+     "letterId": "ckb-p",
+     "relation": "same",
+     "note": {
+      "ar": "p (حرف جديد): باء تحتها ثلاث نقاط: پ. پیاو (pyaw، رجل).",
+      "en": "p: three dots below."
+     },
+     "words": [
+      "ckb.pyaw"
+     ]
+    },
+    {
+     "letterId": "ckb-c",
+     "relation": "same",
+     "note": {
+      "ar": "c كالجيم المعطّشة: نقطة واحدة تحت. چ (ç) بثلاث نقاط. جوان (cwan، جميل).",
+      "en": "c: one dot below."
+     },
+     "words": [
+      "ckb.cwan"
+     ]
+    },
+    {
+     "letterId": "ckb-z",
+     "relation": "same",
+     "note": {
+      "ar": "كالزاي العربية. لا تتصل بما بعدها: زۆر.",
+      "en": "z: dot above; non-joining."
+     },
+     "words": [
+      "ckb.zor"
+     ]
+    },
+    {
+     "letterId": "ckb-f",
+     "relation": "same",
+     "note": {
+      "ar": "كالفاء العربية، نقطة واحدة فوق: فڕۆکە (fřoke، طائرة).",
+      "en": "f: one dot above."
+     },
+     "words": [
+      "ckb.frroke"
+     ]
+    },
+    {
+     "letterId": "ckb-v",
+     "relation": "same",
+     "note": {
+      "ar": "v (حرف جديد): فاء بثلاث نقاط فوق. نادر: ڤیدیۆ (فيديو).",
+      "en": "v: three dots; rare."
+     },
+     "words": [
+      "ckb.video"
+     ]
+    },
+    {
+     "letterId": "ckb-g",
+     "relation": "same",
+     "note": {
+      "ar": "g (حرف جديد، كالجيم المصرية): کاف فوقها شَرطة ثانية: گ. گەورە (gewre، كبير).",
+      "en": "g: ک with an extra stroke."
+     },
+     "words": [
+      "ckb.gewre",
+      "ckb.gul"
+     ]
+    },
+    {
+     "letterId": "ckb-m",
+     "relation": "same",
+     "note": {
+      "ar": "كالميم العربية: مانگ (mang، قمر).",
+      "en": "m."
+     },
+     "words": [
+      "ckb.mang"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anatomy",
+   "type": "word_anatomy",
+   "slot": "audio",
+   "title": {
+    "ar": "من الحروف إلى الكلمة",
+    "en": "From letters to words"
+   },
+   "intro": {
+    "ar": "اقرأ من اليمين إلى اليسار؛ ابحث عن الحروف الجديدة.",
+    "en": "Read right to left."
+   },
+   "words": [
+    {
+     "entryId": "ckb.mang",
+     "letters": [
+      "ckb-m",
+      "ckb-alif",
+      "ckb-n",
+      "ckb-g"
+     ],
+     "note": {
+      "ar": "m + a + n + g: «ng» معًا، تُنطق من الأنف.",
+      "en": "ng is nasal."
+     }
+    },
+    {
+     "entryId": "ckb.gewre",
+     "letters": [
+      "ckb-g",
+      "ckb-e",
+      "ckb-w",
+      "ckb-r",
+      "ckb-e"
+     ],
+     "note": {
+      "ar": "g + e + w + r + e",
+      "en": "g-e-w-r-e"
+     }
+    },
+    {
+     "entryId": "ckb.frroke",
+     "letters": [
+      "ckb-f",
+      "ckb-rr",
+      "ckb-o",
+      "ckb-k",
+      "ckb-e"
+     ],
+     "note": {
+      "ar": "لا حركة بين f وř: fřo-ke.",
+      "en": "No vowel between f and ř."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "كلمات جديدة",
+    "en": "New words"
+   },
+   "words": [
+    {
+     "entryId": "ckb.pyaw"
+    },
+    {
+     "entryId": "ckb.cwan"
+    },
+    {
+     "entryId": "ckb.zor",
+     "note": {
+      "ar": "ليست «الزور» العربية: معناها «كثير، جدًّا».",
+      "en": "False friend: very."
+     }
+    },
+    {
+     "entryId": "ckb.frroke"
+    },
+    {
+     "entryId": "ckb.gewre"
+    },
+    {
+     "entryId": "ckb.mang",
+     "note": {
+      "ar": "القمر في السماء، والشهر في التقويم أيضًا.",
+      "en": "Both moon and month."
+     }
+    },
+    {
+     "entryId": "ckb.gul"
+    },
+    {
+     "entryId": "ckb.video"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "الجمل الأولى",
+    "en": "First sentences"
+   },
+   "sentences": [
+    {
+     "id": "s.ckb.gul-cwan",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "ئەم",
+       "role": "particle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "گوڵ",
+       "role": "noun"
+      },
+      {
+       "text": "ە",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "زۆر",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "جوان",
+       "role": "adjective"
+      },
+      {
+       "text": "ە",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "هذه الوردة جميلة جدًّا.",
+      "en": "This flower is very beautiful."
+     },
+     "literal": {
+      "ar": "هذه وردة-(لاحقة) جدًّا جميلة-(هي)",
+      "en": "this flower very beautiful-is"
+     }
+    },
+    {
+     "id": "s.ckb.mang-gewre",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "مانگ",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "گەورە",
+       "role": "adjective"
+      },
+      {
+       "text": "یە",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "القمر كبير.",
+      "en": "The moon is big."
+     },
+     "note": {
+      "ar": "بعد كلمة تنتهي بحركة تصبح لاحقة الكون یە.",
+      "en": "After a vowel: یە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ck4.listen.mang",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ كلمة؟",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "مانگ",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مانگ",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ماڵ",
+       "lang": "ckb",
+       "why": {
+        "ar": "ماڵ تُقرأ «maḷ» (بيت)؛ في آخرها لام مفخّمة.",
+        "en": "That is maḷ."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "مانگ = mang = قمر.",
+      "en": "moon."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ck4.read.g",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ar": "أيّها حرف g؟",
+      "en": "Which letter is g?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "گ",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ک",
+       "lang": "ckb",
+       "why": {
+        "ar": "شَرطة واحدة: ک (k). في g شَرطة ثانية فوق.",
+        "en": "One stroke: k."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ڵ",
+       "lang": "ckb",
+       "why": {
+        "ar": "هذه لام مفخّمة (ł).",
+        "en": "Dark l."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "گ = g.",
+      "en": "گ = g."
+     }
+    },
+    {
+     "id": "ck4.read.zor",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "زۆر",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "ar": "ماذا تعني هذه الكلمة؟",
+      "en": "What does it mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "كثير، جدًّا",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "زُور، باطل",
+       "lang": "ar",
+       "why": {
+        "ar": "انتبه! شكلها كـ«زور» لكن معناها «كثير، جدًّا».",
+        "en": "False friend."
+       }
+      },
+      {
+       "id": "c",
+       "text": "كبير",
+       "lang": "ar",
+       "why": {
+        "ar": "الكبير گەورە.",
+        "en": "Big is گەورە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "زۆر = zor = كثير، جدًّا.",
+      "en": "very."
+     }
+    },
+    {
+     "id": "ck4.translit.cwan",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "stimulus": {
+      "text": "جوان",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "ar": "اكتب بالحروف اللاتينية.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "cwan"
+     ],
+     "nearMisses": [
+      {
+       "answer": "çwan",
+       "why": {
+        "ar": "تحت الحرف الأول نقطة واحدة: ج = c. چ (ç) بثلاث نقاط.",
+        "en": "One dot: c."
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "ج (c) + و (w) + ا (a) + ن (n) = cwan.",
+      "en": "cwan."
+     }
+    },
+    {
+     "id": "ck4.build.pyaw",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "ckb",
+     "prompt": {
+      "ar": "اكتب كلمة «رجل»: pyaw.",
+      "en": "Write 'man': pyaw."
+     },
+     "tiles": [
+      "و",
+      "ی",
+      "پ",
+      "ا",
+      "ب"
+     ],
+     "answers": [
+      [
+       "پ",
+       "ی",
+       "ا",
+       "و"
+      ]
+     ],
+     "explanation": {
+      "ar": "پ + ی + ا + و = پیاو. ب بنقطة واحدة (b).",
+      "en": "پیاو."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "اقرأ الجملة بالنطق اللاتيني وسجّل نفسك: Em guḷe zor cwane.",
+    "en": "Read it aloud: Em guḷe zor cwane."
+   },
+   "prompts": [
+    {
+     "text": "ئەم گوڵە زۆر جوانە.",
+     "lang": "ckb",
+     "translation": {
+      "ar": "Em guḷe zor cwane. — هذه الوردة جميلة جدًّا.",
+      "en": "This flower is very beautiful."
+     }
+    },
+    {
+     "text": "مانگ گەورەیە.",
+     "lang": "ckb",
+     "translation": {
+      "ar": "Mang gewreye. — القمر كبير.",
+      "en": "The moon is big."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى السورانية",
+    "en": "Turkish → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ck4.tt.gewre",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "كبير",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "ما المقابل السوراني؟",
+      "en": "Which is the Sorani word?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "گەورە",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "کەورە",
+       "lang": "ckb",
+       "why": {
+        "ar": "الحرف الأول ک بشَرطة واحدة (k)؛ وكلمة كبير تبدأ بـ g: گ.",
+        "en": "Needs گ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "جوان",
+       "lang": "ckb",
+       "why": {
+        "ar": "جوان تعني جميل.",
+        "en": "جوان = beautiful."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "كبير = گەورە (gewre).",
+      "en": "big."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من السورانية إلى العربية",
+    "en": "Sorani → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ck4.ts.sentence",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_source",
+     "lang": "ar",
+     "stimulus": {
+      "text": "ئەم گوڵە زۆر جوانە.",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "ar": "ترجم إلى العربية.",
+      "en": "Translate into Turkish."
+     },
+     "answers": [
+      "هذه الوردة جميلة جدًّا.",
+      "هذه الوردة جميلة جدًّا (هي).",
+      "هذه الزهرة جميلة جدًّا.",
+      "هذه الزهرة جميلة جدًّا (هي)."
+     ],
+     "nearMisses": [
+      {
+       "answer": "هذه الوردة جميلة بالزور.",
+       "why": {
+        "ar": "زۆر ليست «زور»، بل «جدًّا».",
+        "en": "زۆر = very."
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "ئەم (هذه) گوڵە (الوردة) زۆر (جدًّا) جوانە (جميلة).",
+      "en": "This flower is very beautiful."
+     }
+    },
+    {
+     "id": "ck4.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "طابِق.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "پیاو",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "رجل",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "فڕۆکە",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "طائرة",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "مانگ",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "قمر",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "گوڵ",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "وردة",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "پیاو رجل، فڕۆکە طائرة، مانگ قمر، گوڵ وردة.",
+      "en": "man, plane, moon, flower."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "ck4.a.p",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ar": "أيّ حرف يدلّ على صوت p؟",
+      "en": "Which letter is p?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پ",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ب",
+       "lang": "ckb",
+       "why": {
+        "ar": "نقطة واحدة: b.",
+        "en": "One dot: b."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ت",
+       "lang": "ckb",
+       "why": {
+        "ar": "النقاط فوق: t.",
+        "en": "Dots above: t."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "پ: ثلاث نقاط تحت.",
+      "en": "پ."
+     }
+    },
+    {
+     "id": "ck4.a.zor-tf",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صح أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "كلمة زۆر السورانية بمعنى «الزور» (الباطل) في العربية.",
+      "en": "Sorani زۆر means 'difficult'."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ. زۆر تعني «كثير، جدًّا».",
+      "en": "False: very."
+     }
+    },
+    {
+     "id": "ck4.a.copula",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "stimulus": {
+      "text": "القمر كبير.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أيّ جملة سورانية صحيحة؟",
+      "en": "Which is correct?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مانگ گەورەیە.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "مانگ گەورەە.",
+       "lang": "ckb",
+       "why": {
+        "ar": "گەورە تنتهي بحركة، فتصبح اللاحقة یە لا ە.",
+        "en": "After a vowel: یە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "گەورە مانگ.",
+       "lang": "ckb",
+       "why": {
+        "ar": "تغيّر الترتيب فقط ونقصت لاحقة الكون.",
+        "en": "Wrong order, no copula."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "مانگ گەورەیە = القمر كبير.",
+      "en": "The moon is big."
+     }
+    },
+    {
+     "id": "ck4.a.translit-mang",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "stimulus": {
+      "text": "مانگ",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "ar": "اكتب بالحروف اللاتينية.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "mang"
+     ],
+     "explanation": {
+      "ar": "م + ا + ن + گ = mang.",
+      "en": "mang."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "تهانينا: أكملت الحروف الثلاثة والثلاثين للأبجدية السورانية.",
+     "en": "All 33 letters done."
+    },
+    {
+     "ar": "فروق النقاط والشَّرطات: ب/پ، ج/چ، ف/ڤ، ک/گ.",
+     "en": "Dot and stroke contrasts."
+    },
+    {
+     "ar": "ئەم ... ـە = هذا/هذه ...؛ بعد الحركة تصبح لاحقة الكون یە.",
+     "en": "ئەم ... ـە; یە after vowels."
+    },
+    {
+     "ar": "احذر: زۆر = جدًّا، كثير.",
+     "en": "False friend: زۆر."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Soranî kursunun (tr-ckb) yapısı ve Soranî içeriği temel alındı; açıklamalar Arapça konuşan öğrenciye göre yeniden yazıldı (aynı yazı ve boğaz sesleri, yeni harfler پ چ ژ گ ڤ ڕ ڵ ێ ۆ ە, yazılan ünlüler, sayıdan sonra tekil isim, ergatif geçmiş, gelecek eki olmaması). Arapça açıklamalar bir Arapça öğretmenince, Soranî–Arapça karşılaştırmalar bir Soranî öğretmenince gözden geçirilmeli."
+ }
+}

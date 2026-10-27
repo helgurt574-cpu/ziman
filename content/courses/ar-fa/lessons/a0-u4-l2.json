@@ -1,0 +1,683 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-fa.a0.u4.l2",
+ "courseId": "ar-fa",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "في المطعم: چقدر است؟",
+  "en": "At the restaurant: čeqadr ast?"
+ },
+ "objective": {
+  "ar": "أن تطلب بالفارسية وتسأل عن السعر وتطلب الحساب؛ أن تتعلم الأعداد ١١–٢٠؛ وأن تتعرّف إلى كلمات عربية مشتركة (لطفاً، حساب).",
+  "en": "Order, ask prices, numbers 11–20; shared words."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف الأعداد یازده … بیست.",
+   "en": "I know 11–20."
+  },
+  {
+   "ar": "أقول: دو چای، لطفاً.",
+   "en": "I can order."
+  },
+  {
+   "ar": "أسأل چقدر است؟ وأفهم جواب «پانزده تومان».",
+   "en": "I can ask a price."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-fa.a0.u4.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.num.11",
+  "fa.num.12",
+  "fa.num.13",
+  "fa.num.14",
+  "fa.num.15",
+  "fa.num.20",
+  "fa.lotfan",
+  "fa.cheqadr",
+  "fa.surathesab",
+  "fa.toman"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ar": "یک … ده (١–١٠)؛ الاسم بعد العدد مفرد: دو چای.",
+     "en": "1–10."
+    },
+    {
+     "ar": "چای می‌خواهم.",
+     "en": "I want tea."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "الطلب والحساب",
+    "en": "Ordering and paying"
+   },
+   "paragraphs": [
+    {
+     "ar": "من ١١ إلى ١٩ كلمة واحدة تنتهي بـ -dah (عشرة): یازده yâzdah ١١، دوازده davâzdah ١٢، سیزده sizdah ١٣، چهارده chahârdah ١٤، پانزده pânzdah ١٥، شانزده shânzdah ١٦، هفده hefdah ١٧، هجده hejdah ١٨، نوزده nuzdah ١٩؛ بیست bist ٢٠. لاحظ: «دو چای» بالمفرد، لا «شايان».",
+     "en": "11–19 end in -dah."
+    },
+    {
+     "ar": "الطلب المهذّب: دو چای، لطفاً (do châi, lotfan). لطفاً هي «لطفًا» العربية بنطق فارسي؛ والتنوين في آخرها يُقرأ -an.",
+     "en": "lotfan = lütfen."
+    },
+    {
+     "ar": "السعر: چقدر است؟ (cheqadr ast؟ — كم؟). «قدر» من العربية. الجواب مثل پانزده هزار تومان؛ في إيران تُذكر الأسعار عادةً بالتومان. الحساب: صورت‌حساب، لطفاً (surat-hesâb, lotfan) — «صورة» + «حساب» العربيتان.",
+     "en": "čeqadr ast? — surat-hesâb, lotfan."
+    },
+    {
+     "ar": "الشكر: ممنون / مرسی. وقد يقول النادل: نوش جان! (nush-e jân — بالهناء والشفاء).",
+     "en": "Thanks; nuš-e jân."
+    }
+   ],
+   "callout": {
+    "ar": "لطفاً = لطفًا · حساب = حساب · تومان",
+    "en": "shared words"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.num.11"
+    },
+    {
+     "entryId": "fa.num.12"
+    },
+    {
+     "entryId": "fa.num.13"
+    },
+    {
+     "entryId": "fa.num.14"
+    },
+    {
+     "entryId": "fa.num.15"
+    },
+    {
+     "entryId": "fa.num.20"
+    },
+    {
+     "entryId": "fa.lotfan"
+    },
+    {
+     "entryId": "fa.cheqadr"
+    },
+    {
+     "entryId": "fa.surathesab"
+    },
+    {
+     "entryId": "fa.toman"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "في المطعم",
+    "en": "At the restaurant"
+   },
+   "sentences": [
+    {
+     "id": "tfr.order",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "دو",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "چای",
+       "role": "noun"
+      },
+      {
+       "text": "، "
+      },
+      {
+       "text": "لطفاً",
+       "role": "other"
+      }
+     ],
+     "translations": {
+      "ar": "شايان، من فضلك.",
+      "en": "Two teas, please."
+     }
+    },
+    {
+     "id": "tfr.price",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "چقدر",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است",
+       "role": "copula"
+      },
+      {
+       "text": "؟"
+      }
+     ],
+     "translations": {
+      "ar": "بكم هذا؟",
+      "en": "How much is this?"
+     }
+    },
+    {
+     "id": "tfr.bill",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "صورت‌حساب",
+       "role": "noun"
+      },
+      {
+       "text": "، "
+      },
+      {
+       "text": "لطفاً",
+       "role": "other"
+      }
+     ],
+     "translations": {
+      "ar": "الحساب، من فضلك.",
+      "en": "The bill, please."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "tfr.listen.12",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ عدد؟",
+      "en": "Listen. Which number?"
+     },
+     "audio": {
+      "text": "دوازده",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دوازده",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دو",
+       "lang": "fa",
+       "why": {
+        "ar": "دو = اثنان؛ ما سمعته «davâzdah» (١٢).",
+        "en": "two."
+       }
+      },
+      {
+       "id": "c",
+       "text": "بیست",
+       "lang": "fa",
+       "why": {
+        "ar": "بیست = عشرون.",
+        "en": "twenty."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "دوازده = اثنا عشر.",
+      "en": "twelve."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "tfr.read.14",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "ar": "كم هو چهارده؟",
+      "en": "Which number is چهارده?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "14",
+       "lang": "und"
+      },
+      {
+       "id": "b",
+       "text": "4",
+       "lang": "und",
+       "why": {
+        "ar": "٤ = چهار.",
+        "en": "4."
+       }
+      },
+      {
+       "id": "c",
+       "text": "40",
+       "lang": "und",
+       "why": {
+        "ar": "٤٠ = چهل.",
+        "en": "40."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "chahâr + dah = ١٤.",
+      "en": "14."
+     }
+    },
+    {
+     "id": "tfr.read.lotfan",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "لطفاً من أيّ كلمة عربية؟",
+      "en": "لطفاً is the same word as Turkish…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "من فضلك",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "لُطف",
+       "lang": "ar",
+       "why": {
+        "ar": "من الجذر نفسه، لكن المعنى «من فضلك».",
+        "en": "Same root, but 'lütfen'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "حساب",
+       "lang": "ar",
+       "why": {
+        "ar": "الحساب = حساب.",
+        "en": "bill."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "lotfan = لطفًا، من فضلك.",
+      "en": "please."
+     }
+    },
+    {
+     "id": "tfr.translit.bist",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "prompt": {
+      "ar": "اكتب بالحروف اللاتينية.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "bist"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ar": "ب + ی + س + ت = bist (٢٠).",
+      "en": "bist."
+     },
+     "stimulus": {
+      "text": "بیست",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "استمع، حاوِر النادل، وسجّل.",
+    "en": "Role-play and record."
+   },
+   "prompts": [
+    {
+     "text": "دو چای و نان، لطفاً. چقدر است؟ ممنون!",
+     "lang": "fa",
+     "translation": {
+      "ar": "do châi o nân, lotfan. cheqadr ast? mamnun! (شايان وخبز، من فضلك. بكم؟ شكرًا!)",
+      "en": "Two teas and bread, please. How much? Thanks!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الفارسية",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "tfr.tt.bill",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "أيّها «الحساب، من فضلك.»؟",
+      "en": "Which is 'The bill, please'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صورت‌حساب، لطفاً",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "چقدر است؟",
+       "lang": "fa",
+       "why": {
+        "ar": "هذه «بكم؟».",
+        "en": "How much?"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نوش جان",
+       "lang": "fa",
+       "why": {
+        "ar": "هذه «بالهناء والشفاء».",
+        "en": "Enjoy."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "surat-hesâb, lotfan.",
+      "en": "surat-hesâb, lotfan."
+     },
+     "stimulus": {
+      "text": "الحساب، من فضلك.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الفارسية إلى العربية",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "tfr.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "طابِق.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "یازده",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "أحد عشر",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "پانزده",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "خمسة عشر",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "بیست",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "عشرون",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "لطفاً",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "من فضلك",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "١١، ١٥، ٢٠، من فضلك.",
+      "en": "11, 15, 20, please."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tfr.a.howmuch",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "أيّها «بكم؟»؟",
+      "en": "Which is 'How much?'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "چقدر است؟",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "چه می‌خواهید؟",
+       "lang": "fa",
+       "why": {
+        "ar": "هذه «ماذا تريدون؟».",
+        "en": "What would you like?"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خوبی؟",
+       "lang": "fa",
+       "why": {
+        "ar": "هذه «هل أنت بخير؟».",
+        "en": "Are you well?"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "cheqadr ast؟",
+      "en": "How much?"
+     }
+    },
+    {
+     "id": "tfr.a.13",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "ar": "أيّها ١٣؟",
+      "en": "Which is 13?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سیزده",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سه",
+       "lang": "fa",
+       "why": {
+        "ar": "سه = ٣.",
+        "en": "3."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سی",
+       "lang": "fa",
+       "why": {
+        "ar": "سی = ٣٠.",
+        "en": "30."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "sizdah = ١٣.",
+      "en": "13."
+     }
+    },
+    {
+     "id": "tfr.a.hesab",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صح أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "حساب في صورت‌حساب هي «حساب» العربية.",
+      "en": "حساب is the same word as Turkish 'hesap'."
+     },
+     "answer": true,
+     "explanation": {
+      "ar": "صحيح.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "یازده … نوزده · بیست",
+     "en": "11–20"
+    },
+    {
+     "ar": "… لطفاً · چقدر است؟ · صورت‌حساب، لطفاً",
+     "en": "please · how much · bill"
+    },
+    {
+     "ar": "ممنون · نوش جان",
+     "en": "thanks · enjoy"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Farsça kursunun (tr-fa) yapısı ve Farsça içeriği temel alındı; açıklamalar Arapça konuşan öğrenciye göre yeniden yazıldı (aynı yazı + پ چ ژ گ, ک/ی ↔ ك/ي, Farsçada birleşen Arapça sesler, Arapça alıntılar ve Arapçadaki Farsça alıntılar, fiil sonda, cinsiyet yok, sayıdan sonra tekil). Arapça açıklamalar bir Arapça öğretmenince, Farsça–Arapça karşılaştırmalar bir Farsça öğretmenince gözden geçirilmeli."
+ }
+}

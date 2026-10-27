@@ -1,0 +1,666 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-ckb.a0.u3.l2",
+ "courseId": "ar-ckb",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "الألوان: گوڵی سوور",
+  "en": "Colours: guḷî sûr"
+ },
+ "objective": {
+  "ar": "أن تتعلم ستة ألوان؛ وأن ترى أن الصفة في السورانية تأتي بعد الاسم كالعربية، لكن بينهما إضافة ـی (-î)، وأن «أحمرُ (هو)» يُقال بإضافة ـە.",
+  "en": "Learn six colours; adjective after noun with ezafe ـی; 'is red' with ـە."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف: سوور، شین، سەوز، زەرد، سپی، ڕەش.",
+   "en": "I know six colours."
+  },
+  {
+   "ar": "أقول گوڵی سوور (وردة حمراء).",
+   "en": "I can say 'a red flower'."
+  },
+  {
+   "ar": "أكوّن جملة سێو سوورە (التفاحة حمراء).",
+   "en": "I can say 'the apple is red'."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-ckb.a0.u3.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.sur",
+  "ckb.sin",
+  "ckb.sewz",
+  "ckb.zerd",
+  "ckb.spi",
+  "ckb.res"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ar": "باوکم = أبي؛ ـە = هو/هي: ئەمە دایکمە.",
+     "en": "ـە = is."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "اللون بعد الاسم",
+    "en": "Colour after the noun"
+   },
+   "paragraphs": [
+    {
+     "ar": "سوور (sûr) أحمر، شین (şîn) أزرق، سەوز (sewz) أخضر، زەرد (zerd) أصفر، سپی (spî) أبيض، ڕەش (řeş) أسود. «سبزي» و«زردة» المعروفتان في العراق من الأصل الإيراني نفسه.",
+     "en": "Six colours; Turkish sebze and zerde are related."
+    },
+    {
+     "ar": "كما في العربية يأتي الاسم أولًا ثم الصفة. لكن بينهما في السورانية إضافة ـی (-î): گوڵی سوور (guḷî sûr — وردة حمراء). ولا تتغيّر الصفة بالتذكير والتأنيث كما في «أحمر/حمراء».",
+     "en": "Noun + ـی + colour: گوڵی سوور."
+    },
+    {
+     "ar": "لتقول «حمراءُ (هي)» لا إضافة، بل تضيف ـە إلى اللون: سێو سوورە (sêw sûre — التفاحة حمراء). وإن انتهى اللون بحركة فـ ـیە: بەفر سپییە (befr spîye — الثلج أبيض).",
+     "en": "Statement: سێو سوورە; after a vowel ـیە."
+    }
+   ],
+   "callout": {
+    "ar": "وردة حمراء ↔ گوڵی سوور · الوردة حمراء ↔ گوڵ سوورە",
+    "en": "phrase vs statement"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الألوان",
+    "en": "Colours"
+   },
+   "words": [
+    {
+     "entryId": "ckb.sur"
+    },
+    {
+     "entryId": "ckb.sin"
+    },
+    {
+     "entryId": "ckb.sewz"
+    },
+    {
+     "entryId": "ckb.zerd"
+    },
+    {
+     "entryId": "ckb.spi"
+    },
+    {
+     "entryId": "ckb.res"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "أمثلة",
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "ckc.gul",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "گوڵ",
+       "role": "noun"
+      },
+      {
+       "text": "ی",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "سوور",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "ar": "وردة حمراء",
+      "en": "red flower"
+     },
+     "literal": {
+      "ar": "وردة-ـی حمراء",
+      "en": "flower-of red"
+     }
+    },
+    {
+     "id": "ckc.sew",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "سێو",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "سەوز",
+       "role": "adjective"
+      },
+      {
+       "text": "ە",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "التفاحة خضراء.",
+      "en": "The apple is green."
+     }
+    },
+    {
+     "id": "ckc.qelem",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "قەڵەم",
+       "role": "noun"
+      },
+      {
+       "text": "ی",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ڕەش",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "ar": "قلم أسود",
+      "en": "black pen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع / القراءة",
+    "en": "Listening / reading"
+   },
+   "exercises": [
+    {
+     "id": "ckc.listen.zerd",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع (أو اقرأ النص إن لم يتوفر صوت). أيّها؟",
+      "en": "Listen (or read). Which one?"
+     },
+     "audio": {
+      "text": "زەرد",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "زەرد",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سەوز",
+       "lang": "ckb",
+       "why": {
+        "ar": "سەوز = أخضر.",
+        "en": "Green."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سوور",
+       "lang": "ckb",
+       "why": {
+        "ar": "سوور = أحمر.",
+        "en": "Red."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "زەرد = أصفر (كالزردة!).",
+      "en": "Yellow."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ckc.read.phrase",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "أيّها «قلم أزرق»؟",
+      "en": "Which is 'blue pen'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "قەڵەمی شین",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "شین قەڵەم",
+       "lang": "ckb",
+       "why": {
+        "ar": "الصفة قبل الاسم خطأ؛ الاسم أولًا.",
+        "en": "Noun first."
+       }
+      },
+      {
+       "id": "c",
+       "text": "قەڵەم شین",
+       "lang": "ckb",
+       "why": {
+        "ar": "الإضافة ـی ناقصة.",
+        "en": "Missing ـی."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "قەڵەم + ی + شین.",
+      "en": "qeḷemî şîn."
+     }
+    },
+    {
+     "id": "ckc.read.statement",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "أيّها «التفاحة حمراء.»؟",
+      "en": "Which is 'The apple is red'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سێو سوورە.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سێوی سوور.",
+       "lang": "ckb",
+       "why": {
+        "ar": "هذا «تفاحة حمراء» (تركيب وصفي)، لا جملة.",
+        "en": "That is 'a red apple'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سوور سێوە.",
+       "lang": "ckb",
+       "why": {
+        "ar": "الترتيب خطأ.",
+        "en": "Wrong order."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "سێو سوورە.",
+      "en": "sêw sûre."
+     }
+    },
+    {
+     "id": "ckc.translit.res",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "prompt": {
+      "ar": "اكتب بالحروف اللاتينية.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "řeş",
+      "reş",
+      "res"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ř",
+      "ş"
+     ],
+     "explanation": {
+      "ar": "ڕ + ە + ش = řeş (أسود).",
+      "en": "řeş."
+     },
+     "stimulus": {
+      "text": "ڕەش",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "لا صوت؛ قل ألوان ثلاثة أشياء حولك بالنطق اللاتيني وسجّل.",
+    "en": "Describe three objects aloud."
+   },
+   "prompts": [
+    {
+     "text": "گوڵی سوور، سێوی سەوز، قەڵەمی ڕەش",
+     "lang": "ckb",
+     "translation": {
+      "ar": "guḷî sûr، sêwî sewz، qeḷemî řeş (وردة حمراء، تفاحة خضراء، قلم أسود)",
+      "en": "red flower, green apple, black pen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى السورانية",
+    "en": "Turkish → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ckc.tt.white",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "أيّها «أبيض»؟",
+      "en": "Which is 'white'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سپی",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "شین",
+       "lang": "ckb",
+       "why": {
+        "ar": "شین = أزرق.",
+        "en": "Blue."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ڕەش",
+       "lang": "ckb",
+       "why": {
+        "ar": "ڕەش = أسود.",
+        "en": "Black."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "سپی = أبيض.",
+      "en": "White."
+     },
+     "stimulus": {
+      "text": "أبيض",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من السورانية إلى العربية",
+    "en": "Sorani → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ckc.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "طابِق.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "سوور",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "أحمر",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "شین",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "أزرق",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "سەوز",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "أخضر",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "ڕەش",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "أسود",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "sûr، şîn، sewz، řeş.",
+      "en": "red, blue, green, black."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ckc.a.yellow",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "«الزردة» (الأرز الحلو بالزعفران) اسمها مرتبط بأيّ لون؟",
+      "en": "Turkish 'zerde' is related to which colour?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "زەرد (sarı)",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سوور (kırmızı)",
+       "lang": "ckb",
+       "why": {
+        "ar": "الزردة تُلوَّن بالزعفران فتصير صفراء.",
+        "en": "Saffron-yellow."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سپی (beyaz)",
+       "lang": "ckb",
+       "why": {
+        "ar": "لا.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "zerd = أصفر.",
+      "en": "yellow."
+     }
+    },
+    {
+     "id": "ckc.a.izafe",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "ما وظيفة ـی في گوڵی سوور؟",
+      "en": "What does ـی in گوڵی سوور do?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تربط الاسم بالصفة (إضافة).",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "تصنع الجمع.",
+       "lang": "ar",
+       "why": {
+        "ar": "لاحقة الجمع مختلفة.",
+        "en": "Not plural."
+       }
+      },
+      {
+       "id": "c",
+       "text": "تعني «ـي» (الملكية).",
+       "lang": "ar",
+       "why": {
+        "ar": "«ـي» (الملكية) = ـم.",
+        "en": "'my' = ـم."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "الإضافة.",
+      "en": "Ezafe."
+     }
+    },
+    {
+     "id": "ckc.a.order",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صح أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "في السورانية يأتي اللون قبل الاسم.",
+      "en": "In Sorani the colour comes before the noun."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ: گوڵی سوور — الاسم أولًا، كالعربية.",
+      "en": "False."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "سوور · شین · سەوز · زەرد · سپی · ڕەش",
+     "en": "six colours"
+    },
+    {
+     "ar": "الاسم + ی + اللون: گوڵی سوور (بلا تذكير وتأنيث)",
+     "en": "noun + ـی + colour"
+    },
+    {
+     "ar": "جملة: سێو سوورە",
+     "en": "statement with ـە"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Soranî kursunun (tr-ckb) yapısı ve Soranî içeriği temel alındı; açıklamalar Arapça konuşan öğrenciye göre yeniden yazıldı (aynı yazı ve boğaz sesleri, yeni harfler پ چ ژ گ ڤ ڕ ڵ ێ ۆ ە, yazılan ünlüler, sayıdan sonra tekil isim, ergatif geçmiş, gelecek eki olmaması). Arapça açıklamalar bir Arapça öğretmenince, Soranî–Arapça karşılaştırmalar bir Soranî öğretmenince gözden geçirilmeli."
+ }
+}

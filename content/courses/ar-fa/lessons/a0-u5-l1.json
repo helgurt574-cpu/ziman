@@ -1,0 +1,701 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-fa.a0.u5.l1",
+ "courseId": "ar-fa",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "أيام الأسبوع: شنبه، یکشنبه …",
+  "en": "Days of the week: šanbe, yekšanbe …"
+ },
+ "objective": {
+  "ar": "أن تتعلم أيام الأسبوع بالفارسية: يبدأ الأسبوع بالسبت (شنبه) والأيام تُعدّ بالأرقام — كما تُعدّ في العربية: یکشنبه = الأحد (الأول)؛ امروز، فردا، دیروز.",
+  "en": "Persian days, counted from šanbe; today/tomorrow/yesterday."
+ },
+ "outcomes": [
+  {
+   "ar": "أقول الأيام السبعة بالفارسية.",
+   "en": "I know the seven days."
+  },
+  {
+   "ar": "أفهم سؤال امروز چندشنبه است؟ وأجيب عنه.",
+   "en": "I can say what day it is."
+  },
+  {
+   "ar": "أعرف أن چهارشنبه = الأربعاء وپنجشنبه = الخميس.",
+   "en": "I see the Turkish link."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-fa.a0.u4.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.shanbe",
+  "fa.yekshanbe",
+  "fa.doshanbe",
+  "fa.seshanbe",
+  "fa.chaharshanbe",
+  "fa.panjshanbe",
+  "fa.jome",
+  "fa.emruz",
+  "fa.farda",
+  "fa.diruz"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ar": "یک، دو، سه، چهار، پنج …",
+     "en": "Numbers."
+    },
+    {
+     "ar": "فردا = غدًا (من درس الأبجدية).",
+     "en": "fardâ = tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "أيام تُعدّ",
+    "en": "Counting days"
+   },
+   "paragraphs": [
+    {
+     "ar": "في إيران يبدأ الأسبوع بالسبت: شنبه (shanbe) السبت. وما بعده عدد + شنبه: یکشنبه (yek-shanbe) الأحد، دوشنبه (do-shanbe) الاثنين، سه‌شنبه (se-shanbe) الثلاثاء، چهارشنبه (chahâr-shanbe) الأربعاء، پنجشنبه (panj-shanbe) الخميس. والجمعة: جمعه (jom'e)، وهي عطلة نهاية الأسبوع.",
+     "en": "Week starts on šanbe; number + šanbe; jom'e."
+    },
+    {
+     "ar": "المنطق نفسه الذي في العربية: الأحد = «الأول» = یکشنبه («واحد-شنبه»)، الاثنين = دوشنبه («اثنان-شنبه»)، وهكذا حتى الخميس = پنجشنبه («خمسة-شنبه»). وشنبه من الأصل نفسه الذي جاءت منه «السبت». أما جمعه فهي «الجمعة» العربية.",
+     "en": "Turkish çarşamba, perşembe, cuma."
+    },
+    {
+     "ar": "امروز (emruz) اليوم، فردا (fardâ) غدًا، دیروز (diruz) أمس. السؤال: امروز چندشنبه است؟ (emruz chand-shanbe ast؟ — اليوم «كم-شنبه»؟). الجواب: امروز دوشنبه است.",
+     "en": "emruz čand-šanbe ast?"
+    }
+   ],
+   "callout": {
+    "ar": "چهار-شنبه = الأربعاء · پنج-شنبه = الخميس",
+    "en": "4th and 5th"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الأيام",
+    "en": "Days"
+   },
+   "words": [
+    {
+     "entryId": "fa.shanbe"
+    },
+    {
+     "entryId": "fa.yekshanbe"
+    },
+    {
+     "entryId": "fa.doshanbe"
+    },
+    {
+     "entryId": "fa.seshanbe"
+    },
+    {
+     "entryId": "fa.chaharshanbe"
+    },
+    {
+     "entryId": "fa.panjshanbe"
+    },
+    {
+     "entryId": "fa.jome"
+    },
+    {
+     "entryId": "fa.emruz"
+    },
+    {
+     "entryId": "fa.farda"
+    },
+    {
+     "entryId": "fa.diruz"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "أمثلة",
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "tfd.q",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "امروز",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "چند",
+       "role": "question"
+      },
+      {
+       "text": "شنبه",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است",
+       "role": "copula"
+      },
+      {
+       "text": "؟"
+      }
+     ],
+     "translations": {
+      "ar": "أيّ يوم اليوم؟",
+      "en": "What day is it today?"
+     },
+     "literal": {
+      "ar": "اليوم كم-شنبه؟",
+      "en": "today how-many-šanbe?"
+     }
+    },
+    {
+     "id": "tfd.a",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "امروز",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "سه‌شنبه",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "اليوم الثلاثاء.",
+      "en": "Today is Tuesday."
+     }
+    },
+    {
+     "id": "tfd.farda",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "فردا",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "جمعه",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "غدًا الجمعة.",
+      "en": "Tomorrow is Friday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "tfd.listen.panj",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ يوم؟",
+      "en": "Listen. Which day?"
+     },
+     "audio": {
+      "text": "پنجشنبه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پنجشنبه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "یکشنبه",
+       "lang": "fa",
+       "why": {
+        "ar": "یکشنبه = الأحد.",
+        "en": "Sunday."
+       }
+      },
+      {
+       "id": "c",
+       "text": "چهارشنبه",
+       "lang": "fa",
+       "why": {
+        "ar": "چهارشنبه = الأربعاء.",
+        "en": "Wednesday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "پنجشنبه = الخميس.",
+      "en": "Thursday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "tfd.read.shanbe",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "شنبه (وحدها) في الفارسية أيّ يوم؟",
+      "en": "What is شنبه on its own?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "السبت",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "الأحد",
+       "lang": "ar",
+       "why": {
+        "ar": "الأحد = یکشنبه (اليوم الأول).",
+        "en": "Sunday."
+       }
+      },
+      {
+       "id": "c",
+       "text": "الجمعة",
+       "lang": "ar",
+       "why": {
+        "ar": "الجمعة = جمعه.",
+        "en": "Friday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "shanbe = السبت، أول الأسبوع.",
+      "en": "Saturday."
+     }
+    },
+    {
+     "id": "tfd.read.doshanbe",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "دوشنبه أيّ يوم؟",
+      "en": "Which day is دوشنبه?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الاثنين",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "الثلاثاء",
+       "lang": "ar",
+       "why": {
+        "ar": "الثلاثاء = سه‌شنبه.",
+        "en": "Tuesday."
+       }
+      },
+      {
+       "id": "c",
+       "text": "يومان",
+       "lang": "ar",
+       "why": {
+        "ar": "اسم يوم: اليوم الثاني = الاثنين.",
+        "en": "Day name."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "do (٢) + shanbe = الاثنين.",
+      "en": "Monday."
+     }
+    },
+    {
+     "id": "tfd.translit.emruz",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "prompt": {
+      "ar": "اكتب بالحروف اللاتينية.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "emruz",
+      "emrooz"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ar": "ا + م + ر + و + ز = emruz (اليوم).",
+      "en": "emruz."
+     },
+     "stimulus": {
+      "text": "امروز",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "استمع، قل اليوم وغدًا، وسجّل.",
+    "en": "Say today and tomorrow."
+   },
+   "prompts": [
+    {
+     "text": "امروز دوشنبه است. فردا سه‌شنبه است.",
+     "lang": "fa",
+     "translation": {
+      "ar": "emruz doshanbe ast. fardâ seshanbe ast. (اليوم الاثنين. غدًا الثلاثاء.)",
+      "en": "Today is Monday. Tomorrow is Tuesday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الفارسية",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "tfd.tt.wed",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "أيّها «الأربعاء»؟",
+      "en": "Which is Wednesday?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "چهارشنبه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پنجشنبه",
+       "lang": "fa",
+       "why": {
+        "ar": "پنجشنبه = الخميس.",
+        "en": "Thursday."
+       }
+      },
+      {
+       "id": "c",
+       "text": "چهار",
+       "lang": "fa",
+       "why": {
+        "ar": "چهار = أربعة (عدد).",
+        "en": "four."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "chahârshanbe.",
+      "en": "Wednesday."
+     },
+     "stimulus": {
+      "text": "الأربعاء",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الفارسية إلى العربية",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "tfd.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "طابِق.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "یکشنبه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "الأحد",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "سه‌شنبه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "الثلاثاء",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "جمعه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "الجمعة",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "دیروز",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "أمس",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "الأحد، الثلاثاء، الجمعة، أمس.",
+      "en": "Sun, Tue, Fri, yesterday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tfd.a.start",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "بأيّ يوم يبدأ الأسبوع في إيران؟",
+      "en": "Which day starts the week in Iran?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شنبه (cumartesi)",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "یکشنبه (pazar)",
+       "lang": "fa",
+       "why": {
+        "ar": "الأحد هو اليوم «الأول» في العدّ، لكن الأسبوع يبدأ بـ شنبه.",
+        "en": "Sunday is 'day one' after šanbe."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دوشنبه (pazartesi)",
+       "lang": "fa",
+       "why": {
+        "ar": "لا.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "shanbe.",
+      "en": "Saturday."
+     }
+    },
+    {
+     "id": "tfd.a.yesterday",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "أيّها «أمس»؟",
+      "en": "Which is 'yesterday'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دیروز",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "فردا",
+       "lang": "fa",
+       "why": {
+        "ar": "فردا = غدًا.",
+        "en": "tomorrow."
+       }
+      },
+      {
+       "id": "c",
+       "text": "امروز",
+       "lang": "fa",
+       "why": {
+        "ar": "امروز = اليوم.",
+        "en": "today."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "diruz.",
+      "en": "yesterday."
+     }
+    },
+    {
+     "id": "tfd.a.persembe",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صح أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "پنجشنبه تعني حرفيًّا «خمسة-شنبه»، أي الخميس.",
+      "en": "Turkish perşembe comes from panjšanbe."
+     },
+     "answer": true,
+     "explanation": {
+      "ar": "صحيح: panj (٥) + shanbe.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "شنبه · یکشنبه · دوشنبه · سه‌شنبه · چهارشنبه · پنجشنبه · جمعه",
+     "en": "seven days"
+    },
+    {
+     "ar": "امروز · فردا · دیروز",
+     "en": "today · tomorrow · yesterday"
+    },
+    {
+     "ar": "امروز چندشنبه است؟",
+     "en": "What day is it?"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Farsça kursunun (tr-fa) yapısı ve Farsça içeriği temel alındı; açıklamalar Arapça konuşan öğrenciye göre yeniden yazıldı (aynı yazı + پ چ ژ گ, ک/ی ↔ ك/ي, Farsçada birleşen Arapça sesler, Arapça alıntılar ve Arapçadaki Farsça alıntılar, fiil sonda, cinsiyet yok, sayıdan sonra tekil). Arapça açıklamalar bir Arapça öğretmenince, Farsça–Arapça karşılaştırmalar bir Farsça öğretmenince gözden geçirilmeli."
+ }
+}

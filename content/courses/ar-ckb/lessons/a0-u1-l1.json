@@ -1,0 +1,915 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-ckb.a0.u1.l1",
+ "courseId": "ar-ckb",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "من اليمين إلى اليسار: الحروف الأولى",
+  "en": "Right to left: first letters"
+ },
+ "objective": {
+  "ar": "أن تلاحظ أن الكتابة السورانية تشبه العربية في الاتجاه والوصل؛ أن تميّز الحروف التي تتصل (ب، ن، ش) والتي لا تتصل بما بعدها (ا، د، ر، ڕ، ژ، و، ۆ، ە)؛ أن تقرأ نان، دار، باش، ڕۆژ.",
+  "en": "Understand RTL writing and letter joining; tell joining and non-joining letters apart; read first words."
+ },
+ "outcomes": [
+  {
+   "ar": "أقرأ النص السوراني من اليمين إلى اليسار كما في العربية.",
+   "en": "I read Sorani right to left."
+  },
+  {
+   "ar": "أعرف أن الحرف يتغيّر شكله حسب موقعه، تمامًا كما في العربية.",
+   "en": "I know letters change shape by position."
+  },
+  {
+   "ar": "أعرف أن ا، د، ر، ڕ، ز، ژ، و، ۆ، ە لا تتصل بما بعدها.",
+   "en": "I know which letters never join to the next."
+  },
+  {
+   "ar": "أقرأ وأفهم: نان، دار، باش، شار، ڕۆژ، ئاو.",
+   "en": "I can read nan, dar, baş, şar, řoj, aw."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [],
+ "targetLetters": [
+  "ckb-alif",
+  "ckb-b",
+  "ckb-n",
+  "ckb-d",
+  "ckb-r",
+  "ckb-rr",
+  "ckb-ss",
+  "ckb-j",
+  "ckb-o",
+  "ckb-w",
+  "ckb-hamza"
+ ],
+ "targetWords": [
+  "ckb.nan",
+  "ckb.dar",
+  "ckb.bas",
+  "ckb.sar",
+  "ckb.roj",
+  "ckb.aw",
+  "ckb.rojbas"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "قبل أن نبدأ",
+    "en": "Before we start"
+   },
+   "points": [
+    {
+     "ar": "أنت تعرف هذه الكتابة! السورانية تُكتب بحروف عربية معدّلة، بنفس الاتجاه وقواعد الوصل. الجديد: بعض الحروف (پ، چ، ژ، گ، ڤ، ڕ، ڵ، ێ، ۆ، ە) وكتابة الحركات حروفًا.",
+     "en": "A new script, but many sounds are familiar."
+    },
+    {
+     "ar": "الكرمانجية والسورانية لهجتان كرديتان متقاربتان لكن لكل منهما معيار كتابي: الكرمانجية تُكتب غالبًا بالحروف اللاتينية، والسورانية بالحروف العربية.",
+     "en": "Kurmanji and Sorani are related but distinct standards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "من اليمين إلى اليسار، كتابة متصلة",
+    "en": "Right to left, joined script"
+   },
+   "paragraphs": [
+    {
+     "ar": "السورانية تُكتب من اليمين إلى اليسار، والحرف الأول في الكلمة هو أقصى اليمين، والكتب تُفتح كما تُفتح الكتب العربية.",
+     "en": "Sorani is written right to left."
+    },
+    {
+     "ar": "معظم الحروف تتصل بالحرف الذي يليها (أي على يسارها)، لذلك قد يكون للحرف أربعة أشكال: منفرد، وفي البداية، وفي الوسط، وفي النهاية — كما في العربية.",
+     "en": "Most letters join the next letter, so a letter can have up to four shapes."
+    },
+    {
+     "ar": "بعض الحروف تتصل بما قبلها فقط ولا تتصل بما بعدها: ا، د، ر، ڕ، ز، ژ، و، ۆ، ە. والحرف الذي يأتي بعدها يُكتب بشكل البداية من جديد.",
+     "en": "Some letters never join to the left; the following letter starts afresh."
+    },
+    {
+     "ar": "فرق مهم عن العربية: في السورانية تُكتب الحركات حروفًا (ا = a، ە = e، ۆ = o، ێ = ê، ی = î/y، و = u/w)، فلا حاجة إلى التشكيل، والكلمة تُقرأ كما تُكتب.",
+     "en": "Unlike Arabic, Sorani writes its vowels."
+    }
+   ],
+   "callout": {
+    "ar": "تلميح: انظر إلى أشكال «البداية / الوسط / النهاية» في بطاقات الحروف. في الحروف غير المتصلة يكون شكل البداية والشكل المنفرد واحدًا.",
+    "en": "Check the positional forms on each letter card."
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "ar": "الحروف الأولى",
+    "en": "First letters"
+   },
+   "letters": [
+    {
+     "letterId": "ckb-alif",
+     "relation": "similar",
+     "note": {
+      "ar": "«ا» صوت a طويل كما في «باب». لا تتصل بما بعدها: في نان يبدأ النون الثاني منفصلًا.",
+      "en": "Long a; never joins left."
+     },
+     "words": [
+      "ckb.nan",
+      "ckb.dar"
+     ]
+    },
+    {
+     "letterId": "ckb-b",
+     "relation": "same",
+     "note": {
+      "ar": "مثل الباء العربية: ب. في البداية: بـ",
+      "en": "Like b; one dot below."
+     },
+     "words": [
+      "ckb.bas"
+     ]
+    },
+    {
+     "letterId": "ckb-n",
+     "relation": "same",
+     "note": {
+      "ar": "مثل النون العربية: نقطة فوقه. في البداية والوسط يشبه بـ لكن النقطة فوق: نـ / بـ",
+      "en": "Like n; one dot above."
+     },
+     "words": [
+      "ckb.nan"
+     ]
+    },
+    {
+     "letterId": "ckb-d",
+     "relation": "same",
+     "note": {
+      "ar": "مثل الدال العربية. لا تتصل بما بعدها.",
+      "en": "Like d; non-joining."
+     },
+     "words": [
+      "ckb.dar"
+     ]
+    },
+    {
+     "letterId": "ckb-r",
+     "relation": "same",
+     "note": {
+      "ar": "مثل الراء العربية الخفيفة. لا تتصل بما بعدها.",
+      "en": "Tapped r; non-joining."
+     },
+     "words": [
+      "ckb.dar",
+      "ckb.sar"
+     ]
+    },
+    {
+     "letterId": "ckb-rr",
+     "relation": "new",
+     "note": {
+      "ar": "ڕ بعلامة صغيرة (V) تحتها: راء مشدّدة مكرّرة قوية، كالراء في «مرّ». في أول الكلمة غالبًا تكون ڕ: ڕۆژ",
+      "en": "Trilled r, marked with a small v below."
+     },
+     "words": [
+      "ckb.roj"
+     ]
+    },
+    {
+     "letterId": "ckb-ss",
+     "relation": "same",
+     "note": {
+      "ar": "مثل الشين العربية: ثلاث نقاط فوقها.",
+      "en": "Like ş; three dots above."
+     },
+     "words": [
+      "ckb.bas",
+      "ckb.sar"
+     ]
+    },
+    {
+     "letterId": "ckb-j",
+     "relation": "same",
+     "note": {
+      "ar": "حرف جديد: ژ = j كما في الكلمة الفرنسية jour. زاي بثلاث نقاط. لا تتصل بما بعدها.",
+      "en": "Like j; non-joining."
+     },
+     "words": [
+      "ckb.roj"
+     ]
+    },
+    {
+     "letterId": "ckb-o",
+     "relation": "similar",
+     "note": {
+      "ar": "ۆ = o طويلة: واو فوقها علامة صغيرة. لا تتصل بما بعدها.",
+      "en": "Long o; waw with a small v above."
+     },
+     "words": [
+      "ckb.roj"
+     ]
+    },
+    {
+     "letterId": "ckb-w",
+     "relation": "different",
+     "note": {
+      "ar": "ساكنًا تُنطق w كالواو العربية، وحركةً u قصيرة (ضمّة مكتوبة). لا تتصل بما بعدها: ئاو (aw).",
+      "en": "w as a consonant, u as a vowel."
+     },
+     "words": [
+      "ckb.aw"
+     ]
+    },
+    {
+     "letterId": "ckb-hamza",
+     "relation": "new",
+     "note": {
+      "ar": "كل كلمة تبدأ بحركة في السورانية تُكتب قبلها ئ (همزة على نبرة). تكاد لا تُسمع، كالهمزة في «أب»: ئاو = aw.",
+      "en": "Written before word-initial vowels."
+     },
+     "words": [
+      "ckb.aw"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anatomy",
+   "type": "word_anatomy",
+   "slot": "audio",
+   "title": {
+    "ar": "كيف تتصل الحروف؟",
+    "en": "How letters join"
+   },
+   "intro": {
+    "ar": "قسّمنا كل كلمة إلى حروفها. اقرأ من اليمين، ولاحظ انقطاع الوصل بعد الحروف غير المتصلة.",
+    "en": "Each word split into letters; read from the right."
+   },
+   "words": [
+    {
+     "entryId": "ckb.nan",
+     "letters": [
+      "ckb-n",
+      "ckb-alif",
+      "ckb-n"
+     ],
+     "note": {
+      "ar": "ن (شكل البداية) ← ا (شكل النهاية) ← لأن ا لا تتصل بما بعدها، يُكتب النون الأخير منفردًا.",
+      "en": "The final ن stands alone because ا does not join left."
+     }
+    },
+    {
+     "entryId": "ckb.dar",
+     "letters": [
+      "ckb-d",
+      "ckb-alif",
+      "ckb-r"
+     ],
+     "note": {
+      "ar": "الحروف الثلاثة كلها لا تتصل بما بعدها؛ فتبدو الكلمة ثلاث قطع.",
+      "en": "All three are non-joining."
+     }
+    },
+    {
+     "entryId": "ckb.bas",
+     "letters": [
+      "ckb-b",
+      "ckb-alif",
+      "ckb-ss"
+     ]
+    },
+    {
+     "entryId": "ckb.roj",
+     "letters": [
+      "ckb-rr",
+      "ckb-o",
+      "ckb-j"
+     ]
+    },
+    {
+     "entryId": "ckb.aw",
+     "letters": [
+      "ckb-hamza",
+      "ckb-alif",
+      "ckb-w"
+     ],
+     "note": {
+      "ar": "الكلمة تبدأ بحركة، فتُكتب ئ أولًا.",
+      "en": "Initial vowel → ئ first."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات الأولى",
+    "en": "First words"
+   },
+   "words": [
+    {
+     "entryId": "ckb.nan"
+    },
+    {
+     "entryId": "ckb.dar"
+    },
+    {
+     "entryId": "ckb.bas"
+    },
+    {
+     "entryId": "ckb.sar"
+    },
+    {
+     "entryId": "ckb.roj",
+     "note": {
+      "ar": "تعني «يوم» و«شمس» معًا.",
+      "en": "Both day and sun."
+     }
+    },
+    {
+     "entryId": "ckb.aw"
+    },
+    {
+     "entryId": "ckb.rojbas",
+     "note": {
+      "ar": "ڕۆژ (يوم) + باش (جيد). تُستعمل في التحية.",
+      "en": "Greeting: day + good."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "العبارات الأولى",
+    "en": "First expressions"
+   },
+   "sentences": [
+    {
+     "id": "s.ckb.rojbas",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "ڕۆژباش",
+       "role": "other"
+      }
+     ],
+     "translations": {
+      "ar": "صباح الخير / نهارك سعيد",
+      "en": "Good morning"
+     }
+    },
+    {
+     "id": "s.ckb.nan-bas",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "نان",
+       "role": "noun"
+      },
+      {
+       "text": "ی",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "باش",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "ar": "خبز جيد",
+      "en": "good bread"
+     },
+     "note": {
+      "ar": "في السورانية أيضًا تأتي الصفة بعد الموصوف كما في العربية، ويدخل بينهما الإضافة (ی / î): nanî baş.",
+      "en": "Adjective follows the noun with the ezafe ی (î)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ck1.listen.nan",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي كلمة سمعت؟",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "نان",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نان",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "دار",
+       "lang": "ckb",
+       "why": {
+        "ar": "دار تُقرأ «dar» (شجرة).",
+        "en": "That is 'dar'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "باش",
+       "lang": "ckb",
+       "why": {
+        "ar": "باش تُقرأ «baş» (جيد).",
+        "en": "That is 'baş'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "نان = nan = خبز.",
+      "en": "نان = bread."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ck1.read.nan",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "ar": "أيّها مكتوب «nan» (خبز)؟",
+      "en": "Which one spells 'nan'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نان",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "بان",
+       "lang": "ckb",
+       "why": {
+        "ar": "الحرف الأول ب: النقطة تحت. في ن النقطة فوق. بان تُقرأ «ban» (سطح).",
+        "en": "First letter is ب (dot below): 'ban'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "نەن",
+       "lang": "ckb",
+       "why": {
+        "ar": "ە في الوسط هي e قصيرة: «nen». لصوت a تحتاج إلى ا.",
+        "en": "ە is 'e', not 'a'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "ن + ا + ن = نان. موضع النقطة يحدّد الحرف.",
+      "en": "Dot position identifies the letter."
+     }
+    },
+    {
+     "id": "ck1.read.translit",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "stimulus": {
+      "text": "باش",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "ar": "اكتب هذه الكلمة بالحروف اللاتينية (كيف تُقرأ؟).",
+      "en": "Write this word in Latin letters."
+     },
+     "answers": [
+      "baş",
+      "bash"
+     ],
+     "nearMisses": [
+      {
+       "answer": "naş",
+       "why": {
+        "ar": "نقطة الحرف الأول تحت: ب = b. نقطة ن فوق.",
+        "en": "Dot below = b."
+       }
+      },
+      {
+       "answer": "bas",
+       "why": {
+        "ar": "الحرف الأخير فوقه ثلاث نقاط: ش = ş. س بلا نقاط.",
+        "en": "Three dots = ş."
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "ب (b) + ا (a) + ش (ş) = baş = جيد.",
+      "en": "baş = good."
+     }
+    },
+    {
+     "id": "ck1.build.nan",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "ckb",
+     "prompt": {
+      "ar": "اكتب «nan» (خبز) باختيار الحروف بالترتيب. الحرف الأول يكون أقصى اليمين.",
+      "en": "Pick letters in order to write 'nan'."
+     },
+     "tiles": [
+      "ا",
+      "ن",
+      "ب",
+      "ن"
+     ],
+     "answers": [
+      [
+       "ن",
+       "ا",
+       "ن"
+      ]
+     ],
+     "explanation": {
+      "ar": "ن + ا + ن. حتى لو اخترت الحروف منفصلة، يظهر الشكل المتصل تلقائيًا على الشاشة.",
+      "en": "The joined shape is formed automatically."
+     }
+    },
+    {
+     "id": "ck1.type.dar",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "ckb",
+     "stimulus": {
+      "text": "شجرة",
+      "lang": "ar"
+     },
+     "keyboard": [
+      "ا",
+      "ب",
+      "د",
+      "ر",
+      "ڕ",
+      "ن",
+      "ش",
+      "ژ",
+      "و",
+      "ۆ",
+      "ئ"
+     ],
+     "prompt": {
+      "ar": "اكتب بالسورانية (يمكنك استخدام أزرار الحروف على الشاشة).",
+      "en": "Write in Sorani."
+     },
+     "answers": [
+      "دار"
+     ],
+     "nearMisses": [
+      {
+       "answer": "دڕ",
+       "why": {
+        "ar": "الحركة ناقصة: صوت a يُكتب في السورانية بـ ا دائمًا. والراء في آخر الكلمة هنا ر.",
+        "en": "Missing the vowel ا."
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "د + ا + ر = دار.",
+      "en": "دار = tree."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "إن لم يكن على جهازك صوت موثّق لهذه اللغة فلن يُشغَّل المثال؛ يمكنك تسجيل نفسك مستعينًا بالنطق المكتوب بالحروف اللاتينية. التسجيل لا يغادر جهازك.",
+    "en": "If no Sorani voice exists, use the transliteration and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "ڕۆژباش",
+     "lang": "ckb",
+     "translation": {
+      "ar": "صباح الخير (řojbaş)",
+      "en": "Good morning (řojbaş)"
+     }
+    },
+    {
+     "text": "نان — دار — باش",
+     "lang": "ckb",
+     "translation": {
+      "ar": "nan — dar — baş",
+      "en": "nan — dar — baş"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من السورانية إلى العربية",
+    "en": "Sorani → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ck1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "طابِق.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "ئاو",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "ماء",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "شار",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "مدينة",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "ڕۆژ",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "يوم",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "دار",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "شجرة",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "ئاو = ماء، شار = مدينة، ڕۆژ = يوم، دار = شجرة.",
+      "en": "water, city, day, tree."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "ck1.a.dir",
+     "type": "true_false",
+     "skill": "reading",
+     "prompt": {
+      "ar": "صح أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "في النص السوراني يكون الحرف الأول من الكلمة أقصى اليسار.",
+      "en": "The first letter of a Sorani word is leftmost."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ. السورانية تُكتب من اليمين إلى اليسار مثل العربية؛ الحرف الأول أقصى اليمين.",
+      "en": "False: it is rightmost."
+     }
+    },
+    {
+     "id": "ck1.a.join",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ar": "أيّ حرف يتصل بالحرف الذي بعده؟",
+      "en": "Which letter joins to the next letter?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ب",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "د",
+       "lang": "ckb",
+       "why": {
+        "ar": "د من الحروف التي لا تتصل بما بعدها.",
+        "en": "د is non-joining."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ا",
+       "lang": "ckb",
+       "why": {
+        "ar": "ا (الألف) لا تتصل أبدًا بما بعدها.",
+        "en": "ا never joins left."
+       }
+      },
+      {
+       "id": "d",
+       "text": "ژ",
+       "lang": "ckb",
+       "why": {
+        "ar": "ژ لا تتصل بما بعدها، مثل ز و ر.",
+        "en": "ژ is non-joining."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "ب تتصل من الجانبين: بـ ـبـ ـب.",
+      "en": "ب is dual-joining."
+     }
+    },
+    {
+     "id": "ck1.a.initial",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ar": "أيّ شكل هو شكل الباء في بداية الكلمة؟",
+      "en": "Which is the INITIAL form of ب?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بـ",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ـب",
+       "lang": "ckb",
+       "why": {
+        "ar": "هذا شكل النهاية: خط الوصل على اليمين، أي من الحرف السابق.",
+        "en": "That is the final form."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ـبـ",
+       "lang": "ckb",
+       "why": {
+        "ar": "هذا شكل الوسط: وصل من الجانبين.",
+        "en": "That is the medial form."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "في شكل البداية يكون الوصل إلى اليسار فقط، أي إلى الحرف التالي.",
+      "en": "Initial form connects only to the left."
+     }
+    },
+    {
+     "id": "ck1.a.roj",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "ڕۆژ",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "ar": "ماذا تعني هذه الكلمة؟",
+      "en": "What does it mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "يوم",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ليل",
+       "lang": "ar",
+       "why": {
+        "ar": "الليل في السورانية شەو (şew).",
+        "en": "Night is شەو."
+       }
+      },
+      {
+       "id": "c",
+       "text": "طريق",
+       "lang": "ar",
+       "why": {
+        "ar": "الطريق ڕێ (řê)؛ و ۆ في ڕۆژ هي o طويلة.",
+        "en": "Road is ڕێ."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "ڕۆژ (řoj) = يوم، شمس.",
+      "en": "day, sun."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "السورانية تُكتب من اليمين إلى اليسار، والحروف في الغالب متصلة — كالعربية.",
+     "en": "RTL, mostly joined."
+    },
+    {
+     "ar": "ا، د، ر، ڕ، ز، ژ، و، ۆ، ە لا تتصل بما بعدها.",
+     "en": "Non-joining letters."
+    },
+    {
+     "ar": "الحركات تُكتب: ا = a، ۆ = o، و = u/w. الكلمة التي تبدأ بحركة تُسبق بـ ئ.",
+     "en": "Vowels are written; initial vowels take ئ."
+    },
+    {
+     "ar": "ڕ راء قوية مكرّرة.",
+     "en": "ڕ is a trilled r."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Soranî kursunun (tr-ckb) yapısı ve Soranî içeriği temel alındı; açıklamalar Arapça konuşan öğrenciye göre yeniden yazıldı (aynı yazı ve boğaz sesleri, yeni harfler پ چ ژ گ ڤ ڕ ڵ ێ ۆ ە, yazılan ünlüler, sayıdan sonra tekil isim, ergatif geçmiş, gelecek eki olmaması). Arapça açıklamalar bir Arapça öğretmenince, Soranî–Arapça karşılaştırmalar bir Soranî öğretmenince gözden geçirilmeli."
+ }
+}

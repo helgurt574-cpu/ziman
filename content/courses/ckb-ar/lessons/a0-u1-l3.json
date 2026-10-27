@@ -1,0 +1,732 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-ar.a0.u1.l3",
+ "courseId": "ckb-ar",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ckb": "دەنگە قەڵەوەکان: ص ض ط ظ و ع غ ق",
+  "en": "Emphatic sounds and ع غ ق"
+ },
+ "objective": {
+  "ckb": "جیاکردنەوەی نەبزوێنە 'قەڵەو'ەکانی عەرەبی لە هاوتا تەنکەکانیان؛ ناسینی دەنگەکانی ع، غ و ق؛ دۆزینەوەی ئەم پیتانە لە وشەکانی کوردیی وەک سەبر، تەبیب، عیلم، قەڵەم.",
+  "en": "Distinguish emphatic consonants and recognise ع غ ق."
+ },
+ "outcomes": [
+  {
+   "ckb": "لە جووتەکانی س/ص، د/ض، ت/ط، ذ/ظ دا قەڵەوەکە دەناسمەوە.",
+   "en": "I can spot the emphatic in each pair."
+  },
+  {
+   "ckb": "دەزانم نەبزوێنە قەڵەوەکان بزوێنی دەوروبەریان قەڵەو دەکەن.",
+   "en": "Vowels next to emphatics sound backer."
+  },
+  {
+   "ckb": "پیتەکانی ع، غ، ق دەخوێنمەوە و دەنگەکانیان جیا دەکەمەوە.",
+   "en": "I can read ع غ ق."
+  }
+ ],
+ "estimatedMinutes": 30,
+ "difficulty": 3,
+ "prerequisites": [
+  "ckb-ar.a0.u1.l2"
+ ],
+ "targetLetters": [
+  "ar-ss",
+  "ar-dd",
+  "ar-tt",
+  "ar-zz",
+  "ar-ain",
+  "ar-gh",
+  "ar-q"
+ ],
+ "targetWords": [
+  "ar.sabr",
+  "ar.dayf",
+  "ar.tabib",
+  "ar.zill",
+  "ar.ilm",
+  "ar.ghurfa",
+  "ar.qalam"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەی پێشوو",
+    "en": "From last lesson"
+   },
+   "points": [
+    {
+     "ckb": "ج ح خ و د ذ ر ز؛ ذ = th ی دەنگدار.",
+     "en": "Previous letters."
+    },
+    {
+     "ckb": "الْ = al-، وَ = و.",
+     "en": "al-, wa-."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "نەبزوێنی تەنک و قەڵەو",
+    "en": "Plain and emphatic consonants"
+   },
+   "paragraphs": [
+    {
+     "ckb": "لە عەرەبیدا چوار نەبزوێن هاوتایەکی 'قەڵەو'یان هەیە: س → ص، د → ض، ت → ط، ذ → ظ. کاتی دەربڕینی دەنگی قەڵەو ڕەگی زمان بۆ دواوە و سەرەوە دەکێشرێت.",
+     "en": "Four plain consonants have emphatic partners."
+    },
+    {
+     "ckb": "نەبزوێنە قەڵەوەکان بزوێنی دەوروبەریشیان قەڵەو دەکەن: a لە صَبْر دا لە «ا»ی کوردی تاریکترە. ئەلفوبێی ستانداردی سۆرانی ص ض ط ظ ی نییە و لە وشە وەرگیراوەکاندا بە س، ز، ت دەیاننووسێت (سەبر، تەبیب).",
+     "en": "Emphatics colour neighbouring vowels."
+    },
+    {
+     "ckb": "هەواڵی خۆش: ع (عەین)، غ و ق لە کوردیدا هەن (عەرد، باغ، قەڵەم)؛ بۆ تۆ زۆر ئاسانترن لە فێرخوازی تورک یان فارس.",
+     "en": "ع: voiced pharyngeal."
+    },
+    {
+     "ckb": "غ (غەین): هاوتای دەنگداری خ، وەک غەرغەرە. ق (قاف): وەک «ق»ی کوردی: قَلَم (قەڵەم).",
+     "en": "غ voiced خ; ق deep k."
+    }
+   ],
+   "callout": {
+    "ckb": "چاوەڕوان ناکرێت ڕۆژی یەکەم ئەم دەنگانە بێکەموکوڕی دەرببڕیت. سەرەتا لە کاتی خوێندنەوەدا بیانناسەوە.",
+    "en": "Recognise first; pronunciation comes with time."
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "ckb": "پیتەکان",
+    "en": "Letters"
+   },
+   "letters": [
+    {
+     "letterId": "ar-ss",
+     "relation": "new",
+     "note": {
+      "ckb": "س ی قەڵەو: صَبْر (ṣabr، سەبر). هاوتای تەنکی س.",
+      "en": "Emphatic s."
+     },
+     "words": [
+      "ar.sabr"
+     ]
+    },
+    {
+     "letterId": "ar-dd",
+     "relation": "new",
+     "note": {
+      "ckb": "د ی قەڵەو: ضَيْف (ḍayf، میوان). تایبەت بە عەرەبی؛ بە عەرەبی دەگوترێت 'زمانی ضاد'.",
+      "en": "Emphatic d."
+     },
+     "words": [
+      "ar.dayf"
+     ]
+    },
+    {
+     "letterId": "ar-tt",
+     "relation": "new",
+     "note": {
+      "ckb": "ت ی قەڵەو: طَبِيب (ṭabīb، پزیشک). هاوتای تەنکی ت.",
+      "en": "Emphatic t."
+     },
+     "words": [
+      "ar.tabib"
+     ]
+    },
+    {
+     "letterId": "ar-zz",
+     "relation": "new",
+     "note": {
+      "ckb": "th ی قەڵەو و دەنگدار: ظِلّ (ẓill، سێبەر). هاوتای تەنکی ذ. لە کوردیدا دەبێتە ز.",
+      "en": "Emphatic ð."
+     },
+     "words": [
+      "ar.zill"
+     ]
+    },
+    {
+     "letterId": "ar-ain",
+     "relation": "new",
+     "note": {
+      "ckb": "دەنگی قوڕگی دەنگدار، وەک «ع»ی کوردی: عِلْم (ʿilm، زانست).",
+      "en": "Voiced pharyngeal."
+     },
+     "words": [
+      "ar.ilm"
+     ]
+    },
+    {
+     "letterId": "ar-gh",
+     "relation": "new",
+     "note": {
+      "ckb": "دەنگی غەرغەرە، وەک «غ»ی کوردی: غُرْفَة (ghurfa، ژوور). خاڵێک لەسەر ع.",
+      "en": "Voiced velar fricative."
+     },
+     "words": [
+      "ar.ghurfa"
+     ]
+    },
+    {
+     "letterId": "ar-q",
+     "relation": "new",
+     "note": {
+      "ckb": "وەک «ق»ی کوردی: قَلَم (qalam، قەڵەم). جیاوازی لە ف: دوو خاڵ و لاشەی قووڵتر.",
+      "en": "Uvular q."
+     },
+     "words": [
+      "ar.qalam"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anatomy",
+   "type": "word_anatomy",
+   "slot": "audio",
+   "title": {
+    "ckb": "لە پیتەوە بۆ وشە",
+    "en": "From letters to words"
+   },
+   "intro": {
+    "ckb": "لە ڕاستەوە بۆ چەپ بیخوێنەوە؛ پیتە قەڵەوەکان بدۆزەوە.",
+    "en": "Find the emphatics."
+   },
+   "words": [
+    {
+     "entryId": "ar.sabr",
+     "letters": [
+      "ar-ss",
+      "ar-b",
+      "ar-r"
+     ],
+     "note": {
+      "ckb": "صَ (ṣa) + بْ (b) + ر = ṣabr.",
+      "en": "ṣa-b-r."
+     }
+    },
+    {
+     "entryId": "ar.tabib",
+     "letters": [
+      "ar-tt",
+      "ar-b",
+      "ar-y",
+      "ar-b"
+     ],
+     "note": {
+      "ckb": "طَ (ṭa) + بِ (bi) + ي (ī) + ب = ṭabīb.",
+      "en": "ṭa-bī-b."
+     }
+    },
+    {
+     "entryId": "ar.ilm",
+     "letters": [
+      "ar-ain",
+      "ar-l",
+      "ar-m"
+     ],
+     "note": {
+      "ckb": "عِ (ʿi) + لْ (l) + م = ʿilm.",
+      "en": "ʿi-l-m."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.sabr"
+    },
+    {
+     "entryId": "ar.dayf",
+     "note": {
+      "ckb": "'زیافەت' لە هەمان ڕەگە.",
+      "en": "Cf. ziyafet."
+     }
+    },
+    {
+     "entryId": "ar.tabib"
+    },
+    {
+     "entryId": "ar.zill"
+    },
+    {
+     "entryId": "ar.ilm"
+    },
+    {
+     "entryId": "ar.ghurfa"
+    },
+    {
+     "entryId": "ar.qalam"
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ta3.read.pair",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ckb": "کامیان ت ی قەڵەوە (ṭ)؟",
+      "en": "Which is emphatic t?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ط",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ت",
+       "lang": "ar",
+       "why": {
+        "ckb": "ت ی دوو خاڵی ت ی تەنکە.",
+        "en": "Plain t."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ظ",
+       "lang": "ar",
+       "why": {
+        "ckb": "ئەگەر خاڵێک لەسەر ط دابنرێت دەبێتە ظ (ẓ).",
+        "en": "With a dot: ẓ."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "ط = ṭ (تەبیب).",
+      "en": "ط = ṭ."
+     }
+    },
+    {
+     "id": "ta3.read.sabr",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "صَبْر",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ckb": "کام وشەی کوردی لەمەوە هاتووە؟",
+      "en": "Which Turkish word comes from this?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سەبر",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "بەیانی (سەباح)",
+       "lang": "ckb",
+       "why": {
+        "ckb": "سبەینێ/سەباح صَبَاح ـە؛ لێرە دوای ب، ر هەیە.",
+        "en": "sabah is صباح."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سەبەب",
+       "lang": "ckb",
+       "why": {
+        "ckb": "سەبەب سَبَب ـە؛ بە س ی تەنک دەنووسرێت.",
+        "en": "sebep is سبب."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "صَبْر = سەبر.",
+      "en": "sabır."
+     }
+    },
+    {
+     "id": "ta3.translit.qalam",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ar-Latn",
+     "stimulus": {
+      "text": "قَلَم",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ckb": "بە پیتی لاتینی بنووسە.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "qalam",
+      "kalam"
+     ],
+     "nearMisses": [
+      {
+       "answer": "falam",
+       "why": {
+        "ckb": "لەسەر پیتی یەکەم دوو خاڵ هەیە: ق (q). ف یەک خاڵی هەیە.",
+        "en": "Two dots: q."
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "قَ (qa) + لَ (la) + م = qalam (قەڵەم).",
+      "en": "qalam."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ckb": "هاوتا تەنک و قەڵەوەکان بەدوای یەکدا بڵێ؛ لە قەڵەوەکەدا ڕەگی زمان بکێشە دواوە.",
+    "en": "Contrast plain and emphatic."
+   },
+   "prompts": [
+    {
+     "text": "سَبَب — صَبْر",
+     "lang": "ar",
+     "translation": {
+      "ckb": "sabab (سەبەب، س ی تەنک) — ṣabr (سەبر، ص ی قەڵەو)",
+      "en": "s vs ṣ"
+     }
+    },
+    {
+     "text": "تِين — طِين",
+     "lang": "ar",
+     "translation": {
+      "ckb": "tīn (هەنجیر) — ṭīn (قوڕ)",
+      "en": "fig vs mud"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە کوردییەوە بۆ عەرەبی",
+    "en": "Turkish → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "ta3.tt.tabib",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "پزیشک (تەبیب)",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "ckb": "نووسینی دروست کامەیە؟",
+      "en": "Which spelling is right?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "طَبِيب",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "تَبِيب",
+       "lang": "ar",
+       "why": {
+        "ckb": "پیتی یەکەم دەبێت ط ی قەڵەو بێت.",
+        "en": "Needs ط."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ظَبِيب",
+       "lang": "ar",
+       "why": {
+        "ckb": "ظ خاڵدارە و دەنگی ẓ ـە.",
+        "en": "ظ is ẓ."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "طَبِيب = ṭabīb.",
+      "en": "ṭabīb."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە عەرەبییەوە بۆ کوردی",
+    "en": "Arabic → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ta3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "ضَيْف",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "میوان",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "ظِلّ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "سێبەر",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "غُرْفَة",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "ژوور",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "عِلْم",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "زانست",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "ضَيْف میوان، ظِلّ سێبەر، غُرْفَة ژوور، عِلْم زانست.",
+      "en": "guest, shade, room, knowledge."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ckb": "هەڵسەنگاندن",
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "ta3.a.pairs",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ckb": "کام جووت 'تەنک – قەڵەو'ـە؟",
+      "en": "Which is a plain–emphatic pair?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "س – ص",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ع – غ",
+       "lang": "ar",
+       "why": {
+        "ckb": "ع و غ دوو دەنگی جیان؛ یەکێکیان قەڵەوی ئەوی تر نییە.",
+        "en": "Different sounds."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ق – ف",
+       "lang": "ar",
+       "why": {
+        "ckb": "ق (q) و ف (f) دوو دەنگی تەواو جیان.",
+        "en": "Different sounds."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "س (s) – ص (ṣ).",
+      "en": "s – ṣ."
+     }
+    },
+    {
+     "id": "ta3.a.vowel-tf",
+     "type": "true_false",
+     "skill": "pronunciation",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ckb": "نەبزوێنە قەڵەوەکان کار دەکەنە سەر دەنگی بزوێنەکانی دەوروبەریان.",
+      "en": "Emphatics affect neighbouring vowels."
+     },
+     "answer": true,
+     "explanation": {
+      "ckb": "ڕاستە. a لە صَ دا لە a ی سَ تاریکتر دەبیسترێت.",
+      "en": "True."
+     }
+    },
+    {
+     "id": "ta3.a.ilm",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "عِلْم",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ckb": "واتای چییە؟",
+      "en": "What does it mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "زانست، عیلم",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "قەڵەم",
+       "lang": "ckb",
+       "why": {
+        "ckb": "قەڵەم قَلَم ـە.",
+        "en": "Pen is قلم."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ژوور",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ژوور غُرْفَة ـە.",
+        "en": "Room is غرفة."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "عِلْم = ʿilm = زانست (عیلم).",
+      "en": "knowledge."
+     }
+    },
+    {
+     "id": "ta3.a.translit",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ar-Latn",
+     "stimulus": {
+      "text": "ضَيْف",
+      "lang": "ar"
+     },
+     "keyboard": [
+      "ḍ",
+      "ṣ",
+      "ṭ",
+      "ẓ",
+      "ʿ"
+     ],
+     "prompt": {
+      "ckb": "بە پیتی لاتینی بنووسە.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "ḍayf",
+      "dayf",
+      "daif"
+     ],
+     "explanation": {
+      "ckb": "ضَ (ḍa) + يْ (y) + ف (f) = ḍayf (میوان).",
+      "en": "ḍayf."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ckb": "تەنک → قەڵەو: س→ص، د→ض، ت→ط، ذ→ظ.",
+     "en": "Plain → emphatic."
+    },
+    {
+     "ckb": "ع، غ، ق وەک کوردی.",
+     "en": "ع غ ق."
+    },
+    {
+     "ckb": "وشە کوردییەکانی سەبر، تەبیب، عیلم، قەڵەم بەم پیتانە دەنووسرێن.",
+     "en": "Turkish links."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Arapça kursunun (tr-ar) ders yapısı ve Arapça içeriği temel alındı; açıklamalar Soranî konuşan öğrenciye göre yeniden yazıldı (aynı yazı yönü, ح/ع/ق/غ Soranîde de var, bizroke ve hareke, ئایا ↔ هَلْ, gün adlarında sayı kökleri). Soranî metinler bir Soranî öğretmenince, Arapça–Soranî karşılaştırmalar bir Arapça öğretmenince gözden geçirilmeli."
+ }
+}

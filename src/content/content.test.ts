@@ -26,12 +26,12 @@ describe('yerleşik içerik', () => {
     expect(pairs.every((p) => p.source !== p.target)).toBe(true);
   });
 
-  it('hazır kurslar beklenen yönlerde, diğerleri planlanıyor olarak görünür', () => {
+  it('hazır kurslar beklenen yönlerde; 30 yönün hepsi içerikli', () => {
     const ready = languagePairs(bundle).filter((p) => p.status === 'available').map((p) => p.courseId).sort();
-    expect(ready).toEqual(['ar-en', 'ar-kmr', 'ar-tr', 'ckb-en', 'ckb-kmr', 'ckb-tr', 'en-ar', 'en-ckb', 'en-fa', 'en-kmr', 'en-tr', 'fa-en', 'fa-tr', 'kmr-ar', 'kmr-ckb', 'kmr-en', 'kmr-tr', 'tr-ar', 'tr-ckb', 'tr-en', 'tr-fa', 'tr-kmr']);
-    const planned = languagePairs(bundle).find((p) => p.courseId === 'fa-ckb')!;
-    expect(planned.status).toBe('planned');
-    expect(planned.availableLessons).toBe(0);
+    expect(ready).toEqual(['ar-ckb', 'ar-en', 'ar-fa', 'ar-kmr', 'ar-tr', 'ckb-ar', 'ckb-en', 'ckb-fa', 'ckb-kmr', 'ckb-tr', 'en-ar', 'en-ckb', 'en-fa', 'en-kmr', 'en-tr', 'fa-ar', 'fa-ckb', 'fa-en', 'fa-kmr', 'fa-tr', 'kmr-ar', 'kmr-ckb', 'kmr-en', 'kmr-fa', 'kmr-tr', 'tr-ar', 'tr-ckb', 'tr-en', 'tr-fa', 'tr-kmr']);
+    // 30 yönün hepsinde içerik var; hiçbir yön boş "hazırlanıyor" kartı olarak kalmaz.
+    expect(ready).toHaveLength(30);
+    expect(languagePairs(bundle).every((p) => p.availableLessons > 0)).toBe(true);
   });
 
   it('İngilizce bilen biri beş dilin her birine İngilizce açıklamalı bir kursla başlayabilir', () => {

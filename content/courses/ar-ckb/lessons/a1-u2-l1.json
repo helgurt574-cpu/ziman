@@ -1,0 +1,685 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-ckb.a1.u2.l1",
+ "courseId": "ar-ckb",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "أمس: چووم، نانم خوارد",
+  "en": "Yesterday: past tense"
+ },
+ "objective": {
+  "ar": "الماضي في السورانية: في الفعل اللازم تُلحق لاحقة الشخص بالفعل (چووم = ذهبتُ)؛ وفي الفعل المتعدّي تُلحق بالمفعول (نانم خوارد = أكلتُ الخبز؛ -م «مِن قِبَلي»).",
+  "en": "Sorani past: endings vs clitics."
+ },
+ "outcomes": [
+  {
+   "ar": "أقول: چووم، هاتم.",
+   "en": "Intransitive."
+  },
+  {
+   "ar": "أقول: نانم خوارد / کارم کرد.",
+   "en": "Transitive."
+  },
+  {
+   "ar": "النفي: نەچووم، نانم نەخوارد.",
+   "en": "Negative."
+  }
+ ],
+ "estimatedMinutes": 35,
+ "difficulty": 4,
+ "prerequisites": [
+  "ar-ckb.a1.u1.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.cuwm",
+  "ckb.hatim",
+  "ckb.xward",
+  "ckb.bini",
+  "ckb.kird",
+  "ckb.dwene"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "تذكّر",
+    "en": "Remember"
+   },
+   "points": [
+    {
+     "ar": "نانم دەوێت: -م أُلحقت بالمفعول.",
+     "en": "Clitic on object."
+    },
+    {
+     "ar": "دەچم = أذهب",
+     "en": "present"
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "نوعان من الماضي",
+    "en": "Two kinds of past"
+   },
+   "paragraphs": [
+    {
+     "ar": "الأفعال اللازمة (الذهاب، المجيء): جذر الماضي + لاحقة الشخص، كتاء الفاعل في «ذهبتُ»: چووم (çûm، ذهبتُ)، چوویت (ذهبتَ)، چوو (ذهب)؛ هاتم (جئتُ).",
+     "en": "Intransitive."
+    },
+    {
+     "ar": "الأفعال المتعدّية (الأكل، الرؤية، العمل): تُلحق لاحقة الشخص بأول عنصر في الجملة، غالبًا المفعول: نان-م خوارد (nanim xward) = أكلتُ خبزًا (حرفيًّا: خبزي أُكِل). نانت خوارد = أكلتَ، نانی خوارد = أكل.",
+     "en": "Transitive: clitic on object."
+    },
+    {
+     "ar": "إن لم يكن مفعول تُلحق اللاحقة بالفعل: خواردم (أكلتُ)، بینیم (رأيتُ). «عملتُ» = کارم کرد («عملي فُعِل»). هذا ما يسمّى البناء الإرغامي (ergative)، ولا نظير له في العربية.",
+     "en": "No object."
+    },
+    {
+     "ar": "النفي: نە-: نەچووم (ما ذهبتُ)، نانم نەخوارد (ما أكلتُ خبزًا).",
+     "en": "Negative ne-."
+    }
+   ],
+   "callout": {
+    "ar": "ذهبتُ = چووم · أكلتُ خبزًا = نانم خوارد",
+    "en": "ek fiilde ↔ ek nesnede"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ckb.cuwm"
+    },
+    {
+     "entryId": "ckb.hatim"
+    },
+    {
+     "entryId": "ckb.xward"
+    },
+    {
+     "entryId": "ckb.bini"
+    },
+    {
+     "entryId": "ckb.kird"
+    },
+    {
+     "entryId": "ckb.dwene"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "أمس",
+    "en": "Yesterday"
+   },
+   "sentences": [
+    {
+     "id": "a1.tc2.cuwm",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "دوێنێ",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "چوو",
+       "role": "root"
+      },
+      {
+       "text": "م",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بۆ",
+       "role": "preposition"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بازاڕ",
+       "role": "place"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "ذهبتُ أمس إلى السوق. (dwênê çûm bo bazař)",
+      "en": "Yesterday I went to the market."
+     }
+    },
+    {
+     "id": "a1.tc2.xward",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "نان",
+       "role": "object"
+      },
+      {
+       "text": "م",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "خوارد",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "أكلتُ خبزًا. (nanim xward)",
+      "en": "I ate bread."
+     },
+     "literal": {
+      "ar": "خبز-ي أُكِل",
+      "en": "bread-my ate"
+     },
+     "note": {
+      "ar": "-م تُلحق بالمفعول.",
+      "en": "Clitic on object."
+     }
+    },
+    {
+     "id": "a1.tc2.kird",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "کار",
+       "role": "object"
+      },
+      {
+       "text": "م",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "نە",
+       "role": "negation"
+      },
+      {
+       "text": "کرد",
+       "role": "root"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "ما عملتُ. (karim nekird)",
+      "en": "I didn't work."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "القراءة (بلا صوت)",
+    "en": "Reading"
+   },
+   "exercises": [
+    {
+     "id": "a1.tc2.listen",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "ماذا تعني هاتم (hatim)؟",
+      "en": "هاتم?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "جئتُ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ذهبتُ",
+       "lang": "ar",
+       "why": {
+        "ar": "ذهبتُ = چووم.",
+        "en": "went."
+       }
+      },
+      {
+       "id": "c",
+       "text": "آتي",
+       "lang": "ar",
+       "why": {
+        "ar": "آتي = دێم.",
+        "en": "come."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "hatim = جئتُ.",
+      "en": "came."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1.tc2.read.erg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "أيّها «أكلتُ خبزًا»؟",
+      "en": "'I ate bread'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نانم خوارد",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "نان خواردم",
+       "lang": "ckb",
+       "why": {
+        "ar": "إن وُجد مفعول تُلحق اللاحقة به.",
+        "en": "Clitic on object."
+       }
+      },
+      {
+       "id": "c",
+       "text": "من نان دەخۆم",
+       "lang": "ckb",
+       "why": {
+        "ar": "هذه مضارع.",
+        "en": "Present."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "nanim xward.",
+      "en": "nanim xward."
+     }
+    },
+    {
+     "id": "a1.tc2.read.neg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "أيّها «ما ذهبتُ»؟",
+      "en": "'I didn't go'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نەچووم",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ناچووم",
+       "lang": "ckb",
+       "why": {
+        "ar": "نا للمضارع؛ وفي الماضي نە.",
+        "en": "Past: ne-."
+       }
+      },
+      {
+       "id": "c",
+       "text": "چووم نە",
+       "lang": "ckb",
+       "why": {
+        "ar": "سابقة.",
+        "en": "Prefix."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "neçûm.",
+      "en": "neçûm."
+     }
+    },
+    {
+     "id": "a1.tc2.translit",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "prompt": {
+      "ar": "اكتب بالحروف اللاتينية.",
+      "en": "Write in Latin."
+     },
+     "answers": [
+      "çûm",
+      "cum",
+      "çum"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ç",
+      "û"
+     ],
+     "explanation": {
+      "ar": "چووم = çûm (وو = û).",
+      "en": "çûm."
+     },
+     "stimulus": {
+      "text": "چووم",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "صِف أمسك (بالنطق اللاتيني).",
+    "en": "Tell about yesterday."
+   },
+   "prompts": [
+    {
+     "text": "دوێنێ نانم خوارد. چووم بۆ کار. ئێوارە هاتمەوە ماڵەوە.",
+     "lang": "ckb",
+     "translation": {
+      "ar": "dwênê nanim xward. çûm bo kar. êware hatmewe maławe. (أكلتُ خبزًا أمس. ذهبتُ إلى العمل. عدتُ إلى البيت مساءً.)",
+      "en": "Yesterday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى السورانية",
+    "en": "Turkish → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "a1.tc2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "ckb",
+     "prompt": {
+      "ar": "رتّب: «عملتُ.»",
+      "en": "Build 'I worked.'"
+     },
+     "tiles": [
+      "کارم",
+      "کرد",
+      "دەکەم"
+     ],
+     "answers": [
+      [
+       "کارم",
+       "کرد"
+      ]
+     ],
+     "explanation": {
+      "ar": "کارم کرد.",
+      "en": "karim kird."
+     },
+     "stimulus": {
+      "text": "عملتُ.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من السورانية إلى العربية",
+    "en": "Sorani → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a1.tc2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "طابِق.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "چووم",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "ذهبتُ",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "هاتم",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "جئتُ",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "خواردم",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "أكلتُ",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "بینیم",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "رأيتُ",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "الماضي",
+      "en": "past"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "a1.tc2.a.you",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "أيّها «(أنت) أكلتَ خبزًا»؟",
+      "en": "'You ate bread'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نانت خوارد",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "نانم خوارد",
+       "lang": "ckb",
+       "why": {
+        "ar": "-م = أنا.",
+        "en": "I."
+       }
+      },
+      {
+       "id": "c",
+       "text": "نان خواردیت",
+       "lang": "ckb",
+       "why": {
+        "ar": "إن وُجد مفعول فاللاحقة عليه.",
+        "en": "Clitic on object."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "-ت = أنت.",
+      "en": "-it = you."
+     }
+    },
+    {
+     "id": "a1.tc2.a.same",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صح أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "في الماضي المتعدّي في السورانية لا تُلحق لاحقة الشخص بالفعل بل بأول عنصر (غالبًا المفعول).",
+      "en": "Clitic on first element."
+     },
+     "answer": true,
+     "explanation": {
+      "ar": "صحيح: نانم خوارد.",
+      "en": "True."
+     }
+    },
+    {
+     "id": "a1.tc2.a.yest",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "أيّها «أمس»؟",
+      "en": "'yesterday'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دوێنێ",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ئەمڕۆ",
+       "lang": "ckb",
+       "why": {
+        "ar": "ئەمڕۆ = اليوم.",
+        "en": "today."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سبەینێ",
+       "lang": "ckb",
+       "why": {
+        "ar": "سبەینێ = غدًا.",
+        "en": "tomorrow."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "dwênê.",
+      "en": "dwênê."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "اللازم: چووم، هاتم",
+     "en": "intransitive"
+    },
+    {
+     "ar": "المتعدّي: نانم خوارد (اللاحقة على المفعول)",
+     "en": "transitive"
+    },
+    {
+     "ar": "النفي: نە-",
+     "en": "negative"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Soranî kursunun (tr-ckb) yapısı ve Soranî içeriği temel alındı; açıklamalar Arapça konuşan öğrenciye göre yeniden yazıldı (aynı yazı ve boğaz sesleri, yeni harfler پ چ ژ گ ڤ ڕ ڵ ێ ۆ ە, yazılan ünlüler, sayıdan sonra tekil isim, ergatif geçmiş, gelecek eki olmaması). Arapça açıklamalar bir Arapça öğretmenince, Soranî–Arapça karşılaştırmalar bir Soranî öğretmenince gözden geçirilmeli."
+ }
+}

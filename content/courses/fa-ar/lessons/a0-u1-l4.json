@@ -1,0 +1,840 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-ar.a0.u1.l4",
+ "courseId": "fa-ar",
+ "version": 2,
+ "level": "A0",
+ "title": {
+  "fa": "حروف پایانی و حروف شمسی و قمری",
+  "en": "The last letters and sun/moon letters"
+ },
+ "objective": {
+  "fa": "کامل کردن الفبای عربی با هشت حرف باقی‌مانده (س ش ف ك ل م ه ء) و فهمیدن اینکه «الْ» پیش از «حروف شمسی» چگونه تغییر می‌کند.",
+  "en": "Complete the alphabet and learn how al- assimilates before sun letters."
+ },
+ "outcomes": [
+  {
+   "fa": "۲۸ حرف الفبای عربی و همزه را می‌شناسم.",
+   "en": "I know all 28 letters and hamza."
+  },
+  {
+   "fa": "می‌دانم الشَّمْس «ash-shams» و الْقَمَر «al-qamar» خوانده می‌شود.",
+   "en": "I know ash-shams vs al-qamar."
+  },
+  {
+   "fa": "تفاوت تلفظ «دارالفنون» و «شمس‌الدین» را توضیح می‌دهم.",
+   "en": "I can explain Darüşşafaka vs Darülaceze."
+  }
+ ],
+ "estimatedMinutes": 30,
+ "difficulty": 3,
+ "prerequisites": [
+  "fa-ar.a0.u1.l3"
+ ],
+ "targetLetters": [
+  "ar-s",
+  "ar-sh",
+  "ar-f",
+  "ar-k",
+  "ar-l",
+  "ar-m",
+  "ar-h",
+  "ar-hamza",
+  "ar-ta-marbuta",
+  "ar-alif-hamza-above",
+  "ar-alif-hamza-below",
+  "ar-alif-madda"
+ ],
+ "targetWords": [
+  "ar.shams",
+  "ar.qamar",
+  "ar.salam",
+  "ar.kitab",
+  "ar.ma",
+  "ar.fil",
+  "ar.hawa"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس پیش",
+    "en": "From last lesson"
+   },
+   "points": [
+    {
+     "fa": "نازک ← ستبر: س←ص، د←ض، ت←ط، ذ←ظ؛ ع، غ، ق.",
+     "en": "Emphatics."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "حروف پایانی و «ال»",
+    "en": "Last letters and al-"
+   },
+   "paragraphs": [
+    {
+     "fa": "صدای حروف این درس در فارسی هم هست: س s، ش sh، ف f، ك k، ل l، م m، ه h. ء (همزه) قطع کوتاه گلوست، مثل وقفهٔ میان دو بخش «سؤال».",
+     "en": "Familiar sounds; hamza is a glottal stop."
+    },
+    {
+     "fa": "الْ (al-) حرف تعریف است. نیمی از حروف «قمری»اند: پیش از آن‌ها ل خوانده می‌شود: الْقَمَر = al-qamar. نیم دیگر «شمسی»اند: ل خوانده نمی‌شود و حرف بعدی دو بار خوانده می‌شود (تشدید می‌گیرد): الشَّمْس = ash-shams.",
+     "en": "Moon letters keep l; sun letters absorb it."
+    },
+    {
+     "fa": "از فارسی: «دارالفنون» (dār al-funūn): ف قمری است، ل می‌ماند ← «دارُل‌فنون». «شمس‌الدین» (shams ad-dīn): د شمسی است، ل می‌افتد و د مشدد می‌شود ← «شمسُ‌دّین». نام‌هایی مانند نورالدین، علاءالدین، صلاح‌الدین هم همین‌طورند.",
+     "en": "Turkish examples: Darülaceze vs Darüşşafaka."
+    },
+    {
+     "fa": "حروف شمسی آن‌هایی‌اند که با دندان و نوک زبان ساخته می‌شوند: ت ث د ذ ر ز س ش ص ض ط ظ ل ن. بقیه قمری‌اند.",
+     "en": "Sun letters are dental/alveolar."
+    }
+   ],
+   "callout": {
+    "fa": "آفرین: با این درس همهٔ حروف الفبای عربی را دیده‌ای.",
+    "en": "All letters after this lesson."
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "fa": "حروف پایانی",
+    "en": "Last letters"
+   },
+   "letters": [
+    {
+     "letterId": "ar-s",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «س» فارسی. بدنهٔ دندانه‌دار: سَلَام (سلام).",
+      "en": "s."
+     },
+     "words": [
+      "ar.salam"
+     ]
+    },
+    {
+     "letterId": "ar-sh",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «ش» فارسی. سه نقطه رو: شَمْس (خورشید).",
+      "en": "ş."
+     },
+     "words": [
+      "ar.shams"
+     ]
+    },
+    {
+     "letterId": "ar-f",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «ف» فارسی. یک نقطه رو: فِيل (فیل).",
+      "en": "f."
+     },
+     "words": [
+      "ar.fil"
+     ]
+    },
+    {
+     "letterId": "ar-k",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «ک» فارسی، ولی در عربی به شکل ك نوشته می‌شود (با همزهٔ کوچک درون، به‌جای سرکش ک).",
+      "en": "k; Arabic ك."
+     },
+     "words": [
+      "ar.kitab"
+     ]
+    },
+    {
+     "letterId": "ar-l",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «ل» فارسی. حرفِ «الْ».",
+      "en": "l."
+     },
+     "words": [
+      "ar.salam",
+      "ar.fil"
+     ]
+    },
+    {
+     "letterId": "ar-m",
+     "relation": "same",
+     "note": {
+      "fa": "مثل «م» فارسی.",
+      "en": "m."
+     },
+     "words": [
+      "ar.shams",
+      "ar.qamar"
+     ]
+    },
+    {
+     "letterId": "ar-h",
+     "relation": "same",
+     "note": {
+      "fa": "هِ سبک، مثل «ه» فارسی. آن را از ح قوی جدا کن: هَوَاء (هوا).",
+      "en": "Light h."
+     },
+     "words": [
+      "ar.hawa"
+     ]
+    },
+    {
+     "letterId": "ar-hamza",
+     "relation": "new",
+     "note": {
+      "fa": "قطع گلو: مَاء (māʾ، آب). به تنهایی یا روی ا، و، ي نوشته می‌شود.",
+      "en": "Glottal stop."
+     },
+     "words": [
+      "ar.ma"
+     ]
+    },
+    {
+     "letterId": "ar-ta-marbuta",
+     "relation": "new",
+     "note": {
+      "fa": "تاء مربوطه (ت گرد): فقط در آخر کلمه، بیشتر در اسم‌های مؤنث. هنگام وقف «a» و در اضافه «at» خوانده می‌شود: غُرْفَة (ghurfa، اتاق). در فارسی گاهی «ـه» شده (مدرسه) و گاهی «ـت» (ساعت، جماعت).",
+      "en": "Ta marbuta: word-final, read -a / -at."
+     },
+     "words": [
+      "ar.ghurfa"
+     ]
+    },
+    {
+     "letterId": "ar-alif-hamza-above",
+     "relation": "new",
+     "note": {
+      "fa": "همزه روی الف: آغاز کلمه با «a» یا «u»: أَب (ab، پدر).",
+      "en": "Hamza on alif (a/u)."
+     },
+     "words": []
+    },
+    {
+     "letterId": "ar-alif-hamza-below",
+     "relation": "new",
+     "note": {
+      "fa": "همزه زیر الف: آغاز کلمه با «i»: إِسْلَام (islām).",
+      "en": "Hamza under alif (i)."
+     },
+     "words": []
+    },
+    {
+     "letterId": "ar-alif-madda",
+     "relation": "new",
+     "note": {
+      "fa": "الف مَدّ: همزه + ā بلند با هم: آمِين (āmīn، آمین).",
+      "en": "Alif madda: ʾā."
+     },
+     "words": []
+    }
+   ]
+  },
+  {
+   "id": "anatomy",
+   "type": "word_anatomy",
+   "slot": "audio",
+   "title": {
+    "fa": "از حرف تا کلمه",
+    "en": "From letters to words"
+   },
+   "intro": {
+    "fa": "از راست به چپ بخوان.",
+    "en": "Read right to left."
+   },
+   "words": [
+    {
+     "entryId": "ar.shams",
+     "letters": [
+      "ar-sh",
+      "ar-m",
+      "ar-s"
+     ],
+     "note": {
+      "fa": "شَ (sha) + مْ (m) + س = shams.",
+      "en": "sha-m-s."
+     }
+    },
+    {
+     "entryId": "ar.ma",
+     "letters": [
+      "ar-m",
+      "ar-alif",
+      "ar-hamza"
+     ],
+     "note": {
+      "fa": "م + ا (ā) + ء = māʾ: قطع کوتاه پایانی همزه است.",
+      "en": "Final hamza."
+     }
+    },
+    {
+     "entryId": "ar.kitab",
+     "letters": [
+      "ar-k",
+      "ar-t",
+      "ar-alif",
+      "ar-b"
+     ],
+     "note": {
+      "fa": "كِ (ki) + تَا (tā) + ب = kitāb.",
+      "en": "ki-tā-b."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌ها",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.shams"
+    },
+    {
+     "entryId": "ar.qamar"
+    },
+    {
+     "entryId": "ar.salam"
+    },
+    {
+     "entryId": "ar.kitab"
+    },
+    {
+     "entryId": "ar.ma"
+    },
+    {
+     "entryId": "ar.fil"
+    },
+    {
+     "entryId": "ar.hawa"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "خورشید و ماه",
+    "en": "Sun and moon"
+   },
+   "sentences": [
+    {
+     "id": "s.ar.ash-shams",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "ال",
+       "role": "particle"
+      },
+      {
+       "text": "شَّمْس",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "fa": "خورشید (معرفه) — تلفظ: ash-shams",
+      "en": "the sun — ash-shams"
+     },
+     "note": {
+      "fa": "ل نوشته می‌شود ولی خوانده نمی‌شود؛ تشدید روی ش آن را دوتایی می‌کند.",
+      "en": "l written, not pronounced."
+     }
+    },
+    {
+     "id": "s.ar.al-qamar",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الْ",
+       "role": "particle"
+      },
+      {
+       "text": "قَمَر",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "fa": "ماه (معرفه) — تلفظ: al-qamar",
+      "en": "the moon — al-qamar"
+     },
+     "note": {
+      "fa": "ق حرف قمری است: ل خوانده می‌شود و سکون دارد.",
+      "en": "Moon letter: l pronounced."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ta4.read.sun",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "الشَّمْس",
+      "lang": "ar"
+     },
+     "prompt": {
+      "fa": "چگونه خوانده می‌شود؟",
+      "en": "How is it read?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ash-shams",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "al-shams",
+       "lang": "fa",
+       "why": {
+        "fa": "ش حرف شمسی است: ل خوانده نمی‌شود، ش دوتایی می‌شود.",
+        "en": "Sun letter: l assimilates."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ash-sams",
+       "lang": "fa",
+       "why": {
+        "fa": "ش سه‌نقطه‌ای = sh، نه s.",
+        "en": "ش is ş."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "الشَّمْس = ash-shams.",
+      "en": "ash-shams."
+     }
+    },
+    {
+     "id": "ta4.read.daru",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "چرا در «شمس‌الدین» ل خوانده نمی‌شود (shams ad-dīn)؟",
+      "en": "Why 'üşş' in Darüşşafaka?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "چون د حرف شمسی است؛ ل در آن ادغام می‌شود.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "چون قاعدهٔ تلفظ فارسی چنین می‌خواهد.",
+       "lang": "fa",
+       "why": {
+        "fa": "این قاعدهٔ عربی است (حروف شمسی)، نه قاعدهٔ تلفظ فارسی.",
+        "en": "It is an Arabic rule."
+       }
+      },
+      {
+       "id": "c",
+       "text": "چون «دین» با د شروع نمی‌شود.",
+       "lang": "fa",
+       "why": {
+        "fa": "برعکس، چون «دین» با د شروع می‌شود، ل در د ادغام می‌شود.",
+        "en": "It does start with ş."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "shams ad-dīn: ل + د ← dd.",
+      "en": "Sun-letter assimilation."
+     }
+    },
+    {
+     "id": "ta4.build.salam",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "ar",
+     "prompt": {
+      "fa": "واژهٔ «سلام» را با حروف بنویس: salām.",
+      "en": "Write salām."
+     },
+     "tiles": [
+      "م",
+      "ل",
+      "س",
+      "ا",
+      "ش"
+     ],
+     "answers": [
+      [
+       "س",
+       "ل",
+       "ا",
+       "م"
+      ]
+     ],
+     "explanation": {
+      "fa": "س + ل + ا + م = سلام. ش سه نقطه دارد (sh).",
+      "en": "سلام."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار",
+    "en": "Speaking"
+   },
+   "intro": {
+    "fa": "صورت‌های معرفه را بلند بخوان و ضبط کن.",
+    "en": "Read the definite forms aloud."
+   },
+   "prompts": [
+    {
+     "text": "الشَّمْس — الْقَمَر",
+     "lang": "ar",
+     "translation": {
+      "fa": "ash-shams — al-qamar",
+      "en": "ash-shams — al-qamar"
+     }
+    },
+    {
+     "text": "السَّلَامُ عَلَيْكُم",
+     "lang": "ar",
+     "translation": {
+      "fa": "as-salāmu ʿalaykum — سلام علیکم (س حرف شمسی است!)",
+      "en": "as-salāmu ʿalaykum"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به عربی",
+    "en": "Turkish → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "ta4.tt.moon",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "ماه (آسمان، معرفه)",
+      "lang": "fa"
+     },
+     "prompt": {
+      "fa": "عربیِ درست کدام است؟",
+      "en": "Which is correct?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الْقَمَر",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "القَّمَر",
+       "lang": "ar",
+       "why": {
+        "fa": "ق حرف قمری است؛ تشدید نمی‌گیرد و ل خوانده می‌شود.",
+        "en": "No shadda on moon letters."
+       }
+      },
+      {
+       "id": "c",
+       "text": "الشَّمْس",
+       "lang": "ar",
+       "why": {
+        "fa": "این خورشید است.",
+        "en": "That is the sun."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "الْقَمَر = al-qamar.",
+      "en": "al-qamar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از عربی به فارسی",
+    "en": "Arabic → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ta4.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جور کن.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "كِتَاب",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "کتاب",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "فِيل",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "فیل",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "هَوَاء",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "هوا",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "مَاء",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "آب",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "هر چهار در فارسی هم هستند: کتاب، فیل، هوا، آب (ماء).",
+      "en": "Three are Turkish loans."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "fa": "ارزیابی",
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "ta4.a.sunletter",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "کدام حرف شمسی است؟",
+      "en": "Which is a sun letter?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "س",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ق",
+       "lang": "ar",
+       "why": {
+        "fa": "ق حرف قمری است (al-qamar).",
+        "en": "Moon letter."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ب",
+       "lang": "ar",
+       "why": {
+        "fa": "ب با لب ساخته می‌شود؛ قمری است.",
+        "en": "Moon letter."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "س حرف شمسی است: as-salām.",
+      "en": "as-salām."
+     }
+    },
+    {
+     "id": "ta4.a.hamza-tf",
+     "type": "true_false",
+     "skill": "letter_recognition",
+     "prompt": {
+      "fa": "درست یا نادرست؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "fa": "ء در پایان مَاء قطع گلوست.",
+      "en": "The final ء in مَاء is a glottal stop."
+     },
+     "answer": true,
+     "explanation": {
+      "fa": "درست: māʾ.",
+      "en": "True."
+     }
+    },
+    {
+     "id": "ta4.a.kitab",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ar-Latn",
+     "stimulus": {
+      "text": "كِتَاب",
+      "lang": "ar"
+     },
+     "keyboard": [
+      "ā",
+      "ī",
+      "ū"
+     ],
+     "prompt": {
+      "fa": "با حروف لاتین بنویس.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "kitāb",
+      "kitab",
+      "kitaab"
+     ],
+     "nearMisses": [
+      {
+       "answer": "kitap",
+       "why": {
+        "fa": "در فارسی «ketāb» می‌گوییم؛ در عربی کسره i است: kitāb.",
+        "en": "Arabic keeps b."
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "كِ + تَا + ب = kitāb.",
+      "en": "kitāb."
+     }
+    },
+    {
+     "id": "ta4.a.hawa",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "هَوَاء",
+      "lang": "ar"
+     },
+     "prompt": {
+      "fa": "معنی‌اش چیست؟",
+      "en": "What does it mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هوا",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "آب",
+       "lang": "fa",
+       "why": {
+        "fa": "آب مَاء است.",
+        "en": "Water is ماء."
+       }
+      },
+      {
+       "id": "c",
+       "text": "خورشید",
+       "lang": "fa",
+       "why": {
+        "fa": "خورشید شَمْس است.",
+        "en": "Sun is شمس."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "هَوَاء = hawāʾ = هوا.",
+      "en": "air."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "fa": "آفرین: همهٔ حروف الفبای عربی را دیدی.",
+     "en": "All letters done."
+    },
+    {
+     "fa": "حرف قمری: الْقَمَر (al-qamar). حرف شمسی: الشَّمْس (ash-shams).",
+     "en": "Moon vs sun letters."
+    },
+    {
+     "fa": "تفاوت دارالفنون و شمس‌الدین از همین قاعده است.",
+     "en": "Turkish examples."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Arapça kursunun (tr-ar) yapısı ve Arapça içeriği temel alındı; açıklamalar Farsça konuşan öğrenciye göre yeniden yazıldı (aynı yazı, Farsçadaki Arapça alıntılar, Farsçada birleşen sesler ث/س/ص, ذ/ز/ض/ظ, ت/ط, ح/ه, غ/ق; ي/ك ↔ ی/ک; ٤٥٦ ↔ ۴۵۶; fiil başta; cinsiyet; sayıdan sonra çoğul). Farsça açıklamalar bir Farsça öğretmenince, Arapça–Farsça karşılaştırmalar bir Arapça öğretmenince gözden geçirilmeli."
+ }
+}

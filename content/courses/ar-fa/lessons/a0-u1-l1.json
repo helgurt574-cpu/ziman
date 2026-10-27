@@ -1,0 +1,777 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-fa.a0.u1.l1",
+ "courseId": "ar-fa",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "الخطوة الأولى في الفارسية: كلمات مألوفة",
+  "en": "First steps: familiar words"
+ },
+ "objective": {
+  "ar": "أن تلاحظ أن الفارسية تُكتب بالخط العربي من اليمين إلى اليسار، وأن حركاتها القصيرة لا تُكتب؛ وأن تقرأ بحروف ا ب پ ت د س ن و كلماتٍ مثل بابا، نان، دوست، دست.",
+  "en": "Understand RTL writing and unwritten short vowels; read familiar words."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف أن â وî وû الطويلة تُكتب في الفارسية، وأن a وe وo القصيرة لا تُكتب عادةً.",
+   "en": "I know which vowels are written."
+  },
+  {
+   "ar": "أعرف أن پ حرف فارسي غير موجود في العربية.",
+   "en": "I know پ is Persian-specific."
+  },
+  {
+   "ar": "أعرف أن كلمة «دستور» العربية أصلها فارسي، ومنها دست (يد).",
+   "en": "I can explain abdest = water + hand."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [],
+ "targetLetters": [
+  "fa-alef",
+  "fa-b",
+  "fa-p",
+  "fa-t",
+  "fa-d",
+  "fa-s",
+  "fa-n",
+  "fa-v"
+ ],
+ "targetWords": [
+  "fa.baba",
+  "fa.nan",
+  "fa.ab",
+  "fa.dast",
+  "fa.dust",
+  "fa.bad",
+  "fa.pa"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "ما تعرفه مسبقًا",
+    "en": "What you already know"
+   },
+   "points": [
+    {
+     "ar": "في العربية كلمات كثيرة من الفارسية: بستان، دستور، بابا، ديوان، بازار، شاي... وفي الفارسية آلاف الكلمات العربية: کتاب، قلم، صبر. هذا أكبر عون لك.",
+     "en": "Turkish has hundreds of Persian loans."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "الكتابة الفارسية",
+    "en": "Persian script"
+   },
+   "paragraphs": [
+    {
+     "ar": "الفارسية تُكتب من اليمين إلى اليسار بالأبجدية العربية مع أربعة حروف زائدة (٣٢ حرفًا): پ (p)، چ (ch)، ژ (zh)، گ (g). هذه الحروف ليست في العربية.",
+     "en": "32 letters, including Persian-only پ چ ژ گ."
+    },
+    {
+     "ar": "الحركات الطويلة تُكتب حروفًا: ا / آ = â، ی = î، و = û. أما القصيرة (a، e، o) فلا تُكتب عادةً — كما في العربية بلا تشكيل: تُكتب دست وتُقرأ «dast».",
+     "en": "Long vowels written; short a, e, o usually not."
+    },
+    {
+     "ar": "تلميح صوتي: الألف الفارسية الطويلة â تُنطق أعمق من الألف العربية، بشفتين مستديرتين قليلًا (بين «آ» و«أو»). والفتحة القصيرة a أقرب إلى الإمالة (بين «أَ» و«إِ»). والكسرة الفارسية e، والضمة o — لا i وu كما في العربية.",
+     "en": "â is back and rounded; short a sounds like Turkish e."
+    },
+    {
+     "ar": "مثال جميل: «دستور» العربية من الفارسية دست (يد) + ور (صاحب): «صاحب اليد، المرجع».",
+     "en": "abdest = âb + dast."
+    }
+   ],
+   "callout": {
+    "ar": "الفرق عن العربية: في الفارسية تُستعمل ک وی (بلا نقاط في آخر الكلمة)، لا ك وي. والواو الساكنة تُنطق v (كالـ v في «فيديو») لا w.",
+    "en": "Persian uses ک and ی; و is v."
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "ar": "الحروف",
+    "en": "Letters"
+   },
+   "letters": [
+    {
+     "letterId": "fa-alef",
+     "relation": "different",
+     "note": {
+      "ar": "â طويلة (عميقة، بشفتين شبه مستديرتين). في أول الكلمة تُكتب آ للـ â الطويلة: آب. لا تتصل بما بعدها.",
+      "en": "Long â; آ word-initially."
+     },
+     "words": [
+      "fa.baba",
+      "fa.ab"
+     ]
+    },
+    {
+     "letterId": "fa-b",
+     "relation": "same",
+     "note": {
+      "ar": "كالباء العربية. نقطة تحت.",
+      "en": "b."
+     },
+     "words": [
+      "fa.baba",
+      "fa.bad"
+     ]
+    },
+    {
+     "letterId": "fa-p",
+     "relation": "same",
+     "note": {
+      "ar": "p (حرف جديد). ثلاث نقاط تحت. خاص بالفارسية.",
+      "en": "p; Persian-specific."
+     },
+     "words": [
+      "fa.pa"
+     ]
+    },
+    {
+     "letterId": "fa-t",
+     "relation": "same",
+     "note": {
+      "ar": "كالتاء العربية. نقطتان فوق.",
+      "en": "t."
+     },
+     "words": [
+      "fa.dust",
+      "fa.dast"
+     ]
+    },
+    {
+     "letterId": "fa-d",
+     "relation": "same",
+     "note": {
+      "ar": "كالدال العربية. لا تتصل بما بعدها.",
+      "en": "d; non-joining."
+     },
+     "words": [
+      "fa.dast",
+      "fa.bad"
+     ]
+    },
+    {
+     "letterId": "fa-s",
+     "relation": "same",
+     "note": {
+      "ar": "كالسين العربية: س.",
+      "en": "s."
+     },
+     "words": [
+      "fa.dust"
+     ]
+    },
+    {
+     "letterId": "fa-n",
+     "relation": "same",
+     "note": {
+      "ar": "كالنون العربية.",
+      "en": "n."
+     },
+     "words": [
+      "fa.nan"
+     ]
+    },
+    {
+     "letterId": "fa-v",
+     "relation": "different",
+     "note": {
+      "ar": "ساكنةً تُنطق v (لا w كما في العربية)؛ وحركةً û طويلة: دوست = dust.",
+      "en": "v or long û."
+     },
+     "words": [
+      "fa.dust"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anatomy",
+   "type": "word_anatomy",
+   "slot": "audio",
+   "title": {
+    "ar": "من الحروف إلى الكلمة",
+    "en": "From letters to words"
+   },
+   "intro": {
+    "ar": "اقرأ من اليمين إلى اليسار. الحركة القصيرة غير المكتوبة تُكملها بمعرفة الكلمة.",
+    "en": "Read right to left; supply the unwritten vowel."
+   },
+   "words": [
+    {
+     "entryId": "fa.baba",
+     "letters": [
+      "fa-b",
+      "fa-alef",
+      "fa-b",
+      "fa-alef"
+     ],
+     "note": {
+      "ar": "كما في العربية تمامًا: bâbâ.",
+      "en": "bâbâ."
+     }
+    },
+    {
+     "entryId": "fa.dast",
+     "letters": [
+      "fa-d",
+      "fa-s",
+      "fa-t"
+     ],
+     "note": {
+      "ar": "ثلاثة صوامت؛ الـ a القصيرة لا تُكتب: d(a)st.",
+      "en": "Short a unwritten."
+     }
+    },
+    {
+     "entryId": "fa.dust",
+     "letters": [
+      "fa-d",
+      "fa-v",
+      "fa-s",
+      "fa-t"
+     ],
+     "note": {
+      "ar": "الواو هنا û طويلة: dûst (صديق).",
+      "en": "و = û."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "كلمات مألوفة",
+    "en": "Familiar words"
+   },
+   "words": [
+    {
+     "entryId": "fa.baba"
+    },
+    {
+     "entryId": "fa.nan"
+    },
+    {
+     "entryId": "fa.ab",
+     "note": {
+      "ar": "«دستور» = دست + ور.",
+      "en": "abdest = âb + dast."
+     }
+    },
+    {
+     "entryId": "fa.dast"
+    },
+    {
+     "entryId": "fa.dust"
+    },
+    {
+     "entryId": "fa.bad"
+    },
+    {
+     "entryId": "fa.pa"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "tf1.listen.dast",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ كلمة؟",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "دست",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دست",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دوست",
+       "lang": "fa",
+       "why": {
+        "ar": "دوست تُقرأ «dûst» بـ û طويلة. ما سمعته كان a قصيرة.",
+        "en": "That is dust."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "دست = dast = يد.",
+      "en": "hand."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "tf1.read.p",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ar": "أيّها حرف p الخاص بالفارسية؟",
+      "en": "Which is the Persian p?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پ",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ب",
+       "lang": "fa",
+       "why": {
+        "ar": "نقطة واحدة: ب (b).",
+        "en": "One dot: b."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ث",
+       "lang": "fa",
+       "why": {
+        "ar": "ثلاث نقاط لكن فوق: ث (تُقرأ في الفارسية s).",
+        "en": "Dots above: s."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "پ: ثلاث نقاط تحت.",
+      "en": "پ: three dots below."
+     }
+    },
+    {
+     "id": "tf1.translit.nan",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "stimulus": {
+      "text": "نان",
+      "lang": "fa"
+     },
+     "keyboard": [
+      "â"
+     ],
+     "prompt": {
+      "ar": "اكتب بالحروف اللاتينية.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "nân",
+      "nan",
+      "naan"
+     ],
+     "explanation": {
+      "ar": "ن + ا + ن = nân (خبز).",
+      "en": "nân."
+     }
+    },
+    {
+     "id": "tf1.build.baba",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "fa",
+     "prompt": {
+      "ar": "اكتب كلمة «أب» (بابا).",
+      "en": "Write 'baba'."
+     },
+     "tiles": [
+      "ا",
+      "ب",
+      "پ",
+      "ا",
+      "ب"
+     ],
+     "answers": [
+      [
+       "ب",
+       "ا",
+       "ب",
+       "ا"
+      ]
+     ],
+     "explanation": {
+      "ar": "ب + ا + ب + ا = بابا. پ زائدة.",
+      "en": "بابا."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "استمع وسجّل وقارِن. حاول أن تنطق â الطويلة أعمق من الألف العربية.",
+    "en": "Try a backer â."
+   },
+   "prompts": [
+    {
+     "text": "بابا — نان — آب",
+     "lang": "fa",
+     "translation": {
+      "ar": "bâbâ — nân — âb",
+      "en": "dad — bread — water"
+     }
+    },
+    {
+     "text": "دست — دوست",
+     "lang": "fa",
+     "translation": {
+      "ar": "dast (يد) — dûst (صديق)",
+      "en": "hand — friend"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الفارسية",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "tf1.tt.pa",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "قدم",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "ما المقابل الفارسي؟",
+      "en": "Which Persian word?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پا",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "با",
+       "lang": "fa",
+       "why": {
+        "ar": "بالباء ذات النقطة الواحدة تُقرأ «bâ» (حرف جرّ بمعنى «مع»).",
+        "en": "That is bâ (with)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "باد",
+       "lang": "fa",
+       "why": {
+        "ar": "باد ريح.",
+        "en": "باد = wind."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "پا = pâ = قدم، رِجل.",
+      "en": "foot."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الفارسية إلى العربية",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "tf1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "طابِق.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "آب",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "ماء",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "دست",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "يد",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "باد",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "ريح",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "دوست",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "صديق",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "آب ماء، دست يد، باد ريح، دوست صديق.",
+      "en": "water, hand, wind, friend."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "tf1.a.abdest",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "من أيّ كلمتين فارسيتين جاءت «دستور»؟",
+      "en": "What is 'abdest' made of?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dast (يد) + var (صاحب)",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "dûst (صديق) + var",
+       "lang": "ar",
+       "why": {
+        "ar": "dûst صديق؛ والجزء الأول هو dast «يد».",
+        "en": "dust = friend."
+       }
+      },
+      {
+       "id": "c",
+       "text": "âb (ماء) + dast (يد)",
+       "lang": "ar",
+       "why": {
+        "ar": "الجزء الثاني «ور» (صاحب)، لا «آب».",
+        "en": "First half is âb."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "دستور = dast (يد) + var (صاحب).",
+      "en": "water + hand."
+     }
+    },
+    {
+     "id": "tf1.a.short",
+     "type": "true_false",
+     "skill": "reading",
+     "prompt": {
+      "ar": "صح أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "في الفارسية تُكتب الحركات القصيرة a وe وo حروفًا عادةً.",
+      "en": "Short a, e, o are usually written."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ. تُكتب الطويلة فقط â وî وû: دست = dast.",
+      "en": "False."
+     }
+    },
+    {
+     "id": "tf1.a.translit-dust",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "stimulus": {
+      "text": "دوست",
+      "lang": "fa"
+     },
+     "keyboard": [
+      "â",
+      "û",
+      "î"
+     ],
+     "prompt": {
+      "ar": "اكتب بالحروف اللاتينية.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "dûst",
+      "dust",
+      "doust"
+     ],
+     "nearMisses": [
+      {
+       "answer": "dast",
+       "why": {
+        "ar": "هذه «يد» (دست). وهنا و: û طويلة.",
+        "en": "There is a و: û."
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "د + و (û) + س + ت = dûst (صديق).",
+      "en": "dûst."
+     }
+    },
+    {
+     "id": "tf1.a.ab",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "آب",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ar": "ماذا تعني؟",
+      "en": "What does it mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ماء",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أب",
+       "lang": "ar",
+       "why": {
+        "ar": "الأب بابا.",
+        "en": "Dad is بابا."
+       }
+      },
+      {
+       "id": "c",
+       "text": "خبز",
+       "lang": "ar",
+       "why": {
+        "ar": "الخبز نان.",
+        "en": "Bread is نان."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "آب = âb = ماء.",
+      "en": "water."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "الفارسية تُكتب من اليمين إلى اليسار؛ â وî وû تُكتب، وa وe وo لا تُكتب عادةً.",
+     "en": "Long vowels written, short ones not."
+    },
+    {
+     "ar": "پ (p) خاص بالفارسية؛ وكذلك چ وژ وگ.",
+     "en": "پ چ ژ گ are Persian-specific."
+    },
+    {
+     "ar": "الواو الفارسية v لا w؛ وفي الفارسية ک وی لا ك وي.",
+     "en": "abdest = âb + dast."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Farsça kursunun (tr-fa) yapısı ve Farsça içeriği temel alındı; açıklamalar Arapça konuşan öğrenciye göre yeniden yazıldı (aynı yazı + پ چ ژ گ, ک/ی ↔ ك/ي, Farsçada birleşen Arapça sesler, Arapça alıntılar ve Arapçadaki Farsça alıntılar, fiil sonda, cinsiyet yok, sayıdan sonra tekil). Arapça açıklamalar bir Arapça öğretmenince, Farsça–Arapça karşılaştırmalar bir Farsça öğretmenince gözden geçirilmeli."
+ }
+}

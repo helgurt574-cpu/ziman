@@ -1,0 +1,625 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-kmr.a0.u3.l2",
+ "courseId": "fa-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "رنگ‌ها به کرمانجی: gula sor",
+  "en": "Colours in Kurmanji"
+ },
+ "objective": {
+  "fa": "رنگ‌ها به کرمانجی؛ مثل فارسی رنگ بعد از اسم و با اضافه می‌آید، ولی اضافه با جنس عوض می‌شود: gula sor (مؤنث ‑a)، xaniyê spî (مذکر ‑ê).",
+  "en": "Colours; ezafe by gender."
+ },
+ "outcomes": [
+  {
+   "fa": "رنگ‌ها را به کرمانجی می‌دانم.",
+   "en": "I know the colours."
+  },
+  {
+   "fa": "می‌گویم: gula sor، xaniyê spî.",
+   "en": "phrases"
+  },
+  {
+   "fa": "می‌گویم: Gul sor e.",
+   "en": "statement"
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "fa-kmr.a0.u3.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.sor",
+  "kmr.sin",
+  "kmr.kesk",
+  "kmr.zer",
+  "kmr.spi",
+  "kmr.res"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس قبل",
+    "en": "From the last lesson"
+   },
+   "points": [
+    {
+     "fa": "bavê min (‑ê)، xwişka min (‑a).",
+     "en": "gender."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "رنگ‌های آشنا",
+    "en": "Familiar colours"
+   },
+   "paragraphs": [
+    {
+     "fa": "sor = سرخ/قرمز، şîn = آبی، kesk = سبز (واژه‌ای متفاوت!)، zer = زرد، spî = سفید (سپید)، reş = سیاه.",
+     "en": "Colours; kesk."
+    },
+    {
+     "fa": "مثل فارسی رنگ بعد از اسم و با اضافه می‌آید (گلِ سرخ)، اما اضافه بنا بر جنس عوض می‌شود: gul (مؤنث) ← gula sor؛ xanî (مذکر) ← xaniyê spî.",
+     "en": "Ezafe by gender."
+    },
+    {
+     "fa": "جمله: Gul sor e. = گل سرخ است.",
+     "en": "Statement."
+    }
+   ],
+   "callout": {
+    "fa": "گلِ سرخ ← gula sor · خانهٔ سفید ← xaniyê spî",
+    "en": "-a / -ê"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "رنگ‌ها",
+    "en": "Colours"
+   },
+   "words": [
+    {
+     "entryId": "kmr.sor"
+    },
+    {
+     "entryId": "kmr.sin"
+    },
+    {
+     "entryId": "kmr.kesk",
+     "note": {
+      "fa": "فارسی: سبز.",
+      "en": "Sorani sewz."
+     }
+    },
+    {
+     "entryId": "kmr.zer"
+    },
+    {
+     "entryId": "kmr.spi"
+    },
+    {
+     "entryId": "kmr.res"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه",
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "s.ckb-kmr.gula",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "gul",
+       "role": "noun"
+      },
+      {
+       "text": "a",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "sor",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "fa": "گلِ سرخ",
+      "en": "a red flower"
+     },
+     "note": {
+      "fa": "gul مؤنث ← ‑a.",
+      "en": "feminine."
+     }
+    },
+    {
+     "id": "s.ckb-kmr.xani",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "xani",
+       "role": "noun"
+      },
+      {
+       "text": "yê",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "spî",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "fa": "خانهٔ سفید",
+      "en": "a white house"
+     },
+     "note": {
+      "fa": "xanî مذکر ← ‑yê.",
+      "en": "masculine."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ck7.listen.kesk",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام رنگ؟",
+      "en": "Listen. Which colour?"
+     },
+     "audio": {
+      "text": "kesk",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kesk",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "reş",
+       "lang": "kmr",
+       "why": {
+        "fa": "reş = سیاه.",
+        "en": "black."
+       }
+      },
+      {
+       "id": "c",
+       "text": "zer",
+       "lang": "kmr",
+       "why": {
+        "fa": "zer = زرد.",
+        "en": "yellow."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "kesk = سبز.",
+      "en": "green."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ck7.read.sewz",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "«سبز» به کرمانجی:",
+      "en": "'green':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kesk",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "sewz",
+       "lang": "kmr",
+       "why": {
+        "fa": "در کرمانجی: kesk.",
+        "en": "kesk."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şîn",
+       "lang": "kmr",
+       "why": {
+        "fa": "şîn = آبی.",
+        "en": "blue."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "kesk.",
+      "en": "kesk."
+     }
+    },
+    {
+     "id": "ck7.read.gula",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«گل سرخ» به کرمانجی:",
+      "en": "'a red flower':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "gula sor",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "gulê sor",
+       "lang": "kmr",
+       "why": {
+        "fa": "gul مؤنث ← ‑a.",
+        "en": "feminine."
+       }
+      },
+      {
+       "id": "c",
+       "text": "guli sor",
+       "lang": "kmr",
+       "why": {
+        "fa": "کسرهٔ اضافهٔ فارسی در کرمانجی ê یا a است.",
+        "en": "No -î."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "gula sor.",
+      "en": "gula sor."
+     }
+    },
+    {
+     "id": "ck7.type.white",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "fa": "به کرمانجی بنویس: «سفید».",
+      "en": "Write 'white'."
+     },
+     "answers": [
+      "spî"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "î"
+     ],
+     "explanation": {
+      "fa": "spî.",
+      "en": "spî."
+     },
+     "stimulus": {
+      "text": "سفید",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار",
+    "en": "Speaking"
+   },
+   "intro": {
+    "fa": "سه چیز را با رنگشان بگو و ضبط کن.",
+    "en": "Describe three things."
+   },
+   "prompts": [
+    {
+     "text": "gula sor, xaniyê spî, pisîka reş",
+     "lang": "kmr",
+     "translation": {
+      "fa": "گل سرخ، خانهٔ سفید، گربهٔ سیاه",
+      "en": "red flower, white house, black cat"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به کرمانجی",
+    "en": "Sorani → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "ck7.tt.stmt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "fa": "ترجمه کن: «گل سرخ است».",
+      "en": "Translate: 'The flower is red'."
+     },
+     "answers": [
+      "Gul sor e.",
+      "Gul sor e"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "fa": "Gul sor e.",
+      "en": "Gul sor e."
+     },
+     "stimulus": {
+      "text": "گل سرخ است.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از کرمانجی به فارسی",
+    "en": "Kurmanji → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ck7.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جفت کن.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "sor",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "سرخ",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "şîn",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "آبی",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "zer",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "زرد",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "reş",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "سیاه",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "رنگ‌ها",
+      "en": "colours"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ck7.a.xani",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«خانهٔ سفید» به کرمانجی:",
+      "en": "'a white house':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "xaniyê spî",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "xaniya spî",
+       "lang": "kmr",
+       "why": {
+        "fa": "xanî مذکر ← ‑yê.",
+        "en": "masculine."
+       }
+      },
+      {
+       "id": "c",
+       "text": "spî xanî",
+       "lang": "kmr",
+       "why": {
+        "fa": "رنگ بعد از اسم می‌آید.",
+        "en": "after."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "xaniyê spî.",
+      "en": "xaniyê spî."
+     }
+    },
+    {
+     "id": "ck7.a.kesk",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "kesk یعنی چه؟",
+      "en": "What is kesk?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سبز",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "آبی",
+       "lang": "fa",
+       "why": {
+        "fa": "آبی = şîn.",
+        "en": "blue."
+       }
+      },
+      {
+       "id": "c",
+       "text": "زرد",
+       "lang": "fa",
+       "why": {
+        "fa": "زرد = zer.",
+        "en": "yellow."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "kesk = سبز.",
+      "en": "green."
+     }
+    },
+    {
+     "id": "ck7.a.gender",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست یا نادرست؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "fa": "در کرمانجی اضافهٔ رنگ بنا بر جنس اسم عوض می‌شود.",
+      "en": "In Kurmanji the ezafe depends on the noun's gender."
+     },
+     "answer": true,
+     "explanation": {
+      "fa": "درست: gula / xaniyê.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "fa": "sor · şîn · kesk · zer · spî · reş",
+     "en": "colours"
+    },
+    {
+     "fa": "gula sor (مؤنث) · xaniyê spî (مذکر)",
+     "en": "gender"
+    },
+    {
+     "fa": "سبز ← kesk",
+     "en": "different word"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Soranî→Kurmancî kursunun (ckb-kmr) yapısı ve Kurmancî içeriği temel alındı; açıklamalar Farsça konuşan öğrenciye göre yeniden yazıldı (ortak İran dili kelimeleri, izafe ↔ Farsça kesre-i izafe ama cinsiyetli, di- ≈ mî-, bi- ≈ be-, me- ≈ eski Farsça ma-, w ≠ v, ergatif geçmiş). Farsça metinler bir Farsça öğretmenince, Kurmancî–Farsça karşılaştırmalar bir Kurmancî öğretmenince gözden geçirilmeli."
+ }
+}

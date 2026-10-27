@@ -1,0 +1,777 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-fa.a0.u1.l1",
+ "courseId": "kmr-fa",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "kmr": "Gava pêşîn a farisî: peyvên nas",
+  "en": "First steps: familiar words"
+ },
+ "objective": {
+  "kmr": "Fêm bike ku nivîsa farisî ji rastê ber bi çepê tê nivîsandin û dengdêrên kurt nayên nivîsandin; bi tîpên ا ب پ ت د س ن و peyvên ku ji kurmancî nas in bixwîne: بابا، نان، دوست، دست.",
+  "en": "Understand RTL writing and unwritten short vowels; read familiar words."
+ },
+ "outcomes": [
+  {
+   "kmr": "Dizanim ku di farisî de â, î, û yên dirêj tên nivîsandin; a, e, o yên kurt bi gelemperî nayên nivîsandin.",
+   "en": "I know which vowels are written."
+  },
+  {
+   "kmr": "Dizanim ku پ tîpeke taybet a farisî ye, di erebî de tune.",
+   "en": "I know پ is Persian-specific."
+  },
+  {
+   "kmr": "Rave dikim ku 'dest' û 'dost' di kurmancî û farisî de hevpar in.",
+   "en": "I can explain abdest = water + hand."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [],
+ "targetLetters": [
+  "fa-alef",
+  "fa-b",
+  "fa-p",
+  "fa-t",
+  "fa-d",
+  "fa-s",
+  "fa-n",
+  "fa-v"
+ ],
+ "targetWords": [
+  "fa.baba",
+  "fa.nan",
+  "fa.ab",
+  "fa.dast",
+  "fa.dust",
+  "fa.bad",
+  "fa.pa"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Tiştên ku tu jixwe dizanî",
+    "en": "What you already know"
+   },
+   "points": [
+    {
+     "kmr": "Kurmancî û farisî her du zimanên îranî ne: bi sedan peyv hevpar in: nan, av, dest, dost, bav (bâbâ), şev (şab), roj (ruz)... Dema farisî hîn dibî ev alîkarê te yê herî mezin in.",
+     "en": "Turkish has hundreds of Persian loans."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Nivîsa farisî",
+    "en": "Persian script"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Farisî bi alfabeyeke ji erebî (32 tîp) ji rastê ber bi çepê tê nivîsandin; çar tîp lê hatine zêdekirin: پ (p), چ (ç), ژ (j), گ (g). Ev tîp di erebî de tune ne — lê di kurmancî de deng hene!",
+     "en": "32 letters, including Persian-only پ چ ژ گ."
+    },
+    {
+     "kmr": "Dengdêrên dirêj bi tîpê tên nivîsandin: ا / آ = â, ی = î, و = û. Dengdêrên kurt (a, e, o) bi gelemperî nayên nivîsandin: دست tê nivîsandin, 'dast' tê xwendin.",
+     "en": "Long vowels written; short a, e, o usually not."
+    },
+    {
+     "kmr": "Şîreta dengan: â ya dirêj a farisî ji a ya kurmancî paştir e û lêv hinekî gilover in (di navbera a û o de). a ya kurt nêzîkî e ya kurmancî ye: 'dast' (dest).",
+     "en": "â is back and rounded; short a sounds like Turkish e."
+    },
+    {
+     "kmr": "Mînakeke xweş: 'dest' (kurmancî) = dast (farisî); 'dost' = dûst — heman peyv, tenê dengdêr hinekî cuda ne.",
+     "en": "abdest = âb + dast."
+    }
+   ],
+   "callout": {
+    "kmr": "Ferqa ji erebî: farisî ک û ی bikar tîne (ne ك û ي). Û و wek dengdar 'v' tê xwendin (ne w): وطن = vatan — ji ber vê, 'welat' a kurmancî di farisî de bi v e.",
+    "en": "Persian uses ک and ی; و is v."
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "kmr": "Tîp",
+    "en": "Letters"
+   },
+   "letters": [
+    {
+     "letterId": "fa-alef",
+     "relation": "different",
+     "note": {
+      "kmr": "â ya dirêj (paştir, lêv hinekî gilover). Di destpêka peyvê de ji bo â ya dirêj آ tê nivîsandin: آب. Bi çepê ve girê nade.",
+      "en": "Long â; آ word-initially."
+     },
+     "words": [
+      "fa.baba",
+      "fa.ab"
+     ]
+    },
+    {
+     "letterId": "fa-b",
+     "relation": "same",
+     "note": {
+      "kmr": "Wek b ya kurmancî. Xalek li jêr.",
+      "en": "b."
+     },
+     "words": [
+      "fa.baba",
+      "fa.bad"
+     ]
+    },
+    {
+     "letterId": "fa-p",
+     "relation": "same",
+     "note": {
+      "kmr": "Wek p ya kurmancî. Sê xal li jêr. Taybetî farisî ye.",
+      "en": "p; Persian-specific."
+     },
+     "words": [
+      "fa.pa"
+     ]
+    },
+    {
+     "letterId": "fa-t",
+     "relation": "same",
+     "note": {
+      "kmr": "Wek t ya kurmancî. Du xal li jor.",
+      "en": "t."
+     },
+     "words": [
+      "fa.dust",
+      "fa.dast"
+     ]
+    },
+    {
+     "letterId": "fa-d",
+     "relation": "same",
+     "note": {
+      "kmr": "Wek d ya kurmancî. Bi çepê ve girê nade.",
+      "en": "d; non-joining."
+     },
+     "words": [
+      "fa.dast",
+      "fa.bad"
+     ]
+    },
+    {
+     "letterId": "fa-s",
+     "relation": "same",
+     "note": {
+      "kmr": "Wek s ya kurmancî. Laşê diranî: س.",
+      "en": "s."
+     },
+     "words": [
+      "fa.dust"
+     ]
+    },
+    {
+     "letterId": "fa-n",
+     "relation": "same",
+     "note": {
+      "kmr": "Wek n ya kurmancî.",
+      "en": "n."
+     },
+     "words": [
+      "fa.nan"
+     ]
+    },
+    {
+     "letterId": "fa-v",
+     "relation": "different",
+     "note": {
+      "kmr": "Wek dengdar 'v' (ne w ya kurmancî!); wek dengdêr û ya dirêj: دوست = dûst.",
+      "en": "v or long û."
+     },
+     "words": [
+      "fa.dust"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anatomy",
+   "type": "word_anatomy",
+   "slot": "audio",
+   "title": {
+    "kmr": "Ji tîpan ber bi peyvê",
+    "en": "From letters to words"
+   },
+   "intro": {
+    "kmr": "Ji rastê ber bi çepê bixwîne. Dengdêra kurt a nenivîsandî bi naskirina peyvê temam dikî.",
+    "en": "Read right to left; supply the unwritten vowel."
+   },
+   "words": [
+    {
+     "entryId": "fa.baba",
+     "letters": [
+      "fa-b",
+      "fa-alef",
+      "fa-b",
+      "fa-alef"
+     ],
+     "note": {
+      "kmr": "Wek 'bav'/'babo' ya kurmancî: bâbâ.",
+      "en": "bâbâ."
+     }
+    },
+    {
+     "entryId": "fa.dast",
+     "letters": [
+      "fa-d",
+      "fa-s",
+      "fa-t"
+     ],
+     "note": {
+      "kmr": "Sê dengdar; a ya kurt nayê nivîsandin: d(a)st — 'dest'.",
+      "en": "Short a unwritten."
+     }
+    },
+    {
+     "entryId": "fa.dust",
+     "letters": [
+      "fa-d",
+      "fa-v",
+      "fa-s",
+      "fa-t"
+     ],
+     "note": {
+      "kmr": "و li vir û ya dirêj e: dûst — 'dost' a kurmancî.",
+      "en": "و = û."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyvên nas",
+    "en": "Familiar words"
+   },
+   "words": [
+    {
+     "entryId": "fa.baba"
+    },
+    {
+     "entryId": "fa.nan"
+    },
+    {
+     "entryId": "fa.ab",
+     "note": {
+      "kmr": "dest = dast.",
+      "en": "abdest = âb + dast."
+     }
+    },
+    {
+     "entryId": "fa.dast"
+    },
+    {
+     "entryId": "fa.dust"
+    },
+    {
+     "entryId": "fa.bad"
+    },
+    {
+     "entryId": "fa.pa"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "tf1.listen.dast",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv e?",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "دست",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دست",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دوست",
+       "lang": "fa",
+       "why": {
+        "kmr": "دوست 'dûst' tê xwendin, bi û ya dirêj. Te a ya kurt bihîst.",
+        "en": "That is dust."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "دست = dast = dest.",
+      "en": "hand."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "tf1.read.p",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "kmr": "Kîjan tîpa 'p' ya taybetî farisî ye?",
+      "en": "Which is the Persian p?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پ",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ب",
+       "lang": "fa",
+       "why": {
+        "kmr": "Xalek: ب (b).",
+        "en": "One dot: b."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ث",
+       "lang": "fa",
+       "why": {
+        "kmr": "Sê xal lê li jor: ث (di farisî de s tê xwendin).",
+        "en": "Dots above: s."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "پ: sê xal li jêr.",
+      "en": "پ: three dots below."
+     }
+    },
+    {
+     "id": "tf1.translit.nan",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "stimulus": {
+      "text": "نان",
+      "lang": "fa"
+     },
+     "keyboard": [
+      "â"
+     ],
+     "prompt": {
+      "kmr": "Bi tîpên latînî binivîse.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "nân",
+      "nan",
+      "naan"
+     ],
+     "explanation": {
+      "kmr": "ن + ا + ن = nân (nan).",
+      "en": "nân."
+     }
+    },
+    {
+     "id": "tf1.build.baba",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "fa",
+     "prompt": {
+      "kmr": "Peyva 'bav' (bâbâ) binivîse.",
+      "en": "Write 'baba'."
+     },
+     "tiles": [
+      "ا",
+      "ب",
+      "پ",
+      "ا",
+      "ب"
+     ],
+     "answers": [
+      [
+       "ب",
+       "ا",
+       "ب",
+       "ا"
+      ]
+     ],
+     "explanation": {
+      "kmr": "ب + ا + ب + ا = بابا. پ zêde ye.",
+      "en": "بابا."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin",
+    "en": "Speaking"
+   },
+   "intro": {
+    "kmr": "Guhdarî bike, tomar bike, bide ber hev. Hewl bide â ya dirêj hinekî paştir ji a ya kurmancî bibêjî.",
+    "en": "Try a backer â."
+   },
+   "prompts": [
+    {
+     "text": "بابا — نان — آب",
+     "lang": "fa",
+     "translation": {
+      "kmr": "bâbâ — nân — âb",
+      "en": "dad — bread — water"
+     }
+    },
+    {
+     "text": "دست — دوست",
+     "lang": "fa",
+     "translation": {
+      "kmr": "dast (dest) — dûst (dost)",
+      "en": "hand — friend"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Ji kurmancî bo farisî",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "tf1.tt.pa",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "pê, ling",
+      "lang": "kmr"
+     },
+     "prompt": {
+      "kmr": "Beramberê farisî kîjan e?",
+      "en": "Which Persian word?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پا",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "با",
+       "lang": "fa",
+       "why": {
+        "kmr": "Bi ب ya yek xal 'bâ' tê xwendin (daçekeke bi wateya 'bi').",
+        "en": "That is bâ (with)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "باد",
+       "lang": "fa",
+       "why": {
+        "kmr": "باد ba ye.",
+        "en": "باد = wind."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "پا = pâ = pê, ling.",
+      "en": "foot."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "Ji farisî bo kurmancî",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "tf1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "آب",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "av",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "دست",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "dest",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "باد",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "ba",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "دوست",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "dost",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "آب av, دست dest, باد ba, دوست dost.",
+      "en": "water, hand, wind, friend."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "kmr": "Nirxandin",
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "tf1.a.abdest",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'Dest' û 'dost' di farisî de çawa ne?",
+      "en": "What is 'abdest' made of?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dast (dest) · dûst (dost)",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "dûst (dest) · dast (dost)",
+       "lang": "kmr",
+       "why": {
+        "kmr": "dûst 'dost' e; 'dest' bi a ya kurt e: dast.",
+        "en": "dust = friend."
+       }
+      },
+      {
+       "id": "c",
+       "text": "âb (dest) · bâd (dost)",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ya pêşîn 'av' e (âb).",
+        "en": "First half is âb."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "dast (dest) · dûst (dost).",
+      "en": "water + hand."
+     }
+    },
+    {
+     "id": "tf1.a.short",
+     "type": "true_false",
+     "skill": "reading",
+     "prompt": {
+      "kmr": "Rast e an şaş e?",
+      "en": "True or false?"
+     },
+     "statement": {
+      "kmr": "Di farisî de dengdêrên kurt a, e, o bi gelemperî bi tîpê tên nivîsandin.",
+      "en": "Short a, e, o are usually written."
+     },
+     "answer": false,
+     "explanation": {
+      "kmr": "Şaş e. Tenê â, î, û yên dirêj bi tîpê tên nivîsandin: دست = dast.",
+      "en": "False."
+     }
+    },
+    {
+     "id": "tf1.a.translit-dust",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "stimulus": {
+      "text": "دوست",
+      "lang": "fa"
+     },
+     "keyboard": [
+      "â",
+      "û",
+      "î"
+     ],
+     "prompt": {
+      "kmr": "Bi tîpên latînî binivîse.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "dûst",
+      "dust",
+      "doust"
+     ],
+     "nearMisses": [
+      {
+       "answer": "dast",
+       "why": {
+        "kmr": "Ev 'dest' e (دست). Li vir و heye: û ya dirêj.",
+        "en": "There is a و: û."
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "د + و (û) + س + ت = dûst (dost).",
+      "en": "dûst."
+     }
+    },
+    {
+     "id": "tf1.a.ab",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "آب",
+      "lang": "fa"
+     },
+     "prompt": {
+      "kmr": "Tê çi wateyê?",
+      "en": "What does it mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "av",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "bav",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Bav بابا ye.",
+        "en": "Dad is بابا."
+       }
+      },
+      {
+       "id": "c",
+       "text": "nan",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Nan نان e.",
+        "en": "Bread is نان."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "آب = âb = av.",
+      "en": "water."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "kmr": "Farisî ji rastê ber bi çepê tê nivîsandin; â, î, û tên nivîsandin, a, e, o bi gelemperî nayên nivîsandin.",
+     "en": "Long vowels written, short ones not."
+    },
+    {
+     "kmr": "پ (p) taybetî farisî ye; چ، ژ، گ jî wisa ne.",
+     "en": "پ چ ژ گ are Persian-specific."
+    },
+    {
+     "kmr": "dest = dast · dost = dûst · av = âb.",
+     "en": "abdest = âb + dast."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Farsça kursunun (tr-fa) yapısı ve Farsça içeriği temel alındı; açıklamalar Kurmancî konuşan öğrenciye göre yeniden yazıldı (ortak İran dili kelimeleri, di- ≈ mî-, bi- ≈ be-, ezafe ↔ izafe, Farsça geçmiş zamanın ergatif olmaması). Kurmancî açıklamalar bir Kurmancî öğretmenince, Farsça–Kurmancî karşılaştırmalar bir Farsça öğretmenince gözden geçirilmeli."
+ }
+}
