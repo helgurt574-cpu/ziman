@@ -1,0 +1,671 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-fa.a1.ls1u1.l7",
+ "courseId": "tr-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Kelime hazinesi A1 · 7: انتخاب کردن"
+ },
+ "objective": {
+  "tr": "Langosphere listesinden 10 yeni Farsça kelimeyi tanımak, dinlemek ve yazmak: انتخاب کردن, وارد کردن, صادر کردن, خطا, خروج, پایان, آماده, رفتن, آمدن, دیدن."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri Farsça yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 12,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-fa.a1.ls1u1.l6"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.ls.select",
+  "fa.ls.import",
+  "fa.ls.export",
+  "fa.ls.error",
+  "fa.ls.exit",
+  "fa.ls.end",
+  "fa.ls.ready",
+  "fa.ls.go",
+  "fa.ls.come",
+  "fa.ls.see"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste 10 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "fa.ls.select"
+    },
+    {
+     "entryId": "fa.ls.import"
+    },
+    {
+     "entryId": "fa.ls.export"
+    },
+    {
+     "entryId": "fa.ls.error"
+    },
+    {
+     "entryId": "fa.ls.exit"
+    },
+    {
+     "entryId": "fa.ls.end"
+    },
+    {
+     "entryId": "fa.ls.ready"
+    },
+    {
+     "entryId": "fa.ls.go"
+    },
+    {
+     "entryId": "fa.ls.come"
+    },
+    {
+     "entryId": "fa.ls.see"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler (Tatoeba)"
+   },
+   "sentences": [
+    {
+     "id": "a1-ls1u1-l7.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "عوارض خروج از کشور امسال چقدر شد؟"
+      }
+     ],
+     "translations": {
+      "tr": "Bu sene yurt dışı çıkış harcı ne kadar oldu?"
+     }
+    },
+    {
+     "id": "a1-ls1u1-l7.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "کن منتظر آمدن قطار است."
+      }
+     ],
+     "translations": {
+      "tr": "Ken trenin gelişini bekliyor."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-ls1u1-l7.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "صادر کردن",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صادر کردن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دیدن",
+       "lang": "fa",
+       "why": {
+        "tr": "'دیدن' = görmek"
+       }
+      },
+      {
+       "id": "c",
+       "text": "گرم",
+       "lang": "fa",
+       "why": {
+        "tr": "'گرم' = sıcak"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "صادر کردن = ihracat"
+     }
+    },
+    {
+     "id": "a1-ls1u1-l7.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "خطا",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خطا",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "شیرین",
+       "lang": "fa",
+       "why": {
+        "tr": "'شیرین' = tatlı"
+       }
+      },
+      {
+       "id": "c",
+       "text": "علم",
+       "lang": "fa",
+       "why": {
+        "tr": "'علم' = bilim"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "خطا = hata"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-ls1u1-l7.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "پایان",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'پایان' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bitmek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "sözcük",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'کلمه' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "çeviri",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'ترجمه' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "پایان = bitmek"
+     }
+    },
+    {
+     "id": "a1-ls1u1-l7.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "دیدن",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'دیدن' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "görmek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "uzun",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'طولانی' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "temiz",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'تمیز' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "دیدن = görmek"
+     }
+    },
+    {
+     "id": "a1-ls1u1-l7.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "tr": "'hazır' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "آماده",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ضروری",
+       "lang": "fa",
+       "why": {
+        "tr": "'ضروری' = gerekli"
+       }
+      },
+      {
+       "id": "c",
+       "text": "هر",
+       "lang": "fa",
+       "why": {
+        "tr": "'هر' = asla"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "آماده = hazır"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "انتخاب کردن, وارد کردن, صادر کردن, خطا, خروج",
+     "lang": "fa",
+     "translation": {
+      "tr": "elit, ithalat, ihracat, hata, çıkış"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → Farsça"
+   },
+   "exercises": [
+    {
+     "id": "a1-ls1u1-l7.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'elit' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "انتخاب کردن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "خنک",
+       "lang": "fa",
+       "why": {
+        "tr": "'خنک' = serinletmek"
+       }
+      },
+      {
+       "id": "c",
+       "text": "گرفتن",
+       "lang": "fa",
+       "why": {
+        "tr": "'گرفتن' = götürmek"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "انتخاب کردن = elit"
+     }
+    },
+    {
+     "id": "a1-ls1u1-l7.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'gelmek' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "آمدن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دادن",
+       "lang": "fa",
+       "why": {
+        "tr": "'دادن' = vermek"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بازی کردن",
+       "lang": "fa",
+       "why": {
+        "tr": "'بازی کردن' = oynamak"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "آمدن = gelmek"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Farsça → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-ls1u1-l7.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "صادر کردن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "ihracat",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "خطا",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "hata",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "پایان",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "bitmek",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "دیدن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "görmek",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "صادر کردن = ihracat; خطا = hata; پایان = bitmek; دیدن = görmek"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-ls1u1-l7.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "وارد کردن",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'وارد کردن' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ithalat",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "serinletmek",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'خنک' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ihracat",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'صادر کردن' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "وارد کردن = ithalat"
+     }
+    },
+    {
+     "id": "a1-ls1u1-l7.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "رفتن",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'رفتن' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "gitmek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "hür",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'آزاد' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "çizmek",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'کشیدن' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "رفتن = gitmek"
+     }
+    },
+    {
+     "id": "a1-ls1u1-l7.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'çıkış' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خروج",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ترجمه",
+       "lang": "fa",
+       "why": {
+        "tr": "'ترجمه' = çeviri"
+       }
+      },
+      {
+       "id": "c",
+       "text": "قدرت",
+       "lang": "fa",
+       "why": {
+        "tr": "'قدرت' = iktidar"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "خروج = çıkış"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: انتخاب کردن, وارد کردن, صادر کردن, خطا, خروج, پایان, آماده, رفتن, آمدن, دیدن"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman (otomatik)",
+   "Langosphere (Idea-atmosphere)"
+  ],
+  "source": "https://github.com/Idea-atmosphere/Langosphere",
+  "license": "mit",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Langosphere listesinden otomatik üretilmiş kelime dersi. Karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

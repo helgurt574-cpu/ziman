@@ -20,6 +20,7 @@ COURSES = {
     'kmr-tr': ('kmr', 'tr', 'kz', {1: 'A1', 2: 'A2'}),
     'en-tr': ('en', 'tr', 'kz', {1: 'A1', 2: 'A2'}),
     'en-fa': ('en', 'fa', 'ls', {1: 'A1', 2: 'A2'}),
+    'tr-fa': ('tr', 'fa', 'ls', {1: 'A1', 2: 'A2'}),
 }
 LANG_NAME = {'tr': {'kmr': 'Kurmancî', 'tr': 'Türkçe', 'fa': 'Farsça'},
              'en': {'kmr': 'Kurmanji', 'tr': 'Turkish', 'fa': 'Persian'},
@@ -114,8 +115,12 @@ def build_course(cid, src, tgt, kind, levels, groups, pool):
     total = 0
     for grp, code in levels.items():
         level = next(l for l in course['levels'] if l['code'] == code)
-        words = [e for e in groups.get(grp, []) if gloss(e, src) != '?']
-        chunks = [c for c in (words[i:i + PER_LESSON] for i in range(0, len(words), PER_LESSON)) if len(c) >= 4]
+        # Yalnız açıklama dilinde karşılığı olan kelimeler (başka dile düşmek dersi karıştırır)
+        words = [e for e in groups.get(grp, []) if src in e['senses'][0]['glosses']]
+        chunks = [words[i:i + PER_LESSON] for i in range(0, len(words), PER_LESSON)]
+        # Son parça küçükse bir öncekine katılır (her alıştırma bölümü dolu olsun)
+        if len(chunks) > 1 and len(chunks[-1]) < 8: chunks[-2] = chunks[-2] + chunks.pop()
+        chunks = [c for c in chunks if len(c) >= 8]
         for ui in range(0, len(chunks), PER_UNIT):
             u_no = ui // PER_UNIT + 1
             uid = f'{cid}.{code.lower()}.{kind}{grp}u{u_no}'
@@ -146,8 +151,9 @@ def make_lesson(cid, src, tgt, kind, T, lid, code, grp, n, words, pool, prev):
     lemmas = ', '.join(e['lemma'] for e in words)
     def others(e, k=2):
         g0 = gloss(e, src).lower()
-        cands = [o for o in pool if o['id'] != e['id'] and o['pos'] == e['pos'] and gloss(o, src).lower() != g0 and o['lemma'] != e['lemma']]
-        if len(cands) < k: cands = [o for o in pool if o['id'] != e['id'] and gloss(o, src).lower() != g0 and o['lemma'] != e['lemma']]
+        pool_src = [o for o in pool if src in o['senses'][0]['glosses']]
+        cands = [o for o in pool_src if o['id'] != e['id'] and o['pos'] == e['pos'] and gloss(o, src).lower() != g0 and o['lemma'] != e['lemma']]
+        if len(cands) < k: cands = [o for o in pool_src if o['id'] != e['id'] and gloss(o, src).lower() != g0 and o['lemma'] != e['lemma']]
         return rnd.sample(cands, k)
     def opt(i, text, lang, why=None):
         o = {'id': 'abcd'[i], 'text': text, 'lang': lang}
@@ -197,7 +203,7 @@ def make_lesson(cid, src, tgt, kind, T, lid, code, grp, n, words, pool, prev):
         sections.append({'id': 'sentences', 'type': 'sentences', 'slot': 'sentences', 'title': L(src, fmt('sentences')),
                          'sentences': [{'id': f'{tag}.s{i}', 'lang': tgt, 'segments': [{'text': x['text']}], 'translations': L(src, x['translations'][src])} for i, (e, x) in enumerate(exs)]})
     # Farsça için klavye zorluğu nedeniyle yazma yerine seçmeli soru
-    write_ex = typed(f'{tag}.type.0', w[4]) if tgt != 'fa' else mc_word(f'{tag}.write.0', w[4], 'writing')
+    write_ex = typed(f'{tag}.type.0', w[4 % len(w)]) if tgt != 'fa' else mc_word(f'{tag}.write.0', w[4 % len(w)], 'writing')
     sections += [
         {'id': 'listening', 'type': 'exercises', 'slot': 'listening', 'title': L(src, fmt('listening')),
          'exercises': [listen(f'{tag}.listen.{i}', e) for i, e in enumerate(w[:2])]},
