@@ -1,0 +1,635 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ckb.a0.u4.l1",
+ "courseId": "en-ckb",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Food: awim dewêt"
+ },
+ "objective": {
+  "en": "Learn food words and the Sorani way of saying 'I want': the person ending goes on the THING you want, and the verb stays دەوێت (is wanted): ئاوم دەوێت."
+ },
+ "outcomes": [
+  {
+   "en": "I know نان، ئاو، شیر، گۆشت، پەنیر، هێلکە، چا."
+  },
+  {
+   "en": "I can say ئاوم دەوێت (I want water) and گۆشتم ناوێت (I don't want meat)."
+  },
+  {
+   "en": "I can say برسیمە (I'm hungry) and تینوومە (I'm thirsty)."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-ckb.a0.u3.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.xwardin",
+  "ckb.nan",
+  "ckb.aw",
+  "ckb.sir",
+  "ckb.gost",
+  "ckb.penir",
+  "ckb.helke",
+  "ckb.ca",
+  "ckb.dewet",
+  "ckb.birsime",
+  "ckb.tinume"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "ـم = my, ـت = your: ناوم، باوکت."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "'Water is wanted by me'"
+   },
+   "paragraphs": [
+    {
+     "en": "نان (nan) bread, ئاو (aw) water, شیر (şîr) milk, گۆشت (goşt) meat, پەنیر (penîr) cheese, هێلکە (hêlke) egg, چا (ça) tea, خواردن (xwardin) food."
+    },
+    {
+     "en": "English builds 'I want water' around the subject I. Sorani builds it around the thing: ئاوم دەوێت (awim dewêt) — roughly 'water-my is wanted'. The ending ـم (me) sits on the object; the verb دەوێت stays the same for everyone. 'You want water': ئاوت دەوێت."
+    },
+    {
+     "en": "Negative: ناوێت replaces دەوێت: گۆشتم ناوێت (I don't want meat). Question: چیت دەوێت؟ (çît dewêt? — what do you want?)."
+    },
+    {
+     "en": "Hungry and thirsty are single words with 'I am' at the end: برسیمە (birsîme), تینوومە (tînûme)."
+    }
+   ],
+   "callout": {
+    "en": "aw-im dewêt ≈ 'water-my is wanted' = I want water"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Food and drink"
+   },
+   "words": [
+    {
+     "entryId": "ckb.xwardin"
+    },
+    {
+     "entryId": "ckb.nan"
+    },
+    {
+     "entryId": "ckb.aw"
+    },
+    {
+     "entryId": "ckb.sir"
+    },
+    {
+     "entryId": "ckb.gost"
+    },
+    {
+     "entryId": "ckb.penir"
+    },
+    {
+     "entryId": "ckb.helke"
+    },
+    {
+     "entryId": "ckb.ca"
+    },
+    {
+     "entryId": "ckb.dewet"
+    },
+    {
+     "entryId": "ckb.birsime"
+    },
+    {
+     "entryId": "ckb.tinume"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "At breakfast"
+   },
+   "sentences": [
+    {
+     "id": "ecfd.cit",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "چی",
+       "role": "question"
+      },
+      {
+       "text": "ت",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "دەوێت",
+       "role": "verb"
+      },
+      {
+       "text": "؟"
+      }
+     ],
+     "translations": {
+      "en": "What do you want?"
+     },
+     "literal": {
+      "en": "what-your is wanted?"
+     }
+    },
+    {
+     "id": "ecfd.ca",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "چا",
+       "role": "object"
+      },
+      {
+       "text": "م",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "دەوێت",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I want tea."
+     },
+     "literal": {
+      "en": "tea-my is wanted."
+     }
+    },
+    {
+     "id": "ecfd.gost",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "گۆشت",
+       "role": "object"
+      },
+      {
+       "text": "م",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ناوێت",
+       "role": "negation"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I don't want meat."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening / reading"
+   },
+   "exercises": [
+    {
+     "id": "ecfd.listen.tinu",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen (or read). Which one?"
+     },
+     "audio": {
+      "text": "تینوومە",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تینوومە",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "برسیمە",
+       "lang": "ckb",
+       "why": {
+        "en": "برسیمە = I'm hungry."
+       }
+      },
+      {
+       "id": "c",
+       "text": "چام دەوێت",
+       "lang": "ckb",
+       "why": {
+        "en": "That is 'I want tea'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "تینوومە = I'm thirsty."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ecfd.read.bread",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'I want bread.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نانم دەوێت.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "نانت دەوێت.",
+       "lang": "ckb",
+       "why": {
+        "en": "ـت = you: 'You want bread'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "من دەوێت نان.",
+       "lang": "ckb",
+       "why": {
+        "en": "English order; the ending goes on the thing: نانم."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "nanim dewêt."
+     }
+    },
+    {
+     "id": "ecfd.read.neg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'I don't want milk.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شیرم ناوێت.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "شیرم دەوێت.",
+       "lang": "ckb",
+       "why": {
+        "en": "That is 'I want milk'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "نا شیرم دەوێت.",
+       "lang": "ckb",
+       "why": {
+        "en": "Negation goes on the verb: ناوێت."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "şîrim nawêt."
+     }
+    },
+    {
+     "id": "ecfd.translit.helke",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "prompt": {
+      "en": "Write it in Latin letters."
+     },
+     "answers": [
+      "hêlke",
+      "helke"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ê"
+     ],
+     "explanation": {
+      "en": "ه + ێ + ل + ک + ە = hêlke (egg)."
+     },
+     "stimulus": {
+      "text": "هێلکە",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "No Sorani audio yet: say what you want for breakfast with the transliteration and record it."
+   },
+   "prompts": [
+    {
+     "text": "برسیمە. نان و پەنیر و چام دەوێت.",
+     "lang": "ckb",
+     "translation": {
+      "en": "birsîme. nan û penîr û çam dewêt. (I'm hungry. I want bread, cheese and tea.)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ecfd.tt.water",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "'I want water.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ئاوم دەوێت.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ئاو دەوێت.",
+       "lang": "ckb",
+       "why": {
+        "en": "Missing ـم: who wants it?"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ئاوم ناوێت.",
+       "lang": "ckb",
+       "why": {
+        "en": "That is 'I don't want water'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "awim dewêt."
+     },
+     "stimulus": {
+      "text": "I want water.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Sorani → English"
+   },
+   "exercises": [
+    {
+     "id": "ecfd.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "نان",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "bread",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "گۆشت",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "meat",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "پەنیر",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "cheese",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "هێلکە",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "egg",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "bread, meat, cheese, egg."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ecfd.a.cit",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "چیت دەوێت؟ means…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "What do you want?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "How are you?",
+       "lang": "en",
+       "why": {
+        "en": "That is چۆنی؟"
+       }
+      },
+      {
+       "id": "c",
+       "text": "What's your name?",
+       "lang": "en",
+       "why": {
+        "en": "That is ناوت چییە؟"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "What do you want?"
+     }
+    },
+    {
+     "id": "ecfd.a.where",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "In ئاوم دەوێت, where is 'I'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "the ـم on ئاو",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "in دەوێت",
+       "lang": "en",
+       "why": {
+        "en": "دەوێت is the same for everyone."
+       }
+      },
+      {
+       "id": "c",
+       "text": "there is no 'I'",
+       "lang": "en",
+       "why": {
+        "en": "It is the ـم."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "aw-im."
+     }
+    },
+    {
+     "id": "ecfd.a.hungry",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "برسیمە means 'I'm thirsty'."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: برسیمە = I'm hungry; تینوومە = I'm thirsty."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "نان · ئاو · شیر · گۆشت · پەنیر · هێلکە · چا"
+    },
+    {
+     "en": "ئاوم دەوێت · گۆشتم ناوێت · چیت دەوێت؟"
+    },
+    {
+     "en": "برسیمە · تینوومە"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "The دەوێت construction (clitic on the object), ناوێت and the spellings برسیمە / تینوومە must be checked by a native Sorani speaker."
+ }
+}
