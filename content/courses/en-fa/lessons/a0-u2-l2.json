@@ -1,0 +1,614 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a0.u2.l2",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Numbers 1–10 and Persian digits"
+ },
+ "objective": {
+  "en": "Count from 1 to 10 in Persian, read the digits ۱–۱۰ and use number + singular noun."
+ },
+ "outcomes": [
+  {
+   "en": "I can count یک … ده."
+  },
+  {
+   "en": "I can read ۱ ۲ ۳ ۴ ۵ ۶ ۷ ۸ ۹ ۱۰."
+  },
+  {
+   "en": "I know the noun stays singular after a number: سه کتاب."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-fa.a0.u2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.num.1",
+  "fa.num.2",
+  "fa.num.3",
+  "fa.num.4",
+  "fa.num.5",
+  "fa.num.6",
+  "fa.num.7",
+  "fa.num.8",
+  "fa.num.9",
+  "fa.num.10"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From the last lesson"
+   },
+   "points": [
+    {
+     "en": "سلام، خوبی؟ — خوبم، ممنون."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "One to ten — family resemblance"
+   },
+   "paragraphs": [
+    {
+     "en": "یک yek 1 · دو do 2 · سه se 3 · چهار čahâr 4 · پنج panj 5 · شش šeš 6 · هفت haft 7 · هشت hašt 8 · نه noh 9 · ده dah 10."
+    },
+    {
+     "en": "Persian and English are Indo-European cousins: do ~ two, se ~ three, šeš ~ six, haft ~ seven (Greek hepta), hašt ~ eight, noh ~ nine (Latin novem), dah ~ ten (Latin decem), panj ~ Greek penta."
+    },
+    {
+     "en": "Persian digits: ۱ ۲ ۳ ۴ ۵ ۶ ۷ ۸ ۹ ۱۰. ۴ ۵ ۶ look different from the Arabic forms ٤ ٥ ٦. Numbers are written left to right even inside right-to-left text."
+    },
+    {
+     "en": "The noun stays singular after a number: سه کتاب (se ketâb) = three books (lit. three book)."
+    },
+    {
+     "en": "Careful: نه can be noh (nine) or na (no). Context decides."
+    }
+   ],
+   "callout": {
+    "en": "haft ~ hepta ~ seven · dah ~ decem ~ ten"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Numbers"
+   },
+   "words": [
+    {
+     "entryId": "fa.num.1"
+    },
+    {
+     "entryId": "fa.num.2"
+    },
+    {
+     "entryId": "fa.num.3"
+    },
+    {
+     "entryId": "fa.num.4"
+    },
+    {
+     "entryId": "fa.num.5"
+    },
+    {
+     "entryId": "fa.num.6"
+    },
+    {
+     "entryId": "fa.num.7"
+    },
+    {
+     "entryId": "fa.num.8"
+    },
+    {
+     "entryId": "fa.num.9"
+    },
+    {
+     "entryId": "fa.num.10"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Number + noun"
+   },
+   "sentences": [
+    {
+     "id": "efn.se-ketab",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "سه",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "کتاب",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "en": "three books"
+     },
+     "literal": {
+      "en": "three book"
+     }
+    },
+    {
+     "id": "efn.do-dust",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "دو",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "دوست",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "en": "two friends"
+     },
+     "literal": {
+      "en": "two friend"
+     }
+    },
+    {
+     "id": "efn.dah-gol",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "ده",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "گل",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "en": "ten flowers"
+     },
+     "literal": {
+      "en": "ten flower"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "efn.listen.hast",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which number?"
+     },
+     "audio": {
+      "text": "هشت",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هشت",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "هفت",
+       "lang": "fa",
+       "why": {
+        "en": "هفت = seven; you heard hašt (eight)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "شش",
+       "lang": "fa",
+       "why": {
+        "en": "شش = six."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "هشت = eight."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "efn.read.digit4",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "en": "Which word is ۴?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "چهار",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پنج",
+       "lang": "fa",
+       "why": {
+        "en": "پنج = ۵."
+       }
+      },
+      {
+       "id": "c",
+       "text": "شش",
+       "lang": "fa",
+       "why": {
+        "en": "شش = ۶."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "۴ = چهار = 4."
+     },
+     "stimulus": {
+      "text": "۴",
+      "lang": "fa"
+     }
+    },
+    {
+     "id": "efn.translit.panj",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "prompt": {
+      "en": "Write it in Latin letters."
+     },
+     "answers": [
+      "panj"
+     ],
+     "nearMisses": [
+      {
+       "answer": "penj",
+       "why": {
+        "en": "Persian short a: panj."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "en": "پ + ن + ج = panj; the short a is not written."
+     },
+     "stimulus": {
+      "text": "پنج",
+      "lang": "fa"
+     }
+    },
+    {
+     "id": "efn.build.do",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "fa",
+     "prompt": {
+      "en": "Write 'two': do."
+     },
+     "tiles": [
+      "و",
+      "د",
+      "ذ",
+      "ه"
+     ],
+     "answers": [
+      [
+       "د",
+       "و"
+      ]
+     ],
+     "explanation": {
+      "en": "د + و = دو. ذ is z."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Listen, count to ten and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "یک، دو، سه، چهار، پنج، شش، هفت، هشت، نه، ده",
+     "lang": "fa",
+     "translation": {
+      "en": "yek, do, se, čahâr, panj, šeš, haft, hašt, noh, dah"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "efn.tt.three-books",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'three books'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سه کتاب",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سه کتاب‌ها",
+       "lang": "fa",
+       "why": {
+        "en": "No plural after a number."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سه کتابی",
+       "lang": "fa",
+       "why": {
+        "en": "No ending needed: سه کتاب."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سه + کتاب (singular)."
+     },
+     "stimulus": {
+      "text": "three books",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "efn.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "یک",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "one",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "سه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "three",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "هفت",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "seven",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "ده",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "ten",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "one, three, seven, ten."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "efn.a.digit5",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "en": "Which is the Persian digit 5?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "۵",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "٥",
+       "lang": "fa",
+       "why": {
+        "en": "That is the Arabic form."
+       }
+      },
+      {
+       "id": "c",
+       "text": "۶",
+       "lang": "fa",
+       "why": {
+        "en": "۶ = 6."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "۵ = 5."
+     }
+    },
+    {
+     "id": "efn.a.nine",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'nine'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ده",
+       "lang": "fa",
+       "why": {
+        "en": "ده = ten."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دو",
+       "lang": "fa",
+       "why": {
+        "en": "دو = two."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نه = noh = 9 (cf. novem)."
+     }
+    },
+    {
+     "id": "efn.a.plural",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In Persian, a noun after a number takes the plural ending ـها."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: سه کتاب."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "یک دو سه چهار پنج شش هفت هشت نه ده"
+    },
+    {
+     "en": "۱–۱۰; ۴ ۵ ۶ are Persian forms"
+    },
+    {
+     "en": "Number + singular noun: سه کتاب"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Cognate claims and the distractor سه کتابی should be checked by a Persian teacher."
+ }
+}
