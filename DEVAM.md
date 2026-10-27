@@ -173,10 +173,14 @@
 ## Döngü turu 46 (2026-10-27)
 - kmr-ckb ve ckb-kmr: lokanta + günler. Ara sıra zaman aşımına düşen 'sayfalar arasında serbestçe atlanır' testine bekleme süreleri eklendi. 179 ders. Testler 262/262 + 9/9.
 
+## Döngü turu 47 (2026-10-27)
+- kmr-ckb ve ckb-kmr: saat (u5.l2). **15 kursun hepsinde A0 ünite 1–5 tamam.**
+- İlk A1 dersi: tr-kmr.a1.u1.l1 (şimdiki zaman, günlük fiiller; kmr sözlüğüne 6 fiil). tr-kmr A1 seviyesi `partial`. 182 ders. Testler 265/265 + 9/9.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Sıradaki turlar: (a) kmr-ckb / ckb-kmr saat (u5.l2) — böylece 15 kursun hepsi A0 ünite 1–5; (b) A1 üniteleri (geçmiş zaman, yol sorma, alışveriş); (c) dil uzmanı incelemesi için açık noktalar listesi (öncelik: Soranî açıklamalı ckb-kmr).
+3. Sıradaki turlar: (a) tr-kmr A1 ünite 1'i bitirmek (yer bildiren hâl -ê/-a, yol sorma) ve şimdiki zaman dersini kmr-tr, en-kmr kurslarına uyarlamak; (b) diğer kurslarda A1 şimdiki zaman (Türkçe -iyor, Soranî دە-, Farsça می‌, Arapça muzari); (c) dil uzmanı incelemesi için açık noktalar listesi (öncelik: Soranî açıklamalı ckb-kmr).
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.

@@ -164,7 +164,8 @@ describe('ekranlar ve erişilebilirlik', () => {
   it('içeriği olmayan seviyeler tamamlanmış gibi gösterilmez', async () => {
     const { view } = await startWith('tr', 'tr', 'tr-kmr', '#/course/tr-kmr');
     await screen.findByRole('heading', { level: 1 });
-    expect(view.container.querySelectorAll('.level-planned')).toHaveLength(6);
+    // A1 kısmen hazır (tr-kmr); A2–C2 planlı.
+    expect(view.container.querySelectorAll('.level-planned')).toHaveLength(5);
     expect(view.container.querySelectorAll('.node-completed')).toHaveLength(0);
   });
 });
