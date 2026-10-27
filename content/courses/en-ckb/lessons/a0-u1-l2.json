@@ -1,0 +1,644 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ckb.a0.u1.l2",
+ "courseId": "en-ckb",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Sorani vowels"
+ },
+ "objective": {
+  "en": "Learn how Sorani writes its vowels, tell ێ from ی and و from وو, and notice the one vowel that is never written."
+ },
+ "outcomes": [
+  {
+   "en": "I can read ە (e), ێ (ê), ی (î/y), و (u/w), وو (û), ۆ (o)."
+  },
+  {
+   "en": "I know شێر (lion) and شیر (milk) differ by one vowel."
+  },
+  {
+   "en": "I know the short 'i' is not written: کچ = kiç."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ckb.a0.u1.l1"
+ ],
+ "targetLetters": [
+  "ckb-e",
+  "ckb-ee",
+  "ckb-y",
+  "ckb-s",
+  "ckb-t",
+  "ckb-k",
+  "ckb-cc"
+ ],
+ "targetWords": [
+  "ckb.sew",
+  "ckb.sew-apple",
+  "ckb.ser",
+  "ckb.sir",
+  "ckb.dur",
+  "ckb.kur",
+  "ckb.dost",
+  "ckb.kic"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Right to left; ا د ر ڕ ز ژ و ۆ ە never join left."
+    },
+    {
+     "en": "Words starting with a vowel begin with ئ."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Vowels are written — except one"
+   },
+   "paragraphs": [
+    {
+     "en": "Sorani writes almost every vowel with a letter, so a written word tells you how to pronounce it."
+    },
+    {
+     "en": "ە = short e (as in 'bed'); ێ = long ê (like 'a' in 'late', without the glide); ی = long î ('ee' in 'see') or the consonant y; و = short u ('book') or w; وو = long û ('food'); ۆ = o."
+    },
+    {
+     "en": "The exception: a short, central 'i' (Kurdish 'bizroke') is never written. کچ is read 'kiç' (girl). You learn it word by word."
+    }
+   ],
+   "callout": {
+    "en": "ی and و do double duty: vowel or consonant depending on position."
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "en": "Letters"
+   },
+   "letters": [
+    {
+     "letterId": "ckb-e",
+     "relation": "similar",
+     "note": {
+      "en": "Short e as in 'bed': شەو (şew, night). Non-joining; don't confuse with ه."
+     },
+     "words": [
+      "ckb.sew"
+     ]
+    },
+    {
+     "letterId": "ckb-ee",
+     "relation": "similar",
+     "note": {
+      "en": "Long ê: ی with a small v below — سێو (sêw, apple), شێر (şêr, lion)."
+     },
+     "words": [
+      "ckb.sew-apple",
+      "ckb.ser"
+     ]
+    },
+    {
+     "letterId": "ckb-y",
+     "relation": "similar",
+     "note": {
+      "en": "Long î as in 'see': شیر (şîr, milk); or y as in 'yes'."
+     },
+     "words": [
+      "ckb.sir"
+     ]
+    },
+    {
+     "letterId": "ckb-s",
+     "relation": "same",
+     "note": {
+      "en": "s as in 'sun'. ش is the three-dotted 'sh'."
+     },
+     "words": [
+      "ckb.sew-apple"
+     ]
+    },
+    {
+     "letterId": "ckb-t",
+     "relation": "same",
+     "note": {
+      "en": "t; two dots above: دۆست (dost, friend)."
+     },
+     "words": [
+      "ckb.dost"
+     ]
+    },
+    {
+     "letterId": "ckb-k",
+     "relation": "same",
+     "note": {
+      "en": "k, written ک (not Arabic ك)."
+     },
+     "words": [
+      "ckb.kur",
+      "ckb.kic"
+     ]
+    },
+    {
+     "letterId": "ckb-cc",
+     "relation": "same",
+     "note": {
+      "en": "ch as in 'church'; three dots below: کچ."
+     },
+     "words": [
+      "ckb.kic"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anatomy",
+   "type": "word_anatomy",
+   "slot": "audio",
+   "title": {
+    "en": "From letters to words"
+   },
+   "intro": {
+    "en": "Read right to left; notice which letter writes each vowel."
+   },
+   "words": [
+    {
+     "entryId": "ckb.sew-apple",
+     "letters": [
+      "ckb-s",
+      "ckb-ee",
+      "ckb-w"
+     ],
+     "note": {
+      "en": "s + ê + w"
+     }
+    },
+    {
+     "entryId": "ckb.dur",
+     "letters": [
+      "ckb-d",
+      "ckb-w",
+      "ckb-w",
+      "ckb-r"
+     ],
+     "note": {
+      "en": "Two و = long û: dûr (far)"
+     }
+    },
+    {
+     "entryId": "ckb.kic",
+     "letters": [
+      "ckb-k",
+      "ckb-cc"
+     ],
+     "note": {
+      "en": "Only two letters — read 'kiç'."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ckb.sew"
+    },
+    {
+     "entryId": "ckb.sew-apple"
+    },
+    {
+     "entryId": "ckb.ser",
+     "note": {
+      "en": "şêr (lion) vs şîr (milk): one vowel apart."
+     }
+    },
+    {
+     "entryId": "ckb.sir"
+    },
+    {
+     "entryId": "ckb.dur"
+    },
+    {
+     "entryId": "ckb.kur"
+    },
+    {
+     "entryId": "ckb.dost",
+     "note": {
+      "en": "Cf. Persian/Turkish 'dost', friend."
+     }
+    },
+    {
+     "entryId": "ckb.kic"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ecc2.listen.sir",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "شیر",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شیر",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "شێر",
+       "lang": "ckb",
+       "why": {
+        "en": "That is şêr (lion) with the long ê."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "شیر = şîr = milk."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ecc2.read.ser",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "en": "How is it read, and what does it mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "şêr — lion",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "şîr — milk",
+       "lang": "en",
+       "why": {
+        "en": "The middle letter has a small v: ێ = ê. Milk is written with ی."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şer — evil",
+       "lang": "en",
+       "why": {
+        "en": "A short e would be ە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ش + ێ + ر = şêr."
+     },
+     "stimulus": {
+      "text": "شێر",
+      "lang": "ckb"
+     }
+    },
+    {
+     "id": "ecc2.translit.dur",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "prompt": {
+      "en": "Write it in Latin letters."
+     },
+     "answers": [
+      "dûr",
+      "dur"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ê",
+      "î",
+      "û"
+     ],
+     "explanation": {
+      "en": "وو = long û: dûr (far)."
+     },
+     "stimulus": {
+      "text": "دوور",
+      "lang": "ckb"
+     }
+    },
+    {
+     "id": "ecc2.build.sew",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "ckb",
+     "prompt": {
+      "en": "Write 'night' (şew)."
+     },
+     "tiles": [
+      "و",
+      "ش",
+      "ە",
+      "ێ",
+      "س"
+     ],
+     "answers": [
+      [
+       "ش",
+       "ە",
+       "و"
+      ]
+     ],
+     "explanation": {
+      "en": "ش + ە + و. ێ would be long ê; س is s."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Use the transliteration if there is no Sorani voice, and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "شێر — شیر",
+     "lang": "ckb",
+     "translation": {
+      "en": "şêr (lion) — şîr (milk)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ecc2.tt.sir",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is the Sorani word?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شیر",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "شێر",
+       "lang": "ckb",
+       "why": {
+        "en": "That is 'lion'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "شير",
+       "lang": "ar",
+       "why": {
+        "en": "Written with Arabic ي (two dots below). Sorani uses ی."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "milk = شیر."
+     },
+     "stimulus": {
+      "text": "milk",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Sorani → English"
+   },
+   "exercises": [
+    {
+     "id": "ecc2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match the pairs."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "سێو",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "apple",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "شەو",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "night",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "کوڕ",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "boy",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دۆست",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "friend",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "apple, night, boy, friend."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "ecc2.a.hidden",
+     "type": "true_false",
+     "skill": "reading",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In Sorani every vowel, including short i, is written."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: short i is not written (کچ = kiç)."
+     }
+    },
+    {
+     "id": "ecc2.a.uu",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "en": "How is long û written?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "وو",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ۆ",
+       "lang": "ckb",
+       "why": {
+        "en": "ۆ is o."
+       }
+      },
+      {
+       "id": "c",
+       "text": "و",
+       "lang": "ckb",
+       "why": {
+        "en": "A single و is short u or w."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "وو = û."
+     }
+    },
+    {
+     "id": "ecc2.a.dost",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "prompt": {
+      "en": "Write it in Latin letters."
+     },
+     "answers": [
+      "dost"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "د + ۆ + س + ت = dost."
+     },
+     "stimulus": {
+      "text": "دۆست",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "ە e · ێ ê · ی î/y · و u/w · وو û · ۆ o · ا a."
+    },
+    {
+     "en": "Short i is unwritten."
+    },
+    {
+     "en": "Sorani uses ک and ی, not Arabic ك ي."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman content team (AI-assisted draft)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Bizroke explanation and English vowel analogies need review by a Sorani teacher."
+ }
+}

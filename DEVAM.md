@@ -25,10 +25,14 @@
 - Arapça alfabe: ة, آ, أ, إ eklendi.
 - Testler: 107/107 birim+bileşen, 9/9 e2e. Hâlâ commit yok.
 
+## A0 alfabe üniteleri tamam (2026-10-27)
+- 36 ders / 11 kurs; 11 kursun hepsinde hedef alfabe tam. Testler 115/115 + 9/9 e2e.
+- Git: ilk commit 1c9f706; bu tur ikinci commit.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. 2. aşama devamı: en-ckb/en-ar/en-fa 2-4. dersler (alfabeyi tamamlamak); kalan 19 yön için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
+3. Kalan 19 yön (ar/fa/ckb/kmr kaynaklı kurslar); A1 üniteleri (selamlaşma, tanışma, sayılar) — önce tr-kmr ve en-kmr için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.

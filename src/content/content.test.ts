@@ -49,13 +49,12 @@ describe('yerleşik içerik', () => {
     expect([...targets].sort()).toEqual(['ar', 'ckb', 'en', 'fa', 'kmr', 'tr']);
   });
 
-  it('alfabe ünitesi tamamlanan kurslar hedef alfabenin tamamını öğretir', async () => {
+  it('hazır her kurs hedef alfabenin tamamını öğretir', async () => {
     const { alphabetCoverage } = await import('../lib/coverage');
     expect(alphabetCoverage(bundle.courses.get('tr-kmr')!, bundle)).toMatchObject({ taught: 31, total: 31, missing: [] });
     expect(alphabetCoverage(bundle.courses.get('kmr-tr')!, bundle)).toMatchObject({ taught: 29, total: 29, missing: [] });
-    // A0 alfabe ünitesi tamamlanan kurslar hedef alfabenin tamamını öğretir
-    const complete = ['tr-kmr', 'kmr-tr', 'tr-ckb', 'ar-en', 'tr-ar', 'tr-fa', 'en-kmr', 'en-tr'];
-    for (const c of [...bundle.courses.values()].filter((x) => complete.includes(x.id))) {
+    // Hazır her kurs hedef alfabenin tamamını öğretir
+    for (const c of bundle.courses.values()) {
       const cov = alphabetCoverage(c, bundle)!;
       expect(cov.missing, c.id).toEqual([]);
     }

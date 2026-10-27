@@ -83,9 +83,9 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | 2. Long and short vowels, q, w | e/ê, i/î, u/û (kur ≠ kûr), q, w, kalan ünsüzler | **31/31** |
 | İngilizce → Türkçe | 1. Six special letters | c ç ş ğ ı ö ü, İ/I büyük harfleri | |
 | | 2. The other letters and vowel harmony | kalan 20 harf, -lar/-ler | **29/29** |
-| İngilizce → Soranî | 1. Right to left | yön, bitişme, ilk harfler | 11/33 |
-| İngilizce → Arapça | 1. First letters and vowel marks | harekeler, noktalar, ث = th (think) | 7/33 |
-| İngilizce → Farsça | 1. First steps | yazılmayan kısa ünlüler, پ, pajamas = pâ + jâme | 8/32 |
+| İngilizce → Soranî | 1–4 | yön ve bitişme; ünlüler; boğaz sesleri ve ڵ ('full'daki kalın l); son harfler ve ilk cümle | **33/33** |
+| İngilizce → Arapça | 1–4 | harekeler; ج ح خ / د ذ ر ز (ذ = 'this'); kalın sesler; hemze, ة, güneş/ay harfleri (algebra, as-salāmu ʿalaykum) | **33/33** |
+| İngilizce → Farsça | 1–3 | yazılmayan kısa ünlüler, pajamas; چ ژ گ, شاه/checkmate, bazaar; aynı sesi yazan harfler | **32/32** |
 
 İngilizce kaynaklı kurslar İngilizce konuşan öğrencinin bakış açısıyla yazıldı (İngilizce yazım alışkanlıklarının yarattığı tuzaklar, İngilizcedeki Farsça/Arapça alıntılar); Türkçe kaynaklı kursların çevirisi değildir.
 

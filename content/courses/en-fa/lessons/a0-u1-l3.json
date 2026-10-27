@@ -1,0 +1,798 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a0.u1.l3",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Several letters, one sound — and the last letters"
+ },
+ "objective": {
+  "en": "Learn the letter families that share one sound in Persian (s, z, t, h, gh), plus ج خ ع ف, and complete the alphabet."
+ },
+ "outcomes": [
+  {
+   "en": "I know ث س ص all read s, and ذ ز ض ظ all read z."
+  },
+  {
+   "en": "I know these extra letters mostly appear in words borrowed from Arabic."
+  },
+  {
+   "en": "I know all 32 Persian letters."
+  }
+ ],
+ "estimatedMinutes": 30,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-fa.a0.u1.l2"
+ ],
+ "targetLetters": [
+  "fa-se",
+  "fa-sad",
+  "fa-zal",
+  "fa-zad",
+  "fa-za",
+  "fa-ta",
+  "fa-he",
+  "fa-gh",
+  "fa-q",
+  "fa-ain",
+  "fa-j",
+  "fa-kh",
+  "fa-f"
+ ],
+ "targetWords": [
+  "fa.sobh",
+  "fa.sabet",
+  "fa.zorrat",
+  "fa.zaif",
+  "fa.zohr",
+  "fa.tala",
+  "fa.hammam",
+  "fa.ghaza",
+  "fa.ghand",
+  "fa.eshgh",
+  "fa.jan",
+  "fa.khub",
+  "fa.farda"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "چ ژ گ; Persian ک/ی; این ... است."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "One sound, several letters"
+   },
+   "paragraphs": [
+    {
+     "en": "Persian borrowed many Arabic words together with their Arabic spelling. Persian doesn't distinguish some Arabic sounds, so several letters now share one sound — much like English 'c', 'k' and 'ck' all spell /k/."
+    },
+    {
+     "en": "s: ث س ص — z: ذ ز ض ظ — t: ت ط — h: ح ه — gh: غ ق (in Iranian Persian both are a deep, throaty g/gh)."
+    },
+    {
+     "en": "ع is usually just a slight catch or nothing at all: عشق (ešq, love). ج is the j of 'jam', خ the ch of 'loch', ف an f."
+    }
+   ],
+   "callout": {
+    "en": "Spelling tip: if a Persian word comes from Arabic, it may use one of these 'extra' letters. You learn which, word by word — exactly as with English spelling."
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "en": "Letters"
+   },
+   "letters": [
+    {
+     "letterId": "fa-se",
+     "relation": "similar",
+     "note": {
+      "en": "Read s (not th as in Arabic): ثابت (sâbet, fixed)."
+     },
+     "words": [
+      "fa.sabet"
+     ]
+    },
+    {
+     "letterId": "fa-sad",
+     "relation": "similar",
+     "note": {
+      "en": "Read s: صبح (sobh, morning)."
+     },
+     "words": [
+      "fa.sobh"
+     ]
+    },
+    {
+     "letterId": "fa-zal",
+     "relation": "similar",
+     "note": {
+      "en": "Read z: ذرت (zorrat, corn)."
+     },
+     "words": [
+      "fa.zorrat"
+     ]
+    },
+    {
+     "letterId": "fa-zad",
+     "relation": "similar",
+     "note": {
+      "en": "Read z: ضعیف (za'if, weak)."
+     },
+     "words": [
+      "fa.zaif"
+     ]
+    },
+    {
+     "letterId": "fa-za",
+     "relation": "similar",
+     "note": {
+      "en": "Read z: ظهر (zohr, noon)."
+     },
+     "words": [
+      "fa.zohr"
+     ]
+    },
+    {
+     "letterId": "fa-ta",
+     "relation": "similar",
+     "note": {
+      "en": "Read t: طلا (talâ, gold)."
+     },
+     "words": [
+      "fa.tala"
+     ]
+    },
+    {
+     "letterId": "fa-he",
+     "relation": "similar",
+     "note": {
+      "en": "Read h: حمام (hammâm, bath)."
+     },
+     "words": [
+      "fa.hammam"
+     ]
+    },
+    {
+     "letterId": "fa-gh",
+     "relation": "new",
+     "note": {
+      "en": "Deep, throaty g/gh: غذا (ğazâ, food)."
+     },
+     "words": [
+      "fa.ghaza"
+     ]
+    },
+    {
+     "letterId": "fa-q",
+     "relation": "new",
+     "note": {
+      "en": "Same sound as غ: قند (ğand, sugar lump)."
+     },
+     "words": [
+      "fa.ghand"
+     ]
+    },
+    {
+     "letterId": "fa-ain",
+     "relation": "different",
+     "note": {
+      "en": "A slight catch or silent: عشق (ešq, love)."
+     },
+     "words": [
+      "fa.eshgh"
+     ]
+    },
+    {
+     "letterId": "fa-j",
+     "relation": "same",
+     "note": {
+      "en": "j as in 'jam': جان (jân, soul, dear)."
+     },
+     "words": [
+      "fa.jan"
+     ]
+    },
+    {
+     "letterId": "fa-kh",
+     "relation": "new",
+     "note": {
+      "en": "ch of 'loch': خوب (xub, good)."
+     },
+     "words": [
+      "fa.khub"
+     ]
+    },
+    {
+     "letterId": "fa-f",
+     "relation": "same",
+     "note": {
+      "en": "f: فردا (fardâ, tomorrow)."
+     },
+     "words": [
+      "fa.farda"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anatomy",
+   "type": "word_anatomy",
+   "slot": "audio",
+   "title": {
+    "en": "From letters to words"
+   },
+   "intro": {
+    "en": "Read right to left."
+   },
+   "words": [
+    {
+     "entryId": "fa.sobh",
+     "letters": [
+      "fa-sad",
+      "fa-b",
+      "fa-he"
+     ],
+     "note": {
+      "en": "s(o)bh: ص = s, ح = h."
+     }
+    },
+    {
+     "entryId": "fa.eshgh",
+     "letters": [
+      "fa-ain",
+      "fa-sh",
+      "fa-q"
+     ],
+     "note": {
+      "en": "ešq: love."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.sobh"
+    },
+    {
+     "entryId": "fa.sabet"
+    },
+    {
+     "entryId": "fa.zorrat"
+    },
+    {
+     "entryId": "fa.zaif"
+    },
+    {
+     "entryId": "fa.zohr"
+    },
+    {
+     "entryId": "fa.tala"
+    },
+    {
+     "entryId": "fa.hammam"
+    },
+    {
+     "entryId": "fa.ghaza"
+    },
+    {
+     "entryId": "fa.ghand"
+    },
+    {
+     "entryId": "fa.eshgh"
+    },
+    {
+     "entryId": "fa.jan",
+     "note": {
+      "en": "Used affectionately after names: Maryam-jân."
+     }
+    },
+    {
+     "entryId": "fa.khub"
+    },
+    {
+     "entryId": "fa.farda"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Sentences"
+   },
+   "sentences": [
+    {
+     "id": "s.en-fa.sobh",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "صبح",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بخیر",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "en": "Good morning (sobh bexeyr)"
+     },
+     "literal": {
+      "en": "morning with-good"
+     }
+    },
+    {
+     "id": "s.en-fa.khub",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "خوب",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "This is good. (in xub ast)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ef3.listen.farda",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "فردا",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فردا",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "غذا",
+       "lang": "fa",
+       "why": {
+        "en": "That is ğazâ (food)."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "فردا = fardâ = tomorrow."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ef3.read.s",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "en": "Which letter is NOT read 's' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ش",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ث",
+       "lang": "fa",
+       "why": {
+        "en": "ث is read s."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ص",
+       "lang": "fa",
+       "why": {
+        "en": "ص is read s."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ش = sh."
+     }
+    },
+    {
+     "id": "ef3.translit.khub",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "prompt": {
+      "en": "Write it in Latin letters."
+     },
+     "answers": [
+      "xub",
+      "khub",
+      "khoob",
+      "xûb"
+     ],
+     "nearMisses": [
+      {
+       "answer": "hub",
+       "why": {
+        "en": "It starts with the rough خ (loch)."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "en": "خ + و + ب = xub (good)."
+     },
+     "stimulus": {
+      "text": "خوب",
+      "lang": "fa"
+     }
+    },
+    {
+     "id": "ef3.build.jan",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "fa",
+     "prompt": {
+      "en": "Write jân (soul, dear)."
+     },
+     "tiles": [
+      "ن",
+      "ا",
+      "ج",
+      "چ"
+     ],
+     "answers": [
+      [
+       "ج",
+       "ا",
+       "ن"
+      ]
+     ],
+     "explanation": {
+      "en": "ج + ا + ن. چ is ch."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Listen, repeat and record."
+   },
+   "prompts": [
+    {
+     "text": "صبح بخیر",
+     "lang": "fa",
+     "translation": {
+      "en": "sobh bexeyr — Good morning"
+     }
+    },
+    {
+     "text": "این خوب است.",
+     "lang": "fa",
+     "translation": {
+      "en": "in xub ast — This is good."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "ef3.tt.morning",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which spelling of 'morning' is right?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صبح",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سبح",
+       "lang": "fa",
+       "why": {
+        "en": "Same sound, but this word is spelled with ص."
+       }
+      },
+      {
+       "id": "c",
+       "text": "صبه",
+       "lang": "fa",
+       "why": {
+        "en": "The final h is ح here."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "morning = صبح."
+     },
+     "stimulus": {
+      "text": "morning",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "ef3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match the pairs."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "عشق",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "love",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "حمام",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "bath",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "خوب",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "good",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "فردا",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "tomorrow",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "love, bath, good, tomorrow."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "ef3.a.z",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "en": "Which family is read z in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ذ ز ض ظ",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ث س ص",
+       "lang": "fa",
+       "why": {
+        "en": "These are s."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ت ط",
+       "lang": "fa",
+       "why": {
+        "en": "These are t."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "z family."
+     }
+    },
+    {
+     "id": "ef3.a.th",
+     "type": "true_false",
+     "skill": "reading",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Persian ث is pronounced 'th', as in Arabic."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: it is read s."
+     }
+    },
+    {
+     "id": "ef3.a.jan",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "What does it mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "soul, dear",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "market",
+       "lang": "en",
+       "why": {
+        "en": "Market is بازار."
+       }
+      },
+      {
+       "id": "c",
+       "text": "king",
+       "lang": "en",
+       "why": {
+        "en": "King is شاه."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "جان = jân."
+     },
+     "stimulus": {
+      "text": "جان",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "All 32 Persian letters done."
+    },
+    {
+     "en": "s: ث س ص · z: ذ ز ض ظ · t: ت ط · h: ح ه · gh: غ ق."
+    },
+    {
+     "en": "Like English c/k/ck: learn spellings word by word."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman content team (AI-assisted draft)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Sound mergers (غ/ق), ع description and transliterations need review by a Persian teacher."
+ }
+}

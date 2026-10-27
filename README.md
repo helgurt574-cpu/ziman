@@ -4,7 +4,7 @@ Ziman, bir dili **bildiğin dil üzerinden, sıfırdan ve sistemli biçimde** ö
 
 - **Diller:** Türkçe (tr), İngilizce (en), Kurmancî (kmr), Soranî (ckb), Arapça (ar, Modern Standart), Farsça (fa)
 - **Yönler:** 6 dil × 5 hedef = **30 öğrenme yönü**. Hepsi seçilebilir; içeriği hazır olmayanlar açıkça "İçerik hazırlanıyor" olarak gösterilir.
-- **Hazır dersler (A0, 28 ders, 11 kurs):** Türkçe→Kurmancî (4), Kurmancî→Türkçe (2), Türkçe→Soranî (4), Arapça→İngilizce (4), Türkçe→Arapça (4), Türkçe→Farsça (3), İngilizce→Kurmancî (2), İngilizce→Türkçe (2), İngilizce→Soranî (1), İngilizce→Arapça (1), İngilizce→Farsça (1). Sekiz kursta hedef alfabenin tamamı öğretiliyor.
+- **Hazır dersler (A0, 36 ders, 11 kurs):** Türkçe→Kurmancî (4), Kurmancî→Türkçe (2), Türkçe→Soranî (4), Arapça→İngilizce (4), Türkçe→Arapça (4), Türkçe→Farsça (3), İngilizce→Kurmancî (2), İngilizce→Türkçe (2), İngilizce→Soranî (4), İngilizce→Arapça (4), İngilizce→Farsça (3). **11 kursun hepsinde hedef alfabenin tamamı öğretiliyor.**
 
 > **İçerik uyarısı:** Bu sürümdeki ders içerikleri yapay zekâ destekli taslaklardır ve **henüz hiçbir anadili konuşuru ya da dil uzmanı tarafından onaylanmamıştır**. Uygulama bunu her derste "İnceleme bekliyor" etiketiyle gösterir. Ayrıntı: [CURRICULUM.md](CURRICULUM.md).
 
@@ -18,12 +18,12 @@ Ziman, bir dili **bildiğin dil üzerinden, sıfırdan ve sistemli biçimde** ö
 | 6 alıştırma türü | ✅ Çalışıyor, testli | Çoktan seçmeli, dinle-seç, doğru/yanlış, harf/hece/kelime dizme, yazma/dikte/çeviri, eşleştirme |
 | Gerekçeli geri bildirim | ✅ Çalışıyor, testli | Her yanlış seçeneğin gerekçesi zorunlu; işaret hataları (ê/e, ü/u, ڕ/ر) ayrıca açıklanır |
 | Alfabe panosu, Arap yazısında konum biçimleri | ✅ Çalışıyor, testli | 6 dilin tam alfabesi |
-| Sözlük (iki yönlü arama), kelime kartı, çalışma listesi | ✅ Çalışıyor | Sözlük şimdilik derslerdeki kelimelerle sınırlı (166 kayıt) |
+| Sözlük (iki yönlü arama), kelime kartı, çalışma listesi | ✅ Çalışıyor | Sözlük şimdilik derslerdeki kelimelerle sınırlı (168 kayıt) |
 | Aralıklı tekrar (SM-2), CSV/JSON içe/dışa aktarma | ✅ Çalışıyor, testli | Anki `.apkg` henüz yok |
 | Beceri bazlı ölçüm ve hata geçmişi | ✅ Çalışıyor, testli | 10 beceri ayrı ölçülür; resmî CEFR sonucu **verilmez** |
 | Dinleme / Okuma / Yazma / Çeviri / Sınav oturumları | ✅ Çalışıyor | Açılmış derslerin alıştırmalarından; süreli sınav seçeneği var |
 | Konuşma | ⚠️ Kısmi | Dinle → kendini kaydet → karşılaştır. Otomatik telaffuz puanı **yok** (sahte puan verilmez) |
-| Ses | ⚠️ Kısmi | Kurmancî, Türkçe, İngilizce, Farsça için **yapay** (eSpeak) sesler (458 dosya); Soranî ve Arapça için ses **yok**; anadili kayıtları yok |
+| Ses | ⚠️ Kısmi | Kurmancî, Türkçe, İngilizce, Farsça için **yapay** (eSpeak) sesler (571 dosya); Soranî ve Arapça için ses **yok**; anadili kayıtları yok |
 | Kütüphane | ⚠️ Kısmi | TXT/SRT/VTT açma ve kelimeye dokunup arama çalışıyor; PDF, EPUB, video, çift altyazı, OCR yok |
 | Çevrimdışı (PWA) | ✅ Çalışıyor, e2e testli | İlk açılıştan sonra ders, ses, yazı tipi, kayıt internetsiz |
 | Yedekleme / geri yükleme | ✅ Çalışıyor, e2e testli | Tek JSON dosyası |

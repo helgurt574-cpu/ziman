@@ -1,0 +1,634 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a0.u1.l2",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Letter families: ج ح خ and د ذ ر ز"
+ },
+ "objective": {
+  "en": "Learn two families of letters that share a shape, including ذ — the 'th' of 'this' — and the trilled ر."
+ },
+ "outcomes": [
+  {
+   "en": "I can tell ج (j), ح (ḥ) and خ (kh) apart by their dots."
+  },
+  {
+   "en": "I know ذ is the 'th' of 'this' and ث the 'th' of 'think'."
+  },
+  {
+   "en": "I know د ذ ر ز never join to the left."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ar.a0.u1.l1"
+ ],
+ "targetLetters": [
+  "ar-j",
+  "ar-hh",
+  "ar-kh",
+  "ar-d",
+  "ar-dh",
+  "ar-r",
+  "ar-z"
+ ],
+ "targetWords": [
+  "ar.jamal",
+  "ar.halib",
+  "ar.khubz",
+  "ar.dar",
+  "ar.dhahab",
+  "ar.rajul",
+  "ar.zayt"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Harakat: fatha a, kasra i, damma u, sukun none."
+    },
+    {
+     "en": "ث = the th of 'think'."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Same shape, different dots"
+   },
+   "paragraphs": [
+    {
+     "en": "ج ح خ share one shape: ح has no dot, ج a dot inside below, خ a dot above."
+    },
+    {
+     "en": "ج is the j of 'jam' (in Egyptian Arabic it is a hard g). ح is a tight-throated h with no English equivalent. خ is the ch of Scottish 'loch'."
+    },
+    {
+     "en": "د and ذ are one family, ر and ز another; all four never join left. ذ is the voiced th of 'this' — English has both Arabic 'th' sounds. ر is a trilled r, as in Spanish or Scottish English."
+    }
+   ],
+   "callout": {
+    "en": "English speakers already own ث and ذ: think / this."
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "en": "Letters"
+   },
+   "letters": [
+    {
+     "letterId": "ar-j",
+     "relation": "same",
+     "note": {
+      "en": "j as in 'jam': جَمَل (jamal, camel)."
+     },
+     "words": [
+      "ar.jamal"
+     ]
+    },
+    {
+     "letterId": "ar-hh",
+     "relation": "new",
+     "note": {
+      "en": "Tight-throat h, no dot: حَلِيب (ḥalīb, milk)."
+     },
+     "words": [
+      "ar.halib"
+     ]
+    },
+    {
+     "letterId": "ar-kh",
+     "relation": "new",
+     "note": {
+      "en": "ch of 'loch', dot above: خُبْز (khubz, bread)."
+     },
+     "words": [
+      "ar.khubz"
+     ]
+    },
+    {
+     "letterId": "ar-d",
+     "relation": "same",
+     "note": {
+      "en": "d; non-joining: دَار (dār, house)."
+     },
+     "words": [
+      "ar.dar"
+     ]
+    },
+    {
+     "letterId": "ar-dh",
+     "relation": "same",
+     "note": {
+      "en": "th of 'this'; dot above د: ذَهَب (dhahab, gold)."
+     },
+     "words": [
+      "ar.dhahab"
+     ]
+    },
+    {
+     "letterId": "ar-r",
+     "relation": "different",
+     "note": {
+      "en": "Trilled r: رَجُل (rajul, man)."
+     },
+     "words": [
+      "ar.rajul"
+     ]
+    },
+    {
+     "letterId": "ar-z",
+     "relation": "same",
+     "note": {
+      "en": "z; dot above ر: زَيْت (zayt, oil)."
+     },
+     "words": [
+      "ar.zayt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anatomy",
+   "type": "word_anatomy",
+   "slot": "audio",
+   "title": {
+    "en": "From letters to words"
+   },
+   "intro": {
+    "en": "Read right to left, following the vowel marks."
+   },
+   "words": [
+    {
+     "entryId": "ar.khubz",
+     "letters": [
+      "ar-kh",
+      "ar-b",
+      "ar-z"
+     ],
+     "note": {
+      "en": "khu-b-z"
+     }
+    },
+    {
+     "entryId": "ar.dhahab",
+     "letters": [
+      "ar-dh",
+      "ar-h",
+      "ar-b"
+     ],
+     "note": {
+      "en": "dha-ha-b"
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.jamal"
+    },
+    {
+     "entryId": "ar.halib"
+    },
+    {
+     "entryId": "ar.khubz"
+    },
+    {
+     "entryId": "ar.dar"
+    },
+    {
+     "entryId": "ar.dhahab"
+    },
+    {
+     "entryId": "ar.rajul"
+    },
+    {
+     "entryId": "ar.zayt",
+     "note": {
+      "en": "zayt = oil; zaytūn = olive."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Sentences"
+   },
+   "sentences": [
+    {
+     "id": "s.en-ar.bread-milk",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "خُبْز",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "وَ",
+       "role": "particle"
+      },
+      {
+       "text": "حَلِيب",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "en": "bread and milk"
+     },
+     "note": {
+      "en": "وَ (wa, 'and') attaches to the next word."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ea2.read.kh",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "en": "Which letter is kh (as in 'loch')?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ح",
+       "lang": "ar",
+       "why": {
+        "en": "No dot: ḥ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ج",
+       "lang": "ar",
+       "why": {
+        "en": "Dot inside below: j."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خ: dot above."
+     }
+    },
+    {
+     "id": "ea2.read.dh",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "en": "How is it read?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dhahab (th as in 'this')",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "dahab",
+       "lang": "en",
+       "why": {
+        "en": "The dot above makes it ذ, not د."
+       }
+      },
+      {
+       "id": "c",
+       "text": "thahab (th as in 'think')",
+       "lang": "en",
+       "why": {
+        "en": "That th would be ث, three dots."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ذَهَب = dhahab = gold."
+     },
+     "stimulus": {
+      "text": "ذَهَب",
+      "lang": "ar"
+     }
+    },
+    {
+     "id": "ea2.build.khubz",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "ar",
+     "prompt": {
+      "en": "Write 'bread' (khubz)."
+     },
+     "tiles": [
+      "ز",
+      "خ",
+      "ح",
+      "ب"
+     ],
+     "answers": [
+      [
+       "خ",
+       "ب",
+       "ز"
+      ]
+     ],
+     "explanation": {
+      "en": "خ + ب + ز. ح has no dot."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "If no Arabic voice is available, use the transliteration and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "حَلِيب — خُبْز",
+     "lang": "ar",
+     "translation": {
+      "en": "ḥalīb (tight h) — khubz (rasping kh)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "ea2.tt.milk",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is the Arabic word?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "حَلِيب",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "خَلِيب",
+       "lang": "ar",
+       "why": {
+        "en": "Starts with the dotless ح."
+       }
+      },
+      {
+       "id": "c",
+       "text": "زَيْت",
+       "lang": "ar",
+       "why": {
+        "en": "zayt = oil."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "milk = حَلِيب."
+     },
+     "stimulus": {
+      "text": "milk",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "ea2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match the pairs."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "جَمَل",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "camel",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "خُبْز",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "bread",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "رَجُل",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "man",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "ذَهَب",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "gold",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "camel, bread, man, gold."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "ea2.a.nonjoin",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "en": "Which group never joins to the left?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "د ذ ر ز",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ج ح خ",
+       "lang": "ar",
+       "why": {
+        "en": "These join both sides."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ب ت ث",
+       "lang": "ar",
+       "why": {
+        "en": "These join both sides."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "د ذ ر ز never join left."
+     }
+    },
+    {
+     "id": "ea2.a.dh",
+     "type": "true_false",
+     "skill": "pronunciation",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Arabic ذ is pronounced like the th in 'this'."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: ذ = /ð/."
+     }
+    },
+    {
+     "id": "ea2.a.jamal",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ar-Latn",
+     "prompt": {
+      "en": "Write it in Latin letters."
+     },
+     "answers": [
+      "jamal"
+     ],
+     "nearMisses": [
+      {
+       "answer": "hamal",
+       "why": {
+        "en": "The dot inside makes it ج (j)."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "en": "jamal = camel."
+     },
+     "stimulus": {
+      "text": "جَمَل",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "ج j · ح tight h · خ kh (loch)."
+    },
+    {
+     "en": "د/ذ, ر/ز: the dot changes the sound; all four non-joining."
+    },
+    {
+     "en": "ذ = th (this), ث = th (think)."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman content team (AI-assisted draft)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Transliterations and the Egyptian g note need review by an Arabic teacher."
+ }
+}
