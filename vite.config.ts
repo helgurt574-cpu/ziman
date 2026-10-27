@@ -8,7 +8,17 @@ import { VitePWA } from 'vite-plugin-pwa';
 export default defineConfig({
   base: './',
   // Ders içerikleri pakete gömülü olduğu için ana paket büyüktür; bilinçli bir tercih.
-  build: { chunkSizeWarningLimit: 1500 },
+  // İçerik JSON'u JSON.parse("…") olarak gömülür (büyük nesne değişmezinden çok daha hızlı ayrıştırılır)
+  json: { stringify: true },
+  build: {
+    chunkSizeWarningLimit: 1500,
+    rollupOptions: {
+      output: {
+        // Ders/sözlük içeriği ayrı dosyada: yalnız kod değişince büyük içerik yeniden indirilmez
+        manualChunks: (id) => (id.includes('/content/') && id.endsWith('.json') ? 'content' : undefined),
+      },
+    },
+  },
   plugins: [
     react(),
     VitePWA({

@@ -212,7 +212,7 @@
 - **PWA önbelleği:** Sesler artık ilk kurulumda indirilmiyor (73 MB → 7 MB); çalındıkça önbelleğe giriyor, Ayarlar → Ses → "Tüm sesleri çevrimdışı için indir". İçerik hâlâ JS paketine gömülü (6,6 MB): sıradaki iş kurs başına ayrı JSON.
 - **Anki desteleri** (kullanıcının indirdikleri, lisanssız) yalnız doğrulama için /tmp/zb/anki_ref'te; Soranî 11–20 Bildetema ile doğrulandı.
 - **Kelime dersleri genişletildi** (`generate_vocab_lessons.py` artık kurs tablosuyla çalışır): tr-kmr/en-kmr Kurdîzan 1–4 → A1, A2, B1 (192'şer ders); Kurdîzan'ın Türkçe karşılıklarından 1.585 `tr.kz.*` kaydı (`scripts/import_kurdizan_tr.py`) → kmr-tr (Kurmancî açıklamalı) ve en-tr A1–A2 (85'er ders); Langosphere → en-fa A1–A2 (48 ders) ve tr-fa A1–A2 (30 ders; Türkçe karşılıklar Kurdîzan İngilizce–Türkçe çiftleri üzerinden, 562 kelimenin 359'u). Toplam 838 ders. Tatoeba'dan Türkçe kelimelere 2.671 örnek cümle.
-- JS paketi 10,8 MB (gzip 1,7 MB): kurs başına ayrı içerik dosyalarına bölmek öncelikli iş. Sesler 133 MB (depoda).
+- İçerik artık ayrı `content-*.js` parçasında (10,6 MB, gzip 1,6 MB) ve `json.stringify` ile JSON.parse olarak gömülü (daha hızlı ayrıştırma); uygulama kodu 0,8 MB. Tam tembel yükleme (kurs başına) içerik erişiminin her yerde eşzamanlı olması nedeniyle daha büyük bir yeniden düzenleme gerektiriyor. Sesler 133 MB (depoda).
 - Sıradaki: Soranî/Arapça kelime listeleri (açık kaynak bulunursa), tr-fa için Türkçe karşılıklar, dil bilgisi derslerini A1–A2'de derinleştirmek, Common Voice gerçek sesleri.
 
 ## Sıradaki adaylar
