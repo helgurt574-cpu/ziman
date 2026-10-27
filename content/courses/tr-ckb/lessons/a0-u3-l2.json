@@ -1,0 +1,666 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-ckb.a0.u3.l2",
+ "courseId": "tr-ckb",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "tr": "Renkler: گوڵی سوور",
+  "en": "Colours: guḷî sûr"
+ },
+ "objective": {
+  "tr": "Altı rengi öğrenmek; Soranîde sıfatın isimden sonra izafe ـی (-î) ile geldiğini ve 'kırmızıdır' için ـە eklendiğini görmek.",
+  "en": "Learn six colours; adjective after noun with ezafe ـی; 'is red' with ـە."
+ },
+ "outcomes": [
+  {
+   "tr": "سوور، شین، سەوز، زەرد، سپی، ڕەش renklerini bilirim.",
+   "en": "I know six colours."
+  },
+  {
+   "tr": "گوڵی سوور (kırmızı gül) derim.",
+   "en": "I can say 'a red flower'."
+  },
+  {
+   "tr": "سێو سوورە (Elma kırmızıdır) cümlesini kurarım.",
+   "en": "I can say 'the apple is red'."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-ckb.a0.u3.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.sur",
+  "ckb.sin",
+  "ckb.sewz",
+  "ckb.zerd",
+  "ckb.spi",
+  "ckb.res"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "tr": "باوکم = babam; ـە = -dir: ئەمە دایکمە.",
+     "en": "ـە = is."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Renk isimden sonra gelir",
+    "en": "Colour after the noun"
+   },
+   "paragraphs": [
+    {
+     "tr": "سوور (sûr) kırmızı, شین (şîn) mavi, سەوز (sewz) yeşil, زەرد (zerd) sarı, سپی (spî) beyaz, ڕەش (řeş) siyah. Türkçedeki 'sebze' ve 'zerde' Farsça yoluyla bu kelimelerle akrabadır.",
+     "en": "Six colours; Turkish sebze and zerde are related."
+    },
+    {
+     "tr": "Türkçede renk önce gelir (kırmızı gül). Soranîde isim önce gelir ve araya izafe ـی (-î) girer: گوڵی سوور (guḷî sûr — gül-ü kırmızı). Bu ـی'yi ناوی من (benim adım) gibi yapılarda da görürsün.",
+     "en": "Noun + ـی + colour: گوڵی سوور."
+    },
+    {
+     "tr": "'Kırmızıdır' demek için izafe yok, renge ـە eklenir: سێو سوورە (sêw sûre — elma kırmızıdır). Ünlüyle biten renkte ـیە: بەفر سپییە (befr spîye — kar beyazdır).",
+     "en": "Statement: سێو سوورە; after a vowel ـیە."
+    }
+   ],
+   "callout": {
+    "tr": "kırmızı gül ↔ گوڵی سوور · Gül kırmızıdır ↔ گوڵ سوورە",
+    "en": "phrase vs statement"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Renkler",
+    "en": "Colours"
+   },
+   "words": [
+    {
+     "entryId": "ckb.sur"
+    },
+    {
+     "entryId": "ckb.sin"
+    },
+    {
+     "entryId": "ckb.sewz"
+    },
+    {
+     "entryId": "ckb.zerd"
+    },
+    {
+     "entryId": "ckb.spi"
+    },
+    {
+     "entryId": "ckb.res"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler",
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "ckc.gul",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "گوڵ",
+       "role": "noun"
+      },
+      {
+       "text": "ی",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "سوور",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "tr": "kırmızı gül",
+      "en": "red flower"
+     },
+     "literal": {
+      "tr": "gül-ü kırmızı",
+      "en": "flower-of red"
+     }
+    },
+    {
+     "id": "ckc.sew",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "سێو",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "سەوز",
+       "role": "adjective"
+      },
+      {
+       "text": "ە",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Elma yeşildir.",
+      "en": "The apple is green."
+     }
+    },
+    {
+     "id": "ckc.qelem",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "قەڵەم",
+       "role": "noun"
+      },
+      {
+       "text": "ی",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ڕەش",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "tr": "siyah kalem",
+      "en": "black pen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme / okuma",
+    "en": "Listening / reading"
+   },
+   "exercises": [
+    {
+     "id": "ckc.listen.zerd",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle (ses yoksa metni oku). Hangisi?",
+      "en": "Listen (or read). Which one?"
+     },
+     "audio": {
+      "text": "زەرد",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "زەرد",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سەوز",
+       "lang": "ckb",
+       "why": {
+        "tr": "سەوز = yeşil.",
+        "en": "Green."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سوور",
+       "lang": "ckb",
+       "why": {
+        "tr": "سوور = kırmızı.",
+        "en": "Red."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "زەرد = sarı (zerde!).",
+      "en": "Yellow."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ckc.read.phrase",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'mavi kalem' hangisi?",
+      "en": "Which is 'blue pen'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "قەڵەمی شین",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "شین قەڵەم",
+       "lang": "ckb",
+       "why": {
+        "tr": "Türkçe sıra; Soranîde isim önce.",
+        "en": "Noun first."
+       }
+      },
+      {
+       "id": "c",
+       "text": "قەڵەم شین",
+       "lang": "ckb",
+       "why": {
+        "tr": "İzafe ـی eksik.",
+        "en": "Missing ـی."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "قەڵەم + ی + شین.",
+      "en": "qeḷemî şîn."
+     }
+    },
+    {
+     "id": "ckc.read.statement",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'Elma kırmızıdır.' hangisi?",
+      "en": "Which is 'The apple is red'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سێو سوورە.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سێوی سوور.",
+       "lang": "ckb",
+       "why": {
+        "tr": "Bu 'kırmızı elma' (tamlama), cümle değil.",
+        "en": "That is 'a red apple'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سوور سێوە.",
+       "lang": "ckb",
+       "why": {
+        "tr": "Sıra yanlış.",
+        "en": "Wrong order."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "سێو سوورە.",
+      "en": "sêw sûre."
+     }
+    },
+    {
+     "id": "ckc.translit.res",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "prompt": {
+      "tr": "Latin harfleriyle yaz.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "řeş",
+      "reş",
+      "res"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ř",
+      "ş"
+     ],
+     "explanation": {
+      "tr": "ڕ + ە + ش = řeş (siyah).",
+      "en": "řeş."
+     },
+     "stimulus": {
+      "text": "ڕەش",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma",
+    "en": "Speaking"
+   },
+   "intro": {
+    "tr": "Ses yok; çevrendeki üç eşyanın rengini Latin okunuşla söyle ve kaydet.",
+    "en": "Describe three objects aloud."
+   },
+   "prompts": [
+    {
+     "text": "گوڵی سوور، سێوی سەوز، قەڵەمی ڕەش",
+     "lang": "ckb",
+     "translation": {
+      "tr": "guḷî sûr, sêwî sewz, qeḷemî řeş (kırmızı gül, yeşil elma, siyah kalem)",
+      "en": "red flower, green apple, black pen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden Soranîye",
+    "en": "Turkish → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ckc.tt.white",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'beyaz' hangisi?",
+      "en": "Which is 'white'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سپی",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "شین",
+       "lang": "ckb",
+       "why": {
+        "tr": "شین = mavi.",
+        "en": "Blue."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ڕەش",
+       "lang": "ckb",
+       "why": {
+        "tr": "ڕەش = siyah.",
+        "en": "Black."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "سپی = beyaz.",
+      "en": "White."
+     },
+     "stimulus": {
+      "text": "beyaz",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Soranîden Türkçeye",
+    "en": "Sorani → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ckc.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "سوور",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "kırmızı",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "شین",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "mavi",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "سەوز",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "yeşil",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "ڕەش",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "siyah",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "sûr, şîn, sewz, řeş.",
+      "en": "red, blue, green, black."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ckc.a.yellow",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Türkçedeki 'zerde' tatlısının adı hangi renkle ilgilidir?",
+      "en": "Turkish 'zerde' is related to which colour?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "زەرد (sarı)",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سوور (kırmızı)",
+       "lang": "ckb",
+       "why": {
+        "tr": "Zerde safranla sarıya boyanır.",
+        "en": "Saffron-yellow."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سپی (beyaz)",
+       "lang": "ckb",
+       "why": {
+        "tr": "Hayır.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "zerd = sarı.",
+      "en": "yellow."
+     }
+    },
+    {
+     "id": "ckc.a.izafe",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "گوڵی سوور'daki ـی ne işe yarar?",
+      "en": "What does ـی in گوڵی سوور do?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "İsmi sıfata bağlar (izafe).",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Çoğul yapar.",
+       "lang": "tr",
+       "why": {
+        "tr": "Çoğul eki farklıdır.",
+        "en": "Not plural."
+       }
+      },
+      {
+       "id": "c",
+       "text": "'Benim' demektir.",
+       "lang": "tr",
+       "why": {
+        "tr": "'Benim' = ـم.",
+        "en": "'my' = ـم."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "İzafe.",
+      "en": "Ezafe."
+     }
+    },
+    {
+     "id": "ckc.a.order",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?",
+      "en": "True or false?"
+     },
+     "statement": {
+      "tr": "Soranîde de Türkçedeki gibi renk isimden önce gelir.",
+      "en": "In Sorani the colour comes before the noun."
+     },
+     "answer": false,
+     "explanation": {
+      "tr": "Yanlış: گوڵی سوور — isim önce.",
+      "en": "False."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "tr": "سوور · شین · سەوز · زەرد · سپی · ڕەش",
+     "en": "six colours"
+    },
+    {
+     "tr": "İsim + ی + renk: گوڵی سوور",
+     "en": "noun + ـی + colour"
+    },
+    {
+     "tr": "Cümle: سێو سوورە",
+     "en": "statement with ـە"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "بەفر سپییە yazımı (ـییە), sebze/zerde etimoloji notu ve izafe açıklaması Soranî anadili konuşurunca doğrulanmalı."
+ }
+}
