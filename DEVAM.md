@@ -47,10 +47,13 @@
 ## Döngü turu 6 (2026-10-27)
 - tr-kmr ev ve eşyalar (heye/hene/tune), en-kmr aile ve renkler, kmr-tr aile (Türkçe iyelik). 54 ders. Testler 136/136 + 9/9.
 
+## Döngü turu 7 (2026-10-27)
+- en-kmr ev (heye/hene/tune), kmr-tr var/yok + bulunma eki, tr-ckb ünite 2 (selamlaşma, sayılar 1–10). 58 ders. Testler 140/140 + 9/9.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Sıradaki turlar: (a) en-kmr ev (heye/tune); kmr-tr var/yok; tr-ckb ve en-ckb selamlaşma + sayılar; (b) tr-ckb/en-ckb selamlaşma; (c) kalan 19 yönden kmr-ckb ve ckb-kmr (Kürtçe lehçeler arası) ile ar-tr, fa-tr için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
+3. Sıradaki turlar: (a) en-ckb selamlaşma + sayılar (İngilizce açıklamalı, tr-ckb'den çeviri değil); tr-ckb tanışma (ناوم ...); en-tr ve kmr-tr ünite 3 devamı; (b) tr-ar/tr-fa selamlaşma + sayılar; (c) kalan 19 yönden kmr-ckb ve ckb-kmr (Kürtçe lehçeler arası) ile ar-tr, fa-tr için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.

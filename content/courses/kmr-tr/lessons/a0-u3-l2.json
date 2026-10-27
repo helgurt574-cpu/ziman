@@ -1,0 +1,657 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-tr.a0.u3.l2",
+ "courseId": "kmr-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "kmr": "Var û yok: li malê",
+  "en": "Var and yok: at home"
+ },
+ "objective": {
+  "kmr": "Bi tirkî bêjin ka li malê çi heye û çi tune: 'var' û 'yok', û paşgira cihê '-de/-da' (li ...).",
+  "en": "Say what there is and isn't at home in Turkish with var/yok and the locative -de/-da."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez dizanim ku 'var' hem ji bo heye hem ji bo hene ye.",
+   "en": "I know var covers singular and plural."
+  },
+  {
+   "kmr": "Ez dibêjim: Evde mutfak var. Odada masa yok.",
+   "en": "I can say what there is at home."
+  },
+  {
+   "kmr": "Ez peyvên malê bi tirkî dizanim: oda, mutfak, masa, sandalye, kapı, pencere.",
+   "en": "I know Turkish home words."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "kmr-tr.a0.u3.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.var",
+  "tr.yok",
+  "tr.oda",
+  "tr.mutfak",
+  "tr.masa",
+  "tr.sandalye",
+  "tr.kapi",
+  "tr.pencere"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Bîranîn"
+   },
+   "points": [
+    {
+     "kmr": "Kurmancî: Mitbax heye. Du ode hene. Nivîn tune."
+    },
+    {
+     "kmr": "Tirkî: ev = mal, evim = mala min."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "var / yok"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Di tirkî de 'var' = heye/hene û 'yok' = tune. Wek kurmancî, ew jî li dawiya hevokê tên: Mutfak var. (Mitbax heye.) Masa yok. (Mase tune.)"
+    },
+    {
+     "kmr": "Ferq: tirkî ji bo pirjimariyê formeke cuda bi kar nayîne. Kurmancî dibêje 'Du ode hene', tirkî dibêje 'İki oda var' — 'var' naguhere."
+    },
+    {
+     "kmr": "Piştî hejmarê nav di herdu zimanan de yekjimar dimîne: du ode = iki oda (ne 'iki odalar')."
+    },
+    {
+     "kmr": "'Li malê' di tirkî de paşgir e: ev + de = evde. Li gorî ahenga dengdêran -de/-da: evde, odada. Piştî dengdarên bêdeng (k, t, p, ç, ş, s...) -te/-ta: mutfakta."
+    }
+   ],
+   "callout": {
+    "kmr": "Kurmancî: li malê … heye · Tirkî: evde … var"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyvên malê"
+   },
+   "words": [
+    {
+     "entryId": "tr.var"
+    },
+    {
+     "entryId": "tr.yok"
+    },
+    {
+     "entryId": "tr.oda"
+    },
+    {
+     "entryId": "tr.mutfak"
+    },
+    {
+     "entryId": "tr.masa"
+    },
+    {
+     "entryId": "tr.sandalye"
+    },
+    {
+     "entryId": "tr.kapi"
+    },
+    {
+     "entryId": "tr.pencere",
+     "note": {
+      "kmr": "Heman peyv di kurmancî de jî heye: pencere."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Mînak"
+   },
+   "sentences": [
+    {
+     "id": "kty.evde",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ev",
+       "role": "root"
+      },
+      {
+       "text": "de",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "mutfak",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "var",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "kmr": "Li malê mitbax heye."
+     }
+    },
+    {
+     "id": "kty.iki-oda",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "İki",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "oda",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "var",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "kmr": "Du ode hene."
+     },
+     "note": {
+      "kmr": "Ne 'hene' û ne jî pirjimar: 'var' û 'oda' wek xwe dimînin."
+     }
+    },
+    {
+     "id": "kty.odada",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Oda",
+       "role": "root"
+      },
+      {
+       "text": "da",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "masa",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yok",
+       "role": "negation"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "kmr": "Li odeyê mase tune."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "kty.listen.yok",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan hevok?"
+     },
+     "audio": {
+      "text": "Sandalye yok.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Sandalye yok.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Sandalye var.",
+       "lang": "tr",
+       "why": {
+        "kmr": "var = heye; te 'yok' (tune) bihîst."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Masa yok.",
+       "lang": "tr",
+       "why": {
+        "kmr": "masa = mase; te 'sandalye' (kursî) bihîst."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "Sandalye yok = Kursî tune."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "kty.read.plural",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "'Sê pencere hene.' bi tirkî:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Üç pencere var.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Üç pencereler var.",
+       "lang": "tr",
+       "why": {
+        "kmr": "Piştî hejmarê nav yekjimar dimîne."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Üç pencere varlar.",
+       "lang": "tr",
+       "why": {
+        "kmr": "'var' naguhere."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "Üç pencere var."
+     }
+    },
+    {
+     "id": "kty.read.mutfakta",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "'li mitbaxê' bi tirkî:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "mutfakta",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "mutfakda",
+       "lang": "tr",
+       "why": {
+        "kmr": "Piştî k (dengdarê bêdeng) -ta tê."
+       }
+      },
+      {
+       "id": "c",
+       "text": "mutfakte",
+       "lang": "tr",
+       "why": {
+        "kmr": "Dengdêra dawî 'a' ye: -ta."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "mutfak + ta."
+     }
+    },
+    {
+     "id": "kty.build.kapi",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Bi tirkî hevokê ava bike: 'Derî heye.'"
+     },
+     "tiles": [
+      "var",
+      "Kapı",
+      "yok",
+      "hene"
+     ],
+     "answers": [
+      [
+       "Kapı",
+       "var"
+      ]
+     ],
+     "explanation": {
+      "kmr": "Kapı var."
+     },
+     "stimulus": {
+      "text": "Derî heye.",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Mala xwe bi tirkî bide nasîn û deng tomar bike."
+   },
+   "prompts": [
+    {
+     "text": "Evde üç oda var. Mutfak var. Odada masa yok.",
+     "lang": "tr",
+     "translation": {
+      "kmr": "Li malê sê ode hene. Mitbax heye. Li odeyê mase tune."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Ji kurmancî bo tirkî"
+   },
+   "exercises": [
+    {
+     "id": "kty.tt.odalar",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Wergerîne: 'Du ode hene.'"
+     },
+     "answers": [
+      "İki oda var.",
+      "İki oda var",
+      "2 oda var."
+     ],
+     "nearMisses": [
+      {
+       "answer": "İki odalar var.",
+       "why": {
+        "kmr": "Piştî hejmarê: oda (yekjimar)."
+       }
+      },
+      {
+       "answer": "İki oda hene.",
+       "why": {
+        "kmr": "'hene' kurmancî ye; bi tirkî 'var'."
+       }
+      }
+     ],
+     "keyboard": [
+      "ı",
+      "ş",
+      "ç",
+      "ğ",
+      "ö",
+      "ü"
+     ],
+     "explanation": {
+      "kmr": "İki oda var."
+     },
+     "stimulus": {
+      "text": "Du ode hene.",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "Ji tirkî bo kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "kty.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "oda",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ode",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "mutfak",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "mitbax",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "sandalye",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "kursî",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "kapı",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "derî",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "oda ode, mutfak mitbax, sandalye kursî, kapı derî."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "kty.a.yok",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'tune' bi tirkî:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yok",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "var",
+       "lang": "tr",
+       "why": {
+        "kmr": "var = heye/hene."
+       }
+      },
+      {
+       "id": "c",
+       "text": "değil",
+       "lang": "tr",
+       "why": {
+        "kmr": "'değil' ji bo 'ne' ye (ne ... e), ne ji bo 'tune'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "tune = yok."
+     }
+    },
+    {
+     "id": "kty.a.evde",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "'li malê' bi tirkî:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "evde",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "evda",
+       "lang": "tr",
+       "why": {
+        "kmr": "Dengdêra 'e' ye: -de."
+       }
+      },
+      {
+       "id": "c",
+       "text": "evte",
+       "lang": "tr",
+       "why": {
+        "kmr": "v ne bêdeng e: -de."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "ev + de."
+     }
+    },
+    {
+     "id": "kty.a.var",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "Rast e an şaş e?"
+     },
+     "statement": {
+      "kmr": "Di tirkî de, wek 'hene', ji bo pirjimariyê forma 'var' diguhere."
+     },
+     "answer": false,
+     "explanation": {
+      "kmr": "Şaş e: 'var' her tim wek xwe dimîne."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "var = heye/hene · yok = tune — li dawiyê"
+    },
+    {
+     "kmr": "Piştî hejmarê nav yekjimar: iki oda"
+    },
+    {
+     "kmr": "evde · odada · mutfakta (-de/-da/-te/-ta)"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Kurmancî açıklama metni ('li odeyê', 'dengdarên bêdeng' terimi) bir Kurmancî öğretmenince gözden geçirilmeli."
+ }
+}

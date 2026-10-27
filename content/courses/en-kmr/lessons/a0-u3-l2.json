@@ -1,0 +1,643 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-kmr.a0.u3.l2",
+ "courseId": "en-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Our home: heye / tune"
+ },
+ "objective": {
+  "en": "Name rooms and furniture and say what there is (heye / hene) and what there isn't (tune) in your home."
+ },
+ "outcomes": [
+  {
+   "en": "I know derî, pencere, mase, kursî, nivîn, ode, mitbax."
+  },
+  {
+   "en": "I can say 'There are two rooms': Du ode hene."
+  },
+  {
+   "en": "I use heye (one thing), hene (several) and tune (none)."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-kmr.a0.u3.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.mal",
+  "kmr.deri",
+  "kmr.pencere",
+  "kmr.mase",
+  "kmr.kursi",
+  "kmr.nivin",
+  "kmr.ode",
+  "kmr.mitbax",
+  "kmr.heye",
+  "kmr.tune"
+ ],
+ "grammarTopics": [
+  "kmr.heye"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "mala min = my home (ezafe -a + min)."
+    },
+    {
+     "en": "Numbers: yek, du, sê, çar, pênc ..."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "What is there in the house?"
+   },
+   "paragraphs": [
+    {
+     "en": "English 'there is / there are' comes first in the sentence. Kurmanji puts the word for 'there is' at the END: Mitbax heye. = There is a kitchen (lit. kitchen there-is)."
+    },
+    {
+     "en": "Use heye for one thing and hene for several: Du ode hene. (There are two rooms.) For 'there isn't / there aren't' use tune: Nivîn tune. (There is no bed.)"
+    },
+    {
+     "en": "To say where, start with li ...: Li mala me sê ode hene. (In our home there are three rooms.)"
+    },
+    {
+     "en": "After a number the noun stays singular, as it does with 'ode' here: du ode, not a plural form."
+    }
+   ],
+   "callout": {
+    "en": "English: There are + two rooms. · Kurmanji: Du ode + hene."
+   }
+  },
+  {
+   "id": "grammar",
+   "type": "grammar",
+   "slot": "grammar",
+   "title": {
+    "en": "Grammar: heye / hene / tune"
+   },
+   "topicId": "kmr.heye"
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Home words"
+   },
+   "words": [
+    {
+     "entryId": "kmr.mal"
+    },
+    {
+     "entryId": "kmr.deri"
+    },
+    {
+     "entryId": "kmr.pencere"
+    },
+    {
+     "entryId": "kmr.mase"
+    },
+    {
+     "entryId": "kmr.kursi"
+    },
+    {
+     "entryId": "kmr.nivin"
+    },
+    {
+     "entryId": "kmr.ode"
+    },
+    {
+     "entryId": "kmr.mitbax"
+    },
+    {
+     "entryId": "kmr.heye"
+    },
+    {
+     "entryId": "kmr.tune"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Describing a home"
+   },
+   "sentences": [
+    {
+     "id": "ekh.mitbax",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Li",
+       "role": "preposition"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "mala me",
+       "role": "place"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "mitbax",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "heye",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "There is a kitchen in our home."
+     },
+     "literal": {
+      "en": "In our home kitchen there-is."
+     }
+    },
+    {
+     "id": "ekh.du-ode",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Du",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ode",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "hene",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "There are two rooms."
+     }
+    },
+    {
+     "id": "ekh.kursi-tune",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Kursî",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tune",
+       "role": "negation"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "There is no chair."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ekh.listen.tune",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Mase tune.",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Mase tune.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Mase heye.",
+       "lang": "kmr",
+       "why": {
+        "en": "heye = there is. You heard 'tune' (there isn't)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Mase hene.",
+       "lang": "kmr",
+       "why": {
+        "en": "hene is for several things, and you heard 'tune'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Mase tune = There is no table."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ekh.read.hene",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'There are three windows.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Sê pencere hene.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Sê pencere heye.",
+       "lang": "kmr",
+       "why": {
+        "en": "Several things: hene."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hene sê pencere.",
+       "lang": "kmr",
+       "why": {
+        "en": "English order; heye/hene go at the end."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Several → hene, at the end."
+     }
+    },
+    {
+     "id": "ekh.build.door",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Build 'There is a door.'"
+     },
+     "tiles": [
+      "heye",
+      "Derî",
+      "hene",
+      "tune"
+     ],
+     "answers": [
+      [
+       "Derî",
+       "heye"
+      ]
+     ],
+     "explanation": {
+      "en": "One door → heye."
+     },
+     "stimulus": {
+      "text": "There is a door.",
+      "lang": "en"
+     }
+    },
+    {
+     "id": "ekh.type.window",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "transcribe",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Write the Kurmanji word for this picture."
+     },
+     "answers": [
+      "pencere"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "pencere = window (the same word exists in Turkish and Persian)."
+     },
+     "stimulus": {
+      "text": "🪟",
+      "lang": "und"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Describe your own home, then record and compare."
+   },
+   "prompts": [
+    {
+     "text": "Li mala me sê ode hene. Mitbax heye.",
+     "lang": "kmr",
+     "translation": {
+      "en": "In our home there are three rooms. There is a kitchen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "ekh.tt.bed",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Translate: 'There is no bed.'"
+     },
+     "answers": [
+      "Nivîn tune.",
+      "Nivîn tune"
+     ],
+     "nearMisses": [
+      {
+       "answer": "Tune nivîn.",
+       "why": {
+        "en": "tune goes at the end."
+       }
+      },
+      {
+       "answer": "Nivîn nîne.",
+       "why": {
+        "en": "nîne is a regional variant; this course uses tune."
+       }
+      }
+     ],
+     "keyboard": [
+      "ê",
+      "î",
+      "û"
+     ],
+     "explanation": {
+      "en": "Nivîn tune."
+     },
+     "stimulus": {
+      "text": "There is no bed.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Kurmanji → English"
+   },
+   "exercises": [
+    {
+     "id": "ekh.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "ode",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "room",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "mitbax",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "kitchen",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "kursî",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "chair",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "mase",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "table",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "room, kitchen, chair, table."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ekh.a.chairs",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'There are four chairs.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Çar kursî hene.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Çar kursî heye.",
+       "lang": "kmr",
+       "why": {
+        "en": "Several → hene."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Çar kursî tune.",
+       "lang": "kmr",
+       "why": {
+        "en": "tune = there aren't."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Çar kursî hene."
+     }
+    },
+    {
+     "id": "ekh.a.kitchen",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "'mitbax' means…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kitchen",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "table",
+       "lang": "en",
+       "why": {
+        "en": "Table is mase."
+       }
+      },
+      {
+       "id": "c",
+       "text": "bed",
+       "lang": "en",
+       "why": {
+        "en": "Bed is nivîn."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "mitbax = kitchen."
+     }
+    },
+    {
+     "id": "ekh.a.order",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In Kurmanji, 'heye' (there is) comes at the start of the sentence, as in English."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: it comes at the end: Mitbax heye."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "derî · pencere · mase · kursî · nivîn · ode · mitbax"
+    },
+    {
+     "en": "heye (one) · hene (several) · tune (none) — at the end"
+    },
+    {
+     "en": "Li mala me ... = In our home ..."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "heye/hene agreement, the 'nîne' regional-variant note and 'li mala me' should be checked by a Kurmanji teacher."
+ }
+}
