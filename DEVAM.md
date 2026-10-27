@@ -199,10 +199,13 @@
 - A1 geçmiş zaman: en-fa, en-ar, ar-en (İngilizcede kişi eki yok), ar-tr. en sözlüğüne 6 geçmiş zaman fiili. 209 ders. Testler 292/292 + 9/9.
 - Kullanıcının ~/Videos klasörü incelendi: Sorani_Okuma (RegaLabs Aran Soranî TTS — ağırlıklar Apache-2.0 + atıf, örnek/istem sesleri yalnız ticari olmayan; F5 Soranî ses CC BY-NC-ND; Vekol Soranî ASR CC BY-NC 4.0) ve Dönüştürücü (çevrimdışı dosya dönüştürücü). Soranî ses üretimi için lisans onayı kullanıcıya soruldu.
 
+## Döngü turu 55 (2026-10-27)
+- A1 geçmiş zaman: fa-tr, kmr-ckb, ckb-kmr — **15 kursun hepsinde A1 ünite 2 (geçmiş zaman) var.** 212 ders. Testler 298/298 + 9/9. Ses bu turda yeniden üretilmedi (ana oturumun Tatoeba sözlük değişiklikleri işlenirken karışmasın diye); birkaç yeni cümlenin sesi sonraki üretimde gelecek.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Sıradaki turlar: (a) Kullanıcı onaylarsa Soranî ses üretimi (RegaLabs Aran, atıf ile); (b) A1 geçmiş zaman kalan kurslar: fa-tr, kmr-ckb, ckb-kmr; (c) A1 ünite 1 için ikinci dersler (yer/yön); (d) dil uzmanı incelemesi listesi.
+3. Sıradaki turlar: (a) Soranî sesleri (RegaLabs Aran, üretim sürüyor) projeye bağlamak, atıf: 'Powered by RegaLabs'; (b) A1'i derinleştirmek: her kursa yön sorma, alışveriş, sağlık, -ebilmek üniteleri; (c) Arapça için lisansı uygun ses araştırması; (d) dil uzmanı incelemesi listesi.
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.

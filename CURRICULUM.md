@@ -221,6 +221,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 4 · 1–2. Yiyecek; Lokanta | Ekmek istiyorum = نان می‌خواهم (aynı sıra); mi- önek ↔ -iyor- sonek; iste-me-yorum ↔ نمی‌خواهم; 11–19 iki kelime (یازده tek); lütfen = لطفاً, hesap = حساب | |
 | | Ünite 5 · 1–2. Günler; Saat | çarşamba = چهارشنبه, perşembe = پنجشنبه, cuma = جمعه; Türk haftası pazartesi başlar (İran'da شنبه); Saat kaç? = ساعت چند است؟; Saat üç buçuk = ساعت سه و نیم (aynı sıra) | |
 | | **A1** · Ünite 1 · 1. یک روز من | می-خوان-م ↔ oku-yor-um (می önde, -yor arkada; kişi ekleri ikisinde de sonda); olumsuz نـ önde ↔ -m- ortada | |
+| | **A1** · Ünite 2 · 1. دیروز | -di/-ti; رفت-م ↔ git-ti-m, رفت ↔ gitti (3. tekil eksiz iki dilde de); olumsuz: Farsça önek نـ ↔ Türkçe ortada -me- | |
 | Kurmancî → Soranî | Ünite 1 · 1. Yekem tîp | sağdan sola, bitişmeyen harfler; tüm ünlüler yazılır (kısa i hariç); **Kurmancî v ↔ Soranî w** (şev ↔ شەو, av ↔ ئاو); ڕ | |
 | | Ünite 1 · 2. Tîpên mayî | **l ↔ ڵ** (mal ↔ ماڵ, gul ↔ گوڵ, qelem ↔ قەڵەم); ح ع غ خ ق; sahte eş زۆر (pir) | **33/33** |
 | | Ünite 2 · 1–2. Silav; Hejmar | سڵاو ↔ silav (l → ڵ); باشم = ez baş im (zamir ek olur); بەخێربێیت, خوات لەگەڵ; 1–10 neredeyse aynı (heft ↔ حەوت, neh ↔ نۆ, deh ↔ دە); سێ ≠ سێو | |
@@ -229,6 +230,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 4 · 2 / 5 · 1. Lokanta; Roj | yazdeh ↔ یازدە (-deh/-de); ji kerema xwe ↔ تکایە; Bi çiqasî ye? ↔ بە چەندە؟; günler aynı kalıp (duşem ↔ دووشەممە), în ↔ هەینی | |
 | | Ünite 5 · 2. کاتژمێر چەندە؟ | Saet çend e? ↔ کاتژمێر چەندە؟ (aynı sıra); û nîv ↔ و نیو; sibeh/nîvro/êvar ↔ بەیانی/نیوەڕۆ/ئێوارە | |
 | | **A1** · Ünite 1 · 1. Rojeke min | di- ↔ دە, na- ↔ نا (aynı yapı); ew -e ↔ -ێت/-ات; têm ↔ دێم, dixwim ↔ دەخۆم, dixebitim ↔ کار دەکەم | |
+| | **A1** · Ünite 2 · 1. Duh | Ez çûm ↔ چووم (neredeyse aynı); **Min nan xwar ↔ نانم خوارد** (ayrı zamir ↔ nesnede ek); ne- ↔ نە- | |
 | Soranî → Kurmancî | Ünite 1 · 1. Ünlüler ve farklı harfler | soldan sağa; kısa i dahil bütün ünlüler yazılır; ê = ێ, î = ی, û = وو; c ç ş j x q; **Soranî w ↔ Kurmancî v** (شەو ↔ şev) | |
 | | Ünite 1 · 2. Kalan harfler | **Hawar'da ڵ ve ڕ ayrı yazılmaz** (mal ↔ ماڵ, roj ↔ ڕۆژ); ح/ع → h, غ → x; zarok ↔ منداڵ, pirtûk ↔ کتێب | **31/31** |
 | | Ünite 2 · 1–2. Silav; Hejmar | Tu çawa yî? ↔ چۆنی؟; **Ez baş im ↔ باشم (Kurmancîde zamir ayrı kelime)**; Bi xêr hatî, Oxir be; çar ↔ چوار, neh ↔ نۆ, deh ↔ دە | |
@@ -237,6 +239,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 4 · 2 / 5 · 1. Lokanta; ڕۆژ | یازدە ↔ yazdeh; تکایە ↔ ji kerema xwe; بە چەندە؟ ↔ Bi çiqasî ye?; هەینی ↔ în; ئەمڕۆ/سبەینێ/دوێنێ ↔ îro/sibê/duh | |
 | | Ünite 5 · 2. Saet çend e? | کاتژمێر سێیە ↔ Saet sê ye; ünsüzden sonra e (Saet deh e), ünlüden sonra ye; و نیو ↔ û nîv | |
 | | **A1** · Ünite 1 · 1. ڕۆژێکی من | دە ↔ di-, نا ↔ na-; -ێت ↔ -e (dixwîne), -ات ↔ -e (dixwe); دێم ↔ têm/têyî/tê; هەڵدەستم ↔ radibim | |
+| | **A1** · Ünite 2 · 1. دوێنێ | چووم ↔ Ez çûm; نانم خوارد ↔ **Min nan xwar** (ek → ayrı zamir); **wî (eril) / wê (dişil)** ayrımı; نە ↔ ne- | |
 
 İngilizce kaynaklı kurslar İngilizce konuşan öğrencinin bakış açısıyla yazıldı (İngilizce yazım alışkanlıklarının yarattığı tuzaklar, İngilizcedeki Farsça/Arapça alıntılar); Türkçe kaynaklı kursların çevirisi değildir.
 

@@ -1,0 +1,689 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-kmr.a1.u2.l1",
+ "courseId": "ckb-kmr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ckb": "دوێنێ بە کورمانجی: Ez çûm, min nan xwar",
+  "en": "Yesterday in Kurmanji"
+ },
+ "objective": {
+  "ckb": "ڕابردووی کورمانجی وەک سۆرانی دوو جۆرە: چووم ← Ez çûm؛ نانم خوارد ← Min nan xwar. جیاوازی: لە کورمانجیدا -م نابێتە پاشگر، بەڵکو جێناوی جیا «min» بەکاردێت.",
+  "en": "Kurmanji past mirrors Sorani."
+ },
+ "outcomes": [
+  {
+   "ckb": "دەڵێم: Ez çûm، Ez hatim.",
+   "en": "Intransitive."
+  },
+  {
+   "ckb": "دەڵێم: Min nan xwar.",
+   "en": "Transitive."
+  },
+  {
+   "ckb": "نەرێ: Ez neçûm.",
+   "en": "Negative."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "ckb-kmr.a1.u1.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.cum",
+  "kmr.hatim",
+  "kmr.rabum",
+  "kmr.xwar",
+  "kmr.xwend",
+  "kmr.dit"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "کاتی ئێستا",
+    "en": "Present"
+   },
+   "points": [
+    {
+     "ckb": "دەچم ← diçim",
+     "en": "present"
+    },
+    {
+     "ckb": "دوێنێ ← duh",
+     "en": "yesterday"
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "دوو جۆر ڕابردوو",
+    "en": "Two kinds of past"
+   },
+   "paragraphs": [
+    {
+     "ckb": "کرداری تێنەپەڕ: چووم ← Ez çûm، هاتم ← Ez hatim، هەستام ← Ez rabûm. جێناو (ez) جیا دەنووسرێت.",
+     "en": "Intransitive."
+    },
+    {
+     "ckb": "کرداری تێپەڕ: نانم خوارد ← Min nan xwar. لە جیاتی -م، جێناوی «min» بەکاردێت: te (تۆ)، wî (ئەو، نێر)، wê (ئەو، مێ). کردار ناگۆڕێت: Min/Te/Wê nan xwar.",
+     "en": "Transitive: min/te/wî/wê."
+    },
+    {
+     "ckb": "لە کورمانجیدا ڕەگەز گرنگە: wî بۆ نێر، wê بۆ مێ — سۆرانی ئەم جیاوازییەی نییە (نانی خوارد).",
+     "en": "Gender: wî/wê."
+    },
+    {
+     "ckb": "نەرێ: نە ← ne-: Ez neçûm، Min nan nexwar.",
+     "en": "Negative."
+    }
+   ],
+   "callout": {
+    "ckb": "نانم خوارد ← Min nan xwar",
+    "en": "-م ← min"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "kmr.cum"
+    },
+    {
+     "entryId": "kmr.hatim"
+    },
+    {
+     "entryId": "kmr.rabum"
+    },
+    {
+     "entryId": "kmr.xwar"
+    },
+    {
+     "entryId": "kmr.xwend"
+    },
+    {
+     "entryId": "kmr.dit"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "دوێنێ",
+    "en": "Yesterday"
+   },
+   "sentences": [
+    {
+     "id": "a1.ck2.cum",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Duh",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ez",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çû",
+       "role": "root"
+      },
+      {
+       "text": "m",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bazarê",
+       "role": "place"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ckb": "دوێنێ چووم بۆ بازاڕ.",
+      "en": "Yesterday I went to the market."
+     }
+    },
+    {
+     "id": "a1.ck2.min",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Min",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "nan",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "xwar",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ckb": "نانم خوارد.",
+      "en": "I ate bread."
+     }
+    },
+    {
+     "id": "a1.ck2.we",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Wê",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "pirtûk",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "xwend",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ckb": "ئەو (ئافرەت) کتێبی خوێند.",
+      "en": "She read a book."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1.ck2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە.",
+      "en": "Listen."
+     },
+     "audio": {
+      "text": "Ez hatim.",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هاتم.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "چووم.",
+       "lang": "ckb",
+       "why": {
+        "ckb": "چووم = Ez çûm.",
+        "en": "went."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دێم.",
+       "lang": "ckb",
+       "why": {
+        "ckb": "دێم = Ez têm (ئێستا).",
+        "en": "Present."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "hatim = هاتم.",
+      "en": "came."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1.ck2.read.erg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«نانم خوارد» بە کورمانجی:",
+      "en": "'I ate bread':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Min nan xwar.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Ez nan xwarim.",
+       "lang": "kmr",
+       "why": {
+        "ckb": "کرداری تێپەڕ: min، کردار بێ پاشگر.",
+        "en": "Transitive: min."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Nanim xwar.",
+       "lang": "kmr",
+       "why": {
+        "ckb": "لە کورمانجیدا -im ناچێتە سەر بەرکار.",
+        "en": "No clitic on object."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "Min nan xwar.",
+      "en": "Min nan xwar."
+     }
+    },
+    {
+     "id": "a1.ck2.read.int",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«چووم» بە کورمانجی:",
+      "en": "'I went':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ez çûm.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Min çû.",
+       "lang": "kmr",
+       "why": {
+        "ckb": "çûn تێنەپەڕە: ez.",
+        "en": "ez."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Çûm min.",
+       "lang": "kmr",
+       "why": {
+        "ckb": "نەخێر.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "Ez çûm.",
+      "en": "Ez çûm."
+     }
+    },
+    {
+     "id": "a1.ck2.type",
+     "type": "type_answer",
+     "skill": "grammar",
+     "mode": "fill_blank",
+     "lang": "kmr",
+     "prompt": {
+      "ckb": "پڕی بکەرەوە: ___ pirtûk xwend. (کتێبم خوێند)",
+      "en": "Fill."
+     },
+     "answers": [
+      "Min",
+      "min"
+     ],
+     "nearMisses": [
+      {
+       "answer": "Ez",
+       "why": {
+        "ckb": "xwendin تێپەڕە: ez ← min."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "تێپەڕ ← min.",
+      "en": "min."
+     },
+     "stimulus": {
+      "text": "___ pirtûk xwend.",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ckb": "دوێنێ بە کورمانجی بگێڕەوە.",
+    "en": "Tell about yesterday."
+   },
+   "prompts": [
+    {
+     "text": "Duh ez zû rabûm. Min nan xwar. Ez çûm kar.",
+     "lang": "kmr",
+     "translation": {
+      "ckb": "دوێنێ زوو هەستام. نانم خوارد. چووم بۆ کار.",
+      "en": "Yesterday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "سۆرانی بۆ کورمانجی",
+    "en": "Sorani → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "a1.ck2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "ckb": "ڕێکی بخە: «تۆم بینی.»",
+      "en": "Build 'I saw you.'"
+     },
+     "tiles": [
+      "Min",
+      "tu",
+      "dît",
+      "Ez",
+      "dîtim"
+     ],
+     "answers": [
+      [
+       "Min",
+       "tu",
+       "dît"
+      ]
+     ],
+     "explanation": {
+      "ckb": "Min tu dît.",
+      "en": "Min tu dît."
+     },
+     "stimulus": {
+      "text": "تۆم بینی.",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "کورمانجی بۆ سۆرانی",
+    "en": "Kurmanji → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "a1.ck2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "پێکیان بەستەوە.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Ez çûm",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "چووم",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "Ez hatim",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "هاتم",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "Min xwar",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "خواردم",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "Min dît",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "بینیم",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "ڕابردوو",
+      "en": "past"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "a1.ck2.a.we",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«ئەو (ئافرەت) نانی خوارد»:",
+      "en": "'She ate bread':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Wê nan xwar.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Wî nan xwar.",
+       "lang": "kmr",
+       "why": {
+        "ckb": "wî بۆ نێرە.",
+        "en": "he."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Ew nan xwar.",
+       "lang": "kmr",
+       "why": {
+        "ckb": "تێپەڕ: ew ← wê/wî.",
+        "en": "Oblique."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "wê = مێ.",
+      "en": "she."
+     }
+    },
+    {
+     "id": "a1.ck2.a.neg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«نەچووم»:",
+      "en": "'I didn't go':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ez neçûm.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Ez naçûm.",
+       "lang": "kmr",
+       "why": {
+        "ckb": "na- بۆ ئێستایە؛ ڕابردوو ne-.",
+        "en": "Past: ne-."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Min neçû.",
+       "lang": "kmr",
+       "why": {
+        "ckb": "çûn: ez.",
+        "en": "ez."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "neçûm.",
+      "en": "neçûm."
+     }
+    },
+    {
+     "id": "a1.ck2.a.gender",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ckb": "لە ڕابردووی کورمانجیدا «wî» بۆ نێر و «wê» بۆ مێ بەکاردێت.",
+      "en": "wî/wê by gender."
+     },
+     "answer": true,
+     "explanation": {
+      "ckb": "ڕاستە.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ckb": "چووم ← Ez çûm",
+     "en": "intransitive"
+    },
+    {
+     "ckb": "نانم خوارد ← Min nan xwar",
+     "en": "transitive"
+    },
+    {
+     "ckb": "wî (نێر) / wê (مێ)؛ نەرێ ne-",
+     "en": "gender; negative"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Sorani explanation text was drafted without a native speaker; must be checked by a teacher of both dialects."
+ }
+}
