@@ -1,0 +1,637 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a0.u2.l1",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Greetings: marḥaban, kayfa ḥāluka?"
+ },
+ "objective": {
+  "en": "Greet, ask how someone is (to a man and to a woman), thank, and say goodbye in Modern Standard Arabic."
+ },
+ "outcomes": [
+  {
+   "en": "I can exchange as-salāmu ʿalaykum — wa-ʿalaykumu s-salām."
+  },
+  {
+   "en": "I can say 'how are you' to a man (ḥāluka) and to a woman (ḥāluki)."
+  },
+  {
+   "en": "I know call-and-reply greetings: ṣabāḥu l-khayr → ṣabāḥu n-nūr."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ar.a0.u1.l4"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.marhaban",
+  "ar.salamalaykum",
+  "ar.waalaykum",
+  "ar.kayfahaluka",
+  "ar.kayfahaluki",
+  "ar.bikhayr",
+  "ar.shukran",
+  "ar.afwan",
+  "ar.sabahalkhayr",
+  "ar.sabahannur",
+  "ar.masaalkhayr",
+  "ar.ahlan",
+  "ar.maassalama"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Sun letters: السَّلَام = as-salām (the l assimilates)."
+    },
+    {
+     "en": "Tanwīn ـًا = -an: مَرْحَبًا = marḥaban."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Hello and how are you"
+   },
+   "paragraphs": [
+    {
+     "en": "مَرْحَبًا (marḥaban) is a neutral 'hello'. The classic greeting is السَّلَامُ عَلَيْكُمْ (as-salāmu ʿalaykum — peace be upon you), answered with the words swapped: وَعَلَيْكُمُ السَّلَامُ (wa-ʿalaykumu s-salām — and upon you peace)."
+    },
+    {
+     "en": "English 'you' is the same for everyone. Arabic 'your' changes with the listener: to a man كَيْفَ حَالُكَ؟ (kayfa ḥāluka?), to a woman كَيْفَ حَالُكِ؟ (kayfa ḥāluki?). Only the last short vowel differs, so listen to the end of the word."
+    },
+    {
+     "en": "Answer: بِخَيْرٍ، شُكْرًا (bi-khayrin, shukran — well, thanks). Many people add الْحَمْدُ لِلَّهِ (al-ḥamdu lillāh — praise be to God). Reply to thanks with عَفْوًا (ʿafwan)."
+    },
+    {
+     "en": "Some greetings have a fixed, more generous reply: صَبَاحُ الْخَيْرِ (morning of goodness) → صَبَاحُ النُّورِ (morning of light). أَهْلًا وَسَهْلًا = welcome; مَعَ السَّلَامَةِ (maʿa s-salāma — with safety) = goodbye."
+    }
+   ],
+   "callout": {
+    "en": "To a man: ḥāluka · to a woman: ḥāluki"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Greeting words"
+   },
+   "words": [
+    {
+     "entryId": "ar.marhaban"
+    },
+    {
+     "entryId": "ar.salamalaykum"
+    },
+    {
+     "entryId": "ar.waalaykum"
+    },
+    {
+     "entryId": "ar.kayfahaluka"
+    },
+    {
+     "entryId": "ar.kayfahaluki"
+    },
+    {
+     "entryId": "ar.bikhayr"
+    },
+    {
+     "entryId": "ar.shukran"
+    },
+    {
+     "entryId": "ar.afwan"
+    },
+    {
+     "entryId": "ar.sabahalkhayr"
+    },
+    {
+     "entryId": "ar.sabahannur"
+    },
+    {
+     "entryId": "ar.masaalkhayr"
+    },
+    {
+     "entryId": "ar.ahlan"
+    },
+    {
+     "entryId": "ar.maassalama"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "A short dialogue"
+   },
+   "sentences": [
+    {
+     "id": "eag.kayfa",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "كَيْفَ",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "حَالُ",
+       "role": "noun"
+      },
+      {
+       "text": "كَ",
+       "role": "suffix"
+      },
+      {
+       "text": "؟"
+      }
+     ],
+     "translations": {
+      "en": "How are you? (to a man)"
+     },
+     "literal": {
+      "en": "how state-your?"
+     }
+    },
+    {
+     "id": "eag.bikhayr",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "بِخَيْرٍ",
+       "role": "other"
+      },
+      {
+       "text": "، "
+      },
+      {
+       "text": "شُكْرًا",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Fine, thanks."
+     },
+     "literal": {
+      "en": "with good, thanks"
+     }
+    },
+    {
+     "id": "eag.masa",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "مَسَاءُ",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "الْخَيْرِ",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "en": "Good evening."
+     },
+     "literal": {
+      "en": "evening of the good"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening / reading"
+   },
+   "exercises": [
+    {
+     "id": "eag.listen.reply",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen (or read). Which one?"
+     },
+     "audio": {
+      "text": "وَعَلَيْكُمُ السَّلَامُ",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "وَعَلَيْكُمُ السَّلَامُ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "السَّلَامُ عَلَيْكُمْ",
+       "lang": "ar",
+       "why": {
+        "en": "That is the greeting; you heard the reply (words swapped)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "مَعَ السَّلَامَةِ",
+       "lang": "ar",
+       "why": {
+        "en": "That is 'goodbye'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "wa-ʿalaykumu s-salām = and upon you peace."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "eag.read.fem",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "How do you ask a WOMAN 'How are you?'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "كَيْفَ حَالُكِ؟",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "كَيْفَ حَالُكَ؟",
+       "lang": "ar",
+       "why": {
+        "en": "ـكَ (-ka) is for a man."
+       }
+      },
+      {
+       "id": "c",
+       "text": "كَيْفَ حَالِي؟",
+       "lang": "ar",
+       "why": {
+        "en": "حَالِي = my state."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ـكِ (-ki) = your (feminine)."
+     }
+    },
+    {
+     "id": "eag.read.reply",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "The usual reply to صَبَاحُ الْخَيْرِ:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صَبَاحُ النُّورِ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مَسَاءُ الْخَيْرِ",
+       "lang": "ar",
+       "why": {
+        "en": "That is 'good evening'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "عَفْوًا",
+       "lang": "ar",
+       "why": {
+        "en": "That replies to 'thanks'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ṣabāḥu n-nūr = morning of light."
+     }
+    },
+    {
+     "id": "eag.translit.ahlan",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ar-Latn",
+     "prompt": {
+      "en": "Write it in Latin letters."
+     },
+     "answers": [
+      "ahlan",
+      "ahlan wa-sahlan",
+      "ahlan wa sahlan"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "أَهْلًا = ahlan (welcome)."
+     },
+     "stimulus": {
+      "text": "أَهْلًا",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "No Arabic audio yet: read the transliteration aloud and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "السَّلَامُ عَلَيْكُمْ — وَعَلَيْكُمُ السَّلَامُ. كَيْفَ حَالُكَ؟ — بِخَيْرٍ، شُكْرًا.",
+     "lang": "ar",
+     "translation": {
+      "en": "as-salāmu ʿalaykum — wa-ʿalaykumu s-salām. kayfa ḥāluka? — bi-khayrin, shukran."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "eag.tt.bye",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'goodbye'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مَعَ السَّلَامَةِ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أَهْلًا وَسَهْلًا",
+       "lang": "ar",
+       "why": {
+        "en": "That is 'welcome'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "مَرْحَبًا",
+       "lang": "ar",
+       "why": {
+        "en": "That is 'hello'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "maʿa s-salāma = with safety."
+     },
+     "stimulus": {
+      "text": "goodbye",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "eag.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "مَرْحَبًا",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "hello",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "شُكْرًا",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "thanks",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "عَفْوًا",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "you're welcome",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "مَسَاءُ الْخَيْرِ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "good evening",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "hello, thanks, you're welcome, good evening."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "eag.a.thanks",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Someone says شُكْرًا. You answer…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عَفْوًا",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بِخَيْرٍ",
+       "lang": "ar",
+       "why": {
+        "en": "That is 'fine'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "صَبَاحُ النُّورِ",
+       "lang": "ar",
+       "why": {
+        "en": "That replies to 'good morning'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ʿafwan = you're welcome."
+     }
+    },
+    {
+     "id": "eag.a.salam",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "The reply to السَّلَامُ عَلَيْكُمْ:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "وَعَلَيْكُمُ السَّلَامُ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مَعَ السَّلَامَةِ",
+       "lang": "ar",
+       "why": {
+        "en": "That is 'goodbye'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "شُكْرًا",
+       "lang": "ar",
+       "why": {
+        "en": "That is 'thanks'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Words swapped, plus wa- (and)."
+     }
+    },
+    {
+     "id": "eag.a.gender",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In Arabic, 'How are you?' is the same whether you ask a man or a woman."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: ḥāluka (m) / ḥāluki (f)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "مَرْحَبًا · السَّلَامُ عَلَيْكُمْ — وَعَلَيْكُمُ السَّلَامُ"
+    },
+    {
+     "en": "كَيْفَ حَالُكَ / حَالُكِ؟ — بِخَيْرٍ، شُكْرًا"
+    },
+    {
+     "en": "صَبَاحُ الْخَيْرِ → صَبَاحُ النُّورِ · أَهْلًا وَسَهْلًا · مَعَ السَّلَامَةِ"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "MSA forms only; dialect forms (e.g. كيفك) deliberately omitted. Case endings in greetings should be checked by an Arabic teacher."
+ }
+}

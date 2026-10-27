@@ -62,10 +62,13 @@
 ## Döngü turu 11 (2026-10-27)
 - en-fa tanışma (ünite 2 tamam), tr-ar ünite 2 (selamlaşma: erkeğe/kadına 'sen'; sayılar: 3–10 + çoğul). 70 ders. Testler 152/152 + 9/9.
 
+## Döngü turu 12 (2026-10-27)
+- tr-ar tanışma (fiilsiz isim cümlesi, ünite 2 tamam), en-ar ünite 2 (selamlaşma, sayılar). 73 ders. Testler 155/155 + 9/9.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Sıradaki turlar: (a) tr-ar tanışma (tr-ar.a0.u2.l3: اِسْمِي ...), en-ar selamlaşma + sayılar; en-tr ve kmr-tr ünite 3 devamı; (b) ar-en ünite 2 (Arapça açıklamalı İngilizce selamlaşma); (c) kalan 19 yönden kmr-ckb ve ckb-kmr (Kürtçe lehçeler arası) ile ar-tr, fa-tr için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
+3. Sıradaki turlar: (a) en-ar tanışma (en-ar.a0.u2.l3); tr-ckb/en-ckb/tr-fa/en-fa/tr-ar ünite 3 (aile, renkler); en-tr ve kmr-tr ünite 3 devamı; (b) ar-en ünite 2 (Arapça açıklamalı İngilizce selamlaşma); (c) kalan 19 yönden kmr-ckb ve ckb-kmr (Kürtçe lehçeler arası) ile ar-tr, fa-tr için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.
