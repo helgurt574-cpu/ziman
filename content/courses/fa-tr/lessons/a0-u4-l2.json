@@ -1,0 +1,662 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-tr.a0.u4.l2",
+ "courseId": "fa-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "در رستوران: Ne kadar?",
+  "en": "At the restaurant"
+ },
+ "objective": {
+  "fa": "سفارش مؤدبانه (lütfen = لطفاً)، پرسیدن قیمت (Ne kadar?) و صورت‌حساب (hesap = حساب)؛ عددهای ۱۱ تا ۲۰ که در ترکی دو واژه‌اند: on bir، on iki … yirmi.",
+  "en": "Order, price, bill; 11–20 as two words."
+ },
+ "outcomes": [
+  {
+   "fa": "می‌شمارم: on bir … yirmi.",
+   "en": "I know 11–20."
+  },
+  {
+   "fa": "می‌گویم: İki çay, lütfen.",
+   "en": "I can order."
+  },
+  {
+   "fa": "می‌پرسم: Ne kadar? و می‌گویم: Hesap, lütfen.",
+   "en": "price and bill."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "fa-tr.a0.u4.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.num.onbir",
+  "tr.num.oniki",
+  "tr.num.onbes",
+  "tr.num.yirmi",
+  "tr.nekadar",
+  "tr.lutfen",
+  "tr.hesap",
+  "tr.lira"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های پیش",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "fa": "üç kitap — پس از عدد مفرد، مثل فارسی.",
+     "en": "Singular."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "سفارش و صورت‌حساب",
+    "en": "Ordering and paying"
+   },
+   "paragraphs": [
+    {
+     "fa": "در فارسی ۱۱ تا ۱۹ یک واژه‌اند (یازده، دوازده…). در ترکی دو واژه: on (ده) + یکان: on bir ۱۱، on iki ۱۲، on beş ۱۵ … و yirmi ۲۰.",
+     "en": "11–19 two words."
+    },
+    {
+     "fa": "lütfen همان «لطفاً» است: İki çay, lütfen. (دو چای، لطفاً) — مثل فارسی پس از عدد مفرد.",
+     "en": "lütfen = lotfan."
+    },
+    {
+     "fa": "قیمت: Ne kadar? (چقدر؟) پاسخ: On beş lira. صورت‌حساب: Hesap, lütfen. — hesap = حساب.",
+     "en": "Ne kadar? Hesap."
+    },
+    {
+     "fa": "تشکر: Teşekkürler. گارسون ممکن است بگوید: Afiyet olsun (نوش جان).",
+     "en": "Afiyet olsun = nuš-e jân."
+    }
+   ],
+   "callout": {
+    "fa": "لطفاً = lütfen · حساب = hesap",
+    "en": "shared words"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌ها",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.num.onbir"
+    },
+    {
+     "entryId": "tr.num.oniki"
+    },
+    {
+     "entryId": "tr.num.onbes"
+    },
+    {
+     "entryId": "tr.num.yirmi"
+    },
+    {
+     "entryId": "tr.nekadar"
+    },
+    {
+     "entryId": "tr.lutfen"
+    },
+    {
+     "entryId": "tr.hesap"
+    },
+    {
+     "entryId": "tr.lira"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "در رستوران",
+    "en": "At the restaurant"
+   },
+   "sentences": [
+    {
+     "id": "s.fa-tr.order",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "İki",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çay",
+       "role": "noun"
+      },
+      {
+       "text": ","
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "lütfen",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "fa": "دو چای، لطفاً.",
+      "en": "Two teas, please."
+     }
+    },
+    {
+     "id": "s.fa-tr.price",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ne kadar",
+       "role": "question"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "fa": "این چقدر است؟",
+      "en": "How much is this?"
+     }
+    },
+    {
+     "id": "s.fa-tr.bill",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hesap",
+       "role": "noun"
+      },
+      {
+       "text": ","
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "lütfen",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "fa": "صورت‌حساب، لطفاً.",
+      "en": "The bill, please."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ft9.listen.price",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کنید. قیمت چند است؟",
+      "en": "Listen. What is the price?"
+     },
+     "audio": {
+      "text": "Yirmi lira.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Yirmi lira.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "On iki lira.",
+       "lang": "tr",
+       "why": {
+        "fa": "on iki = ۱۲؛ yirmi شنیدید.",
+        "en": "12."
+       }
+      },
+      {
+       "id": "c",
+       "text": "On lira.",
+       "lang": "tr",
+       "why": {
+        "fa": "on = ۱۰.",
+        "en": "10."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "بیست لیر.",
+      "en": "20 lira."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ft9.read.12",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "fa": "on iki چند است؟",
+      "en": "What is on iki?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "۱۲",
+       "lang": "und"
+      },
+      {
+       "id": "b",
+       "text": "۲",
+       "lang": "und",
+       "why": {
+        "fa": "۲ = iki.",
+        "en": "2."
+       }
+      },
+      {
+       "id": "c",
+       "text": "۲۰",
+       "lang": "und",
+       "why": {
+        "fa": "۲۰ = yirmi.",
+        "en": "20."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "on + iki = ۱۲.",
+      "en": "12."
+     }
+    },
+    {
+     "id": "ft9.read.lutfen",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "lütfen همان کدام واژه است؟",
+      "en": "lütfen is the same as…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "لطفاً",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "لطیف",
+       "lang": "fa",
+       "why": {
+        "fa": "هم‌ریشه، اما واژه «لطفاً» است.",
+        "en": "Same root."
+       }
+      },
+      {
+       "id": "c",
+       "text": "خواهش",
+       "lang": "fa",
+       "why": {
+        "fa": "نه.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "lotfan.",
+      "en": "lotfan."
+     }
+    },
+    {
+     "id": "ft9.type.15",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "transcribe",
+     "lang": "tr",
+     "prompt": {
+      "fa": "۱۵ را به ترکی بنویسید.",
+      "en": "Write 15."
+     },
+     "answers": [
+      "on beş",
+      "onbeş"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ş"
+     ],
+     "explanation": {
+      "fa": "on + beş.",
+      "en": "on beş."
+     },
+     "stimulus": {
+      "text": "15",
+      "lang": "und"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار",
+    "en": "Speaking"
+   },
+   "intro": {
+    "fa": "با گارسون گفت‌وگو کنید و ضبط کنید.",
+    "en": "Role-play and record."
+   },
+   "prompts": [
+    {
+     "text": "İki çay ve ekmek, lütfen. Ne kadar? Teşekkürler!",
+     "lang": "tr",
+     "translation": {
+      "fa": "دو چای و نان، لطفاً. چقدر است؟ ممنون!",
+      "en": "Two teas and bread, please. How much? Thanks!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "فارسی به ترکی",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ft9.tt.price",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "fa": "ترجمه کنید: «این چقدر است؟»",
+      "en": "Translate: 'How much is this?'"
+     },
+     "answers": [
+      "Bu ne kadar?",
+      "Bu ne kadar",
+      "Ne kadar?"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "fa": "Bu ne kadar?",
+      "en": "Bu ne kadar?"
+     },
+     "stimulus": {
+      "text": "این چقدر است؟",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "ترکی به فارسی",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "ft9.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "وصل کنید.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "on bir",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "یازده",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "on beş",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "پانزده",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "yirmi",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "بیست",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "hesap",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "صورت‌حساب",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "۱۱، ۱۵، ۲۰، حساب.",
+      "en": "11, 15, 20, bill."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ft9.a.bill",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "برای صورت‌حساب چه می‌گویید؟",
+      "en": "How do you ask for the bill?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hesap, lütfen.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Ne kadar?",
+       "lang": "tr",
+       "why": {
+        "fa": "این قیمت را می‌پرسد.",
+        "en": "price."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Afiyet olsun.",
+       "lang": "tr",
+       "why": {
+        "fa": "این «نوش جان» است.",
+        "en": "enjoy."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "Hesap, lütfen.",
+      "en": "Hesap, lütfen."
+     }
+    },
+    {
+     "id": "ft9.a.two",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "۱۱ تا ۱۹ در ترکی…",
+      "en": "Turkish 11–19 are…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دو واژه‌اند: on bir",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "یک واژه‌اند مثل یازده",
+       "lang": "fa",
+       "why": {
+        "fa": "نه؛ دو واژه.",
+        "en": "Two words."
+       }
+      },
+      {
+       "id": "c",
+       "text": "از فارسی گرفته شده‌اند",
+       "lang": "fa",
+       "why": {
+        "fa": "نه.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "on + یکان.",
+      "en": "two words."
+     }
+    },
+    {
+     "id": "ft9.a.lutfen",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "درست یا نادرست؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "fa": "lütfen ترکی و «لطفاً» فارسی یک واژه‌اند.",
+      "en": "lütfen and lotfan are the same word."
+     },
+     "answer": true,
+     "explanation": {
+      "fa": "درست: هر دو از عربی.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "fa": "on bir … on dokuz · yirmi",
+     "en": "11–20"
+    },
+    {
+     "fa": "… lütfen · Ne kadar? · Hesap, lütfen.",
+     "en": "please, price, bill"
+    },
+    {
+     "fa": "Teşekkürler · Afiyet olsun",
+     "en": "thanks, enjoy"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Persian explanation text should be reviewed by a Persian-speaking teacher of Turkish."
+ }
+}

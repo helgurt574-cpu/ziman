@@ -1,0 +1,672 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-tr.a0.u4.l2",
+ "courseId": "ar-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "في المطعم: Ne kadar?",
+  "en": "At the restaurant: Ne kadar?"
+ },
+ "objective": {
+  "ar": "الطلب بأدب (lütfen = «لطفًا»)، والسؤال عن السعر، وطلب الحساب (hesap = «حساب»)؛ والأعداد 11–20 المنتظمة: on bir، on iki … yirmi؛ والاسم مفرد بعد العدد: iki çay.",
+  "en": "Order, ask prices, the bill; 11–20; singular after numbers."
+ },
+ "outcomes": [
+  {
+   "ar": "أعدّ: on bir … yirmi.",
+   "en": "I know 11–20."
+  },
+  {
+   "ar": "أقول: İki çay, lütfen.",
+   "en": "I can order."
+  },
+  {
+   "ar": "أسأل: Ne kadar? وأطلب: Hesap, lütfen.",
+   "en": "I can ask the price and the bill."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-tr.a0.u4.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.num.onbir",
+  "tr.num.oniki",
+  "tr.num.onbes",
+  "tr.num.yirmi",
+  "tr.nekadar",
+  "tr.lutfen",
+  "tr.hesap",
+  "tr.lira"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ar": "üç kitap — مفرد بعد العدد.",
+     "en": "Singular."
+    },
+    {
+     "ar": "Çay istiyorum.",
+     "en": "Çay istiyorum."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "الطلب والحساب",
+    "en": "Ordering and paying"
+   },
+   "paragraphs": [
+    {
+     "ar": "الأعداد 11–19 منتظمة: on (عشرة) + الآحاد: on bir 11، on iki 12، on beş 15 … و yirmi 20. لا حاجة لـ«أحد عشر / اثنا عشر» وقواعدها.",
+     "en": "11–20 regular."
+    },
+    {
+     "ar": "lütfen = «لطفًا» (الكلمة العربية نفسها)، للجميع بلا تذكير ولا تأنيث: İki çay, lütfen. ولاحظ: iki çay مفرد، لا «شايان».",
+     "en": "lütfen; singular."
+    },
+    {
+     "ar": "السعر: Ne kadar? (بكم؟) والجواب: On beş lira. الحساب: Hesap, lütfen. (الحساب من فضلك) — hesap = حساب.",
+     "en": "Ne kadar? Hesap, lütfen."
+    },
+    {
+     "ar": "الشكر: Teşekkürler. وقد يقول النادل: Afiyet olsun (بالعافية).",
+     "en": "Afiyet olsun."
+    }
+   ],
+   "callout": {
+    "ar": "لطفًا ← lütfen · حساب ← hesap",
+    "en": "shared words"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.num.onbir"
+    },
+    {
+     "entryId": "tr.num.oniki"
+    },
+    {
+     "entryId": "tr.num.onbes"
+    },
+    {
+     "entryId": "tr.num.yirmi"
+    },
+    {
+     "entryId": "tr.nekadar"
+    },
+    {
+     "entryId": "tr.lutfen"
+    },
+    {
+     "entryId": "tr.hesap"
+    },
+    {
+     "entryId": "tr.lira"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "في المطعم",
+    "en": "At the restaurant"
+   },
+   "sentences": [
+    {
+     "id": "s.ar-tr.order",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "İki",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çay",
+       "role": "noun"
+      },
+      {
+       "text": ","
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "lütfen",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "شايان من فضلك.",
+      "en": "Two teas, please."
+     },
+     "note": {
+      "ar": "çay مفرد بعد iki.",
+      "en": "Singular."
+     }
+    },
+    {
+     "id": "s.ar-tr.price",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ne kadar",
+       "role": "question"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "ar": "بكم هذا؟",
+      "en": "How much is this?"
+     }
+    },
+    {
+     "id": "s.ar-tr.bill",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hesap",
+       "role": "noun"
+      },
+      {
+       "text": ","
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "lütfen",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "الحساب من فضلك.",
+      "en": "The bill, please."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "at9.listen.price",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. كم السعر؟",
+      "en": "Listen. What is the price?"
+     },
+     "audio": {
+      "text": "On iki lira.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "On iki lira.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "İki lira.",
+       "lang": "tr",
+       "why": {
+        "ar": "سمعتَ on iki (12).",
+        "en": "12."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Yirmi lira.",
+       "lang": "tr",
+       "why": {
+        "ar": "yirmi = 20.",
+        "en": "20."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "اثنتا عشرة ليرة.",
+      "en": "12 lira."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "at9.read.plural",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«ثلاثة أكواب شاي» بالتركية:",
+      "en": "'three teas':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Üç çay",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Üç çaylar",
+       "lang": "tr",
+       "why": {
+        "ar": "مفرد بعد العدد.",
+        "en": "Singular."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Çay üç",
+       "lang": "tr",
+       "why": {
+        "ar": "العدد أولًا.",
+        "en": "Number first."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Üç çay.",
+      "en": "Üç çay."
+     }
+    },
+    {
+     "id": "at9.read.lutfen",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "lütfen من أي كلمة عربية؟",
+      "en": "lütfen comes from…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "لطفًا",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "لطيف فقط",
+       "lang": "ar",
+       "why": {
+        "ar": "من الجذر نفسه، والكلمة «لطفًا».",
+        "en": "lutfan."
+       }
+      },
+      {
+       "id": "c",
+       "text": "لو سمحت",
+       "lang": "ar",
+       "why": {
+        "ar": "لا.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "lutfan.",
+      "en": "lutfan."
+     }
+    },
+    {
+     "id": "at9.type.15",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "transcribe",
+     "lang": "tr",
+     "prompt": {
+      "ar": "اكتب 15 بالتركية.",
+      "en": "Write 15."
+     },
+     "answers": [
+      "on beş",
+      "onbeş"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ş"
+     ],
+     "explanation": {
+      "ar": "on + beş.",
+      "en": "on beş."
+     },
+     "stimulus": {
+      "text": "15",
+      "lang": "und"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "مثّل حوارًا مع النادل وسجّل.",
+    "en": "Role-play and record."
+   },
+   "prompts": [
+    {
+     "text": "İki çay ve ekmek, lütfen. Ne kadar? Teşekkürler!",
+     "lang": "tr",
+     "translation": {
+      "ar": "شايان وخبز من فضلك. بكم؟ شكرًا!",
+      "en": "Two teas and bread, please. How much? Thanks!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى التركية",
+    "en": "Arabic → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "at9.tt.bill",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ar": "ترجم: «الحساب من فضلك».",
+      "en": "Translate: 'The bill, please'."
+     },
+     "answers": [
+      "Hesap, lütfen.",
+      "Hesap lütfen",
+      "Hesap, lütfen"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ü"
+     ],
+     "explanation": {
+      "ar": "Hesap, lütfen.",
+      "en": "Hesap, lütfen."
+     },
+     "stimulus": {
+      "text": "الحساب من فضلك.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من التركية إلى العربية",
+    "en": "Turkish → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "at9.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "on bir",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "أحد عشر",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "on beş",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "خمسة عشر",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "yirmi",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "عشرون",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "lütfen",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "من فضلك",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "11، 15، 20، lütfen.",
+      "en": "11, 15, 20, please."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "at9.a.price",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "«بكم هذا؟» بالتركية:",
+      "en": "'How much is this?':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu ne kadar?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Saat kaç?",
+       "lang": "tr",
+       "why": {
+        "ar": "هذه «كم الساعة؟».",
+        "en": "time."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Ne istiyorsun?",
+       "lang": "tr",
+       "why": {
+        "ar": "هذه «ماذا تريد؟».",
+        "en": "want."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Bu ne kadar?",
+      "en": "Bu ne kadar?"
+     }
+    },
+    {
+     "id": "at9.a.18",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "ar": "كيف تقول 18؟",
+      "en": "How do you say 18?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "on sekiz",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "sekiz on",
+       "lang": "tr",
+       "why": {
+        "ar": "العشرة أولًا.",
+        "en": "Ten first."
+       }
+      },
+      {
+       "id": "c",
+       "text": "sekizon",
+       "lang": "tr",
+       "why": {
+        "ar": "لا.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "on + sekiz.",
+      "en": "on sekiz."
+     }
+    },
+    {
+     "id": "at9.a.hesap",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صواب أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "hesap التركية من العربية «حساب».",
+      "en": "Turkish hesap comes from Arabic ḥisāb."
+     },
+     "answer": true,
+     "explanation": {
+      "ar": "صحيح.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "on bir … on dokuz · yirmi",
+     "en": "11–20"
+    },
+    {
+     "ar": "… lütfen · Ne kadar? · Hesap, lütfen.",
+     "en": "please, price, bill"
+    },
+    {
+     "ar": "iki çay — مفرد",
+     "en": "singular"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Arabic explanation text should be reviewed by an Arabic-speaking Turkish teacher."
+ }
+}
