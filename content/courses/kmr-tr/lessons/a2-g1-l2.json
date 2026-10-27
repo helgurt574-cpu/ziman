@@ -1,0 +1,656 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-tr.a2.g1.l2",
+ "courseId": "kmr-tr",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "kmr": "Daha büyük, en büyük: berawirdkirin",
+  "en": "Daha büyük, en büyük: comparison"
+ },
+ "objective": {
+  "kmr": "Berawird: daha + rengdêr (daha büyük = mezintir), -den/-dan + daha (Ankara İzmir'den daha büyük = Enqere ji Îzmîrê mezintir e), en (en büyük = herî mezin).",
+  "en": "Comparison: daha + adjective (daha büyük = bigger), -den/-dan for 'than' (Ankara İzmir'den daha büyük), en for the superlative (en büyük = the biggest)."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez dibêjim: daha sıcak, daha küçük.",
+   "en": "I can say daha sıcak, daha küçük."
+  },
+  {
+   "kmr": "Ez berawird dikim: Çay kahveden daha sıcak.",
+   "en": "I can compare with -den."
+  },
+  {
+   "kmr": "Ez dibêjim: en iyi (herî baş).",
+   "en": "I can say en iyi (the best)."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "kmr-tr.a2.g1.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.buyuk",
+  "tr.kz.kucuk",
+  "tr.kz.sicak",
+  "tr.kz.soguk",
+  "tr.kz.daha",
+  "tr.en-sup"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "kmr": "-de/-da (li), -den/-dan (ji).",
+     "en": "-de/-da (in), -den/-dan (from)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Daha … , en …",
+    "en": "-er than, the -est"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Kurmancî paşgira -tir dide rengdêrê; tirkî peyva 'daha' dide pêşiyê: büyük → daha büyük (mezin → mezintir).",
+     "en": "Turkish puts 'daha' (more) before the adjective; the adjective never changes: büyük → daha büyük (big → bigger)."
+    },
+    {
+     "kmr": "Tiştê ku pê re tê berawirdkirin -den/-dan (-ten/-tan) digire, wek 'ji' ya kurmancî: Ankara İzmir'den daha büyük. (Enqere ji Îzmîrê mezintir e.) Di axaftinê de 'daha' carinan nayê gotin: İzmir'den büyük.",
+     "en": "'than' is the suffix -den/-dan (-ten/-tan) on the compared thing: Ankara İzmir'den daha büyük (Ankara is bigger than İzmir). In speech 'daha' is often dropped: İzmir'den büyük."
+    },
+    {
+     "kmr": "Herî: en: en büyük (herî mezin), en iyi (herî baş).",
+     "en": "Superlative: en: en büyük (the biggest), en iyi (the best)."
+    }
+   ],
+   "callout": {
+    "kmr": "büyük → daha büyük → en büyük = mezin → mezintir → herî mezin",
+    "en": "büyük → daha büyük → en büyük = big → bigger → biggest"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyv",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.buyuk"
+    },
+    {
+     "entryId": "tr.kz.kucuk"
+    },
+    {
+     "entryId": "tr.kz.sicak"
+    },
+    {
+     "entryId": "tr.kz.soguk"
+    },
+    {
+     "entryId": "tr.kz.daha"
+    },
+    {
+     "entryId": "tr.en-sup"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Mînak",
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "kmrta2g2.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ankara",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "İzmir'",
+       "role": "noun"
+      },
+      {
+       "text": "den",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "daha",
+       "role": "particle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "büyük",
+       "role": "adjective"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "kmr": "Enqere ji Îzmîrê mezintir e.",
+      "en": "Ankara is bigger than İzmir."
+     }
+    },
+    {
+     "id": "kmrta2g2.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bugün",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "dün",
+       "role": "time"
+      },
+      {
+       "text": "den",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "daha",
+       "role": "particle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "sıcak",
+       "role": "adjective"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "kmr": "Îro ji duh germtir e.",
+      "en": "Today is warmer than yesterday."
+     }
+    },
+    {
+     "id": "kmrta2g2.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "en",
+       "role": "particle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "iyi",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kitap",
+       "role": "noun"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "kmr": "Ev pirtûka herî baş e.",
+      "en": "This is the best book."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "kmrta2g2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan hevok?",
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Bu daha küçük.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu daha küçük.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bu en küçük.",
+       "lang": "tr",
+       "why": {
+        "kmr": "en = herî.",
+        "en": "en = the most."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bu küçük.",
+       "lang": "tr",
+       "why": {
+        "kmr": "daha tune.",
+        "en": "No 'daha'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "daha küçük = biçûktir.",
+      "en": "daha küçük = smaller."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "kmrta2g2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "'Çay ji qehweyê germtir e.'",
+      "en": "'Tea is hotter than coffee.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Çay kahveden daha sıcak.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Çay kahve daha sıcak.",
+       "lang": "tr",
+       "why": {
+        "kmr": "-den kêm e.",
+        "en": "Missing -den."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Çay kahveden en sıcak.",
+       "lang": "tr",
+       "why": {
+        "kmr": "en = herî, ne daha.",
+        "en": "en is the superlative."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "kahve-den daha sıcak.",
+      "en": "kahve-den daha sıcak."
+     }
+    },
+    {
+     "id": "kmrta2g2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Hevokê ava bike: 'Ev pirtûka herî baş e.'",
+      "en": "Build 'This is the best book.'"
+     },
+     "tiles": [
+      "kitap.",
+      "Bu",
+      "en",
+      "iyi",
+      "daha"
+     ],
+     "answers": [
+      [
+       "Bu",
+       "en",
+       "iyi",
+       "kitap."
+      ]
+     ],
+     "explanation": {
+      "kmr": "en + rengdêr + navdêr.",
+      "en": "en + adjective + noun."
+     },
+     "stimulus": {
+      "text": "Ev pirtûka herî baş e.",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin",
+    "en": "Speaking"
+   },
+   "intro": {
+    "kmr": "Du bajaran bi tirkî berawird bike.",
+    "en": "Compare two cities in Turkish."
+   },
+   "prompts": [
+    {
+     "text": "İstanbul Ankara'dan daha büyük ama benim için en güzel şehir Amed.",
+     "lang": "tr",
+     "translation": {
+      "kmr": "Stenbol ji Enqereyê mezintir e lê ji bo min bajarê herî xweş Amed e.",
+      "en": "Istanbul is bigger than Ankara, but for me the most beautiful city is Amed."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Ji kurmancî bo tirkî",
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "kmrta2g2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Bi tirkî: 'herî mezin'",
+      "en": "Turkish: 'the biggest'"
+     },
+     "answers": [
+      "en büyük",
+      "En büyük"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ü"
+     ],
+     "explanation": {
+      "kmr": "en + büyük.",
+      "en": "en + büyük."
+     },
+     "stimulus": {
+      "text": "herî mezin",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "Ji tirkî bo kurmancî",
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "kmrta2g2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "daha büyük",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "mezintir",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "daha soğuk",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "sartir",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "en küçük",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "herî biçûk",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "en iyi",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "herî baş",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "daha ve en.",
+      "en": "daha and en."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "kmr": "Nirxandin",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "kmrta2g2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "'ji' ya berawirdê bi tirkî:",
+      "en": "'than' in Turkish:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "-den / -dan",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "-de / -da",
+       "lang": "tr",
+       "why": {
+        "kmr": "-de = li.",
+        "en": "-de = in/at."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ile",
+       "lang": "tr",
+       "why": {
+        "kmr": "ile = bi.",
+        "en": "ile = with."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "-den/-dan.",
+      "en": "-den/-dan."
+     }
+    },
+    {
+     "id": "kmrta2g2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "'herî germ'",
+      "en": "'the hottest'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "en sıcak",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "daha sıcak",
+       "lang": "tr",
+       "why": {
+        "kmr": "Ev germtir e.",
+        "en": "That is hotter."
+       }
+      },
+      {
+       "id": "c",
+       "text": "çok sıcak",
+       "lang": "tr",
+       "why": {
+        "kmr": "Ev gelek germ e.",
+        "en": "That is very hot."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "en sıcak.",
+      "en": "en sıcak."
+     }
+    },
+    {
+     "id": "kmrta2g2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "Rast e an şaş e?",
+      "en": "True or false?"
+     },
+     "statement": {
+      "kmr": "Di tirkî de rengdêr wek '-tir' paşgir digire (büyüktir).",
+      "en": "Turkish adjectives take a suffix like English -er (büyükter)."
+     },
+     "answer": false,
+     "explanation": {
+      "kmr": "Şaş e: 'daha' tê pêşiyê.",
+      "en": "False: 'daha' goes before."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "kmr": "daha + rengdêr",
+     "en": "daha + adjective"
+    },
+    {
+     "kmr": "X Y-den daha … = X ji Y …-tir e",
+     "en": "X Y-den daha … = X is …-er than Y"
+    },
+    {
+     "kmr": "en + rengdêr = herî …",
+     "en": "en + adjective = the most …"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Kurmancî açıklama metni bir öğretmence gözden geçirilmeli."
+ }
+}

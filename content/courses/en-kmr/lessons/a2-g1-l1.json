@@ -1,0 +1,579 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-kmr.a2.g1.l1",
+ "courseId": "en-kmr",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "en": "Dikarim, divê: can and must"
+ },
+ "objective": {
+  "en": "Ability and obligation: Ez dikarim biçim (I can go), Ez nikarim biçim (I can't go), Divê ez biçim (I must go); the second verb takes bi- (subjunctive)."
+ },
+ "outcomes": [
+  {
+   "en": "I can say Ez dikarim kurdî biaxivim."
+  },
+  {
+   "en": "I can say Divê ez biçim."
+  },
+  {
+   "en": "I use the negative nikarim."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-kmr.a1.g1.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.kz.karin",
+  "kmr.kz.dive",
+  "kmr.kz.cun",
+  "kmr.kz.axaftin"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Future: Ez ê biçim — the bi- form is used here too."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Can and must"
+   },
+   "paragraphs": [
+    {
+     "en": "English uses can + verb; Kurmanji conjugates karîn (to be able) and puts the second verb in the bi- form: Ez dikarim biçim (I can go), Tu dikarî biaxivî (you can speak)."
+    },
+    {
+     "en": "Negative: ni- replaces di-: Ez nikarim biçim (I can't go). For 'must' use divê, which never changes; the person shows on the verb: Divê ez biçim (I must go), Divê tu biaxivî (you must speak)."
+    },
+    {
+     "en": "Negative obligation: Divê ez neçim (I mustn't go)."
+    }
+   ],
+   "callout": {
+    "en": "Ez dikarim biçim = I can go · Divê ez biçim = I must go"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "kmr.kz.karin"
+    },
+    {
+     "entryId": "kmr.kz.dive"
+    },
+    {
+     "entryId": "kmr.kz.cun"
+    },
+    {
+     "entryId": "kmr.kz.axaftin"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "ena2g1.s1",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Ez",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "dikarim",
+       "role": "verb"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kurdî",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "biaxivim",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I can speak Kurdish."
+     }
+    },
+    {
+     "id": "ena2g1.s2",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Ez",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "nikarim",
+       "role": "negation"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bêm",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I can't come."
+     }
+    },
+    {
+     "id": "ena2g1.s3",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Divê",
+       "role": "particle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "em",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "herin",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "We must go."
+     },
+     "note": {
+      "en": "çûn's subjunctive: (bi)çin; 'herin' is also common in speech."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ena2g1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Ez nikarim biçim.",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ez nikarim biçim.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Ez dikarim biçim.",
+       "lang": "kmr",
+       "why": {
+        "en": "That is positive: I can go."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Divê ez biçim.",
+       "lang": "kmr",
+       "why": {
+        "en": "That is I must go."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "nikarim = I can't."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ena2g1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'You can read.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Tu dikarî bixwînî.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Tu dikarî dixwînî.",
+       "lang": "kmr",
+       "why": {
+        "en": "The second verb takes bi-."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Tu dikarim bixwînî.",
+       "lang": "kmr",
+       "why": {
+        "en": "With tu: dikarî."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "tu dikarî + bi-xwîn-î."
+     }
+    },
+    {
+     "id": "ena2g1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Build 'I must go.'"
+     },
+     "tiles": [
+      "biçim",
+      "Divê",
+      "ez",
+      "diçim"
+     ],
+     "answers": [
+      [
+       "Divê",
+       "ez",
+       "biçim"
+      ]
+     ],
+     "explanation": {
+      "en": "divê + subject + bi-verb."
+     },
+     "stimulus": {
+      "text": "I must go.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say two things you can do and one you must do."
+   },
+   "prompts": [
+    {
+     "text": "Ez dikarim kurdî bixwînim. Divê ez her roj bixebitim.",
+     "lang": "kmr",
+     "translation": {
+      "en": "I can read Kurdish. I must study every day."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "ena2g1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Write in Kurmanji: 'I can't come.'"
+     },
+     "answers": [
+      "Ez nikarim bêm.",
+      "Ez nikarim bêm",
+      "Nikarim bêm."
+     ],
+     "nearMisses": [
+      {
+       "answer": "Ez nikarim hatim.",
+       "why": {
+        "en": "Second verb in the subjunctive: bêm."
+       }
+      }
+     ],
+     "keyboard": [
+      "ê",
+      "î"
+     ],
+     "explanation": {
+      "en": "ni-kar-im + bêm."
+     },
+     "stimulus": {
+      "text": "I can't come.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Kurmanji → English"
+   },
+   "exercises": [
+    {
+     "id": "ena2g1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Ez dikarim",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "I can",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Ez nikarim",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "I can't",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Divê ez",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "I must",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Tu dikarî",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "you can",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "karîn and divê."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ena2g1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'We must speak.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Divê em biaxivin.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Divê em diaxivin.",
+       "lang": "kmr",
+       "why": {
+        "en": "Use bi-."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Em divê biaxivin.",
+       "lang": "kmr",
+       "why": {
+        "en": "divê comes first."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Divê em biaxivin."
+     }
+    },
+    {
+     "id": "ena2g1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'nikarim' means…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I can't",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I must",
+       "lang": "en",
+       "why": {
+        "en": "That is divê."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I will",
+       "lang": "en",
+       "why": {
+        "en": "That is 'ez ê'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ni + karim."
+     }
+    },
+    {
+     "id": "ena2g1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "divê is conjugated for person (divêm, divêyî…)."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: divê never changes."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "Ez dikarim + bi-verb · Ez nikarim"
+    },
+    {
+     "en": "Divê ez + bi-verb · Divê ez ne-verb"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "karîn çekimi, divê kullanımı ve herin/biçin bölgesel farkı bir Kurmancî öğretmenince doğrulanmalı."
+ }
+}

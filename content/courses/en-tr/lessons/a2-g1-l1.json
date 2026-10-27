@@ -1,0 +1,583 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a2.g1.l1",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "en": "Gidebilirim, gitmeliyim: can and must"
+ },
+ "objective": {
+  "en": "Ability with -(y)abil/-(y)ebil (gidebilirim = I can go), inability with -(y)ama/-(y)eme (gidemem = I can't go), obligation with -malı/-meli (gitmeliyim = I must go)."
+ },
+ "outcomes": [
+  {
+   "en": "I can say konuşabilirim, okuyabilirsin."
+  },
+  {
+   "en": "I can say gelemem (I can't come)."
+  },
+  {
+   "en": "I can say çalışmalıyım (I must work)."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.a1.g1.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.yapabilmek",
+  "tr.kz.gitmek",
+  "tr.kz.konusmak",
+  "tr.kz.okumak"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Future: gideceğim — note d and ğ."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Can and must inside one verb"
+   },
+   "paragraphs": [
+    {
+     "en": "English adds 'can'; Turkish builds it into the verb: gid-ebil-ir-im = I can go. -abil after a/ı/o/u, -ebil after e/i/ö/ü; after a vowel add y: okuyabilirim."
+    },
+    {
+     "en": "'Can't' has its own form: -(y)ama/-(y)eme: gidemem (I can't go), okuyamam (I can't read), gelemezsin (you can't come)."
+    },
+    {
+     "en": "Must: -malı/-meli + person: gitmeliyim (I must go), çalışmalısın. Negative: gitmemeliyim (I mustn't go). Speech also uses 'gitmem lazım' (I need to go)."
+    }
+   ],
+   "callout": {
+    "en": "gid-ebil-ir-im (I can go) · gid-eme-m (I can't go) · git-meli-yim (I must go)"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.yapabilmek"
+    },
+    {
+     "entryId": "tr.kz.gitmek"
+    },
+    {
+     "entryId": "tr.kz.konusmak"
+    },
+    {
+     "entryId": "tr.kz.okumak"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "enta2g1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kürtçe",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "konuş",
+       "role": "root"
+      },
+      {
+       "text": "abil",
+       "role": "suffix"
+      },
+      {
+       "text": "ir",
+       "role": "suffix"
+      },
+      {
+       "text": "im",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I can speak Kurdish."
+     }
+    },
+    {
+     "id": "enta2g1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Yarın",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "gel",
+       "role": "root"
+      },
+      {
+       "text": "eme",
+       "role": "negation"
+      },
+      {
+       "text": "m",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I can't come tomorrow."
+     }
+    },
+    {
+     "id": "enta2g1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Her",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "gün",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çalış",
+       "role": "root"
+      },
+      {
+       "text": "malı",
+       "role": "suffix"
+      },
+      {
+       "text": "yım",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I must work every day."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "enta2g1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Gelemem.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Gelemem.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Gelebilirim.",
+       "lang": "tr",
+       "why": {
+        "en": "That is positive."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Gelmeliyim.",
+       "lang": "tr",
+       "why": {
+        "en": "That is must."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Gelemem = I can't come."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "enta2g1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'I can read.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Okuyabilirim.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Okuebilirim.",
+       "lang": "tr",
+       "why": {
+        "en": "After u: -yabil."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Okuyacağım.",
+       "lang": "tr",
+       "why": {
+        "en": "That is the future."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "oku-y-abil-ir-im."
+     }
+    },
+    {
+     "id": "enta2g1.type",
+     "type": "type_answer",
+     "skill": "grammar",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Turkish: 'I must go.'"
+     },
+     "answers": [
+      "Gitmeliyim.",
+      "Gitmeliyim",
+      "gitmeliyim"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ı"
+     ],
+     "explanation": {
+      "en": "git-meli-yim."
+     },
+     "stimulus": {
+      "text": "I must go.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say what you can do and what you must do."
+   },
+   "prompts": [
+    {
+     "text": "Türkçe okuyabilirim ama iyi konuşamam. Her gün çalışmalıyım.",
+     "lang": "tr",
+     "translation": {
+      "en": "I can read Turkish but can't speak it well. I must study every day."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "enta2g1.tt",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "'You can't come.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Gelemezsin.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Gelemiyorsun.",
+       "lang": "tr",
+       "why": {
+        "en": "That means you are unable right now."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Gelmelisin.",
+       "lang": "tr",
+       "why": {
+        "en": "That is must."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "gel-eme-z-sin."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "enta2g1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "gidebilirim",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "I can go",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "gidemem",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "I can't go",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "gitmeliyim",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "I must go",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "gideceğim",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "I will go",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "-ebil, -eme, -meli, -ecek."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "enta2g1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'konuşmak' + can, 'I':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "konuşabilirim",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "konuşebilirim",
+       "lang": "tr",
+       "why": {
+        "en": "Last vowel u: -abil."
+       }
+      },
+      {
+       "id": "c",
+       "text": "konuşamam",
+       "lang": "tr",
+       "why": {
+        "en": "That is can't."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "konuş-abil-ir-im."
+     }
+    },
+    {
+     "id": "enta2g1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'gitmemeliyim' means…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I mustn't go",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I can't go",
+       "lang": "en",
+       "why": {
+        "en": "That is gidemem."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I won't go",
+       "lang": "en",
+       "why": {
+        "en": "That is gitmeyeceğim."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "git-me-meli-yim."
+     }
+    },
+    {
+     "id": "enta2g1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Turkish uses a separate word for 'can' (like English)."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: -ebil is inside the verb."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "-(y)abil/-(y)ebil = can"
+    },
+    {
+     "en": "-(y)ama/-(y)eme = can't"
+    },
+    {
+     "en": "-malı/-meli = must"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Kurmancî açıklama metni ve gelemiyorsun/gelemezsin ayrımı bir öğretmence gözden geçirilmeli."
+ }
+}
