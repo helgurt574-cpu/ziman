@@ -78,6 +78,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | 4. Tanıdık harfler ve ilk okuma | پ ج ز ف ڤ گ م; sahte eş زۆر (çok); ئەم ... ـە ve ـە/یە | **33/33** |
 | | Ünite 2 · 1. Selamlaşma | سڵاو، چۆنی؟ — باشم، سوپاس; باش-م ↔ iyi-yim; بەیانیت/ئێوارەت/شەو باش (ـت = senin); بەخێربێیت, خوات لەگەڵ | |
 | | Ünite 2 · 2. Sayılar 1–10 | یەک…دە; sayı + tekil isim (سێ کچ = üç kız); سێ ≠ سێو | |
+| | Ünite 2 · 3. Tanışma | ناوت چییە؟ — ناوم ...ە/...یە; من خوێندکارم; ـم'nin iki görevi (adım / öğrenciyim) | |
 | Arapça → İngilizce | 1. P, B, F, V | yazı yönü, büyük/küçük harf, p≠b, v≠f | |
 | | 2. Kısa ünlüler | pen/pin, bed/bad; u = /ʌ/; c = k | |
 | | 3. th, sh, ch | th = ث/ذ, sh = ش, ch; h r l w y k; sıfat isimden önce | |
@@ -102,6 +103,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | 1. Six special letters | c ç ş ğ ı ö ü, İ/I büyük harfleri | |
 | | 2. The other letters and vowel harmony | kalan 20 harf, -lar/-ler | **29/29** |
 | İngilizce → Soranî | 1–4 | yön ve bitişme; ünlüler; boğaz sesleri ve ڵ ('full'daki kalın l); son harfler ve ilk cümle | **33/33** |
+| | Unit 2 · 1–2. Greetings; Numbers 1–10 | باش-م = fine-I.am; noun-first greetings; goodbye ↔ 'God be with ye'; Hint-Avrupa akrabalığı (dû ~ two, de ~ decem); ١–١٠ rakamları; sayı + tekil isim | |
 | İngilizce → Arapça | 1–4 | harekeler; ج ح خ / د ذ ر ز (ذ = 'this'); kalın sesler; hemze, ة, güneş/ay harfleri (algebra, as-salāmu ʿalaykum) | **33/33** |
 | İngilizce → Farsça | 1–3 | yazılmayan kısa ünlüler, pajamas; چ ژ گ, شاه/checkmate, bazaar; aynı sesi yazan harfler | **32/32** |
 
