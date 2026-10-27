@@ -76,10 +76,10 @@ const en: Messages = {
   },
   audio: {
     play: 'Play "{{text}}"', playSlow: 'Play "{{text}}" slowly', slow: 'Slow', recorded: 'Native speaker recording',
-    synthetic: 'synthetic', syntheticHint: 'Synthetic voice (eSpeak/TTS). Pronunciation is approximate and will be replaced by native recordings.',
+    synthetic: 'synthetic', syntheticHint: 'Synthetic voice (Piper/eSpeak/TTS). Pronunciation is approximate and will be replaced by native recordings.',
     unavailable: 'No audio', unavailableHint: 'No verified offline audio for this text.',
     noneForLanguage: 'There is no verified audio for {{lang}} on this device. The lesson continues in text; audio-only exercises are skipped and not scored.',
-    syntheticForLanguage: '{{lang}} audio is currently synthetic (eSpeak) and may be approximate. You can turn it off in Settings.',
+    syntheticForLanguage: '{{lang}} audio is currently synthetic and may be approximate. You can turn it off in Settings.',
   },
   review: {
     draft: { label: 'Draft', hint: 'Unreviewed draft content.' },
@@ -160,7 +160,7 @@ const en: Messages = {
     appearance: 'Appearance', theme: 'Theme', themes: { system: 'System', light: 'Light', dark: 'Dark' }, fontSize: 'Text size', reduceMotion: 'Reduce motion',
     motivation: 'Motivation', gamification: 'Show points, badges and daily goal', streaks: 'Show streak counter', dailyGoal: 'Daily exercise goal',
     noNotifications: 'The app never sends notifications.',
-    audio: 'Audio', syntheticAudio: 'Use synthetic voices (eSpeak and offline device TTS)',
+    audio: 'Audio', syntheticAudio: 'Use synthetic voices (Piper, eSpeak and offline device TTS)',
     audioSupport: { recorded: 'native recordings', synthetic: 'synthetic voice', tts: 'device TTS (offline)', none: 'no audio' },
     micPrivacy: 'Microphone recordings never leave your device.',
     backup: {

@@ -35,7 +35,7 @@ const kmr: PartialMessages = {
   audio: {
     synthetic: 'dengê çêkirî', unavailable: 'Deng tune', slow: 'Hêdî',
     noneForLanguage: 'Ji bo {{lang}} di cîhaza te de dengê piştrastkirî tune. Ders bi nivîsê didome; derbasbûnên dengî tên derbaskirin.',
-    syntheticForLanguage: 'Dengên {{lang}} niha çêkirî ne (eSpeak); dibe ku bilêvkirin ne tam be.',
+    syntheticForLanguage: 'Dengên {{lang}} niha çêkirî ne; dibe ku bilêvkirin ne tam be.',
   },
   review: { show: 'Bersivê nîşan bide', grades: { again: 'Dîsa', hard: 'Zor', good: 'Baş', easy: 'Hêsan' } },
   alphabet: {

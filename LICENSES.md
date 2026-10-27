@@ -7,7 +7,7 @@
 | Uygulama kodu (`src/`, `scripts/`, `tests/`) | **GPL-3.0-or-later** ([LICENSE](LICENSE)) | Uygulamanın ve türevlerinin özgür kalmasını sağlar. Kullanılan bütün bağımlılıklar (MIT, Apache-2.0, MPL-2.0, OFL-1.1) GPL-3.0 ile uyumludur |
 | Ders içerikleri (`content/courses`, `content/lexicon`) | **CC BY-SA 4.0** | Wikimedia/Wiktionary ile aynı lisans; öğretmenler içeriği uyarlayıp paylaşabilir, türevler de açık kalır. CC BY-SA 4.0, GPL-3.0 ile tek yönlü uyumludur |
 | Dil verileri (alfabe, harf adları) | **CC0 1.0** | Standart alfabeler olgusal bilgidir; serbestçe kullanılabilmeli |
-| Yapay sesler (`public/audio`) | **CC0 1.0** | eSpeak ile üretildi. Bir programın ürettiği çıktı, programın (GPL-3.0) lisansına tabi değildir |
+| Yapay sesler (`public/audio`) | **CC0 1.0** | İngilizce: Piper en_US-ljspeech (LJ Speech, kamu malı). Farsça: Piper fa_IR-amir (veri seti CC0). Kurmancî ve Türkçe: eSpeak (kural tabanlı; çıktısı programın GPL lisansına tabi değildir) |
 
 Uygulama Google Play'e konacaksa GPL-3.0 bir engel değildir. App Store dağıtımında GPL ile ilgili bilinen uyumsuzluklar nedeniyle bu karar yeniden değerlendirilmelidir. Daha esnek bir kod lisansı istenirse (ör. MPL-2.0 ya da Apache-2.0), bütün kod şimdilik tek bir yazara ait olduğundan değişiklik hâlâ kolaydır.
 
@@ -31,11 +31,26 @@ Doğrulama: `npm ls --omit=dev --all` ağacındaki bütün paketler MIT (14), Ap
 
 TypeScript (Apache-2.0), Vite, Vitest, ESLint, typescript-eslint, @vitejs/plugin-react, vite-plugin-pwa, jsdom, Testing Library, tsx (MIT), Playwright (Apache-2.0), fake-indexeddb (Apache-2.0), axe-core (MPL-2.0).
 
+## Piper ses modelleri — lisans durumu (2026-10-27 tarandı)
+
+| Dil | Ses | Lisans | Kullanım |
+|---|---|---|---|
+| İngilizce | en_US-ljspeech-medium | Kamu malı (LJ Speech) | ✅ Kullanılıyor |
+| Farsça | fa_IR-amir-medium | CC0 | ✅ Kullanılıyor |
+| Kurmancî | ku_TR-berfin_renas-medium | CC BY-NC 4.0 (temel model Blizzard 2013 lisanslı) | ⏸ Ticari olmayan lisans — proje sahibinin kararı bekleniyor |
+| Türkçe | tr_TR-dfki-medium | CC BY-NC-SA 4.0 | ⏸ Aynı nedenle bekliyor |
+| Türkçe | fahrettin, fettah | — | ❌ Piper deposundan kaldırılmış |
+| Arapça | ar_JO-kareem-medium | Belirtilmemiş | ❌ Lisans netleşmeden kullanılmaz |
+| Soranî | — | — | Ses yok |
+
+Uzun vadeli seçenek: Mozilla Common Voice'un CC0 lisanslı Kurmancî ve Soranî kayıtlarıyla açık lisanslı bir ses eğitmek.
+
 ## Harici araçlar
 
 | Araç | Lisans | Kullanım |
 |---|---|---|
 | eSpeak / eSpeak NG | GPL-3.0 | Yalnızca `scripts/generate-audio.ts` içinde, derleme dışında, ayrı bir program olarak çağrılır. Koda dahil edilmez |
+| Piper (piper-tts 1.8) | GPL-3.0-or-later | Aynı şekilde harici araç; `PIPER_BIN` ve `PIPER_VOICES` ortam değişkenleriyle |
 | LAME | LGPL-2.0 | Aynı şekilde, yalnız MP3 dönüştürme için harici program |
 | Capacitor (isteğe bağlı, Android) | MIT | |
 | Tauri (isteğe bağlı, masaüstü) | MIT / Apache-2.0 | |

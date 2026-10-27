@@ -74,10 +74,10 @@ const tr = {
   },
   audio: {
     play: '"{{text}}" dinle', playSlow: '"{{text}}" yavaş dinle', slow: 'Yavaş', recorded: 'Anadili konuşuru kaydı',
-    synthetic: 'yapay ses', syntheticHint: 'Yapay ses (eSpeak/TTS). Telaffuz yaklaşıktır; anadili kaydı eklenince değiştirilecek.',
+    synthetic: 'yapay ses', syntheticHint: 'Yapay ses (Piper/eSpeak/TTS). Telaffuz yaklaşıktır; anadili kaydı eklenince değiştirilecek.',
     unavailable: 'Ses yok', unavailableHint: 'Bu metin için doğrulanmış çevrimdışı ses yok.',
     noneForLanguage: '{{lang}} için cihazında doğrulanmış ses yok. Ders metin üzerinden devam eder; ses gerektiren alıştırmalar atlanır ve puana sayılmaz.',
-    syntheticForLanguage: '{{lang}} sesleri şimdilik yapay (eSpeak) seslerdir; telaffuz yaklaşık olabilir. Ayarlardan kapatabilirsin.',
+    syntheticForLanguage: '{{lang}} sesleri şimdilik yapay seslerdir; telaffuz yaklaşık olabilir. Ayarlardan kapatabilirsin.',
   },
   review: {
     draft: { label: 'Taslak', hint: 'Henüz incelenmemiş taslak içerik.' },
@@ -158,7 +158,7 @@ const tr = {
     appearance: 'Görünüm', theme: 'Tema', themes: { system: 'Sistem', light: 'Açık', dark: 'Koyu' }, fontSize: 'Yazı boyutu', reduceMotion: 'Hareketleri azalt',
     motivation: 'Motivasyon', gamification: 'Puan, rozet ve günlük hedefi göster', streaks: 'Seri göstergesini göster', dailyGoal: 'Günlük alıştırma hedefi',
     noNotifications: 'Uygulama bildirim göndermez.',
-    audio: 'Ses', syntheticAudio: 'Yapay sesleri kullan (eSpeak ve cihazdaki çevrimdışı TTS)',
+    audio: 'Ses', syntheticAudio: 'Yapay sesleri kullan (Piper, eSpeak ve cihazdaki çevrimdışı TTS)',
     audioSupport: { recorded: 'anadili kaydı var', synthetic: 'yapay ses', tts: 'cihaz TTS (çevrimdışı)', none: 'ses yok' },
     micPrivacy: 'Mikrofon kayıtların cihazından dışarı gönderilmez.',
     backup: {

@@ -23,7 +23,7 @@ Ziman, bir dili **bildiğin dil üzerinden, sıfırdan ve sistemli biçimde** ö
 | Beceri bazlı ölçüm ve hata geçmişi | ✅ Çalışıyor, testli | 10 beceri ayrı ölçülür; resmî CEFR sonucu **verilmez** |
 | Dinleme / Okuma / Yazma / Çeviri / Sınav oturumları | ✅ Çalışıyor | Açılmış derslerin alıştırmalarından; süreli sınav seçeneği var |
 | Konuşma | ⚠️ Kısmi | Dinle → kendini kaydet → karşılaştır. Otomatik telaffuz puanı **yok** (sahte puan verilmez) |
-| Ses | ⚠️ Kısmi | Kurmancî, Türkçe, İngilizce, Farsça için **yapay** (eSpeak) sesler (571 dosya); Soranî ve Arapça için ses **yok**; anadili kayıtları yok |
+| Ses | ⚠️ Kısmi | Kurmancî, Türkçe, İngilizce, Farsça için **yapay** sesler (İngilizce ve Farsça: Piper sinir ağı sesleri; Kurmancî ve Türkçe: eSpeak) (571 dosya); Soranî ve Arapça için ses **yok**; anadili kayıtları yok |
 | Kütüphane | ⚠️ Kısmi | TXT/SRT/VTT açma ve kelimeye dokunup arama çalışıyor; PDF, EPUB, video, çift altyazı, OCR yok |
 | Çevrimdışı (PWA) | ✅ Çalışıyor, e2e testli | İlk açılıştan sonra ders, ses, yazı tipi, kayıt internetsiz |
 | Yedekleme / geri yükleme | ✅ Çalışıyor, e2e testli | Tek JSON dosyası |
@@ -66,7 +66,7 @@ npm run preview
 | `npm run preview` | Derlemeyi `4173` portunda sunar |
 | `npm run validate:content` | Bütün ders içeriğini şema ve pedagojik kurallara göre doğrular |
 | `npm run build:packs` | Her kurs için taşınabilir paket üretir (`dist-packs/`) |
-| `npm run generate:audio` | eSpeak ile yapay sesleri yeniden üretir (eSpeak ve LAME gerekir) |
+| `npm run generate:audio` | Yapay sesleri yeniden üretir: lisansı uygun Piper sesleri (`PIPER_BIN`, `PIPER_VOICES` tanımlıysa), yoksa eSpeak; LAME gerekir |
 | `npm test` | Birim ve bileşen testleri (Vitest) |
 | `npm run test:e2e` | Uçtan uca testler (Playwright, gerçek tarayıcı, çevrimdışı dahil) |
 | `npm run check` | İçerik + tip + lint + birim testleri |

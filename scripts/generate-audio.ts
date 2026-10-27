@@ -21,6 +21,27 @@ import type { AudioManifest, Exercise } from '../src/content/schema';
 /** Yalnızca o dilin kendi sesi. Kurmancî için eSpeak 'ku' sesi Kurmancîdir. */
 const VOICES: Record<string, string> = { kmr: 'ku', tr: 'tr', en: 'en', fa: 'fa' };
 
+/**
+ * Daha doğal sinir ağı sesleri (Piper). YALNIZCA lisansı açık olan sesler listelenir:
+ *   en_US-ljspeech-medium — LJ Speech, kamu malı
+ *   fa_IR-amir-medium     — CC0
+ * Kurmancî (berfin_renas, CC BY-NC) ve Türkçe (dfki, CC BY-NC-SA) sesleri ticari
+ * olmayan lisanslıdır; proje sahibi onaylamadan eklenmez (bkz. LICENSES.md).
+ * PIPER_BIN ve PIPER_VOICES ortam değişkenleri yoksa eSpeak kullanılır.
+ */
+const PIPER_VOICES: Record<string, { model: string; license: string; credit: string }> = {
+  en: { model: 'en_US-ljspeech-medium', license: 'cc0-1.0', credit: 'Piper en_US-ljspeech-medium (LJ Speech, public domain)' },
+  fa: { model: 'fa_IR-amir-medium', license: 'cc0-1.0', credit: 'Piper fa_IR-amir-medium (dataset CC0)' },
+};
+const piperBin = process.env.PIPER_BIN;
+const piperDir = process.env.PIPER_VOICES;
+const piperFor = (lang: string) => {
+  const v = PIPER_VOICES[lang];
+  if (!v || !piperBin || !piperDir) return undefined;
+  const model = join(piperDir, `${v.model}.onnx`);
+  return existsSync(model) ? { ...v, path: model } : undefined;
+};
+
 const espeak = ['espeak-ng', 'espeak'].find((bin) => {
   try { execFileSync(bin, ['--version'], { stdio: 'ignore' }); return true; } catch { return false; }
 });
@@ -67,26 +88,34 @@ try {
     mkdirSync(dir, { recursive: true });
     const seen = new Set<string>();
     const assets: AudioManifest['assets'] = [];
+    const piper = piperFor(lang);
+    const voiceId = piper ? `piper:${piper.model}` : `espeak-${espeakVersion}:${VOICES[lang]}`;
     for (const text of [...set].sort()) {
       const key = audioKey(text);
       if (!key || seen.has(key)) continue;
       seen.add(key);
-      const hash = createHash('sha1').update(`${lang}:${key}`).digest('hex').slice(0, 12);
+      // Ses motoru dosya adına dahildir: motor değişince eski dosyalar temizlenir
+      const hash = createHash('sha1').update(`${voiceId}:${lang}:${key}`).digest('hex').slice(0, 12);
       const file = `${lang}/${hash}.mp3`;
       const out = join(publicDir, file);
       if (!existsSync(out)) {
         const wav = join(tmp, `${hash}.wav`);
         const single = [...key].length <= 3;
-        execFileSync(espeak, ['-v', VOICES[lang], '-s', single ? '110' : '135', '-w', wav, text]);
-        execFileSync('lame', ['--quiet', '-m', 'm', '-b', '40', '--resample', '22.05', wav, out]);
+        if (piper) {
+          // Tek harf/hece için biraz yavaş konuş (length_scale > 1)
+          execFileSync(piperBin!, ['-m', piper.path, '-f', wav, '--length-scale', single ? '1.25' : '1.05'], { input: text, stdio: ['pipe', 'ignore', 'ignore'] });
+        } else {
+          execFileSync(espeak, ['-v', VOICES[lang], '-s', single ? '110' : '135', '-w', wav, text]);
+        }
+        execFileSync('lame', ['--quiet', '-m', 'm', '-b', piper ? '48' : '40', '--resample', '22.05', wav, out]);
       }
-      assets.push({ id: `${lang}.${hash}`, text, file, origin: 'synthetic', voice: `espeak-${espeakVersion}:${VOICES[lang]}` });
+      assets.push({ id: `${lang}.${hash}`, text, file, origin: 'synthetic', voice: voiceId });
     }
     const manifest: AudioManifest = {
       kind: 'audio', formatVersion: 1, language: lang, assets,
       provenance: {
-        authors: [`eSpeak ${espeakVersion} ile otomatik üretildi (scripts/generate-audio.ts)`],
-        license: 'cc0-1.0', reviewStatus: 'draft', reviewers: [],
+        authors: [piper ? `${piper.credit} ile otomatik üretildi (scripts/generate-audio.ts)` : `eSpeak ${espeakVersion} ile otomatik üretildi (scripts/generate-audio.ts)`],
+        license: piper?.license ?? 'cc0-1.0', reviewStatus: 'draft', reviewers: [],
         reviewNotes: 'Yapay ses: telaffuz yaklaşık olabilir. Anadili konuşuru kayıtlarıyla değiştirilmelidir.',
       },
     };
@@ -96,7 +125,7 @@ try {
     const used = new Set(assets.map((a) => a.file.split('/')[1]));
     const stale = readdirSync(dir).filter((f) => f.endsWith('.mp3') && !used.has(f));
     stale.forEach((f) => unlinkSync(join(dir, f)));
-    console.log(`${lang}: ${assets.length} ses${stale.length ? `, ${stale.length} eski dosya silindi` : ''}`);
+    console.log(`${lang}: ${assets.length} ses (${voiceId})${stale.length ? `, ${stale.length} eski dosya silindi` : ''}`);
   }
 } finally {
   rmSync(tmp, { recursive: true, force: true });

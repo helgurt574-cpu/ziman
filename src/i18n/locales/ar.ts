@@ -35,7 +35,7 @@ const ar: PartialMessages = {
   audio: {
     synthetic: 'صوت اصطناعي', unavailable: 'لا يوجد صوت', slow: 'ببطء',
     noneForLanguage: 'لا يوجد على هذا الجهاز صوت موثوق لـ{{lang}}. يستمر الدرس نصيًّا، وتُتخطّى تمارين الصوت دون احتسابها.',
-    syntheticForLanguage: 'أصوات {{lang}} حاليًا اصطناعية (eSpeak) وقد يكون النطق تقريبيًا.',
+    syntheticForLanguage: 'أصوات {{lang}} حاليًا اصطناعية وقد يكون النطق تقريبيًا.',
   },
   review: { show: 'أظهر الإجابة', grades: { again: 'مرة أخرى', hard: 'صعب', good: 'جيد', easy: 'سهل' } },
   alphabet: {
