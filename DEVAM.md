@@ -110,10 +110,13 @@
 ## Döngü turu 27 (2026-10-27)
 - Ünite 5 (zaman) başladı: tr-kmr, kmr-tr, en-tr haftanın günleri. 118 ders. **Testler 200/200** + 9/9.
 
+## Döngü turu 28 (2026-10-27)
+- Günler: en-kmr, tr-fa, tr-ar. 121 ders. Testler 203/203 + 9/9.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Sıradaki turlar: (a) Günler: en-kmr, tr-ckb/en-ckb, tr-fa/en-fa (شنبه sistemi), tr-ar/en-ar (الأحد…), ar-en; sonra saat dersleri (u5.l2); ardından ünite 5 (zaman: günler, saat); tr-ckb/en-ckb/tr-fa/en-fa/tr-ar ünite 3 (aile, renkler); en-tr ve kmr-tr ünite 3 devamı; (b) A0 ünite 3 (aile, renkler) Soranî/Farsça/Arapça kurslarında; (c) kalan 19 yönden kmr-ckb ve ckb-kmr (Kürtçe lehçeler arası) ile ar-tr, fa-tr için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
+3. Sıradaki turlar: (a) Günler: tr-ckb/en-ckb, en-fa, en-ar, ar-en; sonra saat dersleri (u5.l2); ardından ünite 5 (zaman: günler, saat); tr-ckb/en-ckb/tr-fa/en-fa/tr-ar ünite 3 (aile, renkler); en-tr ve kmr-tr ünite 3 devamı; (b) A0 ünite 3 (aile, renkler) Soranî/Farsça/Arapça kurslarında; (c) kalan 19 yönden kmr-ckb ve ckb-kmr (Kürtçe lehçeler arası) ile ar-tr, fa-tr için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.

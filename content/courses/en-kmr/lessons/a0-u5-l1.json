@@ -1,0 +1,638 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-kmr.a0.u5.l1",
+ "courseId": "en-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Days of the week: duşem, sêşem …"
+ },
+ "objective": {
+  "en": "Learn the Kurmanji days — most are simply numbers + şem (yekşem = 'day one') — and say today, tomorrow, yesterday."
+ },
+ "outcomes": [
+  {
+   "en": "I know the seven days in Kurmanji."
+  },
+  {
+   "en": "I can ask Îro çi roj e? and answer Îro duşem e."
+  },
+  {
+   "en": "I know îro, sibê, duh."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-kmr.a0.u4.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.dusem",
+  "kmr.sesem",
+  "kmr.carsem",
+  "kmr.pencsem",
+  "kmr.in",
+  "kmr.semi",
+  "kmr.yeksem",
+  "kmr.iro",
+  "kmr.sibe",
+  "kmr.duh"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "yek, du, sê, çar, pênc …"
+    },
+    {
+     "en": "roj = day (and sun); rojbaş = good day."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Days that count"
+   },
+   "paragraphs": [
+    {
+     "en": "English days are named after gods and planets (Sun-day, Moon-day, Thor's day…). Kurmanji mostly COUNTS: yek-şem (Sunday, day 1), du-şem (Monday, day 2), sê-şem (Tuesday, 3), çar-şem (Wednesday, 4), pênc-şem (Thursday, 5). Friday is în, Saturday is şemî."
+    },
+    {
+     "en": "So if you know the numbers, you already know five days."
+    },
+    {
+     "en": "Today = îro, tomorrow = sibê, yesterday = duh. Question: Îro çi roj e? (Today what day is?) Answer: Îro duşem e. (Today is Monday.)"
+    },
+    {
+     "en": "Some regions say îne for Friday or use other forms."
+    }
+   ],
+   "callout": {
+    "en": "du-şem = 'day two' = Monday"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Days"
+   },
+   "words": [
+    {
+     "entryId": "kmr.dusem"
+    },
+    {
+     "entryId": "kmr.sesem"
+    },
+    {
+     "entryId": "kmr.carsem"
+    },
+    {
+     "entryId": "kmr.pencsem"
+    },
+    {
+     "entryId": "kmr.in"
+    },
+    {
+     "entryId": "kmr.semi"
+    },
+    {
+     "entryId": "kmr.yeksem"
+    },
+    {
+     "entryId": "kmr.iro"
+    },
+    {
+     "entryId": "kmr.sibe"
+    },
+    {
+     "entryId": "kmr.duh"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "ekd.q",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Îro",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çi",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "roj",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "e",
+       "role": "copula"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "en": "What day is it today?"
+     },
+     "literal": {
+      "en": "today what day is?"
+     }
+    },
+    {
+     "id": "ekd.a",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Îro",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "pêncşem",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "e",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Today is Thursday."
+     }
+    },
+    {
+     "id": "ekd.duh",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Duh",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çarşem",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bû",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Yesterday was Wednesday."
+     },
+     "note": {
+      "en": "bû = was."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ekd.listen.in",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "în",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "în",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "îro",
+       "lang": "kmr",
+       "why": {
+        "en": "îro = today; you heard în (Friday)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şemî",
+       "lang": "kmr",
+       "why": {
+        "en": "şemî = Saturday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "în = Friday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ekd.read.sesem",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "sêşem is…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Tuesday",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Saturday",
+       "lang": "en",
+       "why": {
+        "en": "Saturday is şemî."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Thursday",
+       "lang": "en",
+       "why": {
+        "en": "Thursday is pêncşem (5)."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "sê (3) + şem = Tuesday."
+     }
+    },
+    {
+     "id": "ekd.build.today",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Build 'Today is Monday.'"
+     },
+     "tiles": [
+      "e",
+      "Îro",
+      "duşem",
+      "sibê"
+     ],
+     "answers": [
+      [
+       "Îro",
+       "duşem",
+       "e"
+      ]
+     ],
+     "explanation": {
+      "en": "Îro duşem e."
+     },
+     "stimulus": {
+      "text": "Today is Monday.",
+      "lang": "en"
+     }
+    },
+    {
+     "id": "ekd.type.today",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Write 'today' in Kurmanji."
+     },
+     "answers": [
+      "îro"
+     ],
+     "nearMisses": [
+      {
+       "answer": "iro",
+       "why": {
+        "en": "Use î: îro."
+       }
+      }
+     ],
+     "keyboard": [
+      "î"
+     ],
+     "explanation": {
+      "en": "îro = today."
+     },
+     "stimulus": {
+      "text": "today",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say today and tomorrow, then record."
+   },
+   "prompts": [
+    {
+     "text": "Îro sêşem e. Sibê çarşem e.",
+     "lang": "kmr",
+     "translation": {
+      "en": "Today is Tuesday. Tomorrow is Wednesday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "ekd.tt.q",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Translate: 'What day is it today?'"
+     },
+     "answers": [
+      "Îro çi roj e?",
+      "Îro çi roj e"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "î",
+      "ç"
+     ],
+     "explanation": {
+      "en": "Îro çi roj e?"
+     },
+     "stimulus": {
+      "text": "What day is it today?",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Kurmanji → English"
+   },
+   "exercises": [
+    {
+     "id": "ekd.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "yekşem",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "Sunday",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "duşem",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "Monday",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "în",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "Friday",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "şemî",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "Saturday",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Sun, Mon, Fri, Sat."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ekd.a.tomorrow",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "'tomorrow'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sibê",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "duh",
+       "lang": "kmr",
+       "why": {
+        "en": "duh = yesterday."
+       }
+      },
+      {
+       "id": "c",
+       "text": "îro",
+       "lang": "kmr",
+       "why": {
+        "en": "îro = today."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "sibê."
+     }
+    },
+    {
+     "id": "ekd.a.count",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Why is çarşem Wednesday?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "çar = 4: the fourth day",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "çar means 'middle'",
+       "lang": "en",
+       "why": {
+        "en": "çar = four."
+       }
+      },
+      {
+       "id": "c",
+       "text": "It is named after a god",
+       "lang": "en",
+       "why": {
+        "en": "That is English."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Day 4."
+     }
+    },
+    {
+     "id": "ekd.a.gods",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Like English, Kurmanji names most days after gods."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: most are numbers + şem."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "yekşem · duşem · sêşem · çarşem · pêncşem · în · şemî"
+    },
+    {
+     "en": "îro · sibê · duh"
+    },
+    {
+     "en": "Îro çi roj e? — Îro … e."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Regional day names (în/îne, şemî/şembî) and the past copula bû should be checked by a Kurmanji teacher."
+ }
+}

@@ -111,6 +111,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 3 · 2. Renkler | أَفْعَل / فَعْلَاء (eril/dişil); isim + renk, cinsiyet uyumu; Bahr-i Ahmer/Esved, beyaz, Hızır | |
 | | Ünite 4 · 1. Yemek | **أُرِيدُ خُبْزًا (fiil başta, nesne -an)**; لَا أُرِيدُ; lahmacun ← لَحْم; جَائِعٌ/جَائِعَةٌ | |
 | | Ünite 4 · 2. Lokantada | أَحَدَ عَشَرَ، اِثْنَا عَشَرَ (İsnâaşeriyye)، عِشْرُونَ; مِنْ فَضْلِكَ/كِ; بِكَمْ هَذَا؟; 11–99 + tekil -an; حِسَاب = hesap | |
+| | Ünite 5 · 1. Günler | الْأَحَد…الْخَمِيس sayı köklerinden; الْجُمُعَة (cuma), السَّبْت (sebt); الْيَوْم، غَدًا، أَمْسِ | |
 | Türkçe → Farsça | 1. Tanıdık kelimeler | yazılmayan kısa ünlüler; پ; â niteliği; **abdest = âb + dast** | |
 | | 2. چ ژ گ ve ilk cümle | Farsça ک/ی; sondaki ه = e; این ... است; Nevruz, mert, gül | |
 | | 3. Aynı sesi yazan harfler | s: ث س ص, z: ذ ز ض ظ, t: ت ط, h: ح ه, ğ: غ ق; ج خ ع ف; can, aşk, hamam | **32/32** |
@@ -121,12 +122,14 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 3 · 2. Renkler | قرمز, آبی (← آب), سبز (sebze), زرد (zerde), سفید, سیاه; گلِ قرمز | |
 | | Ünite 4 · 1. Yemek | می‌خواهم / نمی‌خواهم (mi- + sessiz و); peynir ← پنیر, teşne ← تشنه; شیر = süt / aslan | |
 | | Ünite 4 · 2. Lokantada | یازده…بیست (-dah); لطفاً = lütfen, حساب = hesap, تومان = tümen; چقدر است؟ | |
+| | Ünite 5 · 1. Günler | hafta شنبه ile başlar; sayı + شنبه; çarşamba ← چهارشنبه, perşembe ← پنجشنبه; امروز چندشنبه است؟ | |
 
 | İngilizce → Kurmancî | 3. The ezafe | roja baş, bavê min, diya min | |
 | | Unit 3 · 1. Family and colours | diya min, xwişka min; sêva sor / Sêv sor e | |
 | | Unit 3 · 2. Our home | home words; heye/hene/tune at the end of the sentence (vs English 'there is' first) | |
 | | Unit 4 · 1. Food | dixwazim / naxwazim (verb last); Ez birçî me, Ez tî me | |
 | | Unit 4 · 2. At the restaurant | yazdeh…bîst (-deh ~ '-teen'); ji kerema xwe; Bi çiqasî ye?; Hesab | |
+| | Unit 5 · 1. Days of the week | number + şem (vs English gods/planets); în, şemî; îro, sibê, duh | |
 | | Unit 2 · 1–3. Greetings; Numbers 1–10; Introducing yourself | Silav…Şevbaş, Tu çawa yî?; yek…deh, İngilizceyle akraba sayılar | |
 | | 1. Familiar letters, unfamiliar sounds | c = j, ç = ch, ş = sh, j = s (measure), x = loch; pure vowels, tapped r | |
 | | 2. Long and short vowels, q, w | e/ê, i/î, u/û (kur ≠ kûr), q, w, kalan ünsüzler | **31/31** |
