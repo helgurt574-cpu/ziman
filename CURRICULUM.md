@@ -79,6 +79,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 4 · 1. Xwarin bi tirkî | ekmek, su, peynir…; istiyorum / **istemiyorum (-me- lêkerê de)**; Acıktım / Susadım (geçmiş biçimle şimdiki durum) | |
 | | Ünite 4 · 2. Li xwaringehê | on bir…yirmi (iki kelime); lütfen; Ne kadar?; Hesap, lütfen | |
 | | Ünite 5 · 1. Rojên hefteyê bi tirkî | pazar-ertesi, cuma-ertesi; çarşamba ↔ çarşem; bugün, yarın, dün | |
+| | Ünite 5 · 2. Saat kaç? | Saat üç (e/ye yok); buçuk ↔ û nîv; sabah, öğle, akşam, gece | |
 | | Ünite 2 · 2–3. Hejmar; Xwe danasîn | bir…on; Benim adım…, Senin adın ne?; Türkçe ek-fiil -(y)ım/-sın (Kurmancî 'im' ile karşılaştırmalı) | |
 | Türkçe → Soranî | 1. Sağdan sola: ilk harfler | yön, bitişme, konum biçimleri, ئ, ڕ | |
 | | 2. Ünlüler | ە ێ ی و وو ۆ; yazılmayan kısa i (bizroke); شێر ≠ شیر | |
@@ -132,8 +133,8 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Unit 3 · 2. Our home | home words; heye/hene/tune at the end of the sentence (vs English 'there is' first) | |
 | | Unit 4 · 1. Food | dixwazim / naxwazim (verb last); Ez birçî me, Ez tî me | |
 | | Unit 4 · 2. At the restaurant | yazdeh…bîst (-deh ~ '-teen'); ji kerema xwe; Bi çiqasî ye?; Hesab | |
-| | Unit 5 · 1. Days of the week | week starts on şemme; dû-şemme = 'two after Saturday'; heynî; emřo / sbeynê / dwênê | |
 | | Unit 5 · 1. Days of the week | number + şem (vs English gods/planets); în, şemî; îro, sibê, duh | |
+| | Unit 5 · 2. What time is it? | Saet çend e?; Saet du ye / deh e; 'half past three' = sê û nîv ('three and a half'); sibeh, nîvro, êvar, şev | |
 | | Unit 2 · 1–3. Greetings; Numbers 1–10; Introducing yourself | Silav…Şevbaş, Tu çawa yî?; yek…deh, İngilizceyle akraba sayılar | |
 | | 1. Familiar letters, unfamiliar sounds | c = j, ç = ch, ş = sh, j = s (measure), x = loch; pure vowels, tapped r | |
 | | 2. Long and short vowels, q, w | e/ê, i/î, u/û (kur ≠ kûr), q, w, kalan ünsüzler | **31/31** |
@@ -142,6 +143,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Unit 3 · 1. Food | istiyorum / istemiyorum (-me- inside the verb); verb last; Acıktım = I'm hungry | |
 | | Unit 3 · 2. At the restaurant | on bir…yirmi (regular, unlike eleven/twelve); lütfen; Ne kadar?; Hesap; Afiyet olsun | |
 | | Unit 4 · 1. Days of the week | pazartesi = pazar + ertesi; cuma (gathering); Persian 4th/5th; no capitals; bugün, yarın, dün | |
+| | Unit 4 · 2. What time is it? | Saat kaç?; Saat üç; buçuk after the hour; sabah, öğle, akşam, gece | |
 | | Unit 2 · 1. Numbers 1–10 | bir…on; sayıdan sonra çoğul yok (iki kitap) | |
 | | 3. Greetings and introductions | Merhaba…İyi geceler; Hoş geldin/Hoş bulduk; Hoşça kal (giden) ↔ Güle güle (kalan) | |
 | | 1. Six special letters | c ç ş ğ ı ö ü, İ/I büyük harfleri | |
@@ -153,6 +155,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Unit 3 · 2. Colours | noun + ـی + colour (گوڵی سوور); statement سێو سوورە | |
 | | Unit 4 · 1. Food | ئاوم دەوێت ≈ 'water-my is wanted'; ناوێت; برسیمە، تینوومە | |
 | | Unit 4 · 2. At the restaurant | yazde…bîst (-de ~ '-teen'); tikaye; be çende?; ḧîsab | |
+| | Unit 5 · 1. Days of the week | week starts on şemme; dû-şemme = 'two after Saturday'; heynî; emřo / sbeynê / dwênê | |
 | İngilizce → Arapça | 1–4 | harekeler; ج ح خ / د ذ ر ز (ذ = 'this'); kalın sesler; hemze, ة, güneş/ay harfleri (algebra, as-salāmu ʿalaykum) | **33/33** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | ḥāluka/ḥāluki; call-and-reply greetings; ٠–٩ and 'Arabic numerals'; plural after 3–10, dual -āni | |
 | | Unit 2 · 3. Introductions | mā smuka/smuki? — ismī ...; no 'am/is' in the present (anā ṭālibun); m/f nouns | |

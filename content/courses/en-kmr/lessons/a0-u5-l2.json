@@ -1,0 +1,624 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-kmr.a0.u5.l2",
+ "courseId": "en-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "What time is it? Saet çend e?"
+ },
+ "objective": {
+  "en": "Ask and tell the time in Kurmanji: Saet çend e? — Saet du ye; 'half past' is 'and a half' (û nîv); parts of the day."
+ },
+ "outcomes": [
+  {
+   "en": "I can ask Saet çend e?"
+  },
+  {
+   "en": "I can say Saet sê ye and Saet sê û nîv e."
+  },
+  {
+   "en": "I know sibeh, nîvro, êvar, şev."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-kmr.a0.u5.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.saet",
+  "kmr.cend",
+  "kmr.niv",
+  "kmr.sibeh",
+  "kmr.nivro",
+  "kmr.evar"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "yek … bîst (1–20)."
+    },
+    {
+     "en": "Copula: e after a consonant, ye after a vowel."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Telling the time"
+   },
+   "paragraphs": [
+    {
+     "en": "saet = hour/clock (from Arabic sāʿa), çend = how many. Question: Saet çend e? (literally 'hour how-many is?')."
+    },
+    {
+     "en": "Answer: Saet + number + e/ye: Saet sê ye (It's three o'clock), Saet deh e (It's ten). 'ye' after a vowel, 'e' after a consonant — the same rule you used for introductions."
+    },
+    {
+     "en": "English says 'half PAST three'. Kurmanji says 'three AND a half': Saet sê û nîv e."
+    },
+    {
+     "en": "Parts of the day: sibeh (morning), nîvro (noon — nîv 'half' + ro 'day'), êvar (evening), şev (night)."
+    }
+   ],
+   "callout": {
+    "en": "half past three = Saet sê û nîv e ('three and a half')"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "kmr.saet"
+    },
+    {
+     "entryId": "kmr.cend"
+    },
+    {
+     "entryId": "kmr.niv"
+    },
+    {
+     "entryId": "kmr.sibeh"
+    },
+    {
+     "entryId": "kmr.nivro"
+    },
+    {
+     "entryId": "kmr.evar"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "ekt.q",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Saet",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çend",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "e",
+       "role": "copula"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "en": "What time is it?"
+     },
+     "literal": {
+      "en": "hour how-many is?"
+     }
+    },
+    {
+     "id": "ekt.a",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Saet",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "heft",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "e",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "It's seven o'clock."
+     }
+    },
+    {
+     "id": "ekt.half",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Saet",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "du",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "û",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "nîv",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "e",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "It's half past two."
+     },
+     "literal": {
+      "en": "hour two and half is."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ekt.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. What time is it?"
+     },
+     "audio": {
+      "text": "Saet şeş û nîv e.",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Saet şeş û nîv e.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Saet şeş e.",
+       "lang": "kmr",
+       "why": {
+        "en": "You heard 'û nîv' (half past)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Saet heşt û nîv e.",
+       "lang": "kmr",
+       "why": {
+        "en": "heşt = 8; you heard şeş (6)."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Half past six."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ekt.read.ye",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'It's two o'clock.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Saet du ye.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Saet du e.",
+       "lang": "kmr",
+       "why": {
+        "en": "du ends in a vowel: ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Du saet e.",
+       "lang": "kmr",
+       "why": {
+        "en": "That would mean 'two hours'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Saet du ye."
+     }
+    },
+    {
+     "id": "ekt.build.q",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Build 'What time is it?'"
+     },
+     "tiles": [
+      "e",
+      "Saet",
+      "çend",
+      "çi"
+     ],
+     "answers": [
+      [
+       "Saet",
+       "çend",
+       "e"
+      ]
+     ],
+     "explanation": {
+      "en": "Saet çend e?"
+     },
+     "stimulus": {
+      "text": "What time is it?",
+      "lang": "en"
+     }
+    },
+    {
+     "id": "ekt.type.morning",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Write 'morning' in Kurmanji."
+     },
+     "answers": [
+      "sibeh"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "sibeh = morning."
+     },
+     "stimulus": {
+      "text": "morning",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the current time and record it."
+   },
+   "prompts": [
+    {
+     "text": "Saet çend e? Saet heşt û nîv e, sibeh e.",
+     "lang": "kmr",
+     "translation": {
+      "en": "What time is it? Half past eight, it's morning."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "ekt.tt.ten",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Translate: 'It's ten o'clock.'"
+     },
+     "answers": [
+      "Saet deh e.",
+      "Saet deh e"
+     ],
+     "nearMisses": [
+      {
+       "answer": "Saet deh ye.",
+       "why": {
+        "en": "deh ends in a consonant: e."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "en": "deh ends in a consonant: e."
+     },
+     "stimulus": {
+      "text": "It's ten o'clock.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Kurmanji → English"
+   },
+   "exercises": [
+    {
+     "id": "ekt.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "sibeh",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "morning",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "nîvro",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "noon",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "êvar",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "evening",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "şev",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "night",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "morning, noon, evening, night."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ekt.a.half",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'half past four'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Saet çar û nîv e.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Saet nîv çar e.",
+       "lang": "kmr",
+       "why": {
+        "en": "Kurmanji says 'four and a half'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Saet çar e.",
+       "lang": "kmr",
+       "why": {
+        "en": "Missing û nîv."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Saet çar û nîv e."
+     }
+    },
+    {
+     "id": "ekt.a.cend",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "çend means…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "how many",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "half",
+       "lang": "en",
+       "why": {
+        "en": "half is nîv."
+       }
+      },
+      {
+       "id": "c",
+       "text": "hour",
+       "lang": "en",
+       "why": {
+        "en": "hour is saet."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "çend = how many."
+     }
+    },
+    {
+     "id": "ekt.a.order",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Kurmanji puts 'half' before the hour, as English 'half past three' does."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: sê û nîv — 'three and a half'."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "Saet çend e? — Saet du ye / deh e."
+    },
+    {
+     "en": "… û nîv e = half past …"
+    },
+    {
+     "en": "sibeh · nîvro · êvar · şev"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Regional forms (seet, nîvroj) should be checked by a Kurmanji teacher."
+ }
+}

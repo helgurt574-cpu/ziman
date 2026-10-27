@@ -1,0 +1,600 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a0.u4.l2",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "What time is it? Saat kaç?"
+ },
+ "objective": {
+  "en": "Ask and tell the time in Turkish: Saat kaç? — Saat üç. — Saat üç buçuk ('three and a half'); parts of the day."
+ },
+ "outcomes": [
+  {
+   "en": "I can ask Saat kaç?"
+  },
+  {
+   "en": "I can say Saat üç and Saat üç buçuk."
+  },
+  {
+   "en": "I know sabah, öğle, akşam, gece."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-tr.a0.u4.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.saat",
+  "tr.kac",
+  "tr.bucuk",
+  "tr.sabah",
+  "tr.ogle",
+  "tr.aksam",
+  "tr.gece"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "bir … yirmi."
+    },
+    {
+     "en": "No 'is' needed: Bugün pazartesi."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Telling the time"
+   },
+   "paragraphs": [
+    {
+     "en": "saat = hour/clock (from Arabic), kaç = how many. Question: Saat kaç? (literally 'hour how-many?')."
+    },
+    {
+     "en": "Answer: Saat + number: Saat üç. (It's three o'clock.) Again, no word for 'is'."
+    },
+    {
+     "en": "'Half past' is buçuk, placed AFTER the hour: Saat üç buçuk = 'three and a half' = half past three."
+    },
+    {
+     "en": "Parts of the day: sabah (morning), öğle (noon), akşam (evening), gece (night). You know them from İyi akşamlar and İyi geceler."
+    }
+   ],
+   "callout": {
+    "en": "half past three = Saat üç buçuk"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.saat"
+    },
+    {
+     "entryId": "tr.kac"
+    },
+    {
+     "entryId": "tr.bucuk"
+    },
+    {
+     "entryId": "tr.sabah"
+    },
+    {
+     "entryId": "tr.ogle"
+    },
+    {
+     "entryId": "tr.aksam"
+    },
+    {
+     "entryId": "tr.gece"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "ett.q",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Saat",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kaç",
+       "role": "question"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "en": "What time is it?"
+     },
+     "literal": {
+      "en": "hour how-many?"
+     }
+    },
+    {
+     "id": "ett.a",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Saat",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "dokuz",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "It's nine o'clock."
+     }
+    },
+    {
+     "id": "ett.half",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Saat",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "on",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "buçuk",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "It's half past ten."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ett.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. What time is it?"
+     },
+     "audio": {
+      "text": "Saat yedi buçuk.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Saat yedi buçuk.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Saat yedi.",
+       "lang": "tr",
+       "why": {
+        "en": "You heard buçuk (half past)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Saat sekiz buçuk.",
+       "lang": "tr",
+       "why": {
+        "en": "sekiz = 8; you heard yedi (7)."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Half past seven."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ett.read.half",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'half past two'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Saat iki buçuk.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Saat buçuk iki.",
+       "lang": "tr",
+       "why": {
+        "en": "buçuk comes after the number."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Saat iki.",
+       "lang": "tr",
+       "why": {
+        "en": "Missing buçuk."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Saat iki buçuk."
+     }
+    },
+    {
+     "id": "ett.build.q",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build 'What time is it?'"
+     },
+     "tiles": [
+      "kaç",
+      "Saat",
+      "ne"
+     ],
+     "answers": [
+      [
+       "Saat",
+       "kaç"
+      ]
+     ],
+     "explanation": {
+      "en": "Saat kaç?"
+     },
+     "stimulus": {
+      "text": "What time is it?",
+      "lang": "en"
+     }
+    },
+    {
+     "id": "ett.type.evening",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write 'evening' in Turkish."
+     },
+     "answers": [
+      "akşam"
+     ],
+     "nearMisses": [
+      {
+       "answer": "aksam",
+       "why": {
+        "en": "Use ş: akşam."
+       }
+      }
+     ],
+     "keyboard": [
+      "ş"
+     ],
+     "explanation": {
+      "en": "akşam = evening (İyi akşamlar!)."
+     },
+     "stimulus": {
+      "text": "evening",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the current time and record it."
+   },
+   "prompts": [
+    {
+     "text": "Saat kaç? Saat sekiz buçuk, sabah.",
+     "lang": "tr",
+     "translation": {
+      "en": "What time is it? Half past eight, morning."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ett.tt.five",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Translate: 'It's half past five.'"
+     },
+     "answers": [
+      "Saat beş buçuk.",
+      "Saat beş buçuk"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ç",
+      "ş"
+     ],
+     "explanation": {
+      "en": "Saat beş buçuk."
+     },
+     "stimulus": {
+      "text": "It's half past five.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "ett.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "sabah",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "morning",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "öğle",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "noon",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "akşam",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "evening",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "gece",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "night",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "morning, noon, evening, night."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ett.a.q",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "'What time is it?'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Saat kaç?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Ne kadar?",
+       "lang": "tr",
+       "why": {
+        "en": "That asks a price."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bugün günlerden ne?",
+       "lang": "tr",
+       "why": {
+        "en": "That asks the day."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Saat kaç?"
+     }
+    },
+    {
+     "id": "ett.a.three",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'It's three o'clock.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Saat üç.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Üç saat.",
+       "lang": "tr",
+       "why": {
+        "en": "That means 'three hours'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Saatler üç.",
+       "lang": "tr",
+       "why": {
+        "en": "saat stays singular: Saat üç."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Saat üç."
+     }
+    },
+    {
+     "id": "ett.a.half",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In Turkish, 'half' (buçuk) comes before the hour, as in English 'half past three'."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: Saat üç buçuk."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "Saat kaç? — Saat üç."
+    },
+    {
+     "en": "… buçuk = half past …"
+    },
+    {
+     "en": "sabah · öğle · akşam · gece"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A Turkish teacher should review."
+ }
+}

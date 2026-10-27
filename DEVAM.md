@@ -125,10 +125,13 @@
 ## Döngü turu 30 (2026-10-27)
 - Günler: tr-ckb, en-ckb (artık 11 kursun hepsinde günler var); saat: tr-kmr. 127 ders. Testler 210/210 + 9/9.
 
+## Döngü turu 31 (2026-10-27)
+- Saat: kmr-tr, en-kmr, en-tr. 130 ders. Testler 213/213 + 9/9.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Sıradaki turlar: (a) saat dersleri (u5.l2): kmr-tr, en-kmr, en-tr, tr-ckb, en-ckb, tr-fa, en-fa, tr-ar, en-ar, ar-en; (b) kalan 19 yönden kmr-ckb / ckb-kmr ile ar-tr, fa-tr için A0 alfabe dersleri; (c) A1 üniteleri.
+3. Sıradaki turlar: (a) saat dersleri (u5.l2): tr-ckb, en-ckb, tr-fa, en-fa, tr-ar, en-ar, ar-en; (b) kalan 19 yönden kmr-ckb / ckb-kmr ile ar-tr, fa-tr için A0 alfabe dersleri; (c) A1 üniteleri.
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.
