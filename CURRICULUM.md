@@ -90,6 +90,8 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | Türkçe → Farsça | 1. Tanıdık kelimeler | yazılmayan kısa ünlüler; پ; â niteliği; **abdest = âb + dast** | |
 | | 2. چ ژ گ ve ilk cümle | Farsça ک/ی; sondaki ه = e; این ... است; Nevruz, mert, gül | |
 | | 3. Aynı sesi yazan harfler | s: ث س ص, z: ذ ز ض ظ, t: ت ط, h: ح ه, ğ: غ ق; ج خ ع ف; can, aşk, hamam | **32/32** |
+| | Ünite 2 · 1. Selamlaşma | سلام، خوبی؟ — خوبم، ممنون; خوب-م ↔ iyi-yim; **sahte eş ممنون ≠ memnun**; hoş ← خوش; صبح/عصر/شب بخیر | |
+| | Ünite 2 · 2. Sayılar ve rakamlar | یک…ده; ۱–۱۰ (۴ ۵ ۶ Farsçaya özgü); düşeş, hafta ← هفت, çarşamba/perşembe; sayı + tekil isim | |
 
 | İngilizce → Kurmancî | 3. The ezafe | roja baş, bavê min, diya min | |
 | | Unit 3 · 1. Family and colours | diya min, xwişka min; sêva sor / Sêv sor e | |
@@ -104,6 +106,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | 2. The other letters and vowel harmony | kalan 20 harf, -lar/-ler | **29/29** |
 | İngilizce → Soranî | 1–4 | yön ve bitişme; ünlüler; boğaz sesleri ve ڵ ('full'daki kalın l); son harfler ve ilk cümle | **33/33** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | باش-م = fine-I.am; noun-first greetings; goodbye ↔ 'God be with ye'; Hint-Avrupa akrabalığı (dû ~ two, de ~ decem); ١–١٠ rakamları; sayı + tekil isim | |
+| | Unit 2 · 3. Introductions | ناوت چییە؟ — ناوم ...ە/...یە; ـم = my / I am (English order mirrored) | |
 | İngilizce → Arapça | 1–4 | harekeler; ج ح خ / د ذ ر ز (ذ = 'this'); kalın sesler; hemze, ة, güneş/ay harfleri (algebra, as-salāmu ʿalaykum) | **33/33** |
 | İngilizce → Farsça | 1–3 | yazılmayan kısa ünlüler, pajamas; چ ژ گ, شاه/checkmate, bazaar; aynı sesi yazan harfler | **32/32** |
 

@@ -1,0 +1,631 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ckb.a0.u2.l3",
+ "courseId": "en-ckb",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Introductions: ناوم ..."
+ },
+ "objective": {
+  "en": "Ask someone's name, give yours and say you are a student or teacher; see how one ending, ـم, means both 'my' and 'I am'."
+ },
+ "outcomes": [
+  {
+   "en": "I can ask ناوت چییە؟ and answer ناوم ...ە."
+  },
+  {
+   "en": "I can say من خوێندکارم (I'm a student)."
+  },
+  {
+   "en": "I can tell 'my' (ناوم) from 'I am' (خوێندکارم)."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ckb.a0.u2.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.naw",
+  "ckb.min",
+  "ckb.to",
+  "ckb.ci",
+  "ckb.xwendkar",
+  "ckb.mamosta",
+  "ckb.xoshal"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "باش-م = fine-I.am; چۆن-ی = how-are.you."
+    },
+    {
+     "en": "ـە / ـیە = 'is': جوانە (is beautiful)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "What's your name?"
+   },
+   "paragraphs": [
+    {
+     "en": "ناو (naw) = name. 'My' and 'your' are endings, and they come after the noun — the mirror image of English: ناوم (nawim) = name-my, ناوت (nawit) = name-your. You saw the same ـت in بەیانیت باش."
+    },
+    {
+     "en": "The question: ناوت چییە؟ (nawit çiye?) = name-your what-is? = What is your name?"
+    },
+    {
+     "en": "The answer: ناوم ئارامە. (My name is Aram.) After a name ending in a consonant 'is' is ـە; after a vowel it is ـیە: ناوم ئاسۆیە. (My name is Aso.)"
+    },
+    {
+     "en": "'I am a student' = من خوێندکارم (min xwêndkarim). This ـم is not 'my' but 'I am', exactly as in باشم. من (I) can be dropped, because the ending already says who."
+    }
+   ],
+   "callout": {
+    "en": "ناو-م = name-my · خوێندکار-م = student-I.am — one ending, two jobs."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ckb.naw"
+    },
+    {
+     "entryId": "ckb.min"
+    },
+    {
+     "entryId": "ckb.to"
+    },
+    {
+     "entryId": "ckb.ci"
+    },
+    {
+     "entryId": "ckb.xwendkar"
+    },
+    {
+     "entryId": "ckb.mamosta"
+    },
+    {
+     "entryId": "ckb.xoshal"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Dialogue"
+   },
+   "sentences": [
+    {
+     "id": "eci.nawit",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "ناو",
+       "role": "noun"
+      },
+      {
+       "text": "ت",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "چی",
+       "role": "question"
+      },
+      {
+       "text": "یە",
+       "role": "copula"
+      },
+      {
+       "text": "؟"
+      }
+     ],
+     "translations": {
+      "en": "What's your name?"
+     },
+     "literal": {
+      "en": "name-your what-is?"
+     }
+    },
+    {
+     "id": "eci.aso",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "ناو",
+       "role": "noun"
+      },
+      {
+       "text": "م",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ئاسۆ",
+       "role": "noun"
+      },
+      {
+       "text": "یە",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "My name is Aso."
+     },
+     "literal": {
+      "en": "name-my Aso-is."
+     }
+    },
+    {
+     "id": "eci.mamosta",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "من",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "مامۆستا",
+       "role": "noun"
+      },
+      {
+       "text": "م",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I am a teacher."
+     },
+     "literal": {
+      "en": "I teacher-I.am."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "eci.listen.nawm",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "ناوم ئارامە.",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ناوم ئارامە.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ناوت ئارامە؟",
+       "lang": "ckb",
+       "why": {
+        "en": "ناوت = your name; you heard ناوم (my name)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ناوت چییە؟",
+       "lang": "ckb",
+       "why": {
+        "en": "That is the question."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ناوم ئارامە = My name is Aram."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "eci.read.aram",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'My name is Aram.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ناوم ئارامە.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ناوم ئارامیە.",
+       "lang": "ckb",
+       "why": {
+        "en": "Aram ends in a consonant: ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ناوم ئارام.",
+       "lang": "ckb",
+       "why": {
+        "en": "Missing 'is' (ـە)."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ئارام + ە."
+     }
+    },
+    {
+     "id": "eci.translit.min",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "prompt": {
+      "en": "Write it in Latin letters."
+     },
+     "answers": [
+      "min"
+     ],
+     "nearMisses": [
+      {
+       "answer": "mn",
+       "why": {
+        "en": "Add the unwritten short vowel: min."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "en": "م + ن = min; the short i is not written."
+     },
+     "stimulus": {
+      "text": "من",
+      "lang": "ckb"
+     }
+    },
+    {
+     "id": "eci.build.teacher",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "ckb",
+     "prompt": {
+      "en": "Build 'I am a teacher.'"
+     },
+     "tiles": [
+      "من",
+      "مامۆستام",
+      "تۆ",
+      "ناوم"
+     ],
+     "answers": [
+      [
+       "من",
+       "مامۆستام"
+      ]
+     ],
+     "explanation": {
+      "en": "من مامۆستام."
+     },
+     "stimulus": {
+      "text": "I am a teacher.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "No Sorani audio yet: introduce yourself aloud using the transliteration and record it."
+   },
+   "prompts": [
+    {
+     "text": "سڵاو، ناوم ئارامە. من خوێندکارم. ناوت چییە؟",
+     "lang": "ckb",
+     "translation": {
+      "en": "sḷaw, nawim Arame. min xwêndkarim. nawit çiye? (Hello, my name is Aram. I'm a student. What's your name?)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "eci.tt.student",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'I am a student'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "من خوێندکارم.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "من خوێندکار.",
+       "lang": "ckb",
+       "why": {
+        "en": "Missing 'I am' (ـم)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "خوێندکارت.",
+       "lang": "ckb",
+       "why": {
+        "en": "ـت = your: 'your student'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خوێندکار + م."
+     },
+     "stimulus": {
+      "text": "I am a student.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Sorani → English"
+   },
+   "exercises": [
+    {
+     "id": "eci.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "ناو",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "name",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "تۆ",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "you",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "چی",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "what",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "مامۆستا",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "teacher",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "name, you, what, teacher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "eci.a.answer",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "A reply to ناوت چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ناوم ئاسۆیە.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "باشم، سوپاس.",
+       "lang": "ckb",
+       "why": {
+        "en": "Reply to 'how are you'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سڵاو.",
+       "lang": "ckb",
+       "why": {
+        "en": "That is 'hello'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "My name is Aso."
+     }
+    },
+    {
+     "id": "eci.a.meet",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "'Pleased to meet you'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خۆشحاڵم بە ناسینت",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "بەخێربێیت",
+       "lang": "ckb",
+       "why": {
+        "en": "That is 'welcome'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "خوات لەگەڵ",
+       "lang": "ckb",
+       "why": {
+        "en": "That is 'goodbye'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خۆشحاڵم بە ناسینت."
+     }
+    },
+    {
+     "id": "eci.a.order",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In Sorani, 'my' comes before the noun, as in English."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: it is an ending after the noun: ناوم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "ناوت چییە؟ — ناوم ...ە / ...یە"
+    },
+    {
+     "en": "ـم = my (ناوم) or I am (خوێندکارم)"
+    },
+    {
+     "en": "خۆشحاڵم بە ناسینت = pleased to meet you"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "The two-jobs explanation of ـم, the form مامۆستام and the transliterations should be checked by a Sorani speaker."
+ }
+}
