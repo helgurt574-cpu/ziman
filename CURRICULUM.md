@@ -115,17 +115,20 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 3 · 1. Aile | پدر، مادر، برادر (birader), خواهر (sessiz و); مادرم = مادرِ من | |
 | | Ünite 3 · 2. Renkler | قرمز, آبی (← آب), سبز (sebze), زرد (zerde), سفید, سیاه; گلِ قرمز | |
 | | Ünite 4 · 1. Yemek | می‌خواهم / نمی‌خواهم (mi- + sessiz و); peynir ← پنیر, teşne ← تشنه; شیر = süt / aslan | |
+| | Ünite 4 · 2. Lokantada | یازده…بیست (-dah); لطفاً = lütfen, حساب = hesap, تومان = tümen; چقدر است؟ | |
 
 | İngilizce → Kurmancî | 3. The ezafe | roja baş, bavê min, diya min | |
 | | Unit 3 · 1. Family and colours | diya min, xwişka min; sêva sor / Sêv sor e | |
 | | Unit 3 · 2. Our home | home words; heye/hene/tune at the end of the sentence (vs English 'there is' first) | |
 | | Unit 4 · 1. Food | dixwazim / naxwazim (verb last); Ez birçî me, Ez tî me | |
+| | Unit 4 · 2. At the restaurant | yazdeh…bîst (-deh ~ '-teen'); ji kerema xwe; Bi çiqasî ye?; Hesab | |
 | | Unit 2 · 1–3. Greetings; Numbers 1–10; Introducing yourself | Silav…Şevbaş, Tu çawa yî?; yek…deh, İngilizceyle akraba sayılar | |
 | | 1. Familiar letters, unfamiliar sounds | c = j, ç = ch, ş = sh, j = s (measure), x = loch; pure vowels, tapped r | |
 | | 2. Long and short vowels, q, w | e/ê, i/î, u/û (kur ≠ kûr), q, w, kalan ünsüzler | **31/31** |
 | İngilizce → Türkçe | Unit 2 · 2. Family and home | iyelik -(ı)m, dörtlü ünlü uyumu (evim, okulum, gözüm, oğlum) | |
 | | Unit 2 · 3. Colours | colour before noun (as in English); kırmızı ~ crimson, mavi, beyaz, siyah borrowed; kara (Karadeniz); no plural on colours | |
 | | Unit 3 · 1. Food | istiyorum / istemiyorum (-me- inside the verb); verb last; Acıktım = I'm hungry | |
+| | Unit 3 · 2. At the restaurant | on bir…yirmi (regular, unlike eleven/twelve); lütfen; Ne kadar?; Hesap; Afiyet olsun | |
 | | Unit 2 · 1. Numbers 1–10 | bir…on; sayıdan sonra çoğul yok (iki kitap) | |
 | | 3. Greetings and introductions | Merhaba…İyi geceler; Hoş geldin/Hoş bulduk; Hoşça kal (giden) ↔ Güle güle (kalan) | |
 | | 1. Six special letters | c ç ş ğ ı ö ü, İ/I büyük harfleri | |

@@ -1,0 +1,609 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a0.u3.l2",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "At the restaurant: Ne kadar?"
+ },
+ "objective": {
+  "en": "Order politely, ask the price and ask for the bill; build 11–20 like 'ten-one, ten-two': on bir, on iki … yirmi."
+ },
+ "outcomes": [
+  {
+   "en": "I can count on bir … yirmi."
+  },
+  {
+   "en": "I can order: İki çay, lütfen."
+  },
+  {
+   "en": "I can ask Ne kadar? and understand 'On beş lira'."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-tr.a0.u3.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.num.onbir",
+  "tr.num.oniki",
+  "tr.num.onbes",
+  "tr.num.yirmi",
+  "tr.nekadar",
+  "tr.lutfen",
+  "tr.hesap",
+  "tr.lira"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "bir … on; no plural after numbers: iki çay."
+    },
+    {
+     "en": "Çay istiyorum."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Ordering and paying"
+   },
+   "paragraphs": [
+    {
+     "en": "Turkish 11–19 are perfectly regular: on (ten) + the unit: on bir 11, on iki 12, on üç 13 … on dokuz 19. 20 = yirmi. Compare English, where eleven and twelve are irregular."
+    },
+    {
+     "en": "Polite request: İki çay, lütfen. (Two teas, please.) Remember: no plural after a number — iki çay, not iki çaylar."
+    },
+    {
+     "en": "Price: Ne kadar? (How much?) or Kaç lira? (How many lira?) Answer: On beş lira. Paying: Hesap, lütfen. (The bill, please.)"
+    },
+    {
+     "en": "Thanks: Teşekkürler! / Teşekkür ederim. Waiters often say Afiyet olsun! (Enjoy your meal!)."
+    }
+   ],
+   "callout": {
+    "en": "on bir = ten-one = 11 · yirmi = 20"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.num.onbir"
+    },
+    {
+     "entryId": "tr.num.oniki"
+    },
+    {
+     "entryId": "tr.num.onbes"
+    },
+    {
+     "entryId": "tr.num.yirmi"
+    },
+    {
+     "entryId": "tr.nekadar"
+    },
+    {
+     "entryId": "tr.lutfen"
+    },
+    {
+     "entryId": "tr.hesap"
+    },
+    {
+     "entryId": "tr.lira"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "At the restaurant"
+   },
+   "sentences": [
+    {
+     "id": "etr.order",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "İki",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çay",
+       "role": "noun"
+      },
+      {
+       "text": ","
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "lütfen",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Two teas, please."
+     },
+     "note": {
+      "en": "Singular çay after iki."
+     }
+    },
+    {
+     "id": "etr.price",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ne kadar",
+       "role": "question"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "en": "How much is this?"
+     }
+    },
+    {
+     "id": "etr.bill",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hesap",
+       "role": "noun"
+      },
+      {
+       "text": ","
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "lütfen",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "The bill, please."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "etr.listen.price",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. What is the price?"
+     },
+     "audio": {
+      "text": "On iki lira.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "On iki lira.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "İki lira.",
+       "lang": "tr",
+       "why": {
+        "en": "You heard on iki (12), not iki (2)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Yirmi lira.",
+       "lang": "tr",
+       "why": {
+        "en": "yirmi = 20."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "On iki lira = twelve lira."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "etr.read.plural",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'Three teas, please.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Üç çay, lütfen.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Üç çaylar, lütfen.",
+       "lang": "tr",
+       "why": {
+        "en": "No plural after a number."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Çay üç, lütfen.",
+       "lang": "tr",
+       "why": {
+        "en": "The number comes first."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Üç çay, lütfen."
+     }
+    },
+    {
+     "id": "etr.build.bill",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build 'The bill, please.'"
+     },
+     "tiles": [
+      "lütfen",
+      "Hesap,",
+      "teşekkürler"
+     ],
+     "answers": [
+      [
+       "Hesap,",
+       "lütfen"
+      ]
+     ],
+     "explanation": {
+      "en": "Hesap, lütfen."
+     },
+     "stimulus": {
+      "text": "The bill, please.",
+      "lang": "en"
+     }
+    },
+    {
+     "id": "etr.type.15",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "transcribe",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write 15 in Turkish."
+     },
+     "answers": [
+      "on beş",
+      "onbeş"
+     ],
+     "nearMisses": [
+      {
+       "answer": "on bes",
+       "why": {
+        "en": "Use ş: on beş."
+       }
+      }
+     ],
+     "keyboard": [
+      "ş"
+     ],
+     "explanation": {
+      "en": "on (10) + beş (5)."
+     },
+     "stimulus": {
+      "text": "15",
+      "lang": "und"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Role-play with a waiter and record it."
+   },
+   "prompts": [
+    {
+     "text": "İki çay ve ekmek, lütfen. Ne kadar? Teşekkürler!",
+     "lang": "tr",
+     "translation": {
+      "en": "Two teas and bread, please. How much? Thanks!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "etr.tt.price",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Translate: 'How much is this?'"
+     },
+     "answers": [
+      "Bu ne kadar?",
+      "Bu ne kadar",
+      "Ne kadar?"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "Bu ne kadar?"
+     },
+     "stimulus": {
+      "text": "How much is this?",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "etr.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "on bir",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "eleven",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "on beş",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "fifteen",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "yirmi",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "twenty",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "lütfen",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "please",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "11, 15, 20, please."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "etr.a.bill",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "How do you ask for the bill?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hesap, lütfen.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Ne kadar?",
+       "lang": "tr",
+       "why": {
+        "en": "That asks a price."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Afiyet olsun.",
+       "lang": "tr",
+       "why": {
+        "en": "That means 'Enjoy your meal'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Hesap, lütfen."
+     }
+    },
+    {
+     "id": "etr.a.18",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "en": "How do you say 18?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "on sekiz",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "sekiz on",
+       "lang": "tr",
+       "why": {
+        "en": "Ten comes first: on sekiz."
+       }
+      },
+      {
+       "id": "c",
+       "text": "sekizon",
+       "lang": "tr",
+       "why": {
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "on + sekiz."
+     }
+    },
+    {
+     "id": "etr.a.regular",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Turkish 11 and 12 are irregular words, like English eleven and twelve."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: on bir, on iki — perfectly regular."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "on bir … on dokuz · yirmi"
+    },
+    {
+     "en": "… lütfen · Ne kadar? · Hesap, lütfen."
+    },
+    {
+     "en": "Teşekkürler! · Afiyet olsun!"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A Turkish teacher should review the restaurant phrases."
+ }
+}
