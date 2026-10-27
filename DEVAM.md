@@ -183,10 +183,13 @@
 ## Döngü turu 49 (2026-10-27)
 - A1 şimdiki zaman: tr-ckb (دە-), tr-fa (می‌), tr-ar (muzari ön ekleri), en-tr (-iyor). Sözlüğe 6 ckb, 6 fa, 6 ar fiil. Not: en-tr A0 dört ünitedir (günler+saat ünite 4'te), eksik yok. 189 ders. Testler 272/272 + 9/9.
 
+## Döngü turu 50 (2026-10-27)
+- A1 şimdiki zaman: en-ckb, en-fa, en-ar, ar-en (Arapça konuşanlara: bir muzari ↔ iki İngilizce şimdiki zaman, 3. tekil -s). en sözlüğüne 6 fiil. 193 ders. Testler 276/276 + 9/9.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Sıradaki turlar: (a) A1 şimdiki zaman kalan kurslar: en-ckb, en-fa, en-ar, ar-en, ar-tr, fa-tr, kmr-ckb, ckb-kmr; (b) tr-kmr A1 ünite 2 (geçmiş zaman, ergatif yapı uyarısı); (c) dil uzmanı incelemesi için açık noktalar listesi (öncelik: Soranî açıklamalı ckb-kmr).
+3. Sıradaki turlar: (a) A1 şimdiki zaman kalan kurslar: ar-tr, fa-tr, kmr-ckb, ckb-kmr; (b) tr-kmr A1 ünite 2 (geçmiş zaman, ergatif yapı uyarısı); (c) dil uzmanı incelemesi için açık noktalar listesi (öncelik: Soranî açıklamalı ckb-kmr).
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.

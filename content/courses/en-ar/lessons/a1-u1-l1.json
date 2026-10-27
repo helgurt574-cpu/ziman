@@ -1,0 +1,624 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a1.u1.l1",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "My day: أَقْرَأُ، أَذْهَبُ"
+ },
+ "objective": {
+  "en": "The Arabic imperfect (المضارع): the person is a prefix on the verb — أَ 'I', تَ 'you', يَ 'he', نَ 'we'. English shows the person with a separate pronoun instead."
+ },
+ "outcomes": [
+  {
+   "en": "I can tell أَقْرَأُ / تَقْرَأُ / يَقْرَأُ apart."
+  },
+  {
+   "en": "I can describe my day: أَذْهَبُ إِلَى العَمَلِ."
+  },
+  {
+   "en": "I can make a verb negative: لا أَقْرَأُ."
+  }
+ ],
+ "estimatedMinutes": 30,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-ar.a0.u5.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.aqrau",
+  "ar.adhhabu",
+  "ar.akulu",
+  "ar.amalu",
+  "ar.aktubu",
+  "ar.ashrabu"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From A0"
+   },
+   "points": [
+    {
+     "en": "أُرِيدُ = I want — the أُ at the start already meant 'I'."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "The imperfect"
+   },
+   "paragraphs": [
+    {
+     "en": "The imperfect covers both 'I read' and 'I am reading': أَقْرَأُ (aqraʾu)."
+    },
+    {
+     "en": "Person prefixes: أَ- I (aqraʾu), تَ- you m. (taqraʾu), يَ- he (yaqraʾu), تَ- she (taqraʾu), نَ- we (naqraʾu). 'You' to a woman adds -īna: تَقْرَئِينَ. Pronouns (أنا، هو) are optional."
+    },
+    {
+     "en": "Roots are three consonants: ق-ر-أ read, ذ-ه-ب go, ك-ت-ب write. The vowel in the stem varies (aqraʾu, aktubu, adhhabu) and is learned with each verb."
+    },
+    {
+     "en": "Negative: لا before the verb: لا أَشْرَبُ 'I don't drink'. When the root starts with أ, 'I' merges: أكل → آكُلُ (ākulu) 'I eat'."
+    }
+   ],
+   "callout": {
+    "en": "I read = A-qraʾu · he reads = YA-qraʾu"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Daily verbs"
+   },
+   "words": [
+    {
+     "entryId": "ar.aqrau"
+    },
+    {
+     "entryId": "ar.adhhabu"
+    },
+    {
+     "entryId": "ar.akulu"
+    },
+    {
+     "entryId": "ar.amalu"
+    },
+    {
+     "entryId": "ar.aktubu"
+    },
+    {
+     "entryId": "ar.ashrabu"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "My day"
+   },
+   "sentences": [
+    {
+     "id": "a1.ea.adhhabu",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَ",
+       "role": "particle"
+      },
+      {
+       "text": "ذْهَبُ",
+       "role": "root"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "إِلَى",
+       "role": "preposition"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "العَمَلِ",
+       "role": "place"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "صَبَاحًا",
+       "role": "time"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I go to work in the morning. (adhhabu ilā l-ʿamali ṣabāḥan)"
+     }
+    },
+    {
+     "id": "a1.ea.yaqrau",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "يَ",
+       "role": "particle"
+      },
+      {
+       "text": "قْرَأُ",
+       "role": "root"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "أَخِي",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "كِتَابًا",
+       "role": "object"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "My brother is reading a book. (yaqraʾu akhī kitāban)"
+     },
+     "literal": {
+      "en": "reads my-brother a-book"
+     }
+    },
+    {
+     "id": "a1.ea.la",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "لا",
+       "role": "negation"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "أَ",
+       "role": "particle"
+      },
+      {
+       "text": "شْرَبُ",
+       "role": "root"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "القَهْوَةَ",
+       "role": "object"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I don't drink coffee. (lā ashrabu l-qahwata)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Reading (no audio)"
+   },
+   "exercises": [
+    {
+     "id": "a1.ea.listen",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Who is يَكْتُبُ (yaktubu)?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "he writes",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I write",
+       "lang": "en",
+       "why": {
+        "en": "'I' is أَ-: aktubu."
+       }
+      },
+      {
+       "id": "c",
+       "text": "you write",
+       "lang": "en",
+       "why": {
+        "en": "'you' is تَ-: taktubu."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "يَ- = he."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1.ea.read.you",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Which is 'you (m.) go'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تَذْهَبُ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أَذْهَبُ",
+       "lang": "ar",
+       "why": {
+        "en": "أَ- = I."
+       }
+      },
+      {
+       "id": "c",
+       "text": "يَذْهَبُ",
+       "lang": "ar",
+       "why": {
+        "en": "يَ- = he."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "tadhhabu."
+     }
+    },
+    {
+     "id": "a1.ea.read.neg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Which is 'I don't eat'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "لا آكُلُ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "آكُلُ لا",
+       "lang": "ar",
+       "why": {
+        "en": "لا comes before the verb."
+       }
+      },
+      {
+       "id": "c",
+       "text": "أنا لا لا آكُلُ",
+       "lang": "ar",
+       "why": {
+        "en": "Only one لا."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "lā ākulu."
+     }
+    },
+    {
+     "id": "a1.ea.translit",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ar-Latn",
+     "prompt": {
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "ashrabu"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "أَشْرَبُ = a-shra-bu."
+     },
+     "stimulus": {
+      "text": "أَشْرَبُ",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Describe your day using the transliteration."
+   },
+   "prompts": [
+    {
+     "text": "آكُلُ الخُبْزَ. أَشْرَبُ الشَّايَ. أَذْهَبُ إِلَى العَمَلِ.",
+     "lang": "ar",
+     "translation": {
+      "en": "ākulu l-khubza. ashrabu sh-shāya. adhhabu ilā l-ʿamali. (I eat bread. I drink tea. I go to work.)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a1.ea.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "en": "Build: 'I go to work.'"
+     },
+     "tiles": [
+      "أَذْهَبُ",
+      "إِلَى",
+      "العَمَلِ",
+      "يَذْهَبُ"
+     ],
+     "answers": [
+      [
+       "أَذْهَبُ",
+       "إِلَى",
+       "العَمَلِ"
+      ]
+     ],
+     "explanation": {
+      "en": "adhhabu ilā l-ʿamali."
+     },
+     "stimulus": {
+      "text": "I go to work.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "a1.ea.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "أَقْرَأُ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "I read",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "أَكْتُبُ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "I write",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "أَشْرَبُ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "I drink",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "أَعْمَلُ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "I work",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "daily verbs"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "a1.ea.a.we",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Which is 'we read'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نَقْرَأُ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أَقْرَأُ",
+       "lang": "ar",
+       "why": {
+        "en": "أَ- = I."
+       }
+      },
+      {
+       "id": "c",
+       "text": "تَقْرَأُ",
+       "lang": "ar",
+       "why": {
+        "en": "تَ- = you / she."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نَ- = we."
+     }
+    },
+    {
+     "id": "a1.ea.a.pos",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In the Arabic imperfect, the person is shown by a prefix."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: أَ / تَ / يَ / نَ."
+     }
+    },
+    {
+     "id": "a1.ea.a.eat",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "What does آكُلُ mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I eat",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I drink",
+       "lang": "en",
+       "why": {
+        "en": "I drink = أَشْرَبُ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I want",
+       "lang": "en",
+       "why": {
+        "en": "I want = أُرِيدُ."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ākulu."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "أَ I · تَ you/she · يَ he · نَ we"
+    },
+    {
+     "en": "لا + verb = not"
+    },
+    {
+     "en": "Learn the stem vowel: aqraʾu, aktubu"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Fully vocalised MSA forms; check case endings. Review by an Arabic teacher."
+ }
+}

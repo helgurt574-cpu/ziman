@@ -1,0 +1,635 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ckb.a1.u1.l1",
+ "courseId": "en-ckb",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "My day: دەخوێنم، دەچم"
+ },
+ "objective": {
+  "en": "Sorani present tense: دە (de-) + stem + person ending. One form covers 'I read' and 'I am reading'; the ending shows the person, so the pronoun is optional."
+ },
+ "outcomes": [
+  {
+   "en": "I can conjugate دەخوێنم، دەخوێنیت، دەخوێنێت."
+  },
+  {
+   "en": "I can describe my daily routine."
+  },
+  {
+   "en": "I can make a verb negative with نا."
+  }
+ ],
+ "estimatedMinutes": 30,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-ckb.a0.u5.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.dexwenim",
+  "ckb.decim",
+  "ckb.dem",
+  "ckb.dexom",
+  "ckb.kardekem",
+  "ckb.dexewim"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From A0"
+   },
+   "points": [
+    {
+     "en": "نانم دەوێت = I want bread — you already met دە-."
+    },
+    {
+     "en": "Sorani puts the verb last."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Present tense"
+   },
+   "paragraphs": [
+    {
+     "en": "Structure: دە (de-) + present stem + ending. خوێندن 'to read' → stem خوێن → دەخوێنم (dexwênim) 'I read / I am reading'."
+    },
+    {
+     "en": "Endings: من -م (-im), تۆ -یت (-ît), ئەو -ێت (-êt), ئێمە -ین (-în), ئێوە/ئەوان -ن (-in). After a vowel, 'he/she' takes -ات: دەخوات 'eats', دەکات 'does'."
+    },
+    {
+     "en": "Stems are learned with each verb: خواردن 'eat' → دەخۆم, چوون 'go' → دەچم. هاتن 'come' is irregular: دێم، دێیت، دێت (no دە)."
+    },
+    {
+     "en": "Negative: نا replaces دە: ناخوێنم 'I don't read'. No helper verb like English 'don't'. Compound verbs keep the noun first: کار دەکەم 'I work', کار ناکەم."
+    }
+   ],
+   "callout": {
+    "en": "I read / I am reading = دەخوێنم (dexwênim)"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Daily verbs"
+   },
+   "words": [
+    {
+     "entryId": "ckb.dexwenim"
+    },
+    {
+     "entryId": "ckb.decim"
+    },
+    {
+     "entryId": "ckb.dem"
+    },
+    {
+     "entryId": "ckb.dexom"
+    },
+    {
+     "entryId": "ckb.kardekem"
+    },
+    {
+     "entryId": "ckb.dexewim"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "My day"
+   },
+   "sentences": [
+    {
+     "id": "a1.ec.decim",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "بەیانی",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "دە",
+       "role": "particle"
+      },
+      {
+       "text": "چ",
+       "role": "root"
+      },
+      {
+       "text": "م",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بۆ",
+       "role": "preposition"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "کار",
+       "role": "place"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "In the morning I go to work. (beyanî deçim bo kar)"
+     },
+     "literal": {
+      "en": "morning I-go to work"
+     }
+    },
+    {
+     "id": "a1.ec.dexwenet",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "ئەو",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "کتێب",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "دە",
+       "role": "particle"
+      },
+      {
+       "text": "خوێن",
+       "role": "root"
+      },
+      {
+       "text": "ێت",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "She/He is reading a book. (ew ktêb dexwênêt)"
+     }
+    },
+    {
+     "id": "a1.ec.naxom",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "گۆشت",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "نا",
+       "role": "negation"
+      },
+      {
+       "text": "خۆ",
+       "role": "root"
+      },
+      {
+       "text": "م",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I don't eat meat. (goşt naxom)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Reading (no audio)"
+   },
+   "exercises": [
+    {
+     "id": "a1.ec.listen",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Who is دەخوێنیت (dexwênît)?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "you",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I",
+       "lang": "en",
+       "why": {
+        "en": "'I' is -م: dexwênim."
+       }
+      },
+      {
+       "id": "c",
+       "text": "he/she",
+       "lang": "en",
+       "why": {
+        "en": "'he/she' is -ێت: dexwênêt."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "-یت = you."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1.ec.read.neg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Which is 'I don't go'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ناچم",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "نە دەچم",
+       "lang": "ckb",
+       "why": {
+        "en": "In the negative دە drops and نا takes its place."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دەچم نا",
+       "lang": "ckb",
+       "why": {
+        "en": "نا is a prefix."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "na-çim."
+     }
+    },
+    {
+     "id": "a1.ec.read.eat",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Which is 'he/she eats'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دەخوات",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "دەخۆێت",
+       "lang": "ckb",
+       "why": {
+        "en": "After a vowel stem: -ات (dexwat)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دەخۆم",
+       "lang": "ckb",
+       "why": {
+        "en": "That is 'I eat'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "dexwat."
+     }
+    },
+    {
+     "id": "a1.ec.translit",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "prompt": {
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "deçim",
+      "decim"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ç"
+     ],
+     "explanation": {
+      "en": "دە-چ-م = de-ç-im."
+     },
+     "stimulus": {
+      "text": "دەچم",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Describe your day using the transliteration."
+   },
+   "prompts": [
+    {
+     "text": "بەیانی نان دەخۆم. دەچم بۆ کار. ئێوارە دێم بۆ ماڵەوە. شەو دەخەوم.",
+     "lang": "ckb",
+     "translation": {
+      "en": "beyanî nan dexom. deçim bo kar. êware dêm bo maławe. şew dexewim. (I eat bread in the morning, go to work, come home in the evening, sleep at night.)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "a1.ec.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "ckb",
+     "prompt": {
+      "en": "Build: 'I go to work.'"
+     },
+     "tiles": [
+      "دەچم",
+      "بۆ",
+      "کار",
+      "دێم"
+     ],
+     "answers": [
+      [
+       "دەچم",
+       "بۆ",
+       "کار"
+      ]
+     ],
+     "explanation": {
+      "en": "deçim bo kar — the verb can come before بۆ + place."
+     },
+     "stimulus": {
+      "text": "I go to work.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Sorani → English"
+   },
+   "exercises": [
+    {
+     "id": "a1.ec.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "دەچم",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "I go",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دێم",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "I come",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دەخۆم",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "I eat",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دەخەوم",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "I sleep",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "daily verbs"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "a1.ec.a.come",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'I come' is:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دێم",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "دەهاتم",
+       "lang": "ckb",
+       "why": {
+        "en": "هاتن is irregular: دێم."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دەچم",
+       "lang": "ckb",
+       "why": {
+        "en": "دەچم = I go."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "dêm."
+     }
+    },
+    {
+     "id": "a1.ec.a.cont",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Sorani has separate forms for 'I read' and 'I am reading'."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: both are دەخوێنم."
+     }
+    },
+    {
+     "id": "a1.ec.a.work",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "'I work' is:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کار دەکەم",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "دەکارم",
+       "lang": "ckb",
+       "why": {
+        "en": "Compound verb: noun + دەکەم."
+       }
+      },
+      {
+       "id": "c",
+       "text": "کارم دەوێت",
+       "lang": "ckb",
+       "why": {
+        "en": "That is 'I want work'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kar dekem."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "دە + stem + م/یت/ێت/ین/ن"
+    },
+    {
+     "en": "نا = not: ناخوێنم"
+    },
+    {
+     "en": "Irregular: دێم (come); دەخۆم/دەخوات (eat)"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Sorani present forms and transliterations must be checked by a native Sorani speaker."
+ }
+}

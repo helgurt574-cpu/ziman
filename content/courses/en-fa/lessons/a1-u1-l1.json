@@ -1,0 +1,636 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a1.u1.l1",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "My day: می‌خوانم، می‌روم"
+ },
+ "objective": {
+  "en": "Persian present tense: می (mi-) + present stem + person ending. One form covers 'I read' and 'I am reading'; the ending shows the person."
+ },
+ "outcomes": [
+  {
+   "en": "I can conjugate می‌خوانم، می‌خوانی، می‌خواند."
+  },
+  {
+   "en": "I can describe my daily routine."
+  },
+  {
+   "en": "I can make a verb negative with نمی‌."
+  }
+ ],
+ "estimatedMinutes": 30,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-fa.a0.u5.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.mixanam",
+  "fa.miravam",
+  "fa.miayam",
+  "fa.mixoram",
+  "fa.karmikonam",
+  "fa.mixabam"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From A0"
+   },
+   "points": [
+    {
+     "en": "می‌خواهم = I want — you already met می‌."
+    },
+    {
+     "en": "Persian puts the verb last."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Present tense"
+   },
+   "paragraphs": [
+    {
+     "en": "Structure: می + present stem + ending: خواندن 'to read' → stem خوان → می‌خوانم (mixânam). A half-space (ZWNJ) separates می from the stem."
+    },
+    {
+     "en": "Endings: من -م (-am), تو -ی (-i), او -د (-ad), ما -یم (-im), شما -ید (-id), آنها -ند (-and). Like English 'reads', the 3rd person has its own ending — but so does everyone else."
+    },
+    {
+     "en": "Present stems usually can't be guessed from the infinitive, so learn them as pairs: رفتن / رو (miravam 'I go'), آمدن / آ (miâyam 'I come'), خوردن / خور (mixoram)."
+    },
+    {
+     "en": "Negative: نـ before می: نمی‌خوانم (nemixânam) 'I don't read'. In speech, forms shorten: می‌روم → miram, می‌آیم → miyâm."
+    }
+   ],
+   "callout": {
+    "en": "I read / I am reading = می‌خوانم (mixânam)"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Daily verbs"
+   },
+   "words": [
+    {
+     "entryId": "fa.mixanam"
+    },
+    {
+     "entryId": "fa.miravam"
+    },
+    {
+     "entryId": "fa.miayam"
+    },
+    {
+     "entryId": "fa.mixoram"
+    },
+    {
+     "entryId": "fa.karmikonam"
+    },
+    {
+     "entryId": "fa.mixabam"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "My day"
+   },
+   "sentences": [
+    {
+     "id": "a1.ef.miravam",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "صبح",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "سر",
+       "role": "preposition"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "کار",
+       "role": "place"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "می‌",
+       "role": "particle"
+      },
+      {
+       "text": "رو",
+       "role": "root"
+      },
+      {
+       "text": "م",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "In the morning I go to work. (sobh sar-e kâr miravam)"
+     }
+    },
+    {
+     "id": "a1.ef.mixanad",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "او",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "کتاب",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "می‌",
+       "role": "particle"
+      },
+      {
+       "text": "خوان",
+       "role": "root"
+      },
+      {
+       "text": "د",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "She/He is reading a book. (u ketâb mixânad)"
+     },
+     "literal": {
+      "en": "she book reads"
+     }
+    },
+    {
+     "id": "a1.ef.nemixoram",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "گوشت",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "نمی‌",
+       "role": "negation"
+      },
+      {
+       "text": "خور",
+       "role": "root"
+      },
+      {
+       "text": "م",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I don't eat meat. (gušt nemixoram)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1.ef.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Who is reading?"
+     },
+     "audio": {
+      "text": "می‌خواند",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "she/he reads",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I read",
+       "lang": "en",
+       "why": {
+        "en": "'I' ends in -am: mixânam."
+       }
+      },
+      {
+       "id": "c",
+       "text": "you read",
+       "lang": "en",
+       "why": {
+        "en": "'you' ends in -i: mixâni."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "-ad = he/she."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1.ef.read.go",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Which is 'I go'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "می‌روم",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "می‌رفتم",
+       "lang": "fa",
+       "why": {
+        "en": "رفت is the past stem; the present stem is رو."
+       }
+      },
+      {
+       "id": "c",
+       "text": "می‌روی",
+       "lang": "fa",
+       "why": {
+        "en": "-i = you."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "mi-rav-am."
+     }
+    },
+    {
+     "id": "a1.ef.read.neg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Which is 'I don't read'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نمی‌خوانم",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "می‌نخوانم",
+       "lang": "fa",
+       "why": {
+        "en": "نـ goes first: ne-mi-."
+       }
+      },
+      {
+       "id": "c",
+       "text": "نه می‌خوانم",
+       "lang": "fa",
+       "why": {
+        "en": "Not a separate word; a prefix."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "nemixânam."
+     }
+    },
+    {
+     "id": "a1.ef.translit",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "prompt": {
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "miravam"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "می‌روم = mi-rav-am."
+     },
+     "stimulus": {
+      "text": "می‌روم",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Describe your day in four sentences."
+   },
+   "prompts": [
+    {
+     "text": "صبح نان می‌خورم. سر کار می‌روم. عصر به خانه می‌آیم. شب می‌خوابم.",
+     "lang": "fa",
+     "translation": {
+      "en": "I eat bread in the morning. I go to work. In the afternoon I come home. At night I sleep."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "a1.ef.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "fa",
+     "prompt": {
+      "en": "Build: 'I come home.'"
+     },
+     "tiles": [
+      "به",
+      "خانه",
+      "می‌آیم",
+      "می‌روم"
+     ],
+     "answers": [
+      [
+       "به",
+       "خانه",
+       "می‌آیم"
+      ]
+     ],
+     "explanation": {
+      "en": "be xâne miâyam — verb last."
+     },
+     "stimulus": {
+      "text": "I come home.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "a1.ef.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "می‌روم",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "I go",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "می‌آیم",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "I come",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "می‌خورم",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "I eat",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "می‌خوابم",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "I sleep",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "daily verbs"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "a1.ef.a.u",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'She works' is:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کار می‌کند",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "کار می‌کنم",
+       "lang": "fa",
+       "why": {
+        "en": "-am = I."
+       }
+      },
+      {
+       "id": "c",
+       "text": "کار می‌کنی",
+       "lang": "fa",
+       "why": {
+        "en": "-i = you."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "mikonad."
+     }
+    },
+    {
+     "id": "a1.ef.a.cont",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Persian needs a separate word for 'am' in 'I am reading'."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: one word, می‌خوانم."
+     }
+    },
+    {
+     "id": "a1.ef.a.come",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "'I come' is:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "می‌آیم",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "می‌آمدم",
+       "lang": "fa",
+       "why": {
+        "en": "That's past: I was coming."
+       }
+      },
+      {
+       "id": "c",
+       "text": "می‌روم",
+       "lang": "fa",
+       "why": {
+        "en": "I go."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "miâyam."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "می‌ + stem + م/ی/د/یم/ید/ند"
+    },
+    {
+     "en": "نمی‌ = not"
+    },
+    {
+     "en": "Learn stems in pairs: رفتن / رو, آمدن / آ"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Persian present forms and 'sar-e kâr' should be checked by a Persian teacher."
+ }
+}
