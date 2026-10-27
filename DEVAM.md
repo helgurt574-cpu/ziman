@@ -167,10 +167,13 @@
 ## Döngü turu 44 (2026-10-27)
 - kmr-ckb ve ckb-kmr: tanışma + aile. 171 ders. Testler 254/254 + 9/9.
 
+## Döngü turu 45 (2026-10-27)
+- kmr-ckb ve ckb-kmr: renkler + yiyecek. 175 ders. Testler 258/258 + 9/9.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Sıradaki turlar: (a) kmr-ckb / ckb-kmr renkler (u3.l2) ve ünite 4–5; (b) A1 üniteleri; (c) dil uzmanı incelemesi için açık noktalar listesi (öncelik: Soranî açıklamalı ckb-kmr).
+3. Sıradaki turlar: (a) kmr-ckb / ckb-kmr lokanta, günler, saat (u4.l2, u5); (b) A1 üniteleri; (c) dil uzmanı incelemesi için açık noktalar listesi (öncelik: Soranî açıklamalı ckb-kmr).
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.
