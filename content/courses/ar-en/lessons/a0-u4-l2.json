@@ -1,0 +1,733 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a0.u4.l2",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "في المطعم: How much is it?",
+  "en": "At the restaurant: How much is it?"
+ },
+ "objective": {
+  "ar": "أن تطلب بأدب (please)، وتسأل عن السعر (How much is it?)، وتطلب الحساب؛ وأن تميّز بين fifteen و fifty بالنبر، وتستعمل الجمع بعد الأعداد.",
+  "en": "Order politely, ask prices, ask for the bill; fifteen vs fifty; plural after numbers."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف eleven, twelve, fifteen, twenty.",
+   "en": "I know 11, 12, 15, 20."
+  },
+  {
+   "ar": "أقول Two teas, please.",
+   "en": "I can order."
+  },
+  {
+   "ar": "أميّز fifteen (15) من fifty (50).",
+   "en": "I can tell 15 from 50."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-en.a0.u4.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.num.11",
+  "en.num.12",
+  "en.num.15",
+  "en.num.20",
+  "en.num.50",
+  "en.please",
+  "en.howmuch",
+  "en.bill"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدرس السابق",
+    "en": "From the last lesson"
+   },
+   "points": [
+    {
+     "ar": "I want tea — لا تحذف I.",
+     "en": "Keep I."
+    },
+    {
+     "ar": "one … ten.",
+     "en": "1–10."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "الطلب والحساب",
+    "en": "Ordering and paying"
+   },
+   "paragraphs": [
+    {
+     "ar": "eleven (11) و twelve (12) كلمتان خاصتان، ثم من 13 إلى 19 نضيف ‑teen: thirteen, fourteen, fifteen … nineteen. و twenty = 20.",
+     "en": "eleven, twelve; -teen; twenty."
+    },
+    {
+     "ar": "انتبه: fifteen (15) و fifty (50) متشابهتان! في fifteen يقع النبر على teen: fif-TEEN، وفي fifty على البداية: FIF-ty.",
+     "en": "Stress: fifTEEN vs FIFty."
+    },
+    {
+     "ar": "please كلمة واحدة للمذكر والمؤنث (بخلاف «من فضلكَ / من فضلكِ»): Two teas, please. ولاحظ الجمع: two teas — في الإنجليزية يُجمع الاسم بعد كل عدد أكبر من واحد، أما في العربية فنقول «عشرون ريالًا» بالمفرد.",
+     "en": "please never changes; plural after numbers."
+    },
+    {
+     "ar": "السعر: How much is it? (بكم هذا؟) — لا تنسَ is. الجواب: It's fifteen dollars. والحساب: The bill, please.",
+     "en": "How much is it? — The bill, please."
+    }
+   ],
+   "callout": {
+    "ar": "fif-TEEN = 15 · FIF-ty = 50",
+    "en": "stress decides"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "en.num.11"
+    },
+    {
+     "entryId": "en.num.12"
+    },
+    {
+     "entryId": "en.num.15"
+    },
+    {
+     "entryId": "en.num.20"
+    },
+    {
+     "entryId": "en.num.50"
+    },
+    {
+     "entryId": "en.please"
+    },
+    {
+     "entryId": "en.howmuch"
+    },
+    {
+     "entryId": "en.bill"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "في المطعم",
+    "en": "At the restaurant"
+   },
+   "sentences": [
+    {
+     "id": "aer.order",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Two",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tea",
+       "role": "root"
+      },
+      {
+       "text": "s",
+       "role": "suffix"
+      },
+      {
+       "text": ","
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "please",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "شايان من فضلك.",
+      "en": "Two teas, please."
+     },
+     "note": {
+      "ar": "الجمع بـ s بعد two.",
+      "en": "Plural -s."
+     }
+    },
+    {
+     "id": "aer.price",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "How much",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is",
+       "role": "copula"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "it",
+       "role": "subject"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "ar": "بكم هذا؟",
+      "en": "How much is it?"
+     }
+    },
+    {
+     "id": "aer.answer",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "It's",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "fifteen",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "dollars",
+       "role": "noun"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "بخمسة عشر دولارًا.",
+      "en": "It's fifteen dollars."
+     }
+    },
+    {
+     "id": "aer.bill",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The",
+       "role": "particle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bill",
+       "role": "noun"
+      },
+      {
+       "text": ","
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "please",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "الحساب من فضلك.",
+      "en": "The bill, please."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "aer.listen.15",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي عدد؟",
+      "en": "Listen. Which number?"
+     },
+     "audio": {
+      "text": "fifteen",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "fifteen",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "fifty",
+       "lang": "en",
+       "why": {
+        "ar": "fifty = 50؛ سمعتَ النبر على teen: fifteen.",
+        "en": "50."
+       }
+      },
+      {
+       "id": "c",
+       "text": "five",
+       "lang": "en",
+       "why": {
+        "ar": "five = 5.",
+        "en": "5."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "fifteen = خمسة عشر.",
+      "en": "15."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "aer.read.plural",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«ثلاثة أكواب شاي» — أي جملة صحيحة؟",
+      "en": "Which is correct?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Three teas, please.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Three tea, please.",
+       "lang": "en",
+       "why": {
+        "ar": "بعد three يُجمع الاسم: teas.",
+        "en": "Plural after three."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Teas three, please.",
+       "lang": "en",
+       "why": {
+        "ar": "العدد قبل الاسم.",
+        "en": "Number first."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Three teas, please.",
+      "en": "Three teas, please."
+     }
+    },
+    {
+     "id": "aer.read.is",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "أي سؤال صحيح؟",
+      "en": "Which question is correct?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "How much is it?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "How much it?",
+       "lang": "en",
+       "why": {
+        "ar": "ينقصها is.",
+        "en": "Missing is."
+       }
+      },
+      {
+       "id": "c",
+       "text": "How much it is?",
+       "lang": "en",
+       "why": {
+        "ar": "في السؤال يأتي is قبل it.",
+        "en": "is before it in questions."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "How much is it?",
+      "en": "How much is it?"
+     }
+    },
+    {
+     "id": "aer.build.bill",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب: «الحساب من فضلك».",
+      "en": "Build 'The bill, please'."
+     },
+     "tiles": [
+      "please",
+      "The",
+      "bill,",
+      "thanks"
+     ],
+     "answers": [
+      [
+       "The",
+       "bill,",
+       "please"
+      ]
+     ],
+     "explanation": {
+      "ar": "The bill, please.",
+      "en": "The bill, please."
+     },
+     "stimulus": {
+      "text": "الحساب من فضلك.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "مثّل حوارًا مع النادل وسجّل صوتك.",
+    "en": "Role-play and record."
+   },
+   "prompts": [
+    {
+     "text": "Two teas and bread, please. How much is it? Thank you!",
+     "lang": "en",
+     "translation": {
+      "ar": "شايان وخبز من فضلك. بكم؟ شكرًا!",
+      "en": "Two teas and bread, please. How much is it? Thank you!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية",
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "aer.tt.price",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ar": "ترجم: «بكم هذا؟»",
+      "en": "Translate: 'How much is this?'"
+     },
+     "answers": [
+      "How much is it?",
+      "How much is this?",
+      "How much is it",
+      "How much is this"
+     ],
+     "nearMisses": [
+      {
+       "answer": "How much it?",
+       "why": {
+        "ar": "ينقصها is.",
+        "en": "Missing is."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ar": "How much is it?",
+      "en": "How much is it?"
+     },
+     "stimulus": {
+      "text": "بكم هذا؟",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية",
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "aer.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "eleven",
+        "lang": "en"
+       },
+       "right": {
+        "text": "أحد عشر",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "twelve",
+        "lang": "en"
+       },
+       "right": {
+        "text": "اثنا عشر",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "twenty",
+        "lang": "en"
+       },
+       "right": {
+        "text": "عشرون",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "fifty",
+        "lang": "en"
+       },
+       "right": {
+        "text": "خمسون",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "11، 12، 20، 50.",
+      "en": "11, 12, 20, 50."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "aer.a.stress",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "ar": "أين النبر في fifteen؟",
+      "en": "Where is the stress in 'fifteen'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "على teen",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "على fif",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا نبر fifty.",
+        "en": "That is fifty."
+       }
+      },
+      {
+       "id": "c",
+       "text": "لا نبر فيها",
+       "lang": "ar",
+       "why": {
+        "ar": "بل على teen.",
+        "en": "On teen."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "fif-TEEN.",
+      "en": "fifTEEN."
+     }
+    },
+    {
+     "id": "aer.a.please",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "«من فضلكِ» (لامرأة) بالإنجليزية:",
+      "en": "'min faḍliki' in English:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "please",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "pleases",
+       "lang": "en",
+       "why": {
+        "ar": "please لا تتغيّر.",
+        "en": "Never changes."
+       }
+      },
+      {
+       "id": "c",
+       "text": "thank you",
+       "lang": "en",
+       "why": {
+        "ar": "هذه «شكرًا».",
+        "en": "Thanks."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "please للجميع.",
+      "en": "please."
+     }
+    },
+    {
+     "id": "aer.a.plural",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صواب أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "نقول twenty dollar بالمفرد كما نقول «عشرون دولارًا».",
+      "en": "English says 'twenty dollar' in the singular, like Arabic."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ: twenty dollars — جمع.",
+      "en": "False: plural."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "eleven · twelve · thirteen … nineteen · twenty",
+     "en": "11–20"
+    },
+    {
+     "ar": "please · How much is it? · The bill, please.",
+     "en": "please · price · bill"
+    },
+    {
+     "ar": "fif-TEEN ≠ FIF-ty · two teas (جمع)",
+     "en": "stress · plural"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Arabic explanation text should be reviewed by an Arabic-speaking English teacher; 'dollars' is not in the lexicon."
+ }
+}

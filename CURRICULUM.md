@@ -87,6 +87,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 3 · 1. Aile | باوک، دایک، برا، خوشک; باوکم / باوکت (ـم/ـت); ئەمە دایکمە | |
 | | Ünite 3 · 2. Renkler | سوور…ڕەش; izafe ـی: گوڵی سوور; cümle: سێو سوورە; sebze/zerde | |
 | | Ünite 4 · 1. Yemek | ئاوم دەوێت (**kişi eki istenen şeye**: su-m isteniyor), گۆشتم ناوێت, چیت دەوێت؟; برسیمە، تینوومە | |
+| | Ünite 4 · 2. Lokantada | یازدە…بیست (-de); تکایە; ئەمە بە چەندە؟; حیساب = hesap; dinar | |
 | Arapça → İngilizce | 1. P, B, F, V | yazı yönü, büyük/küçük harf, p≠b, v≠f | |
 | | 2. Kısa ünlüler | pen/pin, bed/bad; u = /ʌ/; c = k | |
 | | 3. th, sh, ch | th = ث/ذ, sh = ش, ch; h r l w y k; sıfat isimden önce | |
@@ -96,6 +97,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 2 · 3. Tanışma | My name is ...; **I am a student (am + a; Arapçada belirsizlik edatı yok)**; my/your isimden önce | |
 | | Ünite 3 · 1–2. Aile; Renkler | my/your/his/her isimden önce (his ≠ her, Arapça ـه/ـها gibi); th = ذ (father, mother); tek 'this'; renk isimden önce ve hiç değişmez (a red car, red cars) | |
 | | Ünite 4 · 1. Yiyecek | I want (özne I atlanmaz — 'أريد' tek kelime); I don't want; I am hungry; an egg / some water | |
+| | Ünite 4 · 2. Lokanta | eleven…twenty; **fif-TEEN / FIF-ty vurgusu**; please tek biçim; two teas (çoğul; Arapça temyizin tersine); How much is it? | |
 | Türkçe → Arapça | 1. İlk harfler ve harekeler | üstün/esre/ötre/cezm; noktalar (ب ت ث ن ي); ث = th; Türkçedeki Arapça kelimeler | |
 | | 2. ج ح خ / د ذ ر ز | iki harf ailesi; ذ = /ð/; şedde; الْ ve وَ; dar, rical, zeytin bağlantıları | |
 | | 3. Kalın sesler | ص ض ط ظ (ince/kalın eşler), ع غ ق; sabır, tabip, ilim, kalem | |
@@ -140,6 +142,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Unit 3 · 1. Family | باوکم / باوکت / باوکی (ـی = his OR her) | |
 | | Unit 3 · 2. Colours | noun + ـی + colour (گوڵی سوور); statement سێو سوورە | |
 | | Unit 4 · 1. Food | ئاوم دەوێت ≈ 'water-my is wanted'; ناوێت; برسیمە، تینوومە | |
+| | Unit 4 · 2. At the restaurant | yazde…bîst (-de ~ '-teen'); tikaye; be çende?; ḧîsab | |
 | İngilizce → Arapça | 1–4 | harekeler; ج ح خ / د ذ ر ز (ذ = 'this'); kalın sesler; hemze, ة, güneş/ay harfleri (algebra, as-salāmu ʿalaykum) | **33/33** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | ḥāluka/ḥāluki; call-and-reply greetings; ٠–٩ and 'Arabic numerals'; plural after 3–10, dual -āni | |
 | | Unit 2 · 3. Introductions | mā smuka/smuki? — ismī ...; no 'am/is' in the present (anā ṭālibun); m/f nouns | |
