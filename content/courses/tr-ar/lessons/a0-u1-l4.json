@@ -1,0 +1,840 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-ar.a0.u1.l4",
+ "courseId": "tr-ar",
+ "version": 2,
+ "level": "A0",
+ "title": {
+  "tr": "Son harfler ve güneş/ay harfleri",
+  "en": "The last letters and sun/moon letters"
+ },
+ "objective": {
+  "tr": "Kalan sekiz harfi (س ش ف ك ل م ه ء) öğrenerek Arap alfabesini tamamlamak ve الْ takısının 'güneş harfleri' önünde nasıl değiştiğini kavramak.",
+  "en": "Complete the alphabet and learn how al- assimilates before sun letters."
+ },
+ "outcomes": [
+  {
+   "tr": "Arap alfabesinin 28 harfini ve hemzeyi tanırım.",
+   "en": "I know all 28 letters and hamza."
+  },
+  {
+   "tr": "الشَّمْس'in 'aş-şams', الْقَمَر'in 'al-qamar' okunduğunu bilirim.",
+   "en": "I know ash-shams vs al-qamar."
+  },
+  {
+   "tr": "Darüşşafaka ve Darülaceze adlarındaki farkı açıklarım.",
+   "en": "I can explain Darüşşafaka vs Darülaceze."
+  }
+ ],
+ "estimatedMinutes": 30,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-ar.a0.u1.l3"
+ ],
+ "targetLetters": [
+  "ar-s",
+  "ar-sh",
+  "ar-f",
+  "ar-k",
+  "ar-l",
+  "ar-m",
+  "ar-h",
+  "ar-hamza",
+  "ar-ta-marbuta",
+  "ar-alif-hamza-above",
+  "ar-alif-hamza-below",
+  "ar-alif-madda"
+ ],
+ "targetWords": [
+  "ar.shams",
+  "ar.qamar",
+  "ar.salam",
+  "ar.kitab",
+  "ar.ma",
+  "ar.fil",
+  "ar.hawa"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki dersten",
+    "en": "From last lesson"
+   },
+   "points": [
+    {
+     "tr": "İnce → kalın: س→ص, د→ض, ت→ط, ذ→ظ; ع, غ, ق.",
+     "en": "Emphatics."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Son harfler ve el- takısı",
+    "en": "Last letters and al-"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu dersteki harflerin sesleri Türkçede de vardır: س s, ش ş, ف f, ك k, ل l, م m, ه h. ء (hemze) ise kısa bir boğaz kesintisidir; Türkçe 'saat' kelimesindeki iki a arasındaki duraklama gibi.",
+     "en": "Familiar sounds; hamza is a glottal stop."
+    },
+    {
+     "tr": "الْ (al-, Türkçede el-/ül-) belirlilik takısıdır. Harflerin yarısı 'ay harfi'dir: önlerinde ل okunur: الْقَمَر = al-qamar. Diğer yarısı 'güneş harfi'dir: ل okunmaz, sonraki harf iki kez okunur (üstüne şedde konur): الشَّمْس = aş-şams.",
+     "en": "Moon letters keep l; sun letters absorb it."
+    },
+    {
+     "tr": "Türkçeden örnek: Darülaceze (dār al-ʿajaza): ع ay harfidir, l kalır → '-ül-'. Darüşşafaka (dār aş-şafaqa): ش güneş harfidir, l düşer ve ş ikilenir → '-üş-ş-'. Nureddin, Alaaddin, Kemalettin adlarındaki 'ed/ad' da güneş harfi د önünde düşen l'nin izidir.",
+     "en": "Turkish examples: Darülaceze vs Darüşşafaka."
+    },
+    {
+     "tr": "Güneş harfleri dişler ve dil ucunda oluşanlardır: ت ث د ذ ر ز س ش ص ض ط ظ ل ن. Geri kalanlar ay harfidir.",
+     "en": "Sun letters are dental/alveolar."
+    }
+   ],
+   "callout": {
+    "tr": "Tebrikler: bu dersle Arap alfabesinin bütün harflerini görmüş olacaksın.",
+    "en": "All letters after this lesson."
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "tr": "Son harfler",
+    "en": "Last letters"
+   },
+   "letters": [
+    {
+     "letterId": "ar-s",
+     "relation": "same",
+     "note": {
+      "tr": "Türkçe 's'. Dişli gövde: سَلَام (selam).",
+      "en": "s."
+     },
+     "words": [
+      "ar.salam"
+     ]
+    },
+    {
+     "letterId": "ar-sh",
+     "relation": "same",
+     "note": {
+      "tr": "Türkçe 'ş'. Üstte üç nokta: شَمْس (güneş).",
+      "en": "ş."
+     },
+     "words": [
+      "ar.shams"
+     ]
+    },
+    {
+     "letterId": "ar-f",
+     "relation": "same",
+     "note": {
+      "tr": "Türkçe 'f'. Üstte tek nokta: فِيل (fil).",
+      "en": "f."
+     },
+     "words": [
+      "ar.fil"
+     ]
+    },
+    {
+     "letterId": "ar-k",
+     "relation": "same",
+     "note": {
+      "tr": "Türkçe 'k'. Arapçada ك biçimi kullanılır (Farsça ve Soranîdeki ک'den farklı).",
+      "en": "k; Arabic ك."
+     },
+     "words": [
+      "ar.kitab"
+     ]
+    },
+    {
+     "letterId": "ar-l",
+     "relation": "same",
+     "note": {
+      "tr": "Türkçe 'l'. الْ takısının harfi.",
+      "en": "l."
+     },
+     "words": [
+      "ar.salam",
+      "ar.fil"
+     ]
+    },
+    {
+     "letterId": "ar-m",
+     "relation": "same",
+     "note": {
+      "tr": "Türkçe 'm'.",
+      "en": "m."
+     },
+     "words": [
+      "ar.shams",
+      "ar.qamar"
+     ]
+    },
+    {
+     "letterId": "ar-h",
+     "relation": "same",
+     "note": {
+      "tr": "Türkçe 'h' (hafif). Güçlü ح'den ayır: هَوَاء (hava).",
+      "en": "Light h."
+     },
+     "words": [
+      "ar.hawa"
+     ]
+    },
+    {
+     "letterId": "ar-hamza",
+     "relation": "new",
+     "note": {
+      "tr": "Gırtlak kesintisi: مَاء (māʾ, su). Kendi başına ya da ا، و، ي üzerinde yazılır.",
+      "en": "Glottal stop."
+     },
+     "words": [
+      "ar.ma"
+     ]
+    },
+    {
+     "letterId": "ar-ta-marbuta",
+     "relation": "new",
+     "note": {
+      "tr": "Tâ merbûta (yuvarlak t): yalnızca kelime sonunda, çoğunlukla dişil isimlerde. Durakta 'a', tamlamada 'at' okunur: غُرْفَة (ghurfa, oda). Türkçede '-at/-et' ya da '-a/-e' olarak geçmiştir: saat, cemaat.",
+      "en": "Ta marbuta: word-final, read -a / -at."
+     },
+     "words": [
+      "ar.ghurfa"
+     ]
+    },
+    {
+     "letterId": "ar-alif-hamza-above",
+     "relation": "new",
+     "note": {
+      "tr": "Elif üstünde hemze: kelime başında 'a' ya da 'u' ile başlayan hemze: أَب (ab, baba).",
+      "en": "Hamza on alif (a/u)."
+     },
+     "words": []
+    },
+    {
+     "letterId": "ar-alif-hamza-below",
+     "relation": "new",
+     "note": {
+      "tr": "Elif altında hemze: 'i' ile başlayan hemze: إِسْلَام (islām).",
+      "en": "Hamza under alif (i)."
+     },
+     "words": []
+    },
+    {
+     "letterId": "ar-alif-madda",
+     "relation": "new",
+     "note": {
+      "tr": "Medli elif: hemze + uzun ā birlikte: آمِين (āmīn, amin).",
+      "en": "Alif madda: ʾā."
+     },
+     "words": []
+    }
+   ]
+  },
+  {
+   "id": "anatomy",
+   "type": "word_anatomy",
+   "slot": "audio",
+   "title": {
+    "tr": "Harflerden kelimeye",
+    "en": "From letters to words"
+   },
+   "intro": {
+    "tr": "Sağdan sola oku.",
+    "en": "Read right to left."
+   },
+   "words": [
+    {
+     "entryId": "ar.shams",
+     "letters": [
+      "ar-sh",
+      "ar-m",
+      "ar-s"
+     ],
+     "note": {
+      "tr": "شَ (şa) + مْ (m) + س = şams.",
+      "en": "sha-m-s."
+     }
+    },
+    {
+     "entryId": "ar.ma",
+     "letters": [
+      "ar-m",
+      "ar-alif",
+      "ar-hamza"
+     ],
+     "note": {
+      "tr": "م + ا (ā) + ء = māʾ: sondaki kısa kesinti hemzedir.",
+      "en": "Final hamza."
+     }
+    },
+    {
+     "entryId": "ar.kitab",
+     "letters": [
+      "ar-k",
+      "ar-t",
+      "ar-alif",
+      "ar-b"
+     ],
+     "note": {
+      "tr": "كِ (ki) + تَا (tā) + ب = kitāb.",
+      "en": "ki-tā-b."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.shams"
+    },
+    {
+     "entryId": "ar.qamar"
+    },
+    {
+     "entryId": "ar.salam"
+    },
+    {
+     "entryId": "ar.kitab"
+    },
+    {
+     "entryId": "ar.ma"
+    },
+    {
+     "entryId": "ar.fil"
+    },
+    {
+     "entryId": "ar.hawa"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Güneş ve ay",
+    "en": "Sun and moon"
+   },
+   "sentences": [
+    {
+     "id": "s.ar.ash-shams",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "ال",
+       "role": "particle"
+      },
+      {
+       "text": "شَّمْس",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "tr": "güneş (belirli) — okunuşu: aş-şams",
+      "en": "the sun — ash-shams"
+     },
+     "note": {
+      "tr": "ل yazılır ama okunmaz; ش üzerindeki şedde onu ikiler.",
+      "en": "l written, not pronounced."
+     }
+    },
+    {
+     "id": "s.ar.al-qamar",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الْ",
+       "role": "particle"
+      },
+      {
+       "text": "قَمَر",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "tr": "ay (belirli) — okunuşu: al-qamar",
+      "en": "the moon — al-qamar"
+     },
+     "note": {
+      "tr": "ق ay harfidir: ل okunur ve üstünde cezm vardır.",
+      "en": "Moon letter: l pronounced."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ta4.read.sun",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "الشَّمْس",
+      "lang": "ar"
+     },
+     "prompt": {
+      "tr": "Nasıl okunur?",
+      "en": "How is it read?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "aş-şams",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "al-şams",
+       "lang": "tr",
+       "why": {
+        "tr": "ش güneş harfidir: ل okunmaz, ş ikilenir.",
+        "en": "Sun letter: l assimilates."
+       }
+      },
+      {
+       "id": "c",
+       "text": "aş-sams",
+       "lang": "tr",
+       "why": {
+        "tr": "Üç noktalı ش = ş, s değil.",
+        "en": "ش is ş."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "الشَّمْس = aş-şams.",
+      "en": "ash-shams."
+     }
+    },
+    {
+     "id": "ta4.read.daru",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'Darüşşafaka' adında neden 'ül' değil 'üş-ş' var?",
+      "en": "Why 'üşş' in Darüşşafaka?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Çünkü ش bir güneş harfidir; ل ona dönüşür.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Çünkü Türkçe ses uyumu öyle gerektirir.",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu bir Arapça kuralıdır (güneş harfleri), Türkçe ünlü uyumuyla ilgisi yok.",
+        "en": "It is an Arabic rule."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Çünkü شَفَقَة kelimesi ş ile başlamaz.",
+       "lang": "tr",
+       "why": {
+        "tr": "Tam tersine, ş ile başladığı için ل ona dönüşür.",
+        "en": "It does start with ş."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "dār aş-şafaqa: ل + ش → şş.",
+      "en": "Sun-letter assimilation."
+     }
+    },
+    {
+     "id": "ta4.build.salam",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "ar",
+     "prompt": {
+      "tr": "'Selam' kelimesini harflerle yaz: salām.",
+      "en": "Write salām."
+     },
+     "tiles": [
+      "م",
+      "ل",
+      "س",
+      "ا",
+      "ش"
+     ],
+     "answers": [
+      [
+       "س",
+       "ل",
+       "ا",
+       "م"
+      ]
+     ],
+     "explanation": {
+      "tr": "س + ل + ا + م = سلام. ش üç noktalıdır (ş).",
+      "en": "سلام."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma",
+    "en": "Speaking"
+   },
+   "intro": {
+    "tr": "Belirli biçimleri yüksek sesle oku ve kaydet.",
+    "en": "Read the definite forms aloud."
+   },
+   "prompts": [
+    {
+     "text": "الشَّمْس — الْقَمَر",
+     "lang": "ar",
+     "translation": {
+      "tr": "aş-şams — al-qamar",
+      "en": "ash-shams — al-qamar"
+     }
+    },
+    {
+     "text": "السَّلَامُ عَلَيْكُم",
+     "lang": "ar",
+     "translation": {
+      "tr": "as-salāmu ʿalaykum — Selamünaleyküm (س güneş harfi!)",
+      "en": "as-salāmu ʿalaykum"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden Arapçaya",
+    "en": "Turkish → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "ta4.tt.moon",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "ay (gökteki, belirli)",
+      "lang": "tr"
+     },
+     "prompt": {
+      "tr": "Doğru Arapça hangisi?",
+      "en": "Which is correct?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الْقَمَر",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "القَّمَر",
+       "lang": "ar",
+       "why": {
+        "tr": "ق ay harfidir; şedde almaz, ل okunur.",
+        "en": "No shadda on moon letters."
+       }
+      },
+      {
+       "id": "c",
+       "text": "الشَّمْس",
+       "lang": "ar",
+       "why": {
+        "tr": "Bu güneştir.",
+        "en": "That is the sun."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "الْقَمَر = al-qamar.",
+      "en": "al-qamar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Arapçadan Türkçeye",
+    "en": "Arabic → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ta4.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "كِتَاب",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "kitap",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "فِيل",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "fil",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "هَوَاء",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "hava",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "مَاء",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "su",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "Dördünden üçü Türkçede de var: kitap, fil, hava.",
+      "en": "Three are Turkish loans."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme",
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "ta4.a.sunletter",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Hangisi bir güneş harfidir?",
+      "en": "Which is a sun letter?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "س",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ق",
+       "lang": "ar",
+       "why": {
+        "tr": "ق ay harfidir (al-qamar).",
+        "en": "Moon letter."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ب",
+       "lang": "ar",
+       "why": {
+        "tr": "ب dudakta oluşur; ay harfidir.",
+        "en": "Moon letter."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "س güneş harfidir: as-salām.",
+      "en": "as-salām."
+     }
+    },
+    {
+     "id": "ta4.a.hamza-tf",
+     "type": "true_false",
+     "skill": "letter_recognition",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?",
+      "en": "True or false?"
+     },
+     "statement": {
+      "tr": "مَاء kelimesinin sonundaki ء bir gırtlak kesintisidir.",
+      "en": "The final ء in مَاء is a glottal stop."
+     },
+     "answer": true,
+     "explanation": {
+      "tr": "Doğru: māʾ.",
+      "en": "True."
+     }
+    },
+    {
+     "id": "ta4.a.kitab",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ar-Latn",
+     "stimulus": {
+      "text": "كِتَاب",
+      "lang": "ar"
+     },
+     "keyboard": [
+      "ā",
+      "ī",
+      "ū"
+     ],
+     "prompt": {
+      "tr": "Latin harfleriyle yaz.",
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "kitāb",
+      "kitab",
+      "kitaab"
+     ],
+     "nearMisses": [
+      {
+       "answer": "kitap",
+       "why": {
+        "tr": "Türkçede sondaki b, p'ye döner; Arapçada b kalır: kitāb.",
+        "en": "Arabic keeps b."
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "كِ + تَا + ب = kitāb.",
+      "en": "kitāb."
+     }
+    },
+    {
+     "id": "ta4.a.hawa",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "هَوَاء",
+      "lang": "ar"
+     },
+     "prompt": {
+      "tr": "Ne demek?",
+      "en": "What does it mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hava",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "su",
+       "lang": "tr",
+       "why": {
+        "tr": "Su مَاء'dır.",
+        "en": "Water is ماء."
+       }
+      },
+      {
+       "id": "c",
+       "text": "güneş",
+       "lang": "tr",
+       "why": {
+        "tr": "Güneş شَمْس'tir.",
+        "en": "Sun is شمس."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "هَوَاء = hawāʾ = hava.",
+      "en": "air."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "tr": "Tebrikler: Arap alfabesinin bütün harflerini gördün.",
+     "en": "All letters done."
+    },
+    {
+     "tr": "Ay harfi: الْقَمَر (al-qamar). Güneş harfi: الشَّمْس (aş-şams).",
+     "en": "Moon vs sun letters."
+    },
+    {
+     "tr": "Darülaceze / Darüşşafaka farkı bu kuraldan gelir.",
+     "en": "Turkish examples."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Güneş harfleri listesi, Darülaceze/Darüşşafaka etimolojileri, hemze anlatımı ve Latin harf çevirileri bir Arapça öğretmenince doğrulanmalı."
+ }
+}

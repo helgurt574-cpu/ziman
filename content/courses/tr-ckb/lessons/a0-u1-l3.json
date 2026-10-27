@@ -1,0 +1,138 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "tr-ckb.a0.u1.l3", "courseId": "tr-ckb", "version": 1, "level": "A0",
+  "title": { "tr": "Türkçede olmayan sesler: ح، ع، غ، خ، ق، ڵ", "en": "Sounds absent in Turkish" },
+  "objective": { "tr": "Gırtlak ve boğaz seslerini (ح، ع، غ، خ، ق) tanımak, kalın ڵ ile ince ل'yi ayırt etmek ve bu sesleri içeren kelimeleri okumak.", "en": "Recognise the throat sounds and the dark ڵ, and read words containing them." },
+  "outcomes": [
+    { "tr": "ح ile ه'yi, ق ile ک'yi, خ ile ح'yi birbirinden ayırırım.", "en": "I can tell these letter pairs apart." },
+    { "tr": "ڵ'nin kalın bir l olduğunu ve kelime başında bulunmadığını bilirim.", "en": "I know ڵ is a dark l and never word-initial." },
+    { "tr": "حەوت، عەقڵ، باغ، خۆر، قەڵەم، ماڵ kelimelerini okurum.", "en": "I can read the lesson's words." }
+  ],
+  "estimatedMinutes": 25, "difficulty": 3, "prerequisites": ["tr-ckb.a0.u1.l2"],
+  "targetLetters": ["ckb-hh", "ckb-ain", "ckb-gh", "ckb-x", "ckb-q", "ckb-l", "ckb-ll", "ckb-h"],
+  "targetWords": ["ckb.hewt", "ckb.eql", "ckb.bax", "ckb.xor", "ckb.qelem", "ckb.mal"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "tr": "Önceki dersten", "en": "From last lesson" },
+      "points": [
+        { "tr": "ە = e, ێ = ê, ی = î, وو = û, ۆ = o; kısa i yazılmaz.", "en": "Vowel letters; short i unwritten." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "tr": "Boğazdan gelen sesler", "en": "Sounds from the throat" },
+      "paragraphs": [
+        { "tr": "Soranîde Türkçede bulunmayan birkaç ünsüz vardır. Bunların çoğu Arapçadan geçmiş kelimelerde görülür; ama خ، غ ve ڵ Kürtçe kelimelerde de çok yaygındır.", "en": "Several consonants absent in Turkish; خ، غ، ڵ are common in native words too." },
+        { "tr": "ح (ḧ): Boğazı daraltarak çıkarılan güçlü bir 'h'. Camı buğulamak için hohlar gibi ama boğaz daha sıkı. Türkçe 'h' (Soranîde ه) daha hafiftir.", "en": "ح: a strong, tight-throated h." },
+        { "tr": "ع (ʿ): Boğazın sıkışmasıyla çıkan, sesli bir gırtlak sesi. Türkçe 'saat', 'cemaat' gibi kelimelerdeki çift ünlü, Arapçadaki bu sesin izidir.", "en": "ع: a voiced pharyngeal; Turkish 'saat' preserves its trace." },
+        { "tr": "خ (x) ve غ (ẍ): خ, Kurmancîdeki x gibidir (hırıltılı). غ onun sesli eşidir, gargara yapar gibi; bazı Doğu Anadolu ağızlarında 'ğ' bu şekilde söylenir.", "en": "خ = x; غ is its voiced partner, like gargling." },
+        { "tr": "ق (q): k'den daha geride, küçük dilin yanında oluşan k. قەڵەم (qeḷem) 'kalem' ile aynı köktendir.", "en": "ق: a back k." },
+        { "tr": "ڵ (ł): Kalın, dil kökü yükseltilerek söylenen l. Türkçede 'kol', 'kalın' kelimelerindeki l'ye benzer. Soranîde ل (ince) ile ڵ (kalın) ayrı harflerdir; ڵ kelime başında bulunmaz.", "en": "ڵ: dark l, like the l in Turkish 'kol'; never word-initial." }
+      ],
+      "callout": { "tr": "Bu sesleri ilk denemede doğru çıkarmak zordur. Kaydet, dinle, tekrar et: hedef kusursuzluk değil, anlaşılır olmak.", "en": "Aim for intelligibility, not perfection." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "tr": "Harfler", "en": "Letters" },
+      "letters": [
+        { "letterId": "ckb-hh", "relation": "new", "note": { "tr": "Güçlü, boğazdan h: حەوت (ḧewt, yedi).", "en": "Strong h." }, "words": ["ckb.hewt"] },
+        { "letterId": "ckb-h", "relation": "same", "note": { "tr": "Türkçe 'h' gibi hafif. ح ile karıştırma. ە (e) ile de karıştırma: ه bağlanır, ە bağlanmaz.", "en": "Light h; differs from ح and ە." }, "words": [] },
+        { "letterId": "ckb-ain", "relation": "new", "note": { "tr": "Sesli gırtlak sesi: عەقڵ (ʿeqḷ, akıl).", "en": "Voiced pharyngeal." }, "words": ["ckb.eql"] },
+        { "letterId": "ckb-x", "relation": "new", "note": { "tr": "Hırıltılı x: خۆر (xor, güneş). ح'den farkı: ح boğazda düz, خ damakta hırıltılı.", "en": "Rough x." }, "words": ["ckb.xor"] },
+        { "letterId": "ckb-gh", "relation": "new", "note": { "tr": "خ'nin sesli eşi, gargara gibi: باغ (baẍ, bahçe).", "en": "Voiced partner of خ." }, "words": ["ckb.bax"] },
+        { "letterId": "ckb-q", "relation": "new", "note": { "tr": "Derin k: قەڵەم (qeḷem, kalem).", "en": "Back k." }, "words": ["ckb.qelem"] },
+        { "letterId": "ckb-l", "relation": "same", "note": { "tr": "İnce l, Türkçe 'lale'deki gibi.", "en": "Clear l." }, "words": [] },
+        { "letterId": "ckb-ll", "relation": "different", "note": { "tr": "Kalın l, üstünde küçük bir işaret: ماڵ (maḷ, ev). Kelime başında yoktur.", "en": "Dark l; never word-initial." }, "words": ["ckb.mal"] }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "tr": "Harflerden kelimeye", "en": "From letters to words" },
+      "intro": { "tr": "Sağdan sola oku; yeni harfleri bul.", "en": "Read right to left; find the new letters." },
+      "words": [
+        { "entryId": "ckb.hewt", "letters": ["ckb-hh", "ckb-e", "ckb-w", "ckb-t"], "note": { "tr": "ḧ + e + w + t", "en": "ḧ + e + w + t" } },
+        { "entryId": "ckb.qelem", "letters": ["ckb-q", "ckb-e", "ckb-ll", "ckb-e", "ckb-m"], "note": { "tr": "q + e + ł + e + m: ortadaki ڵ kalın l.", "en": "The middle ڵ is a dark l." } },
+        { "entryId": "ckb.mal", "letters": ["ckb-m", "ckb-alif", "ckb-ll"] }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "tr": "Yeni kelimeler", "en": "New words" },
+      "words": [
+        { "entryId": "ckb.hewt" }, { "entryId": "ckb.eql", "note": { "tr": "Türkçe 'akıl' ile aynı kökten (Arapça).", "en": "Same root as Turkish akıl." } },
+        { "entryId": "ckb.bax", "note": { "tr": "Türkçe 'bağ' (üzüm bağı) ile aynı kökten.", "en": "Cf. Turkish bağ." } },
+        { "entryId": "ckb.xor" }, { "entryId": "ckb.qelem" }, { "entryId": "ckb.mal" }
+      ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "tr": "Dinleme", "en": "Listening" },
+      "exercises": [
+        { "id": "ck3.listen.xor", "type": "listen_choose", "skill": "listening", "prompt": { "tr": "Dinle. Kelime hangi harfle başlıyor?", "en": "Which letter does it start with?" },
+          "audio": { "text": "خۆر", "lang": "ckb" },
+          "options": [
+            { "id": "a", "text": "خ", "lang": "ckb" },
+            { "id": "b", "text": "ح", "lang": "ckb", "why": { "tr": "ح hırıltısızdır, boğazda düz bir h. Duyduğun ses hırıltılıydı.", "en": "ح has no rasp." } },
+            { "id": "c", "text": "ه", "lang": "ckb", "why": { "tr": "ه hafif Türkçe h'dir.", "en": "ه is a light h." } }
+          ], "correct": "a", "explanation": { "tr": "خۆر = xor = güneş.", "en": "sun." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "tr": "Okuma ve yazma", "en": "Reading and writing" },
+      "exercises": [
+        { "id": "ck3.read.ll", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "tr": "Hangisi kalın l (ł)?", "en": "Which is the dark l?" },
+          "options": [
+            { "id": "a", "text": "ڵ", "lang": "ckb" },
+            { "id": "b", "text": "ل", "lang": "ckb", "why": { "tr": "Üzerinde işaret yok: ince l.", "en": "No mark: clear l." } },
+            { "id": "c", "text": "ڕ", "lang": "ckb", "why": { "tr": "Bu güçlü r (ř); işareti altta.", "en": "This is the trilled r." } }
+          ], "correct": "a", "explanation": { "tr": "ڵ = ł, kalın l.", "en": "ڵ = dark l." } },
+        { "id": "ck3.translit.bax", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "ckb-Latn",
+          "stimulus": { "text": "باغ", "lang": "ckb" }, "keyboard": ["ẍ", "ḧ", "ł", "ř"],
+          "prompt": { "tr": "Latin harfleriyle yaz.", "en": "Write in Latin letters." },
+          "answers": ["baẍ", "bax", "bağ", "bagh"],
+          "explanation": { "tr": "ب + ا + غ = baẍ. Kürtçe Latin yazımda غ için ẍ kullanılır; ğ ya da x de kabul edilir.", "en": "baẍ." } },
+        { "id": "ck3.build.mal", "type": "build", "skill": "writing", "unit": "letters", "lang": "ckb",
+          "prompt": { "tr": "'Ev' kelimesini yaz: maḷ.", "en": "Write 'home': maḷ." },
+          "tiles": ["ل", "م", "ا", "ڵ"], "answers": [["م", "ا", "ڵ"]],
+          "explanation": { "tr": "م + ا + ڵ = ماڵ. Burada l kalındır: ڵ.", "en": "The l is dark: ڵ." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "tr": "Konuşma", "en": "Speaking" },
+      "intro": { "tr": "Çiftleri abartarak söyle ve kaydını dinle.", "en": "Exaggerate the pairs and listen back." },
+      "prompts": [
+        { "text": "حەوت — هەوت", "lang": "ckb", "translation": { "tr": "ḧewt (güçlü h) — hewt (hafif h): farkı duy", "en": "strong vs light h" } },
+        { "text": "خۆر — باغ", "lang": "ckb", "translation": { "tr": "xor — baẍ", "en": "xor — baẍ" } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "tr": "Soranîden Türkçeye", "en": "Sorani → Turkish" },
+      "exercises": [
+        { "id": "ck3.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "tr": "Eşleştir.", "en": "Match." },
+          "pairs": [
+            { "left": { "text": "حەوت", "lang": "ckb" }, "right": { "text": "yedi", "lang": "tr" } },
+            { "left": { "text": "خۆر", "lang": "ckb" }, "right": { "text": "güneş", "lang": "tr" } },
+            { "left": { "text": "باغ", "lang": "ckb" }, "right": { "text": "bahçe", "lang": "tr" } },
+            { "left": { "text": "ماڵ", "lang": "ckb" }, "right": { "text": "ev", "lang": "tr" } }
+          ], "explanation": { "tr": "حەوت yedi, خۆر güneş, باغ bahçe, ماڵ ev.", "en": "seven, sun, garden, home." } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "tr": "Türkçeden Soranîye", "en": "Turkish → Sorani" },
+      "exercises": [
+        { "id": "ck3.tt.qelem", "type": "multiple_choice", "skill": "translation", "stimulus": { "text": "kalem", "lang": "tr" },
+          "prompt": { "tr": "Doğru yazılış hangisi?", "en": "Which spelling is right?" },
+          "options": [
+            { "id": "a", "text": "قەڵەم", "lang": "ckb" },
+            { "id": "b", "text": "کەلەم", "lang": "ckb", "why": { "tr": "İlk harf derin k (ق) olmalı; ortadaki l de kalındır (ڵ).", "en": "Use ق and ڵ." } },
+            { "id": "c", "text": "قەلەم", "lang": "ckb", "why": { "tr": "Neredeyse! Ortadaki l kalındır: ڵ.", "en": "The l is dark: ڵ." } }
+          ], "correct": "a", "explanation": { "tr": "قەڵەم = qeḷem = kalem.", "en": "pen." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "tr": "Değerlendirme", "en": "Assessment" },
+      "exercises": [
+        { "id": "ck3.a.ll-initial", "type": "true_false", "skill": "letter_recognition", "prompt": { "tr": "Doğru mu, yanlış mı?", "en": "True or false?" },
+          "statement": { "tr": "Kalın l (ڵ) Soranîde kelime başında bulunmaz.", "en": "ڵ never begins a word." }, "answer": true,
+          "explanation": { "tr": "Doğru. ڵ yalnızca kelime ortasında ya da sonunda görülür: ماڵ، قەڵەم.", "en": "True." } },
+        { "id": "ck3.a.hewt", "type": "multiple_choice", "skill": "vocabulary", "stimulus": { "text": "حەوت", "lang": "ckb" },
+          "prompt": { "tr": "Bu kelime ne demek?", "en": "What does it mean?" },
+          "options": [
+            { "id": "a", "text": "yedi", "lang": "tr" },
+            { "id": "b", "text": "güneş", "lang": "tr", "why": { "tr": "Güneş خۆر'dur.", "en": "Sun is خۆر." } },
+            { "id": "c", "text": "akıl", "lang": "tr", "why": { "tr": "Akıl عەقڵ'dir; ع ile başlar.", "en": "Mind is عەقڵ." } }
+          ], "correct": "a", "explanation": { "tr": "حەوت = ḧewt = yedi.", "en": "seven." } },
+        { "id": "ck3.a.which-x", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "tr": "Kurmancîdeki 'x' sesine karşılık gelen Soranî harfi hangisi?", "en": "Which Sorani letter matches Kurmanji x?" },
+          "options": [
+            { "id": "a", "text": "خ", "lang": "ckb" },
+            { "id": "b", "text": "ح", "lang": "ckb", "why": { "tr": "ح güçlü h'dir (Latin yazımda ḧ).", "en": "ح is ḧ." } },
+            { "id": "c", "text": "غ", "lang": "ckb", "why": { "tr": "غ, x'in sesli eşidir (ẍ).", "en": "غ is ẍ." } }
+          ], "correct": "a", "explanation": { "tr": "خ = x.", "en": "خ = x." } },
+        { "id": "ck3.a.translit-xor", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "ckb-Latn",
+          "stimulus": { "text": "خۆر", "lang": "ckb" },
+          "prompt": { "tr": "Latin harfleriyle yaz.", "en": "Write in Latin letters." },
+          "answers": ["xor"],
+          "explanation": { "tr": "خ (x) + ۆ (o) + ر (r) = xor (güneş).", "en": "xor." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "tr": "Özet", "en": "Summary" },
+      "points": [
+        { "tr": "ح güçlü h, ه hafif h; خ = x, غ = ẍ; ق = q; ع sesli gırtlak sesi.", "en": "Throat sounds summary." },
+        { "tr": "ل ince l, ڵ kalın l (kelime başında yok).", "en": "ل clear, ڵ dark." },
+        { "tr": "Arapça kökenli kelimeler Türkçeyle bağ kurmana yardım eder: عەقڵ ↔ akıl, قەڵەم ↔ kalem.", "en": "Loanwords link to Turkish." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman içerik ekibi (yapay zekâ destekli taslak)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "ع sesinin Türkçe 'saat' benzetmesi, غ için Doğu Anadolu ağzı benzetmesi, 'ڵ kelime başında olmaz' kuralı, 'هەوت' telaffuz karşılaştırması (gerçek bir kelime değildir, yalnız ses alıştırması) doğrulanmalı." }
+}

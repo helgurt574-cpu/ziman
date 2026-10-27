@@ -1,0 +1,193 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "tr-kmr.a0.u1.l1", "courseId": "tr-kmr", "version": 1, "level": "A0",
+  "title": { "tr": "İlk Harfler", "en": "First Letters" },
+  "objective": { "tr": "Kurmancî alfabesinin ilk dokuz harfini tanımak, Türkçeden farklı okunan 'i' harfini ayırt etmek ve 'roj', 'rojbaş' gibi ilk kelimeleri okuyup yazmak.", "en": "Recognise the first nine Kurmanji letters, notice how 'i' differs from Turkish, and read and write first words such as 'roj' and 'rojbaş'." },
+  "outcomes": [
+    { "tr": "a, b, d, i, j, n, o, r, ş harflerini tanırım ve seslerini ayırt ederim.", "en": "I can recognise a, b, d, i, j, n, o, r, ş." },
+    { "tr": "Kurmancî 'i'nin Türkçe 'ı'ya yakın okunduğunu bilirim.", "en": "I know Kurmanji 'i' sounds close to Turkish 'ı'." },
+    { "tr": "roj, baş, rojbaş, nan, dar, bira kelimelerini okur, anlamını bilir ve yazarım.", "en": "I can read, understand and write roj, baş, rojbaş, nan, dar, bira." },
+    { "tr": "'bira' ve 'dar' gibi sahte eş kelimelere dikkat ederim.", "en": "I watch out for false friends such as 'bira' and 'dar'." }
+  ],
+  "estimatedMinutes": 20, "difficulty": 1, "prerequisites": [],
+  "targetLetters": ["kmr-a", "kmr-b", "kmr-d", "kmr-i", "kmr-j", "kmr-n", "kmr-o", "kmr-r", "kmr-ss"],
+  "targetWords": ["kmr.roj", "kmr.bas", "kmr.rojbas", "kmr.nan", "kmr.dar", "kmr.bira"],
+  "grammarTopics": [],
+  "passThreshold": 0.7,
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "tr": "Zaten bildiklerin", "en": "What you already know" },
+      "points": [
+        { "tr": "Türkçe alfabeyi biliyorsun. Kurmancî de Latin harfleriyle yazılır; bu büyük bir avantaj.", "en": "You already know the Turkish alphabet; Kurmanji also uses Latin letters." },
+        { "tr": "Türkçedeki gibi Kurmancîde de her harf (neredeyse) her zaman aynı okunur: yazıldığı gibi okunur.", "en": "As in Turkish, Kurmanji is (almost) always read as written." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "tr": "Kurmancî alfabesi", "en": "The Kurmanji alphabet" },
+      "paragraphs": [
+        { "tr": "Kurmancî, Kürtçenin en çok konuşulan kollarından biridir. Bugün Türkiye, Suriye ve Kuzey Irak'ın bir bölümünde ve diasporada yaygın olarak 31 harfli Latin alfabesiyle (Hawar alfabesi) yazılır.", "en": "Kurmanji is one of the most widely spoken Kurdish varieties. It is commonly written with the 31-letter Latin Hawar alphabet." },
+        { "tr": "Türkçede olup Kurmancîde olmayan harfler: ğ, ı, ö, ü. Kurmancîde olup Türkçede olmayan harfler: ê, î, û, q, w, x.", "en": "Turkish letters absent in Kurmanji: ğ, ı, ö, ü. Kurmanji letters absent in Turkish: ê, î, û, q, w, x." },
+        { "tr": "Dikkat: Kurmancîde 'ı' harfi yoktur ama 'ı' sesi vardır! Bu ses 'i' harfiyle yazılır. Türkçedeki 'i' sesi ise Kurmancîde 'î' ile yazılır.", "en": "Note: Kurmanji has no letter 'ı' but has a similar sound, written 'i'. The Turkish 'i' sound is written 'î'." }
+      ],
+      "callout": { "tr": "Bu derste yalnızca dokuz harfle başlıyoruz. Şapkalı harfler (ê, î, û) bir sonraki dersin konusu.", "en": "We start with nine letters; the circumflex letters come next lesson." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "tr": "Harfler ve sesleri", "en": "Letters and their sounds" },
+      "letters": [
+        { "letterId": "kmr-a", "relation": "similar", "note": { "tr": "Türkçe 'a'ya benzer ama genellikle biraz daha uzun ve açık okunur: roj-baaş.", "en": "Like Turkish 'a' but usually a little longer." }, "words": ["kmr.bas", "kmr.nan", "kmr.dar"] },
+        { "letterId": "kmr-b", "relation": "same", "note": { "tr": "Türkçedeki 'b' ile aynı.", "en": "Same as Turkish 'b'." }, "words": ["kmr.bas", "kmr.bira"] },
+        { "letterId": "kmr-d", "relation": "same", "note": { "tr": "Türkçedeki 'd' ile aynı.", "en": "Same as Turkish 'd'." }, "words": ["kmr.dar"] },
+        { "letterId": "kmr-i", "relation": "different", "note": { "tr": "En önemli fark! Kurmancî 'i', Türkçe 'i' gibi değil, kısa bir 'ı' gibi okunur. 'bira' kelimesi 'bıraa' gibi duyulur. Türkçe 'i' sesi için Kurmancîde 'î' kullanılır.", "en": "Key difference: Kurmanji 'i' is a short, central vowel close to Turkish 'ı', not Turkish 'i'." }, "words": ["kmr.bira"] },
+        { "letterId": "kmr-j", "relation": "same", "note": { "tr": "Türkçe 'jandarma'daki 'j' ile aynı ses. Kurmancîde çok sık kullanılır: roj.", "en": "Same as Turkish 'j' (French 'je'). Very frequent in Kurmanji." }, "words": ["kmr.roj", "kmr.rojbas"] },
+        { "letterId": "kmr-n", "relation": "same", "note": { "tr": "Türkçedeki 'n' ile aynı.", "en": "Same as Turkish 'n'." }, "words": ["kmr.nan"] },
+        { "letterId": "kmr-o", "relation": "similar", "note": { "tr": "Türkçe 'o'ya benzer, genellikle biraz uzun okunur: roj ≈ 'rooj'.", "en": "Like Turkish 'o', usually a bit longer." }, "words": ["kmr.roj"] },
+        { "letterId": "kmr-r", "relation": "same", "note": { "tr": "Türkçedeki 'r' gibi. Bazı kelimelerde daha güçlü titreşimli bir 'r' (çoğu kez 'rr' yazılır) vardır; o ileride gelecek.", "en": "Like Turkish 'r'; a stronger trilled r appears in some words later." }, "words": ["kmr.roj", "kmr.dar"] },
+        { "letterId": "kmr-ss", "relation": "same", "note": { "tr": "Türkçedeki 'ş' ile aynı.", "en": "Same as Turkish 'ş'." }, "words": ["kmr.bas"] }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "tr": "İlk kelimeler", "en": "First words" },
+      "words": [
+        { "entryId": "kmr.roj", "note": { "tr": "'roj' hem 'gün' hem 'güneş' demektir.", "en": "'roj' means both 'day' and 'sun'." } },
+        { "entryId": "kmr.bas", "note": { "tr": "Dikkat: Türkçe 'baş' (kafa) değil; Kurmancîde 'iyi' demektir.", "en": "Not Turkish 'baş' (head): it means 'good'." } },
+        { "entryId": "kmr.rojbas", "note": { "tr": "roj (gün) + baş (iyi) = 'iyi gün' → günaydın / iyi günler / merhaba.", "en": "roj (day) + baş (good) → good morning / hello." } },
+        { "entryId": "kmr.nan" },
+        { "entryId": "kmr.dar", "note": { "tr": "Sahte eş: Türkçe 'dar' (geniş olmayan) değil, 'ağaç'.", "en": "False friend: not Turkish 'dar' (narrow); it means 'tree'." } },
+        { "entryId": "kmr.bira", "note": { "tr": "Sahte eş: Türkçe 'bira' (içecek) değil, 'erkek kardeş'. Okunuşu da farklı: /bıraa/.", "en": "False friend: not beer, but 'brother'." } }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "tr": "Harflerden kelimeye", "en": "From letters to words" },
+      "intro": { "tr": "Harfleri birleştirince kelime oluşur. Her harfi sırayla oku, sonra kelimeyi bir bütün olarak dinle.", "en": "Join letters to make words. Read each letter, then listen to the whole word." },
+      "words": [
+        { "entryId": "kmr.roj", "letters": ["kmr-r", "kmr-o", "kmr-j"] },
+        { "entryId": "kmr.nan", "letters": ["kmr-n", "kmr-a", "kmr-n"] },
+        { "entryId": "kmr.rojbas", "letters": ["kmr-r", "kmr-o", "kmr-j", "kmr-b", "kmr-a", "kmr-ss"], "note": { "tr": "İki kelime birleşmiş: roj + baş.", "en": "Two words joined: roj + baş." } }
+      ] },
+    { "id": "sentences", "type": "sentences", "slot": "sentences", "title": { "tr": "İlk cümleler", "en": "First sentences" },
+      "sentences": [
+        { "id": "s.rojbas", "lang": "kmr", "segments": [ { "text": "Rojbaş", "role": "other" }, { "text": "!" } ], "translations": { "tr": "Günaydın! / İyi günler!", "en": "Good morning!" } },
+        { "id": "s.ev-nan-e", "lang": "kmr", "segments": [ { "text": "Ev", "role": "subject" }, { "text": " " }, { "text": "nan", "role": "noun" }, { "text": " " }, { "text": "e", "role": "copula" }, { "text": "." } ], "translations": { "tr": "Bu ekmektir.", "en": "This is bread." }, "literal": { "tr": "Bu ekmek -dir.", "en": "This bread is." }, "note": { "tr": "'e' Türkçedeki '-dir' ekinin görevini yapar ama ayrı yazılır ve cümlenin sonuna gelir.", "en": "'e' works like 'is' and comes at the end." } },
+        { "id": "s.ev-dar-e", "lang": "kmr", "segments": [ { "text": "Ev", "role": "subject" }, { "text": " " }, { "text": "dar", "role": "noun" }, { "text": " " }, { "text": "e", "role": "copula" }, { "text": "." } ], "translations": { "tr": "Bu ağaçtır.", "en": "This is a tree." } },
+        { "id": "s.ev-bira-ye", "lang": "kmr", "segments": [ { "text": "Ev", "role": "subject" }, { "text": " " }, { "text": "bira", "role": "noun" }, { "text": " " }, { "text": "ye", "role": "copula" }, { "text": "." } ], "translations": { "tr": "Bu (erkek) kardeştir.", "en": "This is a brother." }, "note": { "tr": "Kelime ünlüyle bitince 'e' yerine 'ye' gelir (Türkçedeki kaynaştırma 'y'si gibi).", "en": "After a vowel, 'e' becomes 'ye'." } }
+      ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "assessment": false, "title": { "tr": "Dinleme", "en": "Listening" },
+      "exercises": [
+        { "id": "l1.listen.roj", "type": "listen_choose", "skill": "listening", "prompt": { "tr": "Dinle. Hangi kelimeyi duydun?", "en": "Listen. Which word did you hear?" },
+          "audio": { "text": "roj", "lang": "kmr" },
+          "options": [
+            { "id": "a", "text": "roj", "lang": "kmr" },
+            { "id": "b", "text": "roc", "lang": "kmr", "why": { "tr": "'c' Türkçedeki gibi 'cam'daki /dʒ/ sesidir. Duyduğun ses daha yumuşak 'j' idi.", "en": "'c' is /dʒ/ as in 'jam'; you heard the softer 'j'." } },
+            { "id": "c", "text": "roş", "lang": "kmr", "why": { "tr": "'ş' ötümsüzdür (ses telleri titremez). 'j' ise ötümlü: ş'nin titreşimli eşi.", "en": "'ş' is voiceless; 'j' is its voiced partner." } }
+          ], "correct": "a",
+          "explanation": { "tr": "'roj' = gün. Son ses 'j', Türkçe 'jandarma'daki gibi.", "en": "'roj' = day." } },
+        { "id": "l1.listen.bira", "type": "listen_choose", "skill": "listening", "prompt": { "tr": "Dinle. Hangi yazılış doğru?", "en": "Listen. Which spelling is right?" },
+          "audio": { "text": "bira", "lang": "kmr" },
+          "options": [
+            { "id": "a", "text": "bira", "lang": "kmr" },
+            { "id": "b", "text": "bîra", "lang": "kmr", "why": { "tr": "'î' uzun, Türkçe 'i' gibi bir sestir. Bu kelimedeki ses kısa ve 'ı'ya yakın; bu yüzden 'i' yazılır.", "en": "'î' is long like Turkish 'i'; the word has the short vowel 'i'." } },
+            { "id": "c", "text": "bıra", "lang": "tr", "why": { "tr": "Kurmancî alfabesinde 'ı' harfi yoktur. 'ı'ya benzeyen ses 'i' ile yazılır.", "en": "There is no 'ı' in the Kurmanji alphabet." } }
+          ], "correct": "a",
+          "explanation": { "tr": "Kurmancîde kısa 'ı' benzeri ses 'i' harfiyle yazılır: bira.", "en": "The short central vowel is written 'i'." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "assessment": false, "title": { "tr": "Okuma ve yazma", "en": "Reading and writing" },
+      "exercises": [
+        { "id": "l1.build.roj", "type": "build", "skill": "writing", "unit": "letters", "lang": "kmr",
+          "prompt": { "tr": "Harfleri sıralayarak 'gün' anlamına gelen kelimeyi yaz.", "en": "Order the letters to write the word for 'day'." },
+          "tiles": ["j", "o", "r", "c"], "answers": [["r", "o", "j"]],
+          "explanation": { "tr": "r + o + j = roj. 'c' fazlalık: 'roc' diye bir kelime yok.", "en": "r + o + j = roj." } },
+        { "id": "l1.build.rojbas", "type": "build", "skill": "reading", "unit": "syllables", "lang": "kmr",
+          "prompt": { "tr": "Parçaları birleştirerek 'günaydın' anlamındaki selamı oluştur.", "en": "Join the parts to make the greeting meaning 'good morning'." },
+          "tiles": ["baş", "roj", "nan"], "answers": [["roj", "baş"]],
+          "explanation": { "tr": "roj + baş = rojbaş. Türkçedeki 'iyi gün' sırasının tersine dikkat: önce 'gün', sonra 'iyi'.", "en": "roj + baş = rojbaş: 'day' first, then 'good'." } },
+        { "id": "l1.type.nan", "type": "type_answer", "skill": "writing", "mode": "dictation", "lang": "kmr",
+          "audio": { "text": "nan", "lang": "kmr" },
+          "prompt": { "tr": "Dinle ve duyduğun kelimeyi yaz.", "en": "Listen and type the word you hear." },
+          "answers": ["nan"],
+          "explanation": { "tr": "'nan' = ekmek.", "en": "'nan' = bread." } },
+        { "id": "l1.type.dar", "type": "type_answer", "skill": "writing", "mode": "transcribe", "lang": "kmr",
+          "stimulus": { "text": "🌳", "lang": "und" },
+          "prompt": { "tr": "Resimdekinin Kurmancîsini yaz.", "en": "Write the Kurmanji word for the picture." },
+          "answers": ["dar"],
+          "nearMisses": [ { "answer": "ağaç", "why": { "tr": "Bu Türkçe kelime. Kurmancîde ağaç 'dar'dır.", "en": "That is Turkish; in Kurmanji it is 'dar'." } } ],
+          "explanation": { "tr": "'dar' = ağaç. Türkçedeki 'dar' (geniş olmayan) ile karıştırma.", "en": "'dar' = tree." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "tr": "Konuşma: tekrar et", "en": "Speaking: repeat" },
+      "intro": { "tr": "Örneği dinle, sonra kendi sesini kaydet ve karşılaştır. Kayıt cihazından dışarı gönderilmez. Uygulama telaffuzuna otomatik puan vermez; karşılaştırmayı sen yaparsın.", "en": "Listen, record yourself, compare. Recordings never leave your device; no automatic score is given." },
+      "prompts": [
+        { "text": "Rojbaş!", "lang": "kmr", "translation": { "tr": "Günaydın!", "en": "Good morning!" } },
+        { "text": "Ev nan e.", "lang": "kmr", "translation": { "tr": "Bu ekmektir.", "en": "This is bread." } },
+        { "text": "bira", "lang": "kmr", "translation": { "tr": "erkek kardeş (i'yi kısa 'ı' gibi söyle)", "en": "brother" } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "assessment": false, "title": { "tr": "Türkçeden Kurmancîye", "en": "Turkish → Kurmanji" },
+      "exercises": [
+        { "id": "l1.tt.rojbas", "type": "type_answer", "skill": "translation", "mode": "translate_to_target", "lang": "kmr",
+          "stimulus": { "text": "Günaydın!", "lang": "tr" },
+          "prompt": { "tr": "Kurmancîye çevir.", "en": "Translate into Kurmanji." },
+          "answers": ["Rojbaş!", "Rojbaş", "Roj baş"],
+          "nearMisses": [ { "answer": "baş roj", "why": { "tr": "Türkçe sırayı (iyi gün) kopyaladın. Kurmancîde önce 'roj' (gün), sonra 'baş' (iyi) gelir.", "en": "Turkish word order copied; it is roj + baş." } } ],
+          "explanation": { "tr": "Günaydın = Rojbaş. Bitişik yazılması yaygındır; 'roj baş' biçimi de görülür.", "en": "Good morning = Rojbaş." } },
+        { "id": "l1.tt.ev-nan", "type": "build", "skill": "translation", "unit": "words", "lang": "kmr",
+          "stimulus": { "text": "Bu ekmektir.", "lang": "tr" },
+          "prompt": { "tr": "Kelimeleri sıralayarak Kurmancîye çevir.", "en": "Order the words to translate." },
+          "tiles": ["e", "nan", "Ev", "ye"], "answers": [["Ev", "nan", "e"]],
+          "explanation": { "tr": "Ev (bu) + nan (ekmek) + e (-dir). 'nan' ünsüzle bittiği için 'ye' değil 'e' gelir.", "en": "'nan' ends in a consonant, so 'e' not 'ye'." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "assessment": false, "title": { "tr": "Kurmancîden Türkçeye", "en": "Kurmanji → Turkish" },
+      "exercises": [
+        { "id": "l1.ts.nan", "type": "type_answer", "skill": "translation", "mode": "translate_to_source", "lang": "tr",
+          "stimulus": { "text": "nan", "lang": "kmr" },
+          "prompt": { "tr": "Türkçeye çevir.", "en": "Translate into Turkish." },
+          "answers": ["ekmek", "yemek"],
+          "explanation": { "tr": "'nan' öncelikle ekmek demektir; bazı kalıplarda genel olarak 'yemek' anlamı da taşır.", "en": "'nan' is bread, and sometimes food in general." } },
+        { "id": "l1.ts.match", "type": "match_pairs", "skill": "vocabulary",
+          "prompt": { "tr": "Eşleştir.", "en": "Match the pairs." },
+          "pairs": [
+            { "left": { "text": "roj", "lang": "kmr" }, "right": { "text": "gün", "lang": "tr" } },
+            { "left": { "text": "dar", "lang": "kmr" }, "right": { "text": "ağaç", "lang": "tr" } },
+            { "left": { "text": "bira", "lang": "kmr" }, "right": { "text": "erkek kardeş", "lang": "tr" } },
+            { "left": { "text": "baş", "lang": "kmr" }, "right": { "text": "iyi", "lang": "tr" } }
+          ],
+          "explanation": { "tr": "Dört kelimeden üçü Türkçede de var ama başka anlamda: dar, bira, baş. Bunlara sahte eş denir.", "en": "Three of these exist in Turkish with other meanings (false friends)." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "tr": "Kısa değerlendirme", "en": "Short assessment" },
+      "exercises": [
+        { "id": "l1.a.i-sound", "type": "multiple_choice", "skill": "letter_recognition",
+          "prompt": { "tr": "Kurmancî 'i' harfi hangi Türkçe sese daha yakındır?", "en": "Which Turkish sound is Kurmanji 'i' closest to?" },
+          "options": [
+            { "id": "a", "text": "ı", "lang": "tr" },
+            { "id": "b", "text": "i", "lang": "tr", "why": { "tr": "Türkçe 'i' sesine yakın olan Kurmancî harf 'î'dir (şapkalı).", "en": "Turkish 'i' corresponds to Kurmanji 'î'." } },
+            { "id": "c", "text": "ü", "lang": "tr", "why": { "tr": "Kurmancîde 'ü' sesi standart yazıda yoktur; 'i' dudak yuvarlatılmadan okunur.", "en": "Kurmanji 'i' is unrounded." } }
+          ], "correct": "a",
+          "explanation": { "tr": "Kurmancî 'i' kısa ve merkezî bir ünlüdür; Türkçe 'ı'ya yakındır.", "en": "Kurmanji 'i' is short and central, close to Turkish 'ı'." } },
+        { "id": "l1.a.bira", "type": "multiple_choice", "skill": "vocabulary",
+          "stimulus": { "text": "bira", "lang": "kmr" },
+          "prompt": { "tr": "Kurmancî 'bira' ne demektir?", "en": "What does Kurmanji 'bira' mean?" },
+          "options": [
+            { "id": "a", "text": "erkek kardeş", "lang": "tr" },
+            { "id": "b", "text": "bira (içecek)", "lang": "tr", "why": { "tr": "Sahte eş! Yazılışı Türkçe 'bira' ile aynı ama anlamı tamamen farklı.", "en": "False friend: same spelling as Turkish 'beer'." } },
+            { "id": "c", "text": "kız kardeş", "lang": "tr", "why": { "tr": "Yakın ama değil: kız kardeş Kurmancîde 'xwişk'tir.", "en": "Sister is 'xwişk'." } }
+          ], "correct": "a",
+          "explanation": { "tr": "bira = erkek kardeş.", "en": "bira = brother." } },
+        { "id": "l1.a.dar-tf", "type": "true_false", "skill": "vocabulary",
+          "prompt": { "tr": "Doğru mu, yanlış mı?", "en": "True or false?" },
+          "statement": { "tr": "Kurmancîde 'dar' kelimesi 'geniş olmayan' anlamına gelir.", "en": "In Kurmanji, 'dar' means 'narrow'." },
+          "answer": false,
+          "explanation": { "tr": "Yanlış. 'dar' Kurmancîde 'ağaç' demektir. 'Geniş olmayan' anlamı Türkçeye aittir.", "en": "False: 'dar' means 'tree'." } },
+        { "id": "l1.a.rojbas", "type": "multiple_choice", "skill": "vocabulary",
+          "stimulus": { "text": "Rojbaş!", "lang": "kmr" },
+          "prompt": { "tr": "Bu selam hangi kelimelerden oluşur?", "en": "Which words make up this greeting?" },
+          "options": [
+            { "id": "a", "text": "roj (gün) + baş (iyi)", "lang": "tr" },
+            { "id": "b", "text": "roj (gün) + baş (kafa)", "lang": "tr", "why": { "tr": "Türkçe 'baş' kafa demektir; Kurmancî 'baş' ise 'iyi'dir.", "en": "Turkish 'baş' = head; Kurmanji 'baş' = good." } },
+            { "id": "c", "text": "ro + jbaş", "lang": "tr", "why": { "tr": "Kelimeyi yanlış yerden böldün: ne 'ro' ne de 'jbaş' ayrı bir kelimedir.", "en": "Wrong split." } }
+          ], "correct": "a",
+          "explanation": { "tr": "Rojbaş = roj + baş, kelime kelime 'gün iyi', anlamca 'günaydın / iyi günler'.", "en": "Rojbaş = roj + baş." } },
+        { "id": "l1.a.type-roj", "type": "type_answer", "skill": "writing", "mode": "translate_to_target", "lang": "kmr",
+          "stimulus": { "text": "gün", "lang": "tr" },
+          "prompt": { "tr": "Kurmancî yaz.", "en": "Write it in Kurmanji." },
+          "answers": ["roj"],
+          "nearMisses": [ { "answer": "roc", "why": { "tr": "Son harf 'j' olmalı. 'c' /dʒ/ (cam) sesidir.", "en": "The last letter is 'j', not 'c'." } } ],
+          "explanation": { "tr": "gün = roj.", "en": "day = roj." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "tr": "Özet", "en": "Summary" },
+      "points": [
+        { "tr": "Kurmancî 'i' ≈ Türkçe 'ı'. Türkçe 'i' sesi için 'î' kullanılır.", "en": "Kurmanji 'i' ≈ Turkish 'ı'." },
+        { "tr": "roj = gün/güneş, baş = iyi, rojbaş = günaydın/iyi günler.", "en": "roj = day/sun, baş = good, rojbaş = good morning." },
+        { "tr": "Sahte eşler: bira (erkek kardeş), dar (ağaç), baş (iyi).", "en": "False friends: bira, dar, baş." },
+        { "tr": "'Ev ... e' = 'Bu ...dir'. Ünlüden sonra 'ye': Ev bira ye.", "en": "'Ev ... e' = 'This is ...'." },
+        { "tr": "Bu dersin kelimeleri tekrar kartlarına eklendi.", "en": "This lesson's words were added to your review cards." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman içerik ekibi (yapay zekâ destekli taslak)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "Telaffuz tarifleri (özellikle i ≈ ı, a/o uzunluğu) ve 'rojbaş' kullanım alanı bir Kurmancî uzmanınca doğrulanmalı." }
+}

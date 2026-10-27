@@ -1,0 +1,149 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "ar-en.a0.u1.l1", "courseId": "ar-en", "version": 1, "level": "A0",
+  "title": { "ar": "الحروف الأولى: P وB وF وV", "en": "First letters: P, B, F, V" },
+  "objective": { "ar": "فهم اتجاه الكتابة الإنجليزية والحروف الكبيرة والصغيرة، والتمييز بين الصوتين P وB، وبين F وV، وقراءة كلمات قصيرة مثل map وpan وvan.", "en": "Understand LTR writing and letter case; distinguish P/B and F/V; read short words." },
+  "outcomes": [
+    { "ar": "أقرأ الإنجليزية من اليسار إلى اليمين.", "en": "I read English left to right." },
+    { "ar": "أعرف أن لكل حرف شكلًا كبيرًا وشكلًا صغيرًا.", "en": "I know each letter has upper and lower case." },
+    { "ar": "أميّز بين pan وban، وبين fan وvan.", "en": "I can tell pan/ban and fan/van apart." },
+    { "ar": "أعرف أن اسم الحرف قد يختلف عن صوته داخل الكلمة.", "en": "I know letter names differ from their sounds." }
+  ],
+  "estimatedMinutes": 20, "difficulty": 1, "prerequisites": [],
+  "targetLetters": ["en-a", "en-b", "en-p", "en-f", "en-v", "en-m", "en-n", "en-t"],
+  "targetWords": ["en.map", "en.pan", "en.fan", "en.van", "en.bat", "en.nap"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "ar": "ما تعرفه مسبقًا", "en": "What you already know" },
+      "points": [
+        { "ar": "أنت تعرف الأبجدية العربية. كثير من أصوات الإنجليزية موجود في العربية: b (ب)، t (ت)، m (م)، n (ن)، f (ف).", "en": "Many English sounds exist in Arabic." },
+        { "ar": "ربما رأيت الحروف اللاتينية في الأرقام والعلامات التجارية؛ الآن سنقرؤها بطريقة منظمة.", "en": "Now we read Latin letters systematically." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "ar": "كيف تُكتب الإنجليزية؟", "en": "How English is written" },
+      "paragraphs": [
+        { "ar": "تُكتب الإنجليزية من اليسار إلى اليمين، بعكس العربية. أول حرف في الكلمة يكون في أقصى اليسار.", "en": "English is written left to right." },
+        { "ar": "الحروف الإنجليزية لا تتغير أشكالها حسب موقعها في الكلمة كما في العربية، ولا تتصل ببعضها في الطباعة. لكن لكل حرف شكلان: كبير (A) وصغير (a). يُستعمل الحرف الكبير في أول الجملة وفي أسماء الأعلام.", "en": "Letters do not change by position, but have upper and lower case." },
+        { "ar": "تُكتب الحروف المتحركة القصيرة في الإنجليزية دائمًا (a، e، i، o، u)، ولا توجد حركات مثل الفتحة والكسرة. لكن الحرف الواحد قد يُنطق بأكثر من طريقة: اسم الحرف a هو «إي»، أما صوته في كلمة map فقريب من فتحة ممالة نحو الكسرة.", "en": "Vowels are always written, but one letter can have several sounds." }
+      ],
+      "callout": { "ar": "انتبه: الصوتان P وV غير موجودين في العربية الفصحى؛ لذلك يخلط كثير من المتعلمين بين pan وban، وبين fan وvan.", "en": "P and V do not exist in Standard Arabic." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "ar": "الحروف وأصواتها", "en": "Letters and sounds" },
+      "letters": [
+        { "letterId": "en-b", "relation": "same", "note": { "ar": "مثل الباء تمامًا: bat.", "en": "Like ب." }, "words": ["en.bat"] },
+        { "letterId": "en-p", "relation": "new", "note": { "ar": "صوت جديد! تُغلق الشفتين مثل الباء، لكن دون اهتزاز الأوتار الصوتية، ومع نفخة هواء عند الفتح. ضع يدك أمام فمك: مع p تشعر بالهواء، ومع b لا تشعر به تقريبًا.", "en": "New sound: like b but voiceless, with a puff of air." }, "words": ["en.pan", "en.map", "en.nap"] },
+        { "letterId": "en-f", "relation": "same", "note": { "ar": "مثل الفاء: fan.", "en": "Like ف." }, "words": ["en.fan"] },
+        { "letterId": "en-v", "relation": "new", "note": { "ar": "صوت جديد! الأسنان العليا على الشفة السفلى كما في الفاء، لكن مع اهتزاز الأوتار الصوتية. ضع إصبعك على حلقك: مع v تشعر بالاهتزاز، ومع f لا.", "en": "New sound: like f but voiced." }, "words": ["en.van"] },
+        { "letterId": "en-m", "relation": "same", "note": { "ar": "مثل الميم.", "en": "Like م." }, "words": ["en.map"] },
+        { "letterId": "en-n", "relation": "same", "note": { "ar": "مثل النون.", "en": "Like ن." }, "words": ["en.nap", "en.pan"] },
+        { "letterId": "en-t", "relation": "similar", "note": { "ar": "قريب من التاء، لكن مع نفخة هواء خفيفة في أول الكلمة.", "en": "Like ت, aspirated at the start of words." }, "words": ["en.bat"] },
+        { "letterId": "en-a", "relation": "different", "note": { "ar": "اسمه «إي»، لكن صوته في map وpan وbat هو /æ/: افتح فمك كما في الفتحة ثم اجعل الصوت أقرب إلى الكسرة قليلًا.", "en": "Named 'ay', but sounds /æ/ in these words." }, "words": ["en.map", "en.pan", "en.fan"] }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "ar": "الكلمات الأولى", "en": "First words" },
+      "words": [
+        { "entryId": "en.map" }, { "entryId": "en.pan" },
+        { "entryId": "en.fan", "note": { "ar": "لها معنيان: مروحة، ومُعجَب/مشجّع.", "en": "Two meanings: device and supporter." } },
+        { "entryId": "en.van", "note": { "ar": "قارن: fan (مروحة) و van (شاحنة صغيرة): الفرق صوت واحد فقط.", "en": "fan vs van: one sound apart." } },
+        { "entryId": "en.bat" }, { "entryId": "en.nap" }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "ar": "من الحروف إلى الكلمة", "en": "From letters to words" },
+      "intro": { "ar": "اقرأ من اليسار إلى اليمين، حرفًا حرفًا، ثم استمع إلى الكلمة كاملة.", "en": "Read left to right, letter by letter." },
+      "words": [
+        { "entryId": "en.map", "letters": ["en-m", "en-a", "en-p"] },
+        { "entryId": "en.van", "letters": ["en-v", "en-a", "en-n"] },
+        { "entryId": "en.bat", "letters": ["en-b", "en-a", "en-t"] }
+      ] },
+    { "id": "sentences", "type": "sentences", "slot": "sentences", "title": { "ar": "أول جملة", "en": "First sentence" },
+      "sentences": [
+        { "id": "s.en.its-a-map", "lang": "en", "segments": [ { "text": "It", "role": "subject" }, { "text": " " }, { "text": "is", "role": "verb" }, { "text": " " }, { "text": "a", "role": "particle" }, { "text": " " }, { "text": "map", "role": "noun" }, { "text": "." } ], "translations": { "ar": "هذه خريطة.", "en": "It is a map." }, "literal": { "ar": "هي - تكون - واحدة - خريطة", "en": "It is a map." }, "note": { "ar": "في العربية نقول «هذه خريطة» بلا فعل. في الإنجليزية لا بد من الفعل is، ومن أداة النكرة a.", "en": "English needs 'is' and the article 'a'." } }
+      ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "ar": "الاستماع", "en": "Listening" },
+      "exercises": [
+        { "id": "ae1.listen.pan", "type": "listen_choose", "skill": "listening", "prompt": { "ar": "استمع. أي كلمة سمعت؟", "en": "Listen. Which word?" },
+          "audio": { "text": "pan", "lang": "en" },
+          "options": [
+            { "id": "a", "text": "pan", "lang": "en" },
+            { "id": "b", "text": "ban", "lang": "en", "why": { "ar": "في ban صوت الباء مجهور وبلا نفخة هواء. ما سمعته كان p مع نفخة هواء.", "en": "ban has a voiced b without aspiration." } }
+          ], "correct": "a", "explanation": { "ar": "pan = مقلاة. صوت p مهموس مع نفخة هواء.", "en": "pan." } },
+        { "id": "ae1.listen.van", "type": "listen_choose", "skill": "listening", "prompt": { "ar": "استمع. أي كلمة سمعت؟", "en": "Listen. Which word?" },
+          "audio": { "text": "van", "lang": "en" },
+          "options": [
+            { "id": "a", "text": "van", "lang": "en" },
+            { "id": "b", "text": "fan", "lang": "en", "why": { "ar": "f مهموس مثل الفاء. ما سمعته كان مجهورًا (اهتزاز في الحلق): v.", "en": "f is voiceless; you heard voiced v." } }
+          ], "correct": "a", "explanation": { "ar": "van = شاحنة صغيرة.", "en": "van." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "ar": "القراءة والكتابة", "en": "Reading and writing" },
+      "exercises": [
+        { "id": "ae1.build.map", "type": "build", "skill": "writing", "unit": "letters", "lang": "en",
+          "prompt": { "ar": "رتّب الحروف لتكتب كلمة «خريطة». تذكّر: من اليسار إلى اليمين.", "en": "Order the letters for 'map'." },
+          "tiles": ["p", "a", "m", "b"], "answers": [["m", "a", "p"]],
+          "explanation": { "ar": "m + a + p = map. الحرف b زائد: «mab» ليست كلمة.", "en": "map." } },
+        { "id": "ae1.case", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "ar": "ما الشكل الكبير للحرف b؟", "en": "What is the capital of b?" },
+          "options": [
+            { "id": "a", "text": "B", "lang": "en" },
+            { "id": "b", "text": "D", "lang": "en", "why": { "ar": "D هو الشكل الكبير لـ d. انتبه: b وd متشابهان لكنهما معكوسان.", "en": "D is capital d." } },
+            { "id": "c", "text": "P", "lang": "en", "why": { "ar": "P هو الشكل الكبير لـ p، وصوته مختلف عن b.", "en": "P is capital p." } }
+          ], "correct": "a", "explanation": { "ar": "b ← B.", "en": "b → B." } },
+        { "id": "ae1.dictation.fan", "type": "type_answer", "skill": "listening", "mode": "dictation", "lang": "en",
+          "audio": { "text": "fan", "lang": "en" },
+          "prompt": { "ar": "استمع واكتب الكلمة.", "en": "Listen and write." },
+          "answers": ["fan"], "nearMisses": [ { "answer": "van", "why": { "ar": "سمعت صوتًا مهموسًا مثل الفاء: f، لا v.", "en": "It was voiceless f." } } ],
+          "explanation": { "ar": "fan = مروحة.", "en": "fan." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "ar": "المحادثة", "en": "Speaking" },
+      "intro": { "ar": "استمع، ثم سجّل صوتك وقارن. لا يخرج التسجيل من جهازك، ولا يعطي التطبيق درجة آلية للنطق.", "en": "Listen, record, compare; no automatic score." },
+      "prompts": [
+        { "text": "pan — ban", "lang": "en", "translation": { "ar": "مقلاة — (b بلا نفخة هواء)", "en": "pan — ban" } },
+        { "text": "fan — van", "lang": "en", "translation": { "ar": "مروحة — شاحنة صغيرة", "en": "fan — van" } },
+        { "text": "It is a map.", "lang": "en", "translation": { "ar": "هذه خريطة.", "en": "It is a map." } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "ar": "من العربية إلى الإنجليزية", "en": "Arabic → English" },
+      "exercises": [
+        { "id": "ae1.tt.map", "type": "build", "skill": "translation", "unit": "words", "lang": "en",
+          "stimulus": { "text": "هذه خريطة.", "lang": "ar" },
+          "prompt": { "ar": "رتّب الكلمات.", "en": "Order the words." },
+          "tiles": ["map.", "a", "It", "is"], "answers": [["It", "is", "a", "map."]],
+          "explanation": { "ar": "It is a map. لا تنسَ is وa، فهما ضروريان في الإنجليزية.", "en": "Don't forget 'is' and 'a'." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "ar": "من الإنجليزية إلى العربية", "en": "English → Arabic" },
+      "exercises": [
+        { "id": "ae1.ts.van", "type": "type_answer", "skill": "translation", "mode": "translate_to_source", "lang": "ar",
+          "stimulus": { "text": "van", "lang": "en" },
+          "prompt": { "ar": "ترجم إلى العربية.", "en": "Translate into Arabic." },
+          "answers": ["شاحنة صغيرة", "شاحنة", "فان", "عربة نقل صغيرة"],
+          "nearMisses": [ { "answer": "مروحة", "why": { "ar": "مروحة = fan. الكلمة هنا van بصوت v المجهور.", "en": "That is 'fan'." } } ],
+          "explanation": { "ar": "van = شاحنة صغيرة (فان).", "en": "van." } },
+        { "id": "ae1.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "ar": "صِل بين الكلمة ومعناها.", "en": "Match." },
+          "pairs": [
+            { "left": { "text": "map", "lang": "en" }, "right": { "text": "خريطة", "lang": "ar" } },
+            { "left": { "text": "pan", "lang": "en" }, "right": { "text": "مقلاة", "lang": "ar" } },
+            { "left": { "text": "bat", "lang": "en" }, "right": { "text": "خفّاش", "lang": "ar" } },
+            { "left": { "text": "nap", "lang": "en" }, "right": { "text": "قيلولة", "lang": "ar" } }
+          ], "explanation": { "ar": "map خريطة، pan مقلاة، bat خفّاش، nap قيلولة.", "en": "map, pan, bat, nap." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "ar": "تقييم قصير", "en": "Short assessment" },
+      "exercises": [
+        { "id": "ae1.a.dir", "type": "true_false", "skill": "reading", "prompt": { "ar": "صواب أم خطأ؟", "en": "True or false?" },
+          "statement": { "ar": "تُكتب الإنجليزية من اليمين إلى اليسار مثل العربية.", "en": "English is written right to left." }, "answer": false,
+          "explanation": { "ar": "خطأ. تُكتب الإنجليزية من اليسار إلى اليمين.", "en": "False." } },
+        { "id": "ae1.a.pb", "type": "multiple_choice", "skill": "pronunciation", "prompt": { "ar": "ما الفرق بين p وb؟", "en": "What is the difference between p and b?" },
+          "options": [
+            { "id": "a", "text": "p مهموس مع نفخة هواء، وb مجهور", "lang": "ar" },
+            { "id": "b", "text": "لا فرق؛ هما الصوت نفسه", "lang": "ar", "why": { "ar": "الفرق مهم: pan (مقلاة) وban (حظر) كلمتان مختلفتان.", "en": "They distinguish words." } },
+            { "id": "c", "text": "p يُنطق مثل الفاء", "lang": "ar", "why": { "ar": "الفاء يقابلها f. أما p فتُغلق فيه الشفتان تمامًا.", "en": "That is f." } }
+          ], "correct": "a", "explanation": { "ar": "p: شفتان مغلقتان، بلا اهتزاز، مع نفخة هواء.", "en": "p is voiceless and aspirated." } },
+        { "id": "ae1.a.type-map", "type": "type_answer", "skill": "writing", "mode": "translate_to_target", "lang": "en",
+          "stimulus": { "text": "خريطة", "lang": "ar" },
+          "prompt": { "ar": "اكتب بالإنجليزية.", "en": "Write in English." },
+          "answers": ["map", "a map"], "nearMisses": [ { "answer": "mab", "why": { "ar": "الحرف الأخير p (مهموس)، لا b.", "en": "Last letter is p." } } ],
+          "explanation": { "ar": "خريطة = map.", "en": "map." } },
+        { "id": "ae1.a.name", "type": "true_false", "skill": "letter_recognition", "prompt": { "ar": "صواب أم خطأ؟", "en": "True or false?" },
+          "statement": { "ar": "يُنطق الحرف a في كلمة map كما يُنطق اسمه «إي».", "en": "'a' in 'map' sounds like its name." }, "answer": false,
+          "explanation": { "ar": "خطأ. اسم الحرف «إي»، لكن صوته في map هو /æ/.", "en": "False: it sounds /æ/." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "ar": "الخلاصة", "en": "Summary" },
+      "points": [
+        { "ar": "الإنجليزية من اليسار إلى اليمين، ولكل حرف شكل كبير وصغير.", "en": "LTR; upper and lower case." },
+        { "ar": "p ≠ b: الأول مهموس مع نفخة هواء.", "en": "p ≠ b." },
+        { "ar": "v ≠ f: الأول مجهور.", "en": "v ≠ f." },
+        { "ar": "اسم الحرف قد يختلف عن صوته في الكلمة.", "en": "Names differ from sounds." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman içerik ekibi (yapay zekâ destekli taslak)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "Arapça açıklama metninin dil ve üslubu bir Arapça öğretmenince gözden geçirilmeli." }
+}

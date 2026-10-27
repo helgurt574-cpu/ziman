@@ -1,0 +1,148 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "ar-en.a0.u1.l3", "courseId": "ar-en", "version": 1, "level": "A0",
+  "title": { "ar": "حرفان لصوت واحد: th وsh وch", "en": "Two letters, one sound: th, sh, ch" },
+  "objective": { "ar": "فهم أن حرفين في الإنجليزية قد يمثلان صوتًا واحدًا (th، sh، ch)، وربط هذه الأصوات بالحروف العربية ث وذ وش، وتعلّم الحروف h وr وl وw وy وk.", "en": "Understand digraphs th, sh, ch, link them to Arabic letters, and learn h r l w y k." },
+  "outcomes": [
+    { "ar": "أعرف أن th في three = ث، وفي this = ذ.", "en": "th = ث or ذ." },
+    { "ar": "أعرف أن sh = ش، وأن ch صوت «تش».", "en": "sh = ش; ch = tch." },
+    { "ar": "أقرأ ship, fish, chair, three, this, hat, red, lamp, web, yes, kid.", "en": "I can read the words." }
+  ],
+  "estimatedMinutes": 25, "difficulty": 2, "prerequisites": ["ar-en.a0.u1.l2"],
+  "targetLetters": ["en-h", "en-r", "en-l", "en-w", "en-y", "en-k"],
+  "targetWords": ["en.three", "en.this", "en.ship", "en.fish", "en.chair", "en.hat", "en.red", "en.lamp", "en.web", "en.yes", "en.kid"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "ar": "من الدرس السابق", "en": "From last lesson" },
+      "points": [
+        { "ar": "pen ≠ pin، bed ≠ bad. والحرف u في cup = /ʌ/.", "en": "Short vowels." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "ar": "حرفان، صوت واحد", "en": "Two letters, one sound" },
+      "paragraphs": [
+        { "ar": "في العربية لكل صوت تقريبًا حرف خاص به: ث، ذ، ش. أما الإنجليزية فتكتب بعض هذه الأصوات بحرفين معًا.", "en": "English writes some sounds with two letters." },
+        { "ar": "th: لها صوتان، وكلاهما موجود في العربية! في three وthin تُنطق مثل الثاء (ث)، وفي this وthat تُنطق مثل الذال (ذ). هذه ميزة لك: كثير من متعلمي الإنجليزية في العالم يجدون هذا الصوت صعبًا.", "en": "th = ث (three) or ذ (this) — easy for Arabic speakers." },
+        { "ar": "sh: مثل الشين تمامًا: ship (سفينة)، fish (سمكة).", "en": "sh = ش." },
+        { "ar": "ch: صوت «تش» كما في chair (كرسي). هذا الصوت غير موجود في الفصحى، لكنه موجود في بعض اللهجات (مثل نطق الكاف «تش» في بعض لهجات الخليج والعراق).", "en": "ch = tch; absent in MSA, present in some dialects." },
+        { "ar": "الحرف r في الإنجليزية لا يُكرَّر (لا يرتجف اللسان) كالراء العربية؛ يُرفع طرف اللسان دون أن يلمس سقف الفم: red.", "en": "English r is not trilled." }
+      ],
+      "callout": { "ar": "تحذير: h وحدها = هاء (hat). لكن في sh وch وth تتغير وظيفتها تمامًا.", "en": "h alone vs in digraphs." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "ar": "الحروف", "en": "Letters" },
+      "letters": [
+        { "letterId": "en-h", "relation": "same", "note": { "ar": "مثل الهاء: hat (قبّعة). وتدخل في th وsh وch.", "en": "Like ه." }, "words": ["en.hat"] },
+        { "letterId": "en-r", "relation": "different", "note": { "ar": "ليست مثل الراء العربية: لا ترتجف. red (أحمر).", "en": "Not trilled." }, "words": ["en.red"] },
+        { "letterId": "en-l", "relation": "same", "note": { "ar": "مثل اللام: lamp (مصباح).", "en": "Like ل." }, "words": ["en.lamp"] },
+        { "letterId": "en-w", "relation": "same", "note": { "ar": "مثل الواو الساكنة: web (شبكة). ليست v!", "en": "Like و; not v." }, "words": ["en.web"] },
+        { "letterId": "en-y", "relation": "same", "note": { "ar": "في أول الكلمة مثل الياء: yes (نعم).", "en": "Like ي at the start." }, "words": ["en.yes"] },
+        { "letterId": "en-k", "relation": "same", "note": { "ar": "مثل الكاف: kid (طفل).", "en": "Like ك." }, "words": ["en.kid"] }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "ar": "من الحروف إلى الكلمة", "en": "From letters to words" },
+      "intro": { "ar": "انتبه: في هذه الكلمات حرفان يمثلان صوتًا واحدًا.", "en": "Two letters, one sound." },
+      "words": [
+        { "entryId": "en.ship", "letters": ["en-s", "en-h", "en-i", "en-p"], "note": { "ar": "sh = ش، إذن ship = شِب.", "en": "sh + i + p." } },
+        { "entryId": "en.three", "letters": ["en-t", "en-h", "en-r", "en-e", "en-e"], "note": { "ar": "th = ث، وee = ياء مدّ طويلة: ثري.", "en": "th + r + ee." } },
+        { "entryId": "en.chair", "letters": ["en-c", "en-h", "en-a", "en-i", "en-r"], "note": { "ar": "ch = تش.", "en": "ch + air." } }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "ar": "الكلمات", "en": "Words" },
+      "words": [
+        { "entryId": "en.three", "note": { "ar": "th = ث", "en": "th = ث" } },
+        { "entryId": "en.this", "note": { "ar": "th = ذ", "en": "th = ذ" } },
+        { "entryId": "en.ship" }, { "entryId": "en.fish" }, { "entryId": "en.chair" },
+        { "entryId": "en.hat" }, { "entryId": "en.red" }, { "entryId": "en.lamp" }, { "entryId": "en.web" }, { "entryId": "en.yes" }, { "entryId": "en.kid" }
+      ] },
+    { "id": "sentences", "type": "sentences", "slot": "sentences", "title": { "ar": "جمل", "en": "Sentences" },
+      "sentences": [
+        { "id": "s.en.this-is-a-ship", "lang": "en", "segments": [ { "text": "This", "role": "subject" }, { "text": " " }, { "text": "is", "role": "verb" }, { "text": " " }, { "text": "a", "role": "particle" }, { "text": " " }, { "text": "ship", "role": "noun" }, { "text": "." } ], "translations": { "ar": "هذه سفينة.", "en": "This is a ship." } },
+        { "id": "s.en.three-red-fish", "lang": "en", "segments": [ { "text": "three", "role": "other" }, { "text": " " }, { "text": "red", "role": "adjective" }, { "text": " " }, { "text": "fish", "role": "noun" } ], "translations": { "ar": "ثلاث سمكات حمراء", "en": "three red fish" }, "note": { "ar": "في الإنجليزية تأتي الصفة قبل الاسم، عكس العربية: red fish = سمكة حمراء.", "en": "Adjective before noun, unlike Arabic." } }
+      ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "ar": "الاستماع", "en": "Listening" },
+      "exercises": [
+        { "id": "ae3.listen.ship", "type": "listen_choose", "skill": "listening", "prompt": { "ar": "استمع. أي كلمة سمعت؟", "en": "Listen. Which word?" },
+          "audio": { "text": "ship", "lang": "en" },
+          "options": [
+            { "id": "a", "text": "ship", "lang": "en" },
+            { "id": "b", "text": "chip", "lang": "en", "why": { "ar": "chip تبدأ بصوت «تش». سمعتَ شينًا خالصة: sh.", "en": "chip starts with tch." } },
+            { "id": "c", "text": "sip", "lang": "en", "why": { "ar": "sip تبدأ بسين. سمعتَ شينًا.", "en": "sip starts with s." } }
+          ], "correct": "a", "explanation": { "ar": "ship = سفينة.", "en": "ship." } },
+        { "id": "ae3.listen.three", "type": "listen_choose", "skill": "listening", "prompt": { "ar": "استمع. أي كلمة سمعت؟", "en": "Listen. Which word?" },
+          "audio": { "text": "three", "lang": "en" },
+          "options": [
+            { "id": "a", "text": "three", "lang": "en" },
+            { "id": "b", "text": "tree", "lang": "en", "why": { "ar": "tree (شجرة) تبدأ بتاء. سمعتَ ثاءً: th.", "en": "tree starts with t." } }
+          ], "correct": "a", "explanation": { "ar": "three = ثلاثة، وth = ث.", "en": "three." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "ar": "القراءة والكتابة", "en": "Reading and writing" },
+      "exercises": [
+        { "id": "ae3.read.th", "type": "multiple_choice", "skill": "reading", "stimulus": { "text": "this", "lang": "en" },
+          "prompt": { "ar": "بأي حرف عربي يُنطق th في هذه الكلمة؟", "en": "Which Arabic letter matches th here?" },
+          "options": [
+            { "id": "a", "text": "ذ", "lang": "ar" },
+            { "id": "b", "text": "ث", "lang": "ar", "why": { "ar": "ث هي th في three. أما this فـth فيها مجهورة: ذ.", "en": "ث is in three." } },
+            { "id": "c", "text": "ت", "lang": "ar", "why": { "ar": "t وحدها = ت. لكن th صوت آخر.", "en": "t alone = ت." } }
+          ], "correct": "a", "explanation": { "ar": "this: th = ذ.", "en": "th = ذ." } },
+        { "id": "ae3.build.fish", "type": "build", "skill": "writing", "unit": "letters", "lang": "en",
+          "prompt": { "ar": "اكتب كلمة «سمكة».", "en": "Write 'fish'." },
+          "tiles": ["h", "i", "f", "s", "c"], "answers": [["f", "i", "s", "h"]],
+          "explanation": { "ar": "f + i + sh = fish. الحرف c زائد.", "en": "fish." } },
+        { "id": "ae3.type.chair", "type": "type_answer", "skill": "writing", "mode": "transcribe", "lang": "en",
+          "stimulus": { "text": "🪑", "lang": "und" },
+          "prompt": { "ar": "اكتب الكلمة الإنجليزية.", "en": "Write the English word." },
+          "answers": ["chair", "a chair"],
+          "nearMisses": [ { "answer": "shair", "why": { "ar": "الصوت الأول «تش» ويُكتب ch، لا sh.", "en": "It is ch." } } ],
+          "explanation": { "ar": "chair = كرسي.", "en": "chair." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "ar": "المحادثة", "en": "Speaking" },
+      "intro": { "ar": "انطق الأزواج وسجّل وقارن. لا تُرجف الـr.", "en": "Say the pairs; don't trill r." },
+      "prompts": [
+        { "text": "three — this", "lang": "en", "translation": { "ar": "ث — ذ", "en": "θ — ð" } },
+        { "text": "ship — chip", "lang": "en", "translation": { "ar": "ش — تش", "en": "sh — ch" } },
+        { "text": "three red fish", "lang": "en", "translation": { "ar": "ثلاث سمكات حمراء", "en": "three red fish" } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "ar": "من العربية إلى الإنجليزية", "en": "Arabic → English" },
+      "exercises": [
+        { "id": "ae3.tt.ship", "type": "build", "skill": "translation", "unit": "words", "lang": "en",
+          "stimulus": { "text": "هذه سفينة.", "lang": "ar" },
+          "prompt": { "ar": "رتّب الكلمات.", "en": "Order the words." },
+          "tiles": ["ship.", "This", "a", "is", "fish."], "answers": [["This", "is", "a", "ship."]],
+          "explanation": { "ar": "This is a ship.", "en": "This is a ship." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "ar": "من الإنجليزية إلى العربية", "en": "English → Arabic" },
+      "exercises": [
+        { "id": "ae3.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "ar": "صِل.", "en": "Match." },
+          "pairs": [
+            { "left": { "text": "chair", "lang": "en" }, "right": { "text": "كرسي", "lang": "ar" } },
+            { "left": { "text": "fish", "lang": "en" }, "right": { "text": "سمكة", "lang": "ar" } },
+            { "left": { "text": "hat", "lang": "en" }, "right": { "text": "قبّعة", "lang": "ar" } },
+            { "left": { "text": "yes", "lang": "en" }, "right": { "text": "نعم", "lang": "ar" } }
+          ], "explanation": { "ar": "chair كرسي، fish سمكة، hat قبّعة، yes نعم.", "en": "chair, fish, hat, yes." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "ar": "تقييم", "en": "Assessment" },
+      "exercises": [
+        { "id": "ae3.a.sh", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "ar": "كيف يُكتب صوت الشين بالإنجليزية؟", "en": "How is ش written?" },
+          "options": [
+            { "id": "a", "text": "sh", "lang": "en" },
+            { "id": "b", "text": "ch", "lang": "en", "why": { "ar": "ch = «تش».", "en": "ch = tch." } },
+            { "id": "c", "text": "s", "lang": "en", "why": { "ar": "s وحدها = سين.", "en": "s = س." } }
+          ], "correct": "a", "explanation": { "ar": "sh = ش.", "en": "sh." } },
+        { "id": "ae3.a.r-tf", "type": "true_false", "skill": "pronunciation", "prompt": { "ar": "صواب أم خطأ؟", "en": "True or false?" },
+          "statement": { "ar": "تُنطق r الإنجليزية مثل الراء العربية مع ارتجاف اللسان.", "en": "English r is trilled like Arabic ر." }, "answer": false,
+          "explanation": { "ar": "خطأ. في الإنجليزية لا يرتجف اللسان.", "en": "False." } },
+        { "id": "ae3.a.order", "type": "multiple_choice", "skill": "grammar", "stimulus": { "text": "سمكة حمراء", "lang": "ar" },
+          "prompt": { "ar": "ما الترجمة الصحيحة؟", "en": "Which translation is correct?" },
+          "options": [
+            { "id": "a", "text": "a red fish", "lang": "en" },
+            { "id": "b", "text": "a fish red", "lang": "en", "why": { "ar": "هذا ترتيب العربية. في الإنجليزية الصفة قبل الاسم.", "en": "Arabic order copied." } }
+          ], "correct": "a", "explanation": { "ar": "red fish: الصفة أولًا.", "en": "Adjective first." } },
+        { "id": "ae3.a.type-three", "type": "type_answer", "skill": "writing", "mode": "translate_to_target", "lang": "en",
+          "stimulus": { "text": "ثلاثة", "lang": "ar" },
+          "prompt": { "ar": "اكتب بالإنجليزية.", "en": "Write in English." },
+          "answers": ["three", "3"],
+          "nearMisses": [ { "answer": "tree", "why": { "ar": "tree شجرة. الرقم 3 يبدأ بـ th (ث): three.", "en": "tree = شجرة." } } ],
+          "explanation": { "ar": "ثلاثة = three.", "en": "three." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "ar": "الخلاصة", "en": "Summary" },
+      "points": [
+        { "ar": "th = ث (three) أو ذ (this)؛ sh = ش؛ ch = تش.", "en": "Digraphs." },
+        { "ar": "r لا ترتجف.", "en": "r is not trilled." },
+        { "ar": "الصفة قبل الاسم: red fish.", "en": "Adjective first." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman içerik ekibi (yapay zekâ destekli taslak)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "Lehçe notu (Körfez/Irak 'تش'), 'ثلاث سمكات حمراء' uyumu ve Arapça üslup bir Arapça öğretmenince doğrulanmalı." }
+}

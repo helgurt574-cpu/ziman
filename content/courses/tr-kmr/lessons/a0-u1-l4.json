@@ -1,0 +1,150 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "tr-kmr.a0.u1.l4", "courseId": "tr-kmr", "version": 1, "level": "A0",
+  "title": { "tr": "Hece okuma ve ilk metin", "en": "Reading syllables and a first text" },
+  "objective": { "tr": "Türkçeyle aynı okunan kalan harfleri tamamlamak, heceleri birleştirerek kelime okumak ve aileyi tanıtan kısa bir metni anlamak.", "en": "Complete the letters shared with Turkish, blend syllables into words and understand a short family text." },
+  "outcomes": [
+    { "tr": "Kurmancî alfabesinin 31 harfinin hepsini tanırım.", "en": "I recognise all 31 letters." },
+    { "tr": "Heceleri birleştirerek zarok, çiya, ciwan gibi kelimeleri okurum.", "en": "I can blend syllables into words." },
+    { "tr": "'Ev bavê min e' gibi cümlelerle ailemi tanıtırım.", "en": "I can introduce my family with 'Ev bavê min e'." }
+  ],
+  "estimatedMinutes": 25, "difficulty": 2, "prerequisites": ["tr-kmr.a0.u1.l3"],
+  "targetLetters": ["kmr-c", "kmr-cc", "kmr-f", "kmr-g", "kmr-l", "kmr-m", "kmr-p", "kmr-s", "kmr-t", "kmr-y", "kmr-z"],
+  "targetWords": ["kmr.mal", "kmr.bav", "kmr.min", "kmr.me", "kmr.zarok", "kmr.gul", "kmr.cav", "kmr.ciya", "kmr.befr", "kmr.ciwan", "kmr.yek", "kmr.tu"],
+  "grammarTopics": ["kmr.izafe.intro"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "tr": "Şimdiye kadar", "en": "So far" },
+      "points": [
+        { "tr": "Türkçeden farklı harfler: i (≈ ı), ê, î, û, x, q, w. Bunları öğrendin.", "en": "You learned the letters that differ from Turkish." },
+        { "tr": "Kalan harflerin çoğu Türkçedeki gibi okunur; bu derste onları toplu görüp okumaya geçiyoruz.", "en": "The remaining letters read as in Turkish." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "tr": "Tanıdık harfler, yeni kelimeler", "en": "Familiar letters, new words" },
+      "paragraphs": [
+        { "tr": "c, ç, f, g, l, m, p, s, t, y, z harfleri Türkçedeki seslerine çok yakındır. Böylece Kurmancî alfabesinin 31 harfinin hepsini tanımış olacaksın.", "en": "These eleven letters sound much as in Turkish." },
+        { "tr": "Küçük bir fark: Kurmancîde ç, k, p, t harflerinin bazı kelimelerde nefesli (hava püskürmeli) ve nefessiz iki söylenişi vardır ve bu fark bazen anlam ayırt eder. Standart yazıda ikisi de aynı harfle yazılır; bu ayrıntıyı ileriki seviyelerde dinleyerek öğreneceğiz.", "en": "ç, k, p, t have aspirated and unaspirated variants, written the same; covered later." },
+        { "tr": "Okuma ipucu: Kurmancî kelimeleri heceye böl ve her heceyi yazıldığı gibi oku: za-rok, çi-ya, ci-wan. Vurgu genellikle son hecededir.", "en": "Split words into syllables; stress is usually final." }
+      ] },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "tr": "Kalan harfler", "en": "The remaining letters" },
+      "letters": [
+        { "letterId": "kmr-c", "relation": "same", "note": { "tr": "Türkçe 'c' (cam): ciwan.", "en": "As Turkish c." }, "words": ["kmr.ciwan"] },
+        { "letterId": "kmr-cc", "relation": "same", "note": { "tr": "Türkçe 'ç': çav (göz), çiya (dağ).", "en": "As Turkish ç." }, "words": ["kmr.cav", "kmr.ciya"] },
+        { "letterId": "kmr-f", "relation": "same", "note": { "tr": "Türkçe 'f': befr (kar).", "en": "As Turkish f." }, "words": ["kmr.befr"] },
+        { "letterId": "kmr-g", "relation": "same", "note": { "tr": "Türkçe 'g': gul (gül).", "en": "As Turkish g." }, "words": ["kmr.gul"] },
+        { "letterId": "kmr-l", "relation": "same", "note": { "tr": "Türkçe 'l': mal, gul.", "en": "As Turkish l." }, "words": ["kmr.mal"] },
+        { "letterId": "kmr-m", "relation": "same", "note": { "tr": "Türkçe 'm': min, me.", "en": "As Turkish m." }, "words": ["kmr.min", "kmr.me"] },
+        { "letterId": "kmr-p", "relation": "same", "note": { "tr": "Türkçe 'p': pirtûk.", "en": "As Turkish p." }, "words": ["kmr.pirtuk"] },
+        { "letterId": "kmr-s", "relation": "same", "note": { "tr": "Türkçe 's': sêv.", "en": "As Turkish s." }, "words": ["kmr.sev-apple"] },
+        { "letterId": "kmr-t", "relation": "same", "note": { "tr": "Türkçe 't': tu (sen).", "en": "As Turkish t." }, "words": ["kmr.tu"] },
+        { "letterId": "kmr-y", "relation": "same", "note": { "tr": "Türkçe 'y': yek (bir).", "en": "As Turkish y." }, "words": ["kmr.yek"] },
+        { "letterId": "kmr-z", "relation": "same", "note": { "tr": "Türkçe 'z': zarok (çocuk).", "en": "As Turkish z." }, "words": ["kmr.zarok"] }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "tr": "Yeni kelimeler", "en": "New words" },
+      "words": [
+        { "entryId": "kmr.mal", "note": { "tr": "Sahte eş: Türkçe 'mal' (eşya) değil, 'ev, yuva'.", "en": "False friend: home." } },
+        { "entryId": "kmr.bav" }, { "entryId": "kmr.min" }, { "entryId": "kmr.me" },
+        { "entryId": "kmr.zarok" }, { "entryId": "kmr.gul", "note": { "tr": "Kısa ve gevşek u ile: Türkçe 'gül'e benzer ama ü yoktur.", "en": "Short u." } },
+        { "entryId": "kmr.cav" }, { "entryId": "kmr.ciya" }, { "entryId": "kmr.befr" }, { "entryId": "kmr.ciwan" }, { "entryId": "kmr.yek" }, { "entryId": "kmr.tu" }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "tr": "Heceden kelimeye", "en": "From syllables to words" },
+      "intro": { "tr": "Harfleri hece hece birleştir: za-rok, çi-ya, ci-wan.", "en": "Blend syllable by syllable." },
+      "words": [
+        { "entryId": "kmr.zarok", "letters": ["kmr-z", "kmr-a", "kmr-r", "kmr-o", "kmr-k"], "note": { "tr": "za + rok", "en": "za + rok" } },
+        { "entryId": "kmr.ciya", "letters": ["kmr-cc", "kmr-i", "kmr-y", "kmr-a"], "note": { "tr": "çi + ya (i kısa, ı gibi)", "en": "çi + ya" } },
+        { "entryId": "kmr.ciwan", "letters": ["kmr-c", "kmr-i", "kmr-w", "kmr-a", "kmr-n"], "note": { "tr": "ci + wan", "en": "ci + wan" } }
+      ] },
+    { "id": "grammar", "type": "grammar", "slot": "grammar", "title": { "tr": "Hatırlatma: izafe ile iyelik", "en": "Reminder: possession with the ezafe" }, "topicId": "kmr.izafe.intro" },
+    { "id": "text", "type": "sentences", "slot": "sentences", "title": { "tr": "İlk metin: Malbata min (Ailem)", "en": "First text: My family" },
+      "sentences": [
+        { "id": "t.rojbas", "lang": "kmr", "segments": [ { "text": "Rojbaş", "role": "other" }, { "text": "!" } ], "translations": { "tr": "Merhaba! / Günaydın!", "en": "Hello!" } },
+        { "id": "t.mala-me", "lang": "kmr", "segments": [ { "text": "Ev", "role": "subject" }, { "text": " " }, { "text": "mal", "role": "noun" }, { "text": "a", "role": "izafe" }, { "text": " " }, { "text": "me", "role": "other" }, { "text": " " }, { "text": "ye", "role": "copula" }, { "text": "." } ], "translations": { "tr": "Bu bizim evimiz.", "en": "This is our home." }, "literal": { "tr": "Bu ev-(izafe) biz -dir.", "en": "This home-(ez.) us is." } },
+        { "id": "t.diya-min", "lang": "kmr", "segments": [ { "text": "Ev", "role": "subject" }, { "text": " " }, { "text": "diya", "role": "noun" }, { "text": " " }, { "text": "min", "role": "other" }, { "text": " " }, { "text": "e", "role": "copula" }, { "text": "." } ], "translations": { "tr": "Bu benim annem.", "en": "This is my mother." } },
+        { "id": "t.bave-min", "lang": "kmr", "segments": [ { "text": "Ev", "role": "subject" }, { "text": " " }, { "text": "bav", "role": "noun" }, { "text": "ê", "role": "izafe" }, { "text": " " }, { "text": "min", "role": "other" }, { "text": " " }, { "text": "e", "role": "copula" }, { "text": "." } ], "translations": { "tr": "Bu benim babam.", "en": "This is my father." }, "note": { "tr": "bav eril olduğu için izafe -ê.", "en": "bav is masculine: -ê." } },
+        { "id": "t.xwiska-min", "lang": "kmr", "segments": [ { "text": "Ev", "role": "subject" }, { "text": " " }, { "text": "xwişk", "role": "noun" }, { "text": "a", "role": "izafe" }, { "text": " " }, { "text": "min", "role": "other" }, { "text": " " }, { "text": "e", "role": "copula" }, { "text": "." } ], "translations": { "tr": "Bu benim kız kardeşim.", "en": "This is my sister." } },
+        { "id": "t.biraye-min", "lang": "kmr", "segments": [ { "text": "Ev", "role": "subject" }, { "text": " " }, { "text": "bira", "role": "noun" }, { "text": "yê", "role": "izafe" }, { "text": " " }, { "text": "min", "role": "other" }, { "text": " " }, { "text": "e", "role": "copula" }, { "text": "." } ], "translations": { "tr": "Bu benim erkek kardeşim.", "en": "This is my brother." }, "note": { "tr": "Ünlüyle biten eril isimde izafe -yê olur: birayê.", "en": "After a vowel: -yê." } }
+      ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "tr": "Dinleme", "en": "Listening" },
+      "exercises": [
+        { "id": "l4.listen.bave", "type": "listen_choose", "skill": "listening", "prompt": { "tr": "Dinle. Hangi cümleyi duydun?", "en": "Listen. Which sentence?" },
+          "audio": { "text": "Ev bavê min e.", "lang": "kmr" },
+          "options": [
+            { "id": "a", "text": "Ev bavê min e.", "lang": "kmr" },
+            { "id": "b", "text": "Ev diya min e.", "lang": "kmr", "why": { "tr": "'diya' annedir; duyduğun kelime 'bavê' idi (baba).", "en": "You heard 'bavê'." } },
+            { "id": "c", "text": "Ev mala me ye.", "lang": "kmr", "why": { "tr": "Bu 'Bu bizim evimiz' demek; cümlede 'min' (benim) vardı.", "en": "You heard 'min'." } }
+          ], "correct": "a", "explanation": { "tr": "Ev bavê min e = Bu benim babam.", "en": "This is my father." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "tr": "Okuma ve yazma", "en": "Reading and writing" },
+      "exercises": [
+        { "id": "l4.build.zarok", "type": "build", "skill": "reading", "unit": "syllables", "lang": "kmr",
+          "prompt": { "tr": "Heceleri birleştirerek 'çocuk' kelimesini oluştur.", "en": "Join the syllables to make 'child'." },
+          "tiles": ["rok", "za", "ya", "çi"], "answers": [["za", "rok"]],
+          "explanation": { "tr": "za + rok = zarok (çocuk). çi + ya ise çiya (dağ) olurdu.", "en": "za + rok = zarok." } },
+        { "id": "l4.read.text", "type": "multiple_choice", "skill": "reading", "stimulus": { "text": "Ev mala me ye.", "lang": "kmr" },
+          "prompt": { "tr": "Metindeki bu cümle ne anlatıyor?", "en": "What does this sentence say?" },
+          "options": [
+            { "id": "a", "text": "Bu bizim evimiz.", "lang": "tr" },
+            { "id": "b", "text": "Bu benim malım.", "lang": "tr", "why": { "tr": "Sahte eş: Kurmancî 'mal' ev demektir. Ayrıca 'me' bizim, 'min' benim demektir.", "en": "mal = home; me = our." } },
+            { "id": "c", "text": "Bu bizim annemiz.", "lang": "tr", "why": { "tr": "Anne 'dê / diya'dır; burada 'mala' var.", "en": "Mother is dê/diya." } }
+          ], "correct": "a", "explanation": { "tr": "mal + a (izafe) + me (bizim) + ye = Bu bizim evimiz.", "en": "This is our home." } },
+        { "id": "l4.type.zarok", "type": "type_answer", "skill": "writing", "mode": "translate_to_target", "lang": "kmr",
+          "stimulus": { "text": "çocuk", "lang": "tr" },
+          "prompt": { "tr": "Kurmancî yaz.", "en": "Write in Kurmanji." },
+          "answers": ["zarok"],
+          "explanation": { "tr": "zarok = çocuk.", "en": "zarok = child." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "tr": "Konuşma: aileni tanıt", "en": "Speaking: introduce your family" },
+      "intro": { "tr": "Metni yüksek sesle oku, sonra kendi ailenden biri için cümle kur ve kaydet.", "en": "Read the text aloud, then make your own sentence." },
+      "prompts": [
+        { "text": "Rojbaş! Ev mala me ye.", "lang": "kmr", "translation": { "tr": "Merhaba! Bu bizim evimiz.", "en": "Hello! This is our home." } },
+        { "text": "Ev diya min e. Ev bavê min e.", "lang": "kmr", "translation": { "tr": "Bu annem. Bu babam.", "en": "This is my mother. This is my father." } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "tr": "Türkçeden Kurmancîye", "en": "Turkish → Kurmanji" },
+      "exercises": [
+        { "id": "l4.tt.bave-min", "type": "build", "skill": "translation", "unit": "words", "lang": "kmr",
+          "stimulus": { "text": "Bu benim babam.", "lang": "tr" },
+          "prompt": { "tr": "Kelimeleri sırala.", "en": "Order the words." },
+          "tiles": ["min", "e", "bavê", "Ev", "bava"], "answers": [["Ev", "bavê", "min", "e"]],
+          "explanation": { "tr": "bav eril: bav + -ê. 'bava' dişil izafe olurdu.", "en": "bav is masculine: bavê." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "tr": "Kurmancîden Türkçeye", "en": "Kurmanji → Turkish" },
+      "exercises": [
+        { "id": "l4.ts.birayemin", "type": "type_answer", "skill": "translation", "mode": "translate_to_source", "lang": "tr",
+          "stimulus": { "text": "Ev birayê min e.", "lang": "kmr" },
+          "prompt": { "tr": "Türkçeye çevir.", "en": "Translate into Turkish." },
+          "answers": ["Bu benim erkek kardeşim.", "Bu benim kardeşim.", "Bu erkek kardeşim.", "Bu kardeşim.", "Bu benim abim.", "Bu abim."],
+          "nearMisses": [ { "answer": "Bu benim biram.", "why": { "tr": "Sahte eş: Kurmancî 'bira' erkek kardeştir.", "en": "bira = brother." } } ],
+          "explanation": { "tr": "birayê min = erkek kardeşim (bağlama göre ağabey ya da küçük kardeş).", "en": "my brother." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "tr": "Değerlendirme", "en": "Assessment" },
+      "exercises": [
+        { "id": "l4.a.izafe", "type": "multiple_choice", "skill": "grammar", "stimulus": { "text": "babam", "lang": "tr" },
+          "prompt": { "tr": "Doğru Kurmancî karşılık hangisi?", "en": "Which is correct?" },
+          "options": [
+            { "id": "a", "text": "bavê min", "lang": "kmr" },
+            { "id": "b", "text": "bava min", "lang": "kmr", "why": { "tr": "-a dişil izafedir; bav eril olduğu için -ê alır.", "en": "-a is feminine." } },
+            { "id": "c", "text": "min bav", "lang": "kmr", "why": { "tr": "Türkçe sıra kopyalanmış. Kurmancîde önce isim, sonra izafe ve 'min' gelir.", "en": "Turkish order copied." } }
+          ], "correct": "a", "explanation": { "tr": "bav + ê + min = bavê min.", "en": "bavê min." } },
+        { "id": "l4.a.mal-tf", "type": "true_false", "skill": "vocabulary", "prompt": { "tr": "Doğru mu, yanlış mı?", "en": "True or false?" },
+          "statement": { "tr": "Kurmancîde 'mal' kelimesi 'ev, yuva' anlamına gelir.", "en": "Kurmanji 'mal' means home." }, "answer": true,
+          "explanation": { "tr": "Doğru. Türkçedeki 'mal' (eşya, servet) anlamıyla karıştırma.", "en": "True." } },
+        { "id": "l4.a.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "tr": "Eşleştir.", "en": "Match." },
+          "pairs": [
+            { "left": { "text": "zarok", "lang": "kmr" }, "right": { "text": "çocuk", "lang": "tr" } },
+            { "left": { "text": "çiya", "lang": "kmr" }, "right": { "text": "dağ", "lang": "tr" } },
+            { "left": { "text": "çav", "lang": "kmr" }, "right": { "text": "göz", "lang": "tr" } },
+            { "left": { "text": "befr", "lang": "kmr" }, "right": { "text": "kar", "lang": "tr" } }
+          ], "explanation": { "tr": "zarok–çocuk, çiya–dağ, çav–göz, befr–kar.", "en": "child, mountain, eye, snow." } },
+        { "id": "l4.a.yek", "type": "type_answer", "skill": "writing", "mode": "translate_to_target", "lang": "kmr",
+          "stimulus": { "text": "bir (1)", "lang": "tr" },
+          "prompt": { "tr": "Kurmancî yaz.", "en": "Write in Kurmanji." },
+          "answers": ["yek"],
+          "explanation": { "tr": "yek = bir.", "en": "yek = one." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "tr": "Özet", "en": "Summary" },
+      "points": [
+        { "tr": "Tebrikler: Kurmancî alfabesinin 31 harfinin hepsini gördün.", "en": "You have now met all 31 letters." },
+        { "tr": "Heceleri birleştirerek oku: za-rok, çi-ya.", "en": "Blend syllables." },
+        { "tr": "Ev ... min e = Bu benim ...: Ev bavê min e, Ev diya min e.", "en": "Ev ... min e = This is my ..." },
+        { "tr": "Sahte eş: mal = ev.", "en": "False friend: mal = home." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman içerik ekibi (yapay zekâ destekli taslak)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "Nefesli/nefessiz ç-k-p-t açıklaması, vurgu kuralı, 'malbat' başlığı ve 'ciwan' anlamları doğrulanmalı." }
+}

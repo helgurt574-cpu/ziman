@@ -1,0 +1,156 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "tr-ckb.a0.u1.l4", "courseId": "tr-ckb", "version": 1, "level": "A0",
+  "title": { "tr": "Tanıdık harfler ve ilk okuma", "en": "Familiar letters and first reading" },
+  "objective": { "tr": "Kalan yedi harfi (پ، ج، ز، ف، ڤ، گ، م) öğrenerek Soranî alfabesini tamamlamak ve iki kısa cümle okumak.", "en": "Complete the Sorani alphabet with the last seven letters and read two short sentences." },
+  "outcomes": [
+    { "tr": "Soranî alfabesinin 33 harfinin hepsini tanırım.", "en": "I recognise all 33 letters." },
+    { "tr": "پ/ب, ج/چ, ف/ڤ, گ/ک gibi tek nokta ya da çizgiyle ayrılan harfleri ayırt ederim.", "en": "I tell apart letters that differ by dots or a stroke." },
+    { "tr": "'ئەم گوڵە زۆر جوانە' cümlesini okur ve anlarım.", "en": "I can read 'This flower is very beautiful'." }
+  ],
+  "estimatedMinutes": 25, "difficulty": 2, "prerequisites": ["tr-ckb.a0.u1.l3"],
+  "targetLetters": ["ckb-p", "ckb-c", "ckb-z", "ckb-f", "ckb-v", "ckb-g", "ckb-m"],
+  "targetWords": ["ckb.pyaw", "ckb.cwan", "ckb.zor", "ckb.frroke", "ckb.gewre", "ckb.mang", "ckb.gul", "ckb.video"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "tr": "Şimdiye kadar", "en": "So far" },
+      "points": [
+        { "tr": "Yön ve bitişme kurallarını, ünlüleri ve boğaz seslerini öğrendin: 26 harf.", "en": "You know 26 letters." },
+        { "tr": "Kalan yedi harfin sesleri Türkçede de var; zorluk yalnızca yazıda.", "en": "The last seven sounds exist in Turkish." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "tr": "Nokta ve çizgi harfi değiştirir", "en": "Dots and strokes change the letter" },
+      "paragraphs": [
+        { "tr": "Bu dersteki harflerin çoğu, bildiğin bir harfin noktası ya da çizgisi değiştirilmiş hâlidir: ب (b) → پ (p, altta üç nokta); چ (ç) → ج (c, tek nokta); ف (f) → ڤ (v, üstte üç nokta); ک (k) → گ (g, üstte ikinci çizgi).", "en": "Many new letters are known shapes with different dots or strokes." },
+        { "tr": "ڤ Soranîde nadirdir; çoğunlukla yabancı kökenli kelimelerde görülür: ڤیدیۆ (vîdyo). Kurmancîde v çok daha sık kullanılır.", "en": "ڤ is rare in Sorani, mostly in loanwords." },
+        { "tr": "İlk cümle kalıbı: ئەم ... ـە = 'bu ...'. Ad, ئەم (bu) ile başlar ve sonuna ـە eklenir: ئەم گوڵە = bu çiçek. Cümle sonundaki ـە ise '-dır' görevi görür: جوانە = güzeldir.", "en": "ئەم ... ـە = this ...; final ـە also works as 'is'." }
+      ],
+      "callout": { "tr": "Sahte eş: Soranî زۆر (zor) 'çok' demektir, Türkçe 'zor' değil!", "en": "False friend: زۆر = very." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "tr": "Son yedi harf", "en": "The last seven letters" },
+      "letters": [
+        { "letterId": "ckb-p", "relation": "same", "note": { "tr": "Türkçe 'p'. ب'nin altında üç nokta: پ. پیاو (pyaw, adam).", "en": "p: three dots below." }, "words": ["ckb.pyaw"] },
+        { "letterId": "ckb-c", "relation": "same", "note": { "tr": "Türkçe 'c'. Altında tek nokta: ج. چ (ç) üç noktalıdır. جوان (cwan, güzel).", "en": "c: one dot below." }, "words": ["ckb.cwan"] },
+        { "letterId": "ckb-z", "relation": "same", "note": { "tr": "Türkçe 'z'. ر'nin üstünde nokta. Sola bağlanmaz: زۆر.", "en": "z: dot above; non-joining." }, "words": ["ckb.zor"] },
+        { "letterId": "ckb-f", "relation": "same", "note": { "tr": "Türkçe 'f'. Üstte tek nokta: فڕۆکە (fřoke, uçak).", "en": "f: one dot above." }, "words": ["ckb.frroke"] },
+        { "letterId": "ckb-v", "relation": "same", "note": { "tr": "Türkçe 'v'. Üstte üç nokta. Nadir: ڤیدیۆ.", "en": "v: three dots; rare." }, "words": ["ckb.video"] },
+        { "letterId": "ckb-g", "relation": "same", "note": { "tr": "Türkçe 'g'. ک'nin üstüne ikinci bir çizgi: گ. گەورە (gewre, büyük).", "en": "g: ک with an extra stroke." }, "words": ["ckb.gewre", "ckb.gul"] },
+        { "letterId": "ckb-m", "relation": "same", "note": { "tr": "Türkçe 'm'. Kelime sonunda kuyruğu aşağı iner: مانگ (mang, ay).", "en": "m." }, "words": ["ckb.mang"] }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "tr": "Harflerden kelimeye", "en": "From letters to words" },
+      "intro": { "tr": "Sağdan sola oku; yeni harfleri bul.", "en": "Read right to left." },
+      "words": [
+        { "entryId": "ckb.mang", "letters": ["ckb-m", "ckb-alif", "ckb-n", "ckb-g"], "note": { "tr": "m + a + n + g: 'ng' birlikte, genizden okunur.", "en": "ng is nasal." } },
+        { "entryId": "ckb.gewre", "letters": ["ckb-g", "ckb-e", "ckb-w", "ckb-r", "ckb-e"], "note": { "tr": "g + e + w + r + e", "en": "g-e-w-r-e" } },
+        { "entryId": "ckb.frroke", "letters": ["ckb-f", "ckb-rr", "ckb-o", "ckb-k", "ckb-e"], "note": { "tr": "f ile ř arasında ünlü yok: fřo-ke.", "en": "No vowel between f and ř." } }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "tr": "Yeni kelimeler", "en": "New words" },
+      "words": [
+        { "entryId": "ckb.pyaw" }, { "entryId": "ckb.cwan" },
+        { "entryId": "ckb.zor", "note": { "tr": "Sahte eş: Türkçe 'zor' değil, 'çok'.", "en": "False friend: very." } },
+        { "entryId": "ckb.frroke" }, { "entryId": "ckb.gewre" },
+        { "entryId": "ckb.mang", "note": { "tr": "Hem gökteki ay hem takvim ayı.", "en": "Both moon and month." } },
+        { "entryId": "ckb.gul" }, { "entryId": "ckb.video" }
+      ] },
+    { "id": "sentences", "type": "sentences", "slot": "sentences", "title": { "tr": "İlk cümleler", "en": "First sentences" },
+      "sentences": [
+        { "id": "s.ckb.gul-cwan", "lang": "ckb", "segments": [ { "text": "ئەم", "role": "particle" }, { "text": " " }, { "text": "گوڵ", "role": "noun" }, { "text": "ە", "role": "suffix" }, { "text": " " }, { "text": "زۆر", "role": "other" }, { "text": " " }, { "text": "جوان", "role": "adjective" }, { "text": "ە", "role": "copula" }, { "text": "." } ], "translations": { "tr": "Bu çiçek çok güzel.", "en": "This flower is very beautiful." }, "literal": { "tr": "bu çiçek-(ekl.) çok güzel-dir", "en": "this flower very beautiful-is" } },
+        { "id": "s.ckb.mang-gewre", "lang": "ckb", "segments": [ { "text": "مانگ", "role": "subject" }, { "text": " " }, { "text": "گەورە", "role": "adjective" }, { "text": "یە", "role": "copula" }, { "text": "." } ], "translations": { "tr": "Ay büyüktür.", "en": "The moon is big." }, "note": { "tr": "Ünlüyle biten kelimeden sonra '-dır' eki یە olur.", "en": "After a vowel: یە." } }
+      ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "tr": "Dinleme", "en": "Listening" },
+      "exercises": [
+        { "id": "ck4.listen.mang", "type": "listen_choose", "skill": "listening", "prompt": { "tr": "Dinle. Hangi kelime?", "en": "Listen. Which word?" },
+          "audio": { "text": "مانگ", "lang": "ckb" },
+          "options": [
+            { "id": "a", "text": "مانگ", "lang": "ckb" },
+            { "id": "b", "text": "ماڵ", "lang": "ckb", "why": { "tr": "ماڵ 'maḷ' (ev) okunur; sonunda kalın l var.", "en": "That is maḷ." } }
+          ], "correct": "a", "explanation": { "tr": "مانگ = mang = ay.", "en": "moon." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "tr": "Okuma ve yazma", "en": "Reading and writing" },
+      "exercises": [
+        { "id": "ck4.read.g", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "tr": "Hangisi 'g' harfi?", "en": "Which letter is g?" },
+          "options": [
+            { "id": "a", "text": "گ", "lang": "ckb" },
+            { "id": "b", "text": "ک", "lang": "ckb", "why": { "tr": "Tek çizgi: ک (k). g'de üstte ikinci bir çizgi vardır.", "en": "One stroke: k." } },
+            { "id": "c", "text": "ڵ", "lang": "ckb", "why": { "tr": "Bu kalın l (ł).", "en": "Dark l." } }
+          ], "correct": "a", "explanation": { "tr": "گ = g.", "en": "گ = g." } },
+        { "id": "ck4.read.zor", "type": "multiple_choice", "skill": "reading", "stimulus": { "text": "زۆر", "lang": "ckb" },
+          "prompt": { "tr": "Bu kelime ne demek?", "en": "What does it mean?" },
+          "options": [
+            { "id": "a", "text": "çok", "lang": "tr" },
+            { "id": "b", "text": "zor, güç", "lang": "tr", "why": { "tr": "Sahte eş! Okunuşu Türkçe 'zor'a benzer ama anlamı 'çok'tur.", "en": "False friend." } },
+            { "id": "c", "text": "büyük", "lang": "tr", "why": { "tr": "Büyük گەورە'dir.", "en": "Big is گەورە." } }
+          ], "correct": "a", "explanation": { "tr": "زۆر = zor = çok.", "en": "very." } },
+        { "id": "ck4.translit.cwan", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "ckb-Latn",
+          "stimulus": { "text": "جوان", "lang": "ckb" },
+          "prompt": { "tr": "Latin harfleriyle yaz.", "en": "Write in Latin letters." },
+          "answers": ["cwan"],
+          "nearMisses": [ { "answer": "çwan", "why": { "tr": "İlk harfin altında tek nokta var: ج = c. چ (ç) üç noktalıdır.", "en": "One dot: c." } } ],
+          "explanation": { "tr": "ج (c) + و (w) + ا (a) + ن (n) = cwan.", "en": "cwan." } },
+        { "id": "ck4.build.pyaw", "type": "build", "skill": "writing", "unit": "letters", "lang": "ckb",
+          "prompt": { "tr": "'Adam' kelimesini yaz: pyaw.", "en": "Write 'man': pyaw." },
+          "tiles": ["و", "ی", "پ", "ا", "ب"], "answers": [["پ", "ی", "ا", "و"]],
+          "explanation": { "tr": "پ + ی + ا + و = پیاو. ب tek noktalıdır (b).", "en": "پیاو." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "tr": "Konuşma", "en": "Speaking" },
+      "intro": { "tr": "Cümleyi Latin okunuşuyla oku ve kendini kaydet: Em guḷe zor cwane.", "en": "Read it aloud: Em guḷe zor cwane." },
+      "prompts": [
+        { "text": "ئەم گوڵە زۆر جوانە.", "lang": "ckb", "translation": { "tr": "Em guḷe zor cwane. — Bu çiçek çok güzel.", "en": "This flower is very beautiful." } },
+        { "text": "مانگ گەورەیە.", "lang": "ckb", "translation": { "tr": "Mang gewreye. — Ay büyüktür.", "en": "The moon is big." } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "tr": "Türkçeden Soranîye", "en": "Turkish → Sorani" },
+      "exercises": [
+        { "id": "ck4.tt.gewre", "type": "multiple_choice", "skill": "translation", "stimulus": { "text": "büyük", "lang": "tr" },
+          "prompt": { "tr": "Soranî karşılığı hangisi?", "en": "Which is the Sorani word?" },
+          "options": [
+            { "id": "a", "text": "گەورە", "lang": "ckb" },
+            { "id": "b", "text": "کەورە", "lang": "ckb", "why": { "tr": "İlk harf tek çizgili ک (k); büyük kelimesi g ile başlar: گ.", "en": "Needs گ." } },
+            { "id": "c", "text": "جوان", "lang": "ckb", "why": { "tr": "جوان güzel demektir.", "en": "جوان = beautiful." } }
+          ], "correct": "a", "explanation": { "tr": "büyük = گەورە (gewre).", "en": "big." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "tr": "Soranîden Türkçeye", "en": "Sorani → Turkish" },
+      "exercises": [
+        { "id": "ck4.ts.sentence", "type": "type_answer", "skill": "translation", "mode": "translate_to_source", "lang": "tr",
+          "stimulus": { "text": "ئەم گوڵە زۆر جوانە.", "lang": "ckb" },
+          "prompt": { "tr": "Türkçeye çevir.", "en": "Translate into Turkish." },
+          "answers": ["Bu çiçek çok güzel.", "Bu çiçek çok güzeldir.", "Bu gül çok güzel.", "Bu gül çok güzeldir."],
+          "nearMisses": [ { "answer": "Bu çiçek zor güzel.", "why": { "tr": "زۆر 'zor' değil, 'çok' demektir.", "en": "زۆر = very." } } ],
+          "explanation": { "tr": "ئەم (bu) گوڵە (çiçek) زۆر (çok) جوانە (güzeldir).", "en": "This flower is very beautiful." } },
+        { "id": "ck4.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "tr": "Eşleştir.", "en": "Match." },
+          "pairs": [
+            { "left": { "text": "پیاو", "lang": "ckb" }, "right": { "text": "adam", "lang": "tr" } },
+            { "left": { "text": "فڕۆکە", "lang": "ckb" }, "right": { "text": "uçak", "lang": "tr" } },
+            { "left": { "text": "مانگ", "lang": "ckb" }, "right": { "text": "ay", "lang": "tr" } },
+            { "left": { "text": "گوڵ", "lang": "ckb" }, "right": { "text": "çiçek", "lang": "tr" } }
+          ], "explanation": { "tr": "پیاو adam, فڕۆکە uçak, مانگ ay, گوڵ çiçek.", "en": "man, plane, moon, flower." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "tr": "Değerlendirme", "en": "Assessment" },
+      "exercises": [
+        { "id": "ck4.a.p", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "tr": "'p' sesini hangi harf gösterir?", "en": "Which letter is p?" },
+          "options": [
+            { "id": "a", "text": "پ", "lang": "ckb" },
+            { "id": "b", "text": "ب", "lang": "ckb", "why": { "tr": "Tek nokta: b.", "en": "One dot: b." } },
+            { "id": "c", "text": "ت", "lang": "ckb", "why": { "tr": "Noktalar üstte: t.", "en": "Dots above: t." } }
+          ], "correct": "a", "explanation": { "tr": "پ: altta üç nokta.", "en": "پ." } },
+        { "id": "ck4.a.zor-tf", "type": "true_false", "skill": "vocabulary", "prompt": { "tr": "Doğru mu, yanlış mı?", "en": "True or false?" },
+          "statement": { "tr": "Soranî زۆر kelimesi Türkçedeki 'zor' ile aynı anlamdadır.", "en": "Sorani زۆر means 'difficult'." }, "answer": false,
+          "explanation": { "tr": "Yanlış. زۆر 'çok' demektir.", "en": "False: very." } },
+        { "id": "ck4.a.copula", "type": "multiple_choice", "skill": "grammar", "stimulus": { "text": "Ay büyüktür.", "lang": "tr" },
+          "prompt": { "tr": "Doğru Soranî cümle hangisi?", "en": "Which is correct?" },
+          "options": [
+            { "id": "a", "text": "مانگ گەورەیە.", "lang": "ckb" },
+            { "id": "b", "text": "مانگ گەورەە.", "lang": "ckb", "why": { "tr": "گەورە ünlüyle bittiği için ek ە değil یە olur.", "en": "After a vowel: یە." } },
+            { "id": "c", "text": "گەورە مانگ.", "lang": "ckb", "why": { "tr": "Yalnız sıralama değişmiş ve '-dır' eki eksik.", "en": "Wrong order, no copula." } }
+          ], "correct": "a", "explanation": { "tr": "مانگ گەورەیە = Ay büyüktür.", "en": "The moon is big." } },
+        { "id": "ck4.a.translit-mang", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "ckb-Latn",
+          "stimulus": { "text": "مانگ", "lang": "ckb" },
+          "prompt": { "tr": "Latin harfleriyle yaz.", "en": "Write in Latin letters." },
+          "answers": ["mang"],
+          "explanation": { "tr": "م + ا + ن + گ = mang.", "en": "mang." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "tr": "Özet", "en": "Summary" },
+      "points": [
+        { "tr": "Tebrikler: Soranî alfabesinin 33 harfini tamamladın.", "en": "All 33 letters done." },
+        { "tr": "Nokta/çizgi farkları: ب/پ, ج/چ, ف/ڤ, ک/گ.", "en": "Dot and stroke contrasts." },
+        { "tr": "ئەم ... ـە = bu ...; ünlüden sonra '-dır' = یە.", "en": "ئەم ... ـە; یە after vowels." },
+        { "tr": "Sahte eş: زۆر = çok.", "en": "False friend: زۆر." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman içerik ekibi (yapay zekâ destekli taslak)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "ئەم ... ـە yapısının ve ـە / یە koşacının basitleştirilmiş anlatımı ve örnek cümleler bir Soranî öğretmenince doğrulanmalı." }
+}

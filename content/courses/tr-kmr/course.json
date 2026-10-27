@@ -1,0 +1,289 @@
+{
+ "kind": "course",
+ "formatVersion": 1,
+ "id": "tr-kmr",
+ "version": "0.2.0",
+ "source": "tr",
+ "target": "kmr",
+ "title": {
+  "tr": "Türkçe üzerinden Kurmancî",
+  "en": "Kurmanji for Turkish speakers"
+ },
+ "description": {
+  "tr": "Türkçe bilenler için sıfırdan Kurmancî: alfabe, sesler, ilk kelimeler ve temel yapılar. Türkçeyle benzerlikler ve farklılıklar her adımda karşılaştırılır.",
+  "en": "Kurmanji from scratch for Turkish speakers, contrasting with Turkish at every step."
+ },
+ "explanationLanguages": [
+  "tr",
+  "en"
+ ],
+ "levels": [
+  {
+   "code": "A0",
+   "status": "partial",
+   "units": [
+    {
+     "id": "tr-kmr.a0.u1",
+     "icon": "🔤",
+     "title": {
+      "tr": "Alfabe ve Sesler",
+      "en": "Alphabet and Sounds"
+     },
+     "description": {
+      "tr": "Kurmancî harfleri, Türkçede olmayan sesler ve ilk okuma.",
+      "en": "Kurmanji letters, sounds absent in Turkish, first reading."
+     },
+     "lessons": [
+      {
+       "id": "tr-kmr.a0.u1.l1",
+       "status": "available"
+      },
+      {
+       "id": "tr-kmr.a0.u1.l2",
+       "status": "available"
+      },
+      {
+       "id": "tr-kmr.a0.u1.l3",
+       "status": "available"
+      },
+      {
+       "id": "tr-kmr.a0.u1.l4",
+       "status": "available"
+      }
+     ]
+    },
+    {
+     "id": "tr-kmr.a0.u2",
+     "icon": "👋",
+     "title": {
+      "tr": "Selamlaşma ve Tanışma",
+      "en": "Greetings and Introductions"
+     },
+     "description": {
+      "tr": "Selamlaşma, kendini tanıtma, 'ez/tu' zamirleri.",
+      "en": "Greetings, introducing yourself, pronouns ez/tu."
+     },
+     "lessons": [
+      {
+       "id": "tr-kmr.a0.u2.l1",
+       "status": "planned",
+       "title": {
+        "tr": "Silav, rojbaş, êvarbaş",
+        "en": "Silav, rojbaş, êvarbaş"
+       }
+      },
+      {
+       "id": "tr-kmr.a0.u2.l2",
+       "status": "planned",
+       "title": {
+        "tr": "Navê min ... e: kendini tanıtma",
+        "en": "Navê min ... e: introducing yourself"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "A1",
+   "status": "planned",
+   "units": []
+  },
+  {
+   "code": "A2",
+   "status": "planned",
+   "units": []
+  },
+  {
+   "code": "B1",
+   "status": "planned",
+   "units": []
+  },
+  {
+   "code": "B2",
+   "status": "planned",
+   "units": []
+  },
+  {
+   "code": "C1",
+   "status": "planned",
+   "units": []
+  },
+  {
+   "code": "C2",
+   "status": "planned",
+   "units": []
+  }
+ ],
+ "grammarTopics": [
+  {
+   "id": "kmr.izafe.intro",
+   "title": {
+    "tr": "Sıfat isimden sonra gelir: izafe (-a / -ê)",
+    "en": "Adjectives follow the noun: the ezafe (-a / -ê)"
+   },
+   "explanation": {
+    "tr": "Türkçede sıfat ismin önüne gelir: 'iyi gün', 'büyük ağaç'. Kurmancîde sıra terstir: önce isim, sonra sıfat gelir ve ikisini 'izafe' denen küçük bir ek bağlar. İsim dişilse ek -a, erilse -ê olur.",
+    "en": "In Turkish the adjective comes first ('iyi gün'). In Kurmanji the noun comes first, linked to the adjective by the ezafe: -a for feminine, -ê for masculine nouns."
+   },
+   "rule": {
+    "tr": "isim + izafe (-a dişil / -ê eril) + sıfat",
+    "en": "noun + ezafe (-a fem. / -ê masc.) + adjective"
+   },
+   "examples": [
+    {
+     "id": "ex.roja-bas",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "roj",
+       "role": "noun"
+      },
+      {
+       "text": "a",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "baş",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "tr": "iyi gün",
+      "en": "good day"
+     },
+     "literal": {
+      "tr": "gün-(izafe) iyi",
+      "en": "day-(ezafe) good"
+     }
+    },
+    {
+     "id": "ex.nane-germ",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "nan",
+       "role": "noun"
+      },
+      {
+       "text": "ê",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "germ",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "tr": "sıcak ekmek",
+      "en": "warm bread"
+     },
+     "literal": {
+      "tr": "ekmek-(izafe) sıcak",
+      "en": "bread-(ezafe) warm"
+     }
+    },
+    {
+     "id": "ex.dara-mezin",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "dar",
+       "role": "noun"
+      },
+      {
+       "text": "a",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "mezin",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "tr": "büyük ağaç",
+      "en": "big tree"
+     }
+    }
+   ],
+   "comparison": {
+    "tr": "Türkçe: sıfat + isim (iyi gün). Kurmancî: isim + izafe + sıfat (roja baş). Türkçe düşünerek 'baş roj' demek yanlıştır.",
+    "en": "Turkish: adjective + noun. Kurmanji: noun + ezafe + adjective."
+   },
+   "commonMistakes": [
+    {
+     "wrong": "baş roj",
+     "right": "roja baş",
+     "why": {
+      "tr": "Türkçedeki sırayı kopyalamak: Kurmancîde sıfat sonra gelir.",
+      "en": "Copying Turkish word order; in Kurmanji the adjective follows."
+     }
+    },
+    {
+     "wrong": "roj baş",
+     "right": "roja baş",
+     "why": {
+      "tr": "İzafe eki unutulmuş. İsim ile sıfatı -a/-ê bağlar.",
+      "en": "The ezafe is missing."
+     }
+    }
+   ],
+   "exceptions": [
+    {
+     "tr": "'Rojbaş' (selamlaşma) kalıplaşmış bir birleşik kelimedir; izafe almaz ve sıfat burada isimden sonra gelir ama bitişik yazılır.",
+     "en": "'Rojbaş' is a fixed greeting compound without ezafe."
+    }
+   ],
+   "table": {
+    "caption": {
+     "tr": "İzafe ekleri (tekil)",
+     "en": "Ezafe endings (singular)"
+    },
+    "headers": [
+     {
+      "tr": "Cinsiyet",
+      "en": "Gender"
+     },
+     {
+      "tr": "Ek",
+      "en": "Ending"
+     },
+     {
+      "tr": "Örnek",
+      "en": "Example"
+     }
+    ],
+    "rows": [
+     [
+      "dişil / mê",
+      "-a",
+      "roja baş, dara mezin"
+     ],
+     [
+      "eril / nêr",
+      "-ê",
+      "nanê germ"
+     ]
+    ]
+   }
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Tüm Kurmancî örnekler ve dilbilgisi açıklamaları bir Kurmancî dil uzmanınca incelenmeli."
+ }
+}

@@ -1,0 +1,163 @@
+# Ziman — Çok Dilli Dijital Dil Okulu
+
+Ziman, bir dili **bildiğin dil üzerinden, sıfırdan ve sistemli biçimde** öğrenmek için geliştirilen özgür, açık kaynaklı ve **çevrimdışı çalışan** bir dil okuludur. Yalnızca bir sözlük ya da oyun değildir: harf ve seslerden başlayıp kelime, cümle, dilbilgisi ve dört temel beceriye uzanan, okul mantığıyla ilerleyen bir müfredat sunar.
+
+- **Diller:** Türkçe (tr), İngilizce (en), Kurmancî (kmr), Soranî (ckb), Arapça (ar, Modern Standart), Farsça (fa)
+- **Yönler:** 6 dil × 5 hedef = **30 öğrenme yönü**. Hepsi seçilebilir; içeriği hazır olmayanlar açıkça "İçerik hazırlanıyor" olarak gösterilir.
+- **Hazır dersler (A0, 28 ders, 11 kurs):** Türkçe→Kurmancî (4), Kurmancî→Türkçe (2), Türkçe→Soranî (4), Arapça→İngilizce (4), Türkçe→Arapça (4), Türkçe→Farsça (3), İngilizce→Kurmancî (2), İngilizce→Türkçe (2), İngilizce→Soranî (1), İngilizce→Arapça (1), İngilizce→Farsça (1). Sekiz kursta hedef alfabenin tamamı öğretiliyor.
+
+> **İçerik uyarısı:** Bu sürümdeki ders içerikleri yapay zekâ destekli taslaklardır ve **henüz hiçbir anadili konuşuru ya da dil uzmanı tarafından onaylanmamıştır**. Uygulama bunu her derste "İnceleme bekliyor" etiketiyle gösterir. Ayrıntı: [CURRICULUM.md](CURRICULUM.md).
+
+## Ne çalışıyor, ne eksik? (dürüst durum raporu)
+
+| Alan | Durum | Not |
+|---|---|---|
+| Dil seçimi, profil, 30 yönlü kurs kataloğu | ✅ Çalışıyor, testli | Birden çok profil ve kurs, ilerlemeler ayrı |
+| Öğrenme haritası (A0–C2) | ✅ Çalışıyor, testli | İçeriksiz seviyeler "içerik yok" olarak gösterilir, asla tamamlanmış sayılmaz; alfabe kapsamı göstergesi (örn. 31/31) |
+| Ders oynatıcı (16 bölümlü standart şablon) | ✅ Çalışıyor, testli | Yanlışlar dersin sonunda yeniden sorulur |
+| 6 alıştırma türü | ✅ Çalışıyor, testli | Çoktan seçmeli, dinle-seç, doğru/yanlış, harf/hece/kelime dizme, yazma/dikte/çeviri, eşleştirme |
+| Gerekçeli geri bildirim | ✅ Çalışıyor, testli | Her yanlış seçeneğin gerekçesi zorunlu; işaret hataları (ê/e, ü/u, ڕ/ر) ayrıca açıklanır |
+| Alfabe panosu, Arap yazısında konum biçimleri | ✅ Çalışıyor, testli | 6 dilin tam alfabesi |
+| Sözlük (iki yönlü arama), kelime kartı, çalışma listesi | ✅ Çalışıyor | Sözlük şimdilik derslerdeki kelimelerle sınırlı (166 kayıt) |
+| Aralıklı tekrar (SM-2), CSV/JSON içe/dışa aktarma | ✅ Çalışıyor, testli | Anki `.apkg` henüz yok |
+| Beceri bazlı ölçüm ve hata geçmişi | ✅ Çalışıyor, testli | 10 beceri ayrı ölçülür; resmî CEFR sonucu **verilmez** |
+| Dinleme / Okuma / Yazma / Çeviri / Sınav oturumları | ✅ Çalışıyor | Açılmış derslerin alıştırmalarından; süreli sınav seçeneği var |
+| Konuşma | ⚠️ Kısmi | Dinle → kendini kaydet → karşılaştır. Otomatik telaffuz puanı **yok** (sahte puan verilmez) |
+| Ses | ⚠️ Kısmi | Kurmancî, Türkçe, İngilizce, Farsça için **yapay** (eSpeak) sesler (458 dosya); Soranî ve Arapça için ses **yok**; anadili kayıtları yok |
+| Kütüphane | ⚠️ Kısmi | TXT/SRT/VTT açma ve kelimeye dokunup arama çalışıyor; PDF, EPUB, video, çift altyazı, OCR yok |
+| Çevrimdışı (PWA) | ✅ Çalışıyor, e2e testli | İlk açılıştan sonra ders, ses, yazı tipi, kayıt internetsiz |
+| Yedekleme / geri yükleme | ✅ Çalışıyor, e2e testli | Tek JSON dosyası |
+| İçerik paketleri (USB ile aktarım) | ✅ Çalışıyor, testli | `.ziman.json` ya da `.ziman.zip`, kurulmadan önce doğrulanır |
+| Arayüz dilleri | ⚠️ Kısmi | Türkçe ve İngilizce tam; Kurmancî, Soranî, Arapça, Farsça çekirdek çeviriler (eksikler İngilizce görünür) |
+| Öğretmen / içerik yönetim paneli | ❌ Yok | İçerik şimdilik JSON dosyalarıyla ve doğrulayıcıyla üretilir |
+| Android (Capacitor) | ⚠️ Debug APK derlendi, cihazda denenmedi | 6,7 MB; bu ortamda emülatör/telefon yoktu |
+| Masaüstü (Tauri) | ⚠️ Yapılandırıldı, derlenmedi | Bkz. aşağıdaki masaüstü bölümü |
+
+## Hızlı başlangıç
+
+Gereksinim: **Node.js 20 veya üzeri** (geliştirme Node 24 ile yapıldı) ve npm.
+
+```bash
+npm install
+```
+
+```bash
+npm run dev
+```
+
+Tarayıcıda `http://localhost:5173` adresini aç. Geliştirme sunucusunda Service Worker kapalıdır; çevrimdışı çalışmayı denemek için üretim derlemesini kullan:
+
+```bash
+npm run build
+```
+
+```bash
+npm run preview
+```
+
+`http://localhost:4173` adresini bir kez açtıktan sonra internet bağlantısını kesip sayfayı yenileyebilirsin.
+
+### Komutlar
+
+| Komut | İşlev |
+|---|---|
+| `npm run dev` | Geliştirme sunucusu |
+| `npm run build` | İçeriği doğrular, tipleri denetler, üretim derlemesi (`dist/`) |
+| `npm run preview` | Derlemeyi `4173` portunda sunar |
+| `npm run validate:content` | Bütün ders içeriğini şema ve pedagojik kurallara göre doğrular |
+| `npm run build:packs` | Her kurs için taşınabilir paket üretir (`dist-packs/`) |
+| `npm run generate:audio` | eSpeak ile yapay sesleri yeniden üretir (eSpeak ve LAME gerekir) |
+| `npm test` | Birim ve bileşen testleri (Vitest) |
+| `npm run test:e2e` | Uçtan uca testler (Playwright, gerçek tarayıcı, çevrimdışı dahil) |
+| `npm run check` | İçerik + tip + lint + birim testleri |
+
+## Kurulum: Windows
+
+1. [nodejs.org](https://nodejs.org) adresinden Node.js LTS kurulum dosyasını indirip kur (kurulumda "npm" seçili kalsın).
+2. Projeyi indir ya da `git clone` ile al; klasörde **PowerShell** aç.
+3. `npm install`
+4. `npm run build` ardından `npm run preview`
+5. Edge ya da Chrome ile `http://localhost:4173` adresini aç. Adres çubuğundaki "Uygulamayı yükle" simgesiyle masaüstüne kurabilirsin; bundan sonra internetsiz açılır.
+
+Ses dosyalarını yeniden üretmek istersen (isteğe bağlı) [eSpeak NG](https://github.com/espeak-ng/espeak-ng/releases) ve LAME kurulu olmalı. Yerel masaüstü uygulaması için bkz. [Masaüstü (Tauri)](#masaüstü-tauri-windows-linux-macos).
+
+## Kurulum: Linux
+
+```bash
+sudo apt install nodejs npm
+```
+
+Dağıtımının Node sürümü 20'den eskiyse [NodeSource](https://github.com/nodesource/distributions) ya da `nvm` ile güncel sürüm kur. Ardından:
+
+```bash
+npm install && npm run build && npm run preview
+```
+
+Chromium ya da Firefox ile `http://localhost:4173` adresini aç. Ses üretimi için (isteğe bağlı):
+
+```bash
+sudo apt install espeak-ng lame
+```
+
+## Kurulum: Android
+
+İki yol vardır:
+
+**A) PWA olarak (en kolay, test edildi: mobil görünüm e2e testi):** Uygulamayı bir sunucuda (ya da yerel ağdaki bir bilgisayarda `npm run preview -- --host`) yayınla, Android'de Chrome ile aç, menüden **"Ana ekrana ekle / Uygulamayı yükle"** seç. İlk açılıştan sonra internetsiz çalışır.
+
+**B) APK olarak (Capacitor — debug APK bu ortamda derlendi, henüz bir cihazda çalıştırılmadı):** Android SDK ve JDK 21 gerekir (JDK 25 bu Gradle sürümüyle çalışmaz).
+
+```bash
+npm run build
+```
+
+```bash
+npx cap add android
+```
+
+```bash
+npx cap sync android
+```
+
+```bash
+npx cap open android
+```
+
+Android Studio'da **Build → Build APK(s)** ile ya da komut satırından `cd android && ./gradlew assembleDebug` ile APK üretilir (`android/app/build/outputs/apk/debug/app-debug.apk`). APK'yı USB ile telefona kopyalayıp kurabilirsin. Uygulama bütün dosyaları cihazdan sunduğu için internet izni gerektirmez.
+
+## Masaüstü (Tauri: Windows, Linux, macOS)
+
+Yapılandırma `src-tauri/` klasöründedir; **bu ortamda henüz derlenmedi**. Rust ve [Tauri önkoşulları](https://tauri.app/start/prerequisites/) gerekir (Linux'ta `libwebkit2gtk-4.1-dev` vb.).
+
+```bash
+npm run build
+```
+
+```bash
+npx tauri build
+```
+
+## İçerik paketlerini USB ile taşımak
+
+1. `npm run build:packs` → `dist-packs/tr-kmr.ziman.zip` gibi dosyalar oluşur (ya da uygulamada **Ayarlar → İçerik paketleri → kursu paket olarak dışa aktar**).
+2. Dosyayı USB belleğe kopyala.
+3. Diğer cihazda **Ayarlar → İçerik paketleri → Paket kur** ile dosyayı seç. Paket kurulmadan önce doğrulanır; hatalıysa kurulmaz.
+
+## Gizlilik
+
+- Bütün öğrenme verisi yalnızca cihazda (IndexedDB) tutulur. Hesap, sunucu, analitik ya da izleme yoktur.
+- Mikrofon kayıtları cihazdan çıkmaz ve saklanmaz.
+- Hiçbir yazı tipi, görsel, ses ya da betik internetten yüklenmez (e2e testiyle denetlenir).
+- **Ayarlar → Yedekleme** ile bütün verini tek bir dosyaya aktarıp geri yükleyebilirsin.
+
+## Belgeler
+
+- [ARCHITECTURE.md](ARCHITECTURE.md) — yazılım mimarisi ve teknoloji seçimlerinin gerekçeleri
+- [CURRICULUM.md](CURRICULUM.md) — müfredat, ders şablonu, pedagojik ilkeler, içerik durumu
+- [CONTENT_FORMAT.md](CONTENT_FORMAT.md) — içerik dosyası biçimi (yeni dil/kurs/ders eklemek için)
+- [LICENSES.md](LICENSES.md) — kod, içerik ve bağımlılık lisansları
+- [TESTING.md](TESTING.md) — testler ve kabul kriterlerinin karşılanma durumu
+
+## Lisans
+
+Kod: **GPL-3.0-or-later** ([LICENSE](LICENSE)). Ders içerikleri: **CC BY-SA 4.0**. Ayrıntı: [LICENSES.md](LICENSES.md).

@@ -1,0 +1,160 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "tr-kmr.a0.u1.l3", "courseId": "tr-kmr", "version": 1, "level": "A0",
+  "title": { "tr": "Türkçede olmayan harfler: x, q, w", "en": "Letters absent in Turkish: x, q, w" },
+  "objective": { "tr": "Türkçede bulunmayan x, q ve w seslerini çıkarabilmek; bunları h, k ve v'den ayırt etmek; 'xw' birleşimini okumak.", "en": "Produce x, q and w, tell them apart from h, k and v, and read the cluster 'xw'." },
+  "outcomes": [
+    { "tr": "x ile h'yi, q ile k'yi, w ile v'yi dinleyerek ayırt ederim.", "en": "I can hear x vs h, q vs k, w vs v." },
+    { "tr": "Türkçede 'k' ile yazılan kalem, kahve gibi kelimelerin Kurmancîde 'q' ile yazıldığını bilirim.", "en": "I know Turkish kalem/kahve are qelem/qehwe." },
+    { "tr": "xanî, xwişk, qelem, qehwe, welat, av, dev, hesp kelimelerini okur ve yazarım.", "en": "I can read and write the lesson's words." }
+  ],
+  "estimatedMinutes": 25, "difficulty": 2, "prerequisites": ["tr-kmr.a0.u1.l2"],
+  "targetLetters": ["kmr-x", "kmr-q", "kmr-w", "kmr-h", "kmr-k", "kmr-v"],
+  "targetWords": ["kmr.xani", "kmr.xwisk", "kmr.qelem", "kmr.qehwe", "kmr.welat", "kmr.av", "kmr.dev", "kmr.hesp"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "tr": "Önceki derslerden", "en": "From earlier lessons" },
+      "points": [
+        { "tr": "Şapka anlam değiştirir: kur (oğul) ≠ kûr (derin).", "en": "The circumflex changes meaning." },
+        { "tr": "İzafe: isim + -a/-ê + sıfat → roja baş, nanê germ.", "en": "Ezafe: roja baş, nanê germ." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "tr": "Üç yeni ses", "en": "Three new sounds" },
+      "paragraphs": [
+        { "tr": "Kurmancî alfabesinde Türkçede hiç olmayan üç harf vardır: x, q ve w. Bu harfler sık kullanılır ve anlam ayırt eder; bu yüzden yerlerine h, k ya da v kullanmak başka bir kelime söylemek olabilir.", "en": "Kurmanji has three letters Turkish lacks: x, q and w." },
+        { "tr": "x: Dilin arkası damağın arka kısmına yaklaşır ve hava sürtünerek çıkar; boğazı temizlerken çıkan hafif hırıltıya benzer. Türkçe 'h' daha hafif ve açıktır.", "en": "x: a rough sound made at the back of the mouth, harsher than h." },
+        { "tr": "q: 'k'den daha geride, küçük dilin yanında oluşur. İpucu: Türkçede Arapçadan gelip 'k' ile yazılan bazı kelimeler Kurmancîde 'q' ile yazılır: kalem → qelem, kahve → qehwe.", "en": "q: a k made further back. Tip: some Arabic loans with Turkish k use q: qelem, qehwe." },
+        { "tr": "w: Dudaklar yuvarlanır ama üst dişler dudağa değmez. Türkçe 'v' dişle dudak arasında oluşur. Türkçede 'tavuk' ya da 'kavun' derken çıkan yumuşak v'ye benzer.", "en": "w: rounded lips, no teeth; close to the soft v in Turkish 'tavuk'." },
+        { "tr": "xw: x ile w çoğu zaman yan yana gelir ve tek ses gibi birlikte okunur: xwişk (kız kardeş), xwarin (yemek).", "en": "xw is read together as one sound: xwişk." }
+      ],
+      "callout": { "tr": "Kendini dinle: elini boğazına koy. x'te titreşim yoktur, sürtünme vardır. w'de dudakların öne doğru yuvarlanır.", "en": "Feel your throat: x has friction, no voice; w rounds the lips." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "tr": "Harfler ve karşılaştırmalar", "en": "Letters and contrasts" },
+      "letters": [
+        { "letterId": "kmr-x", "relation": "new", "note": { "tr": "Yeni ses. h'den daha sert ve gırtlaktan: xanî (ev), xwişk (kız kardeş).", "en": "New sound, harsher than h." }, "words": ["kmr.xani", "kmr.xwisk"] },
+        { "letterId": "kmr-h", "relation": "same", "note": { "tr": "Türkçe 'h' ile aynı, hafif ve açık: hesp (at). x ile karıştırma.", "en": "Same as Turkish h; don't confuse with x." }, "words": ["kmr.hesp"] },
+        { "letterId": "kmr-q", "relation": "new", "note": { "tr": "Yeni ses: k'nin daha geriden çıkanı. qelem (kalem), qehwe (kahve).", "en": "New: a k from further back." }, "words": ["kmr.qelem", "kmr.qehwe"] },
+        { "letterId": "kmr-k", "relation": "similar", "note": { "tr": "Türkçe 'k' gibi. Kelime başında çoğu zaman hafif bir hava püskürmesiyle söylenir.", "en": "Like Turkish k, often aspirated." }, "words": ["kmr.kur"] },
+        { "letterId": "kmr-w", "relation": "new", "note": { "tr": "Yeni harf: yuvarlak dudak, dişsiz. welat (ülke). Türkçe 'v' yazma!", "en": "New letter: rounded lips, no teeth." }, "words": ["kmr.welat"] },
+        { "letterId": "kmr-v", "relation": "same", "note": { "tr": "Türkçe 'v' gibi, üst dişler alt dudağa değer: av (su), dev (ağız).", "en": "Like Turkish v." }, "words": ["kmr.av", "kmr.dev"] }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "tr": "Yeni kelimeler", "en": "New words" },
+      "words": [
+        { "entryId": "kmr.xani" }, { "entryId": "kmr.xwisk" },
+        { "entryId": "kmr.qelem", "note": { "tr": "Türkçe 'kalem' ile aynı kökten, ama q ile yazılır ve iki 'e' ile okunur.", "en": "Same root as Turkish kalem." } },
+        { "entryId": "kmr.qehwe" }, { "entryId": "kmr.welat" },
+        { "entryId": "kmr.av", "note": { "tr": "Sahte eş: Türkçe 'av' (avlanmak) değil, 'su'.", "en": "False friend: water." } },
+        { "entryId": "kmr.dev", "note": { "tr": "Sahte eş: Türkçe 'dev' (çok büyük) değil, 'ağız'.", "en": "False friend: mouth." } },
+        { "entryId": "kmr.hesp" }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "tr": "Harflerden kelimeye", "en": "From letters to words" },
+      "intro": { "tr": "'xw' iki harftir ama birlikte okunur.", "en": "'xw' is two letters read together." },
+      "words": [
+        { "entryId": "kmr.xwisk", "letters": ["kmr-x", "kmr-w", "kmr-i", "kmr-ss", "kmr-k"] },
+        { "entryId": "kmr.qehwe", "letters": ["kmr-q", "kmr-e", "kmr-h", "kmr-w", "kmr-e"], "note": { "tr": "q-e-h-w-e: Türkçe kahve'deki 'k' burada q, 'v' burada w.", "en": "Turkish k → q, v → w." } },
+        { "entryId": "kmr.welat", "letters": ["kmr-w", "kmr-e", "kmr-l", "kmr-a", "kmr-t"] }
+      ] },
+    { "id": "sentences", "type": "sentences", "slot": "sentences", "title": { "tr": "Cümleler", "en": "Sentences" },
+      "sentences": [
+        { "id": "s.ev-xani-ye", "lang": "kmr", "segments": [ { "text": "Ev", "role": "subject" }, { "text": " " }, { "text": "xanî", "role": "noun" }, { "text": " " }, { "text": "ye", "role": "copula" }, { "text": "." } ], "translations": { "tr": "Bu bir evdir.", "en": "This is a house." }, "note": { "tr": "xanî ünlüyle bittiği için 'ye'.", "en": "After a vowel: ye." } },
+        { "id": "s.qehwe-germ-e", "lang": "kmr", "segments": [ { "text": "Qehwe", "role": "subject" }, { "text": " " }, { "text": "germ", "role": "adjective" }, { "text": " " }, { "text": "e", "role": "copula" }, { "text": "." } ], "translations": { "tr": "Kahve sıcak.", "en": "The coffee is hot." } },
+        { "id": "s.xwiska-min", "lang": "kmr", "segments": [ { "text": "xwişk", "role": "noun" }, { "text": "a", "role": "izafe" }, { "text": " " }, { "text": "min", "role": "other" } ], "translations": { "tr": "kız kardeşim", "en": "my sister" } }
+      ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "tr": "Dinleme: hangi ses?", "en": "Listening: which sound?" },
+      "exercises": [
+        { "id": "l3.listen.xani", "type": "listen_choose", "skill": "listening", "prompt": { "tr": "Dinle. Kelime hangi harfle başlıyor?", "en": "Listen. Which letter does the word start with?" },
+          "audio": { "text": "xanî", "lang": "kmr" },
+          "options": [
+            { "id": "a", "text": "x", "lang": "kmr" },
+            { "id": "b", "text": "h", "lang": "kmr", "why": { "tr": "h daha hafif ve açıktır. Duyduğun ses sürtünmeliydi, gırtlağa yakındı: x.", "en": "h is softer; you heard friction: x." } },
+            { "id": "c", "text": "k", "lang": "kmr", "why": { "tr": "k bir patlamadır, hava bir an tamamen kesilir. x'te hava kesilmeden sürtünerek akar.", "en": "k is a stop; x flows with friction." } }
+          ], "correct": "a", "explanation": { "tr": "xanî = ev, bina.", "en": "xanî = house." } },
+        { "id": "l3.listen.qelem", "type": "listen_choose", "skill": "listening", "prompt": { "tr": "Dinle ve doğru yazılışı seç.", "en": "Listen and choose the spelling." },
+          "audio": { "text": "qelem", "lang": "kmr" },
+          "options": [
+            { "id": "a", "text": "qelem", "lang": "kmr" },
+            { "id": "b", "text": "kalem", "lang": "tr", "why": { "tr": "Bu Türkçe yazılış. Kurmancîde ilk ses daha geriden çıkan q'dur ve ünlüler e'dir.", "en": "That is Turkish spelling." } },
+            { "id": "c", "text": "kelem", "lang": "kmr", "why": { "tr": "İlk ses k değil, daha derinden gelen q.", "en": "The first sound is q, not k." } }
+          ], "correct": "a", "explanation": { "tr": "qelem = kalem.", "en": "qelem = pen." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "tr": "Okuma ve yazma", "en": "Reading and writing" },
+      "exercises": [
+        { "id": "l3.type.qehwe", "type": "type_answer", "skill": "writing", "mode": "transcribe", "lang": "kmr",
+          "stimulus": { "text": "☕", "lang": "und" }, "keyboard": ["ê", "î", "û", "ş", "ç"],
+          "prompt": { "tr": "Resimdekinin Kurmancîsini yaz.", "en": "Write the Kurmanji word." },
+          "answers": ["qehwe"],
+          "nearMisses": [
+            { "answer": "kahve", "why": { "tr": "Bu Türkçe. Kurmancîde k → q, a → e, v → w: qehwe.", "en": "That is Turkish." } },
+            { "answer": "qehve", "why": { "tr": "Neredeyse! Son hece v değil w ile yazılır: qehwe.", "en": "Use w, not v." } },
+            { "answer": "kehwe", "why": { "tr": "İlk harf q olmalı (k'den daha geriden).", "en": "First letter is q." } }
+          ],
+          "explanation": { "tr": "qehwe = kahve.", "en": "qehwe = coffee." } },
+        { "id": "l3.build.xwisk", "type": "build", "skill": "writing", "unit": "letters", "lang": "kmr",
+          "prompt": { "tr": "'Kız kardeş' kelimesini oluştur.", "en": "Build the word for 'sister'." },
+          "tiles": ["ş", "x", "k", "i", "w", "h"], "answers": [["x", "w", "i", "ş", "k"]],
+          "explanation": { "tr": "x + w + i + ş + k = xwişk. 'h' fazlalık.", "en": "xwişk." } },
+        { "id": "l3.dictation.welat", "type": "type_answer", "skill": "listening", "mode": "dictation", "lang": "kmr",
+          "audio": { "text": "welat", "lang": "kmr" },
+          "prompt": { "tr": "Dinle ve yaz.", "en": "Listen and write." },
+          "answers": ["welat"],
+          "nearMisses": [ { "answer": "velat", "why": { "tr": "İlk ses dişsiz, yuvarlak dudaklı w'dir; v değil.", "en": "It is w, not v." } } ],
+          "explanation": { "tr": "welat = ülke, memleket.", "en": "welat = country." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "tr": "Konuşma: ses çiftleri", "en": "Speaking: sound pairs" },
+      "intro": { "tr": "Çiftleri sırayla söyle ve kaydını örnekle karşılaştır. Farkı abartmaktan çekinme.", "en": "Say each pair and compare with the model." },
+      "prompts": [
+        { "text": "xanî — hesp", "lang": "kmr", "translation": { "tr": "ev — at (x / h)", "en": "house — horse" } },
+        { "text": "qelem — kur", "lang": "kmr", "translation": { "tr": "kalem — oğul (q / k)", "en": "pen — son" } },
+        { "text": "welat — av", "lang": "kmr", "translation": { "tr": "ülke — su (w / v)", "en": "country — water" } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "tr": "Türkçeden Kurmancîye", "en": "Turkish → Kurmanji" },
+      "exercises": [
+        { "id": "l3.tt.xwiska-min", "type": "build", "skill": "grammar", "unit": "words", "lang": "kmr",
+          "stimulus": { "text": "kız kardeşim", "lang": "tr" },
+          "prompt": { "tr": "Kurmancî öbeği kur.", "en": "Build the phrase." },
+          "tiles": ["min", "xwişka", "xwişkê", "me"], "answers": [["xwişka", "min"]],
+          "explanation": { "tr": "xwişk dişildir: xwişk + -a + min = xwişka min. 'me' bizim demektir.", "en": "xwişka min = my sister." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "tr": "Kurmancîden Türkçeye", "en": "Kurmanji → Turkish" },
+      "exercises": [
+        { "id": "l3.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "tr": "Eşleştir.", "en": "Match." },
+          "pairs": [
+            { "left": { "text": "av", "lang": "kmr" }, "right": { "text": "su", "lang": "tr" } },
+            { "left": { "text": "dev", "lang": "kmr" }, "right": { "text": "ağız", "lang": "tr" } },
+            { "left": { "text": "hesp", "lang": "kmr" }, "right": { "text": "at", "lang": "tr" } },
+            { "left": { "text": "welat", "lang": "kmr" }, "right": { "text": "ülke", "lang": "tr" } }
+          ], "explanation": { "tr": "av ve dev sahte eştir: Türkçedeki anlamlarıyla ilgisi yok.", "en": "av and dev are false friends." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "tr": "Değerlendirme", "en": "Assessment" },
+      "exercises": [
+        { "id": "l3.a.q", "type": "multiple_choice", "skill": "letter_recognition",
+          "prompt": { "tr": "Türkçe 'kahve' Kurmancîde nasıl yazılır?", "en": "How is 'kahve' written in Kurmanji?" },
+          "options": [
+            { "id": "a", "text": "qehwe", "lang": "kmr" },
+            { "id": "b", "text": "kahve", "lang": "tr", "why": { "tr": "Bu Türkçe yazılış.", "en": "Turkish spelling." } },
+            { "id": "c", "text": "qehve", "lang": "kmr", "why": { "tr": "q doğru, ama sondaki ses w ile yazılır.", "en": "Use w at the end." } },
+            { "id": "d", "text": "xehwe", "lang": "kmr", "why": { "tr": "x sürtünmeli bir sestir; kahve'nin ilk sesi bir patlamadır: q.", "en": "x is a fricative; this is q." } }
+          ], "correct": "a", "explanation": { "tr": "qehwe: k → q, v → w.", "en": "qehwe." } },
+        { "id": "l3.a.w-tf", "type": "true_false", "skill": "pronunciation", "prompt": { "tr": "Doğru mu, yanlış mı?", "en": "True or false?" },
+          "statement": { "tr": "Kurmancî 'w' söylenirken üst dişler alt dudağa değer.", "en": "For Kurmanji 'w' the upper teeth touch the lower lip." }, "answer": false,
+          "explanation": { "tr": "Yanlış. Dişler dudağa 'v'de değer. 'w'de yalnızca dudaklar yuvarlanır.", "en": "False: that is v." } },
+        { "id": "l3.a.dev", "type": "multiple_choice", "skill": "vocabulary", "stimulus": { "text": "dev", "lang": "kmr" },
+          "prompt": { "tr": "Kurmancî 'dev' ne demek?", "en": "What does 'dev' mean?" },
+          "options": [
+            { "id": "a", "text": "ağız", "lang": "tr" },
+            { "id": "b", "text": "çok büyük", "lang": "tr", "why": { "tr": "Sahte eş! Bu Türkçe 'dev' kelimesinin anlamı.", "en": "False friend." } },
+            { "id": "c", "text": "göz", "lang": "tr", "why": { "tr": "Göz Kurmancîde 'çav'dır.", "en": "Eye is 'çav'." } }
+          ], "correct": "a", "explanation": { "tr": "dev = ağız.", "en": "dev = mouth." } },
+        { "id": "l3.a.type-xani", "type": "type_answer", "skill": "writing", "mode": "translate_to_target", "lang": "kmr",
+          "stimulus": { "text": "ev, bina", "lang": "tr" }, "keyboard": ["ê", "î", "û"],
+          "prompt": { "tr": "Bu derste öğrendiğin Kurmancî kelimeyi yaz.", "en": "Write the Kurmanji word from this lesson." },
+          "answers": ["xanî"],
+          "nearMisses": [ { "answer": "hanî", "why": { "tr": "İlk ses x olmalı (daha sert, gırtlaktan).", "en": "It starts with x." } } ],
+          "explanation": { "tr": "xanî = ev, bina. Not: 'mal' da ev demektir ama daha çok 'yuva, ev hâli' anlamındadır.", "en": "xanî = house." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "tr": "Özet", "en": "Summary" },
+      "points": [
+        { "tr": "x ≠ h, q ≠ k, w ≠ v: her biri ayrı ses ve ayrı harf.", "en": "x ≠ h, q ≠ k, w ≠ v." },
+        { "tr": "xw birlikte okunur: xwişk.", "en": "xw is read together." },
+        { "tr": "kalem → qelem, kahve → qehwe.", "en": "kalem → qelem, kahve → qehwe." },
+        { "tr": "Sahte eşler: av (su), dev (ağız).", "en": "False friends: av, dev." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman içerik ekibi (yapay zekâ destekli taslak)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "x/q/w sesletim tarifleri, Türkçe 'tavuk' benzetmesi, Arapça kökenli k→q genellemesi ve 'xanî' ile 'mal' arasındaki anlam farkı doğrulanmalı." }
+}

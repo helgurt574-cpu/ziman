@@ -1,0 +1,126 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "tr-ar.a0.u1.l3", "courseId": "tr-ar", "version": 1, "level": "A0",
+  "title": { "tr": "Kalın sesler: ص ض ط ظ ve ع غ ق", "en": "Emphatic sounds and ع غ ق" },
+  "objective": { "tr": "Arapçanın 'kalın' (vurgulu) ünsüzlerini ince eşlerinden ayırmak; ع، غ ve ق seslerini tanımak; bu harfleri Türkçedeki sabır, tabip, ilim, kalem gibi kelimelerde tanımak.", "en": "Distinguish emphatic consonants and recognise ع غ ق." },
+  "outcomes": [
+    { "tr": "س/ص, د/ض, ت/ط, ذ/ظ çiftlerinde kalın olanı tanırım.", "en": "I can spot the emphatic in each pair." },
+    { "tr": "Kalın ünsüzlerin yanındaki ünlülerin de kalınlaştığını bilirim.", "en": "Vowels next to emphatics sound backer." },
+    { "tr": "ع, غ, ق harflerini okur ve sesleri ayırırım.", "en": "I can read ع غ ق." }
+  ],
+  "estimatedMinutes": 30, "difficulty": 3, "prerequisites": ["tr-ar.a0.u1.l2"],
+  "targetLetters": ["ar-ss", "ar-dd", "ar-tt", "ar-zz", "ar-ain", "ar-gh", "ar-q"],
+  "targetWords": ["ar.sabr", "ar.dayf", "ar.tabib", "ar.zill", "ar.ilm", "ar.ghurfa", "ar.qalam"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "tr": "Önceki dersten", "en": "From last lesson" },
+      "points": [
+        { "tr": "ج ح خ ve د ذ ر ز; ذ = sesli th.", "en": "Previous letters." },
+        { "tr": "الْ = el-, وَ = ve.", "en": "al-, wa-." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "tr": "İnce ve kalın ünsüzler", "en": "Plain and emphatic consonants" },
+      "paragraphs": [
+        { "tr": "Arapçada dört ünsüzün 'kalın' (vurgulu) bir eşi vardır: س → ص, د → ض, ت → ط, ذ → ظ. Kalın sesi çıkarırken dilin kökü geriye ve yukarı çekilir; ağız içi daha geniş ve boğuk tınlar.", "en": "Four plain consonants have emphatic partners." },
+        { "tr": "Kalın ünsüzler yanlarındaki ünlüyü de kalınlaştırır: صَبْر'deki a, Türkçe 'a'dan daha arka ve koyudur. Türkçeye geçen sabır, tabip, zarf gibi kelimelerin sesleri bu özelliği yansıtır.", "en": "Emphatics colour neighbouring vowels." },
+        { "tr": "ع (ayn): boğazın sıkıştırılmasıyla çıkan sesli bir ses. Türkçe 'ilim, âlim' gibi kelimelerin başında aslında bu ses vardır; Türkçe onu düşürmüştür.", "en": "ع: voiced pharyngeal." },
+        { "tr": "غ (ğayn): خ'nin sesli eşi, gargara gibi. ق (kaf): k'den daha derin, küçük dilde oluşan ses: قَلَم (kalem).", "en": "غ voiced خ; ق deep k." }
+      ],
+      "callout": { "tr": "Bu sesleri ilk günde kusursuz çıkarmak beklenmez. Önce okurken tanıyın; telaffuzu dinleyerek zamanla geliştirin.", "en": "Recognise first; pronunciation comes with time." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "tr": "Harfler", "en": "Letters" },
+      "letters": [
+        { "letterId": "ar-ss", "relation": "new", "note": { "tr": "Kalın s: صَبْر (ṣabr, sabır). İnce eşi س.", "en": "Emphatic s." }, "words": ["ar.sabr"] },
+        { "letterId": "ar-dd", "relation": "new", "note": { "tr": "Kalın d: ضَيْف (ḍayf, misafir). Arapçaya özgü sayılır; Arapçaya 'ḍād'ın dili' denir.", "en": "Emphatic d." }, "words": ["ar.dayf"] },
+        { "letterId": "ar-tt", "relation": "new", "note": { "tr": "Kalın t: طَبِيب (ṭabīb, tabip). İnce eşi ت.", "en": "Emphatic t." }, "words": ["ar.tabib"] },
+        { "letterId": "ar-zz", "relation": "new", "note": { "tr": "Kalın, sesli th: ظِلّ (ẓill, gölge). İnce eşi ذ. Türkçede 'z' olur.", "en": "Emphatic ð." }, "words": ["ar.zill"] },
+        { "letterId": "ar-ain", "relation": "new", "note": { "tr": "Sesli gırtlak sesi: عِلْم (ʿilm, ilim).", "en": "Voiced pharyngeal." }, "words": ["ar.ilm"] },
+        { "letterId": "ar-gh", "relation": "new", "note": { "tr": "Gargara sesi: غُرْفَة (ghurfa, oda). ع'nin üstüne nokta.", "en": "Voiced velar fricative." }, "words": ["ar.ghurfa"] },
+        { "letterId": "ar-q", "relation": "new", "note": { "tr": "Derin k: قَلَم (qalam, kalem). ف'den farkı: iki nokta ve daha derin gövde.", "en": "Uvular q." }, "words": ["ar.qalam"] }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "tr": "Harflerden kelimeye", "en": "From letters to words" },
+      "intro": { "tr": "Sağdan sola oku; kalın harfleri bul.", "en": "Find the emphatics." },
+      "words": [
+        { "entryId": "ar.sabr", "letters": ["ar-ss", "ar-b", "ar-r"], "note": { "tr": "صَ (ṣa) + بْ (b) + ر = ṣabr.", "en": "ṣa-b-r." } },
+        { "entryId": "ar.tabib", "letters": ["ar-tt", "ar-b", "ar-y", "ar-b"], "note": { "tr": "طَ (ṭa) + بِ (bi) + ي (ī) + ب = ṭabīb.", "en": "ṭa-bī-b." } },
+        { "entryId": "ar.ilm", "letters": ["ar-ain", "ar-l", "ar-m"], "note": { "tr": "عِ (ʿi) + لْ (l) + م = ʿilm. Türkçe 'ilim' bu sesi düşürmüştür.", "en": "ʿi-l-m." } }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "tr": "Kelimeler", "en": "Words" },
+      "words": [ { "entryId": "ar.sabr" }, { "entryId": "ar.dayf", "note": { "tr": "'ziyafet' aynı köktendir.", "en": "Cf. ziyafet." } }, { "entryId": "ar.tabib" }, { "entryId": "ar.zill" }, { "entryId": "ar.ilm" }, { "entryId": "ar.ghurfa" }, { "entryId": "ar.qalam" } ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "tr": "Okuma ve yazma", "en": "Reading and writing" },
+      "exercises": [
+        { "id": "ta3.read.pair", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "tr": "Hangisi kalın 't' (ṭ)?", "en": "Which is emphatic t?" },
+          "options": [
+            { "id": "a", "text": "ط", "lang": "ar" },
+            { "id": "b", "text": "ت", "lang": "ar", "why": { "tr": "İki noktalı ت ince t'dir.", "en": "Plain t." } },
+            { "id": "c", "text": "ظ", "lang": "ar", "why": { "tr": "ط'nin üstüne nokta konursa ظ (ẓ) olur.", "en": "With a dot: ẓ." } }
+          ], "correct": "a", "explanation": { "tr": "ط = ṭ (tabip).", "en": "ط = ṭ." } },
+        { "id": "ta3.read.sabr", "type": "multiple_choice", "skill": "vocabulary", "stimulus": { "text": "صَبْر", "lang": "ar" },
+          "prompt": { "tr": "Türkçedeki hangi kelime bundan gelir?", "en": "Which Turkish word comes from this?" },
+          "options": [
+            { "id": "a", "text": "sabır", "lang": "tr" },
+            { "id": "b", "text": "sabah", "lang": "tr", "why": { "tr": "Sabah صَبَاح'tır (ṣabāḥ); burada ب'den sonra ر var.", "en": "sabah is صباح." } },
+            { "id": "c", "text": "sebep", "lang": "tr", "why": { "tr": "Sebep سَبَب'dir; ince س ile yazılır.", "en": "sebep is سبب." } }
+          ], "correct": "a", "explanation": { "tr": "صَبْر = sabır.", "en": "sabır." } },
+        { "id": "ta3.translit.qalam", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "ar-Latn",
+          "stimulus": { "text": "قَلَم", "lang": "ar" },
+          "prompt": { "tr": "Latin harfleriyle yaz.", "en": "Write in Latin letters." },
+          "answers": ["qalam", "kalam"],
+          "nearMisses": [ { "answer": "falam", "why": { "tr": "İlk harfin üstünde iki nokta var: ق (q). ف'nin tek noktası olur.", "en": "Two dots: q." } } ],
+          "explanation": { "tr": "قَ (qa) + لَ (la) + م = qalam (kalem).", "en": "qalam." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "tr": "Konuşma", "en": "Speaking" },
+      "intro": { "tr": "İnce ve kalın eşleri art arda söyle; kalın olanda dil kökünü geri çek.", "en": "Contrast plain and emphatic." },
+      "prompts": [
+        { "text": "سَبَب — صَبْر", "lang": "ar", "translation": { "tr": "sabab (sebep, ince s) — ṣabr (sabır, kalın ṣ)", "en": "s vs ṣ" } },
+        { "text": "تِين — طِين", "lang": "ar", "translation": { "tr": "tīn (incir) — ṭīn (çamur)", "en": "fig vs mud" } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "tr": "Türkçeden Arapçaya", "en": "Turkish → Arabic" },
+      "exercises": [
+        { "id": "ta3.tt.tabib", "type": "multiple_choice", "skill": "translation", "stimulus": { "text": "doktor (tabip)", "lang": "tr" },
+          "prompt": { "tr": "Doğru yazılış hangisi?", "en": "Which spelling is right?" },
+          "options": [
+            { "id": "a", "text": "طَبِيب", "lang": "ar" },
+            { "id": "b", "text": "تَبِيب", "lang": "ar", "why": { "tr": "İlk harf kalın ط olmalı.", "en": "Needs ط." } },
+            { "id": "c", "text": "ظَبِيب", "lang": "ar", "why": { "tr": "ظ noktalıdır ve ẓ sesidir.", "en": "ظ is ẓ." } }
+          ], "correct": "a", "explanation": { "tr": "طَبِيب = ṭabīb.", "en": "ṭabīb." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "tr": "Arapçadan Türkçeye", "en": "Arabic → Turkish" },
+      "exercises": [
+        { "id": "ta3.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "tr": "Eşleştir.", "en": "Match." },
+          "pairs": [
+            { "left": { "text": "ضَيْف", "lang": "ar" }, "right": { "text": "misafir", "lang": "tr" } },
+            { "left": { "text": "ظِلّ", "lang": "ar" }, "right": { "text": "gölge", "lang": "tr" } },
+            { "left": { "text": "غُرْفَة", "lang": "ar" }, "right": { "text": "oda", "lang": "tr" } },
+            { "left": { "text": "عِلْم", "lang": "ar" }, "right": { "text": "bilim", "lang": "tr" } }
+          ], "explanation": { "tr": "ضَيْف misafir, ظِلّ gölge, غُرْفَة oda, عِلْم bilim.", "en": "guest, shade, room, knowledge." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "tr": "Değerlendirme", "en": "Assessment" },
+      "exercises": [
+        { "id": "ta3.a.pairs", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "tr": "Hangi çift 'ince – kalın' eşidir?", "en": "Which is a plain–emphatic pair?" },
+          "options": [
+            { "id": "a", "text": "س – ص", "lang": "ar" },
+            { "id": "b", "text": "ع – غ", "lang": "ar", "why": { "tr": "ع ve غ farklı seslerdir; biri diğerinin kalını değildir.", "en": "Different sounds." } },
+            { "id": "c", "text": "ق – ف", "lang": "ar", "why": { "tr": "ق (q) ve ف (f) tamamen farklı seslerdir.", "en": "Different sounds." } }
+          ], "correct": "a", "explanation": { "tr": "س (s) – ص (ṣ).", "en": "s – ṣ." } },
+        { "id": "ta3.a.vowel-tf", "type": "true_false", "skill": "pronunciation", "prompt": { "tr": "Doğru mu, yanlış mı?", "en": "True or false?" },
+          "statement": { "tr": "Kalın ünsüzler yanlarındaki ünlülerin sesini de etkiler.", "en": "Emphatics affect neighbouring vowels." }, "answer": true,
+          "explanation": { "tr": "Doğru. صَ'deki a, سَ'deki a'dan daha koyu duyulur.", "en": "True." } },
+        { "id": "ta3.a.ilm", "type": "multiple_choice", "skill": "vocabulary", "stimulus": { "text": "عِلْم", "lang": "ar" },
+          "prompt": { "tr": "Ne demek?", "en": "What does it mean?" },
+          "options": [
+            { "id": "a", "text": "bilim, ilim", "lang": "tr" },
+            { "id": "b", "text": "kalem", "lang": "tr", "why": { "tr": "Kalem قَلَم'dir.", "en": "Pen is قلم." } },
+            { "id": "c", "text": "oda", "lang": "tr", "why": { "tr": "Oda غُرْفَة'dir.", "en": "Room is غرفة." } }
+          ], "correct": "a", "explanation": { "tr": "عِلْم = ʿilm = ilim.", "en": "knowledge." } },
+        { "id": "ta3.a.translit", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "ar-Latn",
+          "stimulus": { "text": "ضَيْف", "lang": "ar" }, "keyboard": ["ḍ", "ṣ", "ṭ", "ẓ", "ʿ"],
+          "prompt": { "tr": "Latin harfleriyle yaz.", "en": "Write in Latin letters." },
+          "answers": ["ḍayf", "dayf", "daif"],
+          "explanation": { "tr": "ضَ (ḍa) + يْ (y) + ف (f) = ḍayf (misafir).", "en": "ḍayf." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "tr": "Özet", "en": "Summary" },
+      "points": [
+        { "tr": "İnce → kalın: س→ص, د→ض, ت→ط, ذ→ظ.", "en": "Plain → emphatic." },
+        { "tr": "ع sesli gırtlak sesi, غ gargara sesi, ق derin k.", "en": "ع غ ق." },
+        { "tr": "Türkçedeki sabır, tabip, ilim, kalem bu harflerle yazılır.", "en": "Turkish links." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman içerik ekibi (yapay zekâ destekli taslak)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "Kalın ünsüz anlatımı, Türkçe ünlülere etkisi iddiası, تِين/طِين çifti bir Arapça öğretmenince doğrulanmalı." }
+}

@@ -1,0 +1,132 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "en-tr.a0.u1.l2", "courseId": "en-tr", "version": 1, "level": "A0",
+  "title": { "en": "The other letters and vowel harmony" },
+  "objective": { "en": "Complete the Turkish alphabet with the 20 letters that behave (almost) like English, and learn the vowel-harmony rule through the plural -lar / -ler." },
+  "outcomes": [
+    { "en": "I know all 29 Turkish letters." },
+    { "en": "I can sort vowels into back (a ı o u) and front (e i ö ü)." },
+    { "en": "I can form plurals: evler, okullar, kitaplar." }
+  ],
+  "estimatedMinutes": 25, "difficulty": 2, "prerequisites": ["en-tr.a0.u1.l1"],
+  "targetLetters": ["tr-a", "tr-b", "tr-d", "tr-e", "tr-f", "tr-g", "tr-h", "tr-k", "tr-l", "tr-m", "tr-n", "tr-o", "tr-p", "tr-r", "tr-s", "tr-t", "tr-u", "tr-v", "tr-y", "tr-z"],
+  "targetWords": ["tr.ev", "tr.okul", "tr.kitap", "tr.el", "tr.yol"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "en": "From last lesson" },
+      "points": [
+        { "en": "c = j-sound, ç = ch, ş = sh, ğ silent, ı ≠ i, ö/ü rounded." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "en": "Pure vowels, tapped r" },
+      "paragraphs": [
+        { "en": "The remaining letters work much as in English, with three habits to drop: Turkish vowels are short and pure (no 'o-w' glide in 'yol'), r is a light tap and is always pronounced (even at the end: 'okur'), and every letter is pronounced — no silent e." },
+        { "en": "Turkish has no q, w or x. Words from other languages are respelled: 'taksi', 'viski', 'kuaför'." }
+      ] },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "en": "Letters you mostly know" },
+      "letters": [
+        { "letterId": "tr-a", "relation": "similar", "note": { "en": "Short 'a' as in 'father' but brief: dağ." }, "words": ["tr.dag"] },
+        { "letterId": "tr-e", "relation": "similar", "note": { "en": "Like e in 'bed': ev, el." }, "words": ["tr.ev", "tr.el"] },
+        { "letterId": "tr-o", "relation": "similar", "note": { "en": "Pure short 'o', no glide: yol, okul." }, "words": ["tr.yol", "tr.okul"] },
+        { "letterId": "tr-u", "relation": "similar", "note": { "en": "Like oo in 'book', rounded: okul." }, "words": ["tr.okul"] },
+        { "letterId": "tr-r", "relation": "different", "note": { "en": "A light tap, always pronounced (also at the end of words)." }, "words": [] },
+        { "letterId": "tr-g", "relation": "same", "note": { "en": "Always hard, as in 'go' — never as in 'gem'." }, "words": ["tr.goz"] },
+        { "letterId": "tr-h", "relation": "same", "note": { "en": "Always pronounced, as in 'hat'." }, "words": [] },
+        { "letterId": "tr-y", "relation": "same", "note": { "en": "Always a consonant, as in 'yes': yol." }, "words": ["tr.yol"] },
+        { "letterId": "tr-v", "relation": "similar", "note": { "en": "Like v; between vowels often softer, near w." }, "words": [] },
+        { "letterId": "tr-s", "relation": "same", "note": { "en": "Always 's', never 'z' (unlike 'rose')." }, "words": [] },
+        { "letterId": "tr-k", "relation": "same", "note": { "en": "As in English: kitap." }, "words": ["tr.kitap"] },
+        { "letterId": "tr-l", "relation": "similar", "note": { "en": "Clear l with e i ö ü (el), darker with a ı o u (yol)." }, "words": ["tr.el", "tr.yol"] },
+        { "letterId": "tr-b", "relation": "same", "note": { "en": "As in English." }, "words": [] },
+        { "letterId": "tr-d", "relation": "same", "note": { "en": "As in English." }, "words": [] },
+        { "letterId": "tr-f", "relation": "same", "note": { "en": "As in English." }, "words": [] },
+        { "letterId": "tr-m", "relation": "same", "note": { "en": "As in English." }, "words": [] },
+        { "letterId": "tr-n", "relation": "same", "note": { "en": "As in English." }, "words": [] },
+        { "letterId": "tr-p", "relation": "same", "note": { "en": "As in English." }, "words": [] },
+        { "letterId": "tr-t", "relation": "same", "note": { "en": "As in English." }, "words": [] },
+        { "letterId": "tr-z", "relation": "same", "note": { "en": "As in English." }, "words": [] }
+      ] },
+    { "id": "harmony", "type": "explanation", "slot": "grammar", "title": { "en": "Vowel harmony" },
+      "paragraphs": [
+        { "en": "Turkish vowels come in two families: back vowels a ı o u and front vowels e i ö ü." },
+        { "en": "Many suffixes change their vowel to match the LAST vowel of the word. The plural is -lar after a back vowel and -ler after a front vowel: okul → okullar, ev → evler." },
+        { "en": "English has nothing like this, so practise it as a habit: look at the last vowel, then choose." }
+      ],
+      "callout": { "en": "kitap: last vowel a (back) → kitaplar. göz: last vowel ö (front) → gözler." } },
+    { "id": "sentences", "type": "sentences", "slot": "sentences", "title": { "en": "Examples" },
+      "sentences": [
+        { "id": "s.en-tr.evler", "lang": "tr", "segments": [ { "text": "ev", "role": "root" }, { "text": "ler", "role": "suffix" } ], "translations": { "en": "houses" }, "note": { "en": "e is front → -ler." } },
+        { "id": "s.en-tr.okullar", "lang": "tr", "segments": [ { "text": "okul", "role": "root" }, { "text": "lar", "role": "suffix" } ], "translations": { "en": "schools" }, "note": { "en": "u is back → -lar." } },
+        { "id": "s.en-tr.yollar", "lang": "tr", "segments": [ { "text": "yol", "role": "root" }, { "text": "lar", "role": "suffix" } ], "translations": { "en": "roads" } }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "en": "New words" },
+      "words": [ { "entryId": "tr.ev" }, { "entryId": "tr.okul" }, { "entryId": "tr.kitap" }, { "entryId": "tr.el" }, { "entryId": "tr.yol" } ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "en": "Listening" },
+      "exercises": [
+        { "id": "et2.listen.okullar", "type": "listen_choose", "skill": "listening", "prompt": { "en": "Listen. Which word?" },
+          "audio": { "text": "okullar", "lang": "tr" },
+          "options": [
+            { "id": "a", "text": "okullar", "lang": "tr" },
+            { "id": "b", "text": "okuller", "lang": "tr", "why": { "en": "Not a Turkish word: u is a back vowel, so the plural is -lar." } }
+          ], "correct": "a", "explanation": { "en": "okullar = schools." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "en": "Reading and writing" },
+      "exercises": [
+        { "id": "et2.build.kitaplar", "type": "build", "skill": "grammar", "unit": "syllables", "lang": "tr",
+          "prompt": { "en": "Make the plural of 'kitap' (book)." },
+          "tiles": ["ler", "kitap", "lar"], "answers": [["kitap", "lar"]],
+          "explanation": { "en": "Last vowel a (back) → kitaplar." } },
+        { "id": "et2.type.eller", "type": "type_answer", "skill": "grammar", "mode": "fill_blank", "lang": "tr",
+          "stimulus": { "text": "el → ?", "lang": "tr" },
+          "prompt": { "en": "Write the plural." },
+          "answers": ["eller"],
+          "nearMisses": [ { "answer": "ellar", "why": { "en": "e is front → -ler." } }, { "answer": "els", "why": { "en": "Turkish has no -s plural; use -lar/-ler." } } ],
+          "explanation": { "en": "el → eller (hands)." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "en": "Speaking" },
+      "intro": { "en": "Say each pair; keep the vowels short and pure and tap the r." },
+      "prompts": [ { "text": "ev — evler, okul — okullar", "lang": "tr", "translation": { "en": "house(s), school(s)" } } ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "en": "English → Turkish" },
+      "exercises": [
+        { "id": "et2.tt.roads", "type": "type_answer", "skill": "translation", "mode": "translate_to_target", "lang": "tr",
+          "stimulus": { "text": "roads", "lang": "en" },
+          "prompt": { "en": "Translate into Turkish." },
+          "answers": ["yollar"],
+          "nearMisses": [ { "answer": "yoller", "why": { "en": "o is back → -lar." } } ],
+          "explanation": { "en": "yol → yollar." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "en": "Turkish → English" },
+      "exercises": [
+        { "id": "et2.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "en": "Match." },
+          "pairs": [
+            { "left": { "text": "okul", "lang": "tr" }, "right": { "text": "school", "lang": "en" } },
+            { "left": { "text": "kitap", "lang": "tr" }, "right": { "text": "book", "lang": "en" } },
+            { "left": { "text": "yol", "lang": "tr" }, "right": { "text": "road", "lang": "en" } },
+            { "left": { "text": "ev", "lang": "tr" }, "right": { "text": "house", "lang": "en" } }
+          ], "explanation": { "en": "school, book, road, house." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "en": "Assessment" },
+      "exercises": [
+        { "id": "et2.a.front", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "en": "Which group contains only front vowels?" },
+          "options": [
+            { "id": "a", "text": "e i ö ü", "lang": "tr" },
+            { "id": "b", "text": "a ı o u", "lang": "tr", "why": { "en": "These are the back vowels." } },
+            { "id": "c", "text": "a e i o", "lang": "tr", "why": { "en": "Mixed: a and o are back." } }
+          ], "correct": "a", "explanation": { "en": "Front: e i ö ü." } },
+        { "id": "et2.a.plural", "type": "multiple_choice", "skill": "grammar", "stimulus": { "text": "göz", "lang": "tr" },
+          "prompt": { "en": "Which plural is correct?" },
+          "options": [
+            { "id": "a", "text": "gözler", "lang": "tr" },
+            { "id": "b", "text": "gözlar", "lang": "tr", "why": { "en": "ö is front → -ler." } },
+            { "id": "c", "text": "gözs", "lang": "tr", "why": { "en": "No -s plural in Turkish." } }
+          ], "correct": "a", "explanation": { "en": "gözler = eyes." } },
+        { "id": "et2.a.r-tf", "type": "true_false", "skill": "pronunciation", "prompt": { "en": "True or false?" },
+          "statement": { "en": "In Turkish, an r at the end of a word is silent, as in British English 'car'." }, "answer": false,
+          "explanation": { "en": "False: Turkish r is always pronounced." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "en": "Summary" },
+      "points": [
+        { "en": "You now know all 29 Turkish letters." },
+        { "en": "Back a ı o u → -lar; front e i ö ü → -ler." },
+        { "en": "Short pure vowels; r always pronounced." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman content team (AI-assisted draft)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "Pronunciation notes (v between vowels, l quality) should be checked by a Turkish teacher." }
+}

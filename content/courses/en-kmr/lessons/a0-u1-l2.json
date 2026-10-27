@@ -1,0 +1,137 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "en-kmr.a0.u1.l2", "courseId": "en-kmr", "version": 1, "level": "A0",
+  "title": { "en": "Long and short vowels, q, w and the rest" },
+  "objective": { "en": "Learn the short/long vowel pairs e/ê, i/î, u/û, the letters q and w, and the remaining consonants — completing the Kurmanji alphabet." },
+  "outcomes": [
+    { "en": "I can hear and write the difference between kur (son) and kûr (deep)." },
+    { "en": "I can pronounce q as a 'deep k'." },
+    { "en": "I know all 31 Kurmanji letters." }
+  ],
+  "estimatedMinutes": 25, "difficulty": 2, "prerequisites": ["en-kmr.a0.u1.l1"],
+  "targetLetters": ["kmr-e", "kmr-ee", "kmr-ii", "kmr-u", "kmr-uu", "kmr-q", "kmr-w", "kmr-d", "kmr-f", "kmr-g", "kmr-h", "kmr-k", "kmr-l", "kmr-m", "kmr-p", "kmr-s", "kmr-t", "kmr-v", "kmr-y", "kmr-z"],
+  "targetWords": ["kmr.de", "kmr.sev", "kmr.sev-apple", "kmr.kur", "kmr.kur-deep", "kmr.pirtuk", "kmr.qelem", "kmr.welat", "kmr.zarok", "kmr.hesp", "kmr.yek", "kmr.tu"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "en": "From last lesson" },
+      "points": [ { "en": "c = j (jam), ç = ch, ş = sh, j = s (measure), x = ch (loch); Ev ... e = This is ..." } ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "en": "The circumflex matters" },
+      "paragraphs": [
+        { "en": "In English, an accent mark is decoration. In Kurmanji, ê, î and û are separate letters: drop the hat and you write a different word." },
+        { "en": "Short vs long: e (as in 'bed') vs ê (like 'a' in 'late', without the y-glide); i (as in 'bit') vs î (as in 'see'); u (as in 'book') vs û (as in 'food')." },
+        { "en": "q is a k made further back in the throat, near the uvula. w is the English w. The other consonants (d f g h k l m p s t v y z) work as in English; g is always hard, s is never z." }
+      ],
+      "callout": { "en": "Minimal pair: kur (son) ≠ kûr (deep). Only the hat differs!" } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "en": "Vowel pairs and the rest" },
+      "letters": [
+        { "letterId": "kmr-e", "relation": "similar", "note": { "en": "Short e, as in 'bed': şev (night)." }, "words": ["kmr.sev"] },
+        { "letterId": "kmr-ee", "relation": "similar", "note": { "en": "Long ê, like 'a' in 'late' but pure: dê (mother), sêv (apple)." }, "words": ["kmr.de", "kmr.sev-apple"] },
+        { "letterId": "kmr-ii", "relation": "same", "note": { "en": "Long î, as in 'see': şîr (milk)." }, "words": ["kmr.sir"] },
+        { "letterId": "kmr-u", "relation": "similar", "note": { "en": "Short u, as in 'book': kur (son)." }, "words": ["kmr.kur"] },
+        { "letterId": "kmr-uu", "relation": "similar", "note": { "en": "Long û, as in 'food': kûr (deep), pirtûk (book)." }, "words": ["kmr.kur-deep", "kmr.pirtuk"] },
+        { "letterId": "kmr-q", "relation": "new", "note": { "en": "Deep k from the back of the throat: qelem (pen)." }, "words": ["kmr.qelem"] },
+        { "letterId": "kmr-w", "relation": "same", "note": { "en": "As in 'water': welat (country)." }, "words": ["kmr.welat"] },
+        { "letterId": "kmr-h", "relation": "same", "note": { "en": "As in 'hat': hesp (horse)." }, "words": ["kmr.hesp"] },
+        { "letterId": "kmr-y", "relation": "same", "note": { "en": "As in 'yes': yek (one)." }, "words": ["kmr.yek"] },
+        { "letterId": "kmr-z", "relation": "same", "note": { "en": "As in 'zoo': zarok (child)." }, "words": ["kmr.zarok"] },
+        { "letterId": "kmr-t", "relation": "same", "note": { "en": "As in English: tu (you)." }, "words": ["kmr.tu"] },
+        { "letterId": "kmr-p", "relation": "same", "note": { "en": "As in English: pirtûk." }, "words": ["kmr.pirtuk"] },
+        { "letterId": "kmr-g", "relation": "same", "note": { "en": "Always hard, as in 'go'." }, "words": [] },
+        { "letterId": "kmr-s", "relation": "same", "note": { "en": "Always 's', never 'z'." }, "words": ["kmr.sev-apple"] },
+        { "letterId": "kmr-d", "relation": "same", "note": { "en": "As in English." }, "words": ["kmr.de"] },
+        { "letterId": "kmr-f", "relation": "same", "note": { "en": "As in English." }, "words": [] },
+        { "letterId": "kmr-k", "relation": "same", "note": { "en": "As in English." }, "words": ["kmr.kur"] },
+        { "letterId": "kmr-l", "relation": "same", "note": { "en": "As in English." }, "words": ["kmr.qelem"] },
+        { "letterId": "kmr-m", "relation": "same", "note": { "en": "As in English." }, "words": [] },
+        { "letterId": "kmr-v", "relation": "same", "note": { "en": "As in English." }, "words": ["kmr.sev"] }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "en": "From letters to words" },
+      "intro": { "en": "Watch for the hats." },
+      "words": [
+        { "entryId": "kmr.pirtuk", "letters": ["kmr-p", "kmr-i", "kmr-r", "kmr-t", "kmr-uu", "kmr-k"], "note": { "en": "Short i, long û: 'pir-TOOK'." } },
+        { "entryId": "kmr.sev-apple", "letters": ["kmr-s", "kmr-ee", "kmr-v"], "note": { "en": "Not to be confused with şev (night)." } }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "en": "New words" },
+      "words": [
+        { "entryId": "kmr.de" }, { "entryId": "kmr.sev" }, { "entryId": "kmr.sev-apple" },
+        { "entryId": "kmr.kur" }, { "entryId": "kmr.kur-deep" }, { "entryId": "kmr.pirtuk" },
+        { "entryId": "kmr.qelem" }, { "entryId": "kmr.welat" }, { "entryId": "kmr.zarok" },
+        { "entryId": "kmr.hesp" }, { "entryId": "kmr.yek" }, { "entryId": "kmr.tu" }
+      ] },
+    { "id": "sentences", "type": "sentences", "slot": "sentences", "title": { "en": "Sentences" },
+      "sentences": [
+        { "id": "s.en-kmr.ev-pirtuk-e", "lang": "kmr", "segments": [ { "text": "Ev", "role": "subject" }, { "text": " " }, { "text": "pirtûk", "role": "noun" }, { "text": " " }, { "text": "e", "role": "copula" }, { "text": "." } ], "translations": { "en": "This is a book." } },
+        { "id": "s.en-kmr.sevbas", "lang": "kmr", "segments": [ { "text": "Şevbaş", "role": "other" }, { "text": "!" } ], "translations": { "en": "Good night!" }, "note": { "en": "Same pattern as Rojbaş: şev (night) + baş (good)." } }
+      ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "en": "Listening: short or long?" },
+      "exercises": [
+        { "id": "ek2.listen.kur", "type": "listen_choose", "skill": "listening", "prompt": { "en": "Listen: 'deep' or 'son'?" },
+          "audio": { "text": "kûr", "lang": "kmr" },
+          "options": [
+            { "id": "a", "text": "kûr", "lang": "kmr" },
+            { "id": "b", "text": "kur", "lang": "kmr", "why": { "en": "kur has the short u of 'book'. You heard the long û of 'food'." } }
+          ], "correct": "a", "explanation": { "en": "kûr = deep; kur = son." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "en": "Reading and writing" },
+      "exercises": [
+        { "id": "ek2.type.pirtuk", "type": "type_answer", "skill": "writing", "mode": "transcribe", "lang": "kmr",
+          "stimulus": { "text": "📖", "lang": "und" }, "keyboard": ["ê", "î", "û"],
+          "prompt": { "en": "Write the Kurmanji word for 'book'." },
+          "answers": ["pirtûk"],
+          "nearMisses": [ { "answer": "pirtuk", "why": { "en": "The second vowel is long: û." } }, { "answer": "pirtook", "why": { "en": "Kurmanji writes the 'oo' of 'food' as û." } } ],
+          "explanation": { "en": "pirtûk = book." } },
+        { "id": "ek2.build.sev", "type": "build", "skill": "writing", "unit": "letters", "lang": "kmr",
+          "prompt": { "en": "Spell 'apple'." },
+          "tiles": ["v", "e", "s", "ê", "ş"], "answers": [["s", "ê", "v"]],
+          "explanation": { "en": "sêv = apple. şev (with ş and short e) = night." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "en": "Speaking" },
+      "intro": { "en": "Exaggerate the length difference in each pair." },
+      "prompts": [
+        { "text": "kur — kûr", "lang": "kmr", "translation": { "en": "son — deep" } },
+        { "text": "şev — sêv", "lang": "kmr", "translation": { "en": "night — apple" } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "en": "English → Kurmanji" },
+      "exercises": [
+        { "id": "ek2.tt.goodnight", "type": "type_answer", "skill": "translation", "mode": "translate_to_target", "lang": "kmr",
+          "stimulus": { "text": "Good night!", "lang": "en" }, "keyboard": ["ê", "î", "û", "ş"],
+          "prompt": { "en": "Translate into Kurmanji." },
+          "answers": ["Şevbaş!", "Şevbaş", "Şev baş"],
+          "explanation": { "en": "şev + baş." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "en": "Kurmanji → English" },
+      "exercises": [
+        { "id": "ek2.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "en": "Match." },
+          "pairs": [
+            { "left": { "text": "dê", "lang": "kmr" }, "right": { "text": "mother", "lang": "en" } },
+            { "left": { "text": "zarok", "lang": "kmr" }, "right": { "text": "child", "lang": "en" } },
+            { "left": { "text": "hesp", "lang": "kmr" }, "right": { "text": "horse", "lang": "en" } },
+            { "left": { "text": "welat", "lang": "kmr" }, "right": { "text": "country", "lang": "en" } }
+          ], "explanation": { "en": "mother, child, horse, country." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "en": "Assessment" },
+      "exercises": [
+        { "id": "ek2.a.kur", "type": "multiple_choice", "skill": "vocabulary", "stimulus": { "text": "kûr", "lang": "kmr" },
+          "prompt": { "en": "What does it mean?" },
+          "options": [
+            { "id": "a", "text": "deep", "lang": "en" },
+            { "id": "b", "text": "son", "lang": "en", "why": { "en": "son = kur (no hat)." } },
+            { "id": "c", "text": "core", "lang": "en", "why": { "en": "Don't read it as English!" } }
+          ], "correct": "a", "explanation": { "en": "kûr = deep." } },
+        { "id": "ek2.a.hat-tf", "type": "true_false", "skill": "letter_recognition", "prompt": { "en": "True or false?" },
+          "statement": { "en": "In Kurmanji, e and ê are the same letter; the hat is optional." }, "answer": false,
+          "explanation": { "en": "False: they are different letters and can change the meaning." } },
+        { "id": "ek2.a.q", "type": "multiple_choice", "skill": "pronunciation", "prompt": { "en": "How is Kurmanji q pronounced?" },
+          "options": [
+            { "id": "a", "text": "a k made further back in the throat", "lang": "en" },
+            { "id": "b", "text": "kw, as in 'queen'", "lang": "en", "why": { "en": "That is English spelling; Kurmanji q is a single deep k." } },
+            { "id": "c", "text": "like ch in 'loch'", "lang": "en", "why": { "en": "That is x." } }
+          ], "correct": "a", "explanation": { "en": "q = /q/." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "en": "Summary" },
+      "points": [
+        { "en": "You now know all 31 Kurmanji letters." },
+        { "en": "e/ê, i/î, u/û are different letters: kur ≠ kûr." },
+        { "en": "q = deep k; w as in 'water'." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman content team (AI-assisted draft)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "English vowel comparisons need review by a Kurmanji teacher." }
+}

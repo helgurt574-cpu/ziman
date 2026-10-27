@@ -1,0 +1,228 @@
+import { useRef, useState } from 'react';
+import { useTranslation } from 'react-i18next';
+import { Link, useNavigate, useParams } from 'react-router-dom';
+import { useApp } from '../../state/AppContext';
+import { completeLesson, enroll, recordAttempt } from '../../db/repo';
+import { LBlock, Notice, ProgressBar, ReviewBadge } from '../components/common';
+import { ExerciseView, Feedback, type Verdict } from './exercises';
+import { SectionView } from './sections';
+import { ExplanationLang, useAudioVersion, useLanguageName, useLText } from '../hooks';
+import { directionOf } from '../../lib/text';
+import type { Exercise, Lesson, Section, Skill, TemplateSlot } from '../../content/schema';
+import type { LessonProgress } from '../../db/db';
+
+type Step =
+  | { kind: 'intro' }
+  | { kind: 'section'; section: Exclude<Section, { type: 'exercises' }> }
+  | { kind: 'exercise'; section: Extract<Section, { type: 'exercises' }>; exercise: Exercise; retry: boolean };
+
+interface Outcome { firstTry: boolean | null; skipped: boolean; assessment: boolean; skill: Skill; retryCorrect?: boolean }
+
+export const TEMPLATE_SLOTS: TemplateSlot[] = [
+  'objective', 'review', 'explanation', 'interactive', 'audio', 'vocabulary', 'grammar', 'sentences', 'listening',
+  'reading_writing', 'speaking', 'translate_to_target', 'translate_to_source', 'assessment', 'feedback', 'summary',
+];
+
+export function buildSteps(lesson: Lesson): Step[] {
+  const steps: Step[] = [{ kind: 'intro' }];
+  for (const s of lesson.sections) {
+    if (s.type === 'exercises') s.exercises.forEach((exercise) => steps.push({ kind: 'exercise', section: s, exercise, retry: false }));
+    else steps.push({ kind: 'section', section: s });
+  }
+  return steps;
+}
+
+/** Değerlendirme bölümündeki ilk deneme başarısı; ses yüzünden atlananlar sayılmaz. */
+export function computeScore(outcomes: Map<string, Outcome>) {
+  const all = [...outcomes.values()].filter((o) => !o.skipped && o.firstTry !== null);
+  const assess = all.filter((o) => o.assessment);
+  const basis = assess.length ? assess : all;
+  const score = basis.length ? basis.filter((o) => o.firstTry).length / basis.length : 0;
+  const points = all.reduce((p, o) => p + (o.firstTry ? 10 : o.retryCorrect ? 5 : 0), 0);
+  return { score, points, counted: basis.length };
+}
+
+export function LessonPlayer() {
+  const { lessonId = '' } = useParams();
+  const { bundle } = useApp();
+  const lesson = bundle.lessons.get(lessonId);
+  if (!lesson) return <Notice kind="error">404</Notice>;
+  const source = bundle.courses.get(lesson.courseId)?.source;
+  return (
+    <ExplanationLang.Provider value={source}>
+      <LessonRun key={lesson.id + lesson.version} lesson={lesson} />
+    </ExplanationLang.Provider>
+  );
+}
+
+function LessonRun({ lesson }: { lesson: Lesson }) {
+  const { t } = useTranslation();
+  const navigate = useNavigate();
+  const { bundle, profile, settings } = useApp();
+  const { resolve } = useLText();
+  const course = bundle.courses.get(lesson.courseId)!;
+  const [steps, setSteps] = useState<Step[]>(() => buildSteps(lesson));
+  const [index, setIndex] = useState(0);
+  const [verdict, setVerdict] = useState<Verdict>();
+  const [outcomes] = useState(() => new Map<string, Outcome>());
+  const [result, setResult] = useState<{ progress: LessonProgress; score: number; points: number; counted: number }>();
+  const headingRef = useRef<HTMLHeadingElement>(null);
+
+  const step = steps[index];
+  const isLast = index === steps.length - 1;
+  const label = (s: Step) => resolve(s.kind === 'intro' ? lesson.title : s.section.title);
+
+  const go = (i: number) => {
+    setVerdict(undefined);
+    setIndex(i);
+    requestAnimationFrame(() => headingRef.current?.focus());
+  };
+
+  const finish = async () => {
+    if (!profile) return;
+    await enroll(profile.id, course.id, course.version);
+    const { score, points, counted } = computeScore(outcomes);
+    const progress = await completeLesson({ profileId: profile.id, courseId: course.id, lesson, score, points, attempts: [] });
+    setResult({ progress, score, points, counted });
+  };
+
+  const onChecked = async (v: Verdict) => {
+    if (step.kind !== 'exercise' || !profile) return;
+    setVerdict(v);
+    const { exercise, section, retry } = step;
+    if (v.skipped) {
+      outcomes.set(exercise.id, { firstTry: null, skipped: true, assessment: section.assessment, skill: exercise.skill });
+      return;
+    }
+    if (!retry) {
+      outcomes.set(exercise.id, { firstTry: v.correct, skipped: false, assessment: section.assessment, skill: exercise.skill });
+      if (!v.correct) {
+        // Yanlış yapılanlar özetten önce yeniden sorulur (eksik öğrenmenin tekrarı)
+        setSteps((prev) => {
+          const summaryAt = prev.findIndex((s, i) => i > index && s.kind === 'section' && s.section.type === 'summary');
+          const at = summaryAt === -1 ? prev.length : summaryAt;
+          return [...prev.slice(0, at), { kind: 'exercise', section, exercise, retry: true }, ...prev.slice(at)];
+        });
+      }
+    } else {
+      const o = outcomes.get(exercise.id);
+      if (o) o.retryCorrect = v.correct;
+    }
+    await recordAttempt({
+      profileId: profile.id, courseId: course.id, lessonId: lesson.id, exerciseId: exercise.id,
+      skill: exercise.skill, correct: v.correct, firstTry: !retry, answer: v.answer.slice(0, 200), at: Date.now(),
+    });
+  };
+
+  if (result) return <LessonResults lesson={lesson} result={result} outcomes={outcomes} gamification={settings.gamification} onRetry={() => navigate(0)} />;
+
+  const progressValue = index / Math.max(1, steps.length - 1);
+  return (
+    <div className="lesson">
+      <div className="lesson-top">
+        <Link to={`/course/${course.id}`} className="btn btn-ghost btn-small" aria-label={t('lesson.exit')}>✕ {t('lesson.exit')}</Link>
+        <ProgressBar value={progressValue} label={t('lesson.progress', { current: index + 1, total: steps.length })} />
+        <span className="small muted" aria-hidden="true">{index + 1}/{steps.length}</span>
+      </div>
+
+      <section className="lesson-step" aria-labelledby="step-title">
+        <div className="step-kicker small muted">
+          {step.kind === 'exercise' && step.retry ? `↻ ${t('lesson.retry')} · ` : ''}
+          {step.kind !== 'intro' && t(`slots.${step.section.slot}`)}
+        </div>
+        <h1 id="step-title" ref={headingRef} tabIndex={-1} lang={label(step).lang} dir={directionOf(label(step).lang)}>{label(step).text}</h1>
+
+        {step.kind === 'intro' && <LessonIntro lesson={lesson} />}
+        {step.kind === 'section' && <SectionView section={step.section} course={course} />}
+        {step.kind === 'exercise' && (
+          <ExerciseView key={`${index}-${step.exercise.id}`} exercise={step.exercise} locked={!!verdict} onChecked={onChecked} />
+        )}
+      </section>
+
+      {step.kind === 'exercise' && verdict && (
+        <Feedback verdict={verdict} exercise={step.exercise} onContinue={() => (isLast ? finish() : go(index + 1))} />
+      )}
+
+      {step.kind !== 'exercise' && (
+        <nav className="lesson-nav" aria-label={t('lesson.navigation')}>
+          <button type="button" className="btn btn-ghost" disabled={index === 0} onClick={() => go(index - 1)}><span className="arrow" aria-hidden="true">←</span> {t('common.back')}</button>
+          {isLast
+            ? <button type="button" className="btn btn-primary" onClick={finish}>{t('lesson.finish')}</button>
+            : <button type="button" className="btn btn-primary" onClick={() => go(index + 1)} autoFocus={index === 0}>{index === 0 ? t('lesson.start') : t('common.continue')} <span className="arrow" aria-hidden="true">→</span></button>}
+        </nav>
+      )}
+    </div>
+  );
+}
+
+function LessonIntro({ lesson }: { lesson: Lesson }) {
+  const { t } = useTranslation();
+  const { bundle, audio } = useApp();
+  useAudioVersion();
+  const course = bundle.courses.get(lesson.courseId)!;
+  const support = audio.languageSupport(course.target);
+  const present = new Set<TemplateSlot>(['objective', 'feedback', ...lesson.sections.map((s) => s.slot)]);
+  const targetName = useLanguageName()(course.target);
+  return (
+    <div className="intro">
+      <LBlock value={lesson.objective} className="lead" />
+      <h2>{t('lesson.outcomes')}</h2>
+      <ul className="checklist">{lesson.outcomes.map((o, i) => <li key={i}><LBlock value={o} as="span" /></li>)}</ul>
+      <dl className="meta-grid">
+        <div><dt>{t('lesson.level')}</dt><dd>{lesson.level}</dd></div>
+        <div><dt>{t('lesson.duration')}</dt><dd>{t('lesson.minutes', { count: lesson.estimatedMinutes })}</dd></div>
+        <div><dt>{t('lesson.difficulty')}</dt><dd aria-label={`${lesson.difficulty}/5`}>{'●'.repeat(lesson.difficulty)}{'○'.repeat(5 - lesson.difficulty)}</dd></div>
+        <div><dt>{t('lesson.contentStatus')}</dt><dd><ReviewBadge status={lesson.provenance.reviewStatus} /></dd></div>
+      </dl>
+      {lesson.provenance.reviewStatus !== 'expert_verified' && (
+        <Notice kind="warn">{t('lesson.unverified')}{lesson.provenance.reviewNotes ? ` — ${lesson.provenance.reviewNotes}` : ''}</Notice>
+      )}
+      {support === 'none' && <Notice kind="warn">{t('audio.noneForLanguage', { lang: targetName })}</Notice>}
+      {support === 'synthetic' && <Notice kind="info">{t('audio.syntheticForLanguage', { lang: targetName })}</Notice>}
+      <details className="template">
+        <summary>{t('lesson.templateCoverage', { count: present.size, total: TEMPLATE_SLOTS.length })}</summary>
+        <ol className="slot-list">
+          {TEMPLATE_SLOTS.map((s) => <li key={s} className={present.has(s) ? 'slot-on' : 'slot-off'}>{present.has(s) ? '✓' : '–'} {t(`slots.${s}`)}</li>)}
+        </ol>
+      </details>
+    </div>
+  );
+}
+
+function LessonResults({ lesson, result, outcomes, gamification, onRetry }: {
+  lesson: Lesson; result: { progress: LessonProgress; score: number; points: number; counted: number };
+  outcomes: Map<string, Outcome>; gamification: boolean; onRetry: () => void;
+}) {
+  const { t } = useTranslation();
+  const passed = result.score >= lesson.passThreshold;
+  const skipped = [...outcomes.values()].filter((o) => o.skipped).length;
+  const bySkill = new Map<Skill, { ok: number; n: number }>();
+  for (const o of outcomes.values()) {
+    if (o.skipped || o.firstTry === null) continue;
+    const s = bySkill.get(o.skill) ?? { ok: 0, n: 0 };
+    s.n++; if (o.firstTry) s.ok++;
+    bySkill.set(o.skill, s);
+  }
+  return (
+    <section className="results card" aria-labelledby="res-title">
+      <h1 id="res-title">{passed ? `🎉 ${t('results.passed')}` : t('results.notPassed')}</h1>
+      <LBlock value={lesson.title} className="lead" />
+      <p className="score">{Math.round(result.score * 100)}%</p>
+      <p className="muted">{t('results.basis', { count: result.counted, threshold: Math.round(lesson.passThreshold * 100) })}</p>
+      {skipped > 0 && <Notice kind="info">{t('results.skipped', { count: skipped })}</Notice>}
+      {gamification && <p>⭐ {t('results.points', { count: result.points })}</p>}
+      <h2>{t('results.bySkill')}</h2>
+      <ul className="skill-list">
+        {[...bySkill.entries()].map(([skill, s]) => (
+          <li key={skill}><span>{t(`skills.${skill}`)}</span> <span>{s.ok}/{s.n}</span></li>
+        ))}
+      </ul>
+      <p className="small muted">{t('results.cardsAdded')}</p>
+      <div className="row gap wrap">
+        <Link className="btn btn-primary" to={`/course/${lesson.courseId}`}>{t('results.backToMap')}</Link>
+        <Link className="btn btn-secondary" to="/review">{t('results.goReview')}</Link>
+        <button type="button" className="btn btn-ghost" onClick={onRetry}>{t('results.retry')}</button>
+      </div>
+    </section>
+  );
+}

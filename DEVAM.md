@@ -1,0 +1,35 @@
+# Çalışma durumu (2026-10-27)
+
+## 1. aşama — tamamlandı
+- Uygulama, içerik şeması, doğrulayıcı, 5 örnek ders, 6 dil / 30 yön, çevrimdışı PWA.
+- Testler: `npm test` 75/75, `npm run test:e2e` 9/9 (çevrimdışı, dış istek yok, yedekleme, mobil görünüm dahil).
+- Belgeler: README, ARCHITECTURE, CURRICULUM, CONTENT_FORMAT, LICENSES, TESTING, LICENSE (GPL-3.0).
+- Android: debug APK derlendi (JDK 21 ile), cihazda denenmedi. Masaüstü (Tauri): yapılandırıldı, derlenmedi (webkit2gtk geliştirme paketleri yok).
+- CI: `.github/workflows/ci.yml` (henüz GitHub'da çalıştırılmadı).
+
+## 2. aşama — ilerleme (2026-10-27)
+- 13 ders / 6 kurs. Türkçe→Kurmancî ve Kurmancî→Türkçe alfabeleri tam (31/31, 29/29). Soranî 26/33, Arapça→İngilizce 16/26, Türkçe→Arapça 7/29, Türkçe→Farsça 8/32.
+- Alfabe kapsamı göstergesi; her dersi çözen içerik regresyon testi; PWA güncelleme hatası (bekleyen SW) ve Arapça çoğul biçimleri düzeltildi.
+- Testler: 91/91 birim+bileşen, 9/9 e2e.
+
+## 2. aşama — devam (2026-10-27, akşam)
+- 17 ders. Soranî alfabesi tam (33/33). ar-en 22/26, tr-ar 14/29, tr-fa 19/32.
+- Testler: 95/95 birim+bileşen, 9/9 e2e. Hâlâ commit yok.
+
+## 2. aşama — alfabe hedefi tamam (2026-10-27)
+- 21 ders. Altı kursun altısında hedef alfabe tam (31, 29, 33, 26, 29, 32).
+- Testler: 99/99 birim+bileşen, 9/9 e2e. Hâlâ commit yok.
+
+## İngilizce kaynaklı kurslar (2026-10-27)
+- 5 yeni kurs (en-kmr, en-tr, en-ckb, en-ar, en-fa); en-kmr ve en-tr alfabeleri tam. Toplam 28 ders / 11 kurs.
+- Arapça alfabe: ة, آ, أ, إ eklendi.
+- Testler: 107/107 birim+bileşen, 9/9 e2e. Hâlâ commit yok.
+
+## Sıradaki adaylar
+1. APK'yı gerçek bir telefonda / emülatörde denemek.
+2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
+3. 2. aşama devamı: en-ckb/en-ar/en-fa 2-4. dersler (alfabeyi tamamlamak); kalan 19 yön için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
+3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
+4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
+5. e2e'ye axe ile renk kontrastı denetimi.
+6. Dil uzmanı incelemesi (bkz. CURRICULUM.md → "Dil uzmanı incelemesi gereken noktalar").

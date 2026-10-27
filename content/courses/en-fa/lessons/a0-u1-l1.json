@@ -1,0 +1,122 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "en-fa.a0.u1.l1", "courseId": "en-fa", "version": 1, "level": "A0",
+  "title": { "en": "First steps in Persian script" },
+  "objective": { "en": "Understand right-to-left writing and unwritten short vowels; read بابا، نان، آب، دست، دوست، باد، پا with letters ا ب پ ت د س ن و." },
+  "outcomes": [
+    { "en": "I know that long â, î, û are written but short a, e, o usually are not." },
+    { "en": "I know پ (p) is a Persian letter that Arabic lacks." },
+    { "en": "I can read seven first words." }
+  ],
+  "estimatedMinutes": 20, "difficulty": 1, "prerequisites": [],
+  "targetLetters": ["fa-alef", "fa-b", "fa-p", "fa-t", "fa-d", "fa-s", "fa-n", "fa-v"],
+  "targetWords": ["fa.baba", "fa.nan", "fa.ab", "fa.dast", "fa.dust", "fa.bad", "fa.pa"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "en": "You already know some Persian" },
+      "points": [
+        { "en": "English has borrowed Persian words: bazaar, caravan, pajamas, paradise (from pardis, 'walled garden')." },
+        { "en": "Persian is an Indo-European language — a distant relative of English — written in an Arabic-based script." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "en": "Persian script" },
+      "paragraphs": [
+        { "en": "Persian is written right to left with 32 letters: the Arabic alphabet plus پ (p), چ (ch), ژ (zh) and گ (g)." },
+        { "en": "Long vowels are written: ا/آ = â, ی = î, و = û. Short vowels a, e, o are normally not written: دست is read 'dast'." },
+        { "en": "Persian â is a back, slightly rounded 'aa' (between 'father' and 'law'); short a is close to the a in 'cat'." }
+      ],
+      "callout": { "en": "Etymology bonus: 'pajamas' = pâ (leg) + jâme (garment)." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "en": "Letters" },
+      "letters": [
+        { "letterId": "fa-alef", "relation": "different", "note": { "en": "Long â. At the start of a word long â is written آ (as in آب). Non-joining." }, "words": ["fa.baba", "fa.ab"] },
+        { "letterId": "fa-b", "relation": "same", "note": { "en": "b; one dot below." }, "words": ["fa.baba", "fa.bad"] },
+        { "letterId": "fa-p", "relation": "same", "note": { "en": "p; three dots below — Persian only." }, "words": ["fa.pa"] },
+        { "letterId": "fa-t", "relation": "same", "note": { "en": "t; two dots above." }, "words": ["fa.dast"] },
+        { "letterId": "fa-d", "relation": "same", "note": { "en": "d; non-joining." }, "words": ["fa.dast", "fa.bad"] },
+        { "letterId": "fa-s", "relation": "same", "note": { "en": "s; a toothed shape." }, "words": ["fa.dust"] },
+        { "letterId": "fa-n", "relation": "same", "note": { "en": "n." }, "words": ["fa.nan"] },
+        { "letterId": "fa-v", "relation": "similar", "note": { "en": "v as a consonant (unlike Arabic w), long û as a vowel: دوست = dust." }, "words": ["fa.dust"] }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "en": "From letters to words" },
+      "intro": { "en": "Read right to left and supply the unwritten short vowel." },
+      "words": [
+        { "entryId": "fa.baba", "letters": ["fa-b", "fa-alef", "fa-b", "fa-alef"], "note": { "en": "bâbâ = dad." } },
+        { "entryId": "fa.dast", "letters": ["fa-d", "fa-s", "fa-t"], "note": { "en": "Three consonants; the short a is not written." } },
+        { "entryId": "fa.dust", "letters": ["fa-d", "fa-v", "fa-s", "fa-t"], "note": { "en": "و = long û: dust (friend)." } }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "en": "First words" },
+      "words": [ { "entryId": "fa.baba" }, { "entryId": "fa.nan" }, { "entryId": "fa.ab" }, { "entryId": "fa.dast" }, { "entryId": "fa.dust" }, { "entryId": "fa.bad" }, { "entryId": "fa.pa", "note": { "en": "As in pa-jamas." } } ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "en": "Listening" },
+      "exercises": [
+        { "id": "ef1.listen.dast", "type": "listen_choose", "skill": "listening", "prompt": { "en": "Listen. Which word?" },
+          "audio": { "text": "دست", "lang": "fa" },
+          "options": [
+            { "id": "a", "text": "دست", "lang": "fa" },
+            { "id": "b", "text": "دوست", "lang": "fa", "why": { "en": "دوست has a long û: 'dust'. You heard a short a." } }
+          ], "correct": "a", "explanation": { "en": "دست = dast = hand." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "en": "Reading and writing" },
+      "exercises": [
+        { "id": "ef1.read.p", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "en": "Which letter is p?" },
+          "options": [
+            { "id": "a", "text": "پ", "lang": "fa" },
+            { "id": "b", "text": "ب", "lang": "fa", "why": { "en": "One dot: b." } },
+            { "id": "c", "text": "ت", "lang": "fa", "why": { "en": "Dots above: t." } }
+          ], "correct": "a", "explanation": { "en": "Three dots below: p." } },
+        { "id": "ef1.translit.nan", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "fa-Latn",
+          "stimulus": { "text": "نان", "lang": "fa" }, "keyboard": ["â"],
+          "prompt": { "en": "Write it in Latin letters." },
+          "answers": ["nân", "nan", "naan"],
+          "explanation": { "en": "nân = bread (English 'naan')." } },
+        { "id": "ef1.build.baba", "type": "build", "skill": "writing", "unit": "letters", "lang": "fa",
+          "prompt": { "en": "Write 'bâbâ' (dad)." },
+          "tiles": ["ا", "ب", "پ", "ا", "ب"], "answers": [["ب", "ا", "ب", "ا"]],
+          "explanation": { "en": "ب + ا + ب + ا. پ is p." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "en": "Speaking" },
+      "intro": { "en": "Listen, record, compare." },
+      "prompts": [ { "text": "بابا — نان — آب", "lang": "fa", "translation": { "en": "bâbâ — nân — âb (dad — bread — water)" } } ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "en": "English → Persian" },
+      "exercises": [
+        { "id": "ef1.tt.foot", "type": "multiple_choice", "skill": "translation", "stimulus": { "text": "foot, leg", "lang": "en" },
+          "prompt": { "en": "Which Persian word?" },
+          "options": [
+            { "id": "a", "text": "پا", "lang": "fa" },
+            { "id": "b", "text": "باد", "lang": "fa", "why": { "en": "باد = wind." } },
+            { "id": "c", "text": "آب", "lang": "fa", "why": { "en": "آب = water." } }
+          ], "correct": "a", "explanation": { "en": "پا = pâ (the 'pa' of pajamas)." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "en": "Persian → English" },
+      "exercises": [
+        { "id": "ef1.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "en": "Match." },
+          "pairs": [
+            { "left": { "text": "آب", "lang": "fa" }, "right": { "text": "water", "lang": "en" } },
+            { "left": { "text": "دست", "lang": "fa" }, "right": { "text": "hand", "lang": "en" } },
+            { "left": { "text": "دوست", "lang": "fa" }, "right": { "text": "friend", "lang": "en" } },
+            { "left": { "text": "باد", "lang": "fa" }, "right": { "text": "wind", "lang": "en" } }
+          ], "explanation": { "en": "water, hand, friend, wind." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "en": "Assessment" },
+      "exercises": [
+        { "id": "ef1.a.short-tf", "type": "true_false", "skill": "reading", "prompt": { "en": "True or false?" },
+          "statement": { "en": "In Persian, short a, e and o are usually written with letters." }, "answer": false,
+          "explanation": { "en": "False: only long â, î, û are written." } },
+        { "id": "ef1.a.pajamas", "type": "multiple_choice", "skill": "vocabulary", "prompt": { "en": "The 'pa' in 'pajamas' is Persian for…" },
+          "options": [
+            { "id": "a", "text": "leg / foot", "lang": "en" },
+            { "id": "b", "text": "dad", "lang": "en", "why": { "en": "Dad is bâbâ." } },
+            { "id": "c", "text": "water", "lang": "en", "why": { "en": "Water is âb." } }
+          ], "correct": "a", "explanation": { "en": "pâ = leg; jâme = garment." } },
+        { "id": "ef1.a.dust", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "fa-Latn",
+          "stimulus": { "text": "دوست", "lang": "fa" }, "keyboard": ["â", "û", "î"],
+          "prompt": { "en": "Write it in Latin letters." },
+          "answers": ["dûst", "dust", "doost"],
+          "nearMisses": [ { "answer": "dast", "why": { "en": "That is 'hand' (دست). Here و gives a long û." } } ],
+          "explanation": { "en": "dust = friend." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "en": "Summary" },
+      "points": [
+        { "en": "Right to left; long vowels written, short ones usually not." },
+        { "en": "پ چ ژ گ are Persian additions." },
+        { "en": "pajamas = pâ + jâme." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman content team (AI-assisted draft)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "Vowel descriptions (â, short a) and English etymologies (pajamas, paradise) need review by a Persian teacher." }
+}

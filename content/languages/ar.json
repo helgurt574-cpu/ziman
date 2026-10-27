@@ -1,0 +1,367 @@
+{
+  "kind": "language",
+  "formatVersion": 1,
+  "code": "ar",
+  "endonym": "العربية",
+  "names": {
+    "tr": "Arapça (Modern Standart)",
+    "en": "Arabic (Modern Standard)",
+    "kmr": "Erebî",
+    "ckb": "عەرەبی",
+    "ar": "العربية الفصحى",
+    "fa": "عربی"
+  },
+  "script": "Arab",
+  "direction": "rtl",
+  "ttsLangTags": [
+    "ar*"
+  ],
+  "hasCase": false,
+  "variety": "Modern Standart Arapça (الفصحى)",
+  "alphabet": [
+    {
+      "id": "ar-alif",
+      "order": 1,
+      "glyph": "ا",
+      "name": "ألف",
+      "translit": "ā",
+      "ipa": "aː",
+      "kind": "vowel",
+      "joinsNext": false
+    },
+    {
+      "id": "ar-b",
+      "order": 2,
+      "glyph": "ب",
+      "name": "باء",
+      "translit": "b",
+      "ipa": "b",
+      "kind": "consonant",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-t",
+      "order": 3,
+      "glyph": "ت",
+      "name": "تاء",
+      "translit": "t",
+      "ipa": "t",
+      "kind": "consonant",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-th",
+      "order": 4,
+      "glyph": "ث",
+      "name": "ثاء",
+      "translit": "th",
+      "ipa": "θ",
+      "kind": "consonant",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-j",
+      "order": 5,
+      "glyph": "ج",
+      "name": "جيم",
+      "translit": "j",
+      "ipa": "dʒ",
+      "kind": "consonant",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-hh",
+      "order": 6,
+      "glyph": "ح",
+      "name": "حاء",
+      "translit": "ḥ",
+      "ipa": "ħ",
+      "kind": "consonant",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-kh",
+      "order": 7,
+      "glyph": "خ",
+      "name": "خاء",
+      "translit": "kh",
+      "ipa": "x",
+      "kind": "consonant",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-d",
+      "order": 8,
+      "glyph": "د",
+      "name": "دال",
+      "translit": "d",
+      "ipa": "d",
+      "kind": "consonant",
+      "joinsNext": false
+    },
+    {
+      "id": "ar-dh",
+      "order": 9,
+      "glyph": "ذ",
+      "name": "ذال",
+      "translit": "dh",
+      "ipa": "ð",
+      "kind": "consonant",
+      "joinsNext": false
+    },
+    {
+      "id": "ar-r",
+      "order": 10,
+      "glyph": "ر",
+      "name": "راء",
+      "translit": "r",
+      "ipa": "r",
+      "kind": "consonant",
+      "joinsNext": false
+    },
+    {
+      "id": "ar-z",
+      "order": 11,
+      "glyph": "ز",
+      "name": "زاي",
+      "translit": "z",
+      "ipa": "z",
+      "kind": "consonant",
+      "joinsNext": false
+    },
+    {
+      "id": "ar-s",
+      "order": 12,
+      "glyph": "س",
+      "name": "سين",
+      "translit": "s",
+      "ipa": "s",
+      "kind": "consonant",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-sh",
+      "order": 13,
+      "glyph": "ش",
+      "name": "شين",
+      "translit": "sh",
+      "ipa": "ʃ",
+      "kind": "consonant",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-ss",
+      "order": 14,
+      "glyph": "ص",
+      "name": "صاد",
+      "translit": "ṣ",
+      "ipa": "sˤ",
+      "kind": "consonant",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-dd",
+      "order": 15,
+      "glyph": "ض",
+      "name": "ضاد",
+      "translit": "ḍ",
+      "ipa": "dˤ",
+      "kind": "consonant",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-tt",
+      "order": 16,
+      "glyph": "ط",
+      "name": "طاء",
+      "translit": "ṭ",
+      "ipa": "tˤ",
+      "kind": "consonant",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-zz",
+      "order": 17,
+      "glyph": "ظ",
+      "name": "ظاء",
+      "translit": "ẓ",
+      "ipa": "ðˤ",
+      "kind": "consonant",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-ain",
+      "order": 18,
+      "glyph": "ع",
+      "name": "عين",
+      "translit": "ʿ",
+      "ipa": "ʕ",
+      "kind": "consonant",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-gh",
+      "order": 19,
+      "glyph": "غ",
+      "name": "غين",
+      "translit": "gh",
+      "ipa": "ɣ",
+      "kind": "consonant",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-f",
+      "order": 20,
+      "glyph": "ف",
+      "name": "فاء",
+      "translit": "f",
+      "ipa": "f",
+      "kind": "consonant",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-q",
+      "order": 21,
+      "glyph": "ق",
+      "name": "قاف",
+      "translit": "q",
+      "ipa": "q",
+      "kind": "consonant",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-k",
+      "order": 22,
+      "glyph": "ك",
+      "name": "كاف",
+      "translit": "k",
+      "ipa": "k",
+      "kind": "consonant",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-l",
+      "order": 23,
+      "glyph": "ل",
+      "name": "لام",
+      "translit": "l",
+      "ipa": "l",
+      "kind": "consonant",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-m",
+      "order": 24,
+      "glyph": "م",
+      "name": "ميم",
+      "translit": "m",
+      "ipa": "m",
+      "kind": "consonant",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-n",
+      "order": 25,
+      "glyph": "ن",
+      "name": "نون",
+      "translit": "n",
+      "ipa": "n",
+      "kind": "consonant",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-h",
+      "order": 26,
+      "glyph": "ه",
+      "name": "هاء",
+      "translit": "h",
+      "ipa": "h",
+      "kind": "consonant",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-w",
+      "order": 27,
+      "glyph": "و",
+      "name": "واو",
+      "translit": "w / ū",
+      "ipa": "w, uː",
+      "kind": "semivowel",
+      "joinsNext": false
+    },
+    {
+      "id": "ar-y",
+      "order": 28,
+      "glyph": "ي",
+      "name": "ياء",
+      "translit": "y / ī",
+      "ipa": "j, iː",
+      "kind": "semivowel",
+      "joinsNext": true
+    },
+    {
+      "id": "ar-hamza",
+      "order": 29,
+      "glyph": "ء",
+      "name": "همزة",
+      "translit": "ʾ",
+      "ipa": "ʔ",
+      "kind": "sign",
+      "joinsNext": false
+    },
+    {
+      "id": "ar-ta-marbuta",
+      "order": 30,
+      "glyph": "ة",
+      "name": "تاء مربوطة",
+      "translit": "-a / -at",
+      "ipa": "a, at",
+      "kind": "sign",
+      "joinsNext": false,
+      "phonemes": []
+    },
+    {
+      "id": "ar-alif-madda",
+      "order": 31,
+      "glyph": "آ",
+      "name": "ألف ممدودة",
+      "translit": "ʾā",
+      "ipa": "ʔaː",
+      "kind": "sign",
+      "joinsNext": false,
+      "phonemes": []
+    },
+    {
+      "id": "ar-alif-hamza-above",
+      "order": 32,
+      "glyph": "أ",
+      "name": "همزة على ألف",
+      "translit": "ʾa / ʾu",
+      "ipa": "ʔ",
+      "kind": "sign",
+      "joinsNext": false,
+      "phonemes": []
+    },
+    {
+      "id": "ar-alif-hamza-below",
+      "order": 33,
+      "glyph": "إ",
+      "name": "همزة تحت ألف",
+      "translit": "ʾi",
+      "ipa": "ʔi",
+      "kind": "sign",
+      "joinsNext": false,
+      "phonemes": []
+    }
+  ],
+  "phonemes": [],
+  "provenance": {
+    "authors": [
+      "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+    ],
+    "source": "Standart Arap alfabesi (28 harf + hemze)",
+    "license": "cc0-1.0",
+    "reviewStatus": "needs_native_review",
+    "reviewers": []
+  }
+}

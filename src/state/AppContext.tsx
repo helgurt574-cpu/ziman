@@ -1,0 +1,102 @@
+import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
+import { useLiveQuery } from 'dexie-react-hooks';
+import { db, type Enrollment, type LearnerProfile } from '../db/db';
+import { DEFAULT_SETTINGS, loadSettings, saveSetting, type AppSettings } from '../db/repo';
+import type { ContentBundle } from '../content/bundle';
+import { loadBuiltinContent } from '../content/builtin';
+import { loadAllContent } from '../content/packages';
+import { AudioService } from '../audio/AudioService';
+import { applyUiLanguage, pickInitialUiLanguage } from '../i18n';
+
+interface AppState {
+  bundle: ContentBundle;
+  reloadContent: () => Promise<void>;
+  settings: AppSettings;
+  setSetting: <K extends keyof AppSettings>(key: K, value: AppSettings[K]) => Promise<void>;
+  profiles: LearnerProfile[];
+  profile?: LearnerProfile;
+  enrollments: Enrollment[];
+  activeCourseId?: string;
+  setActiveCourse: (courseId: string) => Promise<void>;
+  audio: AudioService;
+  ready: boolean;
+}
+
+const Ctx = createContext<AppState | null>(null);
+
+export function AppProvider({ children }: { children: ReactNode }) {
+  const [bundle, setBundle] = useState<ContentBundle>(() => loadBuiltinContent().bundle);
+  const [settings, setSettings] = useState<AppSettings>(DEFAULT_SETTINGS);
+  const [settingsLoaded, setSettingsLoaded] = useState(false);
+  const [audio] = useState(() => new AudioService(bundle, DEFAULT_SETTINGS.syntheticAudio));
+
+  const reloadContent = useCallback(async () => {
+    const b = await loadAllContent();
+    setBundle(b);
+    audio.setBundle(b);
+  }, [audio]);
+
+  useEffect(() => {
+    void reloadContent();
+    void loadSettings().then((s) => { setSettings(s); setSettingsLoaded(true); });
+  }, [reloadContent]);
+
+  useEffect(() => { audio.setAllowSynthetic(settings.syntheticAudio); }, [audio, settings.syntheticAudio]);
+
+  const profiles = useLiveQuery(() => db.profiles.orderBy('createdAt').toArray(), [], undefined);
+  const profile = profiles?.find((p) => p.id === settings.activeProfileId) ?? profiles?.[0];
+  const enrollments = useLiveQuery(
+    () => (profile ? db.enrollments.where('profileId').equals(profile.id).toArray() : Promise.resolve([] as Enrollment[])),
+    [profile?.id],
+    [] as Enrollment[],
+  );
+  const activeCourseId = [...enrollments].sort((a, b) => b.lastActiveAt - a.lastActiveAt)[0]?.courseId;
+
+  // Arayüz dili ve yön
+  useEffect(() => {
+    const lang = profile?.uiLang ?? pickInitialUiLanguage();
+    applyUiLanguage(lang, bundle.languages.get(lang)?.direction ?? 'ltr');
+  }, [profile?.uiLang, bundle]);
+
+  // Görünüm ayarları
+  useEffect(() => {
+    const root = document.documentElement;
+    root.style.setProperty('--font-scale', String(settings.fontScale));
+    root.dataset.theme = settings.theme;
+    root.dataset.reduceMotion = String(settings.reduceMotion);
+  }, [settings.fontScale, settings.theme, settings.reduceMotion]);
+
+  const setSetting = useCallback(async <K extends keyof AppSettings>(key: K, value: AppSettings[K]) => {
+    await saveSetting(key, value);
+    setSettings((s) => ({ ...s, [key]: value }));
+  }, []);
+
+  const setActiveCourse = useCallback(async (courseId: string) => {
+    if (!profile) return;
+    await db.enrollments.update(`${profile.id}:${courseId}`, { lastActiveAt: Date.now() });
+  }, [profile]);
+
+  const value = useMemo<AppState>(() => ({
+    bundle, reloadContent, settings, setSetting, profiles: profiles ?? [], profile, enrollments,
+    activeCourseId, setActiveCourse, audio, ready: settingsLoaded && profiles !== undefined,
+  }), [bundle, reloadContent, settings, setSetting, profiles, profile, enrollments, activeCourseId, setActiveCourse, audio, settingsLoaded]);
+
+  return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
+}
+
+export function useApp(): AppState {
+  const v = useContext(Ctx);
+  if (!v) throw new Error('useApp, AppProvider içinde kullanılmalı');
+  return v;
+}
+
+/** Aktif kurs ve ilgili diller (yoksa undefined). */
+export function useActiveCourse() {
+  const { bundle, activeCourseId } = useApp();
+  const course = activeCourseId ? bundle.courses.get(activeCourseId) : undefined;
+  return {
+    course,
+    source: course ? bundle.languages.get(course.source) : undefined,
+    target: course ? bundle.languages.get(course.target) : undefined,
+  };
+}

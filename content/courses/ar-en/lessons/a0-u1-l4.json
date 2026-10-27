@@ -1,0 +1,135 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "ar-en.a0.u1.l4", "courseId": "ar-en", "version": 1, "level": "A0",
+  "title": { "ar": "الحروف الأخيرة: j وq وx وz", "en": "The last letters: j, q, x, z" },
+  "objective": { "ar": "إكمال الأبجدية الإنجليزية بالحروف j وq وx وz، وقراءة نص قصير.", "en": "Complete the alphabet with j, q, x, z and read a short text." },
+  "outcomes": [
+    { "ar": "أعرف الحروف الإنجليزية الستة والعشرين كلها.", "en": "I know all 26 letters." },
+    { "ar": "أعرف أن q تأتي دائمًا تقريبًا مع u وتُنطق «كو».", "en": "q is almost always qu = /kw/." },
+    { "ar": "أعرف أن x في آخر الكلمة تُنطق «كس».", "en": "Final x = /ks/." },
+    { "ar": "أقرأ نصًا قصيرًا: The fox is in the box.", "en": "I can read a short text." }
+  ],
+  "estimatedMinutes": 20, "difficulty": 2, "prerequisites": ["ar-en.a0.u1.l3"],
+  "targetLetters": ["en-j", "en-q", "en-x", "en-z"],
+  "targetWords": ["en.jam", "en.job", "en.queen", "en.quiz", "en.box", "en.fox", "en.zoo", "en.zero"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "ar": "من الدرس السابق", "en": "From last lesson" },
+      "points": [
+        { "ar": "th = ث أو ذ، sh = ش، ch = تش.", "en": "Digraphs." },
+        { "ar": "الصفة قبل الاسم: red fish.", "en": "Adjective first." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "ar": "أربعة حروف أخيرة", "en": "Four last letters" },
+      "paragraphs": [
+        { "ar": "j: مثل الجيم الفصيحة تمامًا: jam (مربّى)، job (وظيفة).", "en": "j = ج." },
+        { "ar": "q: حرف نادر، ويأتي دائمًا تقريبًا متبوعًا بـ u، ويُنطقان معًا «كو» /kw/: queen (ملكة)، quiz. انتبه: q الإنجليزية ليست القاف العربية!", "en": "qu = /kw/; not Arabic ق." },
+        { "ar": "x: في آخر الكلمة تُنطق «كس» /ks/: box (صندوق)، fox (ثعلب).", "en": "x = /ks/." },
+        { "ar": "z: مثل الزاي: zoo، zero.", "en": "z = ز." }
+      ],
+      "callout": { "ar": "بهذا الدرس تكون قد رأيت حروف الأبجدية الإنجليزية الستة والعشرين كلها.", "en": "You now know all 26 letters." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "ar": "الحروف", "en": "Letters" },
+      "letters": [
+        { "letterId": "en-j", "relation": "same", "note": { "ar": "مثل الجيم: jam.", "en": "Like ج." }, "words": ["en.jam", "en.job"] },
+        { "letterId": "en-q", "relation": "different", "note": { "ar": "qu = «كو»، لا قاف: queen.", "en": "qu = kw." }, "words": ["en.queen", "en.quiz"] },
+        { "letterId": "en-x", "relation": "different", "note": { "ar": "x = «كس»: box.", "en": "x = ks." }, "words": ["en.box", "en.fox"] },
+        { "letterId": "en-z", "relation": "same", "note": { "ar": "مثل الزاي: zoo.", "en": "Like ز." }, "words": ["en.zoo", "en.zero"] }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "ar": "من الحروف إلى الكلمة", "en": "From letters to words" },
+      "intro": { "ar": "اقرأ من اليسار إلى اليمين.", "en": "Read left to right." },
+      "words": [
+        { "entryId": "en.box", "letters": ["en-b", "en-o", "en-x"], "note": { "ar": "ب + o + كس = بوكس.", "en": "b-o-x." } },
+        { "entryId": "en.queen", "letters": ["en-q", "en-u", "en-e", "en-e", "en-n"], "note": { "ar": "qu = كو، ee = ياء طويلة: كوين.", "en": "qu + ee + n." } }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "ar": "الكلمات", "en": "Words" },
+      "words": [ { "entryId": "en.jam" }, { "entryId": "en.job" }, { "entryId": "en.queen" }, { "entryId": "en.quiz" }, { "entryId": "en.box" }, { "entryId": "en.fox" }, { "entryId": "en.zoo" }, { "entryId": "en.zero" } ] },
+    { "id": "text", "type": "sentences", "slot": "sentences", "title": { "ar": "نص قصير", "en": "A short text" },
+      "sentences": [
+        { "id": "t.en.this-is-a-box", "lang": "en", "segments": [ { "text": "This", "role": "subject" }, { "text": " " }, { "text": "is", "role": "verb" }, { "text": " " }, { "text": "a", "role": "particle" }, { "text": " " }, { "text": "box", "role": "noun" }, { "text": "." } ], "translations": { "ar": "هذا صندوق.", "en": "This is a box." } },
+        { "id": "t.en.fox-in-box", "lang": "en", "segments": [ { "text": "The", "role": "particle" }, { "text": " " }, { "text": "fox", "role": "subject" }, { "text": " " }, { "text": "is", "role": "verb" }, { "text": " " }, { "text": "in", "role": "preposition" }, { "text": " " }, { "text": "the", "role": "particle" }, { "text": " " }, { "text": "box", "role": "noun" }, { "text": "." } ], "translations": { "ar": "الثعلب في الصندوق.", "en": "The fox is in the box." }, "note": { "ar": "في العربية لا نحتاج فعلًا هنا، أما في الإنجليزية فلا بد من is.", "en": "English needs 'is'." } },
+        { "id": "t.en.queen-zoo", "lang": "en", "segments": [ { "text": "The", "role": "particle" }, { "text": " " }, { "text": "queen", "role": "subject" }, { "text": " " }, { "text": "is", "role": "verb" }, { "text": " " }, { "text": "at", "role": "preposition" }, { "text": " " }, { "text": "the", "role": "particle" }, { "text": " " }, { "text": "zoo", "role": "place" }, { "text": "." } ], "translations": { "ar": "الملكة في حديقة الحيوان.", "en": "The queen is at the zoo." } }
+      ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "ar": "الاستماع", "en": "Listening" },
+      "exercises": [
+        { "id": "ae4.listen.fox", "type": "listen_choose", "skill": "listening", "prompt": { "ar": "استمع. أي كلمة سمعت؟", "en": "Listen. Which word?" },
+          "audio": { "text": "fox", "lang": "en" },
+          "options": [
+            { "id": "a", "text": "fox", "lang": "en" },
+            { "id": "b", "text": "box", "lang": "en", "why": { "ar": "box تبدأ بالباء. سمعتَ فاءً: f.", "en": "box starts with b." } }
+          ], "correct": "a", "explanation": { "ar": "fox = ثعلب.", "en": "fox." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "ar": "القراءة والكتابة", "en": "Reading and writing" },
+      "exercises": [
+        { "id": "ae4.read.qu", "type": "multiple_choice", "skill": "pronunciation", "stimulus": { "text": "queen", "lang": "en" },
+          "prompt": { "ar": "كيف يبدأ نطق هذه الكلمة؟", "en": "How does this word begin?" },
+          "options": [
+            { "id": "a", "text": "كو", "lang": "ar" },
+            { "id": "b", "text": "ق", "lang": "ar", "why": { "ar": "q الإنجليزية ليست قافًا حلقية؛ qu = كو.", "en": "Not ق." } },
+            { "id": "c", "text": "ك فقط", "lang": "ar", "why": { "ar": "بعد q يأتي صوت الواو: كو.", "en": "Followed by w." } }
+          ], "correct": "a", "explanation": { "ar": "queen = كوين.", "en": "queen = /kwiːn/." } },
+        { "id": "ae4.build.zoo", "type": "build", "skill": "writing", "unit": "letters", "lang": "en",
+          "prompt": { "ar": "اكتب «حديقة حيوان».", "en": "Write 'zoo'." },
+          "tiles": ["o", "z", "o", "s"], "answers": [["z", "o", "o"]],
+          "explanation": { "ar": "z + oo = zoo. وoo هنا ضمة طويلة.", "en": "zoo." } },
+        { "id": "ae4.type.box", "type": "type_answer", "skill": "writing", "mode": "transcribe", "lang": "en",
+          "stimulus": { "text": "📦", "lang": "und" },
+          "prompt": { "ar": "اكتب الكلمة الإنجليزية.", "en": "Write the English word." },
+          "answers": ["box", "a box"],
+          "nearMisses": [ { "answer": "boks", "why": { "ar": "صوت «كس» يُكتب بحرف واحد: x.", "en": "ks is written x." } } ],
+          "explanation": { "ar": "box = صندوق.", "en": "box." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "ar": "المحادثة", "en": "Speaking" },
+      "intro": { "ar": "اقرأ النص بصوت عالٍ وسجّل صوتك.", "en": "Read the text aloud and record." },
+      "prompts": [
+        { "text": "The fox is in the box.", "lang": "en", "translation": { "ar": "الثعلب في الصندوق.", "en": "The fox is in the box." } },
+        { "text": "The queen is at the zoo.", "lang": "en", "translation": { "ar": "الملكة في حديقة الحيوان.", "en": "The queen is at the zoo." } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "ar": "من العربية إلى الإنجليزية", "en": "Arabic → English" },
+      "exercises": [
+        { "id": "ae4.tt.fox", "type": "build", "skill": "translation", "unit": "words", "lang": "en",
+          "stimulus": { "text": "الثعلب في الصندوق.", "lang": "ar" },
+          "prompt": { "ar": "رتّب الكلمات.", "en": "Order the words." },
+          "tiles": ["box.", "The", "is", "the", "fox", "in"], "answers": [["The", "fox", "is", "in", "the", "box."]],
+          "explanation": { "ar": "The fox is in the box. لا تنسَ is.", "en": "Don't forget is." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "ar": "من الإنجليزية إلى العربية", "en": "English → Arabic" },
+      "exercises": [
+        { "id": "ae4.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "ar": "صِل.", "en": "Match." },
+          "pairs": [
+            { "left": { "text": "jam", "lang": "en" }, "right": { "text": "مربّى", "lang": "ar" } },
+            { "left": { "text": "job", "lang": "en" }, "right": { "text": "وظيفة", "lang": "ar" } },
+            { "left": { "text": "zero", "lang": "en" }, "right": { "text": "صفر", "lang": "ar" } },
+            { "left": { "text": "queen", "lang": "en" }, "right": { "text": "ملكة", "lang": "ar" } }
+          ], "explanation": { "ar": "jam مربّى، job وظيفة، zero صفر، queen ملكة.", "en": "jam, job, zero, queen." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "ar": "تقييم", "en": "Assessment" },
+      "exercises": [
+        { "id": "ae4.a.x", "type": "multiple_choice", "skill": "pronunciation", "prompt": { "ar": "كيف تُنطق x في box؟", "en": "How is x pronounced in box?" },
+          "options": [
+            { "id": "a", "text": "كس", "lang": "ar" },
+            { "id": "b", "text": "خ", "lang": "ar", "why": { "ar": "x الإنجليزية ليست خاءً.", "en": "Not خ." } },
+            { "id": "c", "text": "ز", "lang": "ar", "why": { "ar": "قد تُنطق ز في أول بعض الكلمات النادرة، لكن في box تُنطق «كس».", "en": "Only rarely z." } }
+          ], "correct": "a", "explanation": { "ar": "box = بوكس.", "en": "/ks/." } },
+        { "id": "ae4.a.q-tf", "type": "true_false", "skill": "letter_recognition", "prompt": { "ar": "صواب أم خطأ؟", "en": "True or false?" },
+          "statement": { "ar": "في الإنجليزية يأتي الحرف q دائمًا تقريبًا متبوعًا بالحرف u.", "en": "q is almost always followed by u." }, "answer": true,
+          "explanation": { "ar": "صواب: queen, quiz, question.", "en": "True." } },
+        { "id": "ae4.a.type-zero", "type": "type_answer", "skill": "writing", "mode": "translate_to_target", "lang": "en",
+          "stimulus": { "text": "صفر", "lang": "ar" },
+          "prompt": { "ar": "اكتب بالإنجليزية.", "en": "Write in English." },
+          "answers": ["zero", "0"],
+          "nearMisses": [ { "answer": "sero", "why": { "ar": "الحرف الأول z (زاي) لا s.", "en": "It starts with z." } } ],
+          "explanation": { "ar": "صفر = zero.", "en": "zero." } },
+        { "id": "ae4.a.reading", "type": "multiple_choice", "skill": "reading", "stimulus": { "text": "The fox is in the box.", "lang": "en" },
+          "prompt": { "ar": "أين الثعلب؟", "en": "Where is the fox?" },
+          "options": [
+            { "id": "a", "text": "في الصندوق", "lang": "ar" },
+            { "id": "b", "text": "في حديقة الحيوان", "lang": "ar", "why": { "ar": "حديقة الحيوان = zoo، وهي في جملة أخرى.", "en": "That is the other sentence." } },
+            { "id": "c", "text": "مع الملكة", "lang": "ar", "why": { "ar": "الجملة لا تذكر الملكة.", "en": "No queen here." } }
+          ], "correct": "a", "explanation": { "ar": "in the box = في الصندوق.", "en": "in the box." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "ar": "الخلاصة", "en": "Summary" },
+      "points": [
+        { "ar": "أحسنت: رأيت حروف الأبجدية الإنجليزية الستة والعشرين كلها.", "en": "All 26 letters done." },
+        { "ar": "j = ج، qu = كو، x = كس، z = ز.", "en": "j, qu, x, z." },
+        { "ar": "The fox is in the box: لا تنسَ is.", "en": "Don't forget is." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman içerik ekibi (yapay zekâ destekli taslak)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "Arapça üslup ve 'x kelime başında z' notu doğrulanmalı." }
+}

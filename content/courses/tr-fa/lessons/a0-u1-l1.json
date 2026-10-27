@@ -1,0 +1,136 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "tr-fa.a0.u1.l1", "courseId": "tr-fa", "version": 1, "level": "A0",
+  "title": { "tr": "Farsçaya ilk adım: tanıdık kelimeler", "en": "First steps: familiar words" },
+  "objective": { "tr": "Fars yazısının sağdan sola yazıldığını ve kısa ünlülerin yazılmadığını kavramak; ا ب پ ت د س ن و harfleriyle بابا، نان، دوست، دست gibi Türkçeden tanıdık kelimeleri okumak.", "en": "Understand RTL writing and unwritten short vowels; read familiar words." },
+  "outcomes": [
+    { "tr": "Farsçada uzun â, î, û'nun yazıldığını; kısa a, e, o'nun genellikle yazılmadığını bilirim.", "en": "I know which vowels are written." },
+    { "tr": "پ harfinin Arapçada olmayan, Farsçaya özgü bir harf olduğunu bilirim.", "en": "I know پ is Persian-specific." },
+    { "tr": "'abdest' kelimesinin âb (su) + dast (el) olduğunu açıklarım.", "en": "I can explain abdest = water + hand." }
+  ],
+  "estimatedMinutes": 20, "difficulty": 1, "prerequisites": [],
+  "targetLetters": ["fa-alef", "fa-b", "fa-p", "fa-t", "fa-d", "fa-s", "fa-n", "fa-v"],
+  "targetWords": ["fa.baba", "fa.nan", "fa.ab", "fa.dast", "fa.dust", "fa.bad", "fa.pa"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "tr": "Zaten bildiklerin", "en": "What you already know" },
+      "points": [
+        { "tr": "Türkçede yüzlerce Farsça kelime var: dost, baba, abdest, hafta, şehir, pazar... Farsça öğrenirken bunlar en büyük yardımcın olacak.", "en": "Turkish has hundreds of Persian loans." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "tr": "Fars yazısı", "en": "Persian script" },
+      "paragraphs": [
+        { "tr": "Farsça, Arap alfabesine dört harf eklenmiş bir alfabeyle (32 harf) sağdan sola yazılır: پ (p), چ (ç), ژ (j), گ (g). Bu harfler Arapçada yoktur.", "en": "32 letters, including Persian-only پ چ ژ گ." },
+        { "tr": "Uzun ünlüler harfle yazılır: ا / آ = â, ی = î, و = û. Kısa ünlüler (a, e, o) ise genellikle yazılmaz: دست yazılır, 'dast' okunur.", "en": "Long vowels written; short a, e, o usually not." },
+        { "tr": "Ses ipucu: Farsça uzun â, Türkçe 'a'dan daha arkada ve hafif yuvarlak dudakla söylenir (Türkçe kulağa a ile o arası). Kısa a ise Türkçe 'e'ye yakındır. Bu yüzden Farsça 'dast' (el) Türkçeye 'dest' olarak geçmiştir.", "en": "â is back and rounded; short a sounds like Turkish e." },
+        { "tr": "Güzel bir örnek: Türkçe 'abdest' = âb (su) + dast (el), yani 'el suyu'.", "en": "abdest = âb + dast." }
+      ],
+      "callout": { "tr": "Arapçayla farkı: Farsçada ک ve ی kullanılır (Arapça ك ve ي değil). Ayrıca و ünsüz olarak Türkçe 'v' gibi okunur.", "en": "Persian uses ک and ی; و is v." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "tr": "Harfler", "en": "Letters" },
+      "letters": [
+        { "letterId": "fa-alef", "relation": "different", "note": { "tr": "Uzun â (arka, hafif yuvarlak). Kelime başında uzun â için آ (medli elif) yazılır: آب. Sola bağlanmaz.", "en": "Long â; آ word-initially." }, "words": ["fa.baba", "fa.ab"] },
+        { "letterId": "fa-b", "relation": "same", "note": { "tr": "Türkçe 'b'. Altında bir nokta.", "en": "b." }, "words": ["fa.baba", "fa.bad"] },
+        { "letterId": "fa-p", "relation": "same", "note": { "tr": "Türkçe 'p'. Altında üç nokta. Farsçaya özgü.", "en": "p; Persian-specific." }, "words": ["fa.pa"] },
+        { "letterId": "fa-t", "relation": "same", "note": { "tr": "Türkçe 't'. Üstünde iki nokta.", "en": "t." }, "words": ["fa.dust", "fa.dast"] },
+        { "letterId": "fa-d", "relation": "same", "note": { "tr": "Türkçe 'd'. Sola bağlanmaz.", "en": "d; non-joining." }, "words": ["fa.dast", "fa.bad"] },
+        { "letterId": "fa-s", "relation": "same", "note": { "tr": "Türkçe 's'. Dişli gövde: س.", "en": "s." }, "words": ["fa.dust"] },
+        { "letterId": "fa-n", "relation": "same", "note": { "tr": "Türkçe 'n'.", "en": "n." }, "words": ["fa.nan"] },
+        { "letterId": "fa-v", "relation": "different", "note": { "tr": "Ünsüz olarak Türkçe 'v' (Arapçadaki w değil); ünlü olarak uzun û: دوست = dust.", "en": "v or long û." }, "words": ["fa.dust"] }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "tr": "Harflerden kelimeye", "en": "From letters to words" },
+      "intro": { "tr": "Sağdan sola oku. Yazılmayan kısa ünlüyü kelimeyi bilerek tamamlarsın.", "en": "Read right to left; supply the unwritten vowel." },
+      "words": [
+        { "entryId": "fa.baba", "letters": ["fa-b", "fa-alef", "fa-b", "fa-alef"], "note": { "tr": "Tamamen Türkçedeki gibi: bâbâ.", "en": "bâbâ." } },
+        { "entryId": "fa.dast", "letters": ["fa-d", "fa-s", "fa-t"], "note": { "tr": "Üç ünsüz; kısa a yazılmaz: d(a)st.", "en": "Short a unwritten." } },
+        { "entryId": "fa.dust", "letters": ["fa-d", "fa-v", "fa-s", "fa-t"], "note": { "tr": "و burada uzun û: dûst. Türkçedeki 'dost' eski okunuşu yansıtır.", "en": "و = û." } }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "tr": "Tanıdık kelimeler", "en": "Familiar words" },
+      "words": [
+        { "entryId": "fa.baba" }, { "entryId": "fa.nan" },
+        { "entryId": "fa.ab", "note": { "tr": "abdest = âb + dast.", "en": "abdest = âb + dast." } },
+        { "entryId": "fa.dast" }, { "entryId": "fa.dust" }, { "entryId": "fa.bad" }, { "entryId": "fa.pa" }
+      ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "tr": "Dinleme", "en": "Listening" },
+      "exercises": [
+        { "id": "tf1.listen.dast", "type": "listen_choose", "skill": "listening", "prompt": { "tr": "Dinle. Hangi kelime?", "en": "Listen. Which word?" },
+          "audio": { "text": "دست", "lang": "fa" },
+          "options": [
+            { "id": "a", "text": "دست", "lang": "fa" },
+            { "id": "b", "text": "دوست", "lang": "fa", "why": { "tr": "دوست 'dûst' okunur, uzun û ile. Duyduğun kısa a (Türkçe e'ye yakın) idi.", "en": "That is dust." } }
+          ], "correct": "a", "explanation": { "tr": "دست = dast = el.", "en": "hand." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "tr": "Okuma ve yazma", "en": "Reading and writing" },
+      "exercises": [
+        { "id": "tf1.read.p", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "tr": "Hangisi Farsçaya özgü 'p' harfi?", "en": "Which is the Persian p?" },
+          "options": [
+            { "id": "a", "text": "پ", "lang": "fa" },
+            { "id": "b", "text": "ب", "lang": "fa", "why": { "tr": "Tek nokta: ب (b).", "en": "One dot: b." } },
+            { "id": "c", "text": "ث", "lang": "fa", "why": { "tr": "Üç nokta ama üstte: ث (Farsçada s okunur).", "en": "Dots above: s." } }
+          ], "correct": "a", "explanation": { "tr": "پ: altta üç nokta.", "en": "پ: three dots below." } },
+        { "id": "tf1.translit.nan", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "fa-Latn",
+          "stimulus": { "text": "نان", "lang": "fa" }, "keyboard": ["â"],
+          "prompt": { "tr": "Latin harfleriyle yaz.", "en": "Write in Latin letters." },
+          "answers": ["nân", "nan", "naan"],
+          "explanation": { "tr": "ن + ا + ن = nân (ekmek).", "en": "nân." } },
+        { "id": "tf1.build.baba", "type": "build", "skill": "writing", "unit": "letters", "lang": "fa",
+          "prompt": { "tr": "'Baba' kelimesini yaz.", "en": "Write 'baba'." },
+          "tiles": ["ا", "ب", "پ", "ا", "ب"], "answers": [["ب", "ا", "ب", "ا"]],
+          "explanation": { "tr": "ب + ا + ب + ا = بابا. پ fazlalık.", "en": "بابا." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "tr": "Konuşma", "en": "Speaking" },
+      "intro": { "tr": "Dinle, kaydet, karşılaştır. Uzun â'yı Türkçe a'dan biraz daha arkadan söylemeye çalış.", "en": "Try a backer â." },
+      "prompts": [
+        { "text": "بابا — نان — آب", "lang": "fa", "translation": { "tr": "bâbâ — nân — âb", "en": "dad — bread — water" } },
+        { "text": "دست — دوست", "lang": "fa", "translation": { "tr": "dast (el) — dûst (arkadaş)", "en": "hand — friend" } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "tr": "Türkçeden Farsçaya", "en": "Turkish → Persian" },
+      "exercises": [
+        { "id": "tf1.tt.pa", "type": "multiple_choice", "skill": "translation", "stimulus": { "text": "ayak", "lang": "tr" },
+          "prompt": { "tr": "Farsça karşılığı hangisi?", "en": "Which Persian word?" },
+          "options": [
+            { "id": "a", "text": "پا", "lang": "fa" },
+            { "id": "b", "text": "با", "lang": "fa", "why": { "tr": "Tek noktalı ب ile 'bâ' okunur (ile anlamında bir edat).", "en": "That is bâ (with)." } },
+            { "id": "c", "text": "باد", "lang": "fa", "why": { "tr": "باد rüzgârdır.", "en": "باد = wind." } }
+          ], "correct": "a", "explanation": { "tr": "پا = pâ = ayak (Türkçe 'paça' ile ilişkili).", "en": "foot." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "tr": "Farsçadan Türkçeye", "en": "Persian → Turkish" },
+      "exercises": [
+        { "id": "tf1.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "tr": "Eşleştir.", "en": "Match." },
+          "pairs": [
+            { "left": { "text": "آب", "lang": "fa" }, "right": { "text": "su", "lang": "tr" } },
+            { "left": { "text": "دست", "lang": "fa" }, "right": { "text": "el", "lang": "tr" } },
+            { "left": { "text": "باد", "lang": "fa" }, "right": { "text": "rüzgâr", "lang": "tr" } },
+            { "left": { "text": "دوست", "lang": "fa" }, "right": { "text": "arkadaş", "lang": "tr" } }
+          ], "explanation": { "tr": "آب su, دست el, باد rüzgâr, دوست arkadaş.", "en": "water, hand, wind, friend." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "tr": "Değerlendirme", "en": "Assessment" },
+      "exercises": [
+        { "id": "tf1.a.abdest", "type": "multiple_choice", "skill": "vocabulary", "prompt": { "tr": "Türkçe 'abdest' hangi Farsça kelimelerden oluşur?", "en": "What is 'abdest' made of?" },
+          "options": [
+            { "id": "a", "text": "âb (su) + dast (el)", "lang": "tr" },
+            { "id": "b", "text": "âb (su) + dûst (arkadaş)", "lang": "tr", "why": { "tr": "dûst arkadaştır; abdestin ikinci yarısı 'el' anlamındaki dast'tır.", "en": "dust = friend." } },
+            { "id": "c", "text": "bâd (rüzgâr) + dast (el)", "lang": "tr", "why": { "tr": "İlk yarı 'âb' (su).", "en": "First half is âb." } }
+          ], "correct": "a", "explanation": { "tr": "abdest = âb + dast: el suyu.", "en": "water + hand." } },
+        { "id": "tf1.a.short", "type": "true_false", "skill": "reading", "prompt": { "tr": "Doğru mu, yanlış mı?", "en": "True or false?" },
+          "statement": { "tr": "Farsçada kısa a, e, o ünlüleri genellikle harfle yazılır.", "en": "Short a, e, o are usually written." }, "answer": false,
+          "explanation": { "tr": "Yanlış. Yalnızca uzun â, î, û harfle yazılır: دست = dast.", "en": "False." } },
+        { "id": "tf1.a.translit-dust", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "fa-Latn",
+          "stimulus": { "text": "دوست", "lang": "fa" }, "keyboard": ["â", "û", "î"],
+          "prompt": { "tr": "Latin harfleriyle yaz.", "en": "Write in Latin letters." },
+          "answers": ["dûst", "dust", "doust"],
+          "nearMisses": [ { "answer": "dast", "why": { "tr": "Bu 'el' (دست). Burada و var: uzun û.", "en": "There is a و: û." } } ],
+          "explanation": { "tr": "د + و (û) + س + ت = dûst (arkadaş).", "en": "dûst." } },
+        { "id": "tf1.a.ab", "type": "multiple_choice", "skill": "vocabulary", "stimulus": { "text": "آب", "lang": "fa" },
+          "prompt": { "tr": "Ne demek?", "en": "What does it mean?" },
+          "options": [
+            { "id": "a", "text": "su", "lang": "tr" },
+            { "id": "b", "text": "baba", "lang": "tr", "why": { "tr": "Baba بابا'dır.", "en": "Dad is بابا." } },
+            { "id": "c", "text": "ekmek", "lang": "tr", "why": { "tr": "Ekmek نان'dır.", "en": "Bread is نان." } }
+          ], "correct": "a", "explanation": { "tr": "آب = âb = su.", "en": "water." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "tr": "Özet", "en": "Summary" },
+      "points": [
+        { "tr": "Farsça sağdan sola yazılır; uzun â, î, û yazılır, kısa a, e, o genellikle yazılmaz.", "en": "Long vowels written, short ones not." },
+        { "tr": "پ (p) Farsçaya özgüdür; چ، ژ، گ de öyle.", "en": "پ چ ژ گ are Persian-specific." },
+        { "tr": "abdest = âb (su) + dast (el).", "en": "abdest = âb + dast." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman içerik ekibi (yapay zekâ destekli taslak)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "Farsça ünlü nitelikleri (â, kısa a), dost/dust ve paça etimolojisi, 'bâ' edatı çeldiricisi bir Farsça öğretmenince doğrulanmalı." }
+}

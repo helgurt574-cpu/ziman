@@ -1,0 +1,131 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "en-ckb.a0.u1.l1", "courseId": "en-ckb", "version": 1, "level": "A0",
+  "title": { "en": "Right to left: first letters" },
+  "objective": { "en": "Understand right-to-left, joined writing; tell joining from non-joining letters; read نان، دار، باش، ڕۆژ، ئاو." },
+  "outcomes": [
+    { "en": "I read Sorani from right to left." },
+    { "en": "I know that letters change shape depending on their position." },
+    { "en": "I know which letters never join the next one: ا د ر ڕ ز ژ و ۆ ە." },
+    { "en": "I can read nan, dar, baş, şar, řoj, aw." }
+  ],
+  "estimatedMinutes": 25, "difficulty": 2, "prerequisites": [],
+  "targetLetters": ["ckb-alif", "ckb-b", "ckb-n", "ckb-d", "ckb-r", "ckb-rr", "ckb-ss", "ckb-j", "ckb-o", "ckb-w", "ckb-hamza"],
+  "targetWords": ["ckb.nan", "ckb.dar", "ckb.bas", "ckb.sar", "ckb.roj", "ckb.aw", "ckb.rojbas"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "en": "Before we start" },
+      "points": [
+        { "en": "This is a new script, but almost every Sorani sound in this lesson exists in English." },
+        { "en": "Sorani (Central Kurdish) is related to Kurmanji but uses an Arabic-based alphabet." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "en": "Right to left, joined up" },
+      "paragraphs": [
+        { "en": "Sorani is written from right to left: the first letter of a word is on the right." },
+        { "en": "Letters are joined, like cursive handwriting. Most letters connect to the letter after them (to their left), so a letter can have up to four shapes: isolated, initial, medial and final." },
+        { "en": "A few letters only connect to the letter before them, never after: ا د ر ڕ ز ژ و ۆ ە. After them, the next letter starts fresh." },
+        { "en": "Good news compared with Arabic: Sorani writes its vowels with letters (ا = a, ۆ = o, و = u/w ...), so a written word tells you how to say it — except for one short vowel you will meet later." }
+      ],
+      "callout": { "en": "Tip: dots identify letters. ب has one dot below, ن one dot above, ش three dots above." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "en": "First letters" },
+      "letters": [
+        { "letterId": "ckb-alif", "relation": "similar", "note": { "en": "Long 'a' as in 'father'. Never joins to the left." }, "words": ["ckb.nan", "ckb.dar"] },
+        { "letterId": "ckb-b", "relation": "same", "note": { "en": "b. One dot below." }, "words": ["ckb.bas"] },
+        { "letterId": "ckb-n", "relation": "same", "note": { "en": "n. One dot above." }, "words": ["ckb.nan"] },
+        { "letterId": "ckb-d", "relation": "same", "note": { "en": "d. Non-joining." }, "words": ["ckb.dar"] },
+        { "letterId": "ckb-r", "relation": "different", "note": { "en": "A single tap, like the tt in American 'butter'. Non-joining." }, "words": ["ckb.dar", "ckb.sar"] },
+        { "letterId": "ckb-rr", "relation": "new", "note": { "en": "A rolled r, like Spanish 'perro'. Marked with a small v below." }, "words": ["ckb.roj"] },
+        { "letterId": "ckb-ss", "relation": "same", "note": { "en": "sh as in 'ship'. Three dots above." }, "words": ["ckb.bas", "ckb.sar"] },
+        { "letterId": "ckb-j", "relation": "same", "note": { "en": "The s in 'measure'. Non-joining." }, "words": ["ckb.roj"] },
+        { "letterId": "ckb-o", "relation": "similar", "note": { "en": "A pure 'oh' (no w-glide). و with a small v on top." }, "words": ["ckb.roj"] },
+        { "letterId": "ckb-w", "relation": "same", "note": { "en": "w as in 'water', or the vowel 'u'. Non-joining." }, "words": ["ckb.aw"] },
+        { "letterId": "ckb-hamza", "relation": "new", "note": { "en": "Written before a word that begins with a vowel; hardly heard. ئاو = aw." }, "words": ["ckb.aw"] }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "en": "How letters join" },
+      "intro": { "en": "Each word broken into letters. Start reading on the right." },
+      "words": [
+        { "entryId": "ckb.nan", "letters": ["ckb-n", "ckb-alif", "ckb-n"], "note": { "en": "ا never joins left, so the second ن stands alone." } },
+        { "entryId": "ckb.dar", "letters": ["ckb-d", "ckb-alif", "ckb-r"], "note": { "en": "All three letters are non-joining." } },
+        { "entryId": "ckb.aw", "letters": ["ckb-hamza", "ckb-alif", "ckb-w"], "note": { "en": "Starts with a vowel, so ئ comes first." } }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "en": "First words" },
+      "words": [ { "entryId": "ckb.nan" }, { "entryId": "ckb.dar" }, { "entryId": "ckb.bas" }, { "entryId": "ckb.sar" }, { "entryId": "ckb.roj" }, { "entryId": "ckb.aw" }, { "entryId": "ckb.rojbas", "note": { "en": "day + good: a greeting." } } ] },
+    { "id": "sentences", "type": "sentences", "slot": "sentences", "title": { "en": "A first phrase" },
+      "sentences": [
+        { "id": "s.en-ckb.rojbas", "lang": "ckb", "segments": [ { "text": "ڕۆژباش", "role": "other" } ], "translations": { "en": "Good morning / good day (řojbaş)" } }
+      ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "en": "Listening" },
+      "exercises": [
+        { "id": "ec1.listen.nan", "type": "listen_choose", "skill": "listening", "prompt": { "en": "Listen. Which word?" },
+          "audio": { "text": "نان", "lang": "ckb" },
+          "options": [
+            { "id": "a", "text": "نان", "lang": "ckb" },
+            { "id": "b", "text": "دار", "lang": "ckb", "why": { "en": "That is 'dar' (tree)." } }
+          ], "correct": "a", "explanation": { "en": "نان = nan = bread." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "en": "Reading and writing" },
+      "exercises": [
+        { "id": "ec1.read.nan", "type": "multiple_choice", "skill": "reading", "prompt": { "en": "Which one spells 'nan' (bread)?" },
+          "options": [
+            { "id": "a", "text": "نان", "lang": "ckb" },
+            { "id": "b", "text": "بان", "lang": "ckb", "why": { "en": "The first letter has its dot below: ب = b ('ban')." } },
+            { "id": "c", "text": "نەن", "lang": "ckb", "why": { "en": "ە is a short 'e', not 'a'." } }
+          ], "correct": "a", "explanation": { "en": "ن + ا + ن." } },
+        { "id": "ec1.translit.bas", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "ckb-Latn",
+          "stimulus": { "text": "باش", "lang": "ckb" },
+          "prompt": { "en": "Write it in Latin letters." },
+          "answers": ["baş", "bash"],
+          "nearMisses": [ { "answer": "bas", "why": { "en": "Three dots above: ش = sh, not s." } } ],
+          "explanation": { "en": "ب (b) + ا (a) + ش (sh) = baş = good." } },
+        { "id": "ec1.build.nan", "type": "build", "skill": "writing", "unit": "letters", "lang": "ckb",
+          "prompt": { "en": "Tap the letters in order to write 'nan'. The first letter you tap appears on the right." },
+          "tiles": ["ا", "ن", "ب", "ن"], "answers": [["ن", "ا", "ن"]],
+          "explanation": { "en": "ن + ا + ن; the joined shapes form automatically." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "en": "Speaking" },
+      "intro": { "en": "If your device has no verified Sorani voice, use the Latin transliteration and record yourself." },
+      "prompts": [ { "text": "ڕۆژباش", "lang": "ckb", "translation": { "en": "řojbaş — good morning (roll the r)" } } ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "en": "Sorani → English" },
+      "exercises": [
+        { "id": "ec1.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "en": "Match." },
+          "pairs": [
+            { "left": { "text": "ئاو", "lang": "ckb" }, "right": { "text": "water", "lang": "en" } },
+            { "left": { "text": "شار", "lang": "ckb" }, "right": { "text": "city", "lang": "en" } },
+            { "left": { "text": "ڕۆژ", "lang": "ckb" }, "right": { "text": "day", "lang": "en" } },
+            { "left": { "text": "دار", "lang": "ckb" }, "right": { "text": "tree", "lang": "en" } }
+          ], "explanation": { "en": "water, city, day, tree." } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "en": "English → Sorani" },
+      "exercises": [
+        { "id": "ec1.tt.tree", "type": "type_answer", "skill": "writing", "mode": "translate_to_target", "lang": "ckb",
+          "stimulus": { "text": "tree", "lang": "en" }, "keyboard": ["ا", "ب", "د", "ر", "ڕ", "ن", "ش", "ژ", "و", "ۆ", "ئ"],
+          "prompt": { "en": "Write it in Sorani (use the on-screen letters)." },
+          "answers": ["دار"],
+          "explanation": { "en": "د + ا + ر = دار." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "en": "Assessment" },
+      "exercises": [
+        { "id": "ec1.a.dir", "type": "true_false", "skill": "reading", "prompt": { "en": "True or false?" },
+          "statement": { "en": "The first letter of a Sorani word is on the left." }, "answer": false,
+          "explanation": { "en": "False: Sorani runs right to left." } },
+        { "id": "ec1.a.join", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "en": "Which letter joins the letter after it?" },
+          "options": [
+            { "id": "a", "text": "ب", "lang": "ckb" },
+            { "id": "b", "text": "د", "lang": "ckb", "why": { "en": "د never joins left." } },
+            { "id": "c", "text": "ا", "lang": "ckb", "why": { "en": "ا never joins left." } }
+          ], "correct": "a", "explanation": { "en": "ب joins on both sides." } },
+        { "id": "ec1.a.roj", "type": "multiple_choice", "skill": "vocabulary", "stimulus": { "text": "ڕۆژ", "lang": "ckb" },
+          "prompt": { "en": "What does it mean?" },
+          "options": [
+            { "id": "a", "text": "day", "lang": "en" },
+            { "id": "b", "text": "night", "lang": "en", "why": { "en": "Night is شەو (şew)." } },
+            { "id": "c", "text": "road", "lang": "en", "why": { "en": "Road is ڕێ (řê)." } }
+          ], "correct": "a", "explanation": { "en": "ڕۆژ = řoj = day, sun." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "en": "Summary" },
+      "points": [
+        { "en": "Right to left; letters join." },
+        { "en": "Non-joining: ا د ر ڕ ز ژ و ۆ ە." },
+        { "en": "Vowels are written; initial vowels take ئ." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman content team (AI-assisted draft)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "Distractors بان and ڕێ and the English pronunciation analogies need review by a Sorani teacher." }
+}

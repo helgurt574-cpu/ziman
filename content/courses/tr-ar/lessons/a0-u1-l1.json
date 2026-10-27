@@ -1,0 +1,137 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "tr-ar.a0.u1.l1", "courseId": "tr-ar", "version": 1, "level": "A0",
+  "title": { "tr": "İlk harfler ve harekeler", "en": "First letters and vowel marks" },
+  "objective": { "tr": "Arapçanın sağdan sola, bitişik yazıldığını ve kısa ünlülerin hareke ile gösterildiğini kavramak; ا ب ت ث ن ي و harfleriyle بَاب، بَيْت، بِنْت، تُوت gibi kelimeleri okumak.", "en": "Understand RTL joined writing and harakat; read first words with ا ب ت ث ن ي و." },
+  "outcomes": [
+    { "tr": "Üstün (fetha), esre (kesra), ötre (damme) ve cezm (sükûn) işaretlerini tanırım.", "en": "I recognise fatha, kasra, damma and sukun." },
+    { "tr": "ب، ت، ث، ن، ي harflerini noktalarından ayırt ederim.", "en": "I tell ب ت ث ن ي apart by their dots." },
+    { "tr": "ث sesinin Türkçede 's' olarak söylendiğini, Arapçada ise İngilizce 'think'teki gibi olduğunu bilirim.", "en": "I know ث is /θ/." },
+    { "tr": "بَاب، بَيْت، بِنْت، تُوت، ثَوْب، نُور kelimelerini okurum.", "en": "I can read the lesson's words." }
+  ],
+  "estimatedMinutes": 25, "difficulty": 2, "prerequisites": [],
+  "targetLetters": ["ar-alif", "ar-b", "ar-t", "ar-th", "ar-n", "ar-y", "ar-w"],
+  "targetWords": ["ar.bab", "ar.bayt", "ar.bint", "ar.tut", "ar.thawb", "ar.nur"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "tr": "Zaten bildiklerin", "en": "What you already know" },
+      "points": [
+        { "tr": "Türkçede binlerce Arapça kökenli kelime var: kitap, kalem, nur, dut, beyit... Bunlar Arapça kelimeleri tanımana yardım edecek.", "en": "Turkish has thousands of Arabic loans." },
+        { "tr": "Kur'an okumayı öğrenmiş olanlar üstün, esre, ötre adlarını bilir; bu derste aynı işaretleri Modern Standart Arapça için kullanıyoruz.", "en": "Many Turkish speakers know the harakat names." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "tr": "Arap yazısı nasıl çalışır?", "en": "How Arabic script works" },
+      "paragraphs": [
+        { "tr": "Arapça sağdan sola ve bitişik yazılır. Harflerin çoğu kendinden sonraki harfe bağlanır; ا، د، ذ، ر، ز، و ise soldaki harfe bağlanmaz.", "en": "RTL and joined; six letters never join left." },
+        { "tr": "En önemli fark: Arapçada kısa ünlüler genellikle yazılmaz. Gazetelerde 'بنت' yazar, okur onu 'bint' diye okumayı bilir. Öğrenciler için kısa ünlüler harfin üstüne ya da altına konan harekelerle gösterilir.", "en": "Short vowels are usually unwritten; learners' texts mark them." },
+        { "tr": "Harekeler: üstün (fetha) ـَ = a, esre (kesra) ـِ = i, ötre (damme) ـُ = u, cezm (sükûn) ـْ = ünlü yok. Uzun ünlüler harfle yazılır: ا = ā, ي = ī, و = ū.", "en": "Fatha a, kasra i, damma u, sukun none; long vowels ا ي و." },
+        { "tr": "Soranî ve Farsçadan farkı: Soranî ünlüleri harfle yazar; Arapça ve Farsça ise kısa ünlüleri çoğu zaman yazmaz.", "en": "Unlike Sorani, Arabic leaves short vowels unwritten." }
+      ],
+      "callout": { "tr": "Noktalar harfi belirler: ب (altta 1), ت (üstte 2), ث (üstte 3), ن (üstte 1), ي (altta 2). Çıplak gövde aynıdır!", "en": "The dots identify the letter." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "tr": "Harfler", "en": "Letters" },
+      "letters": [
+        { "letterId": "ar-alif", "relation": "different", "note": { "tr": "Uzun ā sesi ya da hemzenin taşıyıcısı. Sola bağlanmaz: بَاب.", "en": "Long ā; non-joining." }, "words": ["ar.bab"] },
+        { "letterId": "ar-b", "relation": "same", "note": { "tr": "Türkçe 'b'. Altında bir nokta.", "en": "b; one dot below." }, "words": ["ar.bab", "ar.bint"] },
+        { "letterId": "ar-t", "relation": "same", "note": { "tr": "Türkçe 't'. Üstünde iki nokta.", "en": "t; two dots above." }, "words": ["ar.tut"] },
+        { "letterId": "ar-th", "relation": "new", "note": { "tr": "Dil ucu dişlerin arasında: İngilizce 'think'teki th. Türkçede 's' olarak söylenir (sevap, sabit, misal); Arapçada s ile karıştırma.", "en": "/θ/; Turkish renders it as s." }, "words": ["ar.thawb"] },
+        { "letterId": "ar-n", "relation": "same", "note": { "tr": "Türkçe 'n'. Üstünde bir nokta.", "en": "n; one dot above." }, "words": ["ar.nur", "ar.bint"] },
+        { "letterId": "ar-y", "relation": "similar", "note": { "tr": "Ünsüz olarak 'y' (بَيْت = bayt), uzun ünlü olarak 'ī'. Altında iki nokta.", "en": "y or long ī." }, "words": ["ar.bayt"] },
+        { "letterId": "ar-w", "relation": "different", "note": { "tr": "Ünsüz olarak 'w' (Türkçe v değil!), uzun ünlü olarak 'ū': نُور = nūr. Sola bağlanmaz.", "en": "w or long ū." }, "words": ["ar.nur", "ar.thawb"] }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "tr": "Harflerden kelimeye", "en": "From letters to words" },
+      "intro": { "tr": "Sağdan sola oku. Harekeler harf sayılmaz; harfin üstünde ya da altında dururlar.", "en": "Read right to left; harakat are not letters." },
+      "words": [
+        { "entryId": "ar.bab", "letters": ["ar-b", "ar-alif", "ar-b"], "note": { "tr": "ب + ا + ب: ا sola bağlanmadığı için son ب ayrı durur. 'bāb' = kapı (Bâbıâli).", "en": "b + ā + b." } },
+        { "entryId": "ar.bint", "letters": ["ar-b", "ar-n", "ar-t"], "note": { "tr": "Üç ünsüz, bir esre, bir cezm: bi-n-t. Hiç ünlü harfi yok!", "en": "Three consonants, one kasra." } },
+        { "entryId": "ar.tut", "letters": ["ar-t", "ar-w", "ar-t"], "note": { "tr": "Ortadaki و uzun ū: tūt (dut).", "en": "و = ū." } }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "tr": "İlk kelimeler", "en": "First words" },
+      "words": [
+        { "entryId": "ar.bab" }, { "entryId": "ar.bayt", "note": { "tr": "Türkçe 'beyit' (şiir) aynı kelimedir; asıl anlamı ev.", "en": "Cf. beyit." } },
+        { "entryId": "ar.bint" }, { "entryId": "ar.tut" }, { "entryId": "ar.thawb" },
+        { "entryId": "ar.nur", "note": { "tr": "Türkçe 'nur' ile aynı.", "en": "Same as Turkish nur." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "tr": "Okuma ve yazma", "en": "Reading and writing" },
+      "exercises": [
+        { "id": "ta1.read.dots", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "tr": "Hangisi 't' harfi?", "en": "Which letter is t?" },
+          "options": [
+            { "id": "a", "text": "ت", "lang": "ar" },
+            { "id": "b", "text": "ث", "lang": "ar", "why": { "tr": "Üç nokta: ث (th). t'nin iki noktası vardır.", "en": "Three dots: th." } },
+            { "id": "c", "text": "ب", "lang": "ar", "why": { "tr": "Nokta altta: ب (b).", "en": "Dot below: b." } },
+            { "id": "d", "text": "ن", "lang": "ar", "why": { "tr": "Tek nokta üstte ve gövde daha derin: ن (n).", "en": "One dot above: n." } }
+          ], "correct": "a", "explanation": { "tr": "ت: üstte iki nokta.", "en": "ت: two dots above." } },
+        { "id": "ta1.read.harakat", "type": "multiple_choice", "skill": "reading", "stimulus": { "text": "بِ", "lang": "ar" },
+          "prompt": { "tr": "Bu hece nasıl okunur?", "en": "How is this syllable read?" },
+          "options": [
+            { "id": "a", "text": "bi", "lang": "tr" },
+            { "id": "b", "text": "ba", "lang": "tr", "why": { "tr": "'ba' için işaret harfin üstünde olurdu (üstün): بَ.", "en": "ba would be بَ." } },
+            { "id": "c", "text": "bu", "lang": "tr", "why": { "tr": "'bu' için harfin üstünde küçük bir و biçimi olurdu (ötre): بُ.", "en": "bu would be بُ." } }
+          ], "correct": "a", "explanation": { "tr": "Harfin altındaki çizgi esredir (kesra): i.", "en": "Kasra = i." } },
+        { "id": "ta1.translit.bayt", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "ar-Latn",
+          "stimulus": { "text": "بَيْت", "lang": "ar" },
+          "prompt": { "tr": "Latin harfleriyle nasıl okunduğunu yaz.", "en": "Write how it is read in Latin letters." },
+          "answers": ["bayt", "beyt", "bait"],
+          "nearMisses": [ { "answer": "bit", "why": { "tr": "ي'nin üstünde cezm var: burada ünlü değil, 'y' ünsüzüdür. Önündeki üstün 'a' sesini verir: ba-y-t.", "en": "ي with sukun is a consonant." } } ],
+          "explanation": { "tr": "بَ (ba) + يْ (y) + ت (t) = bayt (ev).", "en": "bayt." } },
+        { "id": "ta1.build.bab", "type": "build", "skill": "writing", "unit": "letters", "lang": "ar",
+          "prompt": { "tr": "'Kapı' kelimesini harflerle yaz: bāb.", "en": "Write 'door': bāb." },
+          "tiles": ["ا", "ب", "ت", "ب"], "answers": [["ب", "ا", "ب"]],
+          "explanation": { "tr": "ب + ا + ب = باب. ت fazlalık.", "en": "باب." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "tr": "Konuşma", "en": "Speaking" },
+      "intro": { "tr": "Cihazında doğrulanmış bir Arapça ses yoksa örnek çalınamaz; Latin okunuşu kullanarak kendini kaydet. Özellikle ث'yi s'den ayırmaya çalış.", "en": "Use the transliteration if no Arabic voice is available." },
+      "prompts": [
+        { "text": "ثَوْب — سَوْط", "lang": "ar", "translation": { "tr": "thawb (giysi, dil dişler arasında) — sawṭ (kırbaç, düz s)", "en": "th vs s" } },
+        { "text": "بَيْت — بِنْت", "lang": "ar", "translation": { "tr": "bayt (ev) — bint (kız)", "en": "house — girl" } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "tr": "Türkçeden Arapçaya", "en": "Turkish → Arabic" },
+      "exercises": [
+        { "id": "ta1.tt.nur", "type": "multiple_choice", "skill": "translation", "stimulus": { "text": "ışık (nur)", "lang": "tr" },
+          "prompt": { "tr": "Arapça yazılışı hangisi?", "en": "Which is the Arabic spelling?" },
+          "options": [
+            { "id": "a", "text": "نُور", "lang": "ar" },
+            { "id": "b", "text": "نُون", "lang": "ar", "why": { "tr": "Son harf ن: 'nūn' (n harfinin adı).", "en": "That is nūn." } },
+            { "id": "c", "text": "بُور", "lang": "ar", "why": { "tr": "İlk harfin noktası altta: ب (b).", "en": "First letter is b." } }
+          ], "correct": "a", "explanation": { "tr": "ن + و + ر = نور (nūr).", "en": "nūr." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "tr": "Arapçadan Türkçeye", "en": "Arabic → Turkish" },
+      "exercises": [
+        { "id": "ta1.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "tr": "Eşleştir.", "en": "Match." },
+          "pairs": [
+            { "left": { "text": "بَاب", "lang": "ar" }, "right": { "text": "kapı", "lang": "tr" } },
+            { "left": { "text": "بَيْت", "lang": "ar" }, "right": { "text": "ev", "lang": "tr" } },
+            { "left": { "text": "بِنْت", "lang": "ar" }, "right": { "text": "kız", "lang": "tr" } },
+            { "left": { "text": "تُوت", "lang": "ar" }, "right": { "text": "dut", "lang": "tr" } }
+          ], "explanation": { "tr": "بَاب kapı, بَيْت ev, بِنْت kız, تُوت dut.", "en": "door, house, girl, mulberry." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "tr": "Değerlendirme", "en": "Assessment" },
+      "exercises": [
+        { "id": "ta1.a.short", "type": "true_false", "skill": "reading", "prompt": { "tr": "Doğru mu, yanlış mı?", "en": "True or false?" },
+          "statement": { "tr": "Arapça gazete ve kitaplarda kısa ünlüler genellikle harekeyle yazılır.", "en": "Newspapers usually mark short vowels." }, "answer": false,
+          "explanation": { "tr": "Yanlış. Günlük metinlerde harekeler çoğunlukla yazılmaz; öğrenci metinlerinde ve Kur'an'da yazılır.", "en": "False." } },
+        { "id": "ta1.a.th", "type": "multiple_choice", "skill": "pronunciation", "prompt": { "tr": "ث harfi Modern Standart Arapçada nasıl okunur?", "en": "How is ث pronounced in MSA?" },
+          "options": [
+            { "id": "a", "text": "İngilizce 'think'teki th gibi", "lang": "tr" },
+            { "id": "b", "text": "Türkçe s gibi", "lang": "tr", "why": { "tr": "Türkçe alıntılarda (sevap, sabit) s olur, ama Arapçada ث ile س ayrı seslerdir.", "en": "Only in Turkish loans." } },
+            { "id": "c", "text": "Türkçe t gibi", "lang": "tr", "why": { "tr": "Bazı Arapça konuşma lehçelerinde t'ye yaklaşır, ama standart Arapçada th'dir.", "en": "Some dialects; not MSA." } }
+          ], "correct": "a", "explanation": { "tr": "ث = /θ/.", "en": "/θ/." } },
+        { "id": "ta1.a.bint", "type": "multiple_choice", "skill": "vocabulary", "stimulus": { "text": "بِنْت", "lang": "ar" },
+          "prompt": { "tr": "Ne demek?", "en": "What does it mean?" },
+          "options": [
+            { "id": "a", "text": "kız", "lang": "tr" },
+            { "id": "b", "text": "ev", "lang": "tr", "why": { "tr": "Ev بَيْت'tir: ortasında ي var.", "en": "House is بيت." } },
+            { "id": "c", "text": "kapı", "lang": "tr", "why": { "tr": "Kapı بَاب'tır: ortasında ا var.", "en": "Door is باب." } }
+          ], "correct": "a", "explanation": { "tr": "بِنْت = bint = kız.", "en": "girl." } },
+        { "id": "ta1.a.translit-tut", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "ar-Latn",
+          "stimulus": { "text": "تُوت", "lang": "ar" }, "keyboard": ["ā", "ī", "ū"],
+          "prompt": { "tr": "Latin harfleriyle yaz.", "en": "Write in Latin letters." },
+          "answers": ["tūt", "tut", "tuut"],
+          "explanation": { "tr": "ت (t) + و (ū) + ت (t) = tūt (dut).", "en": "tūt." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "tr": "Özet", "en": "Summary" },
+      "points": [
+        { "tr": "Arapça sağdan sola, bitişik yazılır; kısa ünlüler genellikle yazılmaz.", "en": "RTL; short vowels usually unwritten." },
+        { "tr": "Üstün = a, esre = i, ötre = u, cezm = ünlüsüz. Uzun ünlüler: ا ي و.", "en": "Harakat summary." },
+        { "tr": "Noktalar harfi belirler: ب ت ث ن ي.", "en": "Dots identify letters." },
+        { "tr": "ث = th (Türkçede s olarak geçer).", "en": "ث = th." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman içerik ekibi (yapay zekâ destekli taslak)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "Harekeli yazımlar, ثوب/سوط karşılaştırması, lehçe notu ve Latin harf çevirileri bir Arapça öğretmenince doğrulanmalı." }
+}

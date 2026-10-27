@@ -1,0 +1,148 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "en-tr.a0.u1.l1", "courseId": "en-tr", "version": 1, "level": "A0",
+  "title": { "en": "Six special letters: ç ş ğ ı ö ü" },
+  "objective": { "en": "Learn the Turkish letters English doesn't have, the two different i's, and the letters that sound different from English (c, j); read your first words." },
+  "outcomes": [
+    { "en": "I can read ç (ch), ş (sh) and c (j)." },
+    { "en": "I know that ğ is silent and lengthens the vowel before it." },
+    { "en": "I can tell ı (dotless) from i (dotted), including their capitals I and İ." },
+    { "en": "I can produce ö and ü with rounded lips." }
+  ],
+  "estimatedMinutes": 20, "difficulty": 1, "prerequisites": [],
+  "targetLetters": ["tr-c", "tr-cc", "tr-ss", "tr-gg", "tr-idotless", "tr-i", "tr-oe", "tr-ue", "tr-j"],
+  "targetWords": ["tr.cay", "tr.cam", "tr.gun", "tr.goz", "tr.sut", "tr.isik", "tr.kiz", "tr.dag", "tr.gunaydin"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "en": "What you already know" },
+      "points": [
+        { "en": "Turkish uses the Latin alphabet: 29 letters, no q, w or x." },
+        { "en": "Turkish spelling is phonetic — once you know the letters, you can read any word aloud." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "en": "Where English readers go wrong" },
+      "paragraphs": [
+        { "en": "Two familiar letters do unfamiliar jobs: c is always the j-sound of 'jam' (cam = glass), and j is the s of 'measure' (rare, mostly in French loans)." },
+        { "en": "Two letters with a hook make English digraph sounds: ç = 'ch' (çay = tea) and ş = 'sh' (ışık = light)." },
+        { "en": "Turkish has two i's. Dotted i is the 'ee' of 'see' (capital İ, with a dot!). Dotless ı is a sound English lacks: say 'ee' but pull your tongue back and keep your lips spread — close to the vowel in the second syllable of 'roses' (capital I)." },
+        { "en": "ö and ü are rounded front vowels, as in German: say 'eh' (ö) or 'ee' (ü) while rounding your lips as for 'oh'/'oo'. ğ ('soft g') is not pronounced: it lengthens the vowel before it — dağ (mountain) ≈ 'daa'." }
+      ],
+      "callout": { "en": "Capitals matter: İstanbul has a dotted capital İ. Writing 'Istanbul' turns the first vowel into ı." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "en": "The special letters" },
+      "letters": [
+        { "letterId": "tr-c", "relation": "different", "note": { "en": "Always like j in 'jam': cam (glass)." }, "words": ["tr.cam"] },
+        { "letterId": "tr-cc", "relation": "similar", "note": { "en": "Like ch in 'church': çay (tea)." }, "words": ["tr.cay"] },
+        { "letterId": "tr-ss", "relation": "similar", "note": { "en": "Like sh in 'ship': ışık (light)." }, "words": ["tr.isik"] },
+        { "letterId": "tr-j", "relation": "different", "note": { "en": "Like s in 'measure'; rare." }, "words": [] },
+        { "letterId": "tr-gg", "relation": "new", "note": { "en": "Silent; lengthens the previous vowel: dağ ≈ 'daa'. Never starts a word." }, "words": ["tr.dag"] },
+        { "letterId": "tr-idotless", "relation": "new", "note": { "en": "Unrounded, back 'i' — no English equivalent: kız (girl). Capital: I." }, "words": ["tr.kiz", "tr.isik"] },
+        { "letterId": "tr-i", "relation": "similar", "note": { "en": "Like 'ee' in 'see' but short. Capital: İ (with the dot)." }, "words": [] },
+        { "letterId": "tr-oe", "relation": "new", "note": { "en": "Say 'e' with rounded lips: göz (eye)." }, "words": ["tr.goz"] },
+        { "letterId": "tr-ue", "relation": "new", "note": { "en": "Say 'ee' with rounded lips: gün (day), süt (milk)." }, "words": ["tr.gun", "tr.sut"] }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "en": "From letters to words" },
+      "intro": { "en": "Read letter by letter, then the whole word." },
+      "words": [
+        { "entryId": "tr.isik", "letters": ["tr-idotless", "tr-ss", "tr-idotless", "tr-k"], "note": { "en": "Two dotless ı's and a 'sh'." } },
+        { "entryId": "tr.dag", "letters": ["tr-d", "tr-a", "tr-gg"], "note": { "en": "ğ is written but not heard: 'daa'." } },
+        { "entryId": "tr.cay", "letters": ["tr-cc", "tr-a", "tr-y"], "note": { "en": "'chai' — the drink English borrowed!" } }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "en": "First words" },
+      "words": [
+        { "entryId": "tr.cay" }, { "entryId": "tr.cam", "note": { "en": "c = j-sound: 'jahm'." } }, { "entryId": "tr.gun" }, { "entryId": "tr.goz" },
+        { "entryId": "tr.sut" }, { "entryId": "tr.isik" }, { "entryId": "tr.kiz" }, { "entryId": "tr.dag" },
+        { "entryId": "tr.gunaydin", "note": { "en": "gün (day) + aydın (bright): 'good morning'." } }
+      ] },
+    { "id": "sentences", "type": "sentences", "slot": "sentences", "title": { "en": "First sentences" },
+      "sentences": [
+        { "id": "s.en-tr.gunaydin", "lang": "tr", "segments": [ { "text": "Günaydın", "role": "other" }, { "text": "!" } ], "translations": { "en": "Good morning!" } },
+        { "id": "s.en-tr.bu-cay", "lang": "tr", "segments": [ { "text": "Bu", "role": "subject" }, { "text": " " }, { "text": "çay", "role": "noun" }, { "text": "." } ], "translations": { "en": "This is tea." }, "literal": { "en": "this tea" }, "note": { "en": "No word for 'is' and no 'a' — Turkish can simply put the two words side by side." } }
+      ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "en": "Listening" },
+      "exercises": [
+        { "id": "et1.listen.kiz", "type": "listen_choose", "skill": "listening", "prompt": { "en": "Listen. Which spelling matches?" },
+          "audio": { "text": "kız", "lang": "tr" },
+          "options": [
+            { "id": "a", "text": "kız", "lang": "tr" },
+            { "id": "b", "text": "kiz", "lang": "tr", "why": { "en": "Dotted i would sound like 'ee'. You heard the dotless ı." } }
+          ], "correct": "a", "explanation": { "en": "kız = girl." } },
+        { "id": "et1.listen.gun", "type": "listen_choose", "skill": "listening", "prompt": { "en": "Listen. Which word?" },
+          "audio": { "text": "gün", "lang": "tr" },
+          "options": [
+            { "id": "a", "text": "gün", "lang": "tr" },
+            { "id": "b", "text": "gun", "lang": "tr", "why": { "en": "u would be 'oo' with no 'ee' quality. You heard ü (rounded 'ee')." } }
+          ], "correct": "a", "explanation": { "en": "gün = day." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "en": "Reading and writing" },
+      "exercises": [
+        { "id": "et1.read.cam", "type": "multiple_choice", "skill": "letter_recognition", "stimulus": { "text": "cam", "lang": "tr" },
+          "prompt": { "en": "How is this Turkish word pronounced?" },
+          "options": [
+            { "id": "a", "text": "like 'jahm'", "lang": "en" },
+            { "id": "b", "text": "like English 'cam'", "lang": "en", "why": { "en": "Turkish c is always the j-sound." } },
+            { "id": "c", "text": "like 'chahm'", "lang": "en", "why": { "en": "That would be spelled çam (which means 'pine')." } }
+          ], "correct": "a", "explanation": { "en": "cam = /dʒam/ = glass." } },
+        { "id": "et1.type.cay", "type": "type_answer", "skill": "writing", "mode": "transcribe", "lang": "tr",
+          "stimulus": { "text": "🍵", "lang": "und" }, "keyboard": ["ç", "ş", "ğ", "ı", "ö", "ü", "İ"],
+          "prompt": { "en": "Write the Turkish word (sounds like 'chai')." },
+          "answers": ["çay"],
+          "nearMisses": [ { "answer": "chay", "why": { "en": "Turkish writes 'ch' with one letter: ç." } }, { "answer": "cay", "why": { "en": "c would be the j-sound. Use ç." } } ],
+          "explanation": { "en": "çay = tea." } },
+        { "id": "et1.build.goz", "type": "build", "skill": "writing", "unit": "letters", "lang": "tr",
+          "prompt": { "en": "Spell the word for 'eye'." },
+          "tiles": ["z", "o", "g", "ö"], "answers": [["g", "ö", "z"]],
+          "explanation": { "en": "g + ö + z = göz. Without the dots it would be a different vowel." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "en": "Speaking" },
+      "intro": { "en": "Listen, record yourself and compare. No automatic score is given." },
+      "prompts": [
+        { "text": "Günaydın!", "lang": "tr", "translation": { "en": "Good morning!" } },
+        { "text": "kız — ışık — göz — süt", "lang": "tr", "translation": { "en": "girl — light — eye — milk" } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "en": "English → Turkish" },
+      "exercises": [
+        { "id": "et1.tt.morning", "type": "type_answer", "skill": "translation", "mode": "translate_to_target", "lang": "tr",
+          "stimulus": { "text": "Good morning!", "lang": "en" }, "keyboard": ["ç", "ş", "ğ", "ı", "ö", "ü"],
+          "prompt": { "en": "Translate into Turkish." },
+          "answers": ["Günaydın!", "Günaydın"],
+          "explanation": { "en": "Günaydın = good morning." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "en": "Turkish → English" },
+      "exercises": [
+        { "id": "et1.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "en": "Match the pairs." },
+          "pairs": [
+            { "left": { "text": "dağ", "lang": "tr" }, "right": { "text": "mountain", "lang": "en" } },
+            { "left": { "text": "ışık", "lang": "tr" }, "right": { "text": "light", "lang": "en" } },
+            { "left": { "text": "süt", "lang": "tr" }, "right": { "text": "milk", "lang": "en" } },
+            { "left": { "text": "cam", "lang": "tr" }, "right": { "text": "glass", "lang": "en" } }
+          ], "explanation": { "en": "dağ mountain, ışık light, süt milk, cam glass." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "en": "Short assessment" },
+      "exercises": [
+        { "id": "et1.a.gg", "type": "true_false", "skill": "letter_recognition", "prompt": { "en": "True or false?" },
+          "statement": { "en": "Turkish ğ is pronounced like the g in 'go'." }, "answer": false,
+          "explanation": { "en": "False: ğ is silent and lengthens the vowel before it." } },
+        { "id": "et1.a.capital", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "en": "What is the capital of Turkish dotted i?" },
+          "options": [
+            { "id": "a", "text": "İ", "lang": "tr" },
+            { "id": "b", "text": "I", "lang": "tr", "why": { "en": "I (no dot) is the capital of ı." } }
+          ], "correct": "a", "explanation": { "en": "i → İ, ı → I." } },
+        { "id": "et1.a.sh", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "en": "Which letter makes the 'sh' sound?" },
+          "options": [
+            { "id": "a", "text": "ş", "lang": "tr" },
+            { "id": "b", "text": "ç", "lang": "tr", "why": { "en": "ç is 'ch'." } },
+            { "id": "c", "text": "c", "lang": "tr", "why": { "en": "c is 'j'." } }
+          ], "correct": "a", "explanation": { "en": "ş = sh." } },
+        { "id": "et1.a.type-day", "type": "type_answer", "skill": "writing", "mode": "translate_to_target", "lang": "tr",
+          "stimulus": { "text": "day", "lang": "en" }, "keyboard": ["ç", "ş", "ğ", "ı", "ö", "ü"],
+          "prompt": { "en": "Write it in Turkish." },
+          "answers": ["gün"],
+          "nearMisses": [ { "answer": "gun", "why": { "en": "Don't forget the dots: ü." } } ],
+          "explanation": { "en": "day = gün." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "en": "Summary" },
+      "points": [
+        { "en": "c = j (jam) · ç = ch · ş = sh · j = s (measure)." },
+        { "en": "ğ is silent; ı ≠ i; capitals I and İ." },
+        { "en": "ö and ü: rounded lips." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman content team (AI-assisted draft)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "The English description of ı ('roses') is an approximation and should be checked by a Turkish-as-a-foreign-language teacher." }
+}

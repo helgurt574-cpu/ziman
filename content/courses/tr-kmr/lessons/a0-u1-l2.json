@@ -1,0 +1,153 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "tr-kmr.a0.u1.l2", "courseId": "tr-kmr", "version": 1, "level": "A0",
+  "title": { "tr": "Şapkalı ünlüler: ê, î, û", "en": "Circumflex vowels: ê, î, û" },
+  "objective": { "tr": "Kısa ve uzun ünlü çiftlerini (e/ê, i/î, u/û) ayırt etmek; şapkanın anlam değiştirdiğini fark etmek; isim + izafe + sıfat yapısıyla tanışmak.", "en": "Distinguish short/long vowel pairs, see that the circumflex changes meaning, meet noun + ezafe + adjective." },
+  "outcomes": [
+    { "tr": "e/ê, i/î, u/û çiftlerini okurken ve yazarken ayırt ederim.", "en": "I can distinguish e/ê, i/î, u/û." },
+    { "tr": "kur (oğul) ile kûr (derin) arasındaki farkı bilirim.", "en": "I know kur (son) vs kûr (deep)." },
+    { "tr": "'roja baş', 'nanê germ' gibi isim + sıfat öbeklerini anlarım.", "en": "I understand phrases like 'roja baş'." }
+  ],
+  "estimatedMinutes": 25, "difficulty": 2, "prerequisites": ["tr-kmr.a0.u1.l1"],
+  "targetLetters": ["kmr-e", "kmr-ee", "kmr-i", "kmr-ii", "kmr-u", "kmr-uu"],
+  "targetWords": ["kmr.de", "kmr.sev", "kmr.sir", "kmr.kur", "kmr.kur-deep", "kmr.pirtuk", "kmr.sev-apple"],
+  "grammarTopics": ["kmr.izafe.intro"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "tr": "Önceki dersten", "en": "From last lesson" },
+      "points": [
+        { "tr": "Kurmancî 'i' kısa bir 'ı' gibi okunur: bira.", "en": "Kurmanji 'i' sounds like a short 'ı'." },
+        { "tr": "rojbaş = roj (gün) + baş (iyi).", "en": "rojbaş = roj + baş." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "tr": "Şapka bir süs değildir", "en": "The circumflex is not decoration" },
+      "paragraphs": [
+        { "tr": "Türkçede şapka (^) nadiren kullanılır ve çoğu zaman yalnızca okunuşu inceltir (kâr, hâlâ). Kurmancîde ise ê, î, û ayrı harflerdir; şapkayı koymamak başka bir kelime yazmak demektir.", "en": "In Turkish the circumflex is rare. In Kurmanji ê, î, û are separate letters; dropping the hat writes a different word." },
+        { "tr": "Genel kural: şapkasız ünlüler (e, i, u) kısa, şapkalılar (ê, î, û) uzundur. Ama fark yalnızca uzunluk değil, sesin niteliği de değişir.", "en": "Rule of thumb: e, i, u are short; ê, î, û are long, and their quality differs too." },
+        { "tr": "Türkçeyle karşılaştırma: ê ≈ Türkçe 'e'nin kapalı ve uzun hâli (dê ≈ 'dee'); î ≈ Türkçe 'i' (şîr ≈ 'şiir'); û ≈ Türkçe 'u' (pirtûk ≈ 'pırtuuk'). Kurmancî 'e' ise Türkçe 'e'den biraz daha açıktır; 'u' kısa ve gevşektir.", "en": "ê ≈ long closed e; î ≈ Turkish i; û ≈ Turkish u. Kurmanji e is more open; u is short and lax." }
+      ],
+      "callout": { "tr": "Klavyende ê, î, û yoksa alıştırmalardaki harf düğmelerini kullanabilirsin.", "en": "If your keyboard lacks ê, î, û, use the letter buttons." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "tr": "Üç çift ünlü", "en": "Three vowel pairs" },
+      "letters": [
+        { "letterId": "kmr-e", "relation": "similar", "note": { "tr": "Kısa ve açık 'e': şev (gece). Türkçe 'e'ye yakın, biraz daha açık.", "en": "Short open e: şev." }, "words": ["kmr.sev"] },
+        { "letterId": "kmr-ee", "relation": "new", "note": { "tr": "Uzun ve kapalı 'e': dê (anne), sêv (elma). Türkçede ayrı harfi yoktur.", "en": "Long closed e: dê, sêv." }, "words": ["kmr.de", "kmr.sev-apple"] },
+        { "letterId": "kmr-i", "relation": "different", "note": { "tr": "Hatırla: kısa, 'ı'ya yakın: pirtûk'un ilk hecesi 'pır'.", "en": "Remember: short, close to Turkish ı." }, "words": ["kmr.pirtuk", "kmr.bira"] },
+        { "letterId": "kmr-ii", "relation": "similar", "note": { "tr": "Uzun 'i', Türkçe 'i' gibi ama uzatılarak: şîr (süt).", "en": "Long i: şîr." }, "words": ["kmr.sir"] },
+        { "letterId": "kmr-u", "relation": "different", "note": { "tr": "Kısa ve gevşek 'u': kur (oğul). Türkçe 'u' ile 'ü' arasında duyulabilir.", "en": "Short lax u: kur." }, "words": ["kmr.kur"] },
+        { "letterId": "kmr-uu", "relation": "similar", "note": { "tr": "Uzun 'u', Türkçe 'u'ya yakın: kûr (derin), pirtûk (kitap).", "en": "Long u: kûr, pirtûk." }, "words": ["kmr.kur-deep", "kmr.pirtuk"] }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "tr": "Yeni kelimeler", "en": "New words" },
+      "words": [
+        { "entryId": "kmr.de", "note": { "tr": "'diya min' = annem: 'dê' izafe alınca 'diya' olur.", "en": "'diya min' = my mother." } },
+        { "entryId": "kmr.sev" }, { "entryId": "kmr.sir" },
+        { "entryId": "kmr.kur" }, { "entryId": "kmr.kur-deep", "note": { "tr": "kur ↔ kûr: tek fark şapka, ama anlam bambaşka.", "en": "kur vs kûr: only the hat differs." } },
+        { "entryId": "kmr.pirtuk" }, { "entryId": "kmr.sev-apple", "note": { "tr": "şev (gece) ↔ sêv (elma): ş/s ve e/ê farkına dikkat.", "en": "şev (night) vs sêv (apple)." } }
+      ] },
+    { "id": "grammar", "type": "grammar", "slot": "grammar", "title": { "tr": "Dilbilgisi: isim + izafe + sıfat", "en": "Grammar: noun + ezafe + adjective" }, "topicId": "kmr.izafe.intro" },
+    { "id": "sentences", "type": "sentences", "slot": "sentences", "title": { "tr": "Örnek öbekler", "en": "Example phrases" },
+      "sentences": [
+        { "id": "s.seva-sor", "lang": "kmr", "segments": [ { "text": "sêv", "role": "noun" }, { "text": "a", "role": "izafe" }, { "text": " " }, { "text": "sor", "role": "adjective" } ], "translations": { "tr": "kırmızı elma", "en": "the red apple" } },
+        { "id": "s.diya-min", "lang": "kmr", "segments": [ { "text": "diya", "role": "noun" }, { "text": " " }, { "text": "min", "role": "other" } ], "translations": { "tr": "annem", "en": "my mother" }, "note": { "tr": "İyelik de izafeyle kurulur: 'anne-(izafe) ben' = annem.", "en": "Possession also uses the ezafe." } },
+        { "id": "s.sevbas", "lang": "kmr", "segments": [ { "text": "Şevbaş", "role": "other" }, { "text": "!" } ], "translations": { "tr": "İyi geceler!", "en": "Good night!" }, "note": { "tr": "rojbaş ile aynı kalıp: şev (gece) + baş (iyi).", "en": "Same pattern as rojbaş." } }
+      ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "tr": "Dinleme: kısa mı uzun mu?", "en": "Listening: short or long?" },
+      "exercises": [
+        { "id": "l2.listen.kur", "type": "listen_choose", "skill": "listening", "prompt": { "tr": "Dinle. 'Derin' anlamındaki kelimeyi mi duydun, 'oğul' anlamındakini mi?", "en": "Listen: 'deep' or 'son'?" },
+          "audio": { "text": "kûr", "lang": "kmr" },
+          "options": [
+            { "id": "a", "text": "kûr", "lang": "kmr" },
+            { "id": "b", "text": "kur", "lang": "kmr", "why": { "tr": "'kur' kısa ve gevşek u ile söylenir. Duyduğun ses uzundu: û.", "en": "'kur' has a short u; you heard a long û." } }
+          ], "correct": "a",
+          "explanation": { "tr": "kûr = derin (uzun û). kur = oğul (kısa u).", "en": "kûr = deep; kur = son." } },
+        { "id": "l2.listen.sir", "type": "listen_choose", "skill": "listening", "prompt": { "tr": "Dinle ve doğru yazılışı seç.", "en": "Listen and choose the spelling." },
+          "audio": { "text": "şîr", "lang": "kmr" },
+          "options": [
+            { "id": "a", "text": "şîr", "lang": "kmr" },
+            { "id": "b", "text": "şir", "lang": "kmr", "why": { "tr": "Kısa 'i' ı'ya yakın okunurdu ('şır'). Duyduğun Türkçe 'i' gibi uzun bir sesti: î.", "en": "Short i would sound like 'şır'." } },
+            { "id": "c", "text": "şêr", "lang": "kmr", "why": { "tr": "'ê' uzun bir 'e' sesidir (şêr = aslan). Duyduğun ses 'i' idi.", "en": "'ê' is a long e (şêr = lion)." } }
+          ], "correct": "a",
+          "explanation": { "tr": "şîr = süt.", "en": "şîr = milk." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "tr": "Okuma ve yazma", "en": "Reading and writing" },
+      "exercises": [
+        { "id": "l2.type.pirtuk", "type": "type_answer", "skill": "writing", "mode": "transcribe", "lang": "kmr",
+          "stimulus": { "text": "📖", "lang": "und" },
+          "prompt": { "tr": "Resimdekinin Kurmancîsini yaz.", "en": "Write the Kurmanji word." },
+          "answers": ["pirtûk"], "keyboard": ["ê", "î", "û"],
+          "nearMisses": [ { "answer": "pirtuk", "why": { "tr": "Şapka eksik: ikinci hecedeki ses uzundur, 'û' yazılır.", "en": "Missing circumflex: û." } }, { "answer": "pırtûk", "why": { "tr": "Kurmancîde 'ı' harfi yok; bu ses 'i' ile yazılır.", "en": "No 'ı' in Kurmanji: write 'i'." } } ],
+          "explanation": { "tr": "pirtûk = kitap: kısa 'i', uzun 'û'.", "en": "pirtûk = book." } },
+        { "id": "l2.build.sev", "type": "build", "skill": "writing", "unit": "letters", "lang": "kmr",
+          "prompt": { "tr": "'Elma' kelimesini oluştur.", "en": "Build the word for 'apple'." },
+          "tiles": ["v", "e", "s", "ê", "ş"], "answers": [["s", "ê", "v"]],
+          "explanation": { "tr": "sêv = elma. 'şev' (gece) ile karıştırma: ş/s ve e/ê farklı.", "en": "sêv = apple; şev = night." } },
+        { "id": "l2.dictation.de", "type": "type_answer", "skill": "listening", "mode": "dictation", "lang": "kmr",
+          "audio": { "text": "dê", "lang": "kmr" }, "keyboard": ["ê", "î", "û"],
+          "prompt": { "tr": "Dinle ve yaz.", "en": "Listen and write." },
+          "answers": ["dê"],
+          "explanation": { "tr": "dê = anne; uzun ve kapalı ê.", "en": "dê = mother." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "tr": "Konuşma", "en": "Speaking" },
+      "intro": { "tr": "Çiftleri arka arkaya söyle; uzunluk farkını abart. Kaydını dinleyip örnekle karşılaştır.", "en": "Say each pair; exaggerate the length difference." },
+      "prompts": [
+        { "text": "kur — kûr", "lang": "kmr", "translation": { "tr": "oğul — derin", "en": "son — deep" } },
+        { "text": "şev — sêv", "lang": "kmr", "translation": { "tr": "gece — elma", "en": "night — apple" } },
+        { "text": "Şevbaş!", "lang": "kmr", "translation": { "tr": "İyi geceler!", "en": "Good night!" } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "tr": "Türkçeden Kurmancîye", "en": "Turkish → Kurmanji" },
+      "exercises": [
+        { "id": "l2.tt.roja-bas", "type": "build", "skill": "grammar", "unit": "words", "lang": "kmr",
+          "stimulus": { "text": "iyi gün", "lang": "tr" },
+          "prompt": { "tr": "Parçalarla Kurmancî öbeği kur.", "en": "Build the Kurmanji phrase." },
+          "tiles": ["baş", "roja", "rojê", "roj"], "answers": [["roja", "baş"]],
+          "explanation": { "tr": "roj dişildir: roj + -a + baş = roja baş. 'rojê' izafe değil, başka bir hâl ekidir.", "en": "roj is feminine: roja baş." } },
+        { "id": "l2.tt.sevbas", "type": "type_answer", "skill": "translation", "mode": "translate_to_target", "lang": "kmr",
+          "stimulus": { "text": "İyi geceler!", "lang": "tr" }, "keyboard": ["ê", "î", "û", "ş"],
+          "prompt": { "tr": "Kurmancîye çevir.", "en": "Translate into Kurmanji." },
+          "answers": ["Şevbaş!", "Şevbaş", "Şev baş"],
+          "nearMisses": [ { "answer": "Sevbaş", "why": { "tr": "'ş' olmalı: şev (gece). 'sêv' elma demektir.", "en": "It is 'ş': şev." } } ],
+          "explanation": { "tr": "şev (gece) + baş (iyi) = Şevbaş.", "en": "Şevbaş = good night." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "tr": "Kurmancîden Türkçeye", "en": "Kurmanji → Turkish" },
+      "exercises": [
+        { "id": "l2.ts.diya-min", "type": "type_answer", "skill": "translation", "mode": "translate_to_source", "lang": "tr",
+          "stimulus": { "text": "diya min", "lang": "kmr" },
+          "prompt": { "tr": "Türkçeye çevir.", "en": "Translate into Turkish." },
+          "answers": ["annem", "benim annem"],
+          "explanation": { "tr": "diya (anne + izafe) + min (ben) = annem.", "en": "diya min = my mother." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "tr": "Değerlendirme", "en": "Assessment" },
+      "exercises": [
+        { "id": "l2.a.kur", "type": "multiple_choice", "skill": "vocabulary", "stimulus": { "text": "kûr", "lang": "kmr" },
+          "prompt": { "tr": "Bu kelime ne demektir?", "en": "What does this word mean?" },
+          "options": [
+            { "id": "a", "text": "derin", "lang": "tr" },
+            { "id": "b", "text": "oğul", "lang": "tr", "why": { "tr": "Oğul 'kur'dur (şapkasız). Şapka anlamı değiştirir.", "en": "Son is 'kur' without the hat." } },
+            { "id": "c", "text": "kör", "lang": "tr", "why": { "tr": "Ses benzerliği yanıltıcı; Kurmancîde 'kûr' derin demektir.", "en": "Sound-alike trap." } }
+          ], "correct": "a", "explanation": { "tr": "kûr = derin, kur = oğul.", "en": "kûr = deep." } },
+        { "id": "l2.a.izafe", "type": "multiple_choice", "skill": "grammar", "stimulus": { "text": "büyük ağaç", "lang": "tr" },
+          "prompt": { "tr": "Doğru Kurmancî karşılığı hangisi?", "en": "Which is the correct Kurmanji?" },
+          "options": [
+            { "id": "a", "text": "dara mezin", "lang": "kmr" },
+            { "id": "b", "text": "mezin dar", "lang": "kmr", "why": { "tr": "Türkçe sıra kopyalanmış. Kurmancîde sıfat isimden sonra gelir.", "en": "Turkish order copied." } },
+            { "id": "c", "text": "darê mezin", "lang": "kmr", "why": { "tr": "'-ê' eril izafedir; 'dar' dişil olduğu için '-a' alır.", "en": "'-ê' is masculine; 'dar' is feminine." } },
+            { "id": "d", "text": "dar mezin", "lang": "kmr", "why": { "tr": "İzafe eki eksik: isimle sıfatı -a/-ê bağlar.", "en": "Ezafe missing." } }
+          ], "correct": "a", "explanation": { "tr": "dar (dişil) + -a + mezin = dara mezin.", "en": "dara mezin." } },
+        { "id": "l2.a.tf", "type": "true_false", "skill": "letter_recognition",
+          "prompt": { "tr": "Doğru mu, yanlış mı?", "en": "True or false?" },
+          "statement": { "tr": "Kurmancîde 'e' ile 'ê' aynı harfin iki yazılışıdır; hangisini yazdığın fark etmez.", "en": "'e' and 'ê' are interchangeable." },
+          "answer": false,
+          "explanation": { "tr": "Yanlış. 'e' ve 'ê' ayrı harflerdir: şev (gece) ama dê (anne). Şapkayı unutmak başka kelime yazmak olabilir.", "en": "False: they are different letters." } },
+        { "id": "l2.a.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "tr": "Eşleştir.", "en": "Match." },
+          "pairs": [
+            { "left": { "text": "şîr", "lang": "kmr" }, "right": { "text": "süt", "lang": "tr" } },
+            { "left": { "text": "sêv", "lang": "kmr" }, "right": { "text": "elma", "lang": "tr" } },
+            { "left": { "text": "şev", "lang": "kmr" }, "right": { "text": "gece", "lang": "tr" } },
+            { "left": { "text": "dê", "lang": "kmr" }, "right": { "text": "anne", "lang": "tr" } }
+          ], "explanation": { "tr": "şîr–süt, sêv–elma, şev–gece, dê–anne.", "en": "milk, apple, night, mother." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "tr": "Özet", "en": "Summary" },
+      "points": [
+        { "tr": "e/ê, i/î, u/û ayrı harflerdir; şapka anlam değiştirir (kur ≠ kûr).", "en": "e/ê, i/î, u/û are distinct letters." },
+        { "tr": "İsim + izafe + sıfat: roja baş, nanê germ, dara mezin.", "en": "Noun + ezafe + adjective." },
+        { "tr": "Dişil isimler -a, eril isimler -ê alır.", "en": "Feminine -a, masculine -ê." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman içerik ekibi (yapay zekâ destekli taslak)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "Ünlü niteliklerinin Türkçe karşılaştırmaları ve cinsiyet atamaları (roj, dar, sêv: dişil; nan, kur: eril) doğrulanmalı. 'rojê' çeldiricisinin açıklaması basitleştirilmiştir." }
+}

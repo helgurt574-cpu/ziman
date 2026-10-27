@@ -1,0 +1,147 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "en-kmr.a0.u1.l1", "courseId": "en-kmr", "version": 1, "level": "A0",
+  "title": { "en": "Familiar letters, unfamiliar sounds" },
+  "objective": { "en": "Learn the Kurmanji letters whose sounds an English reader gets wrong (c, ç, ş, j, x, i), read your first words, and say 'Rojbaş!'." },
+  "outcomes": [
+    { "en": "I know that Kurmanji c sounds like English j, and j like the s in 'measure'." },
+    { "en": "I can read ç as 'ch' and ş as 'sh'." },
+    { "en": "I can produce x like the ch in Scottish 'loch'." },
+    { "en": "I can read and write roj, baş, rojbaş, nan, çav, şîr, xanî." }
+  ],
+  "estimatedMinutes": 20, "difficulty": 1, "prerequisites": [],
+  "targetLetters": ["kmr-a", "kmr-b", "kmr-c", "kmr-cc", "kmr-i", "kmr-j", "kmr-n", "kmr-o", "kmr-r", "kmr-ss", "kmr-x"],
+  "targetWords": ["kmr.roj", "kmr.bas", "kmr.rojbas", "kmr.nan", "kmr.cav", "kmr.sir", "kmr.xani"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "en": "What you already know" },
+      "points": [
+        { "en": "You already read the Latin alphabet — Kurmanji uses it too, plus a few accented letters." },
+        { "en": "Unlike English, Kurmanji is spelled the way it sounds: one letter, (almost) one sound, every time." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "en": "Same letters, different jobs" },
+      "paragraphs": [
+        { "en": "Kurmanji (Northern Kurdish) is written with the 31-letter Hawar alphabet. Most letters look familiar, but several do a different job than in English. Your English reading habits are the main obstacle — not the letters themselves." },
+        { "en": "The traps: c = the j in 'jam'; ç = the ch in 'church'; ş = the sh in 'ship'; j = the s in 'measure'; x = the ch in Scottish 'loch' or German 'Bach' (a sound English has lost)." },
+        { "en": "Vowels are 'pure' — no gliding as in English 'go' (go-w) or 'day' (da-y). a is like the a in 'father'; o like a short, pure 'oh'; i is short, like the i in 'bit' but further back." }
+      ],
+      "callout": { "en": "Rule of thumb: never read a Kurmanji word 'in English'. Read each letter with its Kurmanji value." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "en": "Letters to watch" },
+      "letters": [
+        { "letterId": "kmr-c", "relation": "different", "note": { "en": "Sounds like English j in 'jam' — never like k or s." }, "words": [] },
+        { "letterId": "kmr-cc", "relation": "similar", "note": { "en": "Like ch in 'church': çav (eye)." }, "words": ["kmr.cav"] },
+        { "letterId": "kmr-ss", "relation": "similar", "note": { "en": "Like sh in 'ship': şîr (milk), baş (good)." }, "words": ["kmr.sir", "kmr.bas"] },
+        { "letterId": "kmr-j", "relation": "different", "note": { "en": "Like the s in 'measure' or 'vision' — not English j! roj (day)." }, "words": ["kmr.roj"] },
+        { "letterId": "kmr-x", "relation": "new", "note": { "en": "Like ch in 'loch' / 'Bach': air rubbing at the back of the mouth. xanî (house)." }, "words": ["kmr.xani"] },
+        { "letterId": "kmr-a", "relation": "similar", "note": { "en": "Like a in 'father', never like a in 'cat' or 'cake'." }, "words": ["kmr.nan"] },
+        { "letterId": "kmr-o", "relation": "similar", "note": { "en": "A pure 'oh' without the w-glide of English 'go'." }, "words": ["kmr.roj"] },
+        { "letterId": "kmr-i", "relation": "similar", "note": { "en": "Short, like the i in 'bit' (often even more central). For the 'ee' sound Kurmanji uses î." }, "words": [] },
+        { "letterId": "kmr-r", "relation": "different", "note": { "en": "A quick tap of the tongue, like the tt in American 'butter' — not the English r." }, "words": ["kmr.roj"] },
+        { "letterId": "kmr-b", "relation": "same", "note": { "en": "As in English." }, "words": ["kmr.bas"] },
+        { "letterId": "kmr-n", "relation": "same", "note": { "en": "As in English." }, "words": ["kmr.nan"] }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "en": "From letters to words" },
+      "intro": { "en": "Read each letter with its Kurmanji value, then the whole word." },
+      "words": [
+        { "entryId": "kmr.roj", "letters": ["kmr-r", "kmr-o", "kmr-j"], "note": { "en": "r (tap) + o (pure) + j (as in 'measure') = roj." } },
+        { "entryId": "kmr.cav", "letters": ["kmr-cc", "kmr-a", "kmr-v"], "note": { "en": "ch + a + v: 'chahv'." } },
+        { "entryId": "kmr.rojbas", "letters": ["kmr-r", "kmr-o", "kmr-j", "kmr-b", "kmr-a", "kmr-ss"], "note": { "en": "roj (day) + baş (good)." } }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "en": "First words" },
+      "words": [
+        { "entryId": "kmr.roj", "note": { "en": "Means both 'day' and 'sun'." } },
+        { "entryId": "kmr.bas" },
+        { "entryId": "kmr.rojbas", "note": { "en": "Literally 'day good' — the everyday greeting." } },
+        { "entryId": "kmr.nan" }, { "entryId": "kmr.cav" }, { "entryId": "kmr.sir" }, { "entryId": "kmr.xani" }
+      ] },
+    { "id": "sentences", "type": "sentences", "slot": "sentences", "title": { "en": "First sentences" },
+      "sentences": [
+        { "id": "s.en-kmr.rojbas", "lang": "kmr", "segments": [ { "text": "Rojbaş", "role": "other" }, { "text": "!" } ], "translations": { "en": "Good morning! / Hello!" } },
+        { "id": "s.en-kmr.ev-nan-e", "lang": "kmr", "segments": [ { "text": "Ev", "role": "subject" }, { "text": " " }, { "text": "nan", "role": "noun" }, { "text": " " }, { "text": "e", "role": "copula" }, { "text": "." } ], "translations": { "en": "This is bread." }, "literal": { "en": "this bread is" }, "note": { "en": "The verb 'is' (e) comes at the END of the sentence, and there is no word for 'a'." } }
+      ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "en": "Listening" },
+      "exercises": [
+        { "id": "ek1.listen.roj", "type": "listen_choose", "skill": "listening", "prompt": { "en": "Listen. Which spelling matches?" },
+          "audio": { "text": "roj", "lang": "kmr" },
+          "options": [
+            { "id": "a", "text": "roj", "lang": "kmr" },
+            { "id": "b", "text": "roc", "lang": "kmr", "why": { "en": "Kurmanji c is the j of 'jam' — a harder sound than what you heard." } },
+            { "id": "c", "text": "roş", "lang": "kmr", "why": { "en": "ş is 'sh' (voiceless). You heard its buzzing partner, the s of 'measure': j." } }
+          ], "correct": "a", "explanation": { "en": "roj = day." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "en": "Reading and writing" },
+      "exercises": [
+        { "id": "ek1.read.c", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "en": "How is the Kurmanji letter c pronounced?" },
+          "options": [
+            { "id": "a", "text": "like j in 'jam'", "lang": "en" },
+            { "id": "b", "text": "like k in 'cat'", "lang": "en", "why": { "en": "That is English spelling habit. Kurmanji writes the k-sound with k." } },
+            { "id": "c", "text": "like ch in 'church'", "lang": "en", "why": { "en": "That sound is written ç (with the little hook)." } }
+          ], "correct": "a", "explanation": { "en": "c = /dʒ/, as in 'jam'." } },
+        { "id": "ek1.type.xani", "type": "type_answer", "skill": "writing", "mode": "transcribe", "lang": "kmr",
+          "stimulus": { "text": "🏠", "lang": "und" }, "keyboard": ["ê", "î", "û", "ç", "ş"],
+          "prompt": { "en": "Write the Kurmanji word for the picture." },
+          "answers": ["xanî"],
+          "nearMisses": [ { "answer": "khanî", "why": { "en": "Good instinct — but Kurmanji writes this sound with a single letter: x." } }, { "answer": "hanî", "why": { "en": "h is too soft; this word starts with the rough x (as in 'loch')." } } ],
+          "explanation": { "en": "xanî = house." } },
+        { "id": "ek1.build.sir", "type": "build", "skill": "writing", "unit": "letters", "lang": "kmr",
+          "prompt": { "en": "Spell the word for 'milk' (sounds like 'sheer')." },
+          "tiles": ["r", "î", "ş", "s", "h"], "answers": [["ş", "î", "r"]],
+          "explanation": { "en": "ş + î + r = şîr. English 'sh' is a single letter here: ş." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "en": "Speaking" },
+      "intro": { "en": "Listen, record yourself and compare. Recordings stay on your device; no automatic score is given." },
+      "prompts": [
+        { "text": "Rojbaş!", "lang": "kmr", "translation": { "en": "Good morning! (tap the r, 'zh' at the end of roj)" } },
+        { "text": "çav — şîr — xanî", "lang": "kmr", "translation": { "en": "eye — milk — house" } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "en": "English → Kurmanji" },
+      "exercises": [
+        { "id": "ek1.tt.bread", "type": "build", "skill": "translation", "unit": "words", "lang": "kmr",
+          "stimulus": { "text": "This is bread.", "lang": "en" },
+          "prompt": { "en": "Order the words." },
+          "tiles": ["e", "Ev", "nan", "a"], "answers": [["Ev", "nan", "e"]],
+          "explanation": { "en": "Ev (this) nan (bread) e (is). Kurmanji has no word for 'a', and the verb comes last." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "en": "Kurmanji → English" },
+      "exercises": [
+        { "id": "ek1.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "en": "Match the pairs." },
+          "pairs": [
+            { "left": { "text": "çav", "lang": "kmr" }, "right": { "text": "eye", "lang": "en" } },
+            { "left": { "text": "şîr", "lang": "kmr" }, "right": { "text": "milk", "lang": "en" } },
+            { "left": { "text": "nan", "lang": "kmr" }, "right": { "text": "bread", "lang": "en" } },
+            { "left": { "text": "baş", "lang": "kmr" }, "right": { "text": "good", "lang": "en" } }
+          ], "explanation": { "en": "çav eye, şîr milk, nan bread, baş good." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "en": "Short assessment" },
+      "exercises": [
+        { "id": "ek1.a.j", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "en": "Which English word contains the sound of Kurmanji j?" },
+          "options": [
+            { "id": "a", "text": "measure", "lang": "en" },
+            { "id": "b", "text": "jam", "lang": "en", "why": { "en": "The j in 'jam' is Kurmanji c." } },
+            { "id": "c", "text": "yes", "lang": "en", "why": { "en": "That is Kurmanji y." } }
+          ], "correct": "a", "explanation": { "en": "j = the s in 'measure'." } },
+        { "id": "ek1.a.rojbas", "type": "multiple_choice", "skill": "vocabulary", "stimulus": { "text": "Rojbaş!", "lang": "kmr" },
+          "prompt": { "en": "What does it literally mean?" },
+          "options": [
+            { "id": "a", "text": "day + good", "lang": "en" },
+            { "id": "b", "text": "red + base", "lang": "en", "why": { "en": "Don't read it as English! roj = day, baş = good." } },
+            { "id": "c", "text": "night + good", "lang": "en", "why": { "en": "Night is şev ('Şevbaş!' = good night)." } }
+          ], "correct": "a", "explanation": { "en": "roj (day) + baş (good)." } },
+        { "id": "ek1.a.x-tf", "type": "true_false", "skill": "pronunciation", "prompt": { "en": "True or false?" },
+          "statement": { "en": "Kurmanji x is pronounced 'ks' as in English 'box'." }, "answer": false,
+          "explanation": { "en": "False: x is the rough sound in 'loch'." } },
+        { "id": "ek1.a.type-roj", "type": "type_answer", "skill": "writing", "mode": "translate_to_target", "lang": "kmr",
+          "stimulus": { "text": "day", "lang": "en" },
+          "prompt": { "en": "Write it in Kurmanji." },
+          "answers": ["roj"],
+          "nearMisses": [ { "answer": "rozh", "why": { "en": "The 'zh' sound is a single letter in Kurmanji: j." } } ],
+          "explanation": { "en": "day = roj." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "en": "Summary" },
+      "points": [
+        { "en": "c = j (jam) · ç = ch · ş = sh · j = s (measure) · x = ch (loch)." },
+        { "en": "Pure vowels; tapped r." },
+        { "en": "Ev ... e = This is ... (verb last, no 'a')." },
+        { "en": "roj = day, rojbaş = hello / good morning." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman content team (AI-assisted draft)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "English pronunciation comparisons (tapped r, i quality) need review by a Kurmanji teacher." }
+}

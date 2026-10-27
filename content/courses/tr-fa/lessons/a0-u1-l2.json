@@ -1,0 +1,153 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "tr-fa.a0.u1.l2", "courseId": "tr-fa", "version": 1, "level": "A0",
+  "title": { "tr": "Farsçaya özgü harfler: چ، ژ، گ ve ilk cümle", "en": "Persian-specific letters and a first sentence" },
+  "objective": { "tr": "Arapçada bulunmayan چ ژ گ harflerini, Farsça ک ve ی biçimlerini ve kelime sonundaki ه'nin 'e' okunuşunu öğrenmek; 'این ... است' (bu ...dır) cümlesini kurmak.", "en": "Learn چ ژ گ, Persian ک/ی, final ه as e, and the sentence 'in ... ast'." },
+  "outcomes": [
+    { "tr": "چ، ژ، گ harflerini tanır ve okurum.", "en": "I can read چ ژ گ." },
+    { "tr": "Kelime sonundaki ه'nin çoğu zaman 'e' okunduğunu bilirim: ژاله = žâle.", "en": "Final ه is often e." },
+    { "tr": "'این کتاب است' (Bu kitaptır) gibi cümleler kurarım.", "en": "I can say 'This is a book'." },
+    { "tr": "Nevruz, mert, gül gibi Türkçe kelimelerin Farsça kökenini tanırım.", "en": "I recognise Persian roots in Turkish." }
+  ],
+  "estimatedMinutes": 25, "difficulty": 2, "prerequisites": ["tr-fa.a0.u1.l1"],
+  "targetLetters": ["fa-ch", "fa-zh", "fa-g", "fa-k", "fa-y", "fa-l", "fa-h", "fa-m", "fa-r", "fa-z", "fa-sh"],
+  "targetWords": ["fa.cay", "fa.zale", "fa.gol", "fa.ketab", "fa.sir", "fa.mard", "fa.zan", "fa.ruz"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "tr": "Önceki dersten", "en": "From last lesson" },
+      "points": [
+        { "tr": "Uzun â, î, û yazılır; kısa a, e, o genellikle yazılmaz.", "en": "Long vowels written." },
+        { "tr": "abdest = âb (su) + dast (el); پ Farsçaya özgüdür.", "en": "abdest; پ." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "tr": "Arapçadan farklı harfler", "en": "Letters that differ from Arabic" },
+      "paragraphs": [
+        { "tr": "Farsçanın Arapçada olmayan dört harfi: پ (p), چ (ç), ژ (j), گ (g). İlkini öğrendin; bu derste diğer üçü var. Hepsi Türkçede de bulunan seslerdir.", "en": "Four Persian-only letters." },
+        { "tr": "Farsça k ve y harfleri Arapçadakinden farklı biçimde yazılır: ک (Arapça ك değil) ve ی (kelime sonunda altında nokta yok). Klavyende Arapça düzen varsa dikkat et.", "en": "Persian ک and ی differ from Arabic ك ي." },
+        { "tr": "Kelime sonundaki ه çoğu zaman bir ünsüz değil, kısa 'e' sesidir: ژاله (žâle, çiy). Kelime başında ve ortasında ise 'h' okunur.", "en": "Final ه usually = e." },
+        { "tr": "İlk cümle: این ... است (in ... ast) = 'bu ...dır'. Fiil (است = -dır) Türkçedeki gibi sona gelir: این کتاب است = Bu kitaptır.", "en": "in ... ast = this is ...; verb last, like Turkish." }
+      ],
+      "callout": { "tr": "Türkçeyle köprüler: Nevruz = now (yeni) + ruz (gün); mert ← mard (adam); gül ← gol; Osmanlıca şîr (aslan).", "en": "Bridges to Turkish." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "tr": "Harfler", "en": "Letters" },
+      "letters": [
+        { "letterId": "fa-ch", "relation": "same", "note": { "tr": "Türkçe 'ç'. Altta üç nokta: چای (čâi, çay).", "en": "ç: three dots below." }, "words": ["fa.cay"] },
+        { "letterId": "fa-zh", "relation": "same", "note": { "tr": "Türkçe 'j'. ز'nin üstünde üç nokta. Sola bağlanmaz: ژاله.", "en": "j: three dots on ز." }, "words": ["fa.zale"] },
+        { "letterId": "fa-g", "relation": "same", "note": { "tr": "Türkçe 'g'. ک'ye ikinci bir çizgi: گل (gol, gül).", "en": "g: ک with an extra stroke." }, "words": ["fa.gol"] },
+        { "letterId": "fa-k", "relation": "same", "note": { "tr": "Türkçe 'k'. Farsça biçim ک: کتاب (ketâb).", "en": "k: Persian ک." }, "words": ["fa.ketab"] },
+        { "letterId": "fa-y", "relation": "similar", "note": { "tr": "Ünsüz 'y' ya da uzun 'î'. Farsçada kelime sonunda noktasız yazılır: چای.", "en": "y or î; final form has no dots." }, "words": ["fa.cay", "fa.sir"] },
+        { "letterId": "fa-sh", "relation": "same", "note": { "tr": "Türkçe 'ş'. Üstte üç nokta: شیر (šir).", "en": "ş." }, "words": ["fa.sir"] },
+        { "letterId": "fa-m", "relation": "same", "note": { "tr": "Türkçe 'm': مرد (mard).", "en": "m." }, "words": ["fa.mard"] },
+        { "letterId": "fa-r", "relation": "same", "note": { "tr": "Türkçe 'r'. Sola bağlanmaz.", "en": "r; non-joining." }, "words": ["fa.ruz", "fa.mard"] },
+        { "letterId": "fa-z", "relation": "same", "note": { "tr": "Türkçe 'z': زن (zan, kadın).", "en": "z." }, "words": ["fa.zan"] },
+        { "letterId": "fa-l", "relation": "same", "note": { "tr": "Türkçe 'l': گل.", "en": "l." }, "words": ["fa.gol"] },
+        { "letterId": "fa-h", "relation": "different", "note": { "tr": "Başta ve ortada 'h'; kelime sonunda çoğunlukla kısa 'e': ژاله.", "en": "h, or final e." }, "words": ["fa.zale"] }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "tr": "Harflerden kelimeye", "en": "From letters to words" },
+      "intro": { "tr": "Sağdan sola oku; yazılmayan kısa ünlüleri tamamla.", "en": "Read right to left." },
+      "words": [
+        { "entryId": "fa.ketab", "letters": ["fa-k", "fa-t", "fa-alef", "fa-b"], "note": { "tr": "k(e)-t-â-b: kısa e yazılmaz. Türkçe 'kitap' ile aynı kelime.", "en": "Short e unwritten." } },
+        { "entryId": "fa.zale", "letters": ["fa-zh", "fa-alef", "fa-l", "fa-h"], "note": { "tr": "Sondaki ه = e: žâle.", "en": "Final ه = e." } },
+        { "entryId": "fa.ruz", "letters": ["fa-r", "fa-v", "fa-z"], "note": { "tr": "و burada uzun û: ruz. Nevruz'daki 'ruz'.", "en": "و = û." } }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "tr": "Kelimeler", "en": "Words" },
+      "words": [
+        { "entryId": "fa.cay" }, { "entryId": "fa.zale" }, { "entryId": "fa.gol" }, { "entryId": "fa.ketab" },
+        { "entryId": "fa.sir", "note": { "tr": "Tek yazılış, üç anlam: aslan, süt, musluk. Hangisi olduğu cümleden anlaşılır.", "en": "One spelling, three meanings." } },
+        { "entryId": "fa.mard", "note": { "tr": "Türkçe 'mert' buradan gelir.", "en": "Turkish mert." } },
+        { "entryId": "fa.zan" }, { "entryId": "fa.ruz", "note": { "tr": "Nevruz = yeni gün.", "en": "Nowruz = new day." } }
+      ] },
+    { "id": "sentences", "type": "sentences", "slot": "sentences", "title": { "tr": "İlk cümleler", "en": "First sentences" },
+      "sentences": [
+        { "id": "s.fa.in-ketab-ast", "lang": "fa", "segments": [ { "text": "این", "role": "subject" }, { "text": " " }, { "text": "کتاب", "role": "noun" }, { "text": " " }, { "text": "است", "role": "copula" }, { "text": "." } ], "translations": { "tr": "Bu kitaptır.", "en": "This is a book." }, "literal": { "tr": "bu kitap -dır", "en": "this book is" }, "note": { "tr": "Okunuş: in ketâb ast. Türkçedeki gibi fiil sonda.", "en": "in ketâb ast." } },
+        { "id": "s.fa.in-gol-ast", "lang": "fa", "segments": [ { "text": "این", "role": "subject" }, { "text": " " }, { "text": "گل", "role": "noun" }, { "text": " " }, { "text": "است", "role": "copula" }, { "text": "." } ], "translations": { "tr": "Bu bir çiçektir.", "en": "This is a flower." }, "note": { "tr": "Okunuş: in gol ast.", "en": "in gol ast." } }
+      ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "tr": "Dinleme", "en": "Listening" },
+      "exercises": [
+        { "id": "tf2.listen.ruz", "type": "listen_choose", "skill": "listening", "prompt": { "tr": "Dinle. Hangi kelime?", "en": "Listen. Which word?" },
+          "audio": { "text": "روز", "lang": "fa" },
+          "options": [
+            { "id": "a", "text": "روز", "lang": "fa" },
+            { "id": "b", "text": "زن", "lang": "fa", "why": { "tr": "زن 'zan' (kadın) okunur.", "en": "That is zan." } },
+            { "id": "c", "text": "مرد", "lang": "fa", "why": { "tr": "مرد 'mard' (adam) okunur.", "en": "That is mard." } }
+          ], "correct": "a", "explanation": { "tr": "روز = ruz = gün.", "en": "day." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "tr": "Okuma ve yazma", "en": "Reading and writing" },
+      "exercises": [
+        { "id": "tf2.read.g", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "tr": "Hangisi 'g' harfi?", "en": "Which letter is g?" },
+          "options": [
+            { "id": "a", "text": "گ", "lang": "fa" },
+            { "id": "b", "text": "ک", "lang": "fa", "why": { "tr": "Tek çizgi: k.", "en": "One stroke: k." } },
+            { "id": "c", "text": "ك", "lang": "ar", "why": { "tr": "Bu Arapça kef (k); Farsçada ک kullanılır.", "en": "Arabic kaf." } }
+          ], "correct": "a", "explanation": { "tr": "گ = g.", "en": "گ = g." } },
+        { "id": "tf2.translit.zale", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "fa-Latn",
+          "stimulus": { "text": "ژاله", "lang": "fa" }, "keyboard": ["â", "ž", "š", "č"],
+          "prompt": { "tr": "Latin harfleriyle yaz.", "en": "Write in Latin letters." },
+          "answers": ["žâle", "jâle", "zhale", "jale", "žale"],
+          "nearMisses": [ { "answer": "jâleh", "why": { "tr": "Sondaki ه burada 'h' değil, kısa 'e' sesidir.", "en": "Final ه is e here." } } ],
+          "explanation": { "tr": "ژ (ž) + ا (â) + ل (l) + ه (e) = žâle (çiy).", "en": "žâle." } },
+        { "id": "tf2.build.cay", "type": "build", "skill": "writing", "unit": "letters", "lang": "fa",
+          "prompt": { "tr": "'Çay' kelimesini yaz.", "en": "Write 'tea'." },
+          "tiles": ["ی", "ا", "چ", "ج"], "answers": [["چ", "ا", "ی"]],
+          "explanation": { "tr": "چ + ا + ی = چای. ج tek noktalıdır (c).", "en": "چای." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "tr": "Konuşma", "en": "Speaking" },
+      "intro": { "tr": "Cümleleri dinle, tekrar et, kaydet.", "en": "Listen, repeat, record." },
+      "prompts": [
+        { "text": "این کتاب است.", "lang": "fa", "translation": { "tr": "in ketâb ast — Bu kitaptır.", "en": "This is a book." } },
+        { "text": "چای — گل — روز", "lang": "fa", "translation": { "tr": "čâi — gol — ruz", "en": "tea — flower — day" } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "tr": "Türkçeden Farsçaya", "en": "Turkish → Persian" },
+      "exercises": [
+        { "id": "tf2.tt.in-gol", "type": "build", "skill": "grammar", "unit": "words", "lang": "fa",
+          "stimulus": { "text": "Bu bir çiçektir.", "lang": "tr" },
+          "prompt": { "tr": "Kelimeleri sırala (ilk seçtiğin en sağda görünür).", "en": "Order the words." },
+          "tiles": ["است", "گل", "این", "زن"], "answers": [["این", "گل", "است"]],
+          "explanation": { "tr": "این (bu) + گل (çiçek) + است (-dır): Türkçedeki sırayla aynı.", "en": "Same order as Turkish." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "tr": "Farsçadan Türkçeye", "en": "Persian → Turkish" },
+      "exercises": [
+        { "id": "tf2.ts.ketab", "type": "type_answer", "skill": "translation", "mode": "translate_to_source", "lang": "tr",
+          "stimulus": { "text": "این کتاب است.", "lang": "fa" },
+          "prompt": { "tr": "Türkçeye çevir.", "en": "Translate into Turkish." },
+          "answers": ["Bu kitaptır.", "Bu kitap.", "Bu bir kitap.", "Bu bir kitaptır."],
+          "explanation": { "tr": "این = bu, کتاب = kitap, است = -dır.", "en": "This is a book." } },
+        { "id": "tf2.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "tr": "Eşleştir.", "en": "Match." },
+          "pairs": [
+            { "left": { "text": "مرد", "lang": "fa" }, "right": { "text": "adam", "lang": "tr" } },
+            { "left": { "text": "زن", "lang": "fa" }, "right": { "text": "kadın", "lang": "tr" } },
+            { "left": { "text": "روز", "lang": "fa" }, "right": { "text": "gün", "lang": "tr" } },
+            { "left": { "text": "چای", "lang": "fa" }, "right": { "text": "çay", "lang": "tr" } }
+          ], "explanation": { "tr": "مرد adam (mert), زن kadın, روز gün (Nevruz), چای çay.", "en": "man, woman, day, tea." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "tr": "Değerlendirme", "en": "Assessment" },
+      "exercises": [
+        { "id": "tf2.a.nevruz", "type": "multiple_choice", "skill": "vocabulary", "prompt": { "tr": "'Nevruz' kelimesindeki 'ruz' ne demektir?", "en": "What does 'ruz' in Nowruz mean?" },
+          "options": [
+            { "id": "a", "text": "gün", "lang": "tr" },
+            { "id": "b", "text": "yıl", "lang": "tr", "why": { "tr": "روز (ruz) gündür; Nevruz = yeni gün.", "en": "ruz = day." } },
+            { "id": "c", "text": "bahar", "lang": "tr", "why": { "tr": "Nevruz baharın başlangıcıdır ama 'ruz' gün demektir.", "en": "ruz = day." } }
+          ], "correct": "a", "explanation": { "tr": "now (yeni) + ruz (gün).", "en": "new + day." } },
+        { "id": "tf2.a.final-he", "type": "true_false", "skill": "reading", "prompt": { "tr": "Doğru mu, yanlış mı?", "en": "True or false?" },
+          "statement": { "tr": "ژاله kelimesinin sonundaki ه, 'h' olarak okunur.", "en": "The final ه in ژاله is read h." }, "answer": false,
+          "explanation": { "tr": "Yanlış. Burada kısa 'e' sesidir: žâle.", "en": "False: e." } },
+        { "id": "tf2.a.copula", "type": "multiple_choice", "skill": "grammar", "stimulus": { "text": "Bu kitaptır.", "lang": "tr" },
+          "prompt": { "tr": "Farsça karşılığı hangisi?", "en": "Which is the Persian?" },
+          "options": [
+            { "id": "a", "text": "این کتاب است.", "lang": "fa" },
+            { "id": "b", "text": "است کتاب این.", "lang": "fa", "why": { "tr": "Sıra ters: Farsçada da fiil (است) en sona gelir; sağdan sola okunduğunu unutma.", "en": "Order reversed." } },
+            { "id": "c", "text": "این کتاب.", "lang": "fa", "why": { "tr": "Bu yalnızca 'bu kitap' öbeğidir; '-dır' (است) eksik.", "en": "Missing ast." } }
+          ], "correct": "a", "explanation": { "tr": "این کتاب است = in ketâb ast.", "en": "in ketâb ast." } },
+        { "id": "tf2.a.translit-gol", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "fa-Latn",
+          "stimulus": { "text": "گل", "lang": "fa" },
+          "prompt": { "tr": "Latin harfleriyle yaz.", "en": "Write in Latin letters." },
+          "answers": ["gol", "gul"],
+          "nearMisses": [ { "answer": "kol", "why": { "tr": "İlk harfte iki çizgi var: گ = g.", "en": "Two strokes: g." } } ],
+          "explanation": { "tr": "گ (g) + kısa o (yazılmaz) + ل (l) = gol (gül, çiçek).", "en": "gol." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "tr": "Özet", "en": "Summary" },
+      "points": [
+        { "tr": "Farsçaya özgü dört harf: پ چ ژ گ.", "en": "پ چ ژ گ." },
+        { "tr": "Farsçada ک ve ی kullanılır.", "en": "ک and ی." },
+        { "tr": "Sondaki ه çoğu zaman 'e': ژاله.", "en": "Final ه = e." },
+        { "tr": "این ... است = bu ...dır; fiil sonda.", "en": "in ... ast." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman içerik ekibi (yapay zekâ destekli taslak)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "Latin harf çevirileri (ž/j, gol/gul), 'şîr' Osmanlıca notu, ژاله örneği ve 'Bu bir çiçektir' çevirisi bir Farsça öğretmenince doğrulanmalı." }
+}

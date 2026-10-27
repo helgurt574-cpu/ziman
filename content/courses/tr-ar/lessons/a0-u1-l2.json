@@ -1,0 +1,143 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "tr-ar.a0.u1.l2", "courseId": "tr-ar", "version": 1, "level": "A0",
+  "title": { "tr": "ج، ح، خ ve د، ذ، ر، ز: aynı gövde, farklı nokta", "en": "ج ح خ and د ذ ر ز: same shape, different dots" },
+  "objective": { "tr": "Aynı gövdeyi paylaşan iki harf ailesini (ج ح خ ve د ذ / ر ز) öğrenmek; ح ile خ'yi ve ذ ile ز'yi ayırt etmek; ilk iki kelimelik öbekleri okumak.", "en": "Learn two letter families sharing a shape and read first phrases." },
+  "outcomes": [
+    { "tr": "ج (c), ح (ḥ), خ (kh) harflerini noktalarından ayırırım.", "en": "I can tell ج ح خ apart." },
+    { "tr": "ذ'nin İngilizce 'this'teki th gibi olduğunu, Türkçede ise 'z' olarak geçtiğini bilirim.", "en": "I know ذ is /ð/." },
+    { "tr": "د، ذ، ر، ز'nin sola bağlanmadığını bilirim.", "en": "I know these four never join left." },
+    { "tr": "جَمَل، حَلِيب، خُبْز، دَار، ذَهَب، رَجُل، زَيْت kelimelerini okurum.", "en": "I can read the words." }
+  ],
+  "estimatedMinutes": 25, "difficulty": 2, "prerequisites": ["tr-ar.a0.u1.l1"],
+  "targetLetters": ["ar-j", "ar-hh", "ar-kh", "ar-d", "ar-dh", "ar-r", "ar-z"],
+  "targetWords": ["ar.jamal", "ar.halib", "ar.khubz", "ar.dar", "ar.dhahab", "ar.rajul", "ar.zayt"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "tr": "Önceki dersten", "en": "From last lesson" },
+      "points": [
+        { "tr": "Harekeler: üstün = a, esre = i, ötre = u, cezm = ünlüsüz.", "en": "Harakat." },
+        { "tr": "ب ت ث ن ي aynı gövdeyi paylaşır; noktalar harfi belirler.", "en": "Dots identify letters." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "tr": "İki harf ailesi", "en": "Two letter families" },
+      "paragraphs": [
+        { "tr": "ج ح خ aynı gövdeye sahiptir: ح noktasızdır, ج'nin içinde altta bir nokta, خ'nin üstünde bir nokta vardır.", "en": "ج ح خ share a shape." },
+        { "tr": "ج: Standart Arapçada Türkçe 'c' (cam). (Mısır lehçesinde 'g' okunur.) ح: boğazı sıkarak çıkan güçlü h; Türkçe 'h'den çok daha sert. خ: Kurmancî x gibi hırıltılı ses; Türkçede yoktur.", "en": "ج = c; ح = tight h; خ = rough x." },
+        { "tr": "د ve ذ bir aile, ر ve ز başka bir aile. Dördü de sola bağlanmaz. ذ, dil ucu dişler arasında söylenen sesli th'dir (İngilizce 'this'). Türkçeye 'z' olarak geçmiştir: zikir, zehep (altın).", "en": "د/ذ and ر/ز; ذ = /ð/, Turkish z." },
+        { "tr": "Türkçe bağlantılar: 'Darülaceze'deki dar (ev), 'rical' (adamlar; tekili rajul), 'zeytin' (zayt = yağ ile aynı kökten).", "en": "Turkish links." }
+      ],
+      "callout": { "tr": "Şedde: Harfin üstündeki küçük ـّ işareti harfin iki kez okunduğunu gösterir. Türkçedeki 'evvel', 'hattat' gibi çift ünsüzler bundan gelir.", "en": "Shadda doubles a consonant." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "tr": "Harfler", "en": "Letters" },
+      "letters": [
+        { "letterId": "ar-j", "relation": "same", "note": { "tr": "Türkçe 'c'. İçinde altta bir nokta: جَمَل (jamal, deve).", "en": "c; dot inside below." }, "words": ["ar.jamal"] },
+        { "letterId": "ar-hh", "relation": "new", "note": { "tr": "Güçlü, boğazdan h. Noktasız: حَلِيب (ḥalīb, süt). Türkçe h'yi (ه) ondan ayır.", "en": "Strong h; no dot." }, "words": ["ar.halib"] },
+        { "letterId": "ar-kh", "relation": "new", "note": { "tr": "Hırıltılı kh. Üstte bir nokta: خُبْز (khubz, ekmek).", "en": "kh; dot above." }, "words": ["ar.khubz"] },
+        { "letterId": "ar-d", "relation": "same", "note": { "tr": "Türkçe 'd'. Sola bağlanmaz: دَار.", "en": "d; non-joining." }, "words": ["ar.dar"] },
+        { "letterId": "ar-dh", "relation": "new", "note": { "tr": "Sesli th (this). د'nin üstüne nokta: ذَهَب (dhahab, altın).", "en": "/ð/; dot above د." }, "words": ["ar.dhahab"] },
+        { "letterId": "ar-r", "relation": "similar", "note": { "tr": "Türkçe 'r'den daha güçlü, dil titreşir. Sola bağlanmaz: رَجُل.", "en": "Trilled r." }, "words": ["ar.rajul"] },
+        { "letterId": "ar-z", "relation": "same", "note": { "tr": "Türkçe 'z'. ر'nin üstüne nokta: زَيْت.", "en": "z; dot above ر." }, "words": ["ar.zayt"] }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "tr": "Harflerden kelimeye", "en": "From letters to words" },
+      "intro": { "tr": "Sağdan sola oku; harekeleri izle.", "en": "Read right to left." },
+      "words": [
+        { "entryId": "ar.khubz", "letters": ["ar-kh", "ar-b", "ar-z"], "note": { "tr": "خُ (khu) + بْ (b, cezm) + ز (z) = khubz.", "en": "khu-b-z." } },
+        { "entryId": "ar.rajul", "letters": ["ar-r", "ar-j", "ar-l"], "note": { "tr": "رَ (ra) + جُ (ju) + ل (l) = rajul. ر sola bağlanmadığı için ج yeniden başlar.", "en": "ra-ju-l." } },
+        { "entryId": "ar.dhahab", "letters": ["ar-dh", "ar-h", "ar-b"], "note": { "tr": "ذَ (dha) + هَ (ha) + ب (b) = dhahab.", "en": "dha-ha-b." } }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "tr": "Kelimeler", "en": "Words" },
+      "words": [
+        { "entryId": "ar.jamal" }, { "entryId": "ar.halib" }, { "entryId": "ar.khubz" },
+        { "entryId": "ar.dar", "note": { "tr": "Darülaceze, Darüşşafaka: 'dar' = ev, yurt.", "en": "Cf. Darülaceze." } },
+        { "entryId": "ar.dhahab" },
+        { "entryId": "ar.rajul", "note": { "tr": "Türkçe 'rical' bunun çoğuludur.", "en": "Turkish rical." } },
+        { "entryId": "ar.zayt", "note": { "tr": "zayt = yağ; zaytūn = zeytin.", "en": "zayt = oil." } }
+      ] },
+    { "id": "sentences", "type": "sentences", "slot": "sentences", "title": { "tr": "İlk öbekler", "en": "First phrases" },
+      "sentences": [
+        { "id": "s.ar.khubz-wa-halib", "lang": "ar", "segments": [ { "text": "خُبْز", "role": "noun" }, { "text": " " }, { "text": "وَ", "role": "particle" }, { "text": "حَلِيب", "role": "noun" } ], "translations": { "tr": "ekmek ve süt", "en": "bread and milk" }, "note": { "tr": "وَ (wa, 've') sonraki kelimeye bitişik yazılır.", "en": "wa is written joined to the next word." } },
+        { "id": "s.ar.al-bayt", "lang": "ar", "segments": [ { "text": "الْ", "role": "particle" }, { "text": "بَيْت", "role": "noun" } ], "translations": { "tr": "(belirli) ev", "en": "the house" }, "note": { "tr": "الْ (el-) belirlilik takısıdır; Türkçede 'Darülaceze'deki '-ül-' budur.", "en": "al- is the definite article." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "tr": "Okuma ve yazma", "en": "Reading and writing" },
+      "exercises": [
+        { "id": "ta2.read.kh", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "tr": "Hangisi 'kh' (hırıltılı) harfi?", "en": "Which letter is kh?" },
+          "options": [
+            { "id": "a", "text": "خ", "lang": "ar" },
+            { "id": "b", "text": "ح", "lang": "ar", "why": { "tr": "Noktasız: ح (ḥ), güçlü h.", "en": "No dot: ḥ." } },
+            { "id": "c", "text": "ج", "lang": "ar", "why": { "tr": "Nokta içte, altta: ج (c).", "en": "Dot below: j." } }
+          ], "correct": "a", "explanation": { "tr": "خ: üstte bir nokta.", "en": "خ: dot above." } },
+        { "id": "ta2.read.dh", "type": "multiple_choice", "skill": "reading", "stimulus": { "text": "ذَهَب", "lang": "ar" },
+          "prompt": { "tr": "Nasıl okunur ve ne demek?", "en": "How is it read, and what does it mean?" },
+          "options": [
+            { "id": "a", "text": "dhahab — altın", "lang": "tr" },
+            { "id": "b", "text": "dahab — altın", "lang": "tr", "why": { "tr": "İlk harfin üstünde nokta var: ذ (dh), د değil.", "en": "The first letter is ذ." } },
+            { "id": "c", "text": "dhahab — ekmek", "lang": "tr", "why": { "tr": "Okunuş doğru ama anlam yanlış: ekmek خُبْز'dur.", "en": "Right reading, wrong meaning." } }
+          ], "correct": "a", "explanation": { "tr": "ذَهَب = dhahab = altın.", "en": "gold." } },
+        { "id": "ta2.translit.dar", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "ar-Latn",
+          "stimulus": { "text": "دَار", "lang": "ar" }, "keyboard": ["ā", "ī", "ū", "ḥ"],
+          "prompt": { "tr": "Latin harfleriyle yaz.", "en": "Write in Latin letters." },
+          "answers": ["dār", "dar", "daar"],
+          "explanation": { "tr": "د + ا (ā) + ر = dār.", "en": "dār." } },
+        { "id": "ta2.build.khubz", "type": "build", "skill": "writing", "unit": "letters", "lang": "ar",
+          "prompt": { "tr": "'Ekmek' kelimesini harflerle yaz: khubz.", "en": "Write 'bread': khubz." },
+          "tiles": ["ز", "خ", "ح", "ب"], "answers": [["خ", "ب", "ز"]],
+          "explanation": { "tr": "خ + ب + ز = خبز. ح noktasızdır (ḥ).", "en": "خبز." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "tr": "Konuşma", "en": "Speaking" },
+      "intro": { "tr": "Cihazında Arapça ses yoksa Latin okunuşla kaydet. ح ile خ'yi abart.", "en": "Use the transliteration; exaggerate ḥ vs kh." },
+      "prompts": [
+        { "text": "حَلِيب — خُبْز", "lang": "ar", "translation": { "tr": "ḥalīb (güçlü h) — khubz (hırıltılı kh)", "en": "ḥ vs kh" } },
+        { "text": "ذَهَب — زَيْت", "lang": "ar", "translation": { "tr": "dhahab (dil dişler arasında) — zayt (düz z)", "en": "dh vs z" } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "tr": "Türkçeden Arapçaya", "en": "Turkish → Arabic" },
+      "exercises": [
+        { "id": "ta2.tt.halib", "type": "multiple_choice", "skill": "translation", "stimulus": { "text": "süt", "lang": "tr" },
+          "prompt": { "tr": "Arapça karşılığı hangisi?", "en": "Which is the Arabic word?" },
+          "options": [
+            { "id": "a", "text": "حَلِيب", "lang": "ar" },
+            { "id": "b", "text": "خَلِيب", "lang": "ar", "why": { "tr": "İlk harf noktasız ح olmalı; خ farklı bir sestir.", "en": "Should be ح." } },
+            { "id": "c", "text": "زَيْت", "lang": "ar", "why": { "tr": "زَيْت yağdır.", "en": "That is oil." } }
+          ], "correct": "a", "explanation": { "tr": "süt = حَلِيب (ḥalīb).", "en": "milk." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "tr": "Arapçadan Türkçeye", "en": "Arabic → Turkish" },
+      "exercises": [
+        { "id": "ta2.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "tr": "Eşleştir.", "en": "Match." },
+          "pairs": [
+            { "left": { "text": "جَمَل", "lang": "ar" }, "right": { "text": "deve", "lang": "tr" } },
+            { "left": { "text": "خُبْز", "lang": "ar" }, "right": { "text": "ekmek", "lang": "tr" } },
+            { "left": { "text": "رَجُل", "lang": "ar" }, "right": { "text": "adam", "lang": "tr" } },
+            { "left": { "text": "ذَهَب", "lang": "ar" }, "right": { "text": "altın", "lang": "tr" } }
+          ], "explanation": { "tr": "جَمَل deve, خُبْز ekmek, رَجُل adam, ذَهَب altın.", "en": "camel, bread, man, gold." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "tr": "Değerlendirme", "en": "Assessment" },
+      "exercises": [
+        { "id": "ta2.a.nonjoin", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "tr": "Hangi grup tamamen sola bağlanmayan harflerden oluşur?", "en": "Which group never joins left?" },
+          "options": [
+            { "id": "a", "text": "د ذ ر ز", "lang": "ar" },
+            { "id": "b", "text": "ج ح خ", "lang": "ar", "why": { "tr": "Bunlar iki yana da bağlanır.", "en": "These join both sides." } },
+            { "id": "c", "text": "ب ت ث", "lang": "ar", "why": { "tr": "Bunlar da iki yana bağlanır.", "en": "These join both sides." } }
+          ], "correct": "a", "explanation": { "tr": "د ذ ر ز (ve ا، و) sola bağlanmaz.", "en": "د ذ ر ز never join left." } },
+        { "id": "ta2.a.dh-tf", "type": "true_false", "skill": "pronunciation", "prompt": { "tr": "Doğru mu, yanlış mı?", "en": "True or false?" },
+          "statement": { "tr": "Standart Arapçada ذ, Türkçedeki gibi düz 'z' olarak okunur.", "en": "In MSA ذ is a plain z." }, "answer": false,
+          "explanation": { "tr": "Yanlış. ذ, İngilizce 'this'teki th'dir; z olarak okunması Türkçeye (ve bazı lehçelere) özgüdür.", "en": "False: /ð/." } },
+        { "id": "ta2.a.rajul", "type": "multiple_choice", "skill": "vocabulary", "stimulus": { "text": "رَجُل", "lang": "ar" },
+          "prompt": { "tr": "Ne demek?", "en": "What does it mean?" },
+          "options": [
+            { "id": "a", "text": "adam", "lang": "tr" },
+            { "id": "b", "text": "deve", "lang": "tr", "why": { "tr": "Deve جَمَل'dir.", "en": "Camel is جمل." } },
+            { "id": "c", "text": "ev", "lang": "tr", "why": { "tr": "Ev دَار ya da بَيْت'tir.", "en": "House is دار." } }
+          ], "correct": "a", "explanation": { "tr": "رَجُل = rajul = adam.", "en": "man." } },
+        { "id": "ta2.a.translit-jamal", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "ar-Latn",
+          "stimulus": { "text": "جَمَل", "lang": "ar" },
+          "prompt": { "tr": "Latin harfleriyle yaz.", "en": "Write in Latin letters." },
+          "answers": ["jamal", "camal"],
+          "nearMisses": [ { "answer": "hamal", "why": { "tr": "İlk harfin içinde nokta var: ج (j/c). ح noktasızdır.", "en": "The dot makes it ج." } } ],
+          "explanation": { "tr": "جَ (ja) + مَ (ma) + ل (l) = jamal (deve).", "en": "jamal." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "tr": "Özet", "en": "Summary" },
+      "points": [
+        { "tr": "ج (c) · ح (güçlü h) · خ (kh): nokta altta / yok / üstte.", "en": "ج ح خ by dots." },
+        { "tr": "د/ذ ve ر/ز: üstteki nokta sesi değiştirir; dördü de sola bağlanmaz.", "en": "د ذ ر ز." },
+        { "tr": "ذ = sesli th (this).", "en": "ذ = /ð/." },
+        { "tr": "الْ = belirlilik (el-), وَ = ve.", "en": "al- and wa-." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman içerik ekibi (yapay zekâ destekli taslak)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "Harekeler, şedde/evvel/hattat örneği, ذهب'in 'gitti' anlamına bu derste değinilmemesi ve rical/zeytin etimolojileri doğrulanmalı." }
+}

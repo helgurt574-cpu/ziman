@@ -1,0 +1,149 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "ar-en.a0.u1.l2", "courseId": "ar-en", "version": 1, "level": "A0",
+  "title": { "ar": "الحروف المتحركة القصيرة: e وi وo وu", "en": "Short vowels: e, i, o, u" },
+  "objective": { "ar": "التمييز بين الأصوات المتحركة القصيرة في الإنجليزية، خاصة بين pen وpin، وفهم أن u في cup وsun لا تُنطق ضمة.", "en": "Distinguish English short vowels, especially pen/pin, and learn that u in cup is not like damma." },
+  "outcomes": [
+    { "ar": "أميّز بين e وi في pen وpin.", "en": "I can tell pen from pin." },
+    { "ar": "أعرف أن u في cup وsun وbus قريبة من الفتحة القصيرة.", "en": "I know u in cup sounds /ʌ/." },
+    { "ar": "أقرأ وأكتب pen, pin, bed, cup, dog, sun, bus.", "en": "I can read and write the lesson's words." }
+  ],
+  "estimatedMinutes": 20, "difficulty": 2, "prerequisites": ["ar-en.a0.u1.l1"],
+  "targetLetters": ["en-e", "en-i", "en-o", "en-u", "en-c", "en-d", "en-g", "en-s"],
+  "targetWords": ["en.pen", "en.pin", "en.bed", "en.bad", "en.cup", "en.dog", "en.sun", "en.bus"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "ar": "من الدرس السابق", "en": "From last lesson" },
+      "points": [
+        { "ar": "p مهموس مع نفخة هواء، وb مجهور. v مجهور، وf مهموس.", "en": "p vs b, v vs f." },
+        { "ar": "الحرف a في map وbat يُنطق /æ/.", "en": "a in map is /æ/." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "ar": "خمسة حروف وأصوات كثيرة", "en": "Five letters, many sounds" },
+      "paragraphs": [
+        { "ar": "في العربية الفصحى ثلاث حركات قصيرة فقط: الفتحة والكسرة والضمة. أما الإنجليزية ففيها أصوات قصيرة أكثر، وتُكتب كلها بالحروف a وe وi وo وu.", "en": "Arabic has three short vowels; English has more." },
+        { "ar": "e في pen وbed: صوت بين الفتحة والكسرة، والفم مفتوح قليلًا.", "en": "e in pen: between fatha and kasra." },
+        { "ar": "i في pin وsit: كسرة قصيرة مرتخية. إذا نطقتَ pen كأنها pin تغيّر المعنى: قلم ← دبّوس.", "en": "i in pin: a short relaxed kasra." },
+        { "ar": "o في dog: صوت قصير بين الفتحة والضمة مع استدارة خفيفة للشفتين (في اللهجة البريطانية؛ وفي الأمريكية أقرب إلى الفتحة الطويلة).", "en": "o in dog: short, slightly rounded (UK)." },
+        { "ar": "انتبه: u في cup وsun وbus لا تُنطق ضمة! بل صوت قصير قريب من الفتحة الخالية من الاستدارة: /ʌ/.", "en": "u in cup is /ʌ/, not like damma." }
+      ],
+      "callout": { "ar": "قاعدة مفيدة: في الكلمة القصيرة على وزن ساكن-متحرك-ساكن (مثل pen) يكون الصوت المتحرك عادةً قصيرًا.", "en": "In CVC words the vowel is usually short." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "ar": "الحروف", "en": "Letters" },
+      "letters": [
+        { "letterId": "en-e", "relation": "different", "note": { "ar": "/e/ في pen وbed. اسمه «إي» لكن صوته هنا مختلف.", "en": "/e/ in pen." }, "words": ["en.pen", "en.bed"] },
+        { "letterId": "en-i", "relation": "similar", "note": { "ar": "/ɪ/ في pin: كسرة قصيرة. اسمه «آي».", "en": "/ɪ/ in pin." }, "words": ["en.pin"] },
+        { "letterId": "en-o", "relation": "different", "note": { "ar": "/ɒ/ في dog.", "en": "/ɒ/ in dog." }, "words": ["en.dog"] },
+        { "letterId": "en-u", "relation": "different", "note": { "ar": "/ʌ/ في cup وsun وbus — ليست ضمة.", "en": "/ʌ/, not damma." }, "words": ["en.cup", "en.sun", "en.bus"] },
+        { "letterId": "en-c", "relation": "similar", "note": { "ar": "قبل a وo وu يُنطق مثل الكاف: cup. (وقبل e وi يُنطق سينًا غالبًا — سنراه لاحقًا).", "en": "Like k before a, o, u." }, "words": ["en.cup"] },
+        { "letterId": "en-d", "relation": "same", "note": { "ar": "مثل الدال: dog, bed.", "en": "Like د." }, "words": ["en.dog", "en.bed"] },
+        { "letterId": "en-g", "relation": "new", "note": { "ar": "مثل الجيم القاهرية (الجيم غير المعطّشة): dog. لا يوجد في الفصحى حرف مستقل لهذا الصوت.", "en": "Hard g, as in Egyptian ج." }, "words": ["en.dog"] },
+        { "letterId": "en-s", "relation": "same", "note": { "ar": "مثل السين: sun, bus.", "en": "Like س." }, "words": ["en.sun", "en.bus"] }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "ar": "الكلمات", "en": "Words" },
+      "words": [
+        { "entryId": "en.pen" }, { "entryId": "en.pin", "note": { "ar": "قارن: pen (قلم) ≠ pin (دبّوس).", "en": "pen ≠ pin." } },
+        { "entryId": "en.bed" }, { "entryId": "en.bad", "note": { "ar": "قارن: bed (سرير) ≠ bad (سيّئ).", "en": "bed ≠ bad." } },
+        { "entryId": "en.cup" }, { "entryId": "en.dog" }, { "entryId": "en.sun" }, { "entryId": "en.bus" }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "ar": "من الحروف إلى الكلمة", "en": "From letters to words" },
+      "intro": { "ar": "اقرأ من اليسار إلى اليمين.", "en": "Read left to right." },
+      "words": [
+        { "entryId": "en.cup", "letters": ["en-c", "en-u", "en-p"] },
+        { "entryId": "en.dog", "letters": ["en-d", "en-o", "en-g"] },
+        { "entryId": "en.pin", "letters": ["en-p", "en-i", "en-n"] }
+      ] },
+    { "id": "sentences", "type": "sentences", "slot": "sentences", "title": { "ar": "جمل", "en": "Sentences" },
+      "sentences": [
+        { "id": "s.en.its-a-dog", "lang": "en", "segments": [ { "text": "It", "role": "subject" }, { "text": " " }, { "text": "is", "role": "verb" }, { "text": " " }, { "text": "a", "role": "particle" }, { "text": " " }, { "text": "dog", "role": "noun" }, { "text": "." } ], "translations": { "ar": "هذا كلب.", "en": "It is a dog." } },
+        { "id": "s.en.bus-red", "lang": "en", "segments": [ { "text": "The", "role": "particle" }, { "text": " " }, { "text": "bus", "role": "subject" }, { "text": " " }, { "text": "is", "role": "verb" }, { "text": " " }, { "text": "red", "role": "adjective" }, { "text": "." } ], "translations": { "ar": "الحافلة حمراء.", "en": "The bus is red." }, "note": { "ar": "the تقابل «الـ» في العربية.", "en": "the ≈ Arabic al-." } }
+      ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "ar": "الاستماع", "en": "Listening" },
+      "exercises": [
+        { "id": "ae2.listen.pin", "type": "listen_choose", "skill": "listening", "prompt": { "ar": "استمع. أي كلمة سمعت؟", "en": "Listen. Which word?" },
+          "audio": { "text": "pin", "lang": "en" },
+          "options": [
+            { "id": "a", "text": "pin", "lang": "en" },
+            { "id": "b", "text": "pen", "lang": "en", "why": { "ar": "في pen الفم أكثر انفتاحًا (/e/). سمعتَ كسرة قصيرة: /ɪ/.", "en": "pen has /e/." } }
+          ], "correct": "a", "explanation": { "ar": "pin = دبّوس.", "en": "pin." } },
+        { "id": "ae2.listen.cup", "type": "listen_choose", "skill": "listening", "prompt": { "ar": "استمع. أي كلمة سمعت؟", "en": "Listen. Which word?" },
+          "audio": { "text": "cup", "lang": "en" },
+          "options": [
+            { "id": "a", "text": "cup", "lang": "en" },
+            { "id": "b", "text": "cop", "lang": "en", "why": { "ar": "في cop تستدير الشفتان قليلًا (/ɒ/). سمعتَ /ʌ/ بلا استدارة.", "en": "cop has /ɒ/." } }
+          ], "correct": "a", "explanation": { "ar": "cup = كوب.", "en": "cup." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "ar": "القراءة والكتابة", "en": "Reading and writing" },
+      "exercises": [
+        { "id": "ae2.build.sun", "type": "build", "skill": "writing", "unit": "letters", "lang": "en",
+          "prompt": { "ar": "اكتب كلمة «شمس».", "en": "Write 'sun'." },
+          "tiles": ["n", "o", "s", "u"], "answers": [["s", "u", "n"]],
+          "explanation": { "ar": "s + u + n = sun. لاحظ أن u هنا /ʌ/.", "en": "sun." } },
+        { "id": "ae2.type.dog", "type": "type_answer", "skill": "writing", "mode": "transcribe", "lang": "en",
+          "stimulus": { "text": "🐕", "lang": "und" },
+          "prompt": { "ar": "اكتب الكلمة الإنجليزية.", "en": "Write the English word." },
+          "answers": ["dog", "a dog"],
+          "nearMisses": [ { "answer": "dug", "why": { "ar": "الصوت الأوسط o وليس u.", "en": "The vowel is o." } } ],
+          "explanation": { "ar": "dog = كلب.", "en": "dog." } },
+        { "id": "ae2.dictation.bed", "type": "type_answer", "skill": "listening", "mode": "dictation", "lang": "en",
+          "audio": { "text": "bed", "lang": "en" },
+          "prompt": { "ar": "استمع واكتب.", "en": "Listen and write." },
+          "answers": ["bed"],
+          "nearMisses": [ { "answer": "bad", "why": { "ar": "bad تعني «سيّئ» وصوتها /æ/ أكثر انفتاحًا. سمعتَ /e/.", "en": "bad has /æ/." } }, { "answer": "bid", "why": { "ar": "bid فيها كسرة قصيرة /ɪ/.", "en": "bid has /ɪ/." } } ],
+          "explanation": { "ar": "bed = سرير.", "en": "bed." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "ar": "المحادثة", "en": "Speaking" },
+      "intro": { "ar": "انطق الأزواج وسجّل صوتك وقارن.", "en": "Say the pairs, record, compare." },
+      "prompts": [
+        { "text": "pen — pin", "lang": "en", "translation": { "ar": "قلم — دبّوس", "en": "pen — pin" } },
+        { "text": "bed — bad", "lang": "en", "translation": { "ar": "سرير — سيّئ", "en": "bed — bad" } },
+        { "text": "The bus is red.", "lang": "en", "translation": { "ar": "الحافلة حمراء.", "en": "The bus is red." } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "ar": "من العربية إلى الإنجليزية", "en": "Arabic → English" },
+      "exercises": [
+        { "id": "ae2.tt.dog", "type": "build", "skill": "translation", "unit": "words", "lang": "en",
+          "stimulus": { "text": "هذا كلب.", "lang": "ar" },
+          "prompt": { "ar": "رتّب الكلمات.", "en": "Order the words." },
+          "tiles": ["dog.", "It", "a", "is", "an"], "answers": [["It", "is", "a", "dog."]],
+          "explanation": { "ar": "It is a dog. نستخدم a قبل الكلمة التي تبدأ بصوت ساكن، وan قبل الصوت المتحرك.", "en": "a before consonant sounds." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "ar": "من الإنجليزية إلى العربية", "en": "English → Arabic" },
+      "exercises": [
+        { "id": "ae2.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "ar": "صِل.", "en": "Match." },
+          "pairs": [
+            { "left": { "text": "pen", "lang": "en" }, "right": { "text": "قلم", "lang": "ar" } },
+            { "left": { "text": "pin", "lang": "en" }, "right": { "text": "دبّوس", "lang": "ar" } },
+            { "left": { "text": "bed", "lang": "en" }, "right": { "text": "سرير", "lang": "ar" } },
+            { "left": { "text": "bad", "lang": "en" }, "right": { "text": "سيّئ", "lang": "ar" } }
+          ], "explanation": { "ar": "زوجان متشابهان: pen/pin وbed/bad. الصوت المتحرك يغيّر المعنى.", "en": "Minimal pairs." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "ar": "تقييم", "en": "Assessment" },
+      "exercises": [
+        { "id": "ae2.a.u", "type": "true_false", "skill": "pronunciation", "prompt": { "ar": "صواب أم خطأ؟", "en": "True or false?" },
+          "statement": { "ar": "الحرف u في كلمة cup يُنطق ضمةً مثل «كُب».", "en": "u in cup sounds like a damma." }, "answer": false,
+          "explanation": { "ar": "خطأ. يُنطق /ʌ/، وهو صوت قريب من الفتحة القصيرة.", "en": "False: /ʌ/." } },
+        { "id": "ae2.a.pin", "type": "multiple_choice", "skill": "vocabulary", "stimulus": { "text": "دبّوس", "lang": "ar" },
+          "prompt": { "ar": "ما الكلمة الإنجليزية؟", "en": "Which English word?" },
+          "options": [
+            { "id": "a", "text": "pin", "lang": "en" },
+            { "id": "b", "text": "pen", "lang": "en", "why": { "ar": "pen تعني قلم.", "en": "pen = قلم." } },
+            { "id": "c", "text": "bin", "lang": "en", "why": { "ar": "bin تبدأ بـ b المجهورة وتعني سلة مهملات.", "en": "bin = rubbish bin." } }
+          ], "correct": "a", "explanation": { "ar": "دبّوس = pin.", "en": "pin." } },
+        { "id": "ae2.a.type-bus", "type": "type_answer", "skill": "writing", "mode": "translate_to_target", "lang": "en",
+          "stimulus": { "text": "حافلة", "lang": "ar" },
+          "prompt": { "ar": "اكتب بالإنجليزية.", "en": "Write in English." },
+          "answers": ["bus", "a bus"],
+          "nearMisses": [ { "answer": "pus", "why": { "ar": "الحرف الأول b المجهورة، لا p.", "en": "Starts with b." } } ],
+          "explanation": { "ar": "حافلة = bus.", "en": "bus." } },
+        { "id": "ae2.a.c", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "ar": "كيف يُنطق c في cup؟", "en": "How is c pronounced in cup?" },
+          "options": [
+            { "id": "a", "text": "مثل الكاف", "lang": "ar" },
+            { "id": "b", "text": "مثل السين", "lang": "ar", "why": { "ar": "يُنطق c سينًا غالبًا قبل e وi وy، لا قبل u.", "en": "c = s before e, i, y." } },
+            { "id": "c", "text": "مثل الشين", "lang": "ar", "why": { "ar": "صوت الشين يُكتب sh.", "en": "sh." } }
+          ], "correct": "a", "explanation": { "ar": "cup: c = /k/.", "en": "c = /k/." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "ar": "الخلاصة", "en": "Summary" },
+      "points": [
+        { "ar": "pen ≠ pin، bed ≠ bad: الصوت المتحرك يغيّر المعنى.", "en": "Vowels change meaning." },
+        { "ar": "u في cup وsun وbus = /ʌ/.", "en": "u = /ʌ/." },
+        { "ar": "c قبل a وo وu = كاف.", "en": "c = k before a, o, u." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman içerik ekibi (yapay zekâ destekli taslak)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "Arapça metnin üslubu ve 'g = Mısır cimi' benzetmesi bir Arapça öğretmenince gözden geçirilmeli; 'cop', 'bid', 'bin' yalnızca çeldirici olarak kullanıldı." }
+}

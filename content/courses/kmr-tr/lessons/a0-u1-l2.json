@@ -1,0 +1,146 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "kmr-tr.a0.u1.l2", "courseId": "kmr-tr", "version": 1, "level": "A0",
+  "title": { "kmr": "Tîpên hevpar û ahenga dengdêran", "en": "Shared letters and vowel harmony" },
+  "objective": { "kmr": "Naskirina tîpên ku di tirkî û kurmancî de wek hev in, û fêrbûna qaîdeya ahenga dengdêran bi paşgira pirjimariyê -lar / -ler.", "en": "Learn the letters Turkish shares with Kurmanji and the vowel-harmony rule for the plural -lar/-ler." },
+  "outcomes": [
+    { "kmr": "Ez hemû 29 tîpên tirkî nas dikim.", "en": "I know all 29 Turkish letters." },
+    { "kmr": "Ez dengdêrên stûr (a, ı, o, u) û zirav (e, i, ö, ü) ji hev cuda dikim.", "en": "I can sort back and front vowels." },
+    { "kmr": "Ez pirjimariya peyvên wek ev, okul, kitap rast çêdikim: evler, okullar, kitaplar.", "en": "I can form plurals correctly." }
+  ],
+  "estimatedMinutes": 25, "difficulty": 2, "prerequisites": ["kmr-tr.a0.u1.l1"],
+  "targetLetters": ["tr-a", "tr-b", "tr-c", "tr-cc", "tr-d", "tr-e", "tr-f", "tr-g", "tr-h", "tr-j", "tr-k", "tr-l", "tr-m", "tr-n", "tr-o", "tr-p", "tr-r", "tr-s", "tr-ss", "tr-t", "tr-u", "tr-v", "tr-y", "tr-z"],
+  "targetWords": ["tr.ev", "tr.okul", "tr.kitap", "tr.el", "tr.yol"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "kmr": "Ji dersa berê", "en": "From last lesson" },
+      "points": [
+        { "kmr": "ı ya tirkî = i ya kurmancî; i ya tirkî ≈ î ya kurmancî (kurt).", "en": "ı = Kurmanji i; i ≈ short î." },
+        { "kmr": "ö û ü bi lêvên gilover; ğ nayê bihîstin.", "en": "ö/ü rounded; ğ silent." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "kmr": "Tîpên hevpar", "en": "Shared letters" },
+      "paragraphs": [
+        { "kmr": "24 tîpên tirkî bi kurmancî re hevpar in û bi gelemperî wek hev tên xwendin. Lê çend cudahî hene: dengdêrên tirkî kurt in; di tirkî de x, q û w tune ne, loma peyvên wek 'qehwe' bi tirkî 'kahve' tên nivîsîn.", "en": "24 letters are shared; Turkish vowels are short and Turkish lacks x, q, w." },
+        { "kmr": "Di tirkî de 'e' carinan girtîtir e û nêzîkî 'ê' ya kurmancî dibe; 'u' jî nêzîkî 'û' ya kurmancî ye, lê kurt e.", "en": "Turkish e can sound close to Kurmanji ê; u is like a short û." }
+      ] },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "kmr": "Tîpên ku tu jixwe dizanî", "en": "Letters you already know" },
+      "letters": [
+        { "letterId": "tr-a", "relation": "similar", "note": { "kmr": "Wek 'a' ya kurmancî, lê kurttir: dağ, kız.", "en": "Like a, shorter." }, "words": ["tr.dag"] },
+        { "letterId": "tr-e", "relation": "similar", "note": { "kmr": "Nêzîkî 'e' ya kurmancî; carinan girtîtir, nêzîkî 'ê': ev, el.", "en": "Between e and ê." }, "words": ["tr.ev", "tr.el"] },
+        { "letterId": "tr-o", "relation": "similar", "note": { "kmr": "Wek 'o' ya kurmancî, lê kurttir: yol, okul.", "en": "Like o, shorter." }, "words": ["tr.yol", "tr.okul"] },
+        { "letterId": "tr-u", "relation": "similar", "note": { "kmr": "Nêzîkî 'û' ya kurmancî, lê kurt: okul, su.", "en": "Like a short û." }, "words": ["tr.okul"] },
+        { "letterId": "tr-h", "relation": "same", "note": { "kmr": "Wek 'h'. Di tirkî de 'x' tune; peyvên bi 'x' bi tirkî pir caran bi 'h' tên nivîsîn.", "en": "Like h; Turkish has no x." }, "words": [] },
+        { "letterId": "tr-k", "relation": "same", "note": { "kmr": "Wek 'k'. Di tirkî de 'q' tune: qelem → kalem, qehwe → kahve.", "en": "Like k; Turkish has no q." }, "words": ["tr.kitap"] },
+        { "letterId": "tr-v", "relation": "same", "note": { "kmr": "Wek 'v'. Di tirkî de 'w' tune; di nava peyvê de 'v' carinan nermtir e: tavuk.", "en": "Like v; Turkish has no w." }, "words": [] },
+        { "letterId": "tr-y", "relation": "same", "note": { "kmr": "Wek 'y' ya kurmancî: yol.", "en": "Like y." }, "words": ["tr.yol"] },
+        { "letterId": "tr-b", "relation": "same", "note": { "kmr": "Wek kurmancî.", "en": "Same." }, "words": [] },
+        { "letterId": "tr-c", "relation": "same", "note": { "kmr": "Wek kurmancî.", "en": "Same." }, "words": [] },
+        { "letterId": "tr-cc", "relation": "same", "note": { "kmr": "Wek kurmancî.", "en": "Same." }, "words": [] },
+        { "letterId": "tr-d", "relation": "same", "note": { "kmr": "Wek kurmancî.", "en": "Same." }, "words": [] },
+        { "letterId": "tr-f", "relation": "same", "note": { "kmr": "Wek kurmancî.", "en": "Same." }, "words": [] },
+        { "letterId": "tr-g", "relation": "same", "note": { "kmr": "Wek kurmancî. Li ber e, i, ö, ü hinekî nermtir e: göz.", "en": "Softer before front vowels." }, "words": ["tr.goz"] },
+        { "letterId": "tr-j", "relation": "same", "note": { "kmr": "Wek kurmancî, lê di tirkî de kêm e.", "en": "Same, but rare in Turkish." }, "words": [] },
+        { "letterId": "tr-l", "relation": "similar", "note": { "kmr": "Li ber a, ı, o, u stûr e (kol), li ber e, i, ö, ü zirav e (el).", "en": "Dark with back vowels, clear with front." }, "words": ["tr.el"] },
+        { "letterId": "tr-m", "relation": "same", "note": { "kmr": "Wek kurmancî.", "en": "Same." }, "words": [] },
+        { "letterId": "tr-n", "relation": "same", "note": { "kmr": "Wek kurmancî.", "en": "Same." }, "words": [] },
+        { "letterId": "tr-p", "relation": "same", "note": { "kmr": "Wek kurmancî.", "en": "Same." }, "words": [] },
+        { "letterId": "tr-r", "relation": "same", "note": { "kmr": "Wek kurmancî.", "en": "Same." }, "words": [] },
+        { "letterId": "tr-s", "relation": "same", "note": { "kmr": "Wek kurmancî.", "en": "Same." }, "words": [] },
+        { "letterId": "tr-ss", "relation": "same", "note": { "kmr": "Wek kurmancî.", "en": "Same." }, "words": [] },
+        { "letterId": "tr-t", "relation": "same", "note": { "kmr": "Wek kurmancî.", "en": "Same." }, "words": [] },
+        { "letterId": "tr-z", "relation": "same", "note": { "kmr": "Wek kurmancî.", "en": "Same." }, "words": [] }
+      ] },
+    { "id": "harmony", "type": "explanation", "slot": "grammar", "title": { "kmr": "Ahenga dengdêran", "en": "Vowel harmony" },
+      "paragraphs": [
+        { "kmr": "Di tirkî de dengdêr du kom in: dengdêrên stûr (a, ı, o, u) û dengdêrên zirav (e, i, ö, ü).", "en": "Back vowels: a ı o u; front vowels: e i ö ü." },
+        { "kmr": "Gelek paşgirên tirkî li gorî dengdêra dawî ya peyvê diguherin. Ji bo pirjimariyê: heke dengdêra dawî stûr be '-lar', heke zirav be '-ler' tê: dağ → dağlar, ev → evler.", "en": "Plural: -lar after back vowels, -ler after front vowels." },
+        { "kmr": "Di kurmancî de paşgir li gorî dengdêran naguherin. Ji ber vê yekê ev qaîde ji bo kurmancîaxêvan nû ye û divê bi pratîkê bê hînbûn.", "en": "Kurmanji suffixes do not change by vowel; this rule is new." }
+      ],
+      "callout": { "kmr": "Tenê li dengdêra DAWÎ binêre: kitap → a stûr e → kitaplar.", "en": "Look only at the LAST vowel." } },
+    { "id": "sentences", "type": "sentences", "slot": "sentences", "title": { "kmr": "Mînak", "en": "Examples" },
+      "sentences": [
+        { "id": "s.evler", "lang": "tr", "segments": [ { "text": "ev", "role": "root" }, { "text": "ler", "role": "suffix" } ], "translations": { "kmr": "mal (pirjimar)", "en": "houses" }, "note": { "kmr": "e zirav e → -ler", "en": "e → -ler" } },
+        { "id": "s.okullar", "lang": "tr", "segments": [ { "text": "okul", "role": "root" }, { "text": "lar", "role": "suffix" } ], "translations": { "kmr": "dibistan (pirjimar)", "en": "schools" }, "note": { "kmr": "u stûr e → -lar", "en": "u → -lar" } },
+        { "id": "s.gozler", "lang": "tr", "segments": [ { "text": "göz", "role": "root" }, { "text": "ler", "role": "suffix" } ], "translations": { "kmr": "çav (pirjimar)", "en": "eyes" }, "note": { "kmr": "ö zirav e → -ler", "en": "ö → -ler" } },
+        { "id": "s.kizlar", "lang": "tr", "segments": [ { "text": "kız", "role": "root" }, { "text": "lar", "role": "suffix" } ], "translations": { "kmr": "keç (pirjimar)", "en": "girls" }, "note": { "kmr": "ı stûr e → -lar", "en": "ı → -lar" } }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "kmr": "Peyvên nû", "en": "New words" },
+      "words": [ { "entryId": "tr.ev" }, { "entryId": "tr.okul" }, { "entryId": "tr.kitap", "note": { "kmr": "Ji heman koka 'kitêb' a kurmancî.", "en": "Same root as Kurmanji kitêb." } }, { "entryId": "tr.el" }, { "entryId": "tr.yol" } ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "kmr": "Guhdarî", "en": "Listening" },
+      "exercises": [
+        { "id": "kt2.listen.evler", "type": "listen_choose", "skill": "listening", "prompt": { "kmr": "Guhdarî bike. Kîjan peyv hat gotin?", "en": "Listen. Which word?" },
+          "audio": { "text": "evler", "lang": "tr" },
+          "options": [
+            { "id": "a", "text": "evler", "lang": "tr" },
+            { "id": "b", "text": "evlar", "lang": "tr", "why": { "kmr": "Peyveke wiha tune: e zirav e, loma '-ler' tê.", "en": "No such word: e takes -ler." } }
+          ], "correct": "a", "explanation": { "kmr": "evler = mal (pirjimar).", "en": "houses." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "kmr": "Xwendin û nivîsandin", "en": "Reading and writing" },
+      "exercises": [
+        { "id": "kt2.build.kitaplar", "type": "build", "skill": "grammar", "unit": "syllables", "lang": "tr",
+          "prompt": { "kmr": "Pirjimariya 'kitap' çêke.", "en": "Make the plural of 'kitap'." },
+          "tiles": ["ler", "kitap", "lar"], "answers": [["kitap", "lar"]],
+          "explanation": { "kmr": "Dengdêra dawî 'a' ye (stûr) → kitaplar.", "en": "kitaplar." } },
+        { "id": "kt2.type.gozler", "type": "type_answer", "skill": "grammar", "mode": "fill_blank", "lang": "tr",
+          "stimulus": { "text": "göz → göz___", "lang": "tr" }, "keyboard": ["ı", "ö", "ü", "ğ"],
+          "prompt": { "kmr": "Pirjimariyê binivîse (hemû peyvê).", "en": "Write the whole plural." },
+          "answers": ["gözler"],
+          "nearMisses": [ { "answer": "gözlar", "why": { "kmr": "ö dengdêreke zirav e → '-ler'.", "en": "ö is front → -ler." } } ],
+          "explanation": { "kmr": "göz → gözler.", "en": "gözler." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "kmr": "Axaftin", "en": "Speaking" },
+      "intro": { "kmr": "Cotan bi dengekî bilind bêje û tomar bike.", "en": "Say the pairs aloud and record." },
+      "prompts": [
+        { "text": "ev — evler, okul — okullar", "lang": "tr", "translation": { "kmr": "mal — mal (pirj.), dibistan — dibistan (pirj.)", "en": "house(s), school(s)" } },
+        { "text": "el — eller, yol — yollar", "lang": "tr", "translation": { "kmr": "dest — dest (pirj.), rê — rê (pirj.)", "en": "hand(s), road(s)" } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "kmr": "Ji kurmancî bo tirkî", "en": "Kurmanji → Turkish" },
+      "exercises": [
+        { "id": "kt2.tt.dest", "type": "type_answer", "skill": "translation", "mode": "translate_to_target", "lang": "tr",
+          "stimulus": { "text": "dest", "lang": "kmr" },
+          "prompt": { "kmr": "Bi tirkî binivîse.", "en": "Write in Turkish." },
+          "answers": ["el"],
+          "explanation": { "kmr": "dest = el. Hişyar be: di tirkî de 'deste' wateyeke din e.", "en": "dest = el." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "kmr": "Ji tirkî bo kurmancî", "en": "Turkish → Kurmanji" },
+      "exercises": [
+        { "id": "kt2.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "kmr": "Li hev bîne.", "en": "Match." },
+          "pairs": [
+            { "left": { "text": "okul", "lang": "tr" }, "right": { "text": "dibistan", "lang": "kmr" } },
+            { "left": { "text": "kitap", "lang": "tr" }, "right": { "text": "pirtûk", "lang": "kmr" } },
+            { "left": { "text": "yol", "lang": "tr" }, "right": { "text": "rê", "lang": "kmr" } },
+            { "left": { "text": "ev", "lang": "tr" }, "right": { "text": "mal", "lang": "kmr" } }
+          ], "explanation": { "kmr": "okul–dibistan, kitap–pirtûk, yol–rê, ev–mal.", "en": "school, book, road, house." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "kmr": "Nirxandin", "en": "Assessment" },
+      "exercises": [
+        { "id": "kt2.a.okul", "type": "multiple_choice", "skill": "grammar", "stimulus": { "text": "okul", "lang": "tr" },
+          "prompt": { "kmr": "Pirjimariya rast kîjan e?", "en": "Which plural is right?" },
+          "options": [
+            { "id": "a", "text": "okullar", "lang": "tr" },
+            { "id": "b", "text": "okuller", "lang": "tr", "why": { "kmr": "Dengdêra dawî 'u' ye, stûr e → '-lar'.", "en": "u is back → -lar." } },
+            { "id": "c", "text": "okulan", "lang": "tr", "why": { "kmr": "'-an' paşgireke kurmancî ye; tirkî '-lar/-ler' bi kar tîne.", "en": "-an is Kurmanji." } }
+          ], "correct": "a", "explanation": { "kmr": "okul → okullar.", "en": "okullar." } },
+        { "id": "kt2.a.front", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "kmr": "Kîjan kom hemû dengdêrên zirav in?", "en": "Which group contains only front vowels?" },
+          "options": [
+            { "id": "a", "text": "e, i, ö, ü", "lang": "tr" },
+            { "id": "b", "text": "a, ı, o, u", "lang": "tr", "why": { "kmr": "Ev dengdêrên stûr in.", "en": "These are back vowels." } },
+            { "id": "c", "text": "e, ı, o, ü", "lang": "tr", "why": { "kmr": "Tevlihev e: ı û o stûr in.", "en": "Mixed." } }
+          ], "correct": "a", "explanation": { "kmr": "Zirav: e, i, ö, ü. Stûr: a, ı, o, u.", "en": "Front: e i ö ü." } },
+        { "id": "kt2.a.tf", "type": "true_false", "skill": "grammar", "prompt": { "kmr": "Rast e an şaş e?", "en": "True or false?" },
+          "statement": { "kmr": "Di tirkî de paşgira pirjimariyê her tim '-lar' e.", "en": "The Turkish plural is always -lar." }, "answer": false,
+          "explanation": { "kmr": "Şaş e. Li gorî dengdêra dawî '-lar' an '-ler' tê.", "en": "False." } },
+        { "id": "kt2.a.eller", "type": "type_answer", "skill": "grammar", "mode": "fill_blank", "lang": "tr",
+          "stimulus": { "text": "el → ?", "lang": "tr" },
+          "prompt": { "kmr": "Pirjimariyê binivîse.", "en": "Write the plural." },
+          "answers": ["eller"],
+          "nearMisses": [ { "answer": "ellar", "why": { "kmr": "e zirav e → '-ler'.", "en": "e → -ler." } } ],
+          "explanation": { "kmr": "el → eller.", "en": "eller." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "kmr": "Kurte", "en": "Summary" },
+      "points": [
+        { "kmr": "Te hemû 29 tîpên tirkî dîtin.", "en": "You have met all 29 letters." },
+        { "kmr": "Stûr: a ı o u → -lar. Zirav: e i ö ü → -ler.", "en": "Back → -lar; front → -ler." },
+        { "kmr": "Tenê li dengdêra dawî binêre.", "en": "Look at the last vowel." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman içerik ekibi (yapay zekâ destekli taslak)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "Kurmancî terimler (dengdêrên stûr/zirav, paşgir, pirjimar) ve 'deste' notu bir Kurmancî öğretmenince gözden geçirilmeli." }
+}

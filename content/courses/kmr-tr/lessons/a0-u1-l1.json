@@ -1,0 +1,156 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "kmr-tr.a0.u1.l1", "courseId": "kmr-tr", "version": 1, "level": "A0",
+  "title": { "kmr": "Tîpên nû yên tirkî: ı, ö, ü, ğ", "en": "New Turkish letters: ı, ö, ü, ğ" },
+  "objective": { "kmr": "Naskirina çar tîpên tirkî yên ku di alfabeya kurmancî de tune ne, û xwendin û nivîsandina peyvên pêşîn ên wek 'gün', 'göz' û 'günaydın'.", "en": "Learn the four Turkish letters missing from the Kurmanji alphabet and read/write first words." },
+  "outcomes": [
+    { "kmr": "Ez dizanim ku 'ı' ya tirkî wek 'i' ya kurmancî tê xwendin.", "en": "I know Turkish 'ı' sounds like Kurmanji 'i'." },
+    { "kmr": "Ez dengên 'ö' û 'ü' ji 'o' û 'u' cuda dikim.", "en": "I can tell ö/ü from o/u." },
+    { "kmr": "Ez dizanim ku 'ğ' nayê bihîstin û dengdêrê dirêj dike.", "en": "I know 'ğ' is silent and lengthens the vowel." },
+    { "kmr": "Ez gün, göz, süt, kız, dağ, günaydın dixwînim û dinivîsim.", "en": "I can read and write gün, göz, süt, kız, dağ, günaydın." }
+  ],
+  "estimatedMinutes": 20, "difficulty": 1, "prerequisites": [],
+  "targetLetters": ["tr-idotless", "tr-i", "tr-oe", "tr-ue", "tr-gg"],
+  "targetWords": ["tr.gun", "tr.gunaydin", "tr.goz", "tr.sut", "tr.kiz", "tr.dag", "tr.isik"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "kmr": "Tiştên ku tu dizanî", "en": "What you already know" },
+      "points": [
+        { "kmr": "Tu alfabeya kurmancî ya latînî dizanî. Tirkî jî bi tîpên latînî tê nivîsandin.", "en": "You know the Latin Kurmanji alphabet; Turkish is also Latin-based." },
+        { "kmr": "Gelek tîp wek hev in: a, b, c, ç, d, f, h, j, k, l, m, n, p, r, s, ş, t, v, y, z.", "en": "Many letters are the same." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "kmr": "Alfabeya tirkî", "en": "The Turkish alphabet" },
+      "paragraphs": [
+        { "kmr": "Alfabeya tirkî 29 tîp e. Tîpên ê, î, û, q, w û x di tirkî de tune ne.", "en": "Turkish has 29 letters; ê, î, û, q, w, x do not exist." },
+        { "kmr": "Di tirkî de çar tîpên ku di kurmancî de tune ne hene: ı, ö, ü, ğ.", "en": "Turkish has four letters Kurmanji lacks: ı, ö, ü, ğ." },
+        { "kmr": "Ya herî girîng: tîpa 'ı' ya tirkî wek tîpa 'i' ya kurmancî tê xwendin. Tîpa 'i' ya tirkî jî nêzîkî 'î' ya kurmancî ye, lê kurttir e. Ji ber vê yekê kurmancîaxêv gelek caran 'kız' wek 'kiz' an 'kîz' şaş dinivîsin.", "en": "Key point: Turkish 'ı' = Kurmanji 'i'; Turkish 'i' ≈ Kurmanji 'î' but shorter." },
+        { "kmr": "Di kurmancî de dirêjahiya dengdêran wateyê diguherîne (kur / kûr). Di tirkî de bi gelemperî ne wisa ye; dengdêr kurt in. Lê tîpa 'ğ' dengdêra berî xwe dirêj dike.", "en": "Vowel length rarely distinguishes meaning in Turkish, but 'ğ' lengthens the preceding vowel." }
+      ],
+      "callout": { "kmr": "Hişyar be: di tirkî de 'i' û 'ı' du tîpên cuda ne. Herfa mezin a 'i' 'İ' ye (bi xal), ya 'ı' jî 'I' ye (bê xal).", "en": "Capital of 'i' is 'İ'; capital of 'ı' is 'I'." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "kmr": "Tîpên nû û dengên wan", "en": "New letters and sounds" },
+      "letters": [
+        { "letterId": "tr-idotless", "relation": "similar", "note": { "kmr": "Tîp nû ye, lê deng ne nû ye: wek 'i' ya kurmancî (bira). Mînak: kız (keç), ışık (ronahî).", "en": "New letter, familiar sound: like Kurmanji 'i'." }, "words": ["tr.kiz", "tr.isik"] },
+        { "letterId": "tr-i", "relation": "different", "note": { "kmr": "Ev ne 'i' ya kurmancî ye! Nêzîkî 'î' ya kurmancî ye, lê kurt e: iyi (baş).", "en": "Not Kurmanji 'i'; close to a short Kurmanji 'î'." }, "words": [] },
+        { "letterId": "tr-oe", "relation": "new", "note": { "kmr": "Ev deng di kurmanciya standard de tune. Lêvên xwe gilover bike, wek ku tu 'o' dibêjî, û di heman demê de 'e' bêje: göz (çav).", "en": "Round your lips as for 'o' and say 'e'." }, "words": ["tr.goz"] },
+        { "letterId": "tr-ue", "relation": "new", "note": { "kmr": "Lêvên xwe gilover bike, wek ku tu 'û' dibêjî, û 'î' bêje: gün (roj), süt (şîr).", "en": "Round your lips as for 'û' and say 'î'." }, "words": ["tr.gun", "tr.sut"] },
+        { "letterId": "tr-gg", "relation": "new", "note": { "kmr": "'Yumuşak g' (g-ya nerm) bi serê xwe deng nade; dengdêra berî xwe dirêj dike: dağ ≈ 'daa' (çiya), ağaç ≈ 'aaaç' (dar). Tu peyv bi 'ğ' dest pê nake.", "en": "'ğ' is silent and lengthens the vowel before it; no word starts with ğ." }, "words": ["tr.dag", "tr.agac"] }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "kmr": "Peyvên pêşîn", "en": "First words" },
+      "words": [
+        { "entryId": "tr.gun" },
+        { "entryId": "tr.gunaydin", "note": { "kmr": "Tenê serê sibê. Ji bo nîvro û êvarê 'İyi günler' tê gotin.", "en": "Morning only; later in the day say 'İyi günler'." } },
+        { "entryId": "tr.goz" }, { "entryId": "tr.sut" }, { "entryId": "tr.kiz" }, { "entryId": "tr.dag" },
+        { "entryId": "tr.isik", "note": { "kmr": "Du caran 'ı': ı-şık. Bi kurmancî wek 'işik' tê xwendin.", "en": "Two dotless ı's." } }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "kmr": "Ji tîpan ber bi peyvê", "en": "From letters to words" },
+      "intro": { "kmr": "Her tîpê bixwîne, paşê guhdariya hemû peyvê bike.", "en": "Read each letter, then listen to the whole word." },
+      "words": [
+        { "entryId": "tr.gun", "letters": ["tr-g", "tr-ue", "tr-n"] },
+        { "entryId": "tr.dag", "letters": ["tr-d", "tr-a", "tr-gg"], "note": { "kmr": "'ğ' tê nivîsîn, lê nayê bihîstin: 'daa'.", "en": "'ğ' is written but not heard." } },
+        { "entryId": "tr.kiz", "letters": ["tr-k", "tr-idotless", "tr-z"] }
+      ] },
+    { "id": "sentences", "type": "sentences", "slot": "sentences", "title": { "kmr": "Pirjimar: pêşdîtinek li ahenga dengdêran", "en": "Plurals: a first look at vowel harmony" },
+      "sentences": [
+        { "id": "s.gunler", "lang": "tr", "segments": [ { "text": "gün", "role": "root" }, { "text": "ler", "role": "suffix" } ], "translations": { "kmr": "roj (pirjimar)", "en": "days" }, "note": { "kmr": "Dengdêra peyvê 'ü' ye, loma '-ler' tê.", "en": "Last vowel ü → -ler." } },
+        { "id": "s.daglar", "lang": "tr", "segments": [ { "text": "dağ", "role": "root" }, { "text": "lar", "role": "suffix" } ], "translations": { "kmr": "çiya (pirjimar)", "en": "mountains" }, "note": { "kmr": "Dengdêra peyvê 'a' ye, loma '-lar' tê. Navê vê qaîdeyê 'ahenga dengdêran' e; di kurmancî de tune.", "en": "Last vowel a → -lar. This is vowel harmony, absent in Kurmanji." } },
+        { "id": "s.gunaydin", "lang": "tr", "segments": [ { "text": "Günaydın", "role": "other" }, { "text": "!" } ], "translations": { "kmr": "Rojbaş!", "en": "Good morning!" } }
+      ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "kmr": "Guhdarî", "en": "Listening" },
+      "exercises": [
+        { "id": "kt1.listen.gun", "type": "listen_choose", "skill": "listening", "prompt": { "kmr": "Guhdarî bike. Kîjan peyv hat gotin?", "en": "Listen. Which word was said?" },
+          "audio": { "text": "gün", "lang": "tr" },
+          "options": [
+            { "id": "a", "text": "gün", "lang": "tr" },
+            { "id": "b", "text": "gun", "lang": "tr", "why": { "kmr": "Deng bi lêvên gilover û 'î'yê hat gotin: ev 'ü' ye, ne 'u'.", "en": "The vowel was ü, not u." } },
+            { "id": "c", "text": "gîn", "lang": "kmr", "why": { "kmr": "Di tirkî de tîpa 'î' tune. Dengê ku tu bihîstî bi lêvên gilover bû: 'ü'.", "en": "There is no 'î' in Turkish." } }
+          ], "correct": "a", "explanation": { "kmr": "gün = roj.", "en": "gün = day." } },
+        { "id": "kt1.listen.kiz", "type": "listen_choose", "skill": "listening", "prompt": { "kmr": "Guhdarî bike û nivîsa rast hilbijêre.", "en": "Listen and choose the spelling." },
+          "audio": { "text": "kız", "lang": "tr" },
+          "options": [
+            { "id": "a", "text": "kız", "lang": "tr" },
+            { "id": "b", "text": "kiz", "lang": "tr", "why": { "kmr": "Di tirkî de 'i' wek 'î' ya kurmancî tê xwendin ('kîz'). Dengê ku tu bihîstî 'ı' bû.", "en": "Turkish 'i' sounds like Kurmanji 'î'." } },
+            { "id": "c", "text": "kîz", "lang": "kmr", "why": { "kmr": "Di tirkî de 'î' tune.", "en": "No 'î' in Turkish." } }
+          ], "correct": "a", "explanation": { "kmr": "kız = keç. Dengê 'i' ya kurmancî bi tirkî 'ı' tê nivîsîn.", "en": "kız = girl." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "kmr": "Xwendin û nivîsandin", "en": "Reading and writing" },
+      "exercises": [
+        { "id": "kt1.build.isik", "type": "build", "skill": "writing", "unit": "letters", "lang": "tr",
+          "prompt": { "kmr": "Tîpan rêz bike: 'ronahî' bi tirkî.", "en": "Order the letters: 'light' in Turkish." },
+          "tiles": ["k", "ş", "ı", "ı", "i"], "answers": [["ı", "ş", "ı", "k"]],
+          "explanation": { "kmr": "ı + ş + ı + k = ışık. 'i' (bi xal) zêde ye.", "en": "ışık; the dotted i is extra." } },
+        { "id": "kt1.type.goz", "type": "type_answer", "skill": "writing", "mode": "transcribe", "lang": "tr",
+          "stimulus": { "text": "👁️", "lang": "und" }, "keyboard": ["ı", "ö", "ü", "ğ", "İ"],
+          "prompt": { "kmr": "Peyva tirkî ya wêneyê binivîse.", "en": "Write the Turkish word." },
+          "answers": ["göz"],
+          "nearMisses": [ { "answer": "goz", "why": { "kmr": "Xalên ser 'ö' kêm in. 'o' û 'ö' du dengên cuda ne.", "en": "Missing dots: ö." } }, { "answer": "çav", "why": { "kmr": "Ev peyva kurmancî ye. Bi tirkî: göz.", "en": "That is Kurmanji." } } ],
+          "explanation": { "kmr": "göz = çav.", "en": "göz = eye." } },
+        { "id": "kt1.dictation.dag", "type": "type_answer", "skill": "listening", "mode": "dictation", "lang": "tr",
+          "audio": { "text": "dağ", "lang": "tr" }, "keyboard": ["ı", "ö", "ü", "ğ"],
+          "prompt": { "kmr": "Guhdarî bike û binivîse. (Bi wateya 'çiya'.)", "en": "Listen and write ('mountain')." },
+          "answers": ["dağ"],
+          "nearMisses": [ { "answer": "da", "why": { "kmr": "'ğ' nayê bihîstin, lê tê nivîsîn: dağ.", "en": "'ğ' is silent but written." } }, { "answer": "dax", "why": { "kmr": "Di tirkî de 'x' tune; ev 'ğ' ye û deng nade.", "en": "No 'x' in Turkish." } } ],
+          "explanation": { "kmr": "dağ = çiya. 'a' dirêj dibe, 'ğ' nayê bihîstin.", "en": "dağ = mountain." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "kmr": "Axaftin", "en": "Speaking" },
+      "intro": { "kmr": "Guhdarî bike, paşê dengê xwe tomar bike û bide ber hev. Tomar ji cîhaza te dernakeve. Bername pûan nade; tu bi xwe didî ber hev.", "en": "Listen, record, compare. Nothing leaves your device; no automatic score." },
+      "prompts": [
+        { "text": "Günaydın!", "lang": "tr", "translation": { "kmr": "Rojbaş!", "en": "Good morning!" } },
+        { "text": "göz — gün — süt", "lang": "tr", "translation": { "kmr": "çav — roj — şîr", "en": "eye — day — milk" } },
+        { "text": "kız — ışık", "lang": "tr", "translation": { "kmr": "keç — ronahî", "en": "girl — light" } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "kmr": "Ji kurmancî bo tirkî", "en": "Kurmanji → Turkish" },
+      "exercises": [
+        { "id": "kt1.tt.rojbas", "type": "type_answer", "skill": "translation", "mode": "translate_to_target", "lang": "tr",
+          "stimulus": { "text": "Rojbaş!", "lang": "kmr" }, "keyboard": ["ı", "ö", "ü", "ğ"],
+          "prompt": { "kmr": "Wergerîne tirkî (serê sibê).", "en": "Translate into Turkish (morning)." },
+          "answers": ["Günaydın!", "Günaydın", "İyi günler!", "İyi günler"],
+          "explanation": { "kmr": "Serê sibê: Günaydın. Di nava rojê de: İyi günler.", "en": "Morning: Günaydın; later: İyi günler." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "kmr": "Ji tirkî bo kurmancî", "en": "Turkish → Kurmanji" },
+      "exercises": [
+        { "id": "kt1.ts.sut", "type": "type_answer", "skill": "translation", "mode": "translate_to_source", "lang": "kmr",
+          "stimulus": { "text": "süt", "lang": "tr" }, "keyboard": ["ê", "î", "û"],
+          "prompt": { "kmr": "Wergerîne kurmancî.", "en": "Translate into Kurmanji." },
+          "answers": ["şîr"],
+          "explanation": { "kmr": "süt = şîr.", "en": "süt = milk." } },
+        { "id": "kt1.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "kmr": "Li hev bîne.", "en": "Match." },
+          "pairs": [
+            { "left": { "text": "göz", "lang": "tr" }, "right": { "text": "çav", "lang": "kmr" } },
+            { "left": { "text": "dağ", "lang": "tr" }, "right": { "text": "çiya", "lang": "kmr" } },
+            { "left": { "text": "kız", "lang": "tr" }, "right": { "text": "keç", "lang": "kmr" } },
+            { "left": { "text": "ışık", "lang": "tr" }, "right": { "text": "ronahî", "lang": "kmr" } }
+          ], "explanation": { "kmr": "göz–çav, dağ–çiya, kız–keç, ışık–ronahî.", "en": "eye, mountain, girl, light." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "kmr": "Nirxandina kurt", "en": "Short assessment" },
+      "exercises": [
+        { "id": "kt1.a.dotless", "type": "multiple_choice", "skill": "letter_recognition",
+          "prompt": { "kmr": "Tîpa 'ı' ya tirkî wek kîjan tîpa kurmancî tê xwendin?", "en": "Turkish 'ı' sounds like which Kurmanji letter?" },
+          "options": [
+            { "id": "a", "text": "i", "lang": "kmr" },
+            { "id": "b", "text": "î", "lang": "kmr", "why": { "kmr": "'î' ya kurmancî nêzîkî 'i' ya tirkî ye (bi xal), ne 'ı'.", "en": "'î' matches Turkish dotted 'i'." } },
+            { "id": "c", "text": "ê", "lang": "kmr", "why": { "kmr": "'ê' dengekî 'e' yê dirêj e; têkiliya wê bi 'ı' re tune.", "en": "'ê' is a long e." } }
+          ], "correct": "a", "explanation": { "kmr": "Tirkî 'ı' = kurmancî 'i' (wek di 'bira' de).", "en": "Turkish ı = Kurmanji i." } },
+        { "id": "kt1.a.x-tf", "type": "true_false", "skill": "letter_recognition", "prompt": { "kmr": "Rast e an şaş e?", "en": "True or false?" },
+          "statement": { "kmr": "Di alfabeya tirkî de tîpa 'x' heye.", "en": "The Turkish alphabet has 'x'." }, "answer": false,
+          "explanation": { "kmr": "Şaş e. Di tirkî de x, q, w, ê, î, û tune ne.", "en": "False." } },
+        { "id": "kt1.a.plural", "type": "multiple_choice", "skill": "grammar", "stimulus": { "text": "dağ", "lang": "tr" },
+          "prompt": { "kmr": "Pirjimariya vê peyvê kîjan e?", "en": "Which is the plural?" },
+          "options": [
+            { "id": "a", "text": "dağlar", "lang": "tr" },
+            { "id": "b", "text": "dağler", "lang": "tr", "why": { "kmr": "Dengdêra dawî 'a' ye; ji ber ahenga dengdêran '-lar' tê, ne '-ler'.", "en": "Last vowel is a → -lar." } },
+            { "id": "c", "text": "dağan", "lang": "tr", "why": { "kmr": "'-an' paşgireke kurmancî ye. Tirkî bi '-lar/-ler' pirjimar çêdike.", "en": "'-an' is a Kurmanji ending." } }
+          ], "correct": "a", "explanation": { "kmr": "dağ + lar = dağlar.", "en": "dağlar." } },
+        { "id": "kt1.a.type-cav", "type": "type_answer", "skill": "writing", "mode": "translate_to_target", "lang": "tr",
+          "stimulus": { "text": "çav", "lang": "kmr" }, "keyboard": ["ı", "ö", "ü", "ğ"],
+          "prompt": { "kmr": "Bi tirkî binivîse.", "en": "Write in Turkish." },
+          "answers": ["göz"], "nearMisses": [ { "answer": "goz", "why": { "kmr": "Xalên ser 'ö' kêm in: göz. 'o' û 'ö' du dengên cuda ne.", "en": "Missing dots: ö." } } ],
+          "explanation": { "kmr": "çav = göz.", "en": "çav = göz (eye)." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "kmr": "Kurte", "en": "Summary" },
+      "points": [
+        { "kmr": "Tirkî 'ı' = kurmancî 'i'. Tirkî 'i' ≈ kurmancî 'î' (kurt).", "en": "ı = Kurmanji i; i ≈ short î." },
+        { "kmr": "ö û ü bi lêvên gilover tên gotin.", "en": "ö and ü are rounded." },
+        { "kmr": "'ğ' nayê bihîstin, dengdêrê dirêj dike: dağ.", "en": "ğ lengthens the vowel." },
+        { "kmr": "Pirjimar: -lar / -ler li gorî dengdêra dawî (ahenga dengdêran).", "en": "Plural -lar/-ler by vowel harmony." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman içerik ekibi (yapay zekâ destekli taslak)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "Kurmancî açıklama dili (imla, terimler: dengdêr, ahenga dengdêran, paşgir) bir Kurmancî öğretmenince düzeltilmeli." }
+}

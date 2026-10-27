@@ -1,0 +1,144 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "tr-ckb.a0.u1.l2", "courseId": "tr-ckb", "version": 1, "level": "A0",
+  "title": { "tr": "Soranî ünlüleri: ە، ێ، ی، و، ۆ", "en": "Sorani vowels" },
+  "objective": { "tr": "Soranîde ünlülerin nasıl yazıldığını öğrenmek; ە/ێ ve ی/وو gibi çiftleri ayırt etmek; yazılmayan kısa 'i' sesini fark etmek.", "en": "Learn how Sorani writes vowels, tell similar vowels apart and notice the unwritten short i." },
+  "outcomes": [
+    { "tr": "ە (e), ێ (ê), ی (î/y), و (u/w), وو (û), ۆ (o) harflerini okurum.", "en": "I can read the Sorani vowel letters." },
+    { "tr": "شێر (aslan) ile شیر (süt) arasındaki farkı bilirim.", "en": "I know şêr vs şîr." },
+    { "tr": "کچ gibi kelimelerde kısa 'i' sesinin yazılmadığını bilirim.", "en": "I know short i is not written." }
+  ],
+  "estimatedMinutes": 25, "difficulty": 2, "prerequisites": ["tr-ckb.a0.u1.l1"],
+  "targetLetters": ["ckb-e", "ckb-ee", "ckb-y", "ckb-s", "ckb-t", "ckb-k", "ckb-cc"],
+  "targetWords": ["ckb.sew", "ckb.sew-apple", "ckb.ser", "ckb.sir", "ckb.dur", "ckb.kur", "ckb.dost", "ckb.kic"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "tr": "Önceki dersten", "en": "From last lesson" },
+      "points": [
+        { "tr": "Soranî sağdan sola yazılır; ا، د، ر، ڕ، ز، ژ، و، ۆ، ە sola bağlanmaz.", "en": "RTL; some letters never join left." },
+        { "tr": "Ünlüyle başlayan kelimenin başına ئ yazılır: ئاو.", "en": "Initial vowels take ئ." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "tr": "Ünlüler yazılır — biri hariç", "en": "Vowels are written — except one" },
+      "paragraphs": [
+        { "tr": "Arapçada kısa ünlüler genellikle yazılmaz. Soranî ise ünlülerin neredeyse hepsini harfle yazar; bu yüzden yazıldığı gibi okunur.", "en": "Unlike Arabic, Sorani writes almost all vowels." },
+        { "tr": "Ünlü harfleri: ا = a (uzun), ە = e (kısa, açık), ێ = ê (uzun, kapalı e), ی = î (uzun i) ya da y, و = u (kısa) ya da w, وو = û (uzun u), ۆ = o.", "en": "Vowel letters: ا a, ە e, ێ ê, ی î/y, و u/w, وو û, ۆ o." },
+        { "tr": "Tek istisna: Türkçe 'ı'ya benzeyen kısa 'i' sesi (Kürtçede 'bizroke' denir) yazılmaz. کچ yazılır ama 'kiç' (kız) okunur. Bu sesi kelimeyi bilerek ya da dinleyerek öğrenirsin.", "en": "The short i is not written: کچ = kiç." },
+        { "tr": "ی ve و iki görevlidir: ünsüzden önce ya da kelime sonunda ünlü (î, u), ünlüden önce ünsüz (y, w) olurlar. Uzun û için iki و yan yana yazılır: دوور (dûr, uzak).", "en": "ی and و are vowels or consonants by position; û is written وو." }
+      ],
+      "callout": { "tr": "Kurmancî biliyorsan: ê/î/û ayrımı Kurmancîdekiyle aynıdır, sadece harfler farklıdır (ێ = ê, ی = î, وو = û).", "en": "If you know Kurmanji: same ê/î/û distinction, different letters." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "tr": "Ünlüler ve yeni ünsüzler", "en": "Vowels and new consonants" },
+      "letters": [
+        { "letterId": "ckb-e", "relation": "similar", "note": { "tr": "Kısa, açık 'e': شەو (şew, gece). Sola bağlanmaz. ه harfine benzer ama ه'den farklı bir harftir.", "en": "Short e; non-joining; distinct from ه." }, "words": ["ckb.sew"] },
+        { "letterId": "ckb-ee", "relation": "new", "note": { "tr": "Uzun, kapalı 'ê': ی harfinin altında küçük bir şapka (V) vardır: سێو (sêw, elma), شێر (şêr, aslan).", "en": "Long ê: ی with a small v." }, "words": ["ckb.sew-apple", "ckb.ser"] },
+        { "letterId": "ckb-y", "relation": "similar", "note": { "tr": "Ünlü olarak uzun 'î' (Türkçe i gibi): شیر (şîr, süt). Ünsüz olarak 'y'.", "en": "î as a vowel, y as a consonant." }, "words": ["ckb.sir"] },
+        { "letterId": "ckb-s", "relation": "same", "note": { "tr": "Türkçe 's'. ش'nin noktasız hâli: س = s, ش = ş.", "en": "s; ش has three dots." }, "words": ["ckb.sew-apple"] },
+        { "letterId": "ckb-t", "relation": "same", "note": { "tr": "Türkçe 't'. ب gibi yazılır ama üstünde iki nokta vardır.", "en": "t: two dots above." }, "words": ["ckb.dost"] },
+        { "letterId": "ckb-k", "relation": "same", "note": { "tr": "Türkçe 'k'. Soranîde ک biçimiyle yazılır (Arapça ك değil).", "en": "k, written ک (not Arabic ك)." }, "words": ["ckb.kur", "ckb.kic"] },
+        { "letterId": "ckb-cc", "relation": "same", "note": { "tr": "Türkçe 'ç'. Altında üç nokta: چ.", "en": "ç: three dots below." }, "words": ["ckb.kic"] }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "tr": "Harflerden kelimeye", "en": "From letters to words" },
+      "intro": { "tr": "Sağdan sola oku. Ünlülerin hangi harfle yazıldığına dikkat et.", "en": "Read right to left; watch the vowel letters." },
+      "words": [
+        { "entryId": "ckb.sew-apple", "letters": ["ckb-s", "ckb-ee", "ckb-w"], "note": { "tr": "s + ê + w = sêw", "en": "s + ê + w" } },
+        { "entryId": "ckb.dur", "letters": ["ckb-d", "ckb-w", "ckb-w", "ckb-r"], "note": { "tr": "İki و yan yana = uzun û: dûr", "en": "وو = û" } },
+        { "entryId": "ckb.kic", "letters": ["ckb-k", "ckb-cc"], "note": { "tr": "Yalnız iki harf, ama 'kiç' okunur: kısa i yazılmaz.", "en": "Short i unwritten." } }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "tr": "Yeni kelimeler", "en": "New words" },
+      "words": [
+        { "entryId": "ckb.sew" }, { "entryId": "ckb.sew-apple" },
+        { "entryId": "ckb.ser", "note": { "tr": "شێر (ê) aslan, شیر (î) süt: tek harf farkı.", "en": "şêr lion vs şîr milk." } },
+        { "entryId": "ckb.sir" }, { "entryId": "ckb.dur" }, { "entryId": "ckb.kur" },
+        { "entryId": "ckb.dost", "note": { "tr": "Türkçedeki 'dost' kelimesiyle aynı kökten.", "en": "Same root as Turkish dost." } },
+        { "entryId": "ckb.kic" }
+      ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "tr": "Dinleme", "en": "Listening" },
+      "exercises": [
+        { "id": "ck2.listen.sir", "type": "listen_choose", "skill": "listening", "prompt": { "tr": "Dinle. Hangi kelime?", "en": "Listen. Which word?" },
+          "audio": { "text": "شیر", "lang": "ckb" },
+          "options": [
+            { "id": "a", "text": "شیر", "lang": "ckb" },
+            { "id": "b", "text": "شێر", "lang": "ckb", "why": { "tr": "شێر 'şêr' okunur (aslan); duyduğun ses uzun î idi.", "en": "That is şêr." } }
+          ], "correct": "a", "explanation": { "tr": "شیر = şîr = süt.", "en": "milk." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "tr": "Okuma ve yazma", "en": "Reading and writing" },
+      "exercises": [
+        { "id": "ck2.read.ser", "type": "multiple_choice", "skill": "reading", "stimulus": { "text": "شێر", "lang": "ckb" },
+          "prompt": { "tr": "Bu kelime nasıl okunur ve ne demek?", "en": "How is it read and what does it mean?" },
+          "options": [
+            { "id": "a", "text": "şêr — aslan", "lang": "tr" },
+            { "id": "b", "text": "şîr — süt", "lang": "tr", "why": { "tr": "Ortadaki harfin altında şapka var: ێ = ê. Süt شیر (î) ile yazılır.", "en": "The middle letter is ێ (ê)." } },
+            { "id": "c", "text": "şer — kötülük", "lang": "tr", "why": { "tr": "Kısa e ە ile yazılırdı. Burada uzun ê (ێ) var.", "en": "Short e would be ە." } }
+          ], "correct": "a", "explanation": { "tr": "ش + ێ + ر = şêr (aslan).", "en": "şêr = lion." } },
+        { "id": "ck2.translit.dur", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "ckb-Latn",
+          "stimulus": { "text": "دوور", "lang": "ckb" }, "keyboard": ["ê", "î", "û"],
+          "prompt": { "tr": "Latin harfleriyle yaz.", "en": "Write in Latin letters." },
+          "answers": ["dûr", "dur"],
+          "explanation": { "tr": "وو uzun û'dur: dûr (uzak). Kürtçe Latin yazımda û ile gösterilir.", "en": "وو = û." } },
+        { "id": "ck2.build.sew", "type": "build", "skill": "writing", "unit": "letters", "lang": "ckb",
+          "prompt": { "tr": "'Gece' kelimesini yaz: şew.", "en": "Write 'night': şew." },
+          "tiles": ["و", "ش", "ە", "ێ", "س"], "answers": [["ش", "ە", "و"]],
+          "explanation": { "tr": "ش (ş) + ە (kısa e) + و (w) = شەو. ێ uzun ê olurdu, س ise s'dir.", "en": "ش + ە + و." } },
+        { "id": "ck2.type.kic", "type": "type_answer", "skill": "writing", "mode": "translate_to_target", "lang": "ckb",
+          "stimulus": { "text": "kız", "lang": "tr" }, "keyboard": ["ک", "چ", "ی", "ە"],
+          "prompt": { "tr": "Soranî yaz.", "en": "Write in Sorani." },
+          "answers": ["کچ"],
+          "nearMisses": [ { "answer": "کیچ", "why": { "tr": "Kısa i yazılmaz! ی uzun î olurdu ve 'kîç' okunurdu.", "en": "Short i is not written." } } ],
+          "explanation": { "tr": "کچ (kiç): kısa i yazılmaz.", "en": "کچ." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "tr": "Konuşma", "en": "Speaking" },
+      "intro": { "tr": "Ses yoksa Latin harfli okunuştan yararlan ve kendini kaydet.", "en": "Use the transliteration if there is no audio." },
+      "prompts": [
+        { "text": "شێر — شیر", "lang": "ckb", "translation": { "tr": "şêr (aslan) — şîr (süt)", "en": "şêr — şîr" } },
+        { "text": "دۆست", "lang": "ckb", "translation": { "tr": "dost (arkadaş)", "en": "dost (friend)" } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "tr": "Soranîden Türkçeye", "en": "Sorani → Turkish" },
+      "exercises": [
+        { "id": "ck2.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "tr": "Eşleştir.", "en": "Match." },
+          "pairs": [
+            { "left": { "text": "سێو", "lang": "ckb" }, "right": { "text": "elma", "lang": "tr" } },
+            { "left": { "text": "شەو", "lang": "ckb" }, "right": { "text": "gece", "lang": "tr" } },
+            { "left": { "text": "کوڕ", "lang": "ckb" }, "right": { "text": "oğlan", "lang": "tr" } },
+            { "left": { "text": "دۆست", "lang": "ckb" }, "right": { "text": "arkadaş", "lang": "tr" } }
+          ], "explanation": { "tr": "سێو elma, شەو gece, کوڕ oğlan, دۆست arkadaş.", "en": "apple, night, boy, friend." } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "tr": "Türkçeden Soranîye", "en": "Turkish → Sorani" },
+      "exercises": [
+        { "id": "ck2.tt.sir", "type": "multiple_choice", "skill": "translation", "stimulus": { "text": "süt", "lang": "tr" },
+          "prompt": { "tr": "Soranî karşılığı hangisi?", "en": "Which is the Sorani word?" },
+          "options": [
+            { "id": "a", "text": "شیر", "lang": "ckb" },
+            { "id": "b", "text": "شێر", "lang": "ckb", "why": { "tr": "Bu aslan (şêr). Süt uzun î ile: شیر.", "en": "That is lion." } },
+            { "id": "c", "text": "شير", "lang": "ar", "why": { "tr": "Bu Arapça klavyedeki ي ile yazılmış (altında iki nokta). Soranîde ی kullanılır.", "en": "Arabic ي, not Sorani ی." } }
+          ], "correct": "a", "explanation": { "tr": "süt = شیر (şîr).", "en": "milk = شیر." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "tr": "Değerlendirme", "en": "Assessment" },
+      "exercises": [
+        { "id": "ck2.a.hidden-i", "type": "true_false", "skill": "reading", "prompt": { "tr": "Doğru mu, yanlış mı?", "en": "True or false?" },
+          "statement": { "tr": "Soranîde bütün ünlüler, kısa 'i' de dahil, harfle yazılır.", "en": "In Sorani all vowels, including short i, are written." }, "answer": false,
+          "explanation": { "tr": "Yanlış. Kısa 'i' yazılmaz: کچ = kiç.", "en": "False: short i is unwritten." } },
+        { "id": "ck2.a.uu", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "tr": "Uzun 'û' Soranîde nasıl yazılır?", "en": "How is long û written?" },
+          "options": [
+            { "id": "a", "text": "وو", "lang": "ckb" },
+            { "id": "b", "text": "ۆ", "lang": "ckb", "why": { "tr": "ۆ 'o' sesidir.", "en": "ۆ is o." } },
+            { "id": "c", "text": "و", "lang": "ckb", "why": { "tr": "Tek و kısa u ya da w'dir. Uzun û için iki و gerekir.", "en": "One و is short u or w." } }
+          ], "correct": "a", "explanation": { "tr": "وو = û: دوور (dûr).", "en": "وو = û." } },
+        { "id": "ck2.a.sew", "type": "multiple_choice", "skill": "vocabulary", "stimulus": { "text": "سێو", "lang": "ckb" },
+          "prompt": { "tr": "Bu kelime ne demek?", "en": "What does it mean?" },
+          "options": [
+            { "id": "a", "text": "elma", "lang": "tr" },
+            { "id": "b", "text": "gece", "lang": "tr", "why": { "tr": "Gece شەو (şew): ş ile başlar ve kısa e (ە) içerir.", "en": "Night is شەو." } },
+            { "id": "c", "text": "aslan", "lang": "tr", "why": { "tr": "Aslan شێر (şêr): ş ile başlar, sonu ر.", "en": "Lion is شێر." } }
+          ], "correct": "a", "explanation": { "tr": "سێو = sêw = elma.", "en": "apple." } },
+        { "id": "ck2.a.translit-dost", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "ckb-Latn",
+          "stimulus": { "text": "دۆست", "lang": "ckb" },
+          "prompt": { "tr": "Latin harfleriyle yaz.", "en": "Write in Latin letters." },
+          "answers": ["dost"],
+          "explanation": { "tr": "د (d) + ۆ (o) + س (s) + ت (t) = dost.", "en": "dost." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "tr": "Özet", "en": "Summary" },
+      "points": [
+        { "tr": "ە = e, ێ = ê, ی = î/y, و = u/w, وو = û, ۆ = o, ا = a.", "en": "Vowel letters." },
+        { "tr": "Kısa i yazılmaz: کچ = kiç.", "en": "Short i is unwritten." },
+        { "tr": "Soranîde ک ve ی kullanılır; Arapça ك/ي değil.", "en": "Use ک and ی." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman içerik ekibi (yapay zekâ destekli taslak)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "Bizroke açıklaması, و/ی'nin ünlü-ünsüz kuralının basitleştirilmiş anlatımı ve 'şer — kötülük' çeldiricisinin Soranî karşılığı doğrulanmalı." }
+}

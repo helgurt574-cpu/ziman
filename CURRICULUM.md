@@ -1,0 +1,114 @@
+# Müfredat
+
+## Seviyeler
+
+A0 (mutlak başlangıç) → A1 → A2 → B1 → B2 → C1 → C2. Her kursun her seviyesi `available` (hazır), `partial` (kısmen hazır) ya da `planned` (içerik yok) olarak işaretlenir. **İçerik bulunmayan seviyeler hiçbir zaman tamamlanmış gibi gösterilmez**; doğrulayıcı, hazır dersi olmayan bir seviyenin "hazır" ya da "kısmi" işaretlenmesine izin vermez.
+
+## Aşamalar
+
+1. **Alfabe, sesler, ilk okuma** — harflerin adı, ses değeri, büyük/küçük biçimleri; Arap yazılı dillerde konum biçimleri ve bitişme kuralları; ana dilde olmayan sesler; heceden kelimeye.
+2. **Kelime oluşturma ve temel sözcük bilgisi** — görsel, telaffuz, sözcük türü, cinsiyet, çekimler, örnekler, sahte eşler.
+3. **Cümle** — özne/yüklem, dizilim, olumlu/olumsuz/soru; renklendirilmiş yapı.
+4. **Dilbilgisi** — her dil için ayrı program (aşağıdaki şablonla).
+5. **Dört beceri** — okuma, yazma, dinleme, konuşma.
+
+## Standart ders şablonu (16 bölüm)
+
+Her ders bölümleri şu şablon yuvalarına (`slot`) bağlanır; ders girişinde öğrenciye hangilerinin bulunduğu gösterilir:
+
+| # | Yuva (`slot`) | İçerik |
+|---|---|---|
+| 1 | `objective` | Ders adı ve öğrenme hedefi (ders üst bilgisinden) |
+| 2 | `review` | Önceki bilgilerin kısa tekrarı |
+| 3 | `explanation` | Yeni konunun ana dilde açıklaması |
+| 4 | `interactive` | Görsel / etkileşimli anlatım (harf kartları) |
+| 5 | `audio` | Sesli örnekler (harften kelimeye) |
+| 6 | `vocabulary` | Yeni kelimeler |
+| 7 | `grammar` | Dilbilgisi açıklaması |
+| 8 | `sentences` | Cümle örnekleri |
+| 9 | `listening` | Dinleme alıştırmaları |
+| 10 | `reading_writing` | Okuma ve yazma alıştırmaları |
+| 11 | `speaking` | Konuşma uygulaması |
+| 12 | `translate_to_target` | Ana dilden hedef dile çeviri |
+| 13 | `translate_to_source` | Hedef dilden ana dile çeviri |
+| 14 | `assessment` | Konu değerlendirme testi (geçme puanı buradan) |
+| 15 | `feedback` | Yanlış cevapların gerekçeli açıklaması (motor her alıştırmada sağlar) |
+| 16 | `summary` | Öğrenme özeti ve tekrar kartları |
+
+Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural → örnekler → ana dille karşılaştırma → sık hatalar → istisnalar → tablo → alıştırma → değerlendirme → eksiklerin tekrarı (yanlışlar dersin sonunda yeniden sorulur).
+
+## Pedagojik kurallar (doğrulayıcı tarafından zorunlu)
+
+- Her yanlış seçeneğin bir **gerekçesi** (`why`) olmalı ve bu gerekçe öğrencinin ana dilinde yazılmalı.
+- Bütün başlık, açıklama, soru ve gerekçeler kursun açıklama dilini (öğrencinin ana dili) içermeli.
+- Çeviri sorularında birden çok doğru cevap (`answers[]`) ve bilinen hatalar (`nearMisses[]`) tanımlanabilir.
+- Metinler Unicode NFC biçiminde olmalı; Soranî/Farsça metinlerde Arapça ك/ي yerine ک/ی kullanılmalı.
+- Kelime anatomisindeki harf dökümü, kelimenin gerçek yazımıyla birebir eşleşmeli.
+
+## Puanlama ve beceri ölçümü
+
+- Ders puanı, **değerlendirme bölümündeki soruların ilk denemesine** göre hesaplanır (varsayılan geçme sınırı %70).
+- Ses gerektiren alıştırmalar cihazda ses yoksa atlanır ve **puana katılmaz**.
+- Her deneme bir beceriye bağlıdır: harf tanıma, telaffuz, kelime, dilbilgisi, okuma, dinleme, yazma, konuşma, çeviri, uzun süreli hatırlama. İlerleme sayfası bunları ayrı gösterir.
+- Konuşma ve telaffuz **otomatik ölçülmez**; çevrimdışı ve doğrulanmış bir ses tanıma motoru eklenene kadar sahte puan verilmez.
+- Uygulama resmî CEFR seviyesi ya da sertifika vermez.
+
+## Mevcut içerik (A0)
+
+| Kurs | Ders | Odak | Alfabe kapsamı |
+|---|---|---|---|
+| Türkçe → Kurmancî | 1. İlk Harfler | a b d i j n o r ş; Kurmancî i ≈ Türkçe ı; roj, baş, **rojbaş**; sahte eşler (bira, dar, baş); "Ev ... e" | |
+| | 2. Şapkalı ünlüler | e/ê, i/î, u/û; kur ≠ kûr; **izafe** dilbilgisi konusu | |
+| | 3. x, q, w | x/h, q/k, w/v karşıtlıkları; xw; kalem→qelem, kahve→qehwe; sahte eşler av, dev | |
+| | 4. Hece okuma ve ilk metin | kalan 11 harf; heceleme; "Ev bavê min e" ile aile metni | **31/31** |
+| Kurmancî → Türkçe | 1. ı, ö, ü, ğ | Kurmancî açıklamalarla; Türkçe ı = Kurmancî i; ğ sessiz | |
+| | 2. Ortak harfler ve ünlü uyumu | 24 ortak harf; kalın/ince ünlüler; -lar/-ler | **29/29** |
+| Türkçe → Soranî | 1. Sağdan sola: ilk harfler | yön, bitişme, konum biçimleri, ئ, ڕ | |
+| | 2. Ünlüler | ە ێ ی و وو ۆ; yazılmayan kısa i (bizroke); شێر ≠ شیر | |
+| | 3. Boğaz sesleri ve ڵ | ح ع غ خ ق; ince ل / kalın ڵ | |
+| | 4. Tanıdık harfler ve ilk okuma | پ ج ز ف ڤ گ م; sahte eş زۆر (çok); ئەم ... ـە ve ـە/یە | **33/33** |
+| Arapça → İngilizce | 1. P, B, F, V | yazı yönü, büyük/küçük harf, p≠b, v≠f | |
+| | 2. Kısa ünlüler | pen/pin, bed/bad; u = /ʌ/; c = k | |
+| | 3. th, sh, ch | th = ث/ذ, sh = ش, ch; h r l w y k; sıfat isimden önce | |
+| | 4. j, q, x, z | qu = /kw/, x = /ks/; ilk okuma metni (The fox is in the box) | **26/26** |
+| Türkçe → Arapça | 1. İlk harfler ve harekeler | üstün/esre/ötre/cezm; noktalar (ب ت ث ن ي); ث = th; Türkçedeki Arapça kelimeler | |
+| | 2. ج ح خ / د ذ ر ز | iki harf ailesi; ذ = /ð/; şedde; الْ ve وَ; dar, rical, zeytin bağlantıları | |
+| | 3. Kalın sesler | ص ض ط ظ (ince/kalın eşler), ع غ ق; sabır, tabip, ilim, kalem | |
+| | 4. Son harfler, güneş/ay harfleri | س ش ف ك ل م ه ء; aş-şams / al-qamar; Darülaceze ↔ Darüşşafaka | **29/29** |
+| Türkçe → Farsça | 1. Tanıdık kelimeler | yazılmayan kısa ünlüler; پ; â niteliği; **abdest = âb + dast** | |
+| | 2. چ ژ گ ve ilk cümle | Farsça ک/ی; sondaki ه = e; این ... است; Nevruz, mert, gül | |
+| | 3. Aynı sesi yazan harfler | s: ث س ص, z: ذ ز ض ظ, t: ت ط, h: ح ه, ğ: غ ق; ج خ ع ف; can, aşk, hamam | **32/32** |
+
+| İngilizce → Kurmancî | 1. Familiar letters, unfamiliar sounds | c = j, ç = ch, ş = sh, j = s (measure), x = loch; pure vowels, tapped r | |
+| | 2. Long and short vowels, q, w | e/ê, i/î, u/û (kur ≠ kûr), q, w, kalan ünsüzler | **31/31** |
+| İngilizce → Türkçe | 1. Six special letters | c ç ş ğ ı ö ü, İ/I büyük harfleri | |
+| | 2. The other letters and vowel harmony | kalan 20 harf, -lar/-ler | **29/29** |
+| İngilizce → Soranî | 1. Right to left | yön, bitişme, ilk harfler | 11/33 |
+| İngilizce → Arapça | 1. First letters and vowel marks | harekeler, noktalar, ث = th (think) | 7/33 |
+| İngilizce → Farsça | 1. First steps | yazılmayan kısa ünlüler, پ, pajamas = pâ + jâme | 8/32 |
+
+İngilizce kaynaklı kurslar İngilizce konuşan öğrencinin bakış açısıyla yazıldı (İngilizce yazım alışkanlıklarının yarattığı tuzaklar, İngilizcedeki Farsça/Arapça alıntılar); Türkçe kaynaklı kursların çevirisi değildir.
+
+Arapça alfabe verisine ة (tâ merbûta) ve آ / أ / إ eklendi; Türkçe→Arapça 4. derste öğretiliyor.
+
+Bütün dersler "İnceleme bekliyor" durumundadır.
+
+Diğer 19 yön ve bu kursların sonraki dersleri "planlanıyor" olarak listelenir.
+
+**İki yönün farkı:** Türkçe→Kurmancî, Türkçede olmayan harflere (ê, î, û, x, q, w) ve izafeye odaklanır; Kurmancî→Türkçe ise Kurmancîde olmayan harflerle (ı, ö, ü, ğ) ve ünlü uyumuyla başlar. Açıklamalar her kursta öğrencinin kendi dilinde, kendi bakış açısından yazılmıştır.
+
+## Dil uzmanı incelemesi gereken noktalar
+
+Bütün içerik `needs_native_review` durumundadır. Özellikle:
+
+- Kurmancî ünlülerin Türkçe karşılaştırmaları (i ≈ ı, u'nun niteliği, a/o uzunluğu) ve cinsiyet atamaları (roj, dar, sêv, pirtûk: dişil; nan, kur, bira, şîr: eril).
+- "Rojbaş"ın kullanım alanı (yalnız sabah mı, gün boyu mu) ve bitişik/ayrı yazımı.
+- Kurmancî→Türkçe dersindeki Kurmancî açıklama dili ve terimler (dengdêr, ahenga dengdêran, paşgir).
+- Soranî harf adlarının Soranî yazımla verilmesi; çeldiricilerdeki بان (çatı), ڕێ (yol), شەو (gece); izafe örneği نانی باش.
+- Arapça açıklama metninin dili ve üslubu; Türkçe→Arapça dersindeki harekeli yazımlar.
+- Türkçe→Farsça: â ve kısa a nitelikleri, dost/dust ve paça etimolojileri.
+- Arapça: tâ merbûta (ة) alfabe verisine ayrı işaret olarak eklenmeli; güneş harfleri listesi ve Darülaceze/Darüşşafaka etimolojileri.
+- Soranî 3. ders: ع için Türkçe 'saat' benzetmesi, ڵ'nin kelime başında olmaması kuralı.
+- Kurmancî, Soranî, Arapça ve Farsça arayüz çevirileri.
+
+İnceleyen kişiler, ilgili dosyanın `provenance.reviewers` alanına eklenir ve durum `native_reviewed` ya da `expert_verified` olarak güncellenir.

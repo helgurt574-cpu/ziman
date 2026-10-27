@@ -1,0 +1,147 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "tr-fa.a0.u1.l3", "courseId": "tr-fa", "version": 1, "level": "A0",
+  "title": { "tr": "Aynı sesi yazan harfler ve son harfler", "en": "Several letters, one sound — and the last letters" },
+  "objective": { "tr": "Farsçada aynı sesi gösteren harf ailelerini (s: ث س ص; z: ذ ز ض ظ; t: ت ط; h: ح ه; ğ: غ ق) tanımak, ج خ ع ف harflerini öğrenmek ve Fars alfabesini tamamlamak.", "en": "Learn the letter families that share a sound in Persian and complete the alphabet." },
+  "outcomes": [
+    { "tr": "Farsçada ث، س، ص harflerinin üçünün de 's' okunduğunu bilirim.", "en": "ث س ص all read s." },
+    { "tr": "Bu harflerin çoğunlukla Arapça kökenli kelimelerde göründüğünü bilirim.", "en": "They mostly appear in Arabic loans." },
+    { "tr": "Fars alfabesinin 32 harfinin hepsini tanırım.", "en": "I know all 32 letters." }
+  ],
+  "estimatedMinutes": 30, "difficulty": 3, "prerequisites": ["tr-fa.a0.u1.l2"],
+  "targetLetters": ["fa-se", "fa-sad", "fa-zal", "fa-zad", "fa-za", "fa-ta", "fa-he", "fa-gh", "fa-q", "fa-ain", "fa-j", "fa-kh", "fa-f"],
+  "targetWords": ["fa.sobh", "fa.sabet", "fa.zorrat", "fa.zaif", "fa.zohr", "fa.tala", "fa.hammam", "fa.ghaza", "fa.ghand", "fa.eshgh", "fa.jan", "fa.khub", "fa.farda"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "tr": "Önceki derslerden", "en": "From earlier lessons" },
+      "points": [
+        { "tr": "Farsçaya özgü پ چ ژ گ; Farsça ک ve ی; sondaki ه = e.", "en": "Persian-specific letters." },
+        { "tr": "این ... است = bu ...dır.", "en": "in ... ast." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "tr": "Bir ses, birkaç harf", "en": "One sound, several letters" },
+      "paragraphs": [
+        { "tr": "Farsça, Arapça kelimeleri Arapça yazımlarıyla birlikte almıştır. Ancak Arapçadaki bazı sesler Farsçada yoktur; bu yüzden farklı harfler aynı sesle okunur:", "en": "Persian kept Arabic spellings but merged some sounds." },
+        { "tr": "s: ث، س، ص — z: ذ، ز، ض، ظ — t: ت، ط — h: ح، ه — ğ/q: غ، ق (İran Farsçasında ikisi de aynı, gırtlağa yakın bir ses).", "en": "s, z, t, h, gh families." },
+        { "tr": "Bu, Osmanlıca okuyan biri için tanıdıktır: Osmanlı Türkçesi de 'sabah' kelimesini ص ile, 'sabit'i ث ile yazardı ama ikisini de 's' okurdu. Hangi harfin kullanıldığını kelimeyi tanıyarak öğrenirsin.", "en": "Like Ottoman Turkish spelling." },
+        { "tr": "ع Farsçada genellikle kısa bir duraklama ya da hiç duyulmayan bir harftir: عشق (ešq, aşk). Kalan ج (c), خ (x, hırıltılı), ف (f) ise tanıdık seslerdir.", "en": "ع is a slight pause or silent; ج خ ف are familiar." }
+      ],
+      "callout": { "tr": "İpucu: Kelime Türkçede de varsa (sabah, sabit, zayıf, hamam, aşk), Farsçada büyük ihtimalle Arapça kökenlidir ve bu 'özel' harflerden biriyle yazılır.", "en": "Familiar Turkish word → likely an Arabic letter." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "tr": "Harf aileleri", "en": "Letter families" },
+      "letters": [
+        { "letterId": "fa-se", "relation": "similar", "note": { "tr": "s okunur (Arapçadaki th değil): ثابت (sâbet, sabit).", "en": "Read s." }, "words": ["fa.sabet"] },
+        { "letterId": "fa-sad", "relation": "similar", "note": { "tr": "s okunur: صبح (sobh, sabah).", "en": "Read s." }, "words": ["fa.sobh"] },
+        { "letterId": "fa-zal", "relation": "similar", "note": { "tr": "z okunur: ذرت (zorrat, mısır).", "en": "Read z." }, "words": ["fa.zorrat"] },
+        { "letterId": "fa-zad", "relation": "similar", "note": { "tr": "z okunur: ضعیف (za'if, zayıf).", "en": "Read z." }, "words": ["fa.zaif"] },
+        { "letterId": "fa-za", "relation": "similar", "note": { "tr": "z okunur: ظهر (zohr, öğle).", "en": "Read z." }, "words": ["fa.zohr"] },
+        { "letterId": "fa-ta", "relation": "similar", "note": { "tr": "t okunur: طلا (talâ, altın).", "en": "Read t." }, "words": ["fa.tala"] },
+        { "letterId": "fa-he", "relation": "similar", "note": { "tr": "h okunur (ه gibi): حمام (hammâm, hamam).", "en": "Read h." }, "words": ["fa.hammam"] },
+        { "letterId": "fa-gh", "relation": "different", "note": { "tr": "Gırtlağa yakın ğ/q sesi: غذا (ğazâ, yemek).", "en": "Uvular gh." }, "words": ["fa.ghaza"] },
+        { "letterId": "fa-q", "relation": "different", "note": { "tr": "غ ile aynı okunur: قند (ğand, kesme şeker).", "en": "Same as غ." }, "words": ["fa.ghand"] },
+        { "letterId": "fa-ain", "relation": "different", "note": { "tr": "Çoğu zaman kısa bir duraklama: عشق (ešq, aşk).", "en": "Pause or silent." }, "words": ["fa.eshgh"] },
+        { "letterId": "fa-j", "relation": "same", "note": { "tr": "Türkçe 'c': جان (jân, can).", "en": "c." }, "words": ["fa.jan"] },
+        { "letterId": "fa-kh", "relation": "new", "note": { "tr": "Hırıltılı x (Kurmancî x gibi): خوب (xub, iyi).", "en": "x." }, "words": ["fa.khub"] },
+        { "letterId": "fa-f", "relation": "same", "note": { "tr": "Türkçe 'f': فردا (fardâ, yarın).", "en": "f." }, "words": ["fa.farda"] }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "tr": "Harflerden kelimeye", "en": "From letters to words" },
+      "intro": { "tr": "Sağdan sola oku; yazılmayan kısa ünlüleri tamamla.", "en": "Read right to left." },
+      "words": [
+        { "entryId": "fa.sobh", "letters": ["fa-sad", "fa-b", "fa-he"], "note": { "tr": "s(o)bh: ص = s, ح = h.", "en": "s-o-b-h." } },
+        { "entryId": "fa.jan", "letters": ["fa-j", "fa-alef", "fa-n"], "note": { "tr": "jân → Türkçe 'can'.", "en": "jân → can." } },
+        { "entryId": "fa.eshgh", "letters": ["fa-ain", "fa-sh", "fa-q"], "note": { "tr": "ع + ش + ق = ešq (aşk).", "en": "ešq." } }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "tr": "Kelimeler", "en": "Words" },
+      "words": [
+        { "entryId": "fa.sobh" }, { "entryId": "fa.sabet" }, { "entryId": "fa.zorrat" }, { "entryId": "fa.zaif" }, { "entryId": "fa.zohr" },
+        { "entryId": "fa.tala" }, { "entryId": "fa.hammam" }, { "entryId": "fa.ghaza" }, { "entryId": "fa.ghand" },
+        { "entryId": "fa.eshgh" }, { "entryId": "fa.jan", "note": { "tr": "Türkçe 'can, canım' buradan.", "en": "Turkish can." } }, { "entryId": "fa.khub" }, { "entryId": "fa.farda" }
+      ] },
+    { "id": "sentences", "type": "sentences", "slot": "sentences", "title": { "tr": "Cümleler", "en": "Sentences" },
+      "sentences": [
+        { "id": "s.fa.sobh-bexeyr", "lang": "fa", "segments": [ { "text": "صبح", "role": "noun" }, { "text": " " }, { "text": "بخیر", "role": "adjective" } ], "translations": { "tr": "Günaydın (sobh bexeyr)", "en": "Good morning" }, "literal": { "tr": "sabah hayırla", "en": "morning with good" } },
+        { "id": "s.fa.in-khub-ast", "lang": "fa", "segments": [ { "text": "این", "role": "subject" }, { "text": " " }, { "text": "خوب", "role": "adjective" }, { "text": " " }, { "text": "است", "role": "copula" }, { "text": "." } ], "translations": { "tr": "Bu iyidir. (in xub ast)", "en": "This is good." } }
+      ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "tr": "Dinleme", "en": "Listening" },
+      "exercises": [
+        { "id": "tf3.listen.farda", "type": "listen_choose", "skill": "listening", "prompt": { "tr": "Dinle. Hangi kelime?", "en": "Listen. Which word?" },
+          "audio": { "text": "فردا", "lang": "fa" },
+          "options": [
+            { "id": "a", "text": "فردا", "lang": "fa" },
+            { "id": "b", "text": "غذا", "lang": "fa", "why": { "tr": "غذا 'ğazâ' (yemek) okunur.", "en": "That is ğazâ." } }
+          ], "correct": "a", "explanation": { "tr": "فردا = fardâ = yarın.", "en": "tomorrow." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "tr": "Okuma ve yazma", "en": "Reading and writing" },
+      "exercises": [
+        { "id": "tf3.read.s", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "tr": "Hangi harf Farsçada 's' okunMAZ?", "en": "Which letter is NOT read s?" },
+          "options": [
+            { "id": "a", "text": "ش", "lang": "fa" },
+            { "id": "b", "text": "ث", "lang": "fa", "why": { "tr": "ث Farsçada s okunur.", "en": "ث = s." } },
+            { "id": "c", "text": "ص", "lang": "fa", "why": { "tr": "ص Farsçada s okunur.", "en": "ص = s." } }
+          ], "correct": "a", "explanation": { "tr": "ش = š (ş). ث س ص üçü de s.", "en": "ش = sh." } },
+        { "id": "tf3.translit.zaif", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "fa-Latn",
+          "stimulus": { "text": "ضعیف", "lang": "fa" },
+          "prompt": { "tr": "Latin harfleriyle yaz.", "en": "Write in Latin letters." },
+          "answers": ["za'if", "zaif", "zaʿif", "za’if"],
+          "explanation": { "tr": "ض (z) + ع (kısa duraklama) + ی (î) + ف (f) = za'if (zayıf).", "en": "za'if." } },
+        { "id": "tf3.build.jan", "type": "build", "skill": "writing", "unit": "letters", "lang": "fa",
+          "prompt": { "tr": "'Can' kelimesini Farsça yaz: jân.", "en": "Write jân." },
+          "tiles": ["ن", "ا", "ج", "چ"], "answers": [["ج", "ا", "ن"]],
+          "explanation": { "tr": "ج + ا + ن = جان. چ üç noktalıdır (č).", "en": "جان." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "tr": "Konuşma", "en": "Speaking" },
+      "intro": { "tr": "Dinle, tekrar et ve kaydet.", "en": "Listen, repeat, record." },
+      "prompts": [
+        { "text": "صبح بخیر", "lang": "fa", "translation": { "tr": "sobh bexeyr — Günaydın", "en": "Good morning" } },
+        { "text": "این خوب است.", "lang": "fa", "translation": { "tr": "in xub ast — Bu iyidir.", "en": "This is good." } }
+      ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "tr": "Türkçeden Farsçaya", "en": "Turkish → Persian" },
+      "exercises": [
+        { "id": "tf3.tt.sobh", "type": "multiple_choice", "skill": "translation", "stimulus": { "text": "sabah", "lang": "tr" },
+          "prompt": { "tr": "Farsça yazılışı hangisi?", "en": "Which spelling?" },
+          "options": [
+            { "id": "a", "text": "صبح", "lang": "fa" },
+            { "id": "b", "text": "سبح", "lang": "fa", "why": { "tr": "Okunuş aynı olurdu ama bu kelime Arapça kökenli olduğu için ص ile yazılır.", "en": "Spelt with ص." } },
+            { "id": "c", "text": "صبه", "lang": "fa", "why": { "tr": "Sondaki h burada ح ile yazılır; ه kelime sonunda çoğu zaman 'e' okunurdu.", "en": "Final h is ح." } }
+          ], "correct": "a", "explanation": { "tr": "sabah = صبح (sobh).", "en": "sobh." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "tr": "Farsçadan Türkçeye", "en": "Persian → Turkish" },
+      "exercises": [
+        { "id": "tf3.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "tr": "Eşleştir.", "en": "Match." },
+          "pairs": [
+            { "left": { "text": "عشق", "lang": "fa" }, "right": { "text": "aşk", "lang": "tr" } },
+            { "left": { "text": "حمام", "lang": "fa" }, "right": { "text": "hamam", "lang": "tr" } },
+            { "left": { "text": "خوب", "lang": "fa" }, "right": { "text": "iyi", "lang": "tr" } },
+            { "left": { "text": "فردا", "lang": "fa" }, "right": { "text": "yarın", "lang": "tr" } }
+          ], "explanation": { "tr": "عشق aşk, حمام hamam, خوب iyi, فردا yarın.", "en": "love, bath, good, tomorrow." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "tr": "Değerlendirme", "en": "Assessment" },
+      "exercises": [
+        { "id": "tf3.a.z", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "tr": "Farsçada 'z' okunan harf ailesi hangisi?", "en": "Which family is read z?" },
+          "options": [
+            { "id": "a", "text": "ذ ز ض ظ", "lang": "fa" },
+            { "id": "b", "text": "ث س ص", "lang": "fa", "why": { "tr": "Bunlar s okunur.", "en": "These are s." } },
+            { "id": "c", "text": "ت ط", "lang": "fa", "why": { "tr": "Bunlar t okunur.", "en": "These are t." } }
+          ], "correct": "a", "explanation": { "tr": "ذ ز ض ظ = z.", "en": "z family." } },
+        { "id": "tf3.a.arabic-tf", "type": "true_false", "skill": "reading", "prompt": { "tr": "Doğru mu, yanlış mı?", "en": "True or false?" },
+          "statement": { "tr": "ث harfi Farsçada da Arapçadaki gibi 'th' okunur.", "en": "Persian ث is read th." }, "answer": false,
+          "explanation": { "tr": "Yanlış. Farsçada (ve Türkçede) s okunur.", "en": "False: s." } },
+        { "id": "tf3.a.jan", "type": "multiple_choice", "skill": "vocabulary", "stimulus": { "text": "جان", "lang": "fa" },
+          "prompt": { "tr": "Bu kelimeden hangi Türkçe kelime gelir?", "en": "Which Turkish word comes from it?" },
+          "options": [
+            { "id": "a", "text": "can", "lang": "tr" },
+            { "id": "b", "text": "çan", "lang": "tr", "why": { "tr": "İlk harf tek noktalı ج (c). çan'ın ç'si چ olurdu.", "en": "ج = c." } },
+            { "id": "c", "text": "han", "lang": "tr", "why": { "tr": "Han خان olurdu.", "en": "That would be خان." } }
+          ], "correct": "a", "explanation": { "tr": "جان (jân) → can.", "en": "can." } },
+        { "id": "tf3.a.translit-xub", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "fa-Latn",
+          "stimulus": { "text": "خوب", "lang": "fa" },
+          "prompt": { "tr": "Latin harfleriyle yaz.", "en": "Write in Latin letters." },
+          "answers": ["xub", "khub", "xûb", "khoob"],
+          "nearMisses": [ { "answer": "hub", "why": { "tr": "İlk harf hırıltılı خ (x); ه ya da ح değil.", "en": "It is x." } } ],
+          "explanation": { "tr": "خ (x) + و (û) + ب (b) = xub (iyi).", "en": "xub." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "tr": "Özet", "en": "Summary" },
+      "points": [
+        { "tr": "Tebrikler: Fars alfabesinin 32 harfini gördün.", "en": "All 32 letters done." },
+        { "tr": "s: ث س ص · z: ذ ز ض ظ · t: ت ط · h: ح ه · ğ: غ ق.", "en": "Letter families." },
+        { "tr": "Türkçedeki sabah, sabit, zayıf, hamam, aşk, can kelimeleri yazımı hatırlamana yardım eder.", "en": "Turkish loans help." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman içerik ekibi (yapay zekâ destekli taslak)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "غ/ق birleşmesi, ع okunuşu, 'sobh bexeyr' çevirisi, Latin harf çevirileri ve Osmanlıca karşılaştırması bir Farsça öğretmenince doğrulanmalı." }
+}

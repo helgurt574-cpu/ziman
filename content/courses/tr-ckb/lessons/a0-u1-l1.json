@@ -1,0 +1,148 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "tr-ckb.a0.u1.l1", "courseId": "tr-ckb", "version": 1, "level": "A0",
+  "title": { "tr": "Sağdan sola: ilk harfler", "en": "Right to left: first letters" },
+  "objective": { "tr": "Soranî yazının sağdan sola yazıldığını ve harflerin birbirine bitiştiğini kavramak; bitişen (ب، ن، ش) ve sola bitişmeyen (ا، د، ر، ڕ، ژ، و، ۆ) harfleri ayırt etmek; نان، دار، باش، ڕۆژ kelimelerini okumak.", "en": "Understand RTL writing and letter joining; tell joining and non-joining letters apart; read first words." },
+  "outcomes": [
+    { "tr": "Soranî metni sağdan sola okurum.", "en": "I read Sorani right to left." },
+    { "tr": "Bir harfin kelimedeki konumuna göre biçim değiştirdiğini bilirim.", "en": "I know letters change shape by position." },
+    { "tr": "ا، د، ر، ڕ، ز، ژ، و، ۆ، ە harflerinin sonraki harfe bağlanmadığını bilirim.", "en": "I know which letters never join to the next." },
+    { "tr": "نان، دار، باش، شار، ڕۆژ، ئاو kelimelerini okur ve anlarım.", "en": "I can read nan, dar, baş, şar, řoj, aw." }
+  ],
+  "estimatedMinutes": 25, "difficulty": 2, "prerequisites": [],
+  "targetLetters": ["ckb-alif", "ckb-b", "ckb-n", "ckb-d", "ckb-r", "ckb-rr", "ckb-ss", "ckb-j", "ckb-o", "ckb-w", "ckb-hamza"],
+  "targetWords": ["ckb.nan", "ckb.dar", "ckb.bas", "ckb.sar", "ckb.roj", "ckb.aw", "ckb.rojbas"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "tr": "Başlamadan önce", "en": "Before we start" },
+      "points": [
+        { "tr": "Bu yeni bir yazı sistemi; önceki bilgin gerekmiyor. Ama Türkçedeki seslerin çoğu Soranîde de var: b, d, n, r, ş, j...", "en": "A new script, but many sounds are familiar." },
+        { "tr": "Kurmancî ile Soranî akraba ama ayrı yazılı standartlardır. Kurmancî genellikle Latin, Soranî genellikle Arap kökenli harflerle yazılır.", "en": "Kurmanji and Sorani are related but distinct standards." }
+      ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "tr": "Sağdan sola, bitişik yazı", "en": "Right to left, joined script" },
+      "paragraphs": [
+        { "tr": "Soranî sağdan sola yazılır. Bir kelimenin ilk harfi en sağdadır. Sayfalar ve kitaplar da Türkçeye göre ters yönde açılır.", "en": "Sorani is written right to left." },
+        { "tr": "Harflerin çoğu kendinden sonra gelen (yani solundaki) harfe bağlanır. Bu yüzden bir harfin dört biçimi olabilir: tek başına, başta, ortada ve sonda.", "en": "Most letters join the next letter, so a letter can have up to four shapes." },
+        { "tr": "Bazı harfler yalnızca sağdaki harfe bağlanır, soldakine asla bağlanmaz: ا، د، ر، ڕ، ز، ژ، و، ۆ، ە. Bunlardan sonra gelen harf yeniden 'baş' biçimiyle yazılır.", "en": "Some letters never join to the left; the following letter starts afresh." },
+        { "tr": "Arapçadan önemli bir fark: Soranîde ünlüler de harfle yazılır (ا = a, ە = e, ۆ = o, ێ = ê, ی = î/y, و = u/w). Yani Soranî, Arapça gibi harekesiz okunması zor bir yazı değildir.", "en": "Unlike Arabic, Sorani writes its vowels." }
+      ],
+      "callout": { "tr": "İpucu: Harf kartlarında 'baş / orta / son' biçimlerine bak. Bitişmeyen harflerde 'baş' ve 'tek' biçim aynıdır.", "en": "Check the positional forms on each letter card." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "tr": "İlk harfler", "en": "First letters" },
+      "letters": [
+        { "letterId": "ckb-alif", "relation": "similar", "note": { "tr": "Uzun 'a' sesi. Sola bağlanmaz: نان kelimesinde ا'dan sonraki ن yeniden ayrı başlar.", "en": "Long a; never joins left." }, "words": ["ckb.nan", "ckb.dar"] },
+        { "letterId": "ckb-b", "relation": "same", "note": { "tr": "Türkçe 'b'. Altında bir nokta: ب. Başta: بـ", "en": "Like b; one dot below." }, "words": ["ckb.bas"] },
+        { "letterId": "ckb-n", "relation": "same", "note": { "tr": "Türkçe 'n'. Üstünde bir nokta. Başta ve ortada ب'ye benzer, sadece nokta üsttedir: نـ / بـ", "en": "Like n; one dot above." }, "words": ["ckb.nan"] },
+        { "letterId": "ckb-d", "relation": "same", "note": { "tr": "Türkçe 'd'. Sola bağlanmaz.", "en": "Like d; non-joining." }, "words": ["ckb.dar"] },
+        { "letterId": "ckb-r", "relation": "same", "note": { "tr": "Türkçe 'r' gibi tek vuruşlu. Sola bağlanmaz.", "en": "Tapped r; non-joining." }, "words": ["ckb.dar", "ckb.sar"] },
+        { "letterId": "ckb-rr", "relation": "new", "note": { "tr": "Altında küçük bir işaret (V) olan ڕ, dilin birkaç kez titrediği güçlü 'r'dir. Türkçede ayrı harfi yoktur. Kelime başındaki r genellikle bu güçlü r'dir: ڕۆژ", "en": "Trilled r, marked with a small v below." }, "words": ["ckb.roj"] },
+        { "letterId": "ckb-ss", "relation": "same", "note": { "tr": "Türkçe 'ş'. Üstünde üç nokta.", "en": "Like ş; three dots above." }, "words": ["ckb.bas", "ckb.sar"] },
+        { "letterId": "ckb-j", "relation": "same", "note": { "tr": "Türkçe 'j'. ز harfinin üç noktalısı. Sola bağlanmaz.", "en": "Like j; non-joining." }, "words": ["ckb.roj"] },
+        { "letterId": "ckb-o", "relation": "similar", "note": { "tr": "Uzun 'o'. و harfinin üstünde küçük bir şapka (ۆ). Sola bağlanmaz.", "en": "Long o; waw with a small v above." }, "words": ["ckb.roj"] },
+        { "letterId": "ckb-w", "relation": "different", "note": { "tr": "Ünsüz olarak İngilizce 'w' gibi (Türkçe v değil!), ünlü olarak kısa 'u'. Sola bağlanmaz: ئاو (aw).", "en": "w as a consonant, u as a vowel." }, "words": ["ckb.aw"] },
+        { "letterId": "ckb-hamza", "relation": "new", "note": { "tr": "Soranîde ünlüyle başlayan her kelimenin başına ئ yazılır. Kendi başına neredeyse duyulmaz; 'buradan bir ünlü başlıyor' işaretidir: ئاو = aw.", "en": "Written before word-initial vowels." }, "words": ["ckb.aw"] }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "tr": "Harfler nasıl birleşir?", "en": "How letters join" },
+      "intro": { "tr": "Her kelimeyi harflerine ayırdık. Sağdan başlayarak oku. Bitişmeyen harflerden sonra bağın koptuğuna dikkat et.", "en": "Each word split into letters; read from the right." },
+      "words": [
+        { "entryId": "ckb.nan", "letters": ["ckb-n", "ckb-alif", "ckb-n"], "note": { "tr": "ن (baş biçimi) → ا (son biçimi) → ا sola bağlanmadığı için son ن tek başına yazılır.", "en": "The final ن stands alone because ا does not join left." } },
+        { "entryId": "ckb.dar", "letters": ["ckb-d", "ckb-alif", "ckb-r"], "note": { "tr": "Üç harfin üçü de sola bağlanmaz; kelime üç ayrı parça gibi görünür.", "en": "All three are non-joining." } },
+        { "entryId": "ckb.bas", "letters": ["ckb-b", "ckb-alif", "ckb-ss"] },
+        { "entryId": "ckb.roj", "letters": ["ckb-rr", "ckb-o", "ckb-j"] },
+        { "entryId": "ckb.aw", "letters": ["ckb-hamza", "ckb-alif", "ckb-w"], "note": { "tr": "Kelime ünlüyle başladığı için önce ئ yazılır.", "en": "Initial vowel → ئ first." } }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "tr": "İlk kelimeler", "en": "First words" },
+      "words": [
+        { "entryId": "ckb.nan" }, { "entryId": "ckb.dar" }, { "entryId": "ckb.bas" }, { "entryId": "ckb.sar" },
+        { "entryId": "ckb.roj", "note": { "tr": "Hem 'gün' hem 'güneş'.", "en": "Both day and sun." } }, { "entryId": "ckb.aw" },
+        { "entryId": "ckb.rojbas", "note": { "tr": "ڕۆژ (gün) + باش (iyi). Selamlaşmada kullanılır.", "en": "Greeting: day + good." } }
+      ] },
+    { "id": "sentences", "type": "sentences", "slot": "sentences", "title": { "tr": "İlk ifadeler", "en": "First expressions" },
+      "sentences": [
+        { "id": "s.ckb.rojbas", "lang": "ckb", "segments": [ { "text": "ڕۆژباش", "role": "other" } ], "translations": { "tr": "Günaydın / İyi günler", "en": "Good morning" } },
+        { "id": "s.ckb.nan-bas", "lang": "ckb", "segments": [ { "text": "نان", "role": "noun" }, { "text": "ی", "role": "izafe" }, { "text": " " }, { "text": "باش", "role": "adjective" } ], "translations": { "tr": "iyi ekmek", "en": "good bread" }, "note": { "tr": "Soranîde de sıfat isimden sonra gelir ve aralarına izafe (ی / î) girer: nanî baş.", "en": "Adjective follows the noun with the ezafe ی (î)." } }
+      ] },
+    { "id": "listening", "type": "exercises", "slot": "listening", "title": { "tr": "Dinleme", "en": "Listening" },
+      "exercises": [
+        { "id": "ck1.listen.nan", "type": "listen_choose", "skill": "listening", "prompt": { "tr": "Dinle. Hangi kelimeyi duydun?", "en": "Listen. Which word?" },
+          "audio": { "text": "نان", "lang": "ckb" },
+          "options": [
+            { "id": "a", "text": "نان", "lang": "ckb" },
+            { "id": "b", "text": "دار", "lang": "ckb", "why": { "tr": "دار 'dar' (ağaç) diye okunur.", "en": "That is 'dar'." } },
+            { "id": "c", "text": "باش", "lang": "ckb", "why": { "tr": "باش 'baş' (iyi) diye okunur.", "en": "That is 'baş'." } }
+          ], "correct": "a", "explanation": { "tr": "نان = nan = ekmek.", "en": "نان = bread." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "tr": "Okuma ve yazma", "en": "Reading and writing" },
+      "exercises": [
+        { "id": "ck1.read.nan", "type": "multiple_choice", "skill": "reading", "prompt": { "tr": "Hangisi 'nan' (ekmek) yazıyor?", "en": "Which one spells 'nan'?" },
+          "options": [
+            { "id": "a", "text": "نان", "lang": "ckb" },
+            { "id": "b", "text": "بان", "lang": "ckb", "why": { "tr": "İlk harf ب: nokta altta. ن'de nokta üsttedir. بان 'ban' okunur (çatı).", "en": "First letter is ب (dot below): 'ban'." } },
+            { "id": "c", "text": "نەن", "lang": "ckb", "why": { "tr": "Ortadaki ە kısa 'e' sesidir: 'nen'. 'a' sesi için ا gerekir.", "en": "ە is 'e', not 'a'." } }
+          ], "correct": "a", "explanation": { "tr": "ن + ا + ن = نان. Noktaların yeri harfi belirler.", "en": "Dot position identifies the letter." } },
+        { "id": "ck1.read.translit", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "ckb-Latn",
+          "stimulus": { "text": "باش", "lang": "ckb" },
+          "prompt": { "tr": "Bu kelimeyi Latin harfleriyle yaz (nasıl okunur?).", "en": "Write this word in Latin letters." },
+          "answers": ["baş", "bash"],
+          "nearMisses": [ { "answer": "naş", "why": { "tr": "İlk harfin noktası altta: ب = b. ن'nin noktası üsttedir.", "en": "Dot below = b." } }, { "answer": "bas", "why": { "tr": "Son harfin üstünde üç nokta var: ش = ş. س noktasızdır.", "en": "Three dots = ş." } } ],
+          "explanation": { "tr": "ب (b) + ا (a) + ش (ş) = baş = iyi.", "en": "baş = good." } },
+        { "id": "ck1.build.nan", "type": "build", "skill": "writing", "unit": "letters", "lang": "ckb",
+          "prompt": { "tr": "Harfleri sırayla seçerek 'nan' (ekmek) yaz. İlk seçtiğin harf en sağda olur.", "en": "Pick letters in order to write 'nan'." },
+          "tiles": ["ا", "ن", "ب", "ن"], "answers": [["ن", "ا", "ن"]],
+          "explanation": { "tr": "ن + ا + ن. Harfleri ayrı seçsen de ekranda otomatik olarak bitişik biçim oluşur.", "en": "The joined shape is formed automatically." } },
+        { "id": "ck1.type.dar", "type": "type_answer", "skill": "writing", "mode": "translate_to_target", "lang": "ckb",
+          "stimulus": { "text": "ağaç", "lang": "tr" }, "keyboard": ["ا", "ب", "د", "ر", "ڕ", "ن", "ش", "ژ", "و", "ۆ", "ئ"],
+          "prompt": { "tr": "Soranî yaz (ekrandaki harf tuşlarını kullanabilirsin).", "en": "Write in Sorani." },
+          "answers": ["دار"],
+          "nearMisses": [ { "answer": "دڕ", "why": { "tr": "Ünlü eksik: Soranîde 'a' sesi ا ile yazılır. Ayrıca kelime sonundaki r burada ر'dir.", "en": "Missing the vowel ا." } } ],
+          "explanation": { "tr": "د + ا + ر = دار.", "en": "دار = tree." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "tr": "Konuşma", "en": "Speaking" },
+      "intro": { "tr": "Bu dil için cihazında doğrulanmış ses yoksa örnek seslendirilemez; Latin harfli okunuşu kullanarak kendini kaydedebilirsin. Kayıt cihazından çıkmaz.", "en": "If no Sorani voice exists, use the transliteration and record yourself." },
+      "prompts": [
+        { "text": "ڕۆژباش", "lang": "ckb", "translation": { "tr": "Günaydın (řojbaş)", "en": "Good morning (řojbaş)" } },
+        { "text": "نان — دار — باش", "lang": "ckb", "translation": { "tr": "nan — dar — baş", "en": "nan — dar — baş" } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "tr": "Soranîden Türkçeye", "en": "Sorani → Turkish" },
+      "exercises": [
+        { "id": "ck1.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "tr": "Eşleştir.", "en": "Match." },
+          "pairs": [
+            { "left": { "text": "ئاو", "lang": "ckb" }, "right": { "text": "su", "lang": "tr" } },
+            { "left": { "text": "شار", "lang": "ckb" }, "right": { "text": "şehir", "lang": "tr" } },
+            { "left": { "text": "ڕۆژ", "lang": "ckb" }, "right": { "text": "gün", "lang": "tr" } },
+            { "left": { "text": "دار", "lang": "ckb" }, "right": { "text": "ağaç", "lang": "tr" } }
+          ], "explanation": { "tr": "ئاو = su, شار = şehir, ڕۆژ = gün, دار = ağaç.", "en": "water, city, day, tree." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "tr": "Değerlendirme", "en": "Assessment" },
+      "exercises": [
+        { "id": "ck1.a.dir", "type": "true_false", "skill": "reading", "prompt": { "tr": "Doğru mu, yanlış mı?", "en": "True or false?" },
+          "statement": { "tr": "Soranî metinde bir kelimenin ilk harfi en soldadır.", "en": "The first letter of a Sorani word is leftmost." }, "answer": false,
+          "explanation": { "tr": "Yanlış. Soranî sağdan sola yazılır; ilk harf en sağdadır.", "en": "False: it is rightmost." } },
+        { "id": "ck1.a.join", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "tr": "Hangi harf kendinden sonraki harfe bağlanır?", "en": "Which letter joins to the next letter?" },
+          "options": [
+            { "id": "a", "text": "ب", "lang": "ckb" },
+            { "id": "b", "text": "د", "lang": "ckb", "why": { "tr": "د sola bağlanmayan harflerdendir.", "en": "د is non-joining." } },
+            { "id": "c", "text": "ا", "lang": "ckb", "why": { "tr": "ا (elif) asla soldaki harfe bağlanmaz.", "en": "ا never joins left." } },
+            { "id": "d", "text": "ژ", "lang": "ckb", "why": { "tr": "ژ, ز ve ر gibi sola bağlanmaz.", "en": "ژ is non-joining." } }
+          ], "correct": "a", "explanation": { "tr": "ب her iki yana da bağlanabilir: بـ ـبـ ـب.", "en": "ب is dual-joining." } },
+        { "id": "ck1.a.initial", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "tr": "ب harfinin kelime BAŞINDAKİ biçimi hangisi?", "en": "Which is the INITIAL form of ب?" },
+          "options": [
+            { "id": "a", "text": "بـ", "lang": "ckb" },
+            { "id": "b", "text": "ـب", "lang": "ckb", "why": { "tr": "Bu son biçim: bağlantı çizgisi sağda, yani önceki harften geliyor.", "en": "That is the final form." } },
+            { "id": "c", "text": "ـبـ", "lang": "ckb", "why": { "tr": "Bu orta biçim: iki yanda da bağlantı var.", "en": "That is the medial form." } }
+          ], "correct": "a", "explanation": { "tr": "Baş biçiminde bağlantı yalnızca sola, sonraki harfe doğrudur.", "en": "Initial form connects only to the left." } },
+        { "id": "ck1.a.roj", "type": "multiple_choice", "skill": "vocabulary", "stimulus": { "text": "ڕۆژ", "lang": "ckb" },
+          "prompt": { "tr": "Bu kelime ne demek?", "en": "What does it mean?" },
+          "options": [
+            { "id": "a", "text": "gün", "lang": "tr" },
+            { "id": "b", "text": "gece", "lang": "tr", "why": { "tr": "Gece Soranîde شەو (şew)'dur.", "en": "Night is شەو." } },
+            { "id": "c", "text": "yol", "lang": "tr", "why": { "tr": "Yol ڕێ (řê)'dir; ڕۆژ'deki ۆ uzun 'o' sesidir.", "en": "Road is ڕێ." } }
+          ], "correct": "a", "explanation": { "tr": "ڕۆژ (řoj) = gün, güneş.", "en": "day, sun." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "tr": "Özet", "en": "Summary" },
+      "points": [
+        { "tr": "Soranî sağdan sola yazılır; harfler çoğunlukla bitişir.", "en": "RTL, mostly joined." },
+        { "tr": "ا، د، ر، ڕ، ز، ژ، و، ۆ، ە sola bağlanmaz.", "en": "Non-joining letters." },
+        { "tr": "Ünlüler yazılır: ا = a, ۆ = o, و = u/w. Ünlüyle başlayan kelimeye ئ eklenir.", "en": "Vowels are written; initial vowels take ئ." },
+        { "tr": "ڕ güçlü, titrek bir r'dir.", "en": "ڕ is a trilled r." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman içerik ekibi (yapay zekâ destekli taslak)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "بان (çatı), ڕێ (yol), شەو (gece) çeldiricileri ve izafe örneği (نانی باش) Soranî uzmanınca doğrulanmalı." }
+}

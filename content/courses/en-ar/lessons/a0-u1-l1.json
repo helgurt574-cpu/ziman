@@ -1,0 +1,117 @@
+{
+  "kind": "lesson", "formatVersion": 1, "id": "en-ar.a0.u1.l1", "courseId": "en-ar", "version": 1, "level": "A0",
+  "title": { "en": "First letters and vowel marks" },
+  "objective": { "en": "Understand right-to-left joined writing and the vowel marks (harakat); tell ب ت ث ن ي apart by their dots; read بَاب، بَيْت، بِنْت، تُوت، ثَوْب، نُور." },
+  "outcomes": [
+    { "en": "I recognise fatha (a), kasra (i), damma (u) and sukun (no vowel)." },
+    { "en": "I can tell ب ت ث ن ي apart by their dots." },
+    { "en": "I know ث is the th of 'think' — a sound English and Arabic share." }
+  ],
+  "estimatedMinutes": 25, "difficulty": 2, "prerequisites": [],
+  "targetLetters": ["ar-alif", "ar-b", "ar-t", "ar-th", "ar-n", "ar-y", "ar-w"],
+  "targetWords": ["ar.bab", "ar.bayt", "ar.bint", "ar.tut", "ar.thawb", "ar.nur"],
+  "sections": [
+    { "id": "review", "type": "review", "slot": "review", "title": { "en": "Before we start" },
+      "points": [ { "en": "Arabic is written right to left in joined letters. This lesson uses only seven letters." } ] },
+    { "id": "intro", "type": "explanation", "slot": "explanation", "title": { "en": "How Arabic writing works" },
+      "paragraphs": [
+        { "en": "Arabic runs right to left and letters join like cursive. Six letters never join to the left: ا د ذ ر ز و." },
+        { "en": "Short vowels are normally NOT written: a newspaper prints بنت and expects you to read 'bint'. Learners' texts add small marks (harakat): fatha ـَ = a, kasra ـِ = i, damma ـُ = u, sukun ـْ = no vowel. Long vowels are written with letters: ا = ā, ي = ī, و = ū." },
+        { "en": "Many letters share a basic shape and differ only by dots: ب (1 below), ت (2 above), ث (3 above), ن (1 above), ي (2 below)." }
+      ],
+      "callout": { "en": "Good news: ث is exactly the 'th' of 'think', a sound many learners of English struggle with — you already have it." } },
+    { "id": "letters", "type": "letters", "slot": "interactive", "title": { "en": "Letters" },
+      "letters": [
+        { "letterId": "ar-alif", "relation": "different", "note": { "en": "Long ā, or a seat for hamza. Non-joining." }, "words": ["ar.bab"] },
+        { "letterId": "ar-b", "relation": "same", "note": { "en": "b; one dot below." }, "words": ["ar.bab", "ar.bint"] },
+        { "letterId": "ar-t", "relation": "same", "note": { "en": "t (unaspirated, softer than English t); two dots above." }, "words": ["ar.tut"] },
+        { "letterId": "ar-th", "relation": "same", "note": { "en": "th as in 'think'; three dots above." }, "words": ["ar.thawb"] },
+        { "letterId": "ar-n", "relation": "same", "note": { "en": "n; one dot above, deeper bowl." }, "words": ["ar.nur"] },
+        { "letterId": "ar-y", "relation": "similar", "note": { "en": "y as a consonant, ī as a long vowel; two dots below." }, "words": ["ar.bayt"] },
+        { "letterId": "ar-w", "relation": "similar", "note": { "en": "w as a consonant, ū as a long vowel; non-joining." }, "words": ["ar.nur"] }
+      ] },
+    { "id": "anatomy", "type": "word_anatomy", "slot": "audio", "title": { "en": "From letters to words" },
+      "intro": { "en": "Read right to left. Vowel marks sit above or below letters; they are not letters themselves." },
+      "words": [
+        { "entryId": "ar.bab", "letters": ["ar-b", "ar-alif", "ar-b"], "note": { "en": "b + ā + b = bāb (door)." } },
+        { "entryId": "ar.bint", "letters": ["ar-b", "ar-n", "ar-t"], "note": { "en": "Three consonants and one kasra: b-i-n-t." } },
+        { "entryId": "ar.nur", "letters": ["ar-n", "ar-w", "ar-r"], "note": { "en": "و here is the long vowel ū." } }
+      ] },
+    { "id": "words", "type": "vocabulary", "slot": "vocabulary", "title": { "en": "First words" },
+      "words": [ { "entryId": "ar.bab" }, { "entryId": "ar.bayt" }, { "entryId": "ar.bint" }, { "entryId": "ar.tut" }, { "entryId": "ar.thawb" }, { "entryId": "ar.nur" } ] },
+    { "id": "sentences", "type": "sentences", "slot": "sentences", "title": { "en": "A first phrase" },
+      "sentences": [
+        { "id": "s.en-ar.bab-wa-bayt", "lang": "ar", "segments": [ { "text": "بَاب", "role": "noun" }, { "text": " " }, { "text": "وَ", "role": "particle" }, { "text": "بَيْت", "role": "noun" } ], "translations": { "en": "a door and a house" }, "note": { "en": "وَ (wa, 'and') is written attached to the next word." } }
+      ] },
+    { "id": "rw", "type": "exercises", "slot": "reading_writing", "title": { "en": "Reading and writing" },
+      "exercises": [
+        { "id": "ea1.read.dots", "type": "multiple_choice", "skill": "letter_recognition", "prompt": { "en": "Which letter is 'th'?" },
+          "options": [
+            { "id": "a", "text": "ث", "lang": "ar" },
+            { "id": "b", "text": "ت", "lang": "ar", "why": { "en": "Two dots: t." } },
+            { "id": "c", "text": "ن", "lang": "ar", "why": { "en": "One dot: n." } }
+          ], "correct": "a", "explanation": { "en": "Three dots above: th." } },
+        { "id": "ea1.read.harakat", "type": "multiple_choice", "skill": "reading", "stimulus": { "text": "بُ", "lang": "ar" },
+          "prompt": { "en": "How is this syllable read?" },
+          "options": [
+            { "id": "a", "text": "bu", "lang": "en" },
+            { "id": "b", "text": "ba", "lang": "en", "why": { "en": "ba would have a small slanted line above (fatha): بَ." } },
+            { "id": "c", "text": "bi", "lang": "en", "why": { "en": "bi would have the line below (kasra): بِ." } }
+          ], "correct": "a", "explanation": { "en": "The small curl above is damma: u." } },
+        { "id": "ea1.translit.bayt", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "ar-Latn",
+          "stimulus": { "text": "بَيْت", "lang": "ar" },
+          "prompt": { "en": "Write how it sounds, in Latin letters." },
+          "answers": ["bayt", "bait"],
+          "nearMisses": [ { "answer": "bit", "why": { "en": "ي carries a sukun here, so it is the consonant y after fatha 'a': ba-y-t." } } ],
+          "explanation": { "en": "bayt = house." } }
+      ] },
+    { "id": "speaking", "type": "speaking", "slot": "speaking", "title": { "en": "Speaking" },
+      "intro": { "en": "If no verified Arabic voice is available on your device, use the transliteration and record yourself." },
+      "prompts": [ { "text": "بَيْت — بِنْت — ثَوْب", "lang": "ar", "translation": { "en": "bayt (house) — bint (girl) — thawb (garment)" } } ] },
+    { "id": "to-target", "type": "exercises", "slot": "translate_to_target", "title": { "en": "English → Arabic" },
+      "exercises": [
+        { "id": "ea1.tt.light", "type": "multiple_choice", "skill": "translation", "stimulus": { "text": "light", "lang": "en" },
+          "prompt": { "en": "Which is the Arabic word?" },
+          "options": [
+            { "id": "a", "text": "نُور", "lang": "ar" },
+            { "id": "b", "text": "بُور", "lang": "ar", "why": { "en": "First letter has its dot below: b." } },
+            { "id": "c", "text": "تُوت", "lang": "ar", "why": { "en": "tūt = mulberry." } }
+          ], "correct": "a", "explanation": { "en": "nūr = light." } }
+      ] },
+    { "id": "to-source", "type": "exercises", "slot": "translate_to_source", "title": { "en": "Arabic → English" },
+      "exercises": [
+        { "id": "ea1.ts.match", "type": "match_pairs", "skill": "vocabulary", "prompt": { "en": "Match." },
+          "pairs": [
+            { "left": { "text": "بَاب", "lang": "ar" }, "right": { "text": "door", "lang": "en" } },
+            { "left": { "text": "بَيْت", "lang": "ar" }, "right": { "text": "house", "lang": "en" } },
+            { "left": { "text": "بِنْت", "lang": "ar" }, "right": { "text": "girl", "lang": "en" } },
+            { "left": { "text": "ثَوْب", "lang": "ar" }, "right": { "text": "garment", "lang": "en" } }
+          ], "explanation": { "en": "door, house, girl, garment." } }
+      ] },
+    { "id": "assessment", "type": "exercises", "slot": "assessment", "assessment": true, "title": { "en": "Assessment" },
+      "exercises": [
+        { "id": "ea1.a.vowels-tf", "type": "true_false", "skill": "reading", "prompt": { "en": "True or false?" },
+          "statement": { "en": "Arabic newspapers usually write all short vowels." }, "answer": false,
+          "explanation": { "en": "False: harakat are mostly left out in everyday texts." } },
+        { "id": "ea1.a.bint", "type": "multiple_choice", "skill": "vocabulary", "stimulus": { "text": "بِنْت", "lang": "ar" },
+          "prompt": { "en": "What does it mean?" },
+          "options": [
+            { "id": "a", "text": "girl", "lang": "en" },
+            { "id": "b", "text": "house", "lang": "en", "why": { "en": "House is بَيْت (with ي)." } },
+            { "id": "c", "text": "door", "lang": "en", "why": { "en": "Door is بَاب (with ا)." } }
+          ], "correct": "a", "explanation": { "en": "bint = girl." } },
+        { "id": "ea1.a.tut", "type": "type_answer", "skill": "reading", "mode": "transcribe", "lang": "ar-Latn",
+          "stimulus": { "text": "تُوت", "lang": "ar" }, "keyboard": ["ā", "ī", "ū"],
+          "prompt": { "en": "Write it in Latin letters." },
+          "answers": ["tūt", "tut", "toot"],
+          "explanation": { "en": "t + ū + t = tūt (mulberry)." } }
+      ] },
+    { "id": "summary", "type": "summary", "slot": "summary", "title": { "en": "Summary" },
+      "points": [
+        { "en": "Right to left; short vowels usually unwritten." },
+        { "en": "Fatha a, kasra i, damma u, sukun none; long vowels ا ي و." },
+        { "en": "Dots: ب ت ث ن ي." }
+      ] }
+  ],
+  "provenance": { "authors": ["Ziman content team (AI-assisted draft)"], "license": "cc-by-sa-4.0", "reviewStatus": "needs_native_review", "reviewers": [], "reviewNotes": "Vocalisation and transliterations need review by an Arabic teacher." }
+}

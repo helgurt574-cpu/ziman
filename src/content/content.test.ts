@@ -1,0 +1,184 @@
+import { describe, expect, it } from 'vitest';
+import { loadBuiltinContent } from './builtin';
+import { validateBundle } from './validate';
+import { cloneBundle } from './packages';
+import { bundleToPackage, emptyBundle, mergePackage } from './bundle';
+import { languagePairs, orderedLanguageCodes } from '../lib/pairs';
+import { checkPackage, readPackageBytes } from './packages';
+import { strToU8, zipSync } from 'fflate';
+import type { Lesson } from './schema';
+
+const { bundle, issues } = loadBuiltinContent();
+
+describe('yerleşik içerik', () => {
+  it('şema hatası yok', () => {
+    expect(issues).toEqual([]);
+  });
+
+  it('çapraz doğrulamada hata yok', () => {
+    expect(validateBundle(bundle).filter((i) => i.severity === 'error')).toEqual([]);
+  });
+
+  it('altı dil yüklü ve 30 yönlü eşleşme üretilir', () => {
+    expect(orderedLanguageCodes(bundle)).toEqual(['tr', 'en', 'kmr', 'ckb', 'ar', 'fa']);
+    const pairs = languagePairs(bundle);
+    expect(pairs).toHaveLength(30);
+    expect(pairs.every((p) => p.source !== p.target)).toBe(true);
+  });
+
+  it('hazır kurslar beklenen yönlerde, diğerleri planlanıyor olarak görünür', () => {
+    const ready = languagePairs(bundle).filter((p) => p.status === 'available').map((p) => p.courseId).sort();
+    expect(ready).toEqual(['ar-en', 'en-ar', 'en-ckb', 'en-fa', 'en-kmr', 'en-tr', 'kmr-tr', 'tr-ar', 'tr-ckb', 'tr-fa', 'tr-kmr']);
+    const planned = languagePairs(bundle).find((p) => p.courseId === 'fa-ckb')!;
+    expect(planned.status).toBe('planned');
+    expect(planned.availableLessons).toBe(0);
+  });
+
+  it('İngilizce bilen biri beş dilin her birine İngilizce açıklamalı bir kursla başlayabilir', () => {
+    for (const t of ['kmr', 'tr', 'ckb', 'ar', 'fa']) {
+      const c = bundle.courses.get(`en-${t}`)!;
+      expect(c.explanationLanguages[0]).toBe('en');
+      const first = bundle.lessons.get(`en-${t}.a0.u1.l1`)!;
+      expect(first.title.en).toBeTruthy();
+      expect(first.title.tr).toBeUndefined();
+    }
+  });
+
+  it('altı dilin her biri en az bir kursta hedef dil', () => {
+    const targets = new Set([...bundle.courses.values()].filter((c) => languagePairs(bundle).find((p) => p.courseId === c.id)?.status === 'available').map((c) => c.target));
+    expect([...targets].sort()).toEqual(['ar', 'ckb', 'en', 'fa', 'kmr', 'tr']);
+  });
+
+  it('alfabe ünitesi tamamlanan kurslar hedef alfabenin tamamını öğretir', async () => {
+    const { alphabetCoverage } = await import('../lib/coverage');
+    expect(alphabetCoverage(bundle.courses.get('tr-kmr')!, bundle)).toMatchObject({ taught: 31, total: 31, missing: [] });
+    expect(alphabetCoverage(bundle.courses.get('kmr-tr')!, bundle)).toMatchObject({ taught: 29, total: 29, missing: [] });
+    // A0 alfabe ünitesi tamamlanan kurslar hedef alfabenin tamamını öğretir
+    const complete = ['tr-kmr', 'kmr-tr', 'tr-ckb', 'ar-en', 'tr-ar', 'tr-fa', 'en-kmr', 'en-tr'];
+    for (const c of [...bundle.courses.values()].filter((x) => complete.includes(x.id))) {
+      const cov = alphabetCoverage(c, bundle)!;
+      expect(cov.missing, c.id).toEqual([]);
+    }
+  });
+
+  it('Kurmancî ve Soranî farklı yazı sistemleriyle tanımlı', () => {
+    const kmr = bundle.languages.get('kmr')!;
+    const ckb = bundle.languages.get('ckb')!;
+    expect([kmr.script, kmr.direction]).toEqual(['Latn', 'ltr']);
+    expect([ckb.script, ckb.direction]).toEqual(['Arab', 'rtl']);
+    expect(kmr.alphabet).toHaveLength(31);
+    expect(kmr.alphabet.map((c) => c.glyph)).toEqual(expect.arrayContaining(['ê', 'î', 'û', 'x', 'q', 'w']));
+    expect(kmr.alphabet.map((c) => c.glyph)).not.toEqual(expect.arrayContaining(['ı', 'ö', 'ü', 'ğ']));
+  });
+
+  it('Soranî ve Farsça içerikte Arapça ك/ي kullanılmaz', () => {
+    const texts: string[] = [];
+    for (const code of ['ckb', 'fa']) {
+      bundle.languages.get(code)!.alphabet.forEach((c) => texts.push(c.glyph));
+      bundle.lexicons.get(code)?.forEach((e) => texts.push(e.lemma));
+    }
+    for (const lesson of bundle.lessons.values()) JSON.stringify(lesson).replace(/"text":"([^"]*)","lang":"ckb"/g, (_m, t: string) => { texts.push(t); return ''; });
+    expect(texts.join('')).not.toMatch(/[كي]/);
+  });
+
+  it('Türkçe→Kurmancî ve Kurmancî→Türkçe kursları birbirinin ters kopyası değildir', () => {
+    const a = bundle.lessons.get('tr-kmr.a0.u1.l1')!;
+    const b = bundle.lessons.get('kmr-tr.a0.u1.l1')!;
+    expect(a.title.tr).toBeDefined();
+    expect(b.title.kmr).toBeDefined();
+    // Farklı hedef harfler ve farklı öğretim sırası
+    expect(a.targetLetters.some((l) => l.startsWith('kmr-'))).toBe(true);
+    expect(b.targetLetters).toEqual(['tr-idotless', 'tr-i', 'tr-oe', 'tr-ue', 'tr-gg']);
+    // Ortak 16 bölümlü şablon paylaşılır, ama sorular birbirinin ters çevrilmiş hali olmamalı
+    const pairs = (l: Lesson) => l.sections.flatMap((s) => (s.type === 'exercises' ? s.exercises : []))
+      .flatMap((e) => (e.type === 'type_answer' && e.stimulus ? [`${e.stimulus.text.toLowerCase()}|${e.answers[0].toLowerCase()}`] : []));
+    const reversedA = new Set(pairs(a).map((p) => p.split('|').reverse().join('|')));
+    // Temel selamlaşma gibi birkaç ortak öğe doğaldır; çoğunluğu ters kopya olmamalı
+    const overlap = pairs(b).filter((p) => reversedA.has(p)).length;
+    expect(overlap / pairs(b).length).toBeLessThan(0.5);
+    const explA = JSON.stringify(a.sections.filter((s) => s.type === 'explanation'));
+    expect(explA).not.toContain('ahenga dengdêran');
+  });
+
+  it('"roj" ve "rojbaş" ilişkisi sözlükte tanımlı', () => {
+    const lex = bundle.lexicons.get('kmr')!;
+    expect(lex.get('kmr.roj')!.senses[0].glosses.tr).toContain('gün');
+    const rojbas = lex.get('kmr.rojbas')!;
+    expect(rojbas.related.map((r) => r.entryId)).toEqual(['kmr.roj', 'kmr.bas']);
+  });
+
+  it('hiçbir içerik uzman onaylı gibi gösterilmez (henüz inceleme yapılmadı)', () => {
+    for (const l of bundle.lessons.values()) expect(l.provenance.reviewStatus).not.toBe('expert_verified');
+  });
+
+  it('Soranî ve Arapça için yanlış dilin sesi tanımlanmamış', () => {
+    expect(bundle.audio.has('ckb')).toBe(false);
+    expect(bundle.audio.has('ar')).toBe(false);
+    expect([...bundle.audio.get('kmr')!.values()].every((a) => a.origin === 'synthetic')).toBe(true);
+  });
+});
+
+describe('doğrulayıcı hataları yakalar', () => {
+  const broken = (mutate: (l: Lesson) => void) => {
+    const b = cloneBundle(bundle);
+    const lesson = structuredClone(b.lessons.get('tr-kmr.a0.u1.l1')!);
+    mutate(lesson);
+    b.lessons.set(lesson.id, lesson);
+    return validateBundle(b).filter((i) => i.severity === 'error').map((i) => i.message).join('\n');
+  };
+
+  it('gerekçesi olmayan yanlış seçenek', () => {
+    expect(broken((l) => {
+      const s = l.sections.find((x) => x.type === 'exercises' && x.assessment)!;
+      if (s.type === 'exercises' && s.exercises[0].type === 'multiple_choice') delete s.exercises[0].options[1].why;
+    })).toMatch(/gerekçe/);
+  });
+
+  it('olmayan kelime ve harf başvurusu', () => {
+    expect(broken((l) => { l.targetWords.push('kmr.yok'); l.targetLetters.push('kmr-zz'); })).toMatch(/kmr\.yok[\s\S]*|kmr-zz/);
+  });
+
+  it('ana dil (tr) açıklaması eksik başlık', () => {
+    expect(broken((l) => { l.title = { en: 'Only English' }; })).toMatch(/ana dili \(tr\) eksik/);
+  });
+
+  it('NFC olmayan metin', () => {
+    expect(broken((l) => { l.title = { tr: 'dê' }; })).toMatch(/NFC/);
+  });
+
+  it('harf dökümü kelimeyle uyuşmayan kelime anatomisi', () => {
+    expect(broken((l) => {
+      const s = l.sections.find((x) => x.type === 'word_anatomy');
+      if (s?.type === 'word_anatomy') s.words[0].letters = ['kmr-r', 'kmr-o'];
+    })).toMatch(/uyuşmuyor/);
+  });
+});
+
+describe('içerik paketleri', () => {
+  it('kurs paketi dışa aktarılıp boş demete geri yüklenebilir', () => {
+    const pkg = bundleToPackage(bundle, { id: 'pack.tr-kmr', version: '0.1.0', title: { tr: 'x' }, courseIds: ['tr-kmr'] });
+    const copy = JSON.parse(JSON.stringify(pkg));
+    const b = emptyBundle();
+    mergePackage(b, copy);
+    expect(b.lessons.has('tr-kmr.a0.u1.l1')).toBe(true);
+    expect(b.audio.get('kmr')?.size).toBeGreaterThan(0);
+    expect(validateBundle(b).filter((i) => i.severity === 'error')).toEqual([]);
+  });
+
+  it('bozuk paket kurulmadan reddedilir', () => {
+    expect(checkPackage({ kind: 'package', id: 'x' }).pkg).toBeUndefined();
+    const pkg = bundleToPackage(bundle, { id: 'pack.bad', version: '1.0.0', title: { tr: 'x' }, courseIds: ['ar-en'] });
+    pkg.lessons[0].targetWords.push('en.nonexistent');
+    const r = checkPackage(JSON.parse(JSON.stringify(pkg)));
+    expect(r.issues.some((i) => i.severity === 'error')).toBe(true);
+  });
+
+  it('ZIP paketten package.json ve ses dosyaları okunur', () => {
+    const pkg = bundleToPackage(bundle, { id: 'pack.kmr-tr', version: '0.1.0', title: { kmr: 'x' }, courseIds: ['kmr-tr'] });
+    const file = pkg.audio[0].assets[0].file;
+    const zip = zipSync({ 'package.json': strToU8(JSON.stringify(pkg)), [`audio/${file}`]: new Uint8Array([1, 2, 3]) });
+    const { pkg: raw, assets } = readPackageBytes(zip);
+    expect(checkPackage(raw).issues.filter((i) => i.severity === 'error')).toEqual([]);
+    expect([...assets.keys()]).toEqual([file]);
+  });
+});
