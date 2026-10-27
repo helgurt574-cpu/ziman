@@ -1,0 +1,611 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a0.u4.l2",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "At the restaurant: bikam hādhā?"
+ },
+ "objective": {
+  "en": "Order politely, ask a price and ask for the bill; recognise 11, 12, 15 and 20; use 'please' to a man (min faḍlika) or a woman (min faḍliki)."
+ },
+ "outcomes": [
+  {
+   "en": "I recognise aḥada ʿashara, ithnā ʿashara, khamsata ʿashara, ʿishrūna."
+  },
+  {
+   "en": "I can say شَايًا مِنْ فَضْلِكَ (Tea, please)."
+  },
+  {
+   "en": "I can ask بِكَمْ هَذَا؟ (How much is this?)."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-ar.a0.u4.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.num.11",
+  "ar.num.12",
+  "ar.num.15",
+  "ar.num.20",
+  "ar.bikam",
+  "ar.minfadlik",
+  "ar.hisab",
+  "ar.riyal"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "urīdu shāyan: verb first, object -an."
+    },
+    {
+     "en": "wāḥid … ʿashara (1–10)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Ordering and paying"
+   },
+   "paragraphs": [
+    {
+     "en": "11–19 are two words, both ending in -a: أَحَدَ عَشَرَ (aḥada ʿashara) 11, اِثْنَا عَشَرَ (ithnā ʿashara) 12, خَمْسَةَ عَشَرَ (khamsata ʿashara) 15. 20 = عِشْرُونَ (ʿishrūna)."
+    },
+    {
+     "en": "'Please' = مِنْ فَضْلِكَ (min faḍlika — 'from your kindness') to a man, مِنْ فَضْلِكِ (min faḍliki) to a woman. English 'please' never changes."
+    },
+    {
+     "en": "Price: بِكَمْ هَذَا؟ (bikam hādhā? — for how much is this?). Answer: عِشْرُونَ رِيَالًا (twenty riyals). Surprise: after 11–99 the noun is SINGULAR with -an — 'twenty riyal'. Bill: الْحِسَابُ مِنْ فَضْلِكَ."
+    },
+    {
+     "en": "Currencies differ by country (riyal, dinar, pound…); we use riyal as an example."
+    }
+   ],
+   "callout": {
+    "en": "min faḍlika (m) / min faḍliki (f) = please"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.num.11"
+    },
+    {
+     "entryId": "ar.num.12"
+    },
+    {
+     "entryId": "ar.num.15"
+    },
+    {
+     "entryId": "ar.num.20"
+    },
+    {
+     "entryId": "ar.bikam"
+    },
+    {
+     "entryId": "ar.minfadlik"
+    },
+    {
+     "entryId": "ar.hisab"
+    },
+    {
+     "entryId": "ar.riyal"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "At the restaurant"
+   },
+   "sentences": [
+    {
+     "id": "ear.order",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "شَايًا",
+       "role": "object"
+      },
+      {
+       "text": "، "
+      },
+      {
+       "text": "مِنْ فَضْلِكِ",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Tea, please. (to a woman)"
+     }
+    },
+    {
+     "id": "ear.price",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "بِكَمْ",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "هَذَا",
+       "role": "subject"
+      },
+      {
+       "text": "؟"
+      }
+     ],
+     "translations": {
+      "en": "How much is this?"
+     },
+     "literal": {
+      "en": "for-how-much this?"
+     }
+    },
+    {
+     "id": "ear.answer",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "خَمْسَةَ عَشَرَ",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "رِيَالًا",
+       "role": "noun"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Fifteen riyals."
+     },
+     "note": {
+      "en": "Singular riyālan after 11–99."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening / reading"
+   },
+   "exercises": [
+    {
+     "id": "ear.listen.20",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen (or read). Which number?"
+     },
+     "audio": {
+      "text": "عِشْرُونَ",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عِشْرُونَ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "عَشَرَة",
+       "lang": "ar",
+       "why": {
+        "en": "عَشَرَة = ten."
+       }
+      },
+      {
+       "id": "c",
+       "text": "اِثْنَا عَشَرَ",
+       "lang": "ar",
+       "why": {
+        "en": "اِثْنَا عَشَرَ = twelve."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "عِشْرُونَ = twenty."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ear.read.fem",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Saying 'please' to a woman:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مِنْ فَضْلِكِ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مِنْ فَضْلِكَ",
+       "lang": "ar",
+       "why": {
+        "en": "That is to a man."
+       }
+      },
+      {
+       "id": "c",
+       "text": "عَفْوًا",
+       "lang": "ar",
+       "why": {
+        "en": "That is 'you're welcome'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "min faḍliki."
+     }
+    },
+    {
+     "id": "ear.read.price",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'twenty riyals'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عِشْرُونَ رِيَالًا",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "عِشْرُونَ رِيَالَاتٌ",
+       "lang": "ar",
+       "why": {
+        "en": "After 11–99 the noun is singular."
+       }
+      },
+      {
+       "id": "c",
+       "text": "رِيَالًا عِشْرُونَ",
+       "lang": "ar",
+       "why": {
+        "en": "The number comes first."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ʿishrūna riyālan."
+     }
+    },
+    {
+     "id": "ear.translit.bikam",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ar-Latn",
+     "prompt": {
+      "en": "Write it in Latin letters."
+     },
+     "answers": [
+      "bikam"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "بِ + كَمْ = bikam (for how much)."
+     },
+     "stimulus": {
+      "text": "بِكَمْ",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "No Arabic audio yet: role-play with the transliteration and record it."
+   },
+   "prompts": [
+    {
+     "text": "شَايًا وَخُبْزًا، مِنْ فَضْلِكَ. بِكَمْ هَذَا؟ شُكْرًا!",
+     "lang": "ar",
+     "translation": {
+      "en": "shāyan wa-khubzan, min faḍlika. bikam hādhā? shukran! (Tea and bread, please. How much is this? Thanks!)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "ear.tt.bill",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "'The bill, please.' (to a man)"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الْحِسَابُ، مِنْ فَضْلِكَ.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بِكَمْ هَذَا؟",
+       "lang": "ar",
+       "why": {
+        "en": "That asks a price."
+       }
+      },
+      {
+       "id": "c",
+       "text": "الْحِسَابُ، شُكْرًا.",
+       "lang": "ar",
+       "why": {
+        "en": "شُكْرًا = thanks."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "al-ḥisābu, min faḍlika."
+     },
+     "stimulus": {
+      "text": "The bill, please.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "ear.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "أَحَدَ عَشَرَ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "eleven",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "اِثْنَا عَشَرَ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "twelve",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "عِشْرُونَ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "twenty",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "حِسَاب",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "bill",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "11, 12, 20, bill."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ear.a.bikam",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "بِكَمْ هَذَا؟ means…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "How much is this?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "What is this?",
+       "lang": "en",
+       "why": {
+        "en": "That is مَا هَذَا؟"
+       }
+      },
+      {
+       "id": "c",
+       "text": "What do you want?",
+       "lang": "en",
+       "why": {
+        "en": "That is مَاذَا تُرِيدُ؟"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "bikam = for how much."
+     }
+    },
+    {
+     "id": "ear.a.15",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "en": "Which is 15?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خَمْسَةَ عَشَرَ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "خَمْسَة",
+       "lang": "ar",
+       "why": {
+        "en": "خَمْسَة = 5."
+       }
+      },
+      {
+       "id": "c",
+       "text": "خَمْسُونَ",
+       "lang": "ar",
+       "why": {
+        "en": "خَمْسُونَ = 50."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "khamsata ʿashara."
+     }
+    },
+    {
+     "id": "ear.a.please",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Arabic 'please' (min faḍlika) changes when you speak to a woman."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: min faḍliki."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "aḥada ʿashara · ithnā ʿashara · khamsata ʿashara · ʿishrūna"
+    },
+    {
+     "en": "min faḍlika / faḍliki · bikam hādhā? · al-ḥisāb"
+    },
+    {
+     "en": "ʿishrūna riyālan — singular noun with -an"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Case endings of 11–19, the singular-accusative rule after 11–99 and the choice of currency should be checked by an Arabic teacher."
+ }
+}

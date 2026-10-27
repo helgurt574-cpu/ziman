@@ -106,6 +106,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 3 · 1. Aile | أَب، أُمّ، أَخ، أُخْت، اِبْن، بِنْت، عَائِلَة (aile); أَبِي; **هَذَا / هَذِهِ**; ة → ت (عَائِلَتِي) | |
 | | Ünite 3 · 2. Renkler | أَفْعَل / فَعْلَاء (eril/dişil); isim + renk, cinsiyet uyumu; Bahr-i Ahmer/Esved, beyaz, Hızır | |
 | | Ünite 4 · 1. Yemek | **أُرِيدُ خُبْزًا (fiil başta, nesne -an)**; لَا أُرِيدُ; lahmacun ← لَحْم; جَائِعٌ/جَائِعَةٌ | |
+| | Ünite 4 · 2. Lokantada | أَحَدَ عَشَرَ، اِثْنَا عَشَرَ (İsnâaşeriyye)، عِشْرُونَ; مِنْ فَضْلِكَ/كِ; بِكَمْ هَذَا؟; 11–99 + tekil -an; حِسَاب = hesap | |
 | Türkçe → Farsça | 1. Tanıdık kelimeler | yazılmayan kısa ünlüler; پ; â niteliği; **abdest = âb + dast** | |
 | | 2. چ ژ گ ve ilk cümle | Farsça ک/ی; sondaki ه = e; این ... است; Nevruz, mert, gül | |
 | | 3. Aynı sesi yazan harfler | s: ث س ص, z: ذ ز ض ظ, t: ت ط, h: ح ه, ğ: غ ق; ج خ ع ف; can, aşk, hamam | **32/32** |
@@ -145,12 +146,14 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Unit 3 · 1. Family | abī, ummī; ة → ت (ʿāʾilatī); hādhā / hādhihi | |
 | | Unit 3 · 2. Colours | aFʿaL / FaʿLāʾ; noun + colour with gender agreement | |
 | | Unit 4 · 1. Food | urīdu khubzan (verb first like English, object -an); lā urīdu; jāʾiʿ / jāʾiʿa | |
+| | Unit 4 · 2. At the restaurant | 11, 12, 15, 20; min faḍlika / faḍliki; bikam hādhā?; ʿishrūna riyālan (singular after 11–99) | |
 | İngilizce → Farsça | 1–3 | yazılmayan kısa ünlüler, pajamas; چ ژ گ, شاه/checkmate, bazaar; aynı sesi yazan harfler | **32/32** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | خوب-م ↔ 'I am'; noun-first greetings; haft ~ hepta, dah ~ decem; ۱–۱۰ | |
 | | Unit 2 · 3. Introductions | اسم شما چیست؟ — اسم من ... است; ezafe esm-e man; verb last; شما/تو | |
 | | Unit 3 · 1. Family | pedar ~ father, mâdar ~ mother, barâdar ~ brother, doxtar ~ daughter; مادرم = مادرِ من; او = he/she | |
 | | Unit 3 · 2. Colours | gol-e qermez; âbi ← âb (water); qermez ~ crimson | |
 | | Unit 4 · 1. Food | می‌خواهم / نمی‌خواهم; naan, chai; شیر = milk / lion | |
+| | Unit 4 · 2. At the restaurant | yâzdah…bist (-dah ~ '-teen'); Sizdah Bedar; lotfan; čeqadr ast?; tomans | |
 
 İngilizce kaynaklı kurslar İngilizce konuşan öğrencinin bakış açısıyla yazıldı (İngilizce yazım alışkanlıklarının yarattığı tuzaklar, İngilizcedeki Farsça/Arapça alıntılar); Türkçe kaynaklı kursların çevirisi değildir.
 
