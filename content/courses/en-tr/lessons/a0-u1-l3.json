@@ -1,0 +1,593 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a0.u1.l3",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Greetings and introductions"
+ },
+ "objective": {
+  "en": "Greet people in Turkish at different times of day, ask how they are, welcome them and say goodbye correctly."
+ },
+ "outcomes": [
+  {
+   "en": "I use Merhaba, Günaydın, İyi akşamlar, İyi geceler at the right time."
+  },
+  {
+   "en": "I know that the person leaving says 'Hoşça kal' and the person staying says 'Güle güle'."
+  },
+  {
+   "en": "I can answer 'Nasılsın?'."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "en-tr.a0.u1.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.merhaba",
+  "tr.gunaydin",
+  "tr.iyigunler",
+  "tr.iyiaksamlar",
+  "tr.iyigeceler",
+  "tr.nasilsin",
+  "tr.iyiyim",
+  "tr.tesekkurler",
+  "tr.hosgeldin",
+  "tr.hosbulduk",
+  "tr.hoscakal",
+  "tr.gulegule"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "All 29 letters; vowel harmony -lar/-ler."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Turkish greetings"
+   },
+   "paragraphs": [
+    {
+     "en": "Merhaba (hello) works any time. Günaydın is only for the morning. İyi günler is used during the day and when parting; İyi akşamlar in the evening; İyi geceler before bed."
+    },
+    {
+     "en": "Nasılsın? (How are you?) — İyiyim, teşekkürler. Sen? (I'm fine, thanks. You?). Notice that Turkish attaches 'I am' to the word as a suffix: iyi-y-im = 'fine-I-am'."
+    },
+    {
+     "en": "Welcoming is a two-part ritual: Hoş geldin! (Welcome!) is answered with Hoş bulduk! (literally 'we found it pleasant')."
+    },
+    {
+     "en": "Goodbyes depend on who leaves: the person leaving says Hoşça kal! ('stay well'), the person staying says Güle güle! ('go smiling'). English uses 'goodbye' for both."
+    }
+   ],
+   "callout": {
+    "en": "Teşekkürler and the more formal teşekkür ederim both mean 'thank you'; sağ ol is casual."
+   }
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Dialogue"
+   },
+   "sentences": [
+    {
+     "id": "et.d.merhaba",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Merhaba",
+       "role": "other"
+      },
+      {
+       "text": "!"
+      }
+     ],
+     "translations": {
+      "en": "Hello!"
+     }
+    },
+    {
+     "id": "et.d.nasilsin",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Nasıl",
+       "role": "question"
+      },
+      {
+       "text": "sın",
+       "role": "suffix"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "en": "How are you?"
+     },
+     "literal": {
+      "en": "how-you-are"
+     }
+    },
+    {
+     "id": "et.d.iyiyim",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "İyi",
+       "role": "adjective"
+      },
+      {
+       "text": "yim",
+       "role": "suffix"
+      },
+      {
+       "text": ", "
+      },
+      {
+       "text": "teşekkürler",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I'm fine, thanks."
+     },
+     "literal": {
+      "en": "fine-I-am, thanks"
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "New phrases"
+   },
+   "words": [
+    {
+     "entryId": "tr.merhaba"
+    },
+    {
+     "entryId": "tr.iyigunler"
+    },
+    {
+     "entryId": "tr.iyiaksamlar"
+    },
+    {
+     "entryId": "tr.iyigeceler"
+    },
+    {
+     "entryId": "tr.nasilsin"
+    },
+    {
+     "entryId": "tr.iyiyim"
+    },
+    {
+     "entryId": "tr.tesekkurler"
+    },
+    {
+     "entryId": "tr.hosgeldin"
+    },
+    {
+     "entryId": "tr.hosbulduk"
+    },
+    {
+     "entryId": "tr.hoscakal"
+    },
+    {
+     "entryId": "tr.gulegule"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "etg.listen.gece",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which greeting?"
+     },
+     "audio": {
+      "text": "İyi geceler!",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "İyi geceler!",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "İyi akşamlar!",
+       "lang": "tr",
+       "why": {
+        "en": "akşam = evening; you heard gece (night)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "İyi günler!",
+       "lang": "tr",
+       "why": {
+        "en": "gün = day."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "İyi geceler = good night."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "etg.read.leave",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "You are leaving a friend's house. What do you say?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hoşça kal!",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Güle güle!",
+       "lang": "tr",
+       "why": {
+        "en": "Said by the person who stays."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hoş geldin!",
+       "lang": "tr",
+       "why": {
+        "en": "That is 'welcome'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Leaving: Hoşça kal!"
+     }
+    },
+    {
+     "id": "etg.type.thanks",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write it in Turkish."
+     },
+     "answers": [
+      "teşekkürler",
+      "Teşekkürler!",
+      "teşekkür ederim",
+      "sağ ol"
+     ],
+     "nearMisses": [
+      {
+       "answer": "tesekkurler",
+       "why": {
+        "en": "Mind the letters: ş and ü."
+       }
+      }
+     ],
+     "keyboard": [
+      "ş",
+      "ü",
+      "ğ",
+      "ı"
+     ],
+     "explanation": {
+      "en": "thanks = teşekkürler."
+     },
+     "stimulus": {
+      "text": "thanks",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say both roles of the dialogue and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "Merhaba! Nasılsın?",
+     "lang": "tr",
+     "translation": {
+      "en": "Hello! How are you?"
+     }
+    },
+    {
+     "text": "İyiyim, teşekkürler. Sen?",
+     "lang": "tr",
+     "translation": {
+      "en": "I'm fine, thanks. You?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "etg.tt.welcome",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Translate into Turkish."
+     },
+     "answers": [
+      "Hoş geldin!",
+      "Hoş geldin",
+      "Hoş geldiniz!",
+      "Hoş geldiniz"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ş",
+      "ü",
+      "ğ",
+      "ı"
+     ],
+     "explanation": {
+      "en": "Welcome = Hoş geldin (to several people: Hoş geldiniz)."
+     },
+     "stimulus": {
+      "text": "Welcome!",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "etg.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Merhaba!",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "Hello!",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "İyi geceler!",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "Good night!",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Teşekkürler!",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "Thanks!",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "İyi akşamlar!",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "Good evening!",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "hello, good night, thanks, good evening."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "etg.a.stay",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Your friend leaves; you stay. What do you say?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Güle güle!",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Hoşça kal!",
+       "lang": "tr",
+       "why": {
+        "en": "The person leaving says this."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Günaydın!",
+       "lang": "tr",
+       "why": {
+        "en": "Morning greeting."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Staying: Güle güle!"
+     }
+    },
+    {
+     "id": "etg.a.reply",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Someone says 'Hoş geldin!'. You reply…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hoş bulduk!",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Hoş geldin!",
+       "lang": "tr",
+       "why": {
+        "en": "The fixed reply is 'Hoş bulduk'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Güle güle!",
+       "lang": "tr",
+       "why": {
+        "en": "That is for goodbyes."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Hoş geldin → Hoş bulduk."
+     }
+    },
+    {
+     "id": "etg.a.morning",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "'Günaydın' can be used in the evening."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: it is a morning greeting only."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "Merhaba · Günaydın · İyi akşamlar · İyi geceler"
+    },
+    {
+     "en": "Nasılsın? — İyiyim, teşekkürler."
+    },
+    {
+     "en": "Leaving: Hoşça kal! · Staying: Güle güle!"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Register notes (sağ ol vs teşekkür ederim) should be checked by a Turkish teacher."
+ }
+}

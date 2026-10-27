@@ -1,0 +1,659 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-tr.a0.u2.l1",
+ "courseId": "kmr-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "kmr": "Silav bi tirkî: Merhaba, Günaydın, İyi akşamlar",
+  "en": "Greetings in Turkish"
+ },
+ "objective": {
+  "kmr": "Bi tirkî silav dan, pirsîna 'tu çawa yî' û bersiva wê, 'bi xêr hatî' û gotinên veqetînê.",
+  "en": "Greet in Turkish, ask how someone is, welcome and say goodbye."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez Merhaba, Günaydın, İyi akşamlar, İyi geceler di dema rast de bi kar tînim.",
+   "en": "I use the right greeting for the time of day."
+  },
+  {
+   "kmr": "Ez dizanim ku kesê diçe 'Hoşça kal!' dibêje, kesê dimîne 'Güle güle!' dibêje.",
+   "en": "I know who says 'Hoşça kal' and who says 'Güle güle'."
+  },
+  {
+   "kmr": "Ez bersiva 'Nasılsın?' didim: 'İyiyim, teşekkürler.'",
+   "en": "I can answer 'Nasılsın?'."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "kmr-tr.a0.u1.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.merhaba",
+  "tr.gunaydin",
+  "tr.iyigunler",
+  "tr.iyiaksamlar",
+  "tr.iyigeceler",
+  "tr.nasilsin",
+  "tr.iyiyim",
+  "tr.tesekkurler",
+  "tr.hosgeldin",
+  "tr.hosbulduk",
+  "tr.hoscakal",
+  "tr.gulegule"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Bîranîn"
+   },
+   "points": [
+    {
+     "kmr": "Te hemû 29 tîpên tirkî nas kirin û ahenga dengdêran dît."
+    },
+    {
+     "kmr": "Niha em dest bi axaftinê dikin."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Silavdan bi tirkî"
+   },
+   "paragraphs": [
+    {
+     "kmr": "'Merhaba' wek 'silav' e: her dem tê gotin. 'Günaydın' tenê serê sibê tê gotin. 'İyi günler' di nava rojê de û dema veqetînê tê gotin. 'İyi akşamlar' êvarê, 'İyi geceler' berî razanê."
+    },
+    {
+     "kmr": "Pirsîn: 'Nasılsın?' (Tu çawa yî?) — Bersiv: 'İyiyim, teşekkürler. Sen?' (Ez baş im, spas. Tu?). Di tirkî de lêker wek paşgir bi peyvê ve tê nivîsîn: iyi-y-im = 'baş im'."
+    },
+    {
+     "kmr": "'Hoş geldin!' (Bi xêr hatî!) — bersiv: 'Hoş bulduk!' (Bi xêr bimînî!)."
+    },
+    {
+     "kmr": "Cudahiyeke girîng: dema veqetînê, kesê ku diçe dibêje 'Hoşça kal!'; kesê ku li cihê xwe dimîne dibêje 'Güle güle!'. Di kurmancî de 'Oxir be' û 'Bi xatirê te' jî bi heman awayî tên cudakirin."
+    }
+   ],
+   "callout": {
+    "kmr": "Hişyar be: 'Günaydın' êvarê nayê gotin; êvarê 'İyi akşamlar' tê gotin."
+   }
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Diyalog"
+   },
+   "sentences": [
+    {
+     "id": "kt.d.merhaba",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Merhaba",
+       "role": "other"
+      },
+      {
+       "text": "!"
+      }
+     ],
+     "translations": {
+      "kmr": "Silav!"
+     }
+    },
+    {
+     "id": "kt.d.nasilsin",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Nasıl",
+       "role": "question"
+      },
+      {
+       "text": "sın",
+       "role": "suffix"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "kmr": "Tu çawa yî?"
+     },
+     "literal": {
+      "kmr": "çawa-yî"
+     }
+    },
+    {
+     "id": "kt.d.iyiyim",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "İyi",
+       "role": "adjective"
+      },
+      {
+       "text": "yim",
+       "role": "suffix"
+      },
+      {
+       "text": ", "
+      },
+      {
+       "text": "teşekkürler",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "kmr": "Ez baş im, spas."
+     },
+     "literal": {
+      "kmr": "baş-im, spas"
+     }
+    },
+    {
+     "id": "kt.d.hosgeldin",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hoş",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "geldin",
+       "role": "verb"
+      },
+      {
+       "text": "!"
+      }
+     ],
+     "translations": {
+      "kmr": "Bi xêr hatî!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Gotinên nû"
+   },
+   "words": [
+    {
+     "entryId": "tr.merhaba"
+    },
+    {
+     "entryId": "tr.iyigunler"
+    },
+    {
+     "entryId": "tr.iyiaksamlar"
+    },
+    {
+     "entryId": "tr.iyigeceler"
+    },
+    {
+     "entryId": "tr.nasilsin"
+    },
+    {
+     "entryId": "tr.iyiyim"
+    },
+    {
+     "entryId": "tr.tesekkurler"
+    },
+    {
+     "entryId": "tr.hosgeldin"
+    },
+    {
+     "entryId": "tr.hosbulduk"
+    },
+    {
+     "entryId": "tr.hoscakal"
+    },
+    {
+     "entryId": "tr.gulegule"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "ktg.listen.aksam",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan silav hat gotin?"
+     },
+     "audio": {
+      "text": "İyi akşamlar!",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "İyi akşamlar!",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "İyi geceler!",
+       "lang": "tr",
+       "why": {
+        "kmr": "'Gece' şev e; peyva ku te bihîst 'akşam' (êvar) bû."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Günaydın!",
+       "lang": "tr",
+       "why": {
+        "kmr": "Günaydın ji bo serê sibê ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "İyi akşamlar = Êvarbaş."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "ktg.read.leave",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Tu ji mala hevalê xwe diçî. Tu çi dibêjî?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hoşça kal!",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Güle güle!",
+       "lang": "tr",
+       "why": {
+        "kmr": "'Güle güle' ji aliyê kesê ku dimîne ve tê gotin."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hoş geldin!",
+       "lang": "tr",
+       "why": {
+        "kmr": "Ev ji bo pêşwazîkirinê ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "Kesê diçe: Hoşça kal!"
+     }
+    },
+    {
+     "id": "ktg.type.thanks",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Bi tirkî binivîse."
+     },
+     "answers": [
+      "teşekkürler",
+      "Teşekkürler!",
+      "teşekkür ederim",
+      "sağ ol"
+     ],
+     "nearMisses": [
+      {
+       "answer": "tesekkurler",
+       "why": {
+        "kmr": "Nîşanan ji bîr neke: ş û ü."
+       }
+      }
+     ],
+     "keyboard": [
+      "ş",
+      "ü",
+      "ğ",
+      "ı"
+     ],
+     "explanation": {
+      "kmr": "spas = teşekkürler / sağ ol."
+     },
+     "stimulus": {
+      "text": "spas",
+      "lang": "kmr"
+     }
+    },
+    {
+     "id": "ktg.build.iyiyim",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "syllables",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "'Ez baş im' bi tirkî çêke."
+     },
+     "tiles": [
+      "yim",
+      "İyi",
+      "sin"
+     ],
+     "answers": [
+      [
+       "İyi",
+       "yim"
+      ]
+     ],
+     "explanation": {
+      "kmr": "iyi + (y)im = İyiyim."
+     },
+     "stimulus": {
+      "text": "Ez baş im.",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Diyalogê bi her du rolan bêje û tomar bike."
+   },
+   "prompts": [
+    {
+     "text": "Merhaba! Nasılsın?",
+     "lang": "tr",
+     "translation": {
+      "kmr": "Silav! Tu çawa yî?"
+     }
+    },
+    {
+     "text": "İyiyim, teşekkürler. Sen?",
+     "lang": "tr",
+     "translation": {
+      "kmr": "Ez baş im, spas. Tu?"
+     }
+    },
+    {
+     "text": "Hoşça kal! — Güle güle!",
+     "lang": "tr",
+     "translation": {
+      "kmr": "(yê diçe) — (yê dimîne)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Ji kurmancî bo tirkî"
+   },
+   "exercises": [
+    {
+     "id": "ktg.tt.welcome",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Wergerîne tirkî."
+     },
+     "answers": [
+      "Hoş geldin!",
+      "Hoş geldin",
+      "Hoş geldiniz!",
+      "Hoş geldiniz"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ş",
+      "ü",
+      "ğ",
+      "ı"
+     ],
+     "explanation": {
+      "kmr": "Bi xêr hatî = Hoş geldin (ji bo gelek kesan: Hoş geldiniz)."
+     },
+     "stimulus": {
+      "text": "Bi xêr hatî!",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "Ji tirkî bo kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "ktg.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Merhaba!",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "Silav!",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "İyi geceler!",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "Şevbaş!",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "Teşekkürler!",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "Spas!",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "İyi akşamlar!",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "Êvarbaş!",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "Merhaba–Silav, İyi geceler–Şevbaş, Teşekkürler–Spas, İyi akşamlar–Êvarbaş."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ktg.a.stay",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Hevalê te diçe, tu li malê dimînî. Tu çi dibêjî?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Güle güle!",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Hoşça kal!",
+       "lang": "tr",
+       "why": {
+        "kmr": "Ev ji aliyê kesê ku diçe ve tê gotin."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Günaydın!",
+       "lang": "tr",
+       "why": {
+        "kmr": "Ev silava serê sibê ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "Kesê dimîne: Güle güle!"
+     }
+    },
+    {
+     "id": "ktg.a.reply",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Kesek ji te re dibêje 'Hoş geldin!'. Bersiv çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hoş bulduk!",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Hoş geldin!",
+       "lang": "tr",
+       "why": {
+        "kmr": "Bersiva taybet 'Hoş bulduk' e."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Güle güle!",
+       "lang": "tr",
+       "why": {
+        "kmr": "Ev ji bo veqetînê ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "Hoş geldin → Hoş bulduk."
+     }
+    },
+    {
+     "id": "ktg.a.gunaydin",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Rast e an şaş e?"
+     },
+     "statement": {
+      "kmr": "'Günaydın' êvarê jî tê gotin."
+     },
+     "answer": false,
+     "explanation": {
+      "kmr": "Şaş e. Günaydın tenê serê sibê; êvarê İyi akşamlar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "Merhaba (her dem) · Günaydın (sibê) · İyi akşamlar (êvar) · İyi geceler (şev)"
+    },
+    {
+     "kmr": "Nasılsın? — İyiyim, teşekkürler."
+    },
+    {
+     "kmr": "Diçe: Hoşça kal! · Dimîne: Güle güle!"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Kurmancî açıklama metni ve 'Oxir be / Bi xatirê te' karşılaştırması bir Kurmancî öğretmenince gözden geçirilmeli."
+ }
+}

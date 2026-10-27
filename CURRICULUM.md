@@ -62,9 +62,11 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | 3. x, q, w | x/h, q/k, w/v karşıtlıkları; xw; kalem→qelem, kahve→qehwe; sahte eşler av, dev | |
 | | 4. Hece okuma ve ilk metin | kalan 11 harf; heceleme; "Ev bavê min e" ile aile metni | **31/31** |
 | | Ünite 2 · 1. Selamlaşma | Silav, Rojbaş, Êvarbaş, Şevbaş; Tu çawa yî?; Bi xêr hatî / Bi xêr bimînî; Oxir be | |
+| | Ünite 2 · 3. Sayılar 1–10 | yek…deh; heft ≠ heşt; sayı + tekil isim (du pirtûk); düşeş/çarşamba bağlantıları | |
 | | Ünite 2 · 2. Kendini tanıtma | Navê min ... e/ye; Navê te çi ye?; **'olmak' ek-fiili** (ez -im, tu -î, ew -e...) dilbilgisi konusu | |
 | Kurmancî → Türkçe | 1. ı, ö, ü, ğ | Kurmancî açıklamalarla; Türkçe ı = Kurmancî i; ğ sessiz | |
 | | 2. Ortak harfler ve ünlü uyumu | 24 ortak harf; kalın/ince ünlüler; -lar/-ler | **29/29** |
+| Kurmancî → Türkçe | Ünite 2 · 1. Silav bi tirkî | Kurmancî açıklamalı selamlaşma; Hoşça kal ↔ Güle güle | |
 | Türkçe → Soranî | 1. Sağdan sola: ilk harfler | yön, bitişme, konum biçimleri, ئ, ڕ | |
 | | 2. Ünlüler | ە ێ ی و وو ۆ; yazılmayan kısa i (bizroke); شێر ≠ شیر | |
 | | 3. Boğaz sesleri ve ڵ | ح ع غ خ ق; ince ل / kalın ڵ | |
@@ -84,7 +86,8 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | İngilizce → Kurmancî | 3. The ezafe | roja baş, bavê min, diya min | |
 | | 1. Familiar letters, unfamiliar sounds | c = j, ç = ch, ş = sh, j = s (measure), x = loch; pure vowels, tapped r | |
 | | 2. Long and short vowels, q, w | e/ê, i/î, u/û (kur ≠ kûr), q, w, kalan ünsüzler | **31/31** |
-| İngilizce → Türkçe | 1. Six special letters | c ç ş ğ ı ö ü, İ/I büyük harfleri | |
+| İngilizce → Türkçe | 3. Greetings and introductions | Merhaba…İyi geceler; Hoş geldin/Hoş bulduk; Hoşça kal (giden) ↔ Güle güle (kalan) | |
+| | 1. Six special letters | c ç ş ğ ı ö ü, İ/I büyük harfleri | |
 | | 2. The other letters and vowel harmony | kalan 20 harf, -lar/-ler | **29/29** |
 | İngilizce → Soranî | 1–4 | yön ve bitişme; ünlüler; boğaz sesleri ve ڵ ('full'daki kalın l); son harfler ve ilk cümle | **33/33** |
 | İngilizce → Arapça | 1–4 | harekeler; ج ح خ / د ذ ر ز (ذ = 'this'); kalın sesler; hemze, ة, güneş/ay harfleri (algebra, as-salāmu ʿalaykum) | **33/33** |

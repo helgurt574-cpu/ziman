@@ -1,0 +1,622 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-kmr.a0.u2.l3",
+ "courseId": "tr-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "tr": "Hejmar: 1'den 10'a sayılar",
+  "en": "Numbers 1–10"
+ },
+ "objective": {
+  "tr": "Kurmancîde 1'den 10'a kadar sayıları okumak, yazmak, dinleyip tanımak ve basit sayma cümleleri kurmak.",
+  "en": "Read, write and recognise the numbers 1–10."
+ },
+ "outcomes": [
+  {
+   "tr": "yek, du, sê, çar, pênc, şeş, heft, heşt, neh, deh sayılarını bilirim.",
+   "en": "I know 1–10."
+  },
+  {
+   "tr": "şeş (6) ile heşt (8) arasındaki farkı duyarım.",
+   "en": "I can hear şeş vs heşt."
+  },
+  {
+   "tr": "Sayıyı isimle birlikte kullanırım: du pirtûk (iki kitap).",
+   "en": "I can count objects."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "tr-kmr.a0.u2.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.yek",
+  "kmr.num.du",
+  "kmr.num.se",
+  "kmr.num.car",
+  "kmr.num.penc",
+  "kmr.num.ses",
+  "kmr.num.heft",
+  "kmr.num.hest",
+  "kmr.num.neh",
+  "kmr.num.deh"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Navê min ... e. Ez xwendekar im."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Kurmancî sayılar"
+   },
+   "paragraphs": [
+    {
+     "tr": "1–10: yek, du, sê, çar, pênc, şeş, heft, heşt, neh, deh."
+    },
+    {
+     "tr": "Türkçeyle bağlantı: Kurmancî sayılar Türkçeden değil Hint-Avrupa kökenlidir; Farsça (yek, do, se...) ve hatta İngilizceyle (two ↔ du, six ↔ şeş, ten ↔ deh) akrabadır. Türkçe tavla terimlerinde bu akraba sayılar yaşar: 'düşeş' = du (iki) + şeş (altı), yani çift altı; 'şeşbeş'teki şeş de 'altı'dır. Kurmancî du ve şeş bunlarla aynıdır."
+    },
+    {
+     "tr": "Sayıdan sonra gelen isim genellikle tekil kalır, Türkçedeki gibi: du pirtûk (iki kitap), sê sêv (üç elma)."
+    }
+   ],
+   "callout": {
+    "tr": "Dikkat: şeş (6) ve heşt (8) birbirine benzer; heft (7) ile heşt (8) de. Dinlerken sona kulak ver: -ft / -şt."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Sayılar"
+   },
+   "words": [
+    {
+     "entryId": "kmr.yek"
+    },
+    {
+     "entryId": "kmr.num.du"
+    },
+    {
+     "entryId": "kmr.num.se"
+    },
+    {
+     "entryId": "kmr.num.car"
+    },
+    {
+     "entryId": "kmr.num.penc"
+    },
+    {
+     "entryId": "kmr.num.ses"
+    },
+    {
+     "entryId": "kmr.num.heft"
+    },
+    {
+     "entryId": "kmr.num.hest"
+    },
+    {
+     "entryId": "kmr.num.neh"
+    },
+    {
+     "entryId": "kmr.num.deh"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Sayma"
+   },
+   "sentences": [
+    {
+     "id": "n.du-pirtuk",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "du",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "pirtûk",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "tr": "iki kitap"
+     },
+     "note": {
+      "tr": "İsim tekil kalır."
+     }
+    },
+    {
+     "id": "n.se-sev",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "sê",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "sêv",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "tr": "üç elma"
+     }
+    },
+    {
+     "id": "n.ez-deh",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Ez",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "deh",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "salî",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "me",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Ben on yaşındayım."
+     },
+     "note": {
+      "tr": "salî = yaşında; ünlüyle bittiği için 'me'."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "num.listen.hest",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi sayı?"
+     },
+     "audio": {
+      "text": "heşt",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "heşt (8)",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "heft (7)",
+       "lang": "kmr",
+       "why": {
+        "tr": "heft '-ft' ile biter; duyduğun '-şt' idi."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şeş (6)",
+       "lang": "kmr",
+       "why": {
+        "tr": "şeş 'ş' ile başlar; duyduğun 'h' ile başladı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "heşt = sekiz."
+     }
+    },
+    {
+     "id": "num.dict.penc",
+     "type": "type_answer",
+     "skill": "listening",
+     "mode": "dictation",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "Dinle ve yaz."
+     },
+     "answers": [
+      "pênc",
+      "5"
+     ],
+     "nearMisses": [
+      {
+       "answer": "penc",
+       "why": {
+        "tr": "İkinci harf uzun ê: pênc."
+       }
+      }
+     ],
+     "keyboard": [
+      "ê",
+      "î",
+      "û",
+      "ç",
+      "ş"
+     ],
+     "explanation": {
+      "tr": "pênc = beş."
+     },
+     "audio": {
+      "text": "pênc",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "num.read.car",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'çar' kaçtır?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "4",
+       "lang": "und"
+      },
+      {
+       "id": "b",
+       "text": "6",
+       "lang": "und",
+       "why": {
+        "tr": "6 = şeş."
+       }
+      },
+      {
+       "id": "c",
+       "text": "3",
+       "lang": "und",
+       "why": {
+        "tr": "3 = sê."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "çar = 4. (Türkçe 'çarşamba' da Farsça 'çehar' (4) + 'şenbe'den gelir.)"
+     }
+    },
+    {
+     "id": "num.build.heft",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "'yedi' sayısını yaz."
+     },
+     "tiles": [
+      "t",
+      "h",
+      "e",
+      "f",
+      "ş"
+     ],
+     "answers": [
+      [
+       "h",
+       "e",
+       "f",
+       "t"
+      ]
+     ],
+     "explanation": {
+      "tr": "heft = 7. heşt (8) ile karıştırma."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "1'den 10'a kadar say ve kaydet."
+   },
+   "prompts": [
+    {
+     "text": "yek, du, sê, çar, pênc",
+     "lang": "kmr",
+     "translation": {
+      "tr": "bir, iki, üç, dört, beş"
+     }
+    },
+    {
+     "text": "şeş, heft, heşt, neh, deh",
+     "lang": "kmr",
+     "translation": {
+      "tr": "altı, yedi, sekiz, dokuz, on"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden Kurmancîye"
+   },
+   "exercises": [
+    {
+     "id": "num.tt.books",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "Kurmancîye çevir."
+     },
+     "answers": [
+      "du pirtûk"
+     ],
+     "nearMisses": [
+      {
+       "answer": "du pirtûkên",
+       "why": {
+        "tr": "Sayıdan sonra isim tekil kalır."
+       }
+      }
+     ],
+     "keyboard": [
+      "ê",
+      "î",
+      "û"
+     ],
+     "explanation": {
+      "tr": "du + pirtûk (tekil)."
+     },
+     "stimulus": {
+      "text": "iki kitap",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Kurmancîden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "num.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "sê",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "üç",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "şeş",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "altı",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "neh",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "dokuz",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "deh",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "on",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "sê 3, şeş 6, neh 9, deh 10."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "num.a.8",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "8 Kurmancîde nasıl söylenir?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "heşt",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "heft",
+       "lang": "kmr",
+       "why": {
+        "tr": "heft = 7."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şeş",
+       "lang": "kmr",
+       "why": {
+        "tr": "şeş = 6."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "8 = heşt."
+     }
+    },
+    {
+     "id": "num.a.10",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "'on' (10) sayısını yaz."
+     },
+     "answers": [
+      "deh",
+      "10"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "tr": "deh = 10."
+     },
+     "stimulus": {
+      "text": "on",
+      "lang": "tr"
+     }
+    },
+    {
+     "id": "num.a.plural",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "Kurmancîde sayıdan sonra isim çoğul eki alır: 'du pirtûkan'."
+     },
+     "answer": false,
+     "explanation": {
+      "tr": "Yanlış: du pirtûk. Türkçedeki 'iki kitap' gibi tekil kalır."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "yek du sê çar pênc · şeş heft heşt neh deh"
+    },
+    {
+     "tr": "heft (7) ≠ heşt (8)"
+    },
+    {
+     "tr": "du pirtûk: sayıdan sonra isim tekil"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "'çarşamba' ve 'şeşbeş' etimoloji notları, 'salî' kullanımı ve sayı+isim kuralı bir Kurmancî öğretmenince doğrulanmalı."
+ }
+}
