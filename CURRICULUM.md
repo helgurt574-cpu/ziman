@@ -62,6 +62,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | 3. x, q, w | x/h, q/k, w/v karşıtlıkları; xw; kalem→qelem, kahve→qehwe; sahte eşler av, dev | |
 | | 4. Hece okuma ve ilk metin | kalan 11 harf; heceleme; "Ev bavê min e" ile aile metni | **31/31** |
 | | Ünite 2 · 1. Selamlaşma | Silav, Rojbaş, Êvarbaş, Şevbaş; Tu çawa yî?; Bi xêr hatî / Bi xêr bimînî; Oxir be | |
+| | Ünite 3 · 1–2. Malbat; Reng | aile kelimeleri + iyelik (xwişka min, bavê min, diya min); renkler (sêva sor / Sêv sor e) | |
 | | Ünite 2 · 3. Sayılar 1–10 | yek…deh; heft ≠ heşt; sayı + tekil isim (du pirtûk); düşeş/çarşamba bağlantıları | |
 | | Ünite 2 · 2. Kendini tanıtma | Navê min ... e/ye; Navê te çi ye?; **'olmak' ek-fiili** (ez -im, tu -î, ew -e...) dilbilgisi konusu | |
 | Kurmancî → Türkçe | 1. ı, ö, ü, ğ | Kurmancî açıklamalarla; Türkçe ı = Kurmancî i; ğ sessiz | |
@@ -88,7 +89,8 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Unit 2 · 1–3. Greetings; Numbers 1–10; Introducing yourself | Silav…Şevbaş, Tu çawa yî?; yek…deh, İngilizceyle akraba sayılar | |
 | | 1. Familiar letters, unfamiliar sounds | c = j, ç = ch, ş = sh, j = s (measure), x = loch; pure vowels, tapped r | |
 | | 2. Long and short vowels, q, w | e/ê, i/î, u/û (kur ≠ kûr), q, w, kalan ünsüzler | **31/31** |
-| İngilizce → Türkçe | Unit 2 · 1. Numbers 1–10 | bir…on; sayıdan sonra çoğul yok (iki kitap) | |
+| İngilizce → Türkçe | Unit 2 · 2. Family and home | iyelik -(ı)m, dörtlü ünlü uyumu (evim, okulum, gözüm, oğlum) | |
+| | Unit 2 · 1. Numbers 1–10 | bir…on; sayıdan sonra çoğul yok (iki kitap) | |
 | | 3. Greetings and introductions | Merhaba…İyi geceler; Hoş geldin/Hoş bulduk; Hoşça kal (giden) ↔ Güle güle (kalan) | |
 | | 1. Six special letters | c ç ş ğ ı ö ü, İ/I büyük harfleri | |
 | | 2. The other letters and vowel harmony | kalan 20 harf, -lar/-ler | **29/29** |

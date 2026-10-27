@@ -1,0 +1,672 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-kmr.a0.u3.l1",
+ "courseId": "tr-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "tr": "Malbat: aile",
+  "en": "Family"
+ },
+ "objective": {
+  "tr": "Aile üyelerinin adlarını öğrenmek ve izafe ile 'annem, babam, kız kardeşim' demek.",
+  "en": "Learn family words and say 'my mother', 'my father' with the ezafe."
+ },
+ "outcomes": [
+  {
+   "tr": "dê, bav, bira, xwişk, kur, keç, dapîr, bapîr kelimelerini bilirim.",
+   "en": "I know the family words."
+  },
+  {
+   "tr": "Dişil isimlere -a, eril isimlere -ê ekleyerek 'benim ...' derim.",
+   "en": "I use -a/-ê + min."
+  },
+  {
+   "tr": "'Ev diya min e' gibi cümlelerle ailemi tanıtırım.",
+   "en": "I can introduce my family."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-kmr.a0.u2.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.malbat",
+  "kmr.de",
+  "kmr.bav",
+  "kmr.bira",
+  "kmr.xwisk",
+  "kmr.kur",
+  "kmr.kec",
+  "kmr.dapir",
+  "kmr.bapir"
+ ],
+ "grammarTopics": [
+  "kmr.izafe.intro"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "İzafe: dişil -a, eril -ê: roja baş, nanê germ."
+    },
+    {
+     "tr": "Ev ... e = Bu ...dır."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Aile ve iyelik"
+   },
+   "paragraphs": [
+    {
+     "tr": "Kurmancîde 'benim annem' derken Türkçedeki gibi isme ek gelmez; isim + izafe + 'min' kullanılır: diya min (annem), bavê min (babam)."
+    },
+    {
+     "tr": "İzafe ekini ismin cinsiyeti belirler: xwişk (kız kardeş), keç (kız), dapîr (nine) dişildir → -a: xwişka min, keça min, dapîra min. bav, bira, kur, bapîr erildir → -ê: bavê min, birayê min, kurê min, bapîrê min."
+    },
+    {
+     "tr": "Düzensiz olan: dê (anne) → diya min."
+    },
+    {
+     "tr": "Bizim: me — mala me, malbata me (ailemiz)."
+    }
+   ],
+   "callout": {
+    "tr": "Ünlüyle biten eril isimde -yê: bira → birayê min."
+   }
+  },
+  {
+   "id": "grammar",
+   "type": "grammar",
+   "slot": "grammar",
+   "title": {
+    "tr": "Hatırlatma: izafe"
+   },
+   "topicId": "kmr.izafe.intro"
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Aile kelimeleri"
+   },
+   "words": [
+    {
+     "entryId": "kmr.malbat"
+    },
+    {
+     "entryId": "kmr.de"
+    },
+    {
+     "entryId": "kmr.bav"
+    },
+    {
+     "entryId": "kmr.bira"
+    },
+    {
+     "entryId": "kmr.xwisk"
+    },
+    {
+     "entryId": "kmr.kur"
+    },
+    {
+     "entryId": "kmr.kec"
+    },
+    {
+     "entryId": "kmr.dapir"
+    },
+    {
+     "entryId": "kmr.bapir"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Ailemi tanıtıyorum"
+   },
+   "sentences": [
+    {
+     "id": "fam.malbata-me",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Ev",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "malbat",
+       "role": "noun"
+      },
+      {
+       "text": "a",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "me",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ye",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Bu bizim ailemiz."
+     }
+    },
+    {
+     "id": "fam.dapira-min",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Ev",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "dapîr",
+       "role": "noun"
+      },
+      {
+       "text": "a",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "min",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "e",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Bu benim ninem."
+     }
+    },
+    {
+     "id": "fam.kure-min",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Ev",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kur",
+       "role": "noun"
+      },
+      {
+       "text": "ê",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "min",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "e",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Bu benim oğlum."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "fam.listen.keca",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Ne duydun?"
+     },
+     "audio": {
+      "text": "keça min",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "keça min",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "kurê min",
+       "lang": "kmr",
+       "why": {
+        "tr": "kurê min 'oğlum' demek; duyduğun 'keç' (kız) idi."
+       }
+      },
+      {
+       "id": "c",
+       "text": "xwişka min",
+       "lang": "kmr",
+       "why": {
+        "tr": "xwişk kız kardeştir."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "keça min = kızım."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "fam.read.bapir",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'dedem' (bapîr, eril) nasıl söylenir?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bapîrê min",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "bapîra min",
+       "lang": "kmr",
+       "why": {
+        "tr": "-a dişil içindir; bapîr eril."
+       }
+      },
+      {
+       "id": "c",
+       "text": "min bapîr",
+       "lang": "kmr",
+       "why": {
+        "tr": "Türkçe sıra: Kurmancîde isim önce gelir."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "bapîr + ê + min."
+     }
+    },
+    {
+     "id": "fam.build.xwiska",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "'kız kardeşim' öbeğini kur."
+     },
+     "tiles": [
+      "min",
+      "xwişka",
+      "xwişkê",
+      "me"
+     ],
+     "answers": [
+      [
+       "xwişka",
+       "min"
+      ]
+     ],
+     "explanation": {
+      "tr": "xwişk dişil: xwişka min. 'me' = bizim."
+     },
+     "stimulus": {
+      "text": "kız kardeşim",
+      "lang": "tr"
+     }
+    },
+    {
+     "id": "fam.type.diya",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "Kurmancî yaz: 'annem'."
+     },
+     "answers": [
+      "diya min"
+     ],
+     "nearMisses": [
+      {
+       "answer": "dêya min",
+       "why": {
+        "tr": "Düzensiz biçim: diya."
+       }
+      }
+     ],
+     "keyboard": [
+      "ê",
+      "î",
+      "û"
+     ],
+     "explanation": {
+      "tr": "dê → diya (düzensiz): diya min."
+     },
+     "stimulus": {
+      "text": "annem",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kendi aileni tanıt ve kaydet."
+   },
+   "prompts": [
+    {
+     "text": "Ev malbata me ye. Ev diya min e, ev bavê min e.",
+     "lang": "kmr",
+     "translation": {
+      "tr": "Bu bizim ailemiz. Bu annem, bu babam."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden Kurmancîye"
+   },
+   "exercises": [
+    {
+     "id": "fam.tt.oglum",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "Kurmancîye çevir."
+     },
+     "answers": [
+      "Ev kurê min e.",
+      "Ev kurê min e"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ê",
+      "î",
+      "û"
+     ],
+     "explanation": {
+      "tr": "kur eril: kurê min."
+     },
+     "stimulus": {
+      "text": "Bu benim oğlum.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Kurmancîden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "fam.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "dapîr",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "nine",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "bapîr",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "dede",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "keç",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "kız",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "malbat",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "aile",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "dapîr nine, bapîr dede, keç kız, malbat aile."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "fam.a.bira",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'erkek kardeşim':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "birayê min",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "biraê min",
+       "lang": "kmr",
+       "why": {
+        "tr": "Ünlüden sonra -yê: birayê."
+       }
+      },
+      {
+       "id": "c",
+       "text": "biraya min",
+       "lang": "kmr",
+       "why": {
+        "tr": "bira eril: -ê."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "bira + yê + min."
+     }
+    },
+    {
+     "id": "fam.a.malbat",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'malbat' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "aile",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "ev",
+       "lang": "tr",
+       "why": {
+        "tr": "ev = mal / xanî."
+       }
+      },
+      {
+       "id": "c",
+       "text": "mal, eşya",
+       "lang": "tr",
+       "why": {
+        "tr": "Sahte eş tuzağı; malbat = aile."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "malbat = aile."
+     }
+    },
+    {
+     "id": "fam.a.de",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "'annem' Kurmancîde 'dêya min' olur."
+     },
+     "answer": false,
+     "explanation": {
+      "tr": "Yanlış: düzensiz biçim 'diya min'."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Dişil -a: xwişka min, keça min, dapîra min"
+    },
+    {
+     "tr": "Eril -ê: bavê min, kurê min, bapîrê min, birayê min"
+    },
+    {
+     "tr": "Düzensiz: diya min"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Aile kelimelerinin cinsiyetleri (dapîr, bapîr, keç, malbat) bir Kurmancî öğretmenince doğrulanmalı."
+ }
+}

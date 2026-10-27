@@ -41,10 +41,13 @@
 ## Döngü turu 4 (2026-10-27)
 - kmr-tr sayılar ve tanışma (Türkçe ek-fiil), en-kmr tanışma (ek-fiil). 48 ders. Testler 130/130 + 9/9.
 
+## Döngü turu 5 (2026-10-27)
+- en-tr aile ve ev (iyelik -(ı)m), tr-kmr ünite 3: aile ve renkler. 51 ders. Testler 133/133 + 9/9.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Sıradaki turlar: (a) en-tr aile ve ev; tr-kmr ünite 3 (aile, ev, renkler); (b) tr-ckb/en-ckb selamlaşma; (c) kalan 19 yönden kmr-ckb ve ckb-kmr (Kürtçe lehçeler arası) ile ar-tr, fa-tr için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
+3. Sıradaki turlar: (a) tr-kmr ünite 3 · 3 (ev ve eşyalar); en-kmr aile ve renkler; kmr-tr aile (Türkçe iyelik); (b) tr-ckb/en-ckb selamlaşma; (c) kalan 19 yönden kmr-ckb ve ckb-kmr (Kürtçe lehçeler arası) ile ar-tr, fa-tr için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.

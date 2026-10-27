@@ -1,0 +1,601 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a0.u2.l2",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Family and home: annem, babam, evim"
+ },
+ "objective": {
+  "en": "Talk about your family in Turkish and learn the possessive ending 'my': -(ı)m."
+ },
+ "outcomes": [
+  {
+   "en": "I know anne, baba, kardeş, aile, oğul, ev."
+  },
+  {
+   "en": "I can say 'my mother, my father, my house': annem, babam, evim."
+  },
+  {
+   "en": "I know the 'my' ending follows vowel harmony."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-tr.a0.u2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.anne",
+  "tr.baba",
+  "tr.kardes",
+  "tr.aile",
+  "tr.ogul",
+  "tr.ev",
+  "tr.kiz"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Vowel harmony: -lar/-ler."
+    },
+    {
+     "en": "Benim adım ... — 'my name' already used an ending: ad-ım."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "'My' is an ending"
+   },
+   "paragraphs": [
+    {
+     "en": "English says 'my mother'. Turkish adds an ending to the noun: anne → annem (my mother), baba → babam (my father). After a vowel the ending is just -m."
+    },
+    {
+     "en": "After a consonant it is -ım/-im/-um/-üm, chosen by vowel harmony (four-way this time!): ev → evim, kitap → kitabım, okul → okulum, göz → gözüm."
+    },
+    {
+     "en": "You can add 'benim' (my) for emphasis: benim annem. But the ending is required; 'benim anne' is wrong."
+    }
+   ],
+   "callout": {
+    "en": "Four-way harmony: after a ı → ı, after e i → i, after o u → u, after ö ü → ü."
+   }
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "My family"
+   },
+   "sentences": [
+    {
+     "id": "etf.annem",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "anne",
+       "role": "root"
+      },
+      {
+       "text": "m",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "This is my mother."
+     },
+     "literal": {
+      "en": "this mother-my"
+     }
+    },
+    {
+     "id": "etf.babam",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "baba",
+       "role": "root"
+      },
+      {
+       "text": "m",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "This is my father."
+     }
+    },
+    {
+     "id": "etf.evim",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ev",
+       "role": "root"
+      },
+      {
+       "text": "im",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "This is my house."
+     },
+     "literal": {
+      "en": "this house-my"
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Family words"
+   },
+   "words": [
+    {
+     "entryId": "tr.anne"
+    },
+    {
+     "entryId": "tr.baba"
+    },
+    {
+     "entryId": "tr.kardes"
+    },
+    {
+     "entryId": "tr.aile"
+    },
+    {
+     "entryId": "tr.ogul"
+    },
+    {
+     "entryId": "tr.kiz"
+    },
+    {
+     "entryId": "tr.ev"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "etf.listen.babam",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Bu babam.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu babam.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bu annem.",
+       "lang": "tr",
+       "why": {
+        "en": "anne = mother; you heard baba (father)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bu evim.",
+       "lang": "tr",
+       "why": {
+        "en": "ev = house."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Bu babam = This is my father."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "etf.read.evim",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'my house' is…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "evim",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "evum",
+       "lang": "tr",
+       "why": {
+        "en": "The vowel must harmonise with e: -im."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ev benim",
+       "lang": "tr",
+       "why": {
+        "en": "Turkish needs the ending on the noun."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ev + im = evim."
+     }
+    },
+    {
+     "id": "etf.build.okulum",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "syllables",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build 'my school'."
+     },
+     "tiles": [
+      "um",
+      "okul",
+      "im"
+     ],
+     "answers": [
+      [
+       "okul",
+       "um"
+      ]
+     ],
+     "explanation": {
+      "en": "Last vowel u → -um: okulum."
+     },
+     "stimulus": {
+      "text": "my school",
+      "lang": "en"
+     }
+    },
+    {
+     "id": "etf.type.annem",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Translate: 'my mother'."
+     },
+     "answers": [
+      "annem",
+      "benim annem"
+     ],
+     "nearMisses": [
+      {
+       "answer": "annim",
+       "why": {
+        "en": "After a vowel just -m: annem."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "en": "anne + m = annem."
+     },
+     "stimulus": {
+      "text": "my mother",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Introduce your family and record it."
+   },
+   "prompts": [
+    {
+     "text": "Bu annem. Bu babam. Bu evim.",
+     "lang": "tr",
+     "translation": {
+      "en": "This is my mother. This is my father. This is my house."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "etf.tt.family",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Translate: 'my family'."
+     },
+     "answers": [
+      "ailem",
+      "benim ailem"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "aile + m = ailem."
+     },
+     "stimulus": {
+      "text": "my family",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "etf.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "annem",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "my mother",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "babam",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "my father",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "evim",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "my house",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "kardeşim",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "my sibling",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "-m / -im = my."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "etf.a.goz",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'my eye' (göz) is…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "gözüm",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "gözim",
+       "lang": "tr",
+       "why": {
+        "en": "After ö the ending is -üm."
+       }
+      },
+      {
+       "id": "c",
+       "text": "gözum",
+       "lang": "tr",
+       "why": {
+        "en": "After ö use ü, not u."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "göz + üm = gözüm."
+     }
+    },
+    {
+     "id": "etf.a.oglum",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'my son' (oğul) is…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "oğlum",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "oğulum",
+       "lang": "tr",
+       "why": {
+        "en": "oğul drops its u: oğlum."
+       }
+      },
+      {
+       "id": "c",
+       "text": "oğulim",
+       "lang": "tr",
+       "why": {
+        "en": "Wrong vowel and the u drops."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "oğul → oğlum."
+     }
+    },
+    {
+     "id": "etf.a.benim",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "'benim anne' is a correct way to say 'my mother'."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: the ending is required — (benim) annem."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "annem, babam, ailem (after a vowel: -m)"
+    },
+    {
+     "en": "evim, okulum, kitabım, gözüm (four-way harmony)"
+    },
+    {
+     "en": "benim is optional; the ending is not"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "The kitap → kitabım (p→b) change is mentioned but not drilled; review by a Turkish teacher."
+ }
+}

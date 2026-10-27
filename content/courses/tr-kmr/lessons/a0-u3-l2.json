@@ -1,0 +1,608 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-kmr.a0.u3.l2",
+ "courseId": "tr-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "tr": "Reng: renkler",
+  "en": "Colours"
+ },
+ "objective": {
+  "tr": "Temel renkleri öğrenmek ve rengi izafe ile isimden sonra kullanmak.",
+  "en": "Learn basic colours and use them after the noun with the ezafe."
+ },
+ "outcomes": [
+  {
+   "tr": "sor, şîn, kesk, zer, spî, reş renklerini bilirim.",
+   "en": "I know six colours."
+  },
+  {
+   "tr": "'sêva sor', 'nanê spî' gibi öbekler kurarım.",
+   "en": "I can say 'red apple'."
+  },
+  {
+   "tr": "'... e' ile renk cümlesi kurarım: Sêv sor e.",
+   "en": "I can say 'The apple is red'."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "tr-kmr.a0.u3.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.sor",
+  "kmr.sin",
+  "kmr.kesk",
+  "kmr.zer",
+  "kmr.spi",
+  "kmr.res"
+ ],
+ "grammarTopics": [
+  "kmr.izafe.intro"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki dersten"
+   },
+   "points": [
+    {
+     "tr": "xwişka min, bavê min: izafe."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Renkler"
+   },
+   "paragraphs": [
+    {
+     "tr": "sor = kırmızı, şîn = mavi, kesk = yeşil, zer = sarı, spî = beyaz, reş = siyah."
+    },
+    {
+     "tr": "İki kullanım var: (1) Öbek: renk isimden SONRA, izafeyle: sêva sor (kırmızı elma), nanê spî (beyaz ekmek). (2) Cümle: 'Sêv sor e.' (Elma kırmızıdır.) — burada izafe yok, sonda 'e' var."
+    },
+    {
+     "tr": "Türkçe karşılaştırma: Türkçede renk önce gelir (kırmızı elma); Kurmancîde sonra (sêva sor)."
+    }
+   ],
+   "callout": {
+    "tr": "Not: 'şîn' bazı bölgelerde yeşil tonları için de kullanılır; isim olarak 'yas' anlamına da gelir."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Renkler"
+   },
+   "words": [
+    {
+     "entryId": "kmr.sor"
+    },
+    {
+     "entryId": "kmr.sin"
+    },
+    {
+     "entryId": "kmr.kesk"
+    },
+    {
+     "entryId": "kmr.zer"
+    },
+    {
+     "entryId": "kmr.spi"
+    },
+    {
+     "entryId": "kmr.res"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "col.seva-sor",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "sêv",
+       "role": "noun"
+      },
+      {
+       "text": "a",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "sor",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "tr": "kırmızı elma"
+     }
+    },
+    {
+     "id": "col.sev-sor-e",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Sêv",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "sor",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "e",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Elma kırmızıdır."
+     }
+    },
+    {
+     "id": "col.sir-spi",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Şîr",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "spî",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ye",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Süt beyazdır."
+     },
+     "note": {
+      "tr": "spî ünlüyle bittiği için 'ye'."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "col.listen.kesk",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi renk?"
+     },
+     "audio": {
+      "text": "kesk",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kesk",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "reş",
+       "lang": "kmr",
+       "why": {
+        "tr": "reş siyahtır."
+       }
+      },
+      {
+       "id": "c",
+       "text": "zer",
+       "lang": "kmr",
+       "why": {
+        "tr": "zer sarıdır."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "kesk = yeşil."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "col.read.order",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'sarı elma' hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sêva zer",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "zer sêv",
+       "lang": "kmr",
+       "why": {
+        "tr": "Türkçe sıra; Kurmancîde renk sonra gelir."
+       }
+      },
+      {
+       "id": "c",
+       "text": "sêv zer",
+       "lang": "kmr",
+       "why": {
+        "tr": "İzafe eki eksik."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "sêv + a + zer."
+     }
+    },
+    {
+     "id": "col.build.spi",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "'Süt beyazdır.' cümlesini kur."
+     },
+     "tiles": [
+      "ye",
+      "spî",
+      "Şîr",
+      "e"
+     ],
+     "answers": [
+      [
+       "Şîr",
+       "spî",
+       "ye"
+      ]
+     ],
+     "explanation": {
+      "tr": "spî ünlüyle biter: ye."
+     },
+     "stimulus": {
+      "text": "Süt beyazdır.",
+      "lang": "tr"
+     }
+    },
+    {
+     "id": "col.type.res",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "Kurmancî yaz: 'siyah'."
+     },
+     "answers": [
+      "reş"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ê",
+      "î",
+      "û",
+      "ş"
+     ],
+     "explanation": {
+      "tr": "siyah = reş."
+     },
+     "stimulus": {
+      "text": "siyah",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Çevrendeki üç nesnenin rengini söyle ve kaydet."
+   },
+   "prompts": [
+    {
+     "text": "Sêv sor e. Şîr spî ye.",
+     "lang": "kmr",
+     "translation": {
+      "tr": "Elma kırmızıdır. Süt beyazdır."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden Kurmancîye"
+   },
+   "exercises": [
+    {
+     "id": "col.tt.blue",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "Kurmancîye çevir: 'mavi kitap'."
+     },
+     "answers": [
+      "pirtûka şîn"
+     ],
+     "nearMisses": [
+      {
+       "answer": "şîn pirtûk",
+       "why": {
+        "tr": "Renk isimden sonra gelir."
+       }
+      }
+     ],
+     "keyboard": [
+      "ê",
+      "î",
+      "û",
+      "ş"
+     ],
+     "explanation": {
+      "tr": "pirtûk (dişil) + a + şîn."
+     },
+     "stimulus": {
+      "text": "mavi kitap",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Kurmancîden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "col.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "sor",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "kırmızı",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "kesk",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "yeşil",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "zer",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "sarı",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "spî",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "beyaz",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "sor kırmızı, kesk yeşil, zer sarı, spî beyaz."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "col.a.blue",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'şîn' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "mavi",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yeşil",
+       "lang": "tr",
+       "why": {
+        "tr": "Yeşil 'kesk'tir (bazı ağızlarda şîn yeşil tonları için de kullanılır)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "siyah",
+       "lang": "tr",
+       "why": {
+        "tr": "Siyah 'reş'tir."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "şîn = mavi."
+     }
+    },
+    {
+     "id": "col.a.sentence",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'Ekmek beyazdır.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Nan spî ye.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Nanê spî ye.",
+       "lang": "kmr",
+       "why": {
+        "tr": "Cümlede izafe kullanılmaz; 'nanê spî' öbektir."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Spî nan e.",
+       "lang": "kmr",
+       "why": {
+        "tr": "Sıralama yanlış."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Nan spî ye."
+     }
+    },
+    {
+     "id": "col.a.order",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "Kurmancîde renk, Türkçedeki gibi isimden önce gelir."
+     },
+     "answer": false,
+     "explanation": {
+      "tr": "Yanlış: isimden sonra, izafeyle."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "sor · şîn · kesk · zer · spî · reş"
+    },
+    {
+     "tr": "Öbek: sêva sor · Cümle: Sêv sor e."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "'şîn'in mavi/yeşil kullanımı bölgeye göre değişir; bir Kurmancî öğretmenince doğrulanmalı."
+ }
+}
