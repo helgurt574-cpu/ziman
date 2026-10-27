@@ -96,6 +96,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 2 · 2. Sayılar ve rakamlar | وَاحِد…عَشَرَة; ١–١٠; vahdet, erbain, aşure, müselles; **3–10'dan sonra çoğul isim** (ثَلَاثَةُ كُتُبٍ) | |
 | | Ünite 2 · 3. Tanışma | مَا اسْمُكَ/اسْمُكِ؟ — اِسْمِي ...; **fiilsiz isim cümlesi** (أَنَا طَالِبٌ); طَالِب/طَالِبَة ↔ talebe, مُعَلِّم ↔ muallim; تَشَرَّفْنَا | |
 | | Ünite 3 · 1. Aile | أَب، أُمّ، أَخ، أُخْت، اِبْن، بِنْت، عَائِلَة (aile); أَبِي; **هَذَا / هَذِهِ**; ة → ت (عَائِلَتِي) | |
+| | Ünite 3 · 2. Renkler | أَفْعَل / فَعْلَاء (eril/dişil); isim + renk, cinsiyet uyumu; Bahr-i Ahmer/Esved, beyaz, Hızır | |
 | Türkçe → Farsça | 1. Tanıdık kelimeler | yazılmayan kısa ünlüler; پ; â niteliği; **abdest = âb + dast** | |
 | | 2. چ ژ گ ve ilk cümle | Farsça ک/ی; sondaki ه = e; این ... است; Nevruz, mert, gül | |
 | | 3. Aynı sesi yazan harfler | s: ث س ص, z: ذ ز ض ظ, t: ت ط, h: ح ه, ğ: غ ق; ج خ ع ف; can, aşk, hamam | **32/32** |
@@ -119,12 +120,14 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | İngilizce → Soranî | 1–4 | yön ve bitişme; ünlüler; boğaz sesleri ve ڵ ('full'daki kalın l); son harfler ve ilk cümle | **33/33** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | باش-م = fine-I.am; noun-first greetings; goodbye ↔ 'God be with ye'; Hint-Avrupa akrabalığı (dû ~ two, de ~ decem); ١–١٠ rakamları; sayı + tekil isim | |
 | | Unit 2 · 3. Introductions | ناوت چییە؟ — ناوم ...ە/...یە; ـم = my / I am (English order mirrored) | |
+| | Unit 3 · 1. Family | باوکم / باوکت / باوکی (ـی = his OR her) | |
 | İngilizce → Arapça | 1–4 | harekeler; ج ح خ / د ذ ر ز (ذ = 'this'); kalın sesler; hemze, ة, güneş/ay harfleri (algebra, as-salāmu ʿalaykum) | **33/33** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | ḥāluka/ḥāluki; call-and-reply greetings; ٠–٩ and 'Arabic numerals'; plural after 3–10, dual -āni | |
 | | Unit 2 · 3. Introductions | mā smuka/smuki? — ismī ...; no 'am/is' in the present (anā ṭālibun); m/f nouns | |
 | İngilizce → Farsça | 1–3 | yazılmayan kısa ünlüler, pajamas; چ ژ گ, شاه/checkmate, bazaar; aynı sesi yazan harfler | **32/32** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | خوب-م ↔ 'I am'; noun-first greetings; haft ~ hepta, dah ~ decem; ۱–۱۰ | |
 | | Unit 2 · 3. Introductions | اسم شما چیست؟ — اسم من ... است; ezafe esm-e man; verb last; شما/تو | |
+| | Unit 3 · 1. Family | pedar ~ father, mâdar ~ mother, barâdar ~ brother, doxtar ~ daughter; مادرم = مادرِ من; او = he/she | |
 
 İngilizce kaynaklı kurslar İngilizce konuşan öğrencinin bakış açısıyla yazıldı (İngilizce yazım alışkanlıklarının yarattığı tuzaklar, İngilizcedeki Farsça/Arapça alıntılar); Türkçe kaynaklı kursların çevirisi değildir.
 

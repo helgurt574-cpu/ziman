@@ -1,0 +1,579 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ckb.a0.u3.l1",
+ "courseId": "en-ckb",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Family: bawkim, daykim"
+ },
+ "objective": {
+  "en": "Learn Sorani family words and say 'my / your / his / her father' with endings: باوکم، باوکت، باوکی."
+ },
+ "outcomes": [
+  {
+   "en": "I know باوک، دایک، برا، خوشک، کوڕ، کچ، خێزان."
+  },
+  {
+   "en": "I can say باوکم (my father) and دایکت (your mother)."
+  },
+  {
+   "en": "I know that ـی covers both 'his' and 'her'."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ckb.a0.u2.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.bawk",
+  "ckb.dayk",
+  "ckb.bra",
+  "ckb.xusk",
+  "ckb.kur",
+  "ckb.kic",
+  "ckb.xezan"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "ناوم = my name, ناوت = your name: endings after the noun."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "My father, your mother"
+   },
+   "paragraphs": [
+    {
+     "en": "باوک (bawk) father, دایک (dayk) mother, برا (bra) brother, خوشک (xuşk) sister, کوڕ (kuř) son/boy, کچ (kiç) daughter/girl, خێزان (xêzan) family."
+    },
+    {
+     "en": "Possession uses the same endings you met in ناوم: باوکم (bawkim) my father, باوکت (bawkit) your father, باوکی (bawkî) his OR her father. English must choose 'his' or 'her'; Sorani does not mark gender here."
+    },
+    {
+     "en": "'This is my mother': ئەمە دایکمە (eme daykime) — this + mother-my-is."
+    }
+   ],
+   "callout": {
+    "en": "باوکی = his father / her father — one form for both."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Family words"
+   },
+   "words": [
+    {
+     "entryId": "ckb.bawk"
+    },
+    {
+     "entryId": "ckb.dayk"
+    },
+    {
+     "entryId": "ckb.bra"
+    },
+    {
+     "entryId": "ckb.xusk"
+    },
+    {
+     "entryId": "ckb.kur"
+    },
+    {
+     "entryId": "ckb.kic"
+    },
+    {
+     "entryId": "ckb.xezan"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Introducing my family"
+   },
+   "sentences": [
+    {
+     "id": "ecf.dayk",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "ئەمە",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "دایک",
+       "role": "noun"
+      },
+      {
+       "text": "م",
+       "role": "suffix"
+      },
+      {
+       "text": "ە",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "This is my mother."
+     },
+     "literal": {
+      "en": "this mother-my-is."
+     }
+    },
+    {
+     "id": "ecf.bawki",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "باوک",
+       "role": "noun"
+      },
+      {
+       "text": "ی",
+       "role": "suffix"
+      }
+     ],
+     "translations": {
+      "en": "his / her father"
+     },
+     "note": {
+      "en": "Context tells you whose."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening / reading"
+   },
+   "exercises": [
+    {
+     "id": "ecf.listen.bawkit",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen (or read). Which one?"
+     },
+     "audio": {
+      "text": "باوکت",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "باوکت",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "باوکم",
+       "lang": "ckb",
+       "why": {
+        "en": "باوکم = my father."
+       }
+      },
+      {
+       "id": "c",
+       "text": "باوکی",
+       "lang": "ckb",
+       "why": {
+        "en": "باوکی = his/her father."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "باوکت = your father."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ecf.read.her",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'her mother' in Sorani:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دایکی",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "دایکم",
+       "lang": "ckb",
+       "why": {
+        "en": "That is 'my mother'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دایکت",
+       "lang": "ckb",
+       "why": {
+        "en": "That is 'your mother'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ـی = his/her."
+     }
+    },
+    {
+     "id": "ecf.translit.xusk",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "prompt": {
+      "en": "Write it in Latin letters."
+     },
+     "answers": [
+      "xuşk",
+      "xusk",
+      "khushk"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ş"
+     ],
+     "explanation": {
+      "en": "خ + و + ش + ک = xuşk (sister)."
+     },
+     "stimulus": {
+      "text": "خوشک",
+      "lang": "ckb"
+     }
+    },
+    {
+     "id": "ecf.build.bawkim",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "ckb",
+     "prompt": {
+      "en": "Write 'my father'."
+     },
+     "tiles": [
+      "م",
+      "ک",
+      "و",
+      "ا",
+      "ب",
+      "ت"
+     ],
+     "answers": [
+      [
+       "ب",
+       "ا",
+       "و",
+       "ک",
+       "م"
+      ]
+     ],
+     "explanation": {
+      "en": "باوک + م."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "No Sorani audio yet: introduce your family aloud with the transliteration and record it."
+   },
+   "prompts": [
+    {
+     "text": "ئەمە باوکمە. ئەمە دایکمە. ئەمە برامە.",
+     "lang": "ckb",
+     "translation": {
+      "en": "eme bawkime. eme daykime. eme brame. (This is my father / mother / brother.)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ecf.tt.family",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'my family'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خێزانم",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "خێزانی",
+       "lang": "ckb",
+       "why": {
+        "en": "ـی = his/her."
+       }
+      },
+      {
+       "id": "c",
+       "text": "خوشکم",
+       "lang": "ckb",
+       "why": {
+        "en": "That is 'my sister'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خێزان + م."
+     },
+     "stimulus": {
+      "text": "my family",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Sorani → English"
+   },
+   "exercises": [
+    {
+     "id": "ecf.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "باوک",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "father",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دایک",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "mother",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "برا",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "brother",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "کچ",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "daughter",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "father, mother, brother, daughter."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ecf.a.sister",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'sister'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خوشک",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "برا",
+       "lang": "ckb",
+       "why": {
+        "en": "برا = brother."
+       }
+      },
+      {
+       "id": "c",
+       "text": "کوڕ",
+       "lang": "ckb",
+       "why": {
+        "en": "کوڕ = son/boy."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "xuşk = sister."
+     }
+    },
+    {
+     "id": "ecf.a.this",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'This is my brother.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ئەمە برامە.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ئەمە براتە.",
+       "lang": "ckb",
+       "why": {
+        "en": "ـت = your."
+       }
+      },
+      {
+       "id": "c",
+       "text": "برام ئەمە.",
+       "lang": "ckb",
+       "why": {
+        "en": "Wrong order: ئەمە first."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "eme brame."
+     }
+    },
+    {
+     "id": "ecf.a.gender",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Sorani uses different endings for 'his father' and 'her father'."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: باوکی covers both."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "باوک · دایک · برا · خوشک · کوڕ · کچ · خێزان"
+    },
+    {
+     "en": "ـم my · ـت your · ـی his/her"
+    },
+    {
+     "en": "ئەمە دایکمە = This is my mother."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "برامە spelling, the his/her generalisation for ـی, and regional variants (باب، دا) should be checked by a Sorani speaker."
+ }
+}

@@ -1,0 +1,599 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a0.u3.l1",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Family: pedar, mâdar — old cousins of father, mother"
+ },
+ "objective": {
+  "en": "Learn Persian family words — many are Indo-European cousins of English ones — and say 'my mother' with -am or the ezafe."
+ },
+ "outcomes": [
+  {
+   "en": "I know پدر، مادر، برادر، خواهر، پسر، دختر."
+  },
+  {
+   "en": "I can say مادرم and مادرِ من (my mother)."
+  },
+  {
+   "en": "I read خواهر as xâhar (silent و)."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-fa.a0.u2.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.pedar",
+  "fa.madar",
+  "fa.baradar",
+  "fa.xahar",
+  "fa.pesar",
+  "fa.doxtar",
+  "fa.xanevade"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "اسم من = esm-e man (ezafe)."
+    },
+    {
+     "en": "خوبم = good-I.am."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Family words you almost know"
+   },
+   "paragraphs": [
+    {
+     "en": "Compare: پدر pedar — father (Latin pater); مادر mâdar — mother (mater); برادر barâdar — brother; دختر doxtar — daughter. These go back to a shared Indo-European ancestor."
+    },
+    {
+     "en": "Others: خواهر xâhar sister (the و is silent!), پسر pesar son/boy, خانواده xânevâde family."
+    },
+    {
+     "en": "'My mother' has two forms: مادرم (mâdaram, with the ending -am) or مادرِ من (mâdar-e man, with the ezafe). Both are correct; the ending is more common in speech."
+    },
+    {
+     "en": "Persian او (u) means both 'he' and 'she': there is no grammatical gender. 'This is my sister': این خواهرم است (in xâharam ast)."
+    }
+   ],
+   "callout": {
+    "en": "pedar ~ father · mâdar ~ mother · barâdar ~ brother · doxtar ~ daughter"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Family words"
+   },
+   "words": [
+    {
+     "entryId": "fa.pedar"
+    },
+    {
+     "entryId": "fa.madar"
+    },
+    {
+     "entryId": "fa.baradar"
+    },
+    {
+     "entryId": "fa.xahar",
+     "note": {
+      "en": "Silent و: xâhar."
+     }
+    },
+    {
+     "entryId": "fa.pesar"
+    },
+    {
+     "entryId": "fa.doxtar"
+    },
+    {
+     "entryId": "fa.xanevade"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Introducing my family"
+   },
+   "sentences": [
+    {
+     "id": "eff.madar",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "مادر",
+       "role": "noun"
+      },
+      {
+       "text": "م",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "This is my mother."
+     },
+     "literal": {
+      "en": "this mother-my is."
+     }
+    },
+    {
+     "id": "eff.pedar",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "پدر",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "من",
+       "role": "other"
+      }
+     ],
+     "translations": {
+      "en": "my father"
+     },
+     "note": {
+      "en": "Read pedar-e man — the ezafe is not written."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "eff.listen.doxtar",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "دختر",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دختر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پسر",
+       "lang": "fa",
+       "why": {
+        "en": "پسر = son/boy."
+       }
+      },
+      {
+       "id": "c",
+       "text": "پدر",
+       "lang": "fa",
+       "why": {
+        "en": "پدر = father."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دختر = daughter (doxtar)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "eff.read.cognate",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which Persian word is a cousin of English 'brother'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "برادر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پسر",
+       "lang": "fa",
+       "why": {
+        "en": "پسر = son."
+       }
+      },
+      {
+       "id": "c",
+       "text": "خواهر",
+       "lang": "fa",
+       "why": {
+        "en": "خواهر = sister."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "barâdar ~ brother."
+     }
+    },
+    {
+     "id": "eff.translit.xahar",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "prompt": {
+      "en": "Write it as pronounced."
+     },
+     "answers": [
+      "xâhar",
+      "xahar",
+      "khahar"
+     ],
+     "nearMisses": [
+      {
+       "answer": "xvâhar",
+       "why": {
+        "en": "The و is not pronounced."
+       }
+      }
+     ],
+     "keyboard": [
+      "â"
+     ],
+     "explanation": {
+      "en": "The و is silent: xâhar."
+     },
+     "stimulus": {
+      "text": "خواهر",
+      "lang": "fa"
+     }
+    },
+    {
+     "id": "eff.build.pedaram",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "fa",
+     "prompt": {
+      "en": "Write 'my father' (pedaram)."
+     },
+     "tiles": [
+      "م",
+      "ر",
+      "د",
+      "پ",
+      "ب"
+     ],
+     "answers": [
+      [
+       "پ",
+       "د",
+       "ر",
+       "م"
+      ]
+     ],
+     "explanation": {
+      "en": "پدر + م. ب has one dot; پ has three."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Listen, introduce your family and record it."
+   },
+   "prompts": [
+    {
+     "text": "این پدرم است. این مادرم است. این برادرم است.",
+     "lang": "fa",
+     "translation": {
+      "en": "in pedaram ast. in mâdaram ast. in barâdaram ast. (This is my father / mother / brother.)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "eff.tt.sister",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'my sister'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خواهرم",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "برادرم",
+       "lang": "fa",
+       "why": {
+        "en": "That is 'my brother'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "خواهرت",
+       "lang": "fa",
+       "why": {
+        "en": "ـت = your."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "xâharam."
+     },
+     "stimulus": {
+      "text": "my sister",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "eff.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "پدر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "father",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "مادر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "mother",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دختر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "daughter",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "خانواده",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "family",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "father, mother, daughter, family."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "eff.a.two",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Which is NOT a way to say 'my mother'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "من مادر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "مادرم",
+       "lang": "fa",
+       "why": {
+        "en": "This is correct: mâdaram."
+       }
+      },
+      {
+       "id": "c",
+       "text": "مادر من",
+       "lang": "fa",
+       "why": {
+        "en": "This is correct: mâdar-e man."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "من مادر means 'I mother'; the owner comes after the noun."
+     }
+    },
+    {
+     "id": "eff.a.u",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Persian او means…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "he or she",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "he only",
+       "lang": "en",
+       "why": {
+        "en": "No gender: او is also 'she'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "they",
+       "lang": "en",
+       "why": {
+        "en": "'They' is آنها."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "او = he/she."
+     }
+    },
+    {
+     "id": "eff.a.silent",
+     "type": "true_false",
+     "skill": "reading",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In خواهر, every letter is pronounced."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: the و is silent — xâhar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "پدر · مادر · برادر · خواهر · پسر · دختر · خانواده"
+    },
+    {
+     "en": "مادرم = مادرِ من = my mother"
+    },
+    {
+     "en": "او = he/she · خواهر = xâhar"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Cognate claims (pedar/pater etc.) are standard but should be phrased carefully; the آنها distractor note should be checked by a Persian teacher."
+ }
+}
