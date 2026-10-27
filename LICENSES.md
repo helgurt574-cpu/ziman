@@ -70,6 +70,14 @@ Sözlük kayıtlarındaki `source: "tatoeba:<id>"` taşıyan örnek cümleler [T
 
 `fa.ls.*` kimlikli 562 sözlük kaydı [Langosphere](https://github.com/Idea-atmosphere/Langosphere) projesinin `app/src/main/assets/default_dict.txt` İngilizce–Farsça sözlüğünden aktarılmıştır. Lisans: **MIT** (atıf: "Farsça kelime listesi: Langosphere, MIT"). İlk Farsça karşılık lemma alındı; Türkçe karşılık yoktur. İçe aktarma: `python3 -I scripts/import_langosphere.py <default_dict.txt>`.
 
+## Hikâyeler ve anadili kayıtları: LIDA Stories
+
+Okuma dersleri (`*.lida.s<no>`) ve `public/audio/lida/` altındaki sesler [LIDA Stories](https://lidastories.net) projesinden alınmıştır (Global Storybooks ailesi; Espen Stranger-Johannessen ve ekibi). 30 hikâye Kurmancî, Soranî, Türkçe, Arapça, Farsça ve İngilizce olarak aynı sayfa düzeniyle yayımlanır; her sayfayı anadili konuşuru seslendirmiştir. Lisans hikâyeye göre değişir: 0001 ve 0014–0030 **CC BY 4.0**, 0002–0013 **CC BY-NC-SA 4.0** (ticari olmayan kullanım, aynı lisansla paylaşım). Her dersin `provenance` alanında yazar, resimleyen, çevirmen ve seslendiren adları ile hikâye sayfasının bağlantısı durur; ses manifestleri (`content/audio/<dil>.lida.json`) en kısıtlayıcı lisansla (CC BY-NC-SA 4.0) işaretlidir. İndirme 2026-10-27, proje sahibinin onayıyla (180 hikâye sayfası, ~1.700 sayfa sesi). Üretim: `python3 -I scripts/generate_story_lessons.py <stories.json> <ses-klasörü>`. Metinler yayımcıdan olduğu gibi alınmıştır; Farsça metinler konuşma diliyle yazılmıştır.
+
+## Resimli hikâyeler: Storybooks Canada / African Storybook
+
+Resimli hikâye dersleri (`*.sbc.s<no>`) [Storybooks Canada](https://storybookscanada.ca) çevirilerinden alınmıştır; metinler projenin açık deposu [global-asp/sbc-source](https://github.com/global-asp/sbc-source) üzerinden indirildi (2026-10-27). Hikâyelerin aslı [African Storybook](https://africanstorybook.org)'tandır; lisans her hikâye için ASP ana listesine göre ([MASTER.md](https://github.com/global-asp/global-asp/blob/master/MASTER.md)) **CC BY 3.0** (29 hikâye) ya da **CC BY-NC 3.0** (11 hikâye). Yazar, resimleyen ve çevirmen adları her dersin `provenance` alanındadır. Arapça sayfa sesleri [global-asp/gasp-audio](https://github.com/global-asp/gasp-audio) deposundaki gönüllü kayıtlardır (aynı lisanslar; `public/audio/sbc/ar/`, `content/audio/ar.sbc.json`). Üretim: `python3 -I scripts/import_storybooks.py <sbc-source> <MASTER.md> <gasp-audio> <sbc.json>` ve `python3 -I scripts/generate_story_lessons.py <sbc.json> <gasp-audio> sbc`.
+
 ## Başvuru kaynakları (uygulamaya kopyalanmaz)
 
 Kullanıcının indirdiği AnkiWeb desteleri (Kurmancî/Soranî; lisansları belirtilmemiş) yalnız yazım ve anlam **doğrulaması** için okunur; içerikleri depoya aktarılmaz.

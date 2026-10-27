@@ -1,0 +1,646 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-ar.a1.lida.s0023",
+ "courseId": "tr-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Hikâye: الطقس (Hava Durumu)"
+ },
+ "objective": {
+  "tr": "“الطقس” hikâyesini Arapça dinleyip okumak ve anlamak."
+ },
+ "outcomes": [
+  {
+   "tr": "Kısa bir Arapça hikâyeyi dinleyip anlarım."
+  },
+  {
+   "tr": "Hikâyedeki cümleleri anlamlarıyla eşleştiririm."
+  }
+ ],
+ "estimatedMinutes": 13,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-ar.a1.lida.s0022"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Hikâyede bildiğin kelimeleri ara."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Hikâye hakkında"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu hikâye LIDA Stories projesinden (lidastories.net). Sesler yapay değil: hikâyeyi anadili konuşuru okudu. Önce her sayfayı dinle ve oku, sonra alıştırmalara geç."
+    },
+    {
+     "tr": "Yazan: Espen Stranger-Johannessen · Resimleyen: Tuva Akselsen Sandersen, Josefine Madsen · Arapça çeviri: Zahraa · Seslendiren: Mustafa Mahmoud Ahmed · Lisans: CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Hikâye: الطقس"
+   },
+   "sentences": [
+    {
+     "id": "a1-lida-s0023.p02",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الطقس مشمس."
+      }
+     ],
+     "translations": {
+      "tr": "Hava güneşli."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p03",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الطقس غائم."
+      }
+     ],
+     "translations": {
+      "tr": "Hava bulutlu."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p04",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "إنها تمطر."
+      }
+     ],
+     "translations": {
+      "tr": "Yağmur yağıyor."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p05",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الرياح شديدة."
+      }
+     ],
+     "translations": {
+      "tr": "Hava rüzgârlı."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p06",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الثلوج تتساقط."
+      }
+     ],
+     "translations": {
+      "tr": "Kar yağıyor."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p07",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الطقس بارد."
+      }
+     ],
+     "translations": {
+      "tr": "Hava soğuk."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p08",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الطقس حار."
+      }
+     ],
+     "translations": {
+      "tr": "Hava sıcak."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0023.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi sayfa?"
+     },
+     "audio": {
+      "text": "إنها تمطر.",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الرياح شديدة.",
+       "lang": "ar",
+       "why": {
+        "tr": "Bu sayfanın anlamı: 'Hava rüzgârlı.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "الطقس غائم.",
+       "lang": "ar",
+       "why": {
+        "tr": "Bu sayfanın anlamı: 'Hava bulutlu.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "إنها تمطر.",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "tr": "إنها تمطر. = Yağmur yağıyor."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi sayfa?"
+     },
+     "audio": {
+      "text": "الطقس حار.",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الرياح شديدة.",
+       "lang": "ar",
+       "why": {
+        "tr": "Bu sayfanın anlamı: 'Hava rüzgârlı.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "الطقس حار.",
+       "lang": "ar"
+      },
+      {
+       "id": "c",
+       "text": "الطقس غائم.",
+       "lang": "ar",
+       "why": {
+        "tr": "Bu sayfanın anlamı: 'Hava bulutlu.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "tr": "الطقس حار. = Hava sıcak."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0023.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "الطقس مشمس.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "tr": "Bu ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Kar yağıyor.",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu başka bir sayfanın anlamı: 'الثلوج تتساقط.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Hava güneşli.",
+       "lang": "tr"
+      },
+      {
+       "id": "c",
+       "text": "Hava soğuk.",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu başka bir sayfanın anlamı: 'الطقس بارد.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "tr": "الطقس مشمس. = Hava güneşli."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "tr": "Cümleyi kur."
+     },
+     "stimulus": {
+      "text": "Hava bulutlu.",
+      "lang": "tr"
+     },
+     "tiles": [
+      "الطقس",
+      "غائم.",
+      "بارد."
+     ],
+     "answers": [
+      [
+       "الطقس",
+       "غائم."
+      ]
+     ],
+     "explanation": {
+      "tr": "الطقس غائم. = Hava bulutlu."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Sayfaları dinle, sonra sesli oku ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "إنها تمطر.",
+     "lang": "ar",
+     "translation": {
+      "tr": "Yağmur yağıyor."
+     }
+    },
+    {
+     "text": "الطقس حار.",
+     "lang": "ar",
+     "translation": {
+      "tr": "Hava sıcak."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → Arapça"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0023.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "Hava soğuk.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "tr": "Arapça karşılığı hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الرياح شديدة.",
+       "lang": "ar",
+       "why": {
+        "tr": "Bu sayfanın anlamı: 'Hava rüzgârlı.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "الثلوج تتساقط.",
+       "lang": "ar",
+       "why": {
+        "tr": "Bu sayfanın anlamı: 'Kar yağıyor.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "الطقس بارد.",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "tr": "Hava soğuk. = الطقس بارد."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "tr": "Cümleyi kur."
+     },
+     "stimulus": {
+      "text": "Hava rüzgârlı.",
+      "lang": "tr"
+     },
+     "tiles": [
+      "الطقس",
+      "شديدة.",
+      "الرياح"
+     ],
+     "answers": [
+      [
+       "الرياح",
+       "شديدة."
+      ]
+     ],
+     "explanation": {
+      "tr": "الرياح شديدة. = Hava rüzgârlı."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Arapça → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0023.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "إنها تمطر.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "Yağmur yağıyor.",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "الطقس حار.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "Hava sıcak.",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "الطقس مشمس.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "Hava güneşli.",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "الطقس غائم.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "Hava bulutlu.",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "إنها تمطر. = Yağmur yağıyor. · الطقس حار. = Hava sıcak. · الطقس مشمس. = Hava güneşli. · الطقس غائم. = Hava bulutlu."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0023.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "الثلوج تتساقط.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "tr": "Bu ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hava soğuk.",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu başka bir sayfanın anlamı: 'الطقس بارد.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Kar yağıyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "c",
+       "text": "Hava rüzgârlı.",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu başka bir sayfanın anlamı: 'الرياح شديدة.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "tr": "الثلوج تتساقط. = Kar yağıyor."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "Hava rüzgârlı.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "tr": "Arapça karşılığı hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الرياح شديدة.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "الطقس غائم.",
+       "lang": "ar",
+       "why": {
+        "tr": "Bu sayfanın anlamı: 'Hava bulutlu.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "الطقس مشمس.",
+       "lang": "ar",
+       "why": {
+        "tr": "Bu sayfanın anlamı: 'Hava güneşli.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Hava rüzgârlı. = الرياح شديدة."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.a.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi sayfa?"
+     },
+     "audio": {
+      "text": "الطقس غائم.",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الطقس غائم.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "الرياح شديدة.",
+       "lang": "ar",
+       "why": {
+        "tr": "Bu sayfanın anlamı: 'Hava rüzgârlı.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "الثلوج تتساقط.",
+       "lang": "ar",
+       "why": {
+        "tr": "Bu sayfanın anlamı: 'Kar yağıyor.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "الطقس غائم. = Hava bulutlu."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "“الطقس” hikâyesini 7 sayfa boyunca okudun ve dinledin."
+    },
+    {
+     "tr": "Hikâyeyi bir kez de çeviriye bakmadan dinle."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "LIDA Stories — Written by: Espen Stranger-Johannessen",
+   "LIDA Stories — Illustrated by: Tuva Akselsen Sandersen, Josefine Madsen",
+   "LIDA Stories — Translated by: Zahraa",
+   "LIDA Stories — Read by: Mustafa Mahmoud Ahmed",
+   "LIDA Stories — Türkçe translation: Elif İçel",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://lidastories.net/uk/stories/ar/0023/",
+  "license": "cc-by-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "LIDA Stories metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve Türkçe için gözden geçirilmeli."
+ }
+}

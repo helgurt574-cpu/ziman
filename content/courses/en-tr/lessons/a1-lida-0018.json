@@ -1,0 +1,657 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.lida.s0018",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Story: Yemek (Food)"
+ },
+ "objective": {
+  "en": "Listen to, read and understand the Turkish story “Yemek”."
+ },
+ "outcomes": [
+  {
+   "en": "I can follow a short Turkish story by ear and on the page."
+  },
+  {
+   "en": "I can match the story’s sentences with their meaning."
+  }
+ ],
+ "estimatedMinutes": 13,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-tr.a1.lida.s0010"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Look for words you already know in the story."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "About the story"
+   },
+   "paragraphs": [
+    {
+     "en": "This story comes from LIDA Stories (lidastories.net). The audio is not synthetic: a native speaker read the story. Listen to and read each page first, then do the exercises."
+    },
+    {
+     "en": "Written by: Espen Stranger-Johannessen · Illustrated by: Sara Sahar Haidari · Turkish translation: Elif İçel · Read by: Reyhan Klç · Licence: CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Story: Yemek"
+   },
+   "sentences": [
+    {
+     "id": "a1-lida-s0018.p02",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "O lezzetli bir pizza yiyor."
+      }
+     ],
+     "translations": {
+      "en": "He is eating pizza. It is tasty."
+     }
+    },
+    {
+     "id": "a1-lida-s0018.p03",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "O baharatlı bir tavuk yiyor."
+      }
+     ],
+     "translations": {
+      "en": "She is eating chicken. It is spicy."
+     }
+    },
+    {
+     "id": "a1-lida-s0018.p04",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "O her gün pilav yiyor."
+      }
+     ],
+     "translations": {
+      "en": "He eats rice every day."
+     }
+    },
+    {
+     "id": "a1-lida-s0018.p05",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "O sebze yemeyi seviyor."
+      }
+     ],
+     "translations": {
+      "en": "She likes vegetables."
+     }
+    },
+    {
+     "id": "a1-lida-s0018.p06",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hiç et yemiyor. O bir vejetaryen."
+      }
+     ],
+     "translations": {
+      "en": "She does not eat meat. She is a vegetarian."
+     }
+    },
+    {
+     "id": "a1-lida-s0018.p07",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "O yer fıstığı yemiyor çünkü alerjisi var."
+      }
+     ],
+     "translations": {
+      "en": "He does not eat peanuts. He is allergic to them."
+     }
+    },
+    {
+     "id": "a1-lida-s0018.p08",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Yemek pişiriyorlar. Çok güzel kokuyor!"
+      }
+     ],
+     "translations": {
+      "en": "They are cooking. It smells good!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0018.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "O her gün pilav yiyor.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "O sebze yemeyi seviyor.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'She likes vegetables.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "O her gün pilav yiyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "c",
+       "text": "O lezzetli bir pizza yiyor.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'He is eating pizza. It is tasty.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "O her gün pilav yiyor. = He eats rice every day."
+     }
+    },
+    {
+     "id": "a1-lida-s0018.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "O sebze yemeyi seviyor.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "O yer fıstığı yemiyor çünkü alerjisi var.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'He does not eat peanuts. He is allergic to them.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Yemek pişiriyorlar. Çok güzel kokuyor!",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'They are cooking. It smells good!'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "O sebze yemeyi seviyor.",
+       "lang": "tr"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "O sebze yemeyi seviyor. = She likes vegetables."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0018.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "O lezzetli bir pizza yiyor.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "They are cooking. It smells good!",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Yemek pişiriyorlar. Çok güzel kokuyor!'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "He is eating pizza. It is tasty.",
+       "lang": "en"
+      },
+      {
+       "id": "c",
+       "text": "She does not eat meat. She is a vegetarian.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Hiç et yemiyor. O bir vejetaryen.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "O lezzetli bir pizza yiyor. = He is eating pizza. It is tasty."
+     }
+    },
+    {
+     "id": "a1-lida-s0018.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "She is eating chicken. It is spicy.",
+      "lang": "en"
+     },
+     "tiles": [
+      "bir",
+      "tavuk",
+      "O",
+      "Çok",
+      "baharatlı",
+      "yiyor."
+     ],
+     "answers": [
+      [
+       "O",
+       "baharatlı",
+       "bir",
+       "tavuk",
+       "yiyor."
+      ]
+     ],
+     "explanation": {
+      "en": "O baharatlı bir tavuk yiyor. = She is eating chicken. It is spicy."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Listen to the pages, then read them aloud and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "O her gün pilav yiyor.",
+     "lang": "tr",
+     "translation": {
+      "en": "He eats rice every day."
+     }
+    },
+    {
+     "text": "O sebze yemeyi seviyor.",
+     "lang": "tr",
+     "translation": {
+      "en": "She likes vegetables."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0018.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "She does not eat meat. She is a vegetarian.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Turkish version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Yemek pişiriyorlar. Çok güzel kokuyor!",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'They are cooking. It smells good!'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Hiç et yemiyor. O bir vejetaryen.",
+       "lang": "tr"
+      },
+      {
+       "id": "c",
+       "text": "O yer fıstığı yemiyor çünkü alerjisi var.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'He does not eat peanuts. He is allergic to them.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "She does not eat meat. She is a vegetarian. = Hiç et yemiyor. O bir vejetaryen."
+     }
+    },
+    {
+     "id": "a1-lida-s0018.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "They are cooking. It smells good!",
+      "lang": "en"
+     },
+     "tiles": [
+      "Çok",
+      "pişiriyorlar.",
+      "kokuyor!",
+      "Yemek",
+      "yer",
+      "güzel"
+     ],
+     "answers": [
+      [
+       "Yemek",
+       "pişiriyorlar.",
+       "Çok",
+       "güzel",
+       "kokuyor!"
+      ]
+     ],
+     "explanation": {
+      "en": "Yemek pişiriyorlar. Çok güzel kokuyor! = They are cooking. It smells good!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0018.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "O her gün pilav yiyor.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "He eats rice every day.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "O sebze yemeyi seviyor.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "She likes vegetables.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "O lezzetli bir pizza yiyor.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "He is eating pizza. It is tasty.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "O baharatlı bir tavuk yiyor.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "She is eating chicken. It is spicy.",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "O her gün pilav yiyor. = He eats rice every day. · O sebze yemeyi seviyor. = She likes vegetables. · O lezzetli bir pizza yiyor. = He is eating pizza. It is tasty. · O baharatlı bir tavuk yiyor. = She is eating chicken. It is spicy."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0018.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "O yer fıstığı yemiyor çünkü alerjisi var.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "He does not eat peanuts. He is allergic to them.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "They are cooking. It smells good!",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Yemek pişiriyorlar. Çok güzel kokuyor!'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "He is eating pizza. It is tasty.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'O lezzetli bir pizza yiyor.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "O yer fıstığı yemiyor çünkü alerjisi var. = He does not eat peanuts. He is allergic to them."
+     }
+    },
+    {
+     "id": "a1-lida-s0018.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "They are cooking. It smells good!",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Turkish version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hiç et yemiyor. O bir vejetaryen.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'She does not eat meat. She is a vegetarian.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Yemek pişiriyorlar. Çok güzel kokuyor!",
+       "lang": "tr"
+      },
+      {
+       "id": "c",
+       "text": "O yer fıstığı yemiyor çünkü alerjisi var.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'He does not eat peanuts. He is allergic to them.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "They are cooking. It smells good! = Yemek pişiriyorlar. Çok güzel kokuyor!"
+     }
+    },
+    {
+     "id": "a1-lida-s0018.a.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "Hiç et yemiyor. O bir vejetaryen.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Yemek pişiriyorlar. Çok güzel kokuyor!",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'They are cooking. It smells good!'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "O baharatlı bir tavuk yiyor.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'She is eating chicken. It is spicy.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hiç et yemiyor. O bir vejetaryen.",
+       "lang": "tr"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "Hiç et yemiyor. O bir vejetaryen. = She does not eat meat. She is a vegetarian."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "You read and listened to “Yemek”, 7 pages."
+    },
+    {
+     "en": "Listen to the story once more without looking at the translation."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "LIDA Stories — Written by: Espen Stranger-Johannessen",
+   "LIDA Stories — Illustrated by: Sara Sahar Haidari",
+   "LIDA Stories — Translated by: Elif İçel",
+   "LIDA Stories — Read by: Reyhan Klç",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://lidastories.net/uk/stories/tr/0018/",
+  "license": "cc-by-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "LIDA Stories metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve İngilizce için gözden geçirilmeli."
+ }
+}

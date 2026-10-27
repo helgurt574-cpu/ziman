@@ -164,11 +164,16 @@ export function bundleToPackage(
     lexicons, courses, lessons,
     audio: [...langCodes].flatMap((code) => {
       const items = [...(bundle.audio.get(code)?.values() ?? [])].filter((a) => a.origin_package === 'builtin');
-      if (!items.length) return [];
-      return [{
-        kind: 'audio' as const, formatVersion: 1 as const, language: code, provenance: items[0].provenance,
-        assets: items.map(({ language: _l, origin_package: _o, provenance: _p, ...a }) => a),
-      }];
+      // Her kaynak (yapay ses, anadili kayıtları…) kendi atfı ve lisansıyla ayrı manifestte kalır
+      const groups = new Map<typeof items[number]['provenance'], typeof items>();
+      for (const a of items) {
+        const g = groups.get(a.provenance);
+        if (g) g.push(a); else groups.set(a.provenance, [a]);
+      }
+      return [...groups].map(([provenance, group]) => ({
+        kind: 'audio' as const, formatVersion: 1 as const, language: code, provenance,
+        assets: group.map(({ language: _l, origin_package: _o, provenance: _p, ...a }) => a),
+      }));
     }),
   } satisfies ContentPackage);
 }

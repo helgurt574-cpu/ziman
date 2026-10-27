@@ -1,0 +1,589 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a2.sbc.s0030",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "en": "Story: المَشَاعِرُ (Feelings)"
+ },
+ "objective": {
+  "en": "Listen to, read and understand the Arabic story “المَشَاعِرُ”."
+ },
+ "outcomes": [
+  {
+   "en": "I can follow a short Arabic story by ear and on the page."
+  },
+  {
+   "en": "I can match the story’s sentences with their meaning."
+  }
+ ],
+ "estimatedMinutes": 11,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-ar.a2.sbc.s0001"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Look for words you already know in the story."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "About the story"
+   },
+   "paragraphs": [
+    {
+     "en": "This story comes from Storybooks Canada (storybookscanada.ca), originally from the African Storybook. Read each page first and listen where audio is available, then do the exercises."
+    },
+    {
+     "en": "Written by: Clare Verbeek, Thembani Dladla, Zanele Buthelezi · Illustrated by: Kathy Arbuckle, Ingrid Schechter · Arabic translation: Heba Tesheh, Maaouia Haj Mabrouk · Read by: — · Licence: CC BY-NC 3.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Story: المَشَاعِرُ"
+   },
+   "sentences": [
+    {
+     "id": "a2-sbc-s0030.p02",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "قَلْبِي لَدَيْهِ مَشَاعِرَ لِلْعَدِيدِ مِنَ الأَشْيَاءِ."
+      }
+     ],
+     "translations": {
+      "en": "My heart feels a lot of things."
+     }
+    },
+    {
+     "id": "a2-sbc-s0030.p03",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَنَا أَشْعُرُ بِالسَّعَادَةِ عِنْدَمَا تَحْكِي لَنَا جَدَّتِي القِصَصَ كُلَّ لَيْلَةٍ."
+      }
+     ],
+     "translations": {
+      "en": "I feel happy when my granny tells us stories in the evening."
+     }
+    },
+    {
+     "id": "a2-sbc-s0030.p04",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَنَا أَشْعُرُ بِالطَّيْشِ عِنْدَمَا أَلْعَبُ مَعَ أَصْدِقَائِي."
+      }
+     ],
+     "translations": {
+      "en": "I feel silly when I play with my friend."
+     }
+    },
+    {
+     "id": "a2-sbc-s0030.p05",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَنَا أَشْعُرُ بِالانْزِعَاجِ عِنْدَمَا يَقُولُ أَبِي أَنَّهُ لاَ يَمْلِكُ المَالَ."
+      }
+     ],
+     "translations": {
+      "en": "I feel bad when my dad says he does not have money."
+     }
+    },
+    {
+     "id": "a2-sbc-s0030.p06",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَنَا أَشْعُرُ بِالحُبِّ عِنْدَمَا تُعَانِقُنِي."
+      }
+     ],
+     "translations": {
+      "en": "I feel loved when my mom gives me a hug."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a2-sbc-s0030.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "أَنَا أَشْعُرُ بِالحُبِّ عِنْدَمَا تُعَانِقُنِي.",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "قَلْبِي لَدَيْهِ مَشَاعِرَ لِلْعَدِيدِ مِنَ الأَشْيَاءِ.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'My heart feels a lot of things.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "أَنَا أَشْعُرُ بِالحُبِّ عِنْدَمَا تُعَانِقُنِي.",
+       "lang": "ar"
+      },
+      {
+       "id": "c",
+       "text": "أَنَا أَشْعُرُ بِالسَّعَادَةِ عِنْدَمَا تَحْكِي لَنَا جَدَّتِي القِصَصَ كُلَّ لَيْلَةٍ.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'I feel happy when my granny tells us stories in the evening.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "أَنَا أَشْعُرُ بِالحُبِّ عِنْدَمَا تُعَانِقُنِي. = I feel loved when my mom gives me a hug."
+     }
+    },
+    {
+     "id": "a2-sbc-s0030.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "قَلْبِي لَدَيْهِ مَشَاعِرَ لِلْعَدِيدِ مِنَ الأَشْيَاءِ.",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "قَلْبِي لَدَيْهِ مَشَاعِرَ لِلْعَدِيدِ مِنَ الأَشْيَاءِ.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أَنَا أَشْعُرُ بِالحُبِّ عِنْدَمَا تُعَانِقُنِي.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'I feel loved when my mom gives me a hug.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَنَا أَشْعُرُ بِالطَّيْشِ عِنْدَمَا أَلْعَبُ مَعَ أَصْدِقَائِي.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'I feel silly when I play with my friend.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "قَلْبِي لَدَيْهِ مَشَاعِرَ لِلْعَدِيدِ مِنَ الأَشْيَاءِ. = My heart feels a lot of things."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading"
+   },
+   "exercises": [
+    {
+     "id": "a2-sbc-s0030.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "أَنَا أَشْعُرُ بِالطَّيْشِ عِنْدَمَا أَلْعَبُ مَعَ أَصْدِقَائِي.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I feel silly when I play with my friend.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I feel happy when my granny tells us stories in the evening.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'أَنَا أَشْعُرُ بِالسَّعَادَةِ عِنْدَمَا تَحْكِي لَنَا جَدَّتِي القِصَصَ كُلَّ لَيْلَةٍ.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "I feel bad when my dad says he does not have money.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'أَنَا أَشْعُرُ بِالانْزِعَاجِ عِنْدَمَا يَقُولُ أَبِي أَنَّهُ لاَ يَمْلِكُ المَالَ.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "أَنَا أَشْعُرُ بِالطَّيْشِ عِنْدَمَا أَلْعَبُ مَعَ أَصْدِقَائِي. = I feel silly when I play with my friend."
+     }
+    },
+    {
+     "id": "a2-sbc-s0030.read.1",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "أَنَا أَشْعُرُ بِالانْزِعَاجِ عِنْدَمَا يَقُولُ أَبِي أَنَّهُ لاَ يَمْلِكُ المَالَ.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "My heart feels a lot of things.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'قَلْبِي لَدَيْهِ مَشَاعِرَ لِلْعَدِيدِ مِنَ الأَشْيَاءِ.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "I feel loved when my mom gives me a hug.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'أَنَا أَشْعُرُ بِالحُبِّ عِنْدَمَا تُعَانِقُنِي.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "I feel bad when my dad says he does not have money.",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "أَنَا أَشْعُرُ بِالانْزِعَاجِ عِنْدَمَا يَقُولُ أَبِي أَنَّهُ لاَ يَمْلِكُ المَالَ. = I feel bad when my dad says he does not have money."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Listen to the pages, then read them aloud and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "أَنَا أَشْعُرُ بِالحُبِّ عِنْدَمَا تُعَانِقُنِي.",
+     "lang": "ar",
+     "translation": {
+      "en": "I feel loved when my mom gives me a hug."
+     }
+    },
+    {
+     "text": "قَلْبِي لَدَيْهِ مَشَاعِرَ لِلْعَدِيدِ مِنَ الأَشْيَاءِ.",
+     "lang": "ar",
+     "translation": {
+      "en": "My heart feels a lot of things."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a2-sbc-s0030.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "I feel happy when my granny tells us stories in the evening.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Arabic version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَنَا أَشْعُرُ بِالحُبِّ عِنْدَمَا تُعَانِقُنِي.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'I feel loved when my mom gives me a hug.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "أَنَا أَشْعُرُ بِالسَّعَادَةِ عِنْدَمَا تَحْكِي لَنَا جَدَّتِي القِصَصَ كُلَّ لَيْلَةٍ.",
+       "lang": "ar"
+      },
+      {
+       "id": "c",
+       "text": "قَلْبِي لَدَيْهِ مَشَاعِرَ لِلْعَدِيدِ مِنَ الأَشْيَاءِ.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'My heart feels a lot of things.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "I feel happy when my granny tells us stories in the evening. = أَنَا أَشْعُرُ بِالسَّعَادَةِ عِنْدَمَا تَحْكِي لَنَا جَدَّتِي القِصَصَ كُلَّ لَيْلَةٍ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "a2-sbc-s0030.ts.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "أَنَا أَشْعُرُ بِالانْزِعَاجِ عِنْدَمَا يَقُولُ أَبِي أَنَّهُ لاَ يَمْلِكُ المَالَ.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I feel loved when my mom gives me a hug.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'أَنَا أَشْعُرُ بِالحُبِّ عِنْدَمَا تُعَانِقُنِي.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "I feel silly when I play with my friend.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'أَنَا أَشْعُرُ بِالطَّيْشِ عِنْدَمَا أَلْعَبُ مَعَ أَصْدِقَائِي.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "I feel bad when my dad says he does not have money.",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "أَنَا أَشْعُرُ بِالانْزِعَاجِ عِنْدَمَا يَقُولُ أَبِي أَنَّهُ لاَ يَمْلِكُ المَالَ. = I feel bad when my dad says he does not have money."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a2-sbc-s0030.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "أَنَا أَشْعُرُ بِالطَّيْشِ عِنْدَمَا أَلْعَبُ مَعَ أَصْدِقَائِي.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I feel bad when my dad says he does not have money.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'أَنَا أَشْعُرُ بِالانْزِعَاجِ عِنْدَمَا يَقُولُ أَبِي أَنَّهُ لاَ يَمْلِكُ المَالَ.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "I feel silly when I play with my friend.",
+       "lang": "en"
+      },
+      {
+       "id": "c",
+       "text": "My heart feels a lot of things.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'قَلْبِي لَدَيْهِ مَشَاعِرَ لِلْعَدِيدِ مِنَ الأَشْيَاءِ.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "أَنَا أَشْعُرُ بِالطَّيْشِ عِنْدَمَا أَلْعَبُ مَعَ أَصْدِقَائِي. = I feel silly when I play with my friend."
+     }
+    },
+    {
+     "id": "a2-sbc-s0030.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "I feel bad when my dad says he does not have money.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Arabic version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَنَا أَشْعُرُ بِالسَّعَادَةِ عِنْدَمَا تَحْكِي لَنَا جَدَّتِي القِصَصَ كُلَّ لَيْلَةٍ.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'I feel happy when my granny tells us stories in the evening.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "أَنَا أَشْعُرُ بِالانْزِعَاجِ عِنْدَمَا يَقُولُ أَبِي أَنَّهُ لاَ يَمْلِكُ المَالَ.",
+       "lang": "ar"
+      },
+      {
+       "id": "c",
+       "text": "أَنَا أَشْعُرُ بِالطَّيْشِ عِنْدَمَا أَلْعَبُ مَعَ أَصْدِقَائِي.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'I feel silly when I play with my friend.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "I feel bad when my dad says he does not have money. = أَنَا أَشْعُرُ بِالانْزِعَاجِ عِنْدَمَا يَقُولُ أَبِي أَنَّهُ لاَ يَمْلِكُ المَالَ."
+     }
+    },
+    {
+     "id": "a2-sbc-s0030.a.2",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "أَنَا أَشْعُرُ بِالطَّيْشِ عِنْدَمَا أَلْعَبُ مَعَ أَصْدِقَائِي.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I feel silly when I play with my friend.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "My heart feels a lot of things.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'قَلْبِي لَدَيْهِ مَشَاعِرَ لِلْعَدِيدِ مِنَ الأَشْيَاءِ.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "I feel happy when my granny tells us stories in the evening.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'أَنَا أَشْعُرُ بِالسَّعَادَةِ عِنْدَمَا تَحْكِي لَنَا جَدَّتِي القِصَصَ كُلَّ لَيْلَةٍ.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "أَنَا أَشْعُرُ بِالطَّيْشِ عِنْدَمَا أَلْعَبُ مَعَ أَصْدِقَائِي. = I feel silly when I play with my friend."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "You read and listened to “المَشَاعِرُ”, 5 pages."
+    },
+    {
+     "en": "Listen to the story once more without looking at the translation."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Storybooks Canada — Written by: Clare Verbeek, Thembani Dladla, Zanele Buthelezi",
+   "Storybooks Canada — Illustrated by: Kathy Arbuckle, Ingrid Schechter",
+   "Storybooks Canada — Translated by: Heba Tesheh, Maaouia Haj Mabrouk",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://storybookscanada.ca/stories/ar/0030/",
+  "license": "cc-by-nc-3.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Storybooks Canada metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve İngilizce için gözden geçirilmeli. Arapça sayfa sesleri Global ASP gönüllü kayıtlarıdır (global-asp/gasp-audio); kayıt harekesiz metinden yapıldığından harekeli metinle i‘rab sonlarında küçük farklar olabilir."
+ }
+}

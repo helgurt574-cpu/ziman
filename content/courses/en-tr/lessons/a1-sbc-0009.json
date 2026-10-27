@@ -1,0 +1,660 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.sbc.s0009",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Story: Benim kedim nerede? (Where is my cat?)"
+ },
+ "objective": {
+  "en": "Listen to, read and understand the Turkish story “Benim kedim nerede?”."
+ },
+ "outcomes": [
+  {
+   "en": "I can follow a short Turkish story by ear and on the page."
+  },
+  {
+   "en": "I can match the story’s sentences with their meaning."
+  }
+ ],
+ "estimatedMinutes": 14,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-tr.a1.sbc.s0008"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Look for words you already know in the story."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "About the story"
+   },
+   "paragraphs": [
+    {
+     "en": "This story comes from Storybooks Canada (storybookscanada.ca), originally from the African Storybook. Read each page first and listen where audio is available, then do the exercises."
+    },
+    {
+     "en": "Written by: Clare Verbeek, Thembani Dladla, Zanele Buthelezi · Illustrated by: Bronwen Heath, Ingrid Schechter · Turkish translation: Nahide Büşra Ertekin, Zeynep Kara · Read by: — · Licence: CC BY-NC 3.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Story: Benim kedim nerede?"
+   },
+   "sentences": [
+    {
+     "id": "a1-sbc-s0009.p02",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Benim kedim nerede?"
+      }
+     ],
+     "translations": {
+      "en": "Where is my cat?"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.p03",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Yatağın altında mı?"
+      }
+     ],
+     "translations": {
+      "en": "Is it under the bed?"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.p04",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Dolabın üstünde mi?"
+      }
+     ],
+     "translations": {
+      "en": "Is it on top of the cupboard?"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.p05",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Koltuğun yanında mı?"
+      }
+     ],
+     "translations": {
+      "en": "Is it behind the couch?"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.p06",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Çöpün yan tarafında mı?"
+      }
+     ],
+     "translations": {
+      "en": "Is it next to the bin?"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.p07",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Sepetin içinde mi?"
+      }
+     ],
+     "translations": {
+      "en": "Is it inside the basket?"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.p08",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Evin dışında mı?"
+      }
+     ],
+     "translations": {
+      "en": "Is it outside the house?"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.p09",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "İşte burada!"
+      }
+     ],
+     "translations": {
+      "en": "Here it is!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0009.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "İşte burada!",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "İşte burada!",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Yatağın altında mı?",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'Is it under the bed?'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Sepetin içinde mi?",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'Is it inside the basket?'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "İşte burada! = Here it is!"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "Evin dışında mı?",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Sepetin içinde mi?",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'Is it inside the basket?'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Çöpün yan tarafında mı?",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'Is it next to the bin?'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Evin dışında mı?",
+       "lang": "tr"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "Evin dışında mı? = Is it outside the house?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0009.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Sepetin içinde mi?",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Here it is!",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'İşte burada!'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Is it inside the basket?",
+       "lang": "en"
+      },
+      {
+       "id": "c",
+       "text": "Is it on top of the cupboard?",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Dolabın üstünde mi?'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "Sepetin içinde mi? = Is it inside the basket?"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "Where is my cat?",
+      "lang": "en"
+     },
+     "tiles": [
+      "nerede?",
+      "Benim",
+      "kedim",
+      "Dolabın"
+     ],
+     "answers": [
+      [
+       "Benim",
+       "kedim",
+       "nerede?"
+      ]
+     ],
+     "explanation": {
+      "en": "Benim kedim nerede? = Where is my cat?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Listen to the pages, then read them aloud and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "İşte burada!",
+     "lang": "tr",
+     "translation": {
+      "en": "Here it is!"
+     }
+    },
+    {
+     "text": "Evin dışında mı?",
+     "lang": "tr",
+     "translation": {
+      "en": "Is it outside the house?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0009.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "Is it under the bed?",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Turkish version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Yatağın altında mı?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Benim kedim nerede?",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'Where is my cat?'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Çöpün yan tarafında mı?",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'Is it next to the bin?'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Is it under the bed? = Yatağın altında mı?"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "Is it on top of the cupboard?",
+      "lang": "en"
+     },
+     "tiles": [
+      "üstünde",
+      "mi?",
+      "Dolabın",
+      "mı?"
+     ],
+     "answers": [
+      [
+       "Dolabın",
+       "üstünde",
+       "mi?"
+      ]
+     ],
+     "explanation": {
+      "en": "Dolabın üstünde mi? = Is it on top of the cupboard?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0009.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "İşte burada!",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "Here it is!",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Evin dışında mı?",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "Is it outside the house?",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Sepetin içinde mi?",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "Is it inside the basket?",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Benim kedim nerede?",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "Where is my cat?",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "İşte burada! = Here it is! · Evin dışında mı? = Is it outside the house? · Sepetin içinde mi? = Is it inside the basket? · Benim kedim nerede? = Where is my cat?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0009.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Koltuğun yanında mı?",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Where is my cat?",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Benim kedim nerede?'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Is it behind the couch?",
+       "lang": "en"
+      },
+      {
+       "id": "c",
+       "text": "Is it under the bed?",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Yatağın altında mı?'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "Koltuğun yanında mı? = Is it behind the couch?"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "Is it next to the bin?",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Turkish version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Çöpün yan tarafında mı?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Yatağın altında mı?",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'Is it under the bed?'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "İşte burada!",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'Here it is!'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Is it next to the bin? = Çöpün yan tarafında mı?"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.a.2",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Sepetin içinde mi?",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Is it under the bed?",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Yatağın altında mı?'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Is it next to the bin?",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Çöpün yan tarafında mı?'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Is it inside the basket?",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "Sepetin içinde mi? = Is it inside the basket?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "You read and listened to “Benim kedim nerede?”, 8 pages."
+    },
+    {
+     "en": "Listen to the story once more without looking at the translation."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Storybooks Canada — Written by: Clare Verbeek, Thembani Dladla, Zanele Buthelezi",
+   "Storybooks Canada — Illustrated by: Bronwen Heath, Ingrid Schechter",
+   "Storybooks Canada — Translated by: Nahide Büşra Ertekin, Zeynep Kara",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://storybookscanada.ca/stories/tr/0009/",
+  "license": "cc-by-nc-3.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Storybooks Canada metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve İngilizce için gözden geçirilmeli."
+ }
+}

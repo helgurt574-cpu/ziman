@@ -1,0 +1,645 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.lida.s0023",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Story: Hava Durumu (The weather)"
+ },
+ "objective": {
+  "en": "Listen to, read and understand the Turkish story “Hava Durumu”."
+ },
+ "outcomes": [
+  {
+   "en": "I can follow a short Turkish story by ear and on the page."
+  },
+  {
+   "en": "I can match the story’s sentences with their meaning."
+  }
+ ],
+ "estimatedMinutes": 13,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-tr.a1.lida.s0022"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Look for words you already know in the story."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "About the story"
+   },
+   "paragraphs": [
+    {
+     "en": "This story comes from LIDA Stories (lidastories.net). The audio is not synthetic: a native speaker read the story. Listen to and read each page first, then do the exercises."
+    },
+    {
+     "en": "Written by: Espen Stranger-Johannessen · Illustrated by: Tuva Akselsen Sandersen, Josefine Madsen · Turkish translation: Elif İçel · Read by: Reyhan Klç · Licence: CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Story: Hava Durumu"
+   },
+   "sentences": [
+    {
+     "id": "a1-lida-s0023.p02",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hava güneşli."
+      }
+     ],
+     "translations": {
+      "en": "It is sunny."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p03",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hava bulutlu."
+      }
+     ],
+     "translations": {
+      "en": "It is cloudy."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p04",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Yağmur yağıyor."
+      }
+     ],
+     "translations": {
+      "en": "It is raining."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p05",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hava rüzgârlı."
+      }
+     ],
+     "translations": {
+      "en": "It is windy."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p06",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kar yağıyor."
+      }
+     ],
+     "translations": {
+      "en": "It is snowing."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p07",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hava soğuk."
+      }
+     ],
+     "translations": {
+      "en": "It is cold."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p08",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hava sıcak."
+      }
+     ],
+     "translations": {
+      "en": "It is hot."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0023.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "Hava soğuk.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hava soğuk.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Hava rüzgârlı.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'It is windy.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Yağmur yağıyor.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'It is raining.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Hava soğuk. = It is cold."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "Hava sıcak.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hava bulutlu.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'It is cloudy.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Hava soğuk.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'It is cold.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hava sıcak.",
+       "lang": "tr"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "Hava sıcak. = It is hot."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0023.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Kar yağıyor.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "It is raining.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Yağmur yağıyor.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "It is snowing.",
+       "lang": "en"
+      },
+      {
+       "id": "c",
+       "text": "It is windy.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Hava rüzgârlı.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "Kar yağıyor. = It is snowing."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "It is sunny.",
+      "lang": "en"
+     },
+     "tiles": [
+      "güneşli.",
+      "Hava",
+      "Yağmur"
+     ],
+     "answers": [
+      [
+       "Hava",
+       "güneşli."
+      ]
+     ],
+     "explanation": {
+      "en": "Hava güneşli. = It is sunny."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Listen to the pages, then read them aloud and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "Hava soğuk.",
+     "lang": "tr",
+     "translation": {
+      "en": "It is cold."
+     }
+    },
+    {
+     "text": "Hava sıcak.",
+     "lang": "tr",
+     "translation": {
+      "en": "It is hot."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0023.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "It is cloudy.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Turkish version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hava bulutlu.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Yağmur yağıyor.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'It is raining.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Kar yağıyor.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'It is snowing.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "It is cloudy. = Hava bulutlu."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "It is windy.",
+      "lang": "en"
+     },
+     "tiles": [
+      "bulutlu.",
+      "rüzgârlı.",
+      "Hava"
+     ],
+     "answers": [
+      [
+       "Hava",
+       "rüzgârlı."
+      ]
+     ],
+     "explanation": {
+      "en": "Hava rüzgârlı. = It is windy."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0023.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Hava soğuk.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "It is cold.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Hava sıcak.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "It is hot.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Kar yağıyor.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "It is snowing.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Hava güneşli.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "It is sunny.",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Hava soğuk. = It is cold. · Hava sıcak. = It is hot. · Kar yağıyor. = It is snowing. · Hava güneşli. = It is sunny."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0023.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Yağmur yağıyor.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "It is windy.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Hava rüzgârlı.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "It is cold.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Hava soğuk.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "It is raining.",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "Yağmur yağıyor. = It is raining."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "It is raining.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Turkish version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Yağmur yağıyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Hava güneşli.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'It is sunny.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hava soğuk.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'It is cold.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "It is raining. = Yağmur yağıyor."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.a.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "Hava bulutlu.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hava bulutlu.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Hava sıcak.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'It is hot.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Yağmur yağıyor.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'It is raining.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Hava bulutlu. = It is cloudy."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "You read and listened to “Hava Durumu”, 7 pages."
+    },
+    {
+     "en": "Listen to the story once more without looking at the translation."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "LIDA Stories — Written by: Espen Stranger-Johannessen",
+   "LIDA Stories — Illustrated by: Tuva Akselsen Sandersen, Josefine Madsen",
+   "LIDA Stories — Translated by: Elif İçel",
+   "LIDA Stories — Read by: Reyhan Klç",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://lidastories.net/uk/stories/tr/0023/",
+  "license": "cc-by-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "LIDA Stories metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve İngilizce için gözden geçirilmeli."
+ }
+}

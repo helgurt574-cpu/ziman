@@ -1,0 +1,651 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a1.lida.s0019",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Story: عائلتي (My family)"
+ },
+ "objective": {
+  "en": "Listen to, read and understand the Arabic story “عائلتي”."
+ },
+ "outcomes": [
+  {
+   "en": "I can follow a short Arabic story by ear and on the page."
+  },
+  {
+   "en": "I can match the story’s sentences with their meaning."
+  }
+ ],
+ "estimatedMinutes": 13,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ar.a1.lida.s0018"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Look for words you already know in the story."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "About the story"
+   },
+   "paragraphs": [
+    {
+     "en": "This story comes from LIDA Stories (lidastories.net). The audio is not synthetic: a native speaker read the story. Listen to and read each page first, then do the exercises."
+    },
+    {
+     "en": "Written by: Espen Stranger-Johannessen · Illustrated by: Vilius Aistis Vilimas · Arabic translation: Zahraa · Read by: Mustafa Mahmoud Ahmed · Licence: CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Story: عائلتي"
+   },
+   "sentences": [
+    {
+     "id": "a1-lida-s0019.p02",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "هذه هي عائلتي."
+      }
+     ],
+     "translations": {
+      "en": "This is my family."
+     }
+    },
+    {
+     "id": "a1-lida-s0019.p03",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "هذا أبي."
+      }
+     ],
+     "translations": {
+      "en": "This is my father."
+     }
+    },
+    {
+     "id": "a1-lida-s0019.p04",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "هذه أمي."
+      }
+     ],
+     "translations": {
+      "en": "This is my mother."
+     }
+    },
+    {
+     "id": "a1-lida-s0019.p05",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "اسم زوجتي هو مُنى."
+      }
+     ],
+     "translations": {
+      "en": "My wife’s name is Mona."
+     }
+    },
+    {
+     "id": "a1-lida-s0019.p06",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "لديَّ طفلان."
+      }
+     ],
+     "translations": {
+      "en": "I have two children."
+     }
+    },
+    {
+     "id": "a1-lida-s0019.p07",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "ابني عمره خمس سنوات."
+      }
+     ],
+     "translations": {
+      "en": "My son is five years old."
+     }
+    },
+    {
+     "id": "a1-lida-s0019.p08",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "ابنتي عمرها سنتين فقط."
+      }
+     ],
+     "translations": {
+      "en": "My daughter is only two years old."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0019.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "هذا أبي.",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هذه هي عائلتي.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'This is my family.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "ابني عمره خمس سنوات.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'My son is five years old.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "هذا أبي.",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "هذا أبي. = This is my father."
+     }
+    },
+    {
+     "id": "a1-lida-s0019.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "هذه أمي.",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اسم زوجتي هو مُنى.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'My wife’s name is Mona.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "هذه أمي.",
+       "lang": "ar"
+      },
+      {
+       "id": "c",
+       "text": "هذا أبي.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'This is my father.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "هذه أمي. = This is my mother."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0019.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "لديَّ طفلان.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I have two children.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "My son is five years old.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'ابني عمره خمس سنوات.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "My daughter is only two years old.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'ابنتي عمرها سنتين فقط.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "لديَّ طفلان. = I have two children."
+     }
+    },
+    {
+     "id": "a1-lida-s0019.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "This is my family.",
+      "lang": "en"
+     },
+     "tiles": [
+      "أبي.",
+      "عائلتي.",
+      "هذه",
+      "هي"
+     ],
+     "answers": [
+      [
+       "هذه",
+       "هي",
+       "عائلتي."
+      ]
+     ],
+     "explanation": {
+      "en": "هذه هي عائلتي. = This is my family."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Listen to the pages, then read them aloud and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "هذا أبي.",
+     "lang": "ar",
+     "translation": {
+      "en": "This is my father."
+     }
+    },
+    {
+     "text": "هذه أمي.",
+     "lang": "ar",
+     "translation": {
+      "en": "This is my mother."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0019.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "My wife’s name is Mona.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Arabic version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ابني عمره خمس سنوات.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'My son is five years old.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "اسم زوجتي هو مُنى.",
+       "lang": "ar"
+      },
+      {
+       "id": "c",
+       "text": "هذه هي عائلتي.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'This is my family.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "My wife’s name is Mona. = اسم زوجتي هو مُنى."
+     }
+    },
+    {
+     "id": "a1-lida-s0019.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "My son is five years old.",
+      "lang": "en"
+     },
+     "tiles": [
+      "ابني",
+      "خمس",
+      "سنوات.",
+      "طفلان.",
+      "عمره"
+     ],
+     "answers": [
+      [
+       "ابني",
+       "عمره",
+       "خمس",
+       "سنوات."
+      ]
+     ],
+     "explanation": {
+      "en": "ابني عمره خمس سنوات. = My son is five years old."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0019.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "هذا أبي.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "This is my father.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "هذه أمي.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "This is my mother.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "لديَّ طفلان.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "I have two children.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "هذه هي عائلتي.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "This is my family.",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "هذا أبي. = This is my father. · هذه أمي. = This is my mother. · لديَّ طفلان. = I have two children. · هذه هي عائلتي. = This is my family."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0019.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "ابنتي عمرها سنتين فقط.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "My son is five years old.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'ابني عمره خمس سنوات.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "My daughter is only two years old.",
+       "lang": "en"
+      },
+      {
+       "id": "c",
+       "text": "This is my father.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'هذا أبي.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "ابنتي عمرها سنتين فقط. = My daughter is only two years old."
+     }
+    },
+    {
+     "id": "a1-lida-s0019.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "My son is five years old.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Arabic version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ابني عمره خمس سنوات.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "اسم زوجتي هو مُنى.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'My wife’s name is Mona.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ابنتي عمرها سنتين فقط.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'My daughter is only two years old.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "My son is five years old. = ابني عمره خمس سنوات."
+     }
+    },
+    {
+     "id": "a1-lida-s0019.a.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "اسم زوجتي هو مُنى.",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اسم زوجتي هو مُنى.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "هذه أمي.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'This is my mother.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ابنتي عمرها سنتين فقط.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'My daughter is only two years old.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "اسم زوجتي هو مُنى. = My wife’s name is Mona."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "You read and listened to “عائلتي”, 7 pages."
+    },
+    {
+     "en": "Listen to the story once more without looking at the translation."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "LIDA Stories — Written by: Espen Stranger-Johannessen",
+   "LIDA Stories — Illustrated by: Vilius Aistis Vilimas",
+   "LIDA Stories — Translated by: Zahraa",
+   "LIDA Stories — Read by: Mustafa Mahmoud Ahmed",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://lidastories.net/uk/stories/ar/0019/",
+  "license": "cc-by-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "LIDA Stories metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve İngilizce için gözden geçirilmeli."
+ }
+}

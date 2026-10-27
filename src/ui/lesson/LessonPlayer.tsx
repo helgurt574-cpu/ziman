@@ -193,12 +193,26 @@ function LessonRun({ lesson }: { lesson: Lesson }) {
   );
 }
 
+/** Dersin hedef dildeki seslendirilebilir metinleri (örnek cümleler, konuşma, dinleme alıştırmaları). */
+function lessonAudioTexts(lesson: Lesson, lang: string): string[] {
+  const out: string[] = [];
+  for (const s of lesson.sections) {
+    if (s.type === 'sentences') s.sentences.forEach((x) => x.lang === lang && out.push(x.segments.map((g) => g.text).join('')));
+    if (s.type === 'speaking') s.prompts.forEach((p) => p.lang === lang && out.push(p.text));
+    if (s.type === 'exercises') s.exercises.forEach((e) => {
+      if (e.type === 'listen_choose' && e.audio.lang === lang) out.push(e.audio.text);
+      if (e.type === 'type_answer' && e.audio?.lang === lang) out.push(e.audio.text);
+    });
+  }
+  return out;
+}
+
 function LessonIntro({ lesson }: { lesson: Lesson }) {
   const { t } = useTranslation();
   const { bundle, audio } = useApp();
   useAudioVersion();
   const course = bundle.courses.get(lesson.courseId)!;
-  const support = audio.languageSupport(course.target);
+  const support = audio.textsSupport(lessonAudioTexts(lesson, course.target), course.target);
   const present = new Set<TemplateSlot>(['objective', 'feedback', ...lesson.sections.map((s) => s.slot)]);
   const targetName = useLanguageName()(course.target);
   return (

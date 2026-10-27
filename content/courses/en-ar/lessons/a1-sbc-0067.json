@@ -1,0 +1,660 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a1.sbc.s0067",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Story: الطَّبْخُ (Cooking)"
+ },
+ "objective": {
+  "en": "Listen to, read and understand the Arabic story “الطَّبْخُ”."
+ },
+ "outcomes": [
+  {
+   "en": "I can follow a short Arabic story by ear and on the page."
+  },
+  {
+   "en": "I can match the story’s sentences with their meaning."
+  }
+ ],
+ "estimatedMinutes": 14,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ar.a1.sbc.s0009"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Look for words you already know in the story."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "About the story"
+   },
+   "paragraphs": [
+    {
+     "en": "This story comes from Storybooks Canada (storybookscanada.ca), originally from the African Storybook. Read each page first and listen where audio is available, then do the exercises."
+    },
+    {
+     "en": "Written by: Clare Verbeek, Thembani Dladla, Zanele Buthelezi · Illustrated by: Kathy Arbuckle, Ingrid Schechter · Arabic translation: Heba Tesheh, Maaouia Haj Mabrouk · Read by: — · Licence: CC BY-NC 3.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Story: الطَّبْخُ"
+   },
+   "sentences": [
+    {
+     "id": "a1-sbc-s0067.p02",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَنَا أُقَشِّرُ البَطَاطَا."
+      }
+     ],
+     "translations": {
+      "en": "I peel the potatoes."
+     }
+    },
+    {
+     "id": "a1-sbc-s0067.p03",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَنَا أَقَطَعُ المَلْفُوفَ."
+      }
+     ],
+     "translations": {
+      "en": "I chop a cabbage."
+     }
+    },
+    {
+     "id": "a1-sbc-s0067.p04",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَنَا أَبْشُرُ الجَزَرَ."
+      }
+     ],
+     "translations": {
+      "en": "I grate the carrots."
+     }
+    },
+    {
+     "id": "a1-sbc-s0067.p05",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَنَا أَغْسِلُ الفَاصُولِيَا."
+      }
+     ],
+     "translations": {
+      "en": "I wash the beans."
+     }
+    },
+    {
+     "id": "a1-sbc-s0067.p06",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَنَا أقْطَعُ الجَوْزَ."
+      }
+     ],
+     "translations": {
+      "en": "I cut the butternut."
+     }
+    },
+    {
+     "id": "a1-sbc-s0067.p07",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَنَا أَفْرُمُ السَّبَانِخَ."
+      }
+     ],
+     "translations": {
+      "en": "I chop the spinach."
+     }
+    },
+    {
+     "id": "a1-sbc-s0067.p08",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أُمِّي تَفْرُمُ البَصَلَ."
+      }
+     ],
+     "translations": {
+      "en": "My mom chops the onions."
+     }
+    },
+    {
+     "id": "a1-sbc-s0067.p09",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "البَصَلُ يَجْعَلُنِي أَبْكِي عِنْدَمَا يَبْشُرُونَهُ."
+      }
+     ],
+     "translations": {
+      "en": "Onions make me cry when they are chopped."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0067.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "أَنَا أقْطَعُ الجَوْزَ.",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَنَا أُقَشِّرُ البَطَاطَا.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'I peel the potatoes.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "أُمِّي تَفْرُمُ البَصَلَ.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'My mom chops the onions.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَنَا أقْطَعُ الجَوْزَ.",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "أَنَا أقْطَعُ الجَوْزَ. = I cut the butternut."
+     }
+    },
+    {
+     "id": "a1-sbc-s0067.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "أَنَا أَبْشُرُ الجَزَرَ.",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَنَا أقْطَعُ الجَوْزَ.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'I cut the butternut.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "أُمِّي تَفْرُمُ البَصَلَ.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'My mom chops the onions.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَنَا أَبْشُرُ الجَزَرَ.",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "أَنَا أَبْشُرُ الجَزَرَ. = I grate the carrots."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0067.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "أُمِّي تَفْرُمُ البَصَلَ.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I grate the carrots.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'أَنَا أَبْشُرُ الجَزَرَ.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "My mom chops the onions.",
+       "lang": "en"
+      },
+      {
+       "id": "c",
+       "text": "Onions make me cry when they are chopped.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'البَصَلُ يَجْعَلُنِي أَبْكِي عِنْدَمَا يَبْشُرُونَهُ.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "أُمِّي تَفْرُمُ البَصَلَ. = My mom chops the onions."
+     }
+    },
+    {
+     "id": "a1-sbc-s0067.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "I peel the potatoes.",
+      "lang": "en"
+     },
+     "tiles": [
+      "أَقَطَعُ",
+      "أَنَا",
+      "البَطَاطَا.",
+      "أُقَشِّرُ"
+     ],
+     "answers": [
+      [
+       "أَنَا",
+       "أُقَشِّرُ",
+       "البَطَاطَا."
+      ]
+     ],
+     "explanation": {
+      "en": "أَنَا أُقَشِّرُ البَطَاطَا. = I peel the potatoes."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Listen to the pages, then read them aloud and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "أَنَا أقْطَعُ الجَوْزَ.",
+     "lang": "ar",
+     "translation": {
+      "en": "I cut the butternut."
+     }
+    },
+    {
+     "text": "أَنَا أَبْشُرُ الجَزَرَ.",
+     "lang": "ar",
+     "translation": {
+      "en": "I grate the carrots."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0067.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "I chop a cabbage.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Arabic version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَنَا أَقَطَعُ المَلْفُوفَ.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أَنَا أَبْشُرُ الجَزَرَ.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'I grate the carrots.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَنَا أَفْرُمُ السَّبَانِخَ.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'I chop the spinach.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "I chop a cabbage. = أَنَا أَقَطَعُ المَلْفُوفَ."
+     }
+    },
+    {
+     "id": "a1-sbc-s0067.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "I chop the spinach.",
+      "lang": "en"
+     },
+     "tiles": [
+      "السَّبَانِخَ.",
+      "أَقَطَعُ",
+      "أَنَا",
+      "أَفْرُمُ"
+     ],
+     "answers": [
+      [
+       "أَنَا",
+       "أَفْرُمُ",
+       "السَّبَانِخَ."
+      ]
+     ],
+     "explanation": {
+      "en": "أَنَا أَفْرُمُ السَّبَانِخَ. = I chop the spinach."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0067.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "أَنَا أقْطَعُ الجَوْزَ.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "I cut the butternut.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "أَنَا أَبْشُرُ الجَزَرَ.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "I grate the carrots.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "أُمِّي تَفْرُمُ البَصَلَ.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "My mom chops the onions.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "أَنَا أُقَشِّرُ البَطَاطَا.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "I peel the potatoes.",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "أَنَا أقْطَعُ الجَوْزَ. = I cut the butternut. · أَنَا أَبْشُرُ الجَزَرَ. = I grate the carrots. · أُمِّي تَفْرُمُ البَصَلَ. = My mom chops the onions. · أَنَا أُقَشِّرُ البَطَاطَا. = I peel the potatoes."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0067.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "أَنَا أَغْسِلُ الفَاصُولِيَا.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Onions make me cry when they are chopped.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'البَصَلُ يَجْعَلُنِي أَبْكِي عِنْدَمَا يَبْشُرُونَهُ.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "I wash the beans.",
+       "lang": "en"
+      },
+      {
+       "id": "c",
+       "text": "I peel the potatoes.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'أَنَا أُقَشِّرُ البَطَاطَا.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "أَنَا أَغْسِلُ الفَاصُولِيَا. = I wash the beans."
+     }
+    },
+    {
+     "id": "a1-sbc-s0067.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "Onions make me cry when they are chopped.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Arabic version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَنَا أَقَطَعُ المَلْفُوفَ.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'I chop a cabbage.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "أُمِّي تَفْرُمُ البَصَلَ.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'My mom chops the onions.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "البَصَلُ يَجْعَلُنِي أَبْكِي عِنْدَمَا يَبْشُرُونَهُ.",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "Onions make me cry when they are chopped. = البَصَلُ يَجْعَلُنِي أَبْكِي عِنْدَمَا يَبْشُرُونَهُ."
+     }
+    },
+    {
+     "id": "a1-sbc-s0067.a.2",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "أَنَا أُقَشِّرُ البَطَاطَا.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I chop the spinach.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'أَنَا أَفْرُمُ السَّبَانِخَ.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "I chop a cabbage.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'أَنَا أَقَطَعُ المَلْفُوفَ.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "I peel the potatoes.",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "أَنَا أُقَشِّرُ البَطَاطَا. = I peel the potatoes."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "You read and listened to “الطَّبْخُ”, 8 pages."
+    },
+    {
+     "en": "Listen to the story once more without looking at the translation."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Storybooks Canada — Written by: Clare Verbeek, Thembani Dladla, Zanele Buthelezi",
+   "Storybooks Canada — Illustrated by: Kathy Arbuckle, Ingrid Schechter",
+   "Storybooks Canada — Translated by: Heba Tesheh, Maaouia Haj Mabrouk",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://storybookscanada.ca/stories/ar/0067/",
+  "license": "cc-by-nc-3.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Storybooks Canada metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve İngilizce için gözden geçirilmeli. Arapça sayfa sesleri Global ASP gönüllü kayıtlarıdır (global-asp/gasp-audio); kayıt harekesiz metinden yapıldığından harekeli metinle i‘rab sonlarında küçük farklar olabilir."
+ }
+}

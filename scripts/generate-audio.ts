@@ -88,6 +88,8 @@ const { bundle } = loadContentFromDisk();
 const texts = new Map<string, Set<string>>();
 const add = (lang: string, text: string | undefined) => {
   if (!text || !(VOICES[lang] || PRERENDERED[lang])) return;
+  // Anadili konuşuru kaydı olan metinler (ör. LIDA Stories) için yapay ses üretilmez
+  if (bundle.audio.get(lang)?.get(audioKey(text))?.origin === 'recorded') return;
   if (!texts.has(lang)) texts.set(lang, new Set());
   texts.get(lang)!.add(text.trim());
 };

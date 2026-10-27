@@ -1,0 +1,664 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a1.sbc.s0009",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Story: أَيْنَ قِطَّتِي؟ (Where is my cat?)"
+ },
+ "objective": {
+  "en": "Listen to, read and understand the Arabic story “أَيْنَ قِطَّتِي؟”."
+ },
+ "outcomes": [
+  {
+   "en": "I can follow a short Arabic story by ear and on the page."
+  },
+  {
+   "en": "I can match the story’s sentences with their meaning."
+  }
+ ],
+ "estimatedMinutes": 14,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ar.a1.sbc.s0008"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Look for words you already know in the story."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "About the story"
+   },
+   "paragraphs": [
+    {
+     "en": "This story comes from Storybooks Canada (storybookscanada.ca), originally from the African Storybook. Read each page first and listen where audio is available, then do the exercises."
+    },
+    {
+     "en": "Written by: Clare Verbeek, Thembani Dladla, Zanele Buthelezi · Illustrated by: Bronwen Heath, Ingrid Schechter · Arabic translation: Hanadi Traifeh, Maaouia Haj Mabrouk · Read by: — · Licence: CC BY-NC 3.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Story: أَيْنَ قِطَّتِي؟"
+   },
+   "sentences": [
+    {
+     "id": "a1-sbc-s0009.p02",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَيْنَ قِطَّتِي؟"
+      }
+     ],
+     "translations": {
+      "en": "Where is my cat?"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.p03",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "هَلْ هِيَ تَحْتَ السَّرِيرِ؟"
+      }
+     ],
+     "translations": {
+      "en": "Is it under the bed?"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.p04",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "هَلْ هِيَ فَوْقَ الخِزَانَةِ؟"
+      }
+     ],
+     "translations": {
+      "en": "Is it on top of the cupboard?"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.p05",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "هَلْ هِيَ وَرَاءَ الأَرِيكَةِ؟"
+      }
+     ],
+     "translations": {
+      "en": "Is it behind the couch?"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.p06",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "هَلْ هِيَ بِجَانِبِ حَاوِيَةِ القُمَامَةِ؟"
+      }
+     ],
+     "translations": {
+      "en": "Is it next to the bin?"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.p07",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "هَلْ هِيَ دَاخِلَ السَّلَّةِ؟"
+      }
+     ],
+     "translations": {
+      "en": "Is it inside the basket?"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.p08",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "هَلْ هِيَ خارِجَ المَنْزِلِ؟"
+      }
+     ],
+     "translations": {
+      "en": "Is it outside the house?"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.p09",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "هَا هِيَ!"
+      }
+     ],
+     "translations": {
+      "en": "Here it is!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0009.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "هَا هِيَ!",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هَلْ هِيَ تَحْتَ السَّرِيرِ؟",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'Is it under the bed?'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "هَلْ هِيَ بِجَانِبِ حَاوِيَةِ القُمَامَةِ؟",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'Is it next to the bin?'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "هَا هِيَ!",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "هَا هِيَ! = Here it is!"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "أَيْنَ قِطَّتِي؟",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَيْنَ قِطَّتِي؟",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "هَلْ هِيَ خارِجَ المَنْزِلِ؟",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'Is it outside the house?'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "هَلْ هِيَ دَاخِلَ السَّلَّةِ؟",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'Is it inside the basket?'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "أَيْنَ قِطَّتِي؟ = Where is my cat?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0009.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "هَلْ هِيَ تَحْتَ السَّرِيرِ؟",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Is it next to the bin?",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'هَلْ هِيَ بِجَانِبِ حَاوِيَةِ القُمَامَةِ؟'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Is it inside the basket?",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'هَلْ هِيَ دَاخِلَ السَّلَّةِ؟'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Is it under the bed?",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "هَلْ هِيَ تَحْتَ السَّرِيرِ؟ = Is it under the bed?"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "Is it outside the house?",
+      "lang": "en"
+     },
+     "tiles": [
+      "هَلْ",
+      "المَنْزِلِ؟",
+      "خارِجَ",
+      "هِيَ",
+      "قِطَّتِي؟"
+     ],
+     "answers": [
+      [
+       "هَلْ",
+       "هِيَ",
+       "خارِجَ",
+       "المَنْزِلِ؟"
+      ]
+     ],
+     "explanation": {
+      "en": "هَلْ هِيَ خارِجَ المَنْزِلِ؟ = Is it outside the house?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Listen to the pages, then read them aloud and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "هَا هِيَ!",
+     "lang": "ar",
+     "translation": {
+      "en": "Here it is!"
+     }
+    },
+    {
+     "text": "أَيْنَ قِطَّتِي؟",
+     "lang": "ar",
+     "translation": {
+      "en": "Where is my cat?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0009.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "Is it on top of the cupboard?",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Arabic version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هَلْ هِيَ وَرَاءَ الأَرِيكَةِ؟",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'Is it behind the couch?'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "هَلْ هِيَ فَوْقَ الخِزَانَةِ؟",
+       "lang": "ar"
+      },
+      {
+       "id": "c",
+       "text": "أَيْنَ قِطَّتِي؟",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'Where is my cat?'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "Is it on top of the cupboard? = هَلْ هِيَ فَوْقَ الخِزَانَةِ؟"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "Is it inside the basket?",
+      "lang": "en"
+     },
+     "tiles": [
+      "دَاخِلَ",
+      "هِيَ",
+      "هَلْ",
+      "السَّلَّةِ؟",
+      "هَا"
+     ],
+     "answers": [
+      [
+       "هَلْ",
+       "هِيَ",
+       "دَاخِلَ",
+       "السَّلَّةِ؟"
+      ]
+     ],
+     "explanation": {
+      "en": "هَلْ هِيَ دَاخِلَ السَّلَّةِ؟ = Is it inside the basket?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0009.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "هَا هِيَ!",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "Here it is!",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "أَيْنَ قِطَّتِي؟",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "Where is my cat?",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "هَلْ هِيَ تَحْتَ السَّرِيرِ؟",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "Is it under the bed?",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "هَلْ هِيَ خارِجَ المَنْزِلِ؟",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "Is it outside the house?",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "هَا هِيَ! = Here it is! · أَيْنَ قِطَّتِي؟ = Where is my cat? · هَلْ هِيَ تَحْتَ السَّرِيرِ؟ = Is it under the bed? · هَلْ هِيَ خارِجَ المَنْزِلِ؟ = Is it outside the house?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0009.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "هَلْ هِيَ وَرَاءَ الأَرِيكَةِ؟",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Is it on top of the cupboard?",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'هَلْ هِيَ فَوْقَ الخِزَانَةِ؟'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Is it behind the couch?",
+       "lang": "en"
+      },
+      {
+       "id": "c",
+       "text": "Is it inside the basket?",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'هَلْ هِيَ دَاخِلَ السَّلَّةِ؟'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "هَلْ هِيَ وَرَاءَ الأَرِيكَةِ؟ = Is it behind the couch?"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "Is it next to the bin?",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Arabic version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هَلْ هِيَ بِجَانِبِ حَاوِيَةِ القُمَامَةِ؟",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "هَلْ هِيَ تَحْتَ السَّرِيرِ؟",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'Is it under the bed?'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "هَلْ هِيَ وَرَاءَ الأَرِيكَةِ؟",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'Is it behind the couch?'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Is it next to the bin? = هَلْ هِيَ بِجَانِبِ حَاوِيَةِ القُمَامَةِ؟"
+     }
+    },
+    {
+     "id": "a1-sbc-s0009.a.2",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "هَلْ هِيَ وَرَاءَ الأَرِيكَةِ؟",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Is it under the bed?",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'هَلْ هِيَ تَحْتَ السَّرِيرِ؟'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Is it behind the couch?",
+       "lang": "en"
+      },
+      {
+       "id": "c",
+       "text": "Is it outside the house?",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'هَلْ هِيَ خارِجَ المَنْزِلِ؟'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "هَلْ هِيَ وَرَاءَ الأَرِيكَةِ؟ = Is it behind the couch?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "You read and listened to “أَيْنَ قِطَّتِي؟”, 8 pages."
+    },
+    {
+     "en": "Listen to the story once more without looking at the translation."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Storybooks Canada — Written by: Clare Verbeek, Thembani Dladla, Zanele Buthelezi",
+   "Storybooks Canada — Illustrated by: Bronwen Heath, Ingrid Schechter",
+   "Storybooks Canada — Translated by: Hanadi Traifeh, Maaouia Haj Mabrouk",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://storybookscanada.ca/stories/ar/0009/",
+  "license": "cc-by-nc-3.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Storybooks Canada metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve İngilizce için gözden geçirilmeli. Arapça sayfa sesleri Global ASP gönüllü kayıtlarıdır (global-asp/gasp-audio); kayıt harekesiz metinden yapıldığından harekeli metinle i‘rab sonlarında küçük farklar olabilir."
+ }
+}

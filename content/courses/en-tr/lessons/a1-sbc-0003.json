@@ -1,0 +1,660 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.sbc.s0003",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Story: Okul kıyafetleri (School clothes)"
+ },
+ "objective": {
+  "en": "Listen to, read and understand the Turkish story “Okul kıyafetleri”."
+ },
+ "outcomes": [
+  {
+   "en": "I can follow a short Turkish story by ear and on the page."
+  },
+  {
+   "en": "I can match the story’s sentences with their meaning."
+  }
+ ],
+ "estimatedMinutes": 14,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-tr.a1.sbc.s0002"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Look for words you already know in the story."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "About the story"
+   },
+   "paragraphs": [
+    {
+     "en": "This story comes from Storybooks Canada (storybookscanada.ca), originally from the African Storybook. Read each page first and listen where audio is available, then do the exercises."
+    },
+    {
+     "en": "Written by: Clare Verbeek, Thembani Dladla, Zanele Buthelezi · Illustrated by: Mlungisi Dlamini, Ingrid Schechter · Turkish translation: Nahide Büşra Ertekin · Read by: — · Licence: CC BY-NC 3.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Story: Okul kıyafetleri"
+   },
+   "sentences": [
+    {
+     "id": "a1-sbc-s0003.p02",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu elbise uzun."
+      }
+     ],
+     "translations": {
+      "en": "This dress is long."
+     }
+    },
+    {
+     "id": "a1-sbc-s0003.p03",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu kazak büyük."
+      }
+     ],
+     "translations": {
+      "en": "This jersey is big."
+     }
+    },
+    {
+     "id": "a1-sbc-s0003.p04",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu çanta büyük."
+      }
+     ],
+     "translations": {
+      "en": "This bag is big."
+     }
+    },
+    {
+     "id": "a1-sbc-s0003.p05",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu kemer..."
+      }
+     ],
+     "translations": {
+      "en": "This belt is..."
+     }
+    },
+    {
+     "id": "a1-sbc-s0003.p06",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu şapka küçük."
+      }
+     ],
+     "translations": {
+      "en": "This hat is small."
+     }
+    },
+    {
+     "id": "a1-sbc-s0003.p07",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu çoraplar kısa."
+      }
+     ],
+     "translations": {
+      "en": "The socks are short."
+     }
+    },
+    {
+     "id": "a1-sbc-s0003.p08",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ama bu ayakkabılar yeni."
+      }
+     ],
+     "translations": {
+      "en": "But these shoes are new."
+     }
+    },
+    {
+     "id": "a1-sbc-s0003.p09",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "... çok güzel uydular."
+      }
+     ],
+     "translations": {
+      "en": "... they fit well."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0003.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "Bu kemer...",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu çanta büyük.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'This bag is big.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Bu kemer...",
+       "lang": "tr"
+      },
+      {
+       "id": "c",
+       "text": "Bu kazak büyük.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'This jersey is big.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "Bu kemer... = This belt is..."
+     }
+    },
+    {
+     "id": "a1-sbc-s0003.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "Bu elbise uzun.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu elbise uzun.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bu çoraplar kısa.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'The socks are short.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bu çanta büyük.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'This bag is big.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Bu elbise uzun. = This dress is long."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0003.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Bu kazak büyük.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "This bag is big.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Bu çanta büyük.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "This hat is small.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Bu şapka küçük.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "This jersey is big.",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "Bu kazak büyük. = This jersey is big."
+     }
+    },
+    {
+     "id": "a1-sbc-s0003.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "This bag is big.",
+      "lang": "en"
+     },
+     "tiles": [
+      "büyük.",
+      "çanta",
+      "Bu",
+      "yeni."
+     ],
+     "answers": [
+      [
+       "Bu",
+       "çanta",
+       "büyük."
+      ]
+     ],
+     "explanation": {
+      "en": "Bu çanta büyük. = This bag is big."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Listen to the pages, then read them aloud and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "Bu kemer...",
+     "lang": "tr",
+     "translation": {
+      "en": "This belt is..."
+     }
+    },
+    {
+     "text": "Bu elbise uzun.",
+     "lang": "tr",
+     "translation": {
+      "en": "This dress is long."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0003.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "This hat is small.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Turkish version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu şapka küçük.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bu çanta büyük.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'This bag is big.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "... çok güzel uydular.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: '... they fit well.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "This hat is small. = Bu şapka küçük."
+     }
+    },
+    {
+     "id": "a1-sbc-s0003.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "The socks are short.",
+      "lang": "en"
+     },
+     "tiles": [
+      "kısa.",
+      "uydular.",
+      "Bu",
+      "çoraplar"
+     ],
+     "answers": [
+      [
+       "Bu",
+       "çoraplar",
+       "kısa."
+      ]
+     ],
+     "explanation": {
+      "en": "Bu çoraplar kısa. = The socks are short."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0003.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Bu kemer...",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "This belt is...",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Bu elbise uzun.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "This dress is long.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Bu kazak büyük.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "This jersey is big.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Bu çanta büyük.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "This bag is big.",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Bu kemer... = This belt is... · Bu elbise uzun. = This dress is long. · Bu kazak büyük. = This jersey is big. · Bu çanta büyük. = This bag is big."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0003.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "... çok güzel uydular.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "This belt is...",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Bu kemer...'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "This jersey is big.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Bu kazak büyük.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "... they fit well.",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "... çok güzel uydular. = ... they fit well."
+     }
+    },
+    {
+     "id": "a1-sbc-s0003.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "But these shoes are new.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Turkish version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu kazak büyük.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'This jersey is big.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Ama bu ayakkabılar yeni.",
+       "lang": "tr"
+      },
+      {
+       "id": "c",
+       "text": "Bu şapka küçük.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'This hat is small.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "But these shoes are new. = Ama bu ayakkabılar yeni."
+     }
+    },
+    {
+     "id": "a1-sbc-s0003.a.2",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Bu çanta büyük.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "But these shoes are new.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Ama bu ayakkabılar yeni.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "This bag is big.",
+       "lang": "en"
+      },
+      {
+       "id": "c",
+       "text": "This dress is long.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Bu elbise uzun.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "Bu çanta büyük. = This bag is big."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "You read and listened to “Okul kıyafetleri”, 8 pages."
+    },
+    {
+     "en": "Listen to the story once more without looking at the translation."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Storybooks Canada — Written by: Clare Verbeek, Thembani Dladla, Zanele Buthelezi",
+   "Storybooks Canada — Illustrated by: Mlungisi Dlamini, Ingrid Schechter",
+   "Storybooks Canada — Translated by: Nahide Büşra Ertekin",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://storybookscanada.ca/stories/tr/0003/",
+  "license": "cc-by-nc-3.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Storybooks Canada metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve İngilizce için gözden geçirilmeli."
+ }
+}

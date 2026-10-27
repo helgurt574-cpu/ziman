@@ -42,12 +42,13 @@ export default defineConfig({
         // Sesler (~80 MB) ilk kurulumda indirilmez: çalındıkça önbelleğe girer; Ayarlar'dan hepsi indirilebilir.
         globPatterns: ['**/*.{js,css,html,svg,woff2,woff,json,webp,png}'],
         runtimeCaching: [{
-          urlPattern: ({ url }) => /\/audio\/[a-z]+\/[0-9a-f]+\.(mp3|ogg)$/.test(url.pathname),
+          urlPattern: ({ url }) => /\/audio\/([a-z]+\/[0-9a-f]+|(lida|sbc)\/[a-z]+\/[0-9]+-[0-9]+)\.(mp3|ogg)$/.test(url.pathname),
           handler: 'CacheFirst',
           options: { cacheName: 'ziman-audio' },
         }],
-        // İçerik şimdilik JS paketine gömülü (~7 MB); sınır aşılırsa uygulama sessizce çevrimdışı çalışmaz
-        maximumFileSizeToCacheInBytes: 24 * 1024 * 1024,
+        // İçerik şimdilik tek JS parçasına gömülü (~26 MB, sıkıştırılmış aktarımda birkaç MB);
+        // sınır aşılırsa derleme durur. Kalıcı çözüm: kurs başına tembel yükleme (DEVAM.md).
+        maximumFileSizeToCacheInBytes: 48 * 1024 * 1024,
         navigateFallback: 'index.html',
         // Yeni sürüm beklemeden etkinleşsin; açık sayfa bellekteki sürümle devam eder,
         // yeni içerik bir sonraki açılışta gelir.

@@ -1,0 +1,628 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a2.lida.s0024",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "ar": "قصة: What sort of music do you like? (ما هو نوع الموسيقى المفضل لديك؟)"
+ },
+ "objective": {
+  "ar": "الاستماع إلى القصة «What sort of music do you like?» باللغة الإنجليزية وقراءتها وفهمها."
+ },
+ "outcomes": [
+  {
+   "ar": "أفهم قصة قصيرة باللغة الإنجليزية سماعًا وقراءةً."
+  },
+  {
+   "ar": "أطابق جمل القصة مع معانيها."
+  }
+ ],
+ "estimatedMinutes": 13,
+ "difficulty": 3,
+ "prerequisites": [
+  "ar-en.a2.lida.s0017"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ابحث في القصة عن كلمات تعرفها."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "عن القصة"
+   },
+   "paragraphs": [
+    {
+     "ar": "هذه القصة من مشروع LIDA Stories (lidastories.net). الصوت ليس اصطناعيًا: قرأ القصةَ متحدثٌ أصلي. استمع إلى كل صفحة واقرأها أولًا، ثم انتقل إلى التمارين."
+    },
+    {
+     "ar": "تأليف: Espen Stranger-Johannessen · رسوم: Sara Rumen Krotev · الترجمة إلى الإنجليزية: — · قراءة: Pip Hardy · الترخيص: CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "القصة: What sort of music do you like?"
+   },
+   "sentences": [
+    {
+     "id": "a2-lida-s0024.p02",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Tulima loves music. She listens to it every day."
+      }
+     ],
+     "translations": {
+      "ar": "توليما تحب الموسيقى. إنها تستمع للموسيقى كل يوم."
+     }
+    },
+    {
+     "id": "a2-lida-s0024.p03",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Her friends Carlos and Anita also like music."
+      }
+     ],
+     "translations": {
+      "ar": "أصدقائها كارلوس وأنيتا يحبان الموسيقى أيضاً."
+     }
+    },
+    {
+     "id": "a2-lida-s0024.p04",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "“Tulima, what sort of music do you like?” asks Carlos."
+      }
+     ],
+     "translations": {
+      "ar": "“توليما، ما هو نوع الموسيقى المفضل لديكِ؟” يسأل كارلوس."
+     }
+    },
+    {
+     "id": "a2-lida-s0024.p05",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "“I like Western music, but I prefer music from my country, Ethiopia.”"
+      }
+     ],
+     "translations": {
+      "ar": "“أحب الموسيقى الشرقية، ولكنني أفضل الموسيقى المحلية لبلدي إثيوبيا.”"
+     }
+    },
+    {
+     "id": "a2-lida-s0024.p06",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "“I come from Colombia. I only listen to salsa. It’s great for dancing,” says Carlos."
+      }
+     ],
+     "translations": {
+      "ar": "“أنا من كولومبيا. وأستمع فقط لموسيقى السالسا. إنها رائعة للرقص” يقول كارلوس."
+     }
+    },
+    {
+     "id": "a2-lida-s0024.p07",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Anita says, “I like romantic songs and music that makes me happy.”"
+      }
+     ],
+     "translations": {
+      "ar": "أنيتا تقول، “أنا أحب الأغاني والموسيقى الرومانسية فهي تجعلني سعيدة.”"
+     }
+    },
+    {
+     "id": "a2-lida-s0024.p08",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "What sort of music do you like?"
+      }
+     ],
+     "translations": {
+      "ar": "ما هو نوع الموسيقى المفضل لديك؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "a2-lida-s0024.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي صفحة هذه؟"
+     },
+     "audio": {
+      "text": "What sort of music do you like?",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "What sort of music do you like?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "“Tulima, what sort of music do you like?” asks Carlos.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“توليما، ما هو نوع الموسيقى المفضل لديكِ؟” يسأل كارلوس.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "“I come from Colombia. I only listen to salsa. It’s great for dancing,” says Carlos.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“أنا من كولومبيا. وأستمع فقط لموسيقى السالسا. إنها رائعة للرقص” يقول كارلوس.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "What sort of music do you like? = ما هو نوع الموسيقى المفضل لديك؟"
+     }
+    },
+    {
+     "id": "a2-lida-s0024.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي صفحة هذه؟"
+     },
+     "audio": {
+      "text": "Her friends Carlos and Anita also like music.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Her friends Carlos and Anita also like music.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "“I like Western music, but I prefer music from my country, Ethiopia.”",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“أحب الموسيقى الشرقية، ولكنني أفضل الموسيقى المحلية لبلدي إثيوبيا.”'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "“I come from Colombia. I only listen to salsa. It’s great for dancing,” says Carlos.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“أنا من كولومبيا. وأستمع فقط لموسيقى السالسا. إنها رائعة للرقص” يقول كارلوس.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Her friends Carlos and Anita also like music. = أصدقائها كارلوس وأنيتا يحبان الموسيقى أيضاً."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة"
+   },
+   "exercises": [
+    {
+     "id": "a2-lida-s0024.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Tulima loves music. She listens to it every day.",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أصدقائها كارلوس وأنيتا يحبان الموسيقى أيضاً.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: 'Her friends Carlos and Anita also like music.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "“أنا من كولومبيا. وأستمع فقط لموسيقى السالسا. إنها رائعة للرقص” يقول كارلوس.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: '“I come from Colombia. I only listen to salsa. It’s great for dancing,” says Carlos.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "توليما تحب الموسيقى. إنها تستمع للموسيقى كل يوم.",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "ar": "Tulima loves music. She listens to it every day. = توليما تحب الموسيقى. إنها تستمع للموسيقى كل يوم."
+     }
+    },
+    {
+     "id": "a2-lida-s0024.read.1",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "“Tulima, what sort of music do you like?” asks Carlos.",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "“أحب الموسيقى الشرقية، ولكنني أفضل الموسيقى المحلية لبلدي إثيوبيا.”",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: '“I like Western music, but I prefer music from my country, Ethiopia.”'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "ما هو نوع الموسيقى المفضل لديك؟",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: 'What sort of music do you like?'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "“توليما، ما هو نوع الموسيقى المفضل لديكِ؟” يسأل كارلوس.",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "ar": "“Tulima, what sort of music do you like?” asks Carlos. = “توليما، ما هو نوع الموسيقى المفضل لديكِ؟” يسأل كارلوس."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "استمع إلى الصفحات، ثم اقرأها بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "What sort of music do you like?",
+     "lang": "en",
+     "translation": {
+      "ar": "ما هو نوع الموسيقى المفضل لديك؟"
+     }
+    },
+    {
+     "text": "Her friends Carlos and Anita also like music.",
+     "lang": "en",
+     "translation": {
+      "ar": "أصدقائها كارلوس وأنيتا يحبان الموسيقى أيضاً."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية"
+   },
+   "exercises": [
+    {
+     "id": "a2-lida-s0024.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "أنيتا تقول، “أنا أحب الأغاني والموسيقى الرومانسية فهي تجعلني سعيدة.”",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أيّها باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "“I like Western music, but I prefer music from my country, Ethiopia.”",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“أحب الموسيقى الشرقية، ولكنني أفضل الموسيقى المحلية لبلدي إثيوبيا.”'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Her friends Carlos and Anita also like music.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'أصدقائها كارلوس وأنيتا يحبان الموسيقى أيضاً.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Anita says, “I like romantic songs and music that makes me happy.”",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "ar": "أنيتا تقول، “أنا أحب الأغاني والموسيقى الرومانسية فهي تجعلني سعيدة.” = Anita says, “I like romantic songs and music that makes me happy.”"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "a2-lida-s0024.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "What sort of music do you like?",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ما هو نوع الموسيقى المفضل لديك؟",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Her friends Carlos and Anita also like music.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "أصدقائها كارلوس وأنيتا يحبان الموسيقى أيضاً.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Tulima loves music. She listens to it every day.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "توليما تحب الموسيقى. إنها تستمع للموسيقى كل يوم.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "“Tulima, what sort of music do you like?” asks Carlos.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "“توليما، ما هو نوع الموسيقى المفضل لديكِ؟” يسأل كارلوس.",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "What sort of music do you like? = ما هو نوع الموسيقى المفضل لديك؟ · Her friends Carlos and Anita also like music. = أصدقائها كارلوس وأنيتا يحبان الموسيقى أيضاً. · Tulima loves music. She listens to it every day. = توليما تحب الموسيقى. إنها تستمع للموسيقى كل يوم. · “Tulima, what sort of music do you like?” asks Carlos. = “توليما، ما هو نوع الموسيقى المفضل لديكِ؟” يسأل كارلوس."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "a2-lida-s0024.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "“I like Western music, but I prefer music from my country, Ethiopia.”",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "“أحب الموسيقى الشرقية، ولكنني أفضل الموسيقى المحلية لبلدي إثيوبيا.”",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "“توليما، ما هو نوع الموسيقى المفضل لديكِ؟” يسأل كارلوس.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: '“Tulima, what sort of music do you like?” asks Carlos.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "توليما تحب الموسيقى. إنها تستمع للموسيقى كل يوم.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: 'Tulima loves music. She listens to it every day.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "“I like Western music, but I prefer music from my country, Ethiopia.” = “أحب الموسيقى الشرقية، ولكنني أفضل الموسيقى المحلية لبلدي إثيوبيا.”"
+     }
+    },
+    {
+     "id": "a2-lida-s0024.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "“أنا من كولومبيا. وأستمع فقط لموسيقى السالسا. إنها رائعة للرقص” يقول كارلوس.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أيّها باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "“I come from Colombia. I only listen to salsa. It’s great for dancing,” says Carlos.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "“I like Western music, but I prefer music from my country, Ethiopia.”",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“أحب الموسيقى الشرقية، ولكنني أفضل الموسيقى المحلية لبلدي إثيوبيا.”'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "What sort of music do you like?",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'ما هو نوع الموسيقى المفضل لديك؟'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "“أنا من كولومبيا. وأستمع فقط لموسيقى السالسا. إنها رائعة للرقص” يقول كارلوس. = “I come from Colombia. I only listen to salsa. It’s great for dancing,” says Carlos."
+     }
+    },
+    {
+     "id": "a2-lida-s0024.a.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي صفحة هذه؟"
+     },
+     "audio": {
+      "text": "“Tulima, what sort of music do you like?” asks Carlos.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "What sort of music do you like?",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'ما هو نوع الموسيقى المفضل لديك؟'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "“I come from Colombia. I only listen to salsa. It’s great for dancing,” says Carlos.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“أنا من كولومبيا. وأستمع فقط لموسيقى السالسا. إنها رائعة للرقص” يقول كارلوس.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "“Tulima, what sort of music do you like?” asks Carlos.",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "ar": "“Tulima, what sort of music do you like?” asks Carlos. = “توليما، ما هو نوع الموسيقى المفضل لديكِ؟” يسأل كارلوس."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص"
+   },
+   "points": [
+    {
+     "ar": "قرأت قصة «What sort of music do you like?» واستمعت إليها (7 صفحات)."
+    },
+    {
+     "ar": "استمع إلى القصة مرة أخرى دون النظر إلى الترجمة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "LIDA Stories — Written by: Espen Stranger-Johannessen",
+   "LIDA Stories — Illustrated by: Sara Rumen Krotev",
+   "LIDA Stories — Read by: Pip Hardy",
+   "LIDA Stories — العربية translation: Zahraa",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://lidastories.net/uk/stories/en/0024/",
+  "license": "cc-by-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "LIDA Stories metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve Arapça için gözden geçirilmeli."
+ }
+}

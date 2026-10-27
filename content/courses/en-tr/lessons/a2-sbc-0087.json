@@ -1,0 +1,640 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a2.sbc.s0087",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "en": "Story: Okumayı seviyorum! (I like to read!)"
+ },
+ "objective": {
+  "en": "Listen to, read and understand the Turkish story “Okumayı seviyorum!”."
+ },
+ "outcomes": [
+  {
+   "en": "I can follow a short Turkish story by ear and on the page."
+  },
+  {
+   "en": "I can match the story’s sentences with their meaning."
+  }
+ ],
+ "estimatedMinutes": 12,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.a2.sbc.s0030"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Look for words you already know in the story."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "About the story"
+   },
+   "paragraphs": [
+    {
+     "en": "This story comes from Storybooks Canada (storybookscanada.ca), originally from the African Storybook. Read each page first and listen where audio is available, then do the exercises."
+    },
+    {
+     "en": "Written by: Letta Machoga · Illustrated by: Wiehan de Jager · Turkish translation: Nahide Büşra Ertekin · Read by: — · Licence: CC BY 3.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Story: Okumayı seviyorum!"
+   },
+   "sentences": [
+    {
+     "id": "a2-sbc-s0087.p02",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Okumayı seviyorum."
+      }
+     ],
+     "translations": {
+      "en": "I like to read."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.p03",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kime okuyabilirim?"
+      }
+     ],
+     "translations": {
+      "en": "Who can I read to?"
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.p04",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kız kardeşim uyuyor."
+      }
+     ],
+     "translations": {
+      "en": "My sister is asleep."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.p06",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Annem ve büyükannem meşguller."
+      }
+     ],
+     "translations": {
+      "en": "My mother and grandmother are busy."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.p08",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Babam ve büyükbabam meşguller."
+      }
+     ],
+     "translations": {
+      "en": "My father and grandfather are busy."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.p09",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kime okuyabilirim? Kendime okuyabilirim!"
+      }
+     ],
+     "translations": {
+      "en": "Who can I read to? I can read to myself!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a2-sbc-s0087.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "Okumayı seviyorum.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Kime okuyabilirim? Kendime okuyabilirim!",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'Who can I read to? I can read to myself!'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Okumayı seviyorum.",
+       "lang": "tr"
+      },
+      {
+       "id": "c",
+       "text": "Babam ve büyükbabam meşguller.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'My father and grandfather are busy.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "Okumayı seviyorum. = I like to read."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "Kime okuyabilirim?",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Babam ve büyükbabam meşguller.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'My father and grandfather are busy.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Kime okuyabilirim?",
+       "lang": "tr"
+      },
+      {
+       "id": "c",
+       "text": "Kime okuyabilirim? Kendime okuyabilirim!",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'Who can I read to? I can read to myself!'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "Kime okuyabilirim? = Who can I read to?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading"
+   },
+   "exercises": [
+    {
+     "id": "a2-sbc-s0087.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Kız kardeşim uyuyor.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "My sister is asleep.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "My father and grandfather are busy.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Babam ve büyükbabam meşguller.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Who can I read to?",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Kime okuyabilirim?'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Kız kardeşim uyuyor. = My sister is asleep."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "My mother and grandmother are busy.",
+      "lang": "en"
+     },
+     "tiles": [
+      "büyükannem",
+      "büyükbabam",
+      "meşguller.",
+      "Annem",
+      "ve"
+     ],
+     "answers": [
+      [
+       "Annem",
+       "ve",
+       "büyükannem",
+       "meşguller."
+      ]
+     ],
+     "explanation": {
+      "en": "Annem ve büyükannem meşguller. = My mother and grandmother are busy."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Listen to the pages, then read them aloud and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "Okumayı seviyorum.",
+     "lang": "tr",
+     "translation": {
+      "en": "I like to read."
+     }
+    },
+    {
+     "text": "Kime okuyabilirim?",
+     "lang": "tr",
+     "translation": {
+      "en": "Who can I read to?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a2-sbc-s0087.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "My father and grandfather are busy.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Turkish version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Kız kardeşim uyuyor.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'My sister is asleep.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Babam ve büyükbabam meşguller.",
+       "lang": "tr"
+      },
+      {
+       "id": "c",
+       "text": "Okumayı seviyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'I like to read.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "My father and grandfather are busy. = Babam ve büyükbabam meşguller."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "Who can I read to? I can read to myself!",
+      "lang": "en"
+     },
+     "tiles": [
+      "Annem",
+      "Kime",
+      "okuyabilirim!",
+      "okuyabilirim?",
+      "Kendime"
+     ],
+     "answers": [
+      [
+       "Kime",
+       "okuyabilirim?",
+       "Kendime",
+       "okuyabilirim!"
+      ]
+     ],
+     "explanation": {
+      "en": "Kime okuyabilirim? Kendime okuyabilirim! = Who can I read to? I can read to myself!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "a2-sbc-s0087.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Okumayı seviyorum.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "I like to read.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Kime okuyabilirim?",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "Who can I read to?",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Kız kardeşim uyuyor.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "My sister is asleep.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Annem ve büyükannem meşguller.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "My mother and grandmother are busy.",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Okumayı seviyorum. = I like to read. · Kime okuyabilirim? = Who can I read to? · Kız kardeşim uyuyor. = My sister is asleep. · Annem ve büyükannem meşguller. = My mother and grandmother are busy."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a2-sbc-s0087.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Babam ve büyükbabam meşguller.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "My mother and grandmother are busy.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Annem ve büyükannem meşguller.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Who can I read to?",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Kime okuyabilirim?'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "My father and grandfather are busy.",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "Babam ve büyükbabam meşguller. = My father and grandfather are busy."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "I like to read.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Turkish version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Okumayı seviyorum.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Babam ve büyükbabam meşguller.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'My father and grandfather are busy.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Kime okuyabilirim? Kendime okuyabilirim!",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'Who can I read to? I can read to myself!'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "I like to read. = Okumayı seviyorum."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.a.2",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Kız kardeşim uyuyor.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Who can I read to?",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Kime okuyabilirim?'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "I like to read.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Okumayı seviyorum.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "My sister is asleep.",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "Kız kardeşim uyuyor. = My sister is asleep."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "You read and listened to “Okumayı seviyorum!”, 6 pages."
+    },
+    {
+     "en": "Listen to the story once more without looking at the translation."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Storybooks Canada — Written by: Letta Machoga",
+   "Storybooks Canada — Illustrated by: Wiehan de Jager",
+   "Storybooks Canada — Translated by: Nahide Büşra Ertekin",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://storybookscanada.ca/stories/tr/0087/",
+  "license": "cc-by-3.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Storybooks Canada metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve İngilizce için gözden geçirilmeli."
+ }
+}

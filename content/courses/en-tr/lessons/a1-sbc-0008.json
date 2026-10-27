@@ -1,0 +1,658 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.sbc.s0008",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Story: Ne yapıyorsun? (What are you doing?)"
+ },
+ "objective": {
+  "en": "Listen to, read and understand the Turkish story “Ne yapıyorsun?”."
+ },
+ "outcomes": [
+  {
+   "en": "I can follow a short Turkish story by ear and on the page."
+  },
+  {
+   "en": "I can match the story’s sentences with their meaning."
+  }
+ ],
+ "estimatedMinutes": 14,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-tr.a1.sbc.s0003"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Look for words you already know in the story."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "About the story"
+   },
+   "paragraphs": [
+    {
+     "en": "This story comes from Storybooks Canada (storybookscanada.ca), originally from the African Storybook. Read each page first and listen where audio is available, then do the exercises."
+    },
+    {
+     "en": "Written by: Nina Orange · Illustrated by: Wiehan de Jager · Turkish translation: Nahide Büşra Ertekin · Read by: — · Licence: CC BY 3.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Story: Ne yapıyorsun?"
+   },
+   "sentences": [
+    {
+     "id": "a1-sbc-s0008.p02",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ben şarkı söylüyorum."
+      }
+     ],
+     "translations": {
+      "en": "I am singing."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.p03",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "O sallanıyor."
+      }
+     ],
+     "translations": {
+      "en": "She is waving."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.p04",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ben el çırpıyorum."
+      }
+     ],
+     "translations": {
+      "en": "I am clapping."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.p05",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "O geriniyor."
+      }
+     ],
+     "translations": {
+      "en": "She is stretching."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.p06",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "O sesleniyor."
+      }
+     ],
+     "translations": {
+      "en": "He is calling."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.p07",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ben karşılık veriyorum."
+      }
+     ],
+     "translations": {
+      "en": "I am answering."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.p08",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "O dinliyor."
+      }
+     ],
+     "translations": {
+      "en": "She is listening."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.p09",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Sen ne yapıyorsun?"
+      }
+     ],
+     "translations": {
+      "en": "What are you doing?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0008.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "O dinliyor.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "O sallanıyor.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'She is waving.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "O dinliyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "c",
+       "text": "Ben karşılık veriyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'I am answering.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "O dinliyor. = She is listening."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "O geriniyor.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Sen ne yapıyorsun?",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'What are you doing?'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "O geriniyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "c",
+       "text": "O dinliyor.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'She is listening.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "O geriniyor. = She is stretching."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0008.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "O sallanıyor.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I am clapping.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Ben el çırpıyorum.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "She is waving.",
+       "lang": "en"
+      },
+      {
+       "id": "c",
+       "text": "She is listening.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'O dinliyor.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "O sallanıyor. = She is waving."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "He is calling.",
+      "lang": "en"
+     },
+     "tiles": [
+      "sallanıyor.",
+      "O",
+      "sesleniyor."
+     ],
+     "answers": [
+      [
+       "O",
+       "sesleniyor."
+      ]
+     ],
+     "explanation": {
+      "en": "O sesleniyor. = He is calling."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Listen to the pages, then read them aloud and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "O dinliyor.",
+     "lang": "tr",
+     "translation": {
+      "en": "She is listening."
+     }
+    },
+    {
+     "text": "O geriniyor.",
+     "lang": "tr",
+     "translation": {
+      "en": "She is stretching."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0008.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "I am clapping.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Turkish version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ben karşılık veriyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'I am answering.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Ben el çırpıyorum.",
+       "lang": "tr"
+      },
+      {
+       "id": "c",
+       "text": "O sallanıyor.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'She is waving.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "I am clapping. = Ben el çırpıyorum."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "What are you doing?",
+      "lang": "en"
+     },
+     "tiles": [
+      "ne",
+      "Sen",
+      "yapıyorsun?",
+      "O"
+     ],
+     "answers": [
+      [
+       "Sen",
+       "ne",
+       "yapıyorsun?"
+      ]
+     ],
+     "explanation": {
+      "en": "Sen ne yapıyorsun? = What are you doing?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0008.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "O dinliyor.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "She is listening.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "O geriniyor.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "She is stretching.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "O sallanıyor.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "She is waving.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "O sesleniyor.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "He is calling.",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "O dinliyor. = She is listening. · O geriniyor. = She is stretching. · O sallanıyor. = She is waving. · O sesleniyor. = He is calling."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0008.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Ben şarkı söylüyorum.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "She is stretching.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'O geriniyor.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "I am answering.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Ben karşılık veriyorum.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "I am singing.",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "Ben şarkı söylüyorum. = I am singing."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "I am answering.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Turkish version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "O sesleniyor.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'He is calling.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Ben karşılık veriyorum.",
+       "lang": "tr"
+      },
+      {
+       "id": "c",
+       "text": "Ben şarkı söylüyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'I am singing.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "I am answering. = Ben karşılık veriyorum."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.a.2",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Sen ne yapıyorsun?",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "What are you doing?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I am singing.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Ben şarkı söylüyorum.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "I am answering.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Ben karşılık veriyorum.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Sen ne yapıyorsun? = What are you doing?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "You read and listened to “Ne yapıyorsun?”, 8 pages."
+    },
+    {
+     "en": "Listen to the story once more without looking at the translation."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Storybooks Canada — Written by: Nina Orange",
+   "Storybooks Canada — Illustrated by: Wiehan de Jager",
+   "Storybooks Canada — Translated by: Nahide Büşra Ertekin",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://storybookscanada.ca/stories/tr/0008/",
+  "license": "cc-by-3.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Storybooks Canada metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve İngilizce için gözden geçirilmeli."
+ }
+}

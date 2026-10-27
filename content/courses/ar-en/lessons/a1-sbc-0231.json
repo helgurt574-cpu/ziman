@@ -1,0 +1,662 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a1.sbc.s0231",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "قصة: Weather book (كِتَابُ الطَّقْسِ)"
+ },
+ "objective": {
+  "ar": "الاستماع إلى القصة «Weather book» باللغة الإنجليزية وقراءتها وفهمها."
+ },
+ "outcomes": [
+  {
+   "ar": "أفهم قصة قصيرة باللغة الإنجليزية سماعًا وقراءةً."
+  },
+  {
+   "ar": "أطابق جمل القصة مع معانيها."
+  }
+ ],
+ "estimatedMinutes": 14,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-en.a1.sbc.s0120"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ابحث في القصة عن كلمات تعرفها."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "عن القصة"
+   },
+   "paragraphs": [
+    {
+     "ar": "هذه القصة من مشروع Storybooks Canada (storybookscanada.ca)، وأصلها من African Storybook. اقرأ كل صفحة أولًا واستمع إليها إن توفّر الصوت، ثم انتقل إلى التمارين."
+    },
+    {
+     "ar": "تأليف: Clare Verbeek, Thembani Dladla, Zanele Buthelezi · رسوم: Sandra McDougall, Ingrid Schechter · الترجمة إلى الإنجليزية: — · قراءة: — · الترخيص: CC BY-NC 3.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "القصة: Weather book"
+   },
+   "sentences": [
+    {
+     "id": "a1-sbc-s0231.p02",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "It is dry."
+      }
+     ],
+     "translations": {
+      "ar": "إنَّهُ جَافٌّ."
+     }
+    },
+    {
+     "id": "a1-sbc-s0231.p03",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The sun is hot."
+      }
+     ],
+     "translations": {
+      "ar": "الشَّمْسُ حَارَّةٌ."
+     }
+    },
+    {
+     "id": "a1-sbc-s0231.p04",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "It is windy."
+      }
+     ],
+     "translations": {
+      "ar": "الرِّيَاحُ قَوِيَّةٌ."
+     }
+    },
+    {
+     "id": "a1-sbc-s0231.p05",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "It is cloudy."
+      }
+     ],
+     "translations": {
+      "ar": "إِنَّهُ غَائِمٌ."
+     }
+    },
+    {
+     "id": "a1-sbc-s0231.p06",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "It is cold."
+      }
+     ],
+     "translations": {
+      "ar": "إنَّهُ بَارِدٌ."
+     }
+    },
+    {
+     "id": "a1-sbc-s0231.p07",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "It is raining."
+      }
+     ],
+     "translations": {
+      "ar": "إنَّهُ مَاطِرٌ."
+     }
+    },
+    {
+     "id": "a1-sbc-s0231.p08",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "There is thunder."
+      }
+     ],
+     "translations": {
+      "ar": "هُنَاكَ رَعْدٌ."
+     }
+    },
+    {
+     "id": "a1-sbc-s0231.p09",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I see a rainbow."
+      }
+     ],
+     "translations": {
+      "ar": "أَنَا أَرَى قَوْسَ قُزَحٍ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0231.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي صفحة هذه؟"
+     },
+     "audio": {
+      "text": "It is dry.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "It is raining.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'إنَّهُ مَاطِرٌ.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "I see a rainbow.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'أَنَا أَرَى قَوْسَ قُزَحٍ.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "It is dry.",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "ar": "It is dry. = إنَّهُ جَافٌّ."
+     }
+    },
+    {
+     "id": "a1-sbc-s0231.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي صفحة هذه؟"
+     },
+     "audio": {
+      "text": "It is cold.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "It is cold.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "The sun is hot.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'الشَّمْسُ حَارَّةٌ.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "It is cloudy.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'إِنَّهُ غَائِمٌ.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "It is cold. = إنَّهُ بَارِدٌ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0231.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "It is windy.",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "إنَّهُ جَافٌّ.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: 'It is dry.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "الرِّيَاحُ قَوِيَّةٌ.",
+       "lang": "ar"
+      },
+      {
+       "id": "c",
+       "text": "إِنَّهُ غَائِمٌ.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: 'It is cloudy.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "ar": "It is windy. = الرِّيَاحُ قَوِيَّةٌ."
+     }
+    },
+    {
+     "id": "a1-sbc-s0231.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "إِنَّهُ غَائِمٌ.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "It",
+      "is",
+      "cloudy.",
+      "sun"
+     ],
+     "answers": [
+      [
+       "It",
+       "is",
+       "cloudy."
+      ]
+     ],
+     "explanation": {
+      "ar": "It is cloudy. = إِنَّهُ غَائِمٌ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "استمع إلى الصفحات، ثم اقرأها بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "It is dry.",
+     "lang": "en",
+     "translation": {
+      "ar": "إنَّهُ جَافٌّ."
+     }
+    },
+    {
+     "text": "It is cold.",
+     "lang": "en",
+     "translation": {
+      "ar": "إنَّهُ بَارِدٌ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0231.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "إنَّهُ مَاطِرٌ.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أيّها باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "The sun is hot.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'الشَّمْسُ حَارَّةٌ.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "It is cold.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'إنَّهُ بَارِدٌ.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "It is raining.",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "ar": "إنَّهُ مَاطِرٌ. = It is raining."
+     }
+    },
+    {
+     "id": "a1-sbc-s0231.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "الشَّمْسُ حَارَّةٌ.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "is",
+      "sun",
+      "The",
+      "thunder.",
+      "hot."
+     ],
+     "answers": [
+      [
+       "The",
+       "sun",
+       "is",
+       "hot."
+      ]
+     ],
+     "explanation": {
+      "ar": "The sun is hot. = الشَّمْسُ حَارَّةٌ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0231.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "It is dry.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "إنَّهُ جَافٌّ.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "It is cold.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "إنَّهُ بَارِدٌ.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "It is windy.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "الرِّيَاحُ قَوِيَّةٌ.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "It is cloudy.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "إِنَّهُ غَائِمٌ.",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "It is dry. = إنَّهُ جَافٌّ. · It is cold. = إنَّهُ بَارِدٌ. · It is windy. = الرِّيَاحُ قَوِيَّةٌ. · It is cloudy. = إِنَّهُ غَائِمٌ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0231.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "I see a rainbow.",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الشَّمْسُ حَارَّةٌ.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: 'The sun is hot.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "الرِّيَاحُ قَوِيَّةٌ.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: 'It is windy.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَنَا أَرَى قَوْسَ قُزَحٍ.",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "ar": "I see a rainbow. = أَنَا أَرَى قَوْسَ قُزَحٍ."
+     }
+    },
+    {
+     "id": "a1-sbc-s0231.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "هُنَاكَ رَعْدٌ.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أيّها باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "It is cold.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'إنَّهُ بَارِدٌ.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "It is raining.",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'إنَّهُ مَاطِرٌ.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "There is thunder.",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "ar": "هُنَاكَ رَعْدٌ. = There is thunder."
+     }
+    },
+    {
+     "id": "a1-sbc-s0231.a.2",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "It is raining.",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَنَا أَرَى قَوْسَ قُزَحٍ.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: 'I see a rainbow.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "إنَّهُ جَافٌّ.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: 'It is dry.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "إنَّهُ مَاطِرٌ.",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "ar": "It is raining. = إنَّهُ مَاطِرٌ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص"
+   },
+   "points": [
+    {
+     "ar": "قرأت قصة «Weather book» واستمعت إليها (8 صفحات)."
+    },
+    {
+     "ar": "استمع إلى القصة مرة أخرى دون النظر إلى الترجمة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Storybooks Canada — Written by: Clare Verbeek, Thembani Dladla, Zanele Buthelezi",
+   "Storybooks Canada — Illustrated by: Sandra McDougall, Ingrid Schechter",
+   "Storybooks Canada — Arabic translation: Heba Tesheh, Maaouia Haj Mabrouk",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://storybookscanada.ca/stories/en/0231/",
+  "license": "cc-by-nc-3.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Storybooks Canada metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve Arapça için gözden geçirilmeli. Arapça sayfa sesleri Global ASP gönüllü kayıtlarıdır (global-asp/gasp-audio); kayıt harekesiz metinden yapıldığından harekeli metinle i‘rab sonlarında küçük farklar olabilir."
+ }
+}

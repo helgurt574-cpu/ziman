@@ -1,0 +1,658 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-tr.a1.lida.s0018",
+ "courseId": "ar-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "قصة: Yemek (الطعام)"
+ },
+ "objective": {
+  "ar": "الاستماع إلى القصة «Yemek» باللغة التركية وقراءتها وفهمها."
+ },
+ "outcomes": [
+  {
+   "ar": "أفهم قصة قصيرة باللغة التركية سماعًا وقراءةً."
+  },
+  {
+   "ar": "أطابق جمل القصة مع معانيها."
+  }
+ ],
+ "estimatedMinutes": 13,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-tr.a1.lida.s0010"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ابحث في القصة عن كلمات تعرفها."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "عن القصة"
+   },
+   "paragraphs": [
+    {
+     "ar": "هذه القصة من مشروع LIDA Stories (lidastories.net). الصوت ليس اصطناعيًا: قرأ القصةَ متحدثٌ أصلي. استمع إلى كل صفحة واقرأها أولًا، ثم انتقل إلى التمارين."
+    },
+    {
+     "ar": "تأليف: Espen Stranger-Johannessen · رسوم: Sara Sahar Haidari · الترجمة إلى التركية: Elif İçel · قراءة: Reyhan Klç · الترخيص: CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "القصة: Yemek"
+   },
+   "sentences": [
+    {
+     "id": "a1-lida-s0018.p02",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "O lezzetli bir pizza yiyor."
+      }
+     ],
+     "translations": {
+      "ar": "هو يتناول البيتزا. إنها لذيذة."
+     }
+    },
+    {
+     "id": "a1-lida-s0018.p03",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "O baharatlı bir tavuk yiyor."
+      }
+     ],
+     "translations": {
+      "ar": "إنها تأكل الدجاج. إنه حار."
+     }
+    },
+    {
+     "id": "a1-lida-s0018.p04",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "O her gün pilav yiyor."
+      }
+     ],
+     "translations": {
+      "ar": "هو يأكل الأرز كل يوم."
+     }
+    },
+    {
+     "id": "a1-lida-s0018.p05",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "O sebze yemeyi seviyor."
+      }
+     ],
+     "translations": {
+      "ar": "هي تحب الخضروات."
+     }
+    },
+    {
+     "id": "a1-lida-s0018.p06",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hiç et yemiyor. O bir vejetaryen."
+      }
+     ],
+     "translations": {
+      "ar": "هي لا تأكل اللحوم. إنها نباتية."
+     }
+    },
+    {
+     "id": "a1-lida-s0018.p07",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "O yer fıstığı yemiyor çünkü alerjisi var."
+      }
+     ],
+     "translations": {
+      "ar": "هو لا يأكل الفستق. لديه حساسية تجاهه."
+     }
+    },
+    {
+     "id": "a1-lida-s0018.p08",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Yemek pişiriyorlar. Çok güzel kokuyor!"
+      }
+     ],
+     "translations": {
+      "ar": "إنهم يطبخون. الرائحة زكية!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0018.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي صفحة هذه؟"
+     },
+     "audio": {
+      "text": "O her gün pilav yiyor.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "O her gün pilav yiyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "O baharatlı bir tavuk yiyor.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'إنها تأكل الدجاج. إنه حار.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "O yer fıstığı yemiyor çünkü alerjisi var.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'هو لا يأكل الفستق. لديه حساسية تجاهه.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "O her gün pilav yiyor. = هو يأكل الأرز كل يوم."
+     }
+    },
+    {
+     "id": "a1-lida-s0018.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي صفحة هذه؟"
+     },
+     "audio": {
+      "text": "O sebze yemeyi seviyor.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "O sebze yemeyi seviyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "O baharatlı bir tavuk yiyor.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'إنها تأكل الدجاج. إنه حار.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "O yer fıstığı yemiyor çünkü alerjisi var.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'هو لا يأكل الفستق. لديه حساسية تجاهه.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "O sebze yemeyi seviyor. = هي تحب الخضروات."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0018.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "O lezzetli bir pizza yiyor.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هو لا يأكل الفستق. لديه حساسية تجاهه.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: 'O yer fıstığı yemiyor çünkü alerjisi var.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "هو يتناول البيتزا. إنها لذيذة.",
+       "lang": "ar"
+      },
+      {
+       "id": "c",
+       "text": "هي لا تأكل اللحوم. إنها نباتية.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: 'Hiç et yemiyor. O bir vejetaryen.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "ar": "O lezzetli bir pizza yiyor. = هو يتناول البيتزا. إنها لذيذة."
+     }
+    },
+    {
+     "id": "a1-lida-s0018.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "إنها تأكل الدجاج. إنه حار.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "tavuk",
+      "bir",
+      "baharatlı",
+      "yiyor.",
+      "vejetaryen.",
+      "O"
+     ],
+     "answers": [
+      [
+       "O",
+       "baharatlı",
+       "bir",
+       "tavuk",
+       "yiyor."
+      ]
+     ],
+     "explanation": {
+      "ar": "O baharatlı bir tavuk yiyor. = إنها تأكل الدجاج. إنه حار."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "استمع إلى الصفحات، ثم اقرأها بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "O her gün pilav yiyor.",
+     "lang": "tr",
+     "translation": {
+      "ar": "هو يأكل الأرز كل يوم."
+     }
+    },
+    {
+     "text": "O sebze yemeyi seviyor.",
+     "lang": "tr",
+     "translation": {
+      "ar": "هي تحب الخضروات."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى التركية"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0018.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "هي لا تأكل اللحوم. إنها نباتية.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أيّها باللغة التركية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "O yer fıstığı yemiyor çünkü alerjisi var.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'هو لا يأكل الفستق. لديه حساسية تجاهه.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "O lezzetli bir pizza yiyor.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'هو يتناول البيتزا. إنها لذيذة.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hiç et yemiyor. O bir vejetaryen.",
+       "lang": "tr"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "ar": "هي لا تأكل اللحوم. إنها نباتية. = Hiç et yemiyor. O bir vejetaryen."
+     }
+    },
+    {
+     "id": "a1-lida-s0018.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "إنهم يطبخون. الرائحة زكية!",
+      "lang": "ar"
+     },
+     "tiles": [
+      "kokuyor!",
+      "güzel",
+      "pişiriyorlar.",
+      "Çok",
+      "Hiç",
+      "Yemek"
+     ],
+     "answers": [
+      [
+       "Yemek",
+       "pişiriyorlar.",
+       "Çok",
+       "güzel",
+       "kokuyor!"
+      ]
+     ],
+     "explanation": {
+      "ar": "Yemek pişiriyorlar. Çok güzel kokuyor! = إنهم يطبخون. الرائحة زكية!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من التركية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0018.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "O her gün pilav yiyor.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "هو يأكل الأرز كل يوم.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "O sebze yemeyi seviyor.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "هي تحب الخضروات.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "O lezzetli bir pizza yiyor.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "هو يتناول البيتزا. إنها لذيذة.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "O baharatlı bir tavuk yiyor.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "إنها تأكل الدجاج. إنه حار.",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "O her gün pilav yiyor. = هو يأكل الأرز كل يوم. · O sebze yemeyi seviyor. = هي تحب الخضروات. · O lezzetli bir pizza yiyor. = هو يتناول البيتزا. إنها لذيذة. · O baharatlı bir tavuk yiyor. = إنها تأكل الدجاج. إنه حار."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0018.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "O yer fıstığı yemiyor çünkü alerjisi var.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هي لا تأكل اللحوم. إنها نباتية.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: 'Hiç et yemiyor. O bir vejetaryen.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "هو يتناول البيتزا. إنها لذيذة.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: 'O lezzetli bir pizza yiyor.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "هو لا يأكل الفستق. لديه حساسية تجاهه.",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "ar": "O yer fıstığı yemiyor çünkü alerjisi var. = هو لا يأكل الفستق. لديه حساسية تجاهه."
+     }
+    },
+    {
+     "id": "a1-lida-s0018.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "هي تحب الخضروات.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أيّها باللغة التركية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Yemek pişiriyorlar. Çok güzel kokuyor!",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'إنهم يطبخون. الرائحة زكية!'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "O baharatlı bir tavuk yiyor.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'إنها تأكل الدجاج. إنه حار.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "O sebze yemeyi seviyor.",
+       "lang": "tr"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "ar": "هي تحب الخضروات. = O sebze yemeyi seviyor."
+     }
+    },
+    {
+     "id": "a1-lida-s0018.a.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي صفحة هذه؟"
+     },
+     "audio": {
+      "text": "O yer fıstığı yemiyor çünkü alerjisi var.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "O yer fıstığı yemiyor çünkü alerjisi var.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "O her gün pilav yiyor.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'هو يأكل الأرز كل يوم.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "O baharatlı bir tavuk yiyor.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'إنها تأكل الدجاج. إنه حار.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "O yer fıstığı yemiyor çünkü alerjisi var. = هو لا يأكل الفستق. لديه حساسية تجاهه."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص"
+   },
+   "points": [
+    {
+     "ar": "قرأت قصة «Yemek» واستمعت إليها (7 صفحات)."
+    },
+    {
+     "ar": "استمع إلى القصة مرة أخرى دون النظر إلى الترجمة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "LIDA Stories — Written by: Espen Stranger-Johannessen",
+   "LIDA Stories — Illustrated by: Sara Sahar Haidari",
+   "LIDA Stories — Translated by: Elif İçel",
+   "LIDA Stories — Read by: Reyhan Klç",
+   "LIDA Stories — العربية translation: Zahraa",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://lidastories.net/uk/stories/tr/0018/",
+  "license": "cc-by-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "LIDA Stories metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve Arapça için gözden geçirilmeli."
+ }
+}

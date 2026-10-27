@@ -1,0 +1,649 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a1.lida.s0023",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Story: آب و هوا (The weather)"
+ },
+ "objective": {
+  "en": "Listen to, read and understand the Persian story “آب و هوا”."
+ },
+ "outcomes": [
+  {
+   "en": "I can follow a short Persian story by ear and on the page."
+  },
+  {
+   "en": "I can match the story’s sentences with their meaning."
+  }
+ ],
+ "estimatedMinutes": 13,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-fa.a1.lida.s0022"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Look for words you already know in the story."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "About the story"
+   },
+   "paragraphs": [
+    {
+     "en": "This story comes from LIDA Stories (lidastories.net). The audio is not synthetic: a native speaker read the story. Listen to and read each page first, then do the exercises."
+    },
+    {
+     "en": "Written by: Espen Stranger-Johannessen · Illustrated by: Tuva Akselsen Sandersen, Josefine Madsen · Persian translation: Sam Saf · Read by: Soheil Rezazadeh · Licence: CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Story: آب و هوا"
+   },
+   "sentences": [
+    {
+     "id": "a1-lida-s0023.p02",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "هوا آفتابی است."
+      }
+     ],
+     "translations": {
+      "en": "It is sunny."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p03",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "هوا ابری است."
+      }
+     ],
+     "translations": {
+      "en": "It is cloudy."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p04",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "باران می بارد."
+      }
+     ],
+     "translations": {
+      "en": "It is raining."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p05",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "باد می‌وزد."
+      }
+     ],
+     "translations": {
+      "en": "It is windy."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p06",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "برف می بارد."
+      }
+     ],
+     "translations": {
+      "en": "It is snowing."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p07",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "هوا سرده."
+      }
+     ],
+     "translations": {
+      "en": "It is cold."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p08",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "هوا گرمه."
+      }
+     ],
+     "translations": {
+      "en": "It is hot."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0023.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "هوا سرده.",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "باران می بارد.",
+       "lang": "fa",
+       "why": {
+        "en": "That page means: 'It is raining.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "هوا ابری است.",
+       "lang": "fa",
+       "why": {
+        "en": "That page means: 'It is cloudy.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "هوا سرده.",
+       "lang": "fa"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "هوا سرده. = It is cold."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "هوا گرمه.",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هوا گرمه.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "باد می‌وزد.",
+       "lang": "fa",
+       "why": {
+        "en": "That page means: 'It is windy.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "هوا ابری است.",
+       "lang": "fa",
+       "why": {
+        "en": "That page means: 'It is cloudy.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "هوا گرمه. = It is hot."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0023.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "باد می‌وزد.",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "It is sunny.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'هوا آفتابی است.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "It is windy.",
+       "lang": "en"
+      },
+      {
+       "id": "c",
+       "text": "It is hot.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'هوا گرمه.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "باد می‌وزد. = It is windy."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "fa",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "It is snowing.",
+      "lang": "en"
+     },
+     "tiles": [
+      "بارد.",
+      "می",
+      "گرمه.",
+      "برف"
+     ],
+     "answers": [
+      [
+       "برف",
+       "می",
+       "بارد."
+      ]
+     ],
+     "explanation": {
+      "en": "برف می بارد. = It is snowing."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Listen to the pages, then read them aloud and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "هوا سرده.",
+     "lang": "fa",
+     "translation": {
+      "en": "It is cold."
+     }
+    },
+    {
+     "text": "هوا گرمه.",
+     "lang": "fa",
+     "translation": {
+      "en": "It is hot."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0023.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "It is cloudy.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Persian version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هوا ابری است.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "برف می بارد.",
+       "lang": "fa",
+       "why": {
+        "en": "That page means: 'It is snowing.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "هوا آفتابی است.",
+       "lang": "fa",
+       "why": {
+        "en": "That page means: 'It is sunny.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "It is cloudy. = هوا ابری است."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "fa",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "It is raining.",
+      "lang": "en"
+     },
+     "tiles": [
+      "است.",
+      "می",
+      "باران",
+      "بارد."
+     ],
+     "answers": [
+      [
+       "باران",
+       "می",
+       "بارد."
+      ]
+     ],
+     "explanation": {
+      "en": "باران می بارد. = It is raining."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0023.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "هوا سرده.",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "It is cold.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "هوا گرمه.",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "It is hot.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "باد می‌وزد.",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "It is windy.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "برف می بارد.",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "It is snowing.",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "هوا سرده. = It is cold. · هوا گرمه. = It is hot. · باد می‌وزد. = It is windy. · برف می بارد. = It is snowing."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0023.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "هوا آفتابی است.",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "It is cold.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'هوا سرده.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "It is sunny.",
+       "lang": "en"
+      },
+      {
+       "id": "c",
+       "text": "It is cloudy.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'هوا ابری است.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "هوا آفتابی است. = It is sunny."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "It is windy.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Persian version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هوا آفتابی است.",
+       "lang": "fa",
+       "why": {
+        "en": "That page means: 'It is sunny.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "برف می بارد.",
+       "lang": "fa",
+       "why": {
+        "en": "That page means: 'It is snowing.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "باد می‌وزد.",
+       "lang": "fa"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "It is windy. = باد می‌وزد."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.a.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "باران می بارد.",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "باران می بارد.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "هوا ابری است.",
+       "lang": "fa",
+       "why": {
+        "en": "That page means: 'It is cloudy.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "هوا گرمه.",
+       "lang": "fa",
+       "why": {
+        "en": "That page means: 'It is hot.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "باران می بارد. = It is raining."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "You read and listened to “آب و هوا”, 7 pages."
+    },
+    {
+     "en": "Listen to the story once more without looking at the translation."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "LIDA Stories — Written by: Espen Stranger-Johannessen",
+   "LIDA Stories — Illustrated by: Tuva Akselsen Sandersen, Josefine Madsen",
+   "LIDA Stories — Translated by: Sam Saf",
+   "LIDA Stories — Read by: Soheil Rezazadeh",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://lidastories.net/uk/stories/fa/0023/",
+  "license": "cc-by-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "LIDA Stories metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve İngilizce için gözden geçirilmeli. Farsça metinler LIDA'da konuşma diliyle (Tahran ağzı, ör. \"منه\" = \"من است\") yazılmıştır; yazı dilinden farklı biçimler olabilir."
+ }
+}

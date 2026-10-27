@@ -110,10 +110,14 @@ describe('yerleşik içerik', () => {
     for (const l of bundle.lessons.values()) expect(l.provenance.reviewStatus).not.toBe('expert_verified');
   });
 
-  it('Soranî yalnız kendi sesiyle (RegaLabs Aran), Arapça için ses yok', () => {
-    expect([...bundle.audio.get('ckb')!.values()].every((a) => a.origin === 'synthetic' && a.voice === 'regalabs:aran')).toBe(true);
-    expect(bundle.audio.has('ar')).toBe(false);
-    expect([...bundle.audio.get('kmr')!.values()].every((a) => a.origin === 'synthetic')).toBe(true);
+  it('yapay sesler dilin kendi sesi; anadili kayıtları yalnız hikâye kaynaklarından (LIDA, Global ASP)', () => {
+    const all = (l: string) => [...(bundle.audio.get(l)?.values() ?? [])];
+    expect(all('ckb').filter((a) => a.origin === 'synthetic').every((a) => a.voice === 'regalabs:aran')).toBe(true);
+    expect(all('ar').every((a) => a.origin === 'recorded')).toBe(true);
+    for (const l of ['kmr', 'ckb', 'tr', 'ar', 'fa', 'en']) {
+      expect(all(l).filter((a) => a.origin === 'recorded').every((a) =>
+        (a.voice === 'lida-stories' && a.file.startsWith(`lida/${l}/`)) || (a.voice === 'global-asp' && a.file.startsWith(`sbc/${l}/`)))).toBe(true);
+    }
   });
 });
 

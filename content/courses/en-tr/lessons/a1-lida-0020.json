@@ -1,0 +1,657 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.lida.s0020",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Story: Birçok Şey Yapabilirim (I can do many things)"
+ },
+ "objective": {
+  "en": "Listen to, read and understand the Turkish story “Birçok Şey Yapabilirim”."
+ },
+ "outcomes": [
+  {
+   "en": "I can follow a short Turkish story by ear and on the page."
+  },
+  {
+   "en": "I can match the story’s sentences with their meaning."
+  }
+ ],
+ "estimatedMinutes": 14,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-tr.a1.lida.s0019"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Look for words you already know in the story."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "About the story"
+   },
+   "paragraphs": [
+    {
+     "en": "This story comes from LIDA Stories (lidastories.net). The audio is not synthetic: a native speaker read the story. Listen to and read each page first, then do the exercises."
+    },
+    {
+     "en": "Written by: Espen Stranger-Johannessen · Illustrated by: Selma Buer Hanstad · Turkish translation: Elif İçel · Read by: Reyhan Klç · Licence: CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Story: Birçok Şey Yapabilirim"
+   },
+   "sentences": [
+    {
+     "id": "a1-lida-s0020.p02",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Yemek yapabilirim."
+      }
+     ],
+     "translations": {
+      "en": "I can cook."
+     }
+    },
+    {
+     "id": "a1-lida-s0020.p03",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bisiklet sürebilirim."
+      }
+     ],
+     "translations": {
+      "en": "I can ride a bicycle."
+     }
+    },
+    {
+     "id": "a1-lida-s0020.p04",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Dikiş dikebilirim."
+      }
+     ],
+     "translations": {
+      "en": "I can sew."
+     }
+    },
+    {
+     "id": "a1-lida-s0020.p05",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Sıkı çalışabilirim."
+      }
+     ],
+     "translations": {
+      "en": "I can work hard."
+     }
+    },
+    {
+     "id": "a1-lida-s0020.p06",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Üç dil konuşabilirim."
+      }
+     ],
+     "translations": {
+      "en": "I can speak three languages."
+     }
+    },
+    {
+     "id": "a1-lida-s0020.p07",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Şarkı söyleyebilirim."
+      }
+     ],
+     "translations": {
+      "en": "I can sing."
+     }
+    },
+    {
+     "id": "a1-lida-s0020.p08",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Çocuk bakabilirim."
+      }
+     ],
+     "translations": {
+      "en": "I can look after children."
+     }
+    },
+    {
+     "id": "a1-lida-s0020.p09",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Gülebilirim!"
+      }
+     ],
+     "translations": {
+      "en": "I can laugh!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0020.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "Gülebilirim!",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Üç dil konuşabilirim.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'I can speak three languages.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Gülebilirim!",
+       "lang": "tr"
+      },
+      {
+       "id": "c",
+       "text": "Sıkı çalışabilirim.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'I can work hard.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "Gülebilirim! = I can laugh!"
+     }
+    },
+    {
+     "id": "a1-lida-s0020.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "Yemek yapabilirim.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Yemek yapabilirim.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Sıkı çalışabilirim.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'I can work hard.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Çocuk bakabilirim.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'I can look after children.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Yemek yapabilirim. = I can cook."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0020.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Dikiş dikebilirim.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I can sew.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I can laugh!",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Gülebilirim!'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "I can ride a bicycle.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Bisiklet sürebilirim.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Dikiş dikebilirim. = I can sew."
+     }
+    },
+    {
+     "id": "a1-lida-s0020.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "I can look after children.",
+      "lang": "en"
+     },
+     "tiles": [
+      "Çocuk",
+      "dikebilirim.",
+      "bakabilirim."
+     ],
+     "answers": [
+      [
+       "Çocuk",
+       "bakabilirim."
+      ]
+     ],
+     "explanation": {
+      "en": "Çocuk bakabilirim. = I can look after children."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Listen to the pages, then read them aloud and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "Gülebilirim!",
+     "lang": "tr",
+     "translation": {
+      "en": "I can laugh!"
+     }
+    },
+    {
+     "text": "Yemek yapabilirim.",
+     "lang": "tr",
+     "translation": {
+      "en": "I can cook."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0020.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "I can work hard.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Turkish version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Dikiş dikebilirim.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'I can sew.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Sıkı çalışabilirim.",
+       "lang": "tr"
+      },
+      {
+       "id": "c",
+       "text": "Yemek yapabilirim.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'I can cook.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "I can work hard. = Sıkı çalışabilirim."
+     }
+    },
+    {
+     "id": "a1-lida-s0020.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "I can ride a bicycle.",
+      "lang": "en"
+     },
+     "tiles": [
+      "Bisiklet",
+      "Sıkı",
+      "sürebilirim."
+     ],
+     "answers": [
+      [
+       "Bisiklet",
+       "sürebilirim."
+      ]
+     ],
+     "explanation": {
+      "en": "Bisiklet sürebilirim. = I can ride a bicycle."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0020.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Gülebilirim!",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "I can laugh!",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Yemek yapabilirim.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "I can cook.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Dikiş dikebilirim.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "I can sew.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Çocuk bakabilirim.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "I can look after children.",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Gülebilirim! = I can laugh! · Yemek yapabilirim. = I can cook. · Dikiş dikebilirim. = I can sew. · Çocuk bakabilirim. = I can look after children."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0020.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Üç dil konuşabilirim.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I can speak three languages.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I can cook.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Yemek yapabilirim.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "I can look after children.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'Çocuk bakabilirim.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Üç dil konuşabilirim. = I can speak three languages."
+     }
+    },
+    {
+     "id": "a1-lida-s0020.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "I can sing.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Turkish version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Gülebilirim!",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'I can laugh!'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Şarkı söyleyebilirim.",
+       "lang": "tr"
+      },
+      {
+       "id": "c",
+       "text": "Çocuk bakabilirim.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'I can look after children.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "I can sing. = Şarkı söyleyebilirim."
+     }
+    },
+    {
+     "id": "a1-lida-s0020.a.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "Şarkı söyleyebilirim.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Dikiş dikebilirim.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'I can sew.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Şarkı söyleyebilirim.",
+       "lang": "tr"
+      },
+      {
+       "id": "c",
+       "text": "Üç dil konuşabilirim.",
+       "lang": "tr",
+       "why": {
+        "en": "That page means: 'I can speak three languages.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "Şarkı söyleyebilirim. = I can sing."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "You read and listened to “Birçok Şey Yapabilirim”, 8 pages."
+    },
+    {
+     "en": "Listen to the story once more without looking at the translation."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "LIDA Stories — Written by: Espen Stranger-Johannessen",
+   "LIDA Stories — Illustrated by: Selma Buer Hanstad",
+   "LIDA Stories — Translated by: Elif İçel",
+   "LIDA Stories — Read by: Reyhan Klç",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://lidastories.net/uk/stories/tr/0020/",
+  "license": "cc-by-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "LIDA Stories metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve İngilizce için gözden geçirilmeli."
+ }
+}

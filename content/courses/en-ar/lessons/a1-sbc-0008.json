@@ -1,0 +1,656 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a1.sbc.s0008",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Story: مَاذَا تَفْعَلُ؟ (What are you doing?)"
+ },
+ "objective": {
+  "en": "Listen to, read and understand the Arabic story “مَاذَا تَفْعَلُ؟”."
+ },
+ "outcomes": [
+  {
+   "en": "I can follow a short Arabic story by ear and on the page."
+  },
+  {
+   "en": "I can match the story’s sentences with their meaning."
+  }
+ ],
+ "estimatedMinutes": 14,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ar.a1.sbc.s0003"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Look for words you already know in the story."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "About the story"
+   },
+   "paragraphs": [
+    {
+     "en": "This story comes from Storybooks Canada (storybookscanada.ca), originally from the African Storybook. Read each page first and listen where audio is available, then do the exercises."
+    },
+    {
+     "en": "Written by: Nina Orange · Illustrated by: Wiehan de Jager · Arabic translation: Heba Tesheh, Maaouia Haj Mabrouk · Read by: — · Licence: CC BY 3.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Story: مَاذَا تَفْعَلُ؟"
+   },
+   "sentences": [
+    {
+     "id": "a1-sbc-s0008.p02",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَنَا أُغَنِّي."
+      }
+     ],
+     "translations": {
+      "en": "I am singing."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.p03",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "هِيَ تُؤَشَّرُ."
+      }
+     ],
+     "translations": {
+      "en": "She is waving."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.p04",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَنَا أُصَفِّقُ."
+      }
+     ],
+     "translations": {
+      "en": "I am clapping."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.p05",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "هِيَ تَشُدُّ."
+      }
+     ],
+     "translations": {
+      "en": "She is stretching."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.p06",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "هُوَ يُنَادِي."
+      }
+     ],
+     "translations": {
+      "en": "He is calling."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.p07",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَنَا أُجِيبُ."
+      }
+     ],
+     "translations": {
+      "en": "I am answering."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.p08",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "هِيَ تَسْمَعُ."
+      }
+     ],
+     "translations": {
+      "en": "She is listening."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.p09",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "مَاذَا تَفْعَلُ أَنْتَ؟"
+      }
+     ],
+     "translations": {
+      "en": "What are you doing?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0008.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "هِيَ تَشُدُّ.",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَنَا أُصَفِّقُ.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'I am clapping.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "هِيَ تَشُدُّ.",
+       "lang": "ar"
+      },
+      {
+       "id": "c",
+       "text": "هُوَ يُنَادِي.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'He is calling.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "هِيَ تَشُدُّ. = She is stretching."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "هُوَ يُنَادِي.",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَنَا أُصَفِّقُ.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'I am clapping.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "هِيَ تَشُدُّ.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'She is stretching.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "هُوَ يُنَادِي.",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "هُوَ يُنَادِي. = He is calling."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0008.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "أَنَا أُجِيبُ.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "She is listening.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'هِيَ تَسْمَعُ.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "I am answering.",
+       "lang": "en"
+      },
+      {
+       "id": "c",
+       "text": "I am singing.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'أَنَا أُغَنِّي.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "أَنَا أُجِيبُ. = I am answering."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "She is listening.",
+      "lang": "en"
+     },
+     "tiles": [
+      "هِيَ",
+      "تَسْمَعُ.",
+      "أُجِيبُ."
+     ],
+     "answers": [
+      [
+       "هِيَ",
+       "تَسْمَعُ."
+      ]
+     ],
+     "explanation": {
+      "en": "هِيَ تَسْمَعُ. = She is listening."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Listen to the pages, then read them aloud and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "هِيَ تَشُدُّ.",
+     "lang": "ar",
+     "translation": {
+      "en": "She is stretching."
+     }
+    },
+    {
+     "text": "هُوَ يُنَادِي.",
+     "lang": "ar",
+     "translation": {
+      "en": "He is calling."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0008.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "I am singing.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Arabic version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هُوَ يُنَادِي.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'He is calling.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "أَنَا أُغَنِّي.",
+       "lang": "ar"
+      },
+      {
+       "id": "c",
+       "text": "هِيَ تُؤَشَّرُ.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'She is waving.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "I am singing. = أَنَا أُغَنِّي."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "She is waving.",
+      "lang": "en"
+     },
+     "tiles": [
+      "أَنْتَ؟",
+      "هِيَ",
+      "تُؤَشَّرُ."
+     ],
+     "answers": [
+      [
+       "هِيَ",
+       "تُؤَشَّرُ."
+      ]
+     ],
+     "explanation": {
+      "en": "هِيَ تُؤَشَّرُ. = She is waving."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0008.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "هِيَ تَشُدُّ.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "She is stretching.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "هُوَ يُنَادِي.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "He is calling.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "أَنَا أُجِيبُ.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "I am answering.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "هِيَ تَسْمَعُ.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "She is listening.",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "هِيَ تَشُدُّ. = She is stretching. · هُوَ يُنَادِي. = He is calling. · أَنَا أُجِيبُ. = I am answering. · هِيَ تَسْمَعُ. = She is listening."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-sbc-s0008.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "أَنَا أُصَفِّقُ.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I am singing.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'أَنَا أُغَنِّي.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "She is stretching.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'هِيَ تَشُدُّ.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "I am clapping.",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "أَنَا أُصَفِّقُ. = I am clapping."
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "What are you doing?",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Arabic version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هِيَ تَشُدُّ.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'She is stretching.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "هُوَ يُنَادِي.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'He is calling.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مَاذَا تَفْعَلُ أَنْتَ؟",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "What are you doing? = مَاذَا تَفْعَلُ أَنْتَ؟"
+     }
+    },
+    {
+     "id": "a1-sbc-s0008.a.2",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "هِيَ تُؤَشَّرُ.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "What are you doing?",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'مَاذَا تَفْعَلُ أَنْتَ؟'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "She is waving.",
+       "lang": "en"
+      },
+      {
+       "id": "c",
+       "text": "She is stretching.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'هِيَ تَشُدُّ.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "هِيَ تُؤَشَّرُ. = She is waving."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "You read and listened to “مَاذَا تَفْعَلُ؟”, 8 pages."
+    },
+    {
+     "en": "Listen to the story once more without looking at the translation."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Storybooks Canada — Written by: Nina Orange",
+   "Storybooks Canada — Illustrated by: Wiehan de Jager",
+   "Storybooks Canada — Translated by: Heba Tesheh, Maaouia Haj Mabrouk",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://storybookscanada.ca/stories/ar/0008/",
+  "license": "cc-by-3.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Storybooks Canada metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve İngilizce için gözden geçirilmeli. Arapça sayfa sesleri Global ASP gönüllü kayıtlarıdır (global-asp/gasp-audio); kayıt harekesiz metinden yapıldığından harekeli metinle i‘rab sonlarında küçük farklar olabilir."
+ }
+}

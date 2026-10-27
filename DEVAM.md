@@ -223,6 +223,14 @@
 - Emir dersi Hînker 1 (Enstîtuya Kurdî ya Stenbolê) ile karşılaştırıldı ve düzeltildi: 'biçe' de doğru emir biçimi; olumsuz emirde me- yanında ne- de kullanılır. Hînker kitapları (kullanıcının PDF'leri) yalnız doğrulama için kullanılıyor, içerik kopyalanmıyor.
 - 1.505 ders, 1.591 + 9 test.
 
+## LIDA Stories hikâyeleri (2026-10-27)
+- lidastories.net'ten 30 hikâye × 6 dil (kmr, ckb, tr, ar, fa, en) indirildi (180 sayfa, 1.692 sayfa sesi, 119 MB; proje sahibinin onayıyla). Sayfalar tüm dillerde birebir eşleşiyor (282 sayfa/dil).
+- `scripts/generate_story_lessons.py`: 15 kursun her birine 30 okuma dersi (A1–B2; 450 ders). Lisans hikâyeye göre: 0002–0013 CC BY-NC-SA 4.0, diğerleri CC BY 4.0; atıflar her dersin provenance'ında.
+- Anadili kayıtları `content/audio/<dil>.lida.json` (origin: recorded) + `public/audio/lida/`. Arapçanın ilk sesi bunlar. generate-audio, kaydı olan metinler için yapay ses üretmez.
+- Storybooks Canada: siteye betikle erişim bot korumasına takıldığı için metinler Global Storybooks'un açık GitHub deposundan (global-asp/sbc-source) alındı; Arapça sayfa sesleri global-asp/gasp-audio'dan (39 hikâye; parça–sayfa hizası süre ilişkisiyle doğrulandı, r≈0,95). `scripts/import_storybooks.py` + `generate_story_lessons.py … sbc`: Kurmancî içermeyen 10 kursa 40'ar resimli hikâye (400 ders). Lisans ASP ana listesinden: 29 hikâye CC BY 3.0, 11 hikâye CC BY-NC 3.0.
+- İçerik parçası ~30 MB'a çıktı (gzip ~4 MB); precache sınırı 48 MB'a yükseltildi. Sıradaki: kurs başına tembel içerik yükleme.
+- Ders girişindeki ses uyarısı artık dile göre değil, dersin kendi metinlerine göre (dilde birkaç kayıt olması her dersin sesli olduğu anlamına gelmez).
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.

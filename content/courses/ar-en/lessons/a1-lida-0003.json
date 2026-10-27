@@ -1,0 +1,669 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a1.lida.s0003",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "قصة: Asking and answering (الأسئلة والإجابة)"
+ },
+ "objective": {
+  "ar": "الاستماع إلى القصة «Asking and answering» باللغة الإنجليزية وقراءتها وفهمها."
+ },
+ "outcomes": [
+  {
+   "ar": "أفهم قصة قصيرة باللغة الإنجليزية سماعًا وقراءةً."
+  },
+  {
+   "ar": "أطابق جمل القصة مع معانيها."
+  }
+ ],
+ "estimatedMinutes": 14,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-en.a1.lida.s0002"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ابحث في القصة عن كلمات تعرفها."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "عن القصة"
+   },
+   "paragraphs": [
+    {
+     "ar": "هذه القصة من مشروع LIDA Stories (lidastories.net). الصوت ليس اصطناعيًا: قرأ القصةَ متحدثٌ أصلي. استمع إلى كل صفحة واقرأها أولًا، ثم انتقل إلى التمارين."
+    },
+    {
+     "ar": "تأليف: Espen Stranger-Johannessen · رسوم: Aakanee · الترجمة إلى الإنجليزية: — · قراءة: Pip Hardy · الترخيص: CC BY-NC-SA 4.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "القصة: Asking and answering"
+   },
+   "sentences": [
+    {
+     "id": "a1-lida-s0003.p02",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "“I would like that one, please.”"
+      }
+     ],
+     "translations": {
+      "ar": "“أريد من تلك، لو سمحت.”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.p03",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "“Do you have…?”"
+      }
+     ],
+     "translations": {
+      "ar": "“هل لديك…؟”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.p04",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "“Is it okay if I sit here?”"
+      }
+     ],
+     "translations": {
+      "ar": "“هل يمكنني الجلوس هنا؟”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.p05",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "“That will be fine.”"
+      }
+     ],
+     "translations": {
+      "ar": "“لا مشكلة.”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.p06",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "“Would you like some of this?”"
+      }
+     ],
+     "translations": {
+      "ar": "“هل تريد بعضاً من هذا؟”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.p07",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "“Yes, please!”"
+      }
+     ],
+     "translations": {
+      "ar": "“أجل، من فضلك!”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.p08",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "“Could I see that one, please?”"
+      }
+     ],
+     "translations": {
+      "ar": "“من فضلك، هل يمكنني رؤية هذه؟”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.p09",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "“Here you are.”"
+      }
+     ],
+     "translations": {
+      "ar": "“تفضلي.”"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0003.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي صفحة هذه؟"
+     },
+     "audio": {
+      "text": "“Yes, please!”",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "“Would you like some of this?”",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“هل تريد بعضاً من هذا؟”'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "“Could I see that one, please?”",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“من فضلك، هل يمكنني رؤية هذه؟”'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "“Yes, please!”",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "ar": "“Yes, please!” = “أجل، من فضلك!”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي صفحة هذه؟"
+     },
+     "audio": {
+      "text": "“Do you have…?”",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "“Do you have…?”",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "“Could I see that one, please?”",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“من فضلك، هل يمكنني رؤية هذه؟”'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "“Yes, please!”",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“أجل، من فضلك!”'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "“Do you have…?” = “هل لديك…؟”"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0003.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "“Here you are.”",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "“من فضلك، هل يمكنني رؤية هذه؟”",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: '“Could I see that one, please?”'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "“أريد من تلك، لو سمحت.”",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: '“I would like that one, please.”'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "“تفضلي.”",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "ar": "“Here you are.” = “تفضلي.”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "“لا مشكلة.”",
+      "lang": "ar"
+     },
+     "tiles": [
+      "here?”",
+      "be",
+      "“That",
+      "will",
+      "fine.”"
+     ],
+     "answers": [
+      [
+       "“That",
+       "will",
+       "be",
+       "fine.”"
+      ]
+     ],
+     "explanation": {
+      "ar": "“That will be fine.” = “لا مشكلة.”"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "استمع إلى الصفحات، ثم اقرأها بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "“Yes, please!”",
+     "lang": "en",
+     "translation": {
+      "ar": "“أجل، من فضلك!”"
+     }
+    },
+    {
+     "text": "“Do you have…?”",
+     "lang": "en",
+     "translation": {
+      "ar": "“هل لديك…؟”"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0003.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "“هل يمكنني الجلوس هنا؟”",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أيّها باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "“Is it okay if I sit here?”",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "“Could I see that one, please?”",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“من فضلك، هل يمكنني رؤية هذه؟”'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "“Would you like some of this?”",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“هل تريد بعضاً من هذا؟”'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "“هل يمكنني الجلوس هنا؟” = “Is it okay if I sit here?”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "“هل تريد بعضاً من هذا؟”",
+      "lang": "ar"
+     },
+     "tiles": [
+      "“Would",
+      "this?”",
+      "one,",
+      "you",
+      "of",
+      "some",
+      "like"
+     ],
+     "answers": [
+      [
+       "“Would",
+       "you",
+       "like",
+       "some",
+       "of",
+       "this?”"
+      ]
+     ],
+     "explanation": {
+      "ar": "“Would you like some of this?” = “هل تريد بعضاً من هذا؟”"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0003.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "“Yes, please!”",
+        "lang": "en"
+       },
+       "right": {
+        "text": "“أجل، من فضلك!”",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "“Do you have…?”",
+        "lang": "en"
+       },
+       "right": {
+        "text": "“هل لديك…؟”",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "“Here you are.”",
+        "lang": "en"
+       },
+       "right": {
+        "text": "“تفضلي.”",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "“That will be fine.”",
+        "lang": "en"
+       },
+       "right": {
+        "text": "“لا مشكلة.”",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "“Yes, please!” = “أجل، من فضلك!” · “Do you have…?” = “هل لديك…؟” · “Here you are.” = “تفضلي.” · “That will be fine.” = “لا مشكلة.”"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0003.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "“Could I see that one, please?”",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "“من فضلك، هل يمكنني رؤية هذه؟”",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "“لا مشكلة.”",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: '“That will be fine.”'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "“تفضلي.”",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: '“Here you are.”'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "“Could I see that one, please?” = “من فضلك، هل يمكنني رؤية هذه؟”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "“أريد من تلك، لو سمحت.”",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أيّها باللغة الإنجليزية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "“I would like that one, please.”",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "“Here you are.”",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“تفضلي.”'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "“Would you like some of this?”",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“هل تريد بعضاً من هذا؟”'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "“أريد من تلك، لو سمحت.” = “I would like that one, please.”"
+     }
+    },
+    {
+     "id": "a1-lida-s0003.a.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي صفحة هذه؟"
+     },
+     "audio": {
+      "text": "“That will be fine.”",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "“That will be fine.”",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "“Could I see that one, please?”",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“من فضلك، هل يمكنني رؤية هذه؟”'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "“Do you have…?”",
+       "lang": "en",
+       "why": {
+        "ar": "معنى هذه الصفحة: '“هل لديك…؟”'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "“That will be fine.” = “لا مشكلة.”"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص"
+   },
+   "points": [
+    {
+     "ar": "قرأت قصة «Asking and answering» واستمعت إليها (8 صفحات)."
+    },
+    {
+     "ar": "استمع إلى القصة مرة أخرى دون النظر إلى الترجمة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "LIDA Stories — Written by: Espen Stranger-Johannessen",
+   "LIDA Stories — Illustrated by: Aakanee",
+   "LIDA Stories — Read by: Pip Hardy",
+   "LIDA Stories — العربية translation: Zahraa",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://lidastories.net/uk/stories/en/0003/",
+  "license": "cc-by-nc-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "LIDA Stories metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve Arapça için gözden geçirilmeli."
+ }
+}

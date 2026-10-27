@@ -1,0 +1,641 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-tr.a2.sbc.s0087",
+ "courseId": "ar-tr",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "ar": "قصة: Okumayı seviyorum! (أُحِبُّ أَنْ أَقْرَأَ!)"
+ },
+ "objective": {
+  "ar": "الاستماع إلى القصة «Okumayı seviyorum!» باللغة التركية وقراءتها وفهمها."
+ },
+ "outcomes": [
+  {
+   "ar": "أفهم قصة قصيرة باللغة التركية سماعًا وقراءةً."
+  },
+  {
+   "ar": "أطابق جمل القصة مع معانيها."
+  }
+ ],
+ "estimatedMinutes": 12,
+ "difficulty": 3,
+ "prerequisites": [
+  "ar-tr.a2.sbc.s0030"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ابحث في القصة عن كلمات تعرفها."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "عن القصة"
+   },
+   "paragraphs": [
+    {
+     "ar": "هذه القصة من مشروع Storybooks Canada (storybookscanada.ca)، وأصلها من African Storybook. اقرأ كل صفحة أولًا واستمع إليها إن توفّر الصوت، ثم انتقل إلى التمارين."
+    },
+    {
+     "ar": "تأليف: Letta Machoga · رسوم: Wiehan de Jager · الترجمة إلى التركية: Nahide Büşra Ertekin · قراءة: — · الترخيص: CC BY 3.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "القصة: Okumayı seviyorum!"
+   },
+   "sentences": [
+    {
+     "id": "a2-sbc-s0087.p02",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Okumayı seviyorum."
+      }
+     ],
+     "translations": {
+      "ar": "أُحِبُّ أَنْ أَقْرَأَ."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.p03",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kime okuyabilirim?"
+      }
+     ],
+     "translations": {
+      "ar": "لِمَنْ سَأقْرَأُ؟"
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.p04",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kız kardeşim uyuyor."
+      }
+     ],
+     "translations": {
+      "ar": "أُخْتِي نَائِمَةٌ."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.p06",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Annem ve büyükannem meşguller."
+      }
+     ],
+     "translations": {
+      "ar": "أُمِّي وَجَدَّتِي مَشْغُولَتَانِ."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.p08",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Babam ve büyükbabam meşguller."
+      }
+     ],
+     "translations": {
+      "ar": "أَبِي وَجَدِّي مَشْغُولَانِ."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.p09",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kime okuyabilirim? Kendime okuyabilirim!"
+      }
+     ],
+     "translations": {
+      "ar": "لِمَنْ سَأقْرَأ؟ سَأَقْرَأُ لِنَفْسِي!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "a2-sbc-s0087.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي صفحة هذه؟"
+     },
+     "audio": {
+      "text": "Okumayı seviyorum.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Kime okuyabilirim? Kendime okuyabilirim!",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'لِمَنْ سَأقْرَأ؟ سَأَقْرَأُ لِنَفْسِي!'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Okumayı seviyorum.",
+       "lang": "tr"
+      },
+      {
+       "id": "c",
+       "text": "Annem ve büyükannem meşguller.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'أُمِّي وَجَدَّتِي مَشْغُولَتَانِ.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "ar": "Okumayı seviyorum. = أُحِبُّ أَنْ أَقْرَأَ."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي صفحة هذه؟"
+     },
+     "audio": {
+      "text": "Kime okuyabilirim?",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Kime okuyabilirim?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Okumayı seviyorum.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'أُحِبُّ أَنْ أَقْرَأَ.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Annem ve büyükannem meşguller.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'أُمِّي وَجَدَّتِي مَشْغُولَتَانِ.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Kime okuyabilirim? = لِمَنْ سَأقْرَأُ؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة"
+   },
+   "exercises": [
+    {
+     "id": "a2-sbc-s0087.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Kız kardeşim uyuyor.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أُخْتِي نَائِمَةٌ.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "لِمَنْ سَأقْرَأ؟ سَأَقْرَأُ لِنَفْسِي!",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: 'Kime okuyabilirim? Kendime okuyabilirim!'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أُحِبُّ أَنْ أَقْرَأَ.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: 'Okumayı seviyorum.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Kız kardeşim uyuyor. = أُخْتِي نَائِمَةٌ."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "أُمِّي وَجَدَّتِي مَشْغُولَتَانِ.",
+      "lang": "ar"
+     },
+     "tiles": [
+      "seviyorum.",
+      "ve",
+      "meşguller.",
+      "Annem",
+      "büyükannem"
+     ],
+     "answers": [
+      [
+       "Annem",
+       "ve",
+       "büyükannem",
+       "meşguller."
+      ]
+     ],
+     "explanation": {
+      "ar": "Annem ve büyükannem meşguller. = أُمِّي وَجَدَّتِي مَشْغُولَتَانِ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "استمع إلى الصفحات، ثم اقرأها بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "Okumayı seviyorum.",
+     "lang": "tr",
+     "translation": {
+      "ar": "أُحِبُّ أَنْ أَقْرَأَ."
+     }
+    },
+    {
+     "text": "Kime okuyabilirim?",
+     "lang": "tr",
+     "translation": {
+      "ar": "لِمَنْ سَأقْرَأُ؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى التركية"
+   },
+   "exercises": [
+    {
+     "id": "a2-sbc-s0087.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "أَبِي وَجَدِّي مَشْغُولَانِ.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أيّها باللغة التركية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Okumayı seviyorum.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'أُحِبُّ أَنْ أَقْرَأَ.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Babam ve büyükbabam meşguller.",
+       "lang": "tr"
+      },
+      {
+       "id": "c",
+       "text": "Kız kardeşim uyuyor.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'أُخْتِي نَائِمَةٌ.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "ar": "أَبِي وَجَدِّي مَشْغُولَانِ. = Babam ve büyükbabam meşguller."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ar": "رتّب الجملة."
+     },
+     "stimulus": {
+      "text": "لِمَنْ سَأقْرَأ؟ سَأَقْرَأُ لِنَفْسِي!",
+      "lang": "ar"
+     },
+     "tiles": [
+      "Kendime",
+      "okuyabilirim!",
+      "okuyabilirim?",
+      "Kime",
+      "ve"
+     ],
+     "answers": [
+      [
+       "Kime",
+       "okuyabilirim?",
+       "Kendime",
+       "okuyabilirim!"
+      ]
+     ],
+     "explanation": {
+      "ar": "Kime okuyabilirim? Kendime okuyabilirim! = لِمَنْ سَأقْرَأ؟ سَأَقْرَأُ لِنَفْسِي!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من التركية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "a2-sbc-s0087.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Okumayı seviyorum.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "أُحِبُّ أَنْ أَقْرَأَ.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Kime okuyabilirim?",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "لِمَنْ سَأقْرَأُ؟",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Kız kardeşim uyuyor.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "أُخْتِي نَائِمَةٌ.",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Annem ve büyükannem meşguller.",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "أُمِّي وَجَدَّتِي مَشْغُولَتَانِ.",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "Okumayı seviyorum. = أُحِبُّ أَنْ أَقْرَأَ. · Kime okuyabilirim? = لِمَنْ سَأقْرَأُ؟ · Kız kardeşim uyuyor. = أُخْتِي نَائِمَةٌ. · Annem ve büyükannem meşguller. = أُمِّي وَجَدَّتِي مَشْغُولَتَانِ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "a2-sbc-s0087.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Kız kardeşim uyuyor.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أُمِّي وَجَدَّتِي مَشْغُولَتَانِ.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: 'Annem ve büyükannem meşguller.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "أُخْتِي نَائِمَةٌ.",
+       "lang": "ar"
+      },
+      {
+       "id": "c",
+       "text": "لِمَنْ سَأقْرَأ؟ سَأَقْرَأُ لِنَفْسِي!",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: 'Kime okuyabilirim? Kendime okuyabilirim!'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "ar": "Kız kardeşim uyuyor. = أُخْتِي نَائِمَةٌ."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "أَبِي وَجَدِّي مَشْغُولَانِ.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ar": "أيّها باللغة التركية؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Babam ve büyükbabam meşguller.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Okumayı seviyorum.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'أُحِبُّ أَنْ أَقْرَأَ.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Kız kardeşim uyuyor.",
+       "lang": "tr",
+       "why": {
+        "ar": "معنى هذه الصفحة: 'أُخْتِي نَائِمَةٌ.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "أَبِي وَجَدِّي مَشْغُولَانِ. = Babam ve büyükbabam meşguller."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.a.2",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Kime okuyabilirim? Kendime okuyabilirim!",
+      "lang": "tr"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أُمِّي وَجَدَّتِي مَشْغُولَتَانِ.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: 'Annem ve büyükannem meşguller.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "أُحِبُّ أَنْ أَقْرَأَ.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى صفحة أخرى: 'Okumayı seviyorum.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "لِمَنْ سَأقْرَأ؟ سَأَقْرَأُ لِنَفْسِي!",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "ar": "Kime okuyabilirim? Kendime okuyabilirim! = لِمَنْ سَأقْرَأ؟ سَأَقْرَأُ لِنَفْسِي!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص"
+   },
+   "points": [
+    {
+     "ar": "قرأت قصة «Okumayı seviyorum!» واستمعت إليها (6 صفحات)."
+    },
+    {
+     "ar": "استمع إلى القصة مرة أخرى دون النظر إلى الترجمة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Storybooks Canada — Written by: Letta Machoga",
+   "Storybooks Canada — Illustrated by: Wiehan de Jager",
+   "Storybooks Canada — Translated by: Nahide Büşra Ertekin",
+   "Storybooks Canada — Arabic translation: Hanadi Traifeh, Maaouia Haj Mabrouk",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://storybookscanada.ca/stories/tr/0087/",
+  "license": "cc-by-3.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Storybooks Canada metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve Arapça için gözden geçirilmeli. Arapça sayfa sesleri Global ASP gönüllü kayıtlarıdır (global-asp/gasp-audio); kayıt harekesiz metinden yapıldığından harekeli metinle i‘rab sonlarında küçük farklar olabilir."
+ }
+}

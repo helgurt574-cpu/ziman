@@ -1,0 +1,638 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a2.sbc.s0087",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "en": "Story: أُحِبُّ أَنْ أَقْرَأَ! (I like to read!)"
+ },
+ "objective": {
+  "en": "Listen to, read and understand the Arabic story “أُحِبُّ أَنْ أَقْرَأَ!”."
+ },
+ "outcomes": [
+  {
+   "en": "I can follow a short Arabic story by ear and on the page."
+  },
+  {
+   "en": "I can match the story’s sentences with their meaning."
+  }
+ ],
+ "estimatedMinutes": 12,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-ar.a2.sbc.s0030"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Look for words you already know in the story."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "About the story"
+   },
+   "paragraphs": [
+    {
+     "en": "This story comes from Storybooks Canada (storybookscanada.ca), originally from the African Storybook. Read each page first and listen where audio is available, then do the exercises."
+    },
+    {
+     "en": "Written by: Letta Machoga · Illustrated by: Wiehan de Jager · Arabic translation: Hanadi Traifeh, Maaouia Haj Mabrouk · Read by: — · Licence: CC BY 3.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Story: أُحِبُّ أَنْ أَقْرَأَ!"
+   },
+   "sentences": [
+    {
+     "id": "a2-sbc-s0087.p02",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أُحِبُّ أَنْ أَقْرَأَ."
+      }
+     ],
+     "translations": {
+      "en": "I like to read."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.p03",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "لِمَنْ سَأقْرَأُ؟"
+      }
+     ],
+     "translations": {
+      "en": "Who can I read to?"
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.p04",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أُخْتِي نَائِمَةٌ."
+      }
+     ],
+     "translations": {
+      "en": "My sister is asleep."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.p06",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أُمِّي وَجَدَّتِي مَشْغُولَتَانِ."
+      }
+     ],
+     "translations": {
+      "en": "My mother and grandmother are busy."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.p08",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَبِي وَجَدِّي مَشْغُولَانِ."
+      }
+     ],
+     "translations": {
+      "en": "My father and grandfather are busy."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.p09",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "لِمَنْ سَأقْرَأ؟ سَأَقْرَأُ لِنَفْسِي!"
+      }
+     ],
+     "translations": {
+      "en": "Who can I read to? I can read to myself!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a2-sbc-s0087.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "لِمَنْ سَأقْرَأُ؟",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "لِمَنْ سَأقْرَأُ؟",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أُمِّي وَجَدَّتِي مَشْغُولَتَانِ.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'My mother and grandmother are busy.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أُخْتِي نَائِمَةٌ.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'My sister is asleep.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "لِمَنْ سَأقْرَأُ؟ = Who can I read to?"
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "أُخْتِي نَائِمَةٌ.",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "لِمَنْ سَأقْرَأ؟ سَأَقْرَأُ لِنَفْسِي!",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'Who can I read to? I can read to myself!'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "أُمِّي وَجَدَّتِي مَشْغُولَتَانِ.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'My mother and grandmother are busy.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أُخْتِي نَائِمَةٌ.",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "أُخْتِي نَائِمَةٌ. = My sister is asleep."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading"
+   },
+   "exercises": [
+    {
+     "id": "a2-sbc-s0087.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "أُحِبُّ أَنْ أَقْرَأَ.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "My father and grandfather are busy.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'أَبِي وَجَدِّي مَشْغُولَانِ.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "My sister is asleep.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'أُخْتِي نَائِمَةٌ.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "I like to read.",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "أُحِبُّ أَنْ أَقْرَأَ. = I like to read."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "My father and grandfather are busy.",
+      "lang": "en"
+     },
+     "tiles": [
+      "أَبِي",
+      "مَشْغُولَانِ.",
+      "سَأقْرَأُ؟",
+      "وَجَدِّي"
+     ],
+     "answers": [
+      [
+       "أَبِي",
+       "وَجَدِّي",
+       "مَشْغُولَانِ."
+      ]
+     ],
+     "explanation": {
+      "en": "أَبِي وَجَدِّي مَشْغُولَانِ. = My father and grandfather are busy."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Listen to the pages, then read them aloud and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "لِمَنْ سَأقْرَأُ؟",
+     "lang": "ar",
+     "translation": {
+      "en": "Who can I read to?"
+     }
+    },
+    {
+     "text": "أُخْتِي نَائِمَةٌ.",
+     "lang": "ar",
+     "translation": {
+      "en": "My sister is asleep."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a2-sbc-s0087.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "My mother and grandmother are busy.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Arabic version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أُحِبُّ أَنْ أَقْرَأَ.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'I like to read.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "لِمَنْ سَأقْرَأُ؟",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'Who can I read to?'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أُمِّي وَجَدَّتِي مَشْغُولَتَانِ.",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "My mother and grandmother are busy. = أُمِّي وَجَدَّتِي مَشْغُولَتَانِ."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "Who can I read to? I can read to myself!",
+      "lang": "en"
+     },
+     "tiles": [
+      "لِمَنْ",
+      "سَأَقْرَأُ",
+      "سَأقْرَأ؟",
+      "لِنَفْسِي!",
+      "نَائِمَةٌ."
+     ],
+     "answers": [
+      [
+       "لِمَنْ",
+       "سَأقْرَأ؟",
+       "سَأَقْرَأُ",
+       "لِنَفْسِي!"
+      ]
+     ],
+     "explanation": {
+      "en": "لِمَنْ سَأقْرَأ؟ سَأَقْرَأُ لِنَفْسِي! = Who can I read to? I can read to myself!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "a2-sbc-s0087.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "لِمَنْ سَأقْرَأُ؟",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "Who can I read to?",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "أُخْتِي نَائِمَةٌ.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "My sister is asleep.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "أُحِبُّ أَنْ أَقْرَأَ.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "I like to read.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "أَبِي وَجَدِّي مَشْغُولَانِ.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "My father and grandfather are busy.",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "لِمَنْ سَأقْرَأُ؟ = Who can I read to? · أُخْتِي نَائِمَةٌ. = My sister is asleep. · أُحِبُّ أَنْ أَقْرَأَ. = I like to read. · أَبِي وَجَدِّي مَشْغُولَانِ. = My father and grandfather are busy."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a2-sbc-s0087.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "أَبِي وَجَدِّي مَشْغُولَانِ.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Who can I read to?",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'لِمَنْ سَأقْرَأُ؟'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "My mother and grandmother are busy.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'أُمِّي وَجَدَّتِي مَشْغُولَتَانِ.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "My father and grandfather are busy.",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "أَبِي وَجَدِّي مَشْغُولَانِ. = My father and grandfather are busy."
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "Who can I read to?",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Arabic version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "لِمَنْ سَأقْرَأ؟ سَأَقْرَأُ لِنَفْسِي!",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'Who can I read to? I can read to myself!'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "أُمِّي وَجَدَّتِي مَشْغُولَتَانِ.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'My mother and grandmother are busy.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "لِمَنْ سَأقْرَأُ؟",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "Who can I read to? = لِمَنْ سَأقْرَأُ؟"
+     }
+    },
+    {
+     "id": "a2-sbc-s0087.a.2",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "أُحِبُّ أَنْ أَقْرَأَ.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "My mother and grandmother are busy.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'أُمِّي وَجَدَّتِي مَشْغُولَتَانِ.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "My father and grandfather are busy.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'أَبِي وَجَدِّي مَشْغُولَانِ.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "I like to read.",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "أُحِبُّ أَنْ أَقْرَأَ. = I like to read."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "You read and listened to “أُحِبُّ أَنْ أَقْرَأَ!”, 6 pages."
+    },
+    {
+     "en": "Listen to the story once more without looking at the translation."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Storybooks Canada — Written by: Letta Machoga",
+   "Storybooks Canada — Illustrated by: Wiehan de Jager",
+   "Storybooks Canada — Translated by: Hanadi Traifeh, Maaouia Haj Mabrouk",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://storybookscanada.ca/stories/ar/0087/",
+  "license": "cc-by-3.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Storybooks Canada metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve İngilizce için gözden geçirilmeli. Arapça sayfa sesleri Global ASP gönüllü kayıtlarıdır (global-asp/gasp-audio); kayıt harekesiz metinden yapıldığından harekeli metinle i‘rab sonlarında küçük farklar olabilir."
+ }
+}

@@ -68,6 +68,17 @@ export class AudioService {
     return 'none';
   }
 
+  /**
+   * Bir dersin metinleri için ses durumu: dilde birkaç anadili kaydı (ör. hikâyeler) olması,
+   * o dildeki her dersin sesli olduğu anlamına gelmez.
+   */
+  textsSupport(texts: string[], lang: string): 'recorded' | 'synthetic' | 'tts' | 'none' {
+    const sources = texts.map((t) => this.resolve(t, lang)).filter((s): s is AudioSource => s !== null);
+    if (!sources.length) return texts.length ? 'none' : this.languageSupport(lang);
+    if (sources.some((s) => s.kind === 'tts')) return 'tts';
+    return sources.every((s) => s.kind === 'asset' && s.asset.origin === 'recorded') ? 'recorded' : 'synthetic';
+  }
+
   async play(text: string, lang: string, rate = 1): Promise<boolean> {
     this.stop();
     const src = this.resolve(text, lang);

@@ -1,0 +1,645 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a1.lida.s0023",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Story: الطقس (The weather)"
+ },
+ "objective": {
+  "en": "Listen to, read and understand the Arabic story “الطقس”."
+ },
+ "outcomes": [
+  {
+   "en": "I can follow a short Arabic story by ear and on the page."
+  },
+  {
+   "en": "I can match the story’s sentences with their meaning."
+  }
+ ],
+ "estimatedMinutes": 13,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ar.a1.lida.s0022"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Look for words you already know in the story."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "About the story"
+   },
+   "paragraphs": [
+    {
+     "en": "This story comes from LIDA Stories (lidastories.net). The audio is not synthetic: a native speaker read the story. Listen to and read each page first, then do the exercises."
+    },
+    {
+     "en": "Written by: Espen Stranger-Johannessen · Illustrated by: Tuva Akselsen Sandersen, Josefine Madsen · Arabic translation: Zahraa · Read by: Mustafa Mahmoud Ahmed · Licence: CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "id": "story",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Story: الطقس"
+   },
+   "sentences": [
+    {
+     "id": "a1-lida-s0023.p02",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الطقس مشمس."
+      }
+     ],
+     "translations": {
+      "en": "It is sunny."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p03",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الطقس غائم."
+      }
+     ],
+     "translations": {
+      "en": "It is cloudy."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p04",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "إنها تمطر."
+      }
+     ],
+     "translations": {
+      "en": "It is raining."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p05",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الرياح شديدة."
+      }
+     ],
+     "translations": {
+      "en": "It is windy."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p06",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الثلوج تتساقط."
+      }
+     ],
+     "translations": {
+      "en": "It is snowing."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p07",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الطقس بارد."
+      }
+     ],
+     "translations": {
+      "en": "It is cold."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.p08",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الطقس حار."
+      }
+     ],
+     "translations": {
+      "en": "It is hot."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0023.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "إنها تمطر.",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الطقس مشمس.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'It is sunny.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "إنها تمطر.",
+       "lang": "ar"
+      },
+      {
+       "id": "c",
+       "text": "الرياح شديدة.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'It is windy.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "إنها تمطر. = It is raining."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "الطقس حار.",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الطقس غائم.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'It is cloudy.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "إنها تمطر.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'It is raining.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "الطقس حار.",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "الطقس حار. = It is hot."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0023.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "الطقس مشمس.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "It is snowing.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'الثلوج تتساقط.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "It is raining.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'إنها تمطر.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "It is sunny.",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "الطقس مشمس. = It is sunny."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "It is cloudy.",
+      "lang": "en"
+     },
+     "tiles": [
+      "تمطر.",
+      "غائم.",
+      "الطقس"
+     ],
+     "answers": [
+      [
+       "الطقس",
+       "غائم."
+      ]
+     ],
+     "explanation": {
+      "en": "الطقس غائم. = It is cloudy."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Listen to the pages, then read them aloud and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "إنها تمطر.",
+     "lang": "ar",
+     "translation": {
+      "en": "It is raining."
+     }
+    },
+    {
+     "text": "الطقس حار.",
+     "lang": "ar",
+     "translation": {
+      "en": "It is hot."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0023.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "It is cold.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Arabic version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الطقس بارد.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "إنها تمطر.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'It is raining.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "الطقس مشمس.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'It is sunny.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "It is cold. = الطقس بارد."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "It is windy.",
+      "lang": "en"
+     },
+     "tiles": [
+      "شديدة.",
+      "غائم.",
+      "الرياح"
+     ],
+     "answers": [
+      [
+       "الرياح",
+       "شديدة."
+      ]
+     ],
+     "explanation": {
+      "en": "الرياح شديدة. = It is windy."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0023.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "إنها تمطر.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "It is raining.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "الطقس حار.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "It is hot.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "الطقس مشمس.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "It is sunny.",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "الطقس غائم.",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "It is cloudy.",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "إنها تمطر. = It is raining. · الطقس حار. = It is hot. · الطقس مشمس. = It is sunny. · الطقس غائم. = It is cloudy."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-lida-s0023.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "الثلوج تتساقط.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "It is snowing.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "It is windy.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'الرياح شديدة.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "It is raining.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another page: 'إنها تمطر.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "الثلوج تتساقط. = It is snowing."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "It is windy.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Arabic version?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الطقس حار.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'It is hot.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "الطقس غائم.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'It is cloudy.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "الرياح شديدة.",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "It is windy. = الرياح شديدة."
+     }
+    },
+    {
+     "id": "a1-lida-s0023.a.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which page is it?"
+     },
+     "audio": {
+      "text": "إنها تمطر.",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "إنها تمطر.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "الطقس مشمس.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'It is sunny.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "الطقس حار.",
+       "lang": "ar",
+       "why": {
+        "en": "That page means: 'It is hot.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "إنها تمطر. = It is raining."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "You read and listened to “الطقس”, 7 pages."
+    },
+    {
+     "en": "Listen to the story once more without looking at the translation."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "LIDA Stories — Written by: Espen Stranger-Johannessen",
+   "LIDA Stories — Illustrated by: Tuva Akselsen Sandersen, Josefine Madsen",
+   "LIDA Stories — Translated by: Zahraa",
+   "LIDA Stories — Read by: Mustafa Mahmoud Ahmed",
+   "Ziman (otomatik ders düzeni)"
+  ],
+  "source": "https://lidastories.net/uk/stories/ar/0023/",
+  "license": "cc-by-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "LIDA Stories metinleri ve kayıtları yayımcıdan olduğu gibi alındı; sayfalar diller arasında sayfa numarasına göre eşleştirildi. Arayüz metinleri (başlık, yönerge) Ziman taslağıdır ve İngilizce için gözden geçirilmeli."
+ }
+}
