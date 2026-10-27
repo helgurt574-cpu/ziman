@@ -1,0 +1,631 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a0.u5.l2",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "What time is it? kami s-sāʿa?"
+ },
+ "objective": {
+  "en": "Ask and tell the time in Arabic. Arabic uses ORDINAL numbers for the hour: 'the third hour' = three o'clock; half past = wa-n-niṣf."
+ },
+ "outcomes": [
+  {
+   "en": "I can ask كَمِ السَّاعَةُ؟"
+  },
+  {
+   "en": "I can say السَّاعَةُ الثَّالِثَةُ (three o'clock) and add وَالنِّصْفُ (half past)."
+  },
+  {
+   "en": "I know the feminine ordinals 1st–5th."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-ar.a0.u5.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.saa",
+  "ar.kam",
+  "ar.ord.1",
+  "ar.ord.2",
+  "ar.ord.3",
+  "ar.ord.4",
+  "ar.ord.5",
+  "ar.nisf",
+  "ar.sabah",
+  "ar.masa",
+  "ar.layl"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "wāḥid … khamsa (1–5)."
+    },
+    {
+     "en": "bikam = for how much (price)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Telling the time"
+   },
+   "paragraphs": [
+    {
+     "en": "السَّاعَة (as-sāʿa) = the hour / the clock; كَمْ (kam) = how many. Question: كَمِ السَّاعَةُ؟ (kami s-sāʿa? — 'how many the hour?'). The extra -i on kam just links it to the next word."
+    },
+    {
+     "en": "English says 'three o'clock' with an ordinary number. Arabic says 'the THIRD hour': السَّاعَةُ الثَّالِثَةُ (as-sāʿatu th-thālitha). Because السَّاعَة is feminine, the ordinals are feminine: الْوَاحِدَة (1st), الثَّانِيَة (2nd), الثَّالِثَة (3rd), الرَّابِعَة (4th), الْخَامِسَة (5th)."
+    },
+    {
+     "en": "Half past: add وَالنِّصْفُ (wa-n-niṣf — 'and the half'): السَّاعَةُ الثَّانِيَةُ وَالنِّصْفُ = half past two."
+    },
+    {
+     "en": "صَبَاحًا (in the morning), مَسَاءً (in the evening): السَّاعَةُ الْخَامِسَةُ مَسَاءً = five p.m. لَيْل = night."
+    }
+   ],
+   "callout": {
+    "en": "three o'clock = as-sāʿatu th-thālitha ('the third hour')"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.saa"
+    },
+    {
+     "entryId": "ar.kam"
+    },
+    {
+     "entryId": "ar.ord.1"
+    },
+    {
+     "entryId": "ar.ord.2"
+    },
+    {
+     "entryId": "ar.ord.3"
+    },
+    {
+     "entryId": "ar.ord.4"
+    },
+    {
+     "entryId": "ar.ord.5"
+    },
+    {
+     "entryId": "ar.nisf"
+    },
+    {
+     "entryId": "ar.sabah"
+    },
+    {
+     "entryId": "ar.masa"
+    },
+    {
+     "entryId": "ar.layl"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "eat.q",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "كَمِ",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "السَّاعَةُ",
+       "role": "noun"
+      },
+      {
+       "text": "؟"
+      }
+     ],
+     "translations": {
+      "en": "What time is it?"
+     },
+     "literal": {
+      "en": "how-many the-hour?"
+     }
+    },
+    {
+     "id": "eat.a",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "السَّاعَةُ",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "الثَّانِيَةُ",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "It's two o'clock."
+     },
+     "literal": {
+      "en": "the hour the second"
+     }
+    },
+    {
+     "id": "eat.half",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "السَّاعَةُ",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "الرَّابِعَةُ",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "وَالنِّصْفُ",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "It's half past four."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening / reading"
+   },
+   "exercises": [
+    {
+     "id": "eat.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen (or read). What time is it?"
+     },
+     "audio": {
+      "text": "السَّاعَةُ الْوَاحِدَةُ وَالنِّصْفُ",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "السَّاعَةُ الْوَاحِدَةُ وَالنِّصْفُ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "السَّاعَةُ الْوَاحِدَةُ",
+       "lang": "ar",
+       "why": {
+        "en": "You heard wa-n-niṣf (half past)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "السَّاعَةُ الْخَامِسَةُ وَالنِّصْفُ",
+       "lang": "ar",
+       "why": {
+        "en": "al-khāmisa = 5th."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Half past one."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "eat.read.ord",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'three o'clock'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "السَّاعَةُ الثَّالِثَةُ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "السَّاعَةُ ثَلَاثَةٌ",
+       "lang": "ar",
+       "why": {
+        "en": "Use the ordinal: الثَّالِثَة."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ثَلَاثُ سَاعَاتٍ",
+       "lang": "ar",
+       "why": {
+        "en": "That means 'three hours'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "as-sāʿatu th-thālitha."
+     }
+    },
+    {
+     "id": "eat.read.evening",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "'five in the evening'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "السَّاعَةُ الْخَامِسَةُ مَسَاءً",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "السَّاعَةُ الْخَامِسَةُ صَبَاحًا",
+       "lang": "ar",
+       "why": {
+        "en": "صَبَاحًا = in the morning."
+       }
+      },
+      {
+       "id": "c",
+       "text": "الْخَمِيسُ مَسَاءً",
+       "lang": "ar",
+       "why": {
+        "en": "الْخَمِيس = Thursday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "masāʾan = in the evening."
+     }
+    },
+    {
+     "id": "eat.translit.nisf",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ar-Latn",
+     "prompt": {
+      "en": "Write it in Latin letters."
+     },
+     "answers": [
+      "niṣf",
+      "nisf"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "نِ + صْ + ف = niṣf (half)."
+     },
+     "stimulus": {
+      "text": "نِصْف",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "No Arabic audio yet: tell the time aloud with the transliteration and record it."
+   },
+   "prompts": [
+    {
+     "text": "كَمِ السَّاعَةُ؟ السَّاعَةُ الثَّالِثَةُ وَالنِّصْفُ.",
+     "lang": "ar",
+     "translation": {
+      "en": "kami s-sāʿa? as-sāʿatu th-thālithatu wa-n-niṣf. (What time is it? Half past three.)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "eat.tt.q",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "'What time is it?'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "كَمِ السَّاعَةُ؟",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بِكَمْ هَذَا؟",
+       "lang": "ar",
+       "why": {
+        "en": "That asks a price."
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَيُّ يَوْمٍ الْيَوْمَ؟",
+       "lang": "ar",
+       "why": {
+        "en": "That asks the day."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kami s-sāʿa?"
+     },
+     "stimulus": {
+      "text": "What time is it?",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "eat.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "الثَّانِيَة",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "2 o'clock",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "الرَّابِعَة",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "4 o'clock",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "صَبَاح",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "morning",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "لَيْل",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "night",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "2, 4, morning, night."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "eat.a.one",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'one o'clock'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "السَّاعَةُ الْوَاحِدَةُ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "السَّاعَةُ وَاحِدٌ",
+       "lang": "ar",
+       "why": {
+        "en": "Use the feminine ordinal-like form الْوَاحِدَة."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سَاعَةٌ وَاحِدَةٌ",
+       "lang": "ar",
+       "why": {
+        "en": "That means 'one hour'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "al-wāḥida."
+     }
+    },
+    {
+     "id": "eat.a.half",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "وَالنِّصْفُ means…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "and a half (half past)",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "quarter past",
+       "lang": "en",
+       "why": {
+        "en": "No."
+       }
+      },
+      {
+       "id": "c",
+       "text": "in the evening",
+       "lang": "en",
+       "why": {
+        "en": "That is مَسَاءً."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "wa-n-niṣf."
+     }
+    },
+    {
+     "id": "eat.a.ord",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Arabic uses ordinal numbers ('the third hour') to tell the time."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "كَمِ السَّاعَةُ؟ — السَّاعَةُ الثَّالِثَةُ."
+    },
+    {
+     "en": "… وَالنِّصْفُ = half past"
+    },
+    {
+     "en": "صَبَاحًا · مَسَاءً · لَيْل"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "The ordinal-hour explanation (incl. الْوَاحِدَة for one o'clock) and case endings should be checked by an Arabic teacher."
+ }
+}

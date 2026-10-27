@@ -93,6 +93,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 4 · 1. Yemek | ئاوم دەوێت (**kişi eki istenen şeye**: su-m isteniyor), گۆشتم ناوێت, چیت دەوێت؟; برسیمە، تینوومە | |
 | | Ünite 4 · 2. Lokantada | یازدە…بیست (-de); تکایە; ئەمە بە چەندە؟; حیساب = hesap; dinar | |
 | | Ünite 5 · 1. Günler | شەممە başlangıç; sayı + شەممە; هەینی; ئەمڕۆ، سبەینێ، دوێنێ | |
+| | Ünite 5 · 2. Saat kaç? | کاتژمێر چەندە؟ (kat + jimêr; سەعات da yaygın); کاتژمێر سێیە; و نیوە; بەیانی، نیوەڕۆ، ئێوارە، شەو | |
 | Arapça → İngilizce | 1. P, B, F, V | yazı yönü, büyük/küçük harf, p≠b, v≠f | |
 | | 2. Kısa ünlüler | pen/pin, bed/bad; u = /ʌ/; c = k | |
 | | 3. th, sh, ch | th = ث/ذ, sh = ش, ch; h r l w y k; sıfat isimden önce | |
@@ -104,6 +105,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 4 · 1. Yiyecek | I want (özne I atlanmaz — 'أريد' tek kelime); I don't want; I am hungry; an egg / some water | |
 | | Ünite 4 · 2. Lokanta | eleven…twenty; **fif-TEEN / FIF-ty vurgusu**; please tek biçim; two teas (çoğul; Arapça temyizin tersine); How much is it? | |
 | | Ünite 5 · 1. Günler | Monday…Sunday (büyük harf; gezegen/tanrı adları ↔ Arapça sayı adları); Wednesday'de sessiz d; It's Monday (is gerekli) | |
+| | Ünite 5 · 2. Saat | What time is it? — It's three o'clock (**sıra sayısı değil: three, not third**); half past three (yarım önce); o'clock yalnız tam saatte | |
 | Türkçe → Arapça | 1. İlk harfler ve harekeler | üstün/esre/ötre/cezm; noktalar (ب ت ث ن ي); ث = th; Türkçedeki Arapça kelimeler | |
 | | 2. ج ح خ / د ذ ر ز | iki harf ailesi; ذ = /ð/; şedde; الْ ve وَ; dar, rical, zeytin bağlantıları | |
 | | 3. Kalın sesler | ص ض ط ظ (ince/kalın eşler), ع غ ق; sabır, tabip, ilim, kalem | |
@@ -158,6 +160,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Unit 4 · 1. Food | ئاوم دەوێت ≈ 'water-my is wanted'; ناوێت; برسیمە، تینوومە | |
 | | Unit 4 · 2. At the restaurant | yazde…bîst (-de ~ '-teen'); tikaye; be çende?; ḧîsab | |
 | | Unit 5 · 1. Days of the week | week starts on şemme; dû-şemme = 'two after Saturday'; heynî; emřo / sbeynê / dwênê | |
+| | Unit 5 · 2. What time is it? | katjimêr = 'time-counter'; katjimêr sê û nîwe = 'three and a half'; parts of the day | |
 | İngilizce → Arapça | 1–4 | harekeler; ج ح خ / د ذ ر ز (ذ = 'this'); kalın sesler; hemze, ة, güneş/ay harfleri (algebra, as-salāmu ʿalaykum) | **33/33** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | ḥāluka/ḥāluki; call-and-reply greetings; ٠–٩ and 'Arabic numerals'; plural after 3–10, dual -āni | |
 | | Unit 2 · 3. Introductions | mā smuka/smuki? — ismī ...; no 'am/is' in the present (anā ṭālibun); m/f nouns | |
@@ -166,6 +169,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Unit 4 · 1. Food | urīdu khubzan (verb first like English, object -an); lā urīdu; jāʾiʿ / jāʾiʿa | |
 | | Unit 4 · 2. At the restaurant | 11, 12, 15, 20; min faḍlika / faḍliki; bikam hādhā?; ʿishrūna riyālan (singular after 11–99) | |
 | | Unit 5 · 1. Days of the week | al-aḥad 'the first' … al-khamīs (5); al-jumuʿa 'gathering'; as-sabt ~ Sabbath; al-yawm / ghadan / amsi | |
+| | Unit 5 · 2. What time is it? | kami s-sāʿa?; ordinal hours (as-sāʿatu th-thālitha = 'the third hour'); wa-n-niṣf; ṣabāḥan / masāʾan | |
 | İngilizce → Farsça | 1–3 | yazılmayan kısa ünlüler, pajamas; چ ژ گ, شاه/checkmate, bazaar; aynı sesi yazan harfler | **32/32** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | خوب-م ↔ 'I am'; noun-first greetings; haft ~ hepta, dah ~ decem; ۱–۱۰ | |
 | | Unit 2 · 3. Introductions | اسم شما چیست؟ — اسم من ... است; ezafe esm-e man; verb last; شما/تو | |

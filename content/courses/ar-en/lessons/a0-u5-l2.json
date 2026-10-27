@@ -1,0 +1,704 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a0.u5.l2",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "كم الساعة؟ What time is it?",
+  "en": "What time is it?"
+ },
+ "objective": {
+  "ar": "أن تسأل عن الوقت بالإنجليزية وتجيب: It's three o'clock / It's half past three؛ وأن تعرف أن الإنجليزية تستعمل العدد العادي (three) لا الترتيبي (الثالثة)، وأن «النصف» يأتي قبل الساعة.",
+  "en": "Ask and tell the time; cardinal numbers; half past before the hour."
+ },
+ "outcomes": [
+  {
+   "ar": "أسأل What time is it?",
+   "en": "I can ask the time."
+  },
+  {
+   "ar": "أقول It's three o'clock / It's half past three.",
+   "en": "I can tell the time."
+  },
+  {
+   "ar": "أعرف morning, afternoon, evening, night.",
+   "en": "Parts of the day."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-en.a0.u5.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.whattime",
+  "en.oclock",
+  "en.halfpast",
+  "en.morning",
+  "en.afternoon",
+  "en.evening",
+  "en.night"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ar": "one … twenty.",
+     "en": "1–20."
+    },
+    {
+     "ar": "It's Monday — It's = It is.",
+     "en": "It's."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "كم الساعة؟",
+    "en": "What time is it?"
+   },
+   "paragraphs": [
+    {
+     "ar": "السؤال: What time is it? (حرفيًا: أيّ وقت هو؟). الجواب يبدأ دائمًا بـ It's: It's three o'clock. (الساعة الثالثة).",
+     "en": "What time is it? — It's …"
+    },
+    {
+     "ar": "في العربية نقول «الساعة الثالثة» بالعدد الترتيبي. أما الإنجليزية فتستعمل العدد العادي: three لا third. و o'clock تعني «تمامًا» ولا تُستعمل إلا مع الساعات الكاملة.",
+     "en": "Cardinal numbers; o'clock for full hours."
+    },
+    {
+     "ar": "النصف: في العربية «الثالثة والنصف»، وفي الإنجليزية يأتي «النصف» أولًا: half past three (نصف بعد الثالثة).",
+     "en": "half past three."
+    },
+    {
+     "ar": "أجزاء اليوم: morning صباح، afternoon بعد الظهر، evening مساء، night ليل. in the morning = صباحًا.",
+     "en": "morning, afternoon, evening, night."
+    }
+   ],
+   "callout": {
+    "ar": "الثالثة والنصف ← half past three (النصف أولًا)",
+    "en": "half first"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "en.whattime"
+    },
+    {
+     "entryId": "en.oclock"
+    },
+    {
+     "entryId": "en.halfpast"
+    },
+    {
+     "entryId": "en.morning"
+    },
+    {
+     "entryId": "en.afternoon"
+    },
+    {
+     "entryId": "en.evening"
+    },
+    {
+     "entryId": "en.night"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "أمثلة",
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "aet.q",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "What",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "time",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is",
+       "role": "copula"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "it",
+       "role": "subject"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "ar": "كم الساعة؟",
+      "en": "What time is it?"
+     }
+    },
+    {
+     "id": "aet.a",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "It's",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "four",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "o'clock",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "الساعة الرابعة.",
+      "en": "It's four o'clock."
+     },
+     "note": {
+      "ar": "four لا fourth.",
+      "en": "Cardinal four."
+     }
+    },
+    {
+     "id": "aet.half",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "It's",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "half past",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "seven",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "الساعة السابعة والنصف.",
+      "en": "It's half past seven."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "aet.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. كم الساعة؟",
+      "en": "Listen. What time is it?"
+     },
+     "audio": {
+      "text": "It's half past nine.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "It's half past nine.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "It's nine o'clock.",
+       "lang": "en",
+       "why": {
+        "ar": "سمعتَ half past.",
+        "en": "You heard half past."
+       }
+      },
+      {
+       "id": "c",
+       "text": "It's half past five.",
+       "lang": "en",
+       "why": {
+        "ar": "five = 5؛ سمعتَ nine.",
+        "en": "five."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "التاسعة والنصف.",
+      "en": "Half past nine."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "aet.read.card",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«الساعة الثالثة» بالإنجليزية:",
+      "en": "'as-sāʿa ath-thālitha':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "It's three o'clock.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "It's third o'clock.",
+       "lang": "en",
+       "why": {
+        "ar": "الإنجليزية تستعمل three لا third.",
+        "en": "Use three."
+       }
+      },
+      {
+       "id": "c",
+       "text": "It's three o'clocks.",
+       "lang": "en",
+       "why": {
+        "ar": "o'clock لا تُجمع.",
+        "en": "No -s."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "It's three o'clock.",
+      "en": "It's three o'clock."
+     }
+    },
+    {
+     "id": "aet.read.half",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«الثانية والنصف» بالإنجليزية:",
+      "en": "'half past two':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "It's half past two.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "It's two and half.",
+       "lang": "en",
+       "why": {
+        "ar": "الإنجليزية تقول half past two.",
+        "en": "Say half past two."
+       }
+      },
+      {
+       "id": "c",
+       "text": "It's two half past.",
+       "lang": "en",
+       "why": {
+        "ar": "half past قبل الساعة.",
+        "en": "half past first."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "half past two.",
+      "en": "half past two."
+     }
+    },
+    {
+     "id": "aet.build.q",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب: «كم الساعة؟»",
+      "en": "Build 'What time is it?'"
+     },
+     "tiles": [
+      "is",
+      "What",
+      "it",
+      "time",
+      "does"
+     ],
+     "answers": [
+      [
+       "What",
+       "time",
+       "is",
+       "it"
+      ]
+     ],
+     "explanation": {
+      "ar": "What time is it?",
+      "en": "What time is it?"
+     },
+     "stimulus": {
+      "text": "كم الساعة؟",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "قل الوقت الآن وسجّل صوتك.",
+    "en": "Say the current time."
+   },
+   "prompts": [
+    {
+     "text": "What time is it? It's half past eight in the morning.",
+     "lang": "en",
+     "translation": {
+      "ar": "كم الساعة؟ الثامنة والنصف صباحًا.",
+      "en": "What time is it? Half past eight in the morning."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية",
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "aet.tt.five",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ar": "ترجم: «الساعة الخامسة».",
+      "en": "Translate: 'It's five o'clock'."
+     },
+     "answers": [
+      "It's five o'clock.",
+      "It is five o'clock.",
+      "It's five o'clock",
+      "It's five."
+     ],
+     "nearMisses": [
+      {
+       "answer": "It's fifth o'clock.",
+       "why": {
+        "ar": "استعمل five لا fifth.",
+        "en": "Use five."
+       }
+      },
+      {
+       "answer": "Five o'clock.",
+       "why": {
+        "ar": "ابدأ بـ It's.",
+        "en": "Start with It's."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ar": "It's five o'clock.",
+      "en": "It's five o'clock."
+     },
+     "stimulus": {
+      "text": "الساعة الخامسة.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية",
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "aet.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "morning",
+        "lang": "en"
+       },
+       "right": {
+        "text": "صباح",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "afternoon",
+        "lang": "en"
+       },
+       "right": {
+        "text": "بعد الظهر",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "evening",
+        "lang": "en"
+       },
+       "right": {
+        "text": "مساء",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "night",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ليل",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "morning، afternoon، evening، night.",
+      "en": "morning, afternoon, evening, night."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "aet.a.oclock",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "متى نستعمل o'clock؟",
+      "en": "When do we use o'clock?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مع الساعات الكاملة فقط",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مع النصف",
+       "lang": "ar",
+       "why": {
+        "ar": "لا نقول half past three o'clock.",
+        "en": "Not with half past."
+       }
+      },
+      {
+       "id": "c",
+       "text": "مع الأيام",
+       "lang": "ar",
+       "why": {
+        "ar": "لا.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "It's three o'clock.",
+      "en": "Full hours only."
+     }
+    },
+    {
+     "id": "aet.a.q",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "أي سؤال صحيح؟",
+      "en": "Which question is correct?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "What time is it?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "What time it is?",
+       "lang": "en",
+       "why": {
+        "ar": "في السؤال is قبل it.",
+        "en": "is before it."
+       }
+      },
+      {
+       "id": "c",
+       "text": "How much time is it?",
+       "lang": "en",
+       "why": {
+        "ar": "هذا ليس سؤال الساعة.",
+        "en": "Not for clock time."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "What time is it?",
+      "en": "What time is it?"
+     }
+    },
+    {
+     "id": "aet.a.ord",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صواب أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "الإنجليزية مثل العربية تستعمل العدد الترتيبي للساعة (third).",
+      "en": "English uses ordinals for the hour, like Arabic."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ: three o'clock.",
+      "en": "False."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "What time is it? — It's three o'clock.",
+     "en": "What time is it?"
+    },
+    {
+     "ar": "half past three = الثالثة والنصف",
+     "en": "half past"
+    },
+    {
+     "ar": "morning · afternoon · evening · night",
+     "en": "parts of the day"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Arabic explanation text should be reviewed by an Arabic-speaking English teacher."
+ }
+}
