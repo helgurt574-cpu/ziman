@@ -29,10 +29,13 @@
 - 36 ders / 11 kurs; 11 kursun hepsinde hedef alfabe tam. Testler 115/115 + 9/9 e2e.
 - Git: ilk commit 1c9f706; bu tur ikinci commit.
 
+## Döngü turu 1 (2026-10-27)
+- tr-kmr ünite 2 (selamlaşma, tanışma + ek-fiil dilbilgisi), en-kmr 3 (izafe). 39 ders. Testler 118/118 + 9/9.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Kalan 19 yön (ar/fa/ckb/kmr kaynaklı kurslar); A1 üniteleri (selamlaşma, tanışma, sayılar) — önce tr-kmr ve en-kmr için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
+3. Sıradaki turlar: (a) kmr-tr ünite 2 selamlaşma (Kurmancî açıklamalı); en-tr selamlaşma; (b) sayılar (1-10) dersleri tr-kmr/en-kmr/en-tr; (c) kalan 19 yönden kmr-ckb ve ckb-kmr (Kürtçe lehçeler arası) ile ar-tr, fa-tr için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.

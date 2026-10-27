@@ -1,0 +1,523 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-kmr.a0.u1.l3",
+ "courseId": "en-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "The ezafe: roja baş, nanê germ"
+ },
+ "objective": {
+  "en": "Learn how Kurmanji joins a noun and its adjective or owner with the ezafe ending -a / -ê."
+ },
+ "outcomes": [
+  {
+   "en": "I know adjectives follow the noun in Kurmanji."
+  },
+  {
+   "en": "I can choose -a (feminine) or -ê (masculine)."
+  },
+  {
+   "en": "I can say 'my mother', 'my father': diya min, bavê min."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-kmr.a0.u1.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.roj",
+  "kmr.nan",
+  "kmr.dar",
+  "kmr.mal",
+  "kmr.bav",
+  "kmr.min",
+  "kmr.de"
+ ],
+ "grammarTopics": [
+  "kmr.izafe.intro"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "All 31 letters; Ev ... e = This is ..."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Noun first, then the describer"
+   },
+   "paragraphs": [
+    {
+     "en": "English says 'good day', adjective first. Kurmanji says roja baş: noun first, then the adjective, glued together by a small ending called the ezafe."
+    },
+    {
+     "en": "The ezafe is -a after feminine nouns and -ê after masculine nouns. Gender isn't visible in the word itself — learn it with each noun (the dictionary shows it)."
+    },
+    {
+     "en": "The same ezafe links an owner: bavê min (father-of me = my father), mala me (home-of us = our home)."
+    }
+   ],
+   "callout": {
+    "en": "Think of the ezafe as a hinge: [noun]-a/-ê [what kind / whose]."
+   }
+  },
+  {
+   "id": "grammar",
+   "type": "grammar",
+   "slot": "grammar",
+   "title": {
+    "en": "Grammar: the ezafe"
+   },
+   "topicId": "kmr.izafe.intro"
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "ez.bave-min",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "bav",
+       "role": "noun"
+      },
+      {
+       "text": "ê",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "min",
+       "role": "other"
+      }
+     ],
+     "translations": {
+      "en": "my father"
+     },
+     "literal": {
+      "en": "father-of me"
+     }
+    },
+    {
+     "id": "ez.mala-me",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "mal",
+       "role": "noun"
+      },
+      {
+       "text": "a",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "me",
+       "role": "other"
+      }
+     ],
+     "translations": {
+      "en": "our home"
+     },
+     "literal": {
+      "en": "home-of us"
+     }
+    },
+    {
+     "id": "ez.diya-min",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "diya",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "min",
+       "role": "other"
+      }
+     ],
+     "translations": {
+      "en": "my mother"
+     },
+     "note": {
+      "en": "Irregular: dê becomes diya."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "kmr.mal"
+    },
+    {
+     "entryId": "kmr.bav"
+    },
+    {
+     "entryId": "kmr.min"
+    },
+    {
+     "entryId": "kmr.me"
+    },
+    {
+     "entryId": "kmr.de"
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ez.read.order",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Which is 'good day' in Kurmanji?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "roja baş",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "baş roj",
+       "lang": "kmr",
+       "why": {
+        "en": "English order — Kurmanji puts the noun first."
+       }
+      },
+      {
+       "id": "c",
+       "text": "roj baş",
+       "lang": "kmr",
+       "why": {
+        "en": "The ezafe ending is missing."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "roj + a + baş."
+     }
+    },
+    {
+     "id": "ez.build.bave",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Build 'my father'."
+     },
+     "tiles": [
+      "min",
+      "bavê",
+      "bava",
+      "me"
+     ],
+     "answers": [
+      [
+       "bavê",
+       "min"
+      ]
+     ],
+     "explanation": {
+      "en": "bav is masculine: bavê. 'me' means 'our'."
+     },
+     "stimulus": {
+      "text": "my father",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the phrases aloud and record."
+   },
+   "prompts": [
+    {
+     "text": "diya min, bavê min, mala me",
+     "lang": "kmr",
+     "translation": {
+      "en": "my mother, my father, our home"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "ez.tt.home",
+     "type": "type_answer",
+     "skill": "grammar",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Translate."
+     },
+     "answers": [
+      "mala me"
+     ],
+     "nearMisses": [
+      {
+       "answer": "malê me",
+       "why": {
+        "en": "mal is feminine, so -a."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "en": "mal is feminine: mala me."
+     },
+     "stimulus": {
+      "text": "our home",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Kurmanji → English"
+   },
+   "exercises": [
+    {
+     "id": "ez.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "bavê min",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "my father",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "diya min",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "my mother",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "mala me",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "our home",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "roja baş",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "good day",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "father, mother, home, day."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ez.a.tree",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'the big tree' (dar is feminine):"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dara mezin",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "darê mezin",
+       "lang": "kmr",
+       "why": {
+        "en": "-ê is masculine."
+       }
+      },
+      {
+       "id": "c",
+       "text": "mezin dar",
+       "lang": "kmr",
+       "why": {
+        "en": "English order."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "dar + a + mezin."
+     },
+     "stimulus": {
+      "text": "the big tree",
+      "lang": "en"
+     }
+    },
+    {
+     "id": "ez.a.pos",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In Kurmanji, adjectives come before the noun, as in English."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: after the noun, linked by the ezafe."
+     }
+    },
+    {
+     "id": "ez.a.mother",
+     "type": "type_answer",
+     "skill": "grammar",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Translate."
+     },
+     "answers": [
+      "diya min"
+     ],
+     "nearMisses": [
+      {
+       "answer": "dêya min",
+       "why": {
+        "en": "The ezafe form of dê is irregular: diya."
+       }
+      }
+     ],
+     "keyboard": [
+      "ê",
+      "î",
+      "û"
+     ],
+     "explanation": {
+      "en": "dê → diya (irregular)."
+     },
+     "stimulus": {
+      "text": "my mother",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "Noun + ezafe + adjective/owner."
+    },
+    {
+     "en": "Feminine -a, masculine -ê."
+    },
+    {
+     "en": "bavê min, diya min, mala me."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Gender assignments and the ezafe explanation need review by a Kurmanji teacher."
+ }
+}

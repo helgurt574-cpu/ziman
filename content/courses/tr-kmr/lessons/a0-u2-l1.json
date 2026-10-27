@@ -1,0 +1,662 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-kmr.a0.u2.l1",
+ "courseId": "tr-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "tr": "Silav, rojbaş, êvarbaş: selamlaşma",
+  "en": "Greetings"
+ },
+ "objective": {
+  "tr": "Günün saatine göre selamlaşmak, hal hatır sormak ve cevaplamak, 'hoş geldin' ve vedalaşma kalıplarını kullanmak.",
+  "en": "Greet by time of day, ask how someone is, welcome and say goodbye."
+ },
+ "outcomes": [
+  {
+   "tr": "Silav, rojbaş, êvarbaş, şevbaş kalıplarını doğru zamanda kullanırım.",
+   "en": "I use the right greeting for the time of day."
+  },
+  {
+   "tr": "'Tu çawa yî?' sorusuna 'Ez baş im, spas.' diye cevap veririm.",
+   "en": "I can answer 'How are you?'."
+  },
+  {
+   "tr": "Bi xêr hatî! / Bi xêr bimînî! ve Oxir be! kalıplarını bilirim.",
+   "en": "I know welcome and goodbye phrases."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "tr-kmr.a0.u1.l4"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.silav",
+  "kmr.evarbas",
+  "kmr.sev",
+  "kmr.spas",
+  "kmr.bixerhati",
+  "kmr.bixerbimini",
+  "kmr.cawa",
+  "kmr.ez",
+  "kmr.oxirbe"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Hatırla"
+   },
+   "points": [
+    {
+     "tr": "rojbaş = günaydın / iyi günler; şevbaş = iyi geceler."
+    },
+    {
+     "tr": "Alfabenin 31 harfini biliyorsun; artık konuşmaya geçiyoruz."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Kurmancîde selamlaşma"
+   },
+   "paragraphs": [
+    {
+     "tr": "Silav! her saatte kullanılan genel selamdır (Türkçe 'merhaba'). Rojbaş! sabah ve gündüz, Êvarbaş! akşam, Şevbaş! gece ve yatarken söylenir: hepsi 'zaman + baş (iyi)' kalıbındadır."
+    },
+    {
+     "tr": "Hal hatır: Tu çawa yî? (Nasılsın?) — Ez baş im, spas. Tu? (İyiyim, teşekkürler. Sen?). Cümlenin sonundaki 'yî' ve 'im', Türkçedeki '-sın' ve '-ım' eklerine benzer; bunları bir sonraki derste ayrıntılı göreceğiz."
+    },
+    {
+     "tr": "Misafiri karşılarken: Bi xêr hatî! (Hoş geldin!). Karşılığı: Bi xêr bimînî! (Hoş bulduk!). Ayrılırken: Oxir be! (Güle güle / Hoşça kal!)."
+    }
+   ],
+   "callout": {
+    "tr": "Türkçedeki gibi Kurmancîde de selamı karşılıksız bırakmak kaba sayılır: Silav! diyene Silav! diye cevap verilir."
+   }
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Kısa bir diyalog"
+   },
+   "sentences": [
+    {
+     "id": "d1.silav",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Silav",
+       "role": "other"
+      },
+      {
+       "text": "!"
+      }
+     ],
+     "translations": {
+      "tr": "Merhaba!"
+     }
+    },
+    {
+     "id": "d1.cawa",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Tu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çawa",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yî",
+       "role": "copula"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "tr": "Nasılsın?"
+     },
+     "literal": {
+      "tr": "sen nasıl -sın"
+     }
+    },
+    {
+     "id": "d1.bas",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Ez",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "baş",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "im",
+       "role": "copula"
+      },
+      {
+       "text": ", "
+      },
+      {
+       "text": "spas",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "İyiyim, teşekkürler."
+     },
+     "literal": {
+      "tr": "ben iyi -im, teşekkür"
+     }
+    },
+    {
+     "id": "d1.bixer",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Bi",
+       "role": "preposition"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "xêr",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "hatî",
+       "role": "verb"
+      },
+      {
+       "text": "!"
+      }
+     ],
+     "translations": {
+      "tr": "Hoş geldin!"
+     },
+     "literal": {
+      "tr": "iyilikle geldin"
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Yeni ifadeler"
+   },
+   "words": [
+    {
+     "entryId": "kmr.silav"
+    },
+    {
+     "entryId": "kmr.evarbas"
+    },
+    {
+     "entryId": "kmr.spas"
+    },
+    {
+     "entryId": "kmr.cawa"
+    },
+    {
+     "entryId": "kmr.ez"
+    },
+    {
+     "entryId": "kmr.bixerhati"
+    },
+    {
+     "entryId": "kmr.bixerbimini"
+    },
+    {
+     "entryId": "kmr.oxirbe"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "g1.listen.evarbas",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi selamı duydun?"
+     },
+     "audio": {
+      "text": "Êvarbaş!",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Êvarbaş!",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Rojbaş!",
+       "lang": "kmr",
+       "why": {
+        "tr": "Rojbaş sabah/gündüz selamıdır; duyduğun 'êvar' (akşam) idi."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Şevbaş!",
+       "lang": "kmr",
+       "why": {
+        "tr": "Şevbaş geceyle ilgilidir; duyduğun êvar idi."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Êvarbaş = iyi akşamlar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "g1.read.time",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Akşam saat 19.00'da bir komşuyla karşılaştın. Ne dersin?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Êvarbaş!",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Şevbaş!",
+       "lang": "kmr",
+       "why": {
+        "tr": "Şevbaş vedalaşırken ya da yatmadan önce 'iyi geceler' için söylenir."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Rojbaş!",
+       "lang": "kmr",
+       "why": {
+        "tr": "Rojbaş sabah ve gündüz içindir."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Akşam: Êvarbaş!"
+     }
+    },
+    {
+     "id": "g1.build.cawa",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "'Nasılsın?' sorusunu kur."
+     },
+     "tiles": [
+      "yî",
+      "çawa",
+      "Tu",
+      "î"
+     ],
+     "answers": [
+      [
+       "Tu",
+       "çawa",
+       "yî"
+      ]
+     ],
+     "explanation": {
+      "tr": "Tu çawa yî? — çawa ünlüyle bittiği için 'yî'."
+     },
+     "stimulus": {
+      "text": "Nasılsın?",
+      "lang": "tr"
+     }
+    },
+    {
+     "id": "g1.type.spas",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "Kurmancî yaz."
+     },
+     "answers": [
+      "spas",
+      "Spas!",
+      "Spas"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "tr": "teşekkürler = spas."
+     },
+     "stimulus": {
+      "text": "teşekkürler",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma: rol yap"
+   },
+   "intro": {
+    "tr": "İki kişilik diyaloğu iki rolde de söyle ve kaydet."
+   },
+   "prompts": [
+    {
+     "text": "Silav! Tu çawa yî?",
+     "lang": "kmr",
+     "translation": {
+      "tr": "Merhaba! Nasılsın?"
+     }
+    },
+    {
+     "text": "Ez baş im, spas. Tu?",
+     "lang": "kmr",
+     "translation": {
+      "tr": "İyiyim, teşekkürler. Sen?"
+     }
+    },
+    {
+     "text": "Bi xêr hatî! — Bi xêr bimînî!",
+     "lang": "kmr",
+     "translation": {
+      "tr": "Hoş geldin! — Hoş bulduk!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden Kurmancîye"
+   },
+   "exercises": [
+    {
+     "id": "g1.tt.welcome",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "Kurmancîye çevir."
+     },
+     "answers": [
+      "Bi xêr hatî!",
+      "Bi xêr hatî",
+      "Bi xêr hatin!",
+      "Bi xêr hatin"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ê",
+      "î",
+      "û"
+     ],
+     "explanation": {
+      "tr": "Hoş geldin = Bi xêr hatî! (birden çok kişiye: Bi xêr hatin!)"
+     },
+     "stimulus": {
+      "text": "Hoş geldin!",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Kurmancîden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "g1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Silav!",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "Merhaba!",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "Spas!",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "Teşekkürler!",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "Oxir be!",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "Güle güle!",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "Êvarbaş!",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "İyi akşamlar!",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "Silav merhaba, Spas teşekkürler, Oxir be güle güle, Êvarbaş iyi akşamlar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "g1.a.reply",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Biri sana 'Bi xêr hatî!' dedi. Ne cevap verirsin?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bi xêr bimînî!",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Bi xêr hatî!",
+       "lang": "kmr",
+       "why": {
+        "tr": "Aynısını tekrarlamak yerine karşılık kalıbı kullanılır: Bi xêr bimînî!"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Oxir be!",
+       "lang": "kmr",
+       "why": {
+        "tr": "Bu vedalaşma sözüdür; daha yeni geldin!"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Hoş geldin → Hoş bulduk: Bi xêr bimînî!"
+     }
+    },
+    {
+     "id": "g1.a.answer",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'Tu çawa yî?' sorusuna doğru cevap hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ez baş im.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Ez baş e.",
+       "lang": "kmr",
+       "why": {
+        "tr": "'e' 'ew' (o) içindir; 'ez' ile 'im' kullanılır."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Tu baş im.",
+       "lang": "kmr",
+       "why": {
+        "tr": "Kendinden söz ediyorsun: 'ez' (ben)."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Ez baş im = İyiyim."
+     }
+    },
+    {
+     "id": "g1.a.silav",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "'Silav!' yalnızca sabahları kullanılabilir."
+     },
+     "answer": false,
+     "explanation": {
+      "tr": "Yanlış. Silav günün her saatinde kullanılır; sabaha özgü olan Rojbaş'tır."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Silav (her zaman), Rojbaş (gündüz), Êvarbaş (akşam), Şevbaş (gece)."
+    },
+    {
+     "tr": "Tu çawa yî? — Ez baş im, spas."
+    },
+    {
+     "tr": "Bi xêr hatî! — Bi xêr bimînî! · Oxir be!"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "'Bi xêr bimînî' karşılığı, 'Oxir be' kullanım alanı ve selam saatleri bir Kurmancî anadili konuşurunca doğrulanmalı."
+ }
+}

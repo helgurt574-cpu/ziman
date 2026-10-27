@@ -61,6 +61,8 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | 2. Şapkalı ünlüler | e/ê, i/î, u/û; kur ≠ kûr; **izafe** dilbilgisi konusu | |
 | | 3. x, q, w | x/h, q/k, w/v karşıtlıkları; xw; kalem→qelem, kahve→qehwe; sahte eşler av, dev | |
 | | 4. Hece okuma ve ilk metin | kalan 11 harf; heceleme; "Ev bavê min e" ile aile metni | **31/31** |
+| | Ünite 2 · 1. Selamlaşma | Silav, Rojbaş, Êvarbaş, Şevbaş; Tu çawa yî?; Bi xêr hatî / Bi xêr bimînî; Oxir be | |
+| | Ünite 2 · 2. Kendini tanıtma | Navê min ... e/ye; Navê te çi ye?; **'olmak' ek-fiili** (ez -im, tu -î, ew -e...) dilbilgisi konusu | |
 | Kurmancî → Türkçe | 1. ı, ö, ü, ğ | Kurmancî açıklamalarla; Türkçe ı = Kurmancî i; ğ sessiz | |
 | | 2. Ortak harfler ve ünlü uyumu | 24 ortak harf; kalın/ince ünlüler; -lar/-ler | **29/29** |
 | Türkçe → Soranî | 1. Sağdan sola: ilk harfler | yön, bitişme, konum biçimleri, ئ, ڕ | |
@@ -79,7 +81,8 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | 2. چ ژ گ ve ilk cümle | Farsça ک/ی; sondaki ه = e; این ... است; Nevruz, mert, gül | |
 | | 3. Aynı sesi yazan harfler | s: ث س ص, z: ذ ز ض ظ, t: ت ط, h: ح ه, ğ: غ ق; ج خ ع ف; can, aşk, hamam | **32/32** |
 
-| İngilizce → Kurmancî | 1. Familiar letters, unfamiliar sounds | c = j, ç = ch, ş = sh, j = s (measure), x = loch; pure vowels, tapped r | |
+| İngilizce → Kurmancî | 3. The ezafe | roja baş, bavê min, diya min | |
+| | 1. Familiar letters, unfamiliar sounds | c = j, ç = ch, ş = sh, j = s (measure), x = loch; pure vowels, tapped r | |
 | | 2. Long and short vowels, q, w | e/ê, i/î, u/û (kur ≠ kûr), q, w, kalan ünsüzler | **31/31** |
 | İngilizce → Türkçe | 1. Six special letters | c ç ş ğ ı ö ü, İ/I büyük harfleri | |
 | | 2. The other letters and vowel harmony | kalan 20 harf, -lar/-ler | **29/29** |

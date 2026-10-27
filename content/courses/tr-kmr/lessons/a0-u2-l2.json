@@ -1,0 +1,645 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-kmr.a0.u2.l2",
+ "courseId": "tr-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "tr": "Navê min ... e: kendini tanıtma",
+  "en": "Introducing yourself"
+ },
+ "objective": {
+  "tr": "Adını söylemek, karşındakinin adını sormak, mesleğini söylemek ve 'olmak' fiilinin şimdiki zaman biçimlerini kullanmak.",
+  "en": "Say your name, ask someone's name and job, and use the present of 'to be'."
+ },
+ "outcomes": [
+  {
+   "tr": "Navê min ... e/ye. Navê te çi ye? kalıplarını kullanırım.",
+   "en": "I can say and ask names."
+  },
+  {
+   "tr": "ez ...im, tu ...î, ew ...e biçimlerini ünsüz/ünlü sonrasına göre seçerim.",
+   "en": "I choose the right copula form."
+  },
+  {
+   "tr": "Ez xwendekar im / Ez mamoste me cümlelerini kurarım.",
+   "en": "I can say my job."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-kmr.a0.u2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.nav",
+  "kmr.ci",
+  "kmr.xwendekar",
+  "kmr.mamoste",
+  "kmr.kefxwes",
+  "kmr.ew",
+  "kmr.tu",
+  "kmr.min"
+ ],
+ "grammarTopics": [
+  "kmr.copula.present"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki dersten"
+   },
+   "points": [
+    {
+     "tr": "Tu çawa yî? — Ez baş im, spas."
+    },
+    {
+     "tr": "İzafe: nav + ê + min = navê min (adım)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Kendini tanıtmak"
+   },
+   "paragraphs": [
+    {
+     "tr": "Adını söylemek için: Navê min Rêzan e. (Adım Rêzan.) Kelime kelime: 'ad-(izafe) ben -dir'. nav eril olduğu için izafe -ê alır."
+    },
+    {
+     "tr": "Ad ünlüyle bitiyorsa 'e' yerine 'ye' gelir: Navê min Ayşe ye."
+    },
+    {
+     "tr": "Karşındakine sormak için: Navê te çi ye? (Adın ne?) — te = sen (bükünlü), çi = ne."
+    },
+    {
+     "tr": "Tanıştığına sevindiğini söylemek için: Kêfxweş bûm! (Memnun oldum!)"
+    }
+   ],
+   "callout": {
+    "tr": "Türkçede 'Adım Rêzan' derken ek-fiil düşebilir; Kurmancîde sondaki 'e/ye' genellikle söylenir."
+   }
+  },
+  {
+   "id": "grammar",
+   "type": "grammar",
+   "slot": "grammar",
+   "title": {
+    "tr": "Dilbilgisi: 'olmak' fiili"
+   },
+   "topicId": "kmr.copula.present"
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Diyalog"
+   },
+   "sentences": [
+    {
+     "id": "d2.nav",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Navê",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "te",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çi",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ye",
+       "role": "copula"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "tr": "Adın ne?"
+     },
+     "literal": {
+      "tr": "ad-(izafe) sen ne -dir"
+     }
+    },
+    {
+     "id": "d2.rezan",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Navê",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "min",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "Rêzan",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "e",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Adım Rêzan."
+     }
+    },
+    {
+     "id": "d2.xwendekar",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Ez",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "xwendekar",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "im",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Ben öğrenciyim."
+     }
+    },
+    {
+     "id": "d2.kefxwes",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Kêfxweş",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bûm",
+       "role": "verb"
+      },
+      {
+       "text": "!"
+      }
+     ],
+     "translations": {
+      "tr": "Memnun oldum!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "kmr.nav"
+    },
+    {
+     "entryId": "kmr.ci"
+    },
+    {
+     "entryId": "kmr.xwendekar"
+    },
+    {
+     "entryId": "kmr.mamoste"
+    },
+    {
+     "entryId": "kmr.kefxwes"
+    },
+    {
+     "entryId": "kmr.ew"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "g2.listen.nav",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi soruyu duydun?"
+     },
+     "audio": {
+      "text": "Navê te çi ye?",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Navê te çi ye?",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Tu çawa yî?",
+       "lang": "kmr",
+       "why": {
+        "tr": "Bu 'Nasılsın?' demek; duyduğun cümlede 'nav' (ad) vardı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Navê te çi ye? = Adın ne?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "g2.read.ye",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Hangisi doğru?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Navê min Ayşe ye.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Navê min Ayşe e.",
+       "lang": "kmr",
+       "why": {
+        "tr": "Ayşe ünlüyle bitiyor: 'ye'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Navê min Ayşe im.",
+       "lang": "kmr",
+       "why": {
+        "tr": "'im' 'ez' (ben) öznesiyle kullanılır; burada özne 'navê min' (adım), yani 'o'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Ünlüden sonra: ye."
+     }
+    },
+    {
+     "id": "g2.build.mamoste",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "'Ben öğretmenim.' cümlesini kur."
+     },
+     "tiles": [
+      "me",
+      "mamoste",
+      "Ez",
+      "im"
+     ],
+     "answers": [
+      [
+       "Ez",
+       "mamoste",
+       "me"
+      ]
+     ],
+     "explanation": {
+      "tr": "mamoste ünlüyle biter: 'im' yerine 'me'."
+     },
+     "stimulus": {
+      "text": "Ben öğretmenim.",
+      "lang": "tr"
+     }
+    },
+    {
+     "id": "g2.type.name",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "Kurmancî yaz: 'Adın ne?'"
+     },
+     "answers": [
+      "Navê te çi ye?",
+      "Navê te çi ye"
+     ],
+     "nearMisses": [
+      {
+       "answer": "Navê min çi ye?",
+       "why": {
+        "tr": "min 'benim' demek; karşındakine soruyorsun: te."
+       }
+      }
+     ],
+     "keyboard": [
+      "ê",
+      "î",
+      "û",
+      "ç"
+     ],
+     "explanation": {
+      "tr": "Navê te çi ye?"
+     },
+     "stimulus": {
+      "text": "Adın ne?",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma: kendini tanıt"
+   },
+   "intro": {
+    "tr": "Kendi adını ve durumunu kullanarak cümleleri söyle ve kaydet."
+   },
+   "prompts": [
+    {
+     "text": "Silav! Navê min ... e. Ez xwendekar im.",
+     "lang": "kmr",
+     "translation": {
+      "tr": "Merhaba! Adım ... Öğrenciyim."
+     }
+    },
+    {
+     "text": "Navê te çi ye? — Kêfxweş bûm!",
+     "lang": "kmr",
+     "translation": {
+      "tr": "Adın ne? — Memnun oldum!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden Kurmancîye"
+   },
+   "exercises": [
+    {
+     "id": "g2.tt.student",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "Kurmancîye çevir."
+     },
+     "answers": [
+      "Ez xwendekar im.",
+      "Ez xwendekar im"
+     ],
+     "nearMisses": [
+      {
+       "answer": "Ez xwendekar me.",
+       "why": {
+        "tr": "xwendekar ünsüzle biter: 'im'."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "tr": "Ez xwendekar im."
+     },
+     "stimulus": {
+      "text": "Ben öğrenciyim.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Kurmancîden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "g2.ts.kefxwes",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_source",
+     "lang": "tr",
+     "prompt": {
+      "tr": "Türkçeye çevir."
+     },
+     "answers": [
+      "Memnun oldum!",
+      "Memnun oldum",
+      "Tanıştığımıza memnun oldum."
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "tr": "Kêfxweş bûm = Memnun oldum."
+     },
+     "stimulus": {
+      "text": "Kêfxweş bûm!",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "g2.a.cop",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'Sen öğretmensin.' hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Tu mamoste yî.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Tu mamoste î.",
+       "lang": "kmr",
+       "why": {
+        "tr": "mamoste ünlüyle bitiyor: 'yî'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Tu mamoste me.",
+       "lang": "kmr",
+       "why": {
+        "tr": "'me' 'ez' (ben) içindir."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Tu ... yî (ünlüden sonra)."
+     }
+    },
+    {
+     "id": "g2.a.ew",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'O öğrenci.' hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ew xwendekar e.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Ew xwendekar im.",
+       "lang": "kmr",
+       "why": {
+        "tr": "'im' ben içindir."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Ew xwendekar ye.",
+       "lang": "kmr",
+       "why": {
+        "tr": "xwendekar ünsüzle bitiyor: 'e'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Ew ... e."
+     }
+    },
+    {
+     "id": "g2.a.te",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "'Navê te çi ye?' sorusu 'Adım ne?' anlamına gelir."
+     },
+     "answer": false,
+     "explanation": {
+      "tr": "Yanlış: te = sen, yani 'Adın ne?'. 'Adım' navê min'dir."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Navê min ... e/ye. — Navê te çi ye?"
+    },
+    {
+     "tr": "ez -im/-me · tu -î/-yî · ew -e/-ye · em/hûn/ew -in/-ne"
+    },
+    {
+     "tr": "Kêfxweş bûm! = Memnun oldum!"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Ek-fiil tablosu, 'Kêfxweş bûm' kullanımı ve 'Navê min ... e' ile ilgili açıklama bir Kurmancî öğretmenince doğrulanmalı."
+ }
+}

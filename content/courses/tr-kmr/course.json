@@ -2,7 +2,7 @@
  "kind": "course",
  "formatVersion": 1,
  "id": "tr-kmr",
- "version": "0.2.0",
+ "version": "0.3.0",
  "source": "tr",
  "target": "kmr",
  "title": {
@@ -66,19 +66,11 @@
      "lessons": [
       {
        "id": "tr-kmr.a0.u2.l1",
-       "status": "planned",
-       "title": {
-        "tr": "Silav, rojbaş, êvarbaş",
-        "en": "Silav, rojbaş, êvarbaş"
-       }
+       "status": "available"
       },
       {
        "id": "tr-kmr.a0.u2.l2",
-       "status": "planned",
-       "title": {
-        "tr": "Navê min ... e: kendini tanıtma",
-        "en": "Navê min ... e: introducing yourself"
-       }
+       "status": "available"
       }
      ]
     }
@@ -272,6 +264,195 @@
       "eril / nêr",
       "-ê",
       "nanê germ"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "kmr.copula.present",
+   "title": {
+    "tr": "'Olmak' (ek-fiil): ez ... im, tu ... î, ew ... e",
+    "en": "The verb 'to be': ez ... im, tu ... î, ew ... e"
+   },
+   "explanation": {
+    "tr": "Kurmancîde 'olmak', Türkçedeki '-(y)ım, -sın, -dır' gibi, cümlenin sonuna gelen kısa biçimlerle söylenir. Biçim, özneye ve kendinden önceki kelimenin ünsüzle mi ünlüyle mi bittiğine göre değişir.",
+    "en": "Kurmanji 'to be' is a short ending at the end of the sentence. Its form depends on the subject and on whether the previous word ends in a consonant or a vowel."
+   },
+   "rule": {
+    "tr": "ünsüzden sonra: ez -im · tu -î · ew -e · em/hûn/ew -in — ünlüden sonra: -me · -yî · -ye · -ne",
+    "en": "after a consonant: ez -im · tu -î · ew -e · em/hûn/ew -in — after a vowel: -me · -yî · -ye · -ne"
+   },
+   "examples": [
+    {
+     "id": "cop.ez-bas-im",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Ez",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "baş",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "im",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "İyiyim.",
+      "en": "I am fine."
+     }
+    },
+    {
+     "id": "cop.tu-cawa-yi",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Tu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çawa",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yî",
+       "role": "copula"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "tr": "Nasılsın?",
+      "en": "How are you?"
+     },
+     "note": {
+      "tr": "çawa ünlüyle bittiği için 'î' yerine 'yî'.",
+      "en": "After a vowel: yî."
+     }
+    },
+    {
+     "id": "cop.ez-mamoste-me",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Ez",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "mamoste",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "me",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Ben öğretmenim.",
+      "en": "I am a teacher."
+     }
+    }
+   ],
+   "comparison": {
+    "tr": "Türkçede de ek-fiil sondadır (iyi-yim, öğretmen-im) ve ünlüden sonra kaynaştırma harfi alır. Fark: Kurmancîde ek ayrı yazılır ve ünlü uyumu yoktur.",
+    "en": "Unlike English 'am/is/are' in the middle, Kurmanji puts 'to be' at the end — like Turkish."
+   },
+   "commonMistakes": [
+    {
+     "wrong": "Ez baş e.",
+     "right": "Ez baş im.",
+     "why": {
+      "tr": "'e' yalnızca 'ew' (o) içindir; 'ez' (ben) ile 'im' kullanılır.",
+      "en": "'e' is for ew (he/she); with ez use im."
+     }
+    },
+    {
+     "wrong": "Tu çawa î?",
+     "right": "Tu çawa yî?",
+     "why": {
+      "tr": "çawa ünlüyle biter: 'yî'.",
+      "en": "After a vowel: yî."
+     }
+    }
+   ],
+   "exceptions": [],
+   "table": {
+    "caption": {
+     "tr": "'Olmak' şimdiki zaman",
+     "en": "'To be', present"
+    },
+    "headers": [
+     {
+      "tr": "Zamir",
+      "en": "Pronoun"
+     },
+     {
+      "tr": "Ünsüzden sonra",
+      "en": "After consonant"
+     },
+     {
+      "tr": "Ünlüden sonra",
+      "en": "After vowel"
+     }
+    ],
+    "rows": [
+     [
+      "ez (ben)",
+      "-im",
+      "-me"
+     ],
+     [
+      "tu (sen)",
+      "-î",
+      "-yî"
+     ],
+     [
+      "ew (o)",
+      "-e",
+      "-ye"
+     ],
+     [
+      "em (biz)",
+      "-in",
+      "-ne"
+     ],
+     [
+      "hûn (siz)",
+      "-in",
+      "-ne"
+     ],
+     [
+      "ew (onlar)",
+      "-in",
+      "-ne"
      ]
     ]
    }
