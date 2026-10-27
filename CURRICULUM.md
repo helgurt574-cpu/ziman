@@ -195,6 +195,8 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 3 · 1–2. Aile; Renkler | annem ↔ مادرم (aynı -m); kardeş = برادر/خواهر; renk önce, izafe yok (kırmızı gül ↔ گلِ قرمز); siyah = سیاه | |
 | | Ünite 4 · 1–2. Yiyecek; Lokanta | Ekmek istiyorum = نان می‌خواهم (aynı sıra); mi- önek ↔ -iyor- sonek; iste-me-yorum ↔ نمی‌خواهم; 11–19 iki kelime (یازده tek); lütfen = لطفاً, hesap = حساب | |
 | | Ünite 5 · 1–2. Günler; Saat | çarşamba = چهارشنبه, perşembe = پنجشنبه, cuma = جمعه; Türk haftası pazartesi başlar (İran'da شنبه); Saat kaç? = ساعت چند است؟; Saat üç buçuk = ساعت سه و نیم (aynı sıra) | |
+| Kurmancî → Soranî | Ünite 1 · 1. Yekem tîp | sağdan sola, bitişmeyen harfler; tüm ünlüler yazılır (kısa i hariç); **Kurmancî v ↔ Soranî w** (şev ↔ شەو, av ↔ ئاو); ڕ | |
+| | Ünite 1 · 2. Tîpên mayî | **l ↔ ڵ** (mal ↔ ماڵ, gul ↔ گوڵ, qelem ↔ قەڵەم); ح ع غ خ ق; sahte eş زۆر (pir) | **33/33** |
 
 İngilizce kaynaklı kurslar İngilizce konuşan öğrencinin bakış açısıyla yazıldı (İngilizce yazım alışkanlıklarının yarattığı tuzaklar, İngilizcedeki Farsça/Arapça alıntılar); Türkçe kaynaklı kursların çevirisi değildir.
 
