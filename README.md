@@ -4,7 +4,7 @@ Ziman, bir dili **bildiğin dil üzerinden, sıfırdan ve sistemli biçimde** ö
 
 - **Diller:** Türkçe (tr), İngilizce (en), Kurmancî (kmr), Soranî (ckb), Arapça (ar, Modern Standart), Farsça (fa)
 - **Yönler:** 6 dil × 5 hedef = **30 öğrenme yönü**. Hepsi seçilebilir; içeriği hazır olmayanlar açıkça "İçerik hazırlanıyor" olarak gösterilir.
-- **Hazır dersler (A0, 45 ders, 11 kurs):** Türkçe→Kurmancî (7, selamlaşma, tanışma ve sayılar dahil), Kurmancî→Türkçe (3), Türkçe→Soranî (4), Arapça→İngilizce (4), Türkçe→Arapça (4), Türkçe→Farsça (3), İngilizce→Kurmancî (5), İngilizce→Türkçe (4), İngilizce→Soranî (4), İngilizce→Arapça (4), İngilizce→Farsça (3). **11 kursun hepsinde hedef alfabenin tamamı öğretiliyor.**
+- **Hazır dersler (A0, 48 ders, 11 kurs):** Türkçe→Kurmancî (7, selamlaşma, tanışma ve sayılar dahil), Kurmancî→Türkçe (5), Türkçe→Soranî (4), Arapça→İngilizce (4), Türkçe→Arapça (4), Türkçe→Farsça (3), İngilizce→Kurmancî (6), İngilizce→Türkçe (4), İngilizce→Soranî (4), İngilizce→Arapça (4), İngilizce→Farsça (3). **11 kursun hepsinde hedef alfabenin tamamı öğretiliyor.**
 
 > **İçerik uyarısı:** Bu sürümdeki ders içerikleri yapay zekâ destekli taslaklardır ve **henüz hiçbir anadili konuşuru ya da dil uzmanı tarafından onaylanmamıştır**. Uygulama bunu her derste "İnceleme bekliyor" etiketiyle gösterir. Ayrıntı: [CURRICULUM.md](CURRICULUM.md).
 

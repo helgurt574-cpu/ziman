@@ -1,0 +1,573 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-kmr.a0.u2.l3",
+ "courseId": "en-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Introducing yourself: Navê min ... e"
+ },
+ "objective": {
+  "en": "Say your name and job in Kurmanji, ask someone's name, and use the present of 'to be'."
+ },
+ "outcomes": [
+  {
+   "en": "I can say 'Navê min ... e' and ask 'Navê te çi ye?'."
+  },
+  {
+   "en": "I can choose ez -im / tu -î / ew -e (and -me / -yî / -ye after vowels)."
+  },
+  {
+   "en": "I can say 'Ez xwendekar im' (I'm a student)."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-kmr.a0.u2.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.nav",
+  "kmr.ci",
+  "kmr.xwendekar",
+  "kmr.mamoste",
+  "kmr.kefxwes",
+  "kmr.ew",
+  "kmr.tu",
+  "kmr.min"
+ ],
+ "grammarTopics": [
+  "kmr.copula.present"
+ ],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Tu çawa yî? — Ez baş im."
+    },
+    {
+     "en": "Ezafe: nav + ê + min = navê min (my name)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Introducing yourself"
+   },
+   "paragraphs": [
+    {
+     "en": "Navê min Rêzan e. = My name is Rêzan (literally 'name-of me Rêzan is'). nav is masculine, so the ezafe is -ê."
+    },
+    {
+     "en": "If the name ends in a vowel, 'is' becomes ye: Navê min Ayşe ye."
+    },
+    {
+     "en": "Navê te çi ye? = What is your name? (te = you, çi = what). Kêfxweş bûm! = Nice to meet you!"
+    }
+   ],
+   "callout": {
+    "en": "'To be' always comes at the end in Kurmanji, and its form depends on the person and on the previous word's last sound."
+   }
+  },
+  {
+   "id": "grammar",
+   "type": "grammar",
+   "slot": "grammar",
+   "title": {
+    "en": "Grammar: 'to be'"
+   },
+   "topicId": "kmr.copula.present"
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Dialogue"
+   },
+   "sentences": [
+    {
+     "id": "eki.nav",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Navê",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "te",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çi",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ye",
+       "role": "copula"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "en": "What is your name?"
+     },
+     "literal": {
+      "en": "name-of you what is"
+     }
+    },
+    {
+     "id": "eki.rezan",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Navê",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "min",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "Rêzan",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "e",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "My name is Rêzan."
+     }
+    },
+    {
+     "id": "eki.student",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Ez",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "xwendekar",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "im",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I am a student."
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "New words"
+   },
+   "words": [
+    {
+     "entryId": "kmr.nav"
+    },
+    {
+     "entryId": "kmr.ci"
+    },
+    {
+     "entryId": "kmr.xwendekar"
+    },
+    {
+     "entryId": "kmr.mamoste"
+    },
+    {
+     "entryId": "kmr.kefxwes"
+    },
+    {
+     "entryId": "kmr.ew"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "eki.listen.nav",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which question?"
+     },
+     "audio": {
+      "text": "Navê te çi ye?",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Navê te çi ye?",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Tu çawa yî?",
+       "lang": "kmr",
+       "why": {
+        "en": "That is 'How are you?'; you heard 'nav' (name)."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Navê te çi ye? = What's your name?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "eki.read.ye",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Which is correct?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Navê min Ayşe ye.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Navê min Ayşe e.",
+       "lang": "kmr",
+       "why": {
+        "en": "Ayşe ends in a vowel: ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Navê min Ayşe im.",
+       "lang": "kmr",
+       "why": {
+        "en": "im is for 'I am'; here the subject is 'my name' (it)."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "After a vowel: ye."
+     }
+    },
+    {
+     "id": "eki.build.teacher",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Build 'I am a teacher.'"
+     },
+     "tiles": [
+      "me",
+      "mamoste",
+      "Ez",
+      "im"
+     ],
+     "answers": [
+      [
+       "Ez",
+       "mamoste",
+       "me"
+      ]
+     ],
+     "explanation": {
+      "en": "mamoste ends in a vowel: me."
+     },
+     "stimulus": {
+      "text": "I am a teacher.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Introduce yourself and record it."
+   },
+   "prompts": [
+    {
+     "text": "Silav! Navê min ... e. Ez xwendekar im.",
+     "lang": "kmr",
+     "translation": {
+      "en": "Hello! My name is ... I'm a student."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "eki.tt.student",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Translate."
+     },
+     "answers": [
+      "Ez xwendekar im.",
+      "Ez xwendekar im"
+     ],
+     "nearMisses": [
+      {
+       "answer": "Ez xwendekar me.",
+       "why": {
+        "en": "xwendekar ends in a consonant: im."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "en": "Ez xwendekar im."
+     },
+     "stimulus": {
+      "text": "I am a student.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Kurmanji → English"
+   },
+   "exercises": [
+    {
+     "id": "eki.ts.kefxwes",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_source",
+     "lang": "en",
+     "prompt": {
+      "en": "Translate into English."
+     },
+     "answers": [
+      "Nice to meet you!",
+      "Nice to meet you",
+      "Pleased to meet you!",
+      "Pleased to meet you"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "Kêfxweş bûm = Nice to meet you."
+     },
+     "stimulus": {
+      "text": "Kêfxweş bûm!",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "eki.a.tu",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'You are a teacher.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Tu mamoste yî.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Tu mamoste î.",
+       "lang": "kmr",
+       "why": {
+        "en": "After a vowel: yî."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Tu mamoste me.",
+       "lang": "kmr",
+       "why": {
+        "en": "me is for 'I am'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Tu ... yî."
+     }
+    },
+    {
+     "id": "eki.a.ew",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'He is a student.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ew xwendekar e.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Ew xwendekar im.",
+       "lang": "kmr",
+       "why": {
+        "en": "im = I am."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Ew xwendekar ye.",
+       "lang": "kmr",
+       "why": {
+        "en": "After a consonant: e."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Ew ... e."
+     }
+    },
+    {
+     "id": "eki.a.te",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "'Navê te çi ye?' means 'What is my name?'."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: te = you → 'What is your name?'."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "Navê min ... e/ye · Navê te çi ye?"
+    },
+    {
+     "en": "ez -im/-me · tu -î/-yî · ew -e/-ye · em/hûn/ew -in/-ne"
+    },
+    {
+     "en": "Kêfxweş bûm!"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Review by a Kurmanji teacher."
+ }
+}

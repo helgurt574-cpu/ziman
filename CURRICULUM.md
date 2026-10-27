@@ -67,6 +67,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | Kurmancî → Türkçe | 1. ı, ö, ü, ğ | Kurmancî açıklamalarla; Türkçe ı = Kurmancî i; ğ sessiz | |
 | | 2. Ortak harfler ve ünlü uyumu | 24 ortak harf; kalın/ince ünlüler; -lar/-ler | **29/29** |
 | Kurmancî → Türkçe | Ünite 2 · 1. Silav bi tirkî | Kurmancî açıklamalı selamlaşma; Hoşça kal ↔ Güle güle | |
+| | Ünite 2 · 2–3. Hejmar; Xwe danasîn | bir…on; Benim adım…, Senin adın ne?; Türkçe ek-fiil -(y)ım/-sın (Kurmancî 'im' ile karşılaştırmalı) | |
 | Türkçe → Soranî | 1. Sağdan sola: ilk harfler | yön, bitişme, konum biçimleri, ئ, ڕ | |
 | | 2. Ünlüler | ە ێ ی و وو ۆ; yazılmayan kısa i (bizroke); شێر ≠ شیر | |
 | | 3. Boğaz sesleri ve ڵ | ح ع غ خ ق; ince ل / kalın ڵ | |
@@ -84,7 +85,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | 3. Aynı sesi yazan harfler | s: ث س ص, z: ذ ز ض ظ, t: ت ط, h: ح ه, ğ: غ ق; ج خ ع ف; can, aşk, hamam | **32/32** |
 
 | İngilizce → Kurmancî | 3. The ezafe | roja baş, bavê min, diya min | |
-| | Unit 2 · 1–2. Greetings; Numbers 1–10 | Silav…Şevbaş, Tu çawa yî?; yek…deh, İngilizceyle akraba sayılar | |
+| | Unit 2 · 1–3. Greetings; Numbers 1–10; Introducing yourself | Silav…Şevbaş, Tu çawa yî?; yek…deh, İngilizceyle akraba sayılar | |
 | | 1. Familiar letters, unfamiliar sounds | c = j, ç = ch, ş = sh, j = s (measure), x = loch; pure vowels, tapped r | |
 | | 2. Long and short vowels, q, w | e/ê, i/î, u/û (kur ≠ kûr), q, w, kalan ünsüzler | **31/31** |
 | İngilizce → Türkçe | Unit 2 · 1. Numbers 1–10 | bir…on; sayıdan sonra çoğul yok (iki kitap) | |

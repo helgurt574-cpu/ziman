@@ -1,0 +1,579 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-tr.a0.u2.l2",
+ "courseId": "kmr-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "kmr": "Hejmar bi tirkî: bir, iki, üç",
+  "en": "Turkish numbers 1–10"
+ },
+ "objective": {
+  "kmr": "Xwendin, nivîsandin û naskirina hejmarên tirkî ji 1 heta 10.",
+  "en": "Read, write and recognise Turkish numbers 1–10."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez hejmarên bir … on dizanim.",
+   "en": "I know bir … on."
+  },
+  {
+   "kmr": "Ez dizanim ku piştî hejmarê nav pirjimar nabe: iki kitap.",
+   "en": "No plural after numbers."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "kmr-tr.a0.u2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.num.bir",
+  "tr.num.iki",
+  "tr.num.uc",
+  "tr.num.dort",
+  "tr.num.bes",
+  "tr.num.alti",
+  "tr.num.yedi",
+  "tr.num.sekiz",
+  "tr.num.dokuz",
+  "tr.num.on"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Bîranîn"
+   },
+   "points": [
+    {
+     "kmr": "Merhaba! Nasılsın? — İyiyim, teşekkürler."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Hejmarên tirkî"
+   },
+   "paragraphs": [
+    {
+     "kmr": "1–10: bir, iki, üç, dört, beş, altı, yedi, sekiz, dokuz, on."
+    },
+    {
+     "kmr": "Hejmarên tirkî ne wek yên kurmancî ne, ji ber ku tirkî ji malbateke din a zimanan e. Lê hejmarên mezin hêsan in: on bir (11) = deh û yek."
+    },
+    {
+     "kmr": "Wek kurmancî, piştî hejmarê nav yekjimar dimîne: iki kitap (du pirtûk). 'iki kitaplar' şaş e."
+    }
+   ],
+   "callout": {
+    "kmr": "Hişyar be: di 'üç', 'dört', 'beş', 'altı' de tîpên taybet hene: ü, ç, ö, ş, ı."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Hejmar"
+   },
+   "words": [
+    {
+     "entryId": "tr.num.bir"
+    },
+    {
+     "entryId": "tr.num.iki"
+    },
+    {
+     "entryId": "tr.num.uc"
+    },
+    {
+     "entryId": "tr.num.dort"
+    },
+    {
+     "entryId": "tr.num.bes"
+    },
+    {
+     "entryId": "tr.num.alti"
+    },
+    {
+     "entryId": "tr.num.yedi"
+    },
+    {
+     "entryId": "tr.num.sekiz"
+    },
+    {
+     "entryId": "tr.num.dokuz"
+    },
+    {
+     "entryId": "tr.num.on"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Jimartin"
+   },
+   "sentences": [
+    {
+     "id": "ktn.iki-kitap",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "iki",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kitap",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "kmr": "du pirtûk"
+     }
+    },
+    {
+     "id": "ktn.uc-cay",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "üç",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çay",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "kmr": "sê çay"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "ktn.listen.dort",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan hejmar?"
+     },
+     "audio": {
+      "text": "dört",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dört (4)",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "dokuz (9)",
+       "lang": "tr",
+       "why": {
+        "kmr": "'dokuz' du kîte ye: do-kuz."
+       }
+      },
+      {
+       "id": "c",
+       "text": "beş (5)",
+       "lang": "tr",
+       "why": {
+        "kmr": "'beş' bi 'b' dest pê dike."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "dört = çar."
+     }
+    },
+    {
+     "id": "ktn.dict.alti",
+     "type": "type_answer",
+     "skill": "listening",
+     "mode": "dictation",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Guhdarî bike û binivîse."
+     },
+     "answers": [
+      "altı",
+      "6"
+     ],
+     "nearMisses": [
+      {
+       "answer": "alti",
+       "why": {
+        "kmr": "Dengdêra dawî 'ı' ye (bê xal)."
+       }
+      }
+     ],
+     "keyboard": [
+      "ı",
+      "ö",
+      "ü",
+      "ç",
+      "ş",
+      "ğ"
+     ],
+     "explanation": {
+      "kmr": "altı = şeş."
+     },
+     "audio": {
+      "text": "altı",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "ktn.read.yedi",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'yedi' çend e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "7",
+       "lang": "und"
+      },
+      {
+       "id": "b",
+       "text": "8",
+       "lang": "und",
+       "why": {
+        "kmr": "8 = sekiz."
+       }
+      },
+      {
+       "id": "c",
+       "text": "2",
+       "lang": "und",
+       "why": {
+        "kmr": "2 = iki."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "yedi = heft."
+     }
+    },
+    {
+     "id": "ktn.build.uc",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "'sê' bi tirkî binivîse."
+     },
+     "tiles": [
+      "ç",
+      "u",
+      "ü",
+      "c"
+     ],
+     "answers": [
+      [
+       "ü",
+       "ç"
+      ]
+     ],
+     "explanation": {
+      "kmr": "üç: ü û ç."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Ji 1 heta 10 bijmêre û tomar bike."
+   },
+   "prompts": [
+    {
+     "text": "bir, iki, üç, dört, beş",
+     "lang": "tr",
+     "translation": {
+      "kmr": "yek … pênc"
+     }
+    },
+    {
+     "text": "altı, yedi, sekiz, dokuz, on",
+     "lang": "tr",
+     "translation": {
+      "kmr": "şeş … deh"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Ji kurmancî bo tirkî"
+   },
+   "exercises": [
+    {
+     "id": "ktn.tt.books",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Wergerîne tirkî."
+     },
+     "answers": [
+      "iki kitap"
+     ],
+     "nearMisses": [
+      {
+       "answer": "iki kitaplar",
+       "why": {
+        "kmr": "Piştî hejmarê nav pirjimar nabe."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "kmr": "iki + kitap (yekjimar)."
+     },
+     "stimulus": {
+      "text": "du pirtûk",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "Ji tirkî bo kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "ktn.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "üç",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "sê",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "altı",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "şeş",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "dokuz",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "neh",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "on",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "deh",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "üç–sê, altı–şeş, dokuz–neh, on–deh."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ktn.a.4",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "4 bi tirkî çawa ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dört",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "dort",
+       "lang": "tr",
+       "why": {
+        "kmr": "Xalên ser 'ö' ji bîr neke."
+       }
+      },
+      {
+       "id": "c",
+       "text": "dokuz",
+       "lang": "tr",
+       "why": {
+        "kmr": "dokuz = 9."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "4 = dört."
+     }
+    },
+    {
+     "id": "ktn.a.5",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "'pênc' bi tirkî binivîse."
+     },
+     "answers": [
+      "beş",
+      "5"
+     ],
+     "nearMisses": [
+      {
+       "answer": "bes",
+       "why": {
+        "kmr": "Tîpa dawî 'ş' ye."
+       }
+      }
+     ],
+     "keyboard": [
+      "ş",
+      "ç",
+      "ı",
+      "ö",
+      "ü"
+     ],
+     "explanation": {
+      "kmr": "beş = 5."
+     },
+     "stimulus": {
+      "text": "pênc",
+      "lang": "kmr"
+     }
+    },
+    {
+     "id": "ktn.a.plural",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "Rast e an şaş e?"
+     },
+     "statement": {
+      "kmr": "'iki kitaplar' rast e."
+     },
+     "answer": false,
+     "explanation": {
+      "kmr": "Şaş e: iki kitap."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "bir iki üç dört beş · altı yedi sekiz dokuz on"
+    },
+    {
+     "kmr": "iki kitap: piştî hejmarê yekjimar"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Kurmancî açıklama dili bir Kurmancî öğretmenince gözden geçirilmeli."
+ }
+}

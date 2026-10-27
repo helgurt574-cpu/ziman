@@ -1,0 +1,635 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-tr.a0.u2.l3",
+ "courseId": "kmr-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "kmr": "Xwe danasîn bi tirkî: Benim adım ...",
+  "en": "Introducing yourself in Turkish"
+ },
+ "objective": {
+  "kmr": "Navê xwe gotin, navê kesekî pirsîn û pîşeya xwe gotin bi tirkî; paşgirên '-(y)ım, -sın, -(d)ır' nas kirin.",
+  "en": "Say your name, ask a name and say your job in Turkish."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez dibêjim: Benim adım Rêzan. Senin adın ne?",
+   "en": "I can say and ask names."
+  },
+  {
+   "kmr": "Ez dibêjim: Ben öğrenciyim. Sen öğretmensin.",
+   "en": "I can say my job."
+  },
+  {
+   "kmr": "Ez dizanim ku lêkera 'bûn' di tirkî de wek paşgir tê.",
+   "en": "I know 'to be' is a suffix in Turkish."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "kmr-tr.a0.u2.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.ad",
+  "tr.ben",
+  "tr.sen",
+  "tr.ne",
+  "tr.ogrenci",
+  "tr.ogretmen",
+  "tr.memnun"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Bîranîn"
+   },
+   "points": [
+    {
+     "kmr": "İyiyim = Ez baş im: lêker wek paşgir: iyi + (y)im."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Xwe danasîn"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Navê xwe: 'Benim adım Rêzan.' (Navê min Rêzan e.) Peyv bi peyv: 'yê min nav-ê min Rêzan'. Di tirkî de xwedî du caran tê nîşandan: 'benim' û paşgira '-ım' li ser 'ad'."
+    },
+    {
+     "kmr": "Pirsîn: 'Senin adın ne?' an kurt 'Adın ne?' (Navê te çi ye?). Bersiv: 'Memnun oldum!' (Kêfxweş bûm!)."
+    },
+    {
+     "kmr": "Lêkera 'bûn' di tirkî de paşgir e û li gorî ahenga dengdêran diguhere: ben öğrenci-yim (ez xwendekar im), sen öğretmen-sin (tu mamoste yî), o öğrenci (ew xwendekar e — bi gelemperî paşgir nayê gotin)."
+    },
+    {
+     "kmr": "Cudahî ji kurmancî: di kurmancî de 'im' cuda tê nivîsîn (Ez xwendekar im), di tirkî de bi peyvê ve: öğrenciyim."
+    }
+   ],
+   "callout": {
+    "kmr": "Piştî dengdêrê 'y' tê navberê: öğrenci + y + im = öğrenciyim."
+   }
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Diyalog"
+   },
+   "sentences": [
+    {
+     "id": "kti.adin",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Senin",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ad",
+       "role": "root"
+      },
+      {
+       "text": "ın",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ne",
+       "role": "question"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "kmr": "Navê te çi ye?"
+     },
+     "literal": {
+      "kmr": "yê te nav-ê te çi"
+     }
+    },
+    {
+     "id": "kti.adim",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Benim",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ad",
+       "role": "root"
+      },
+      {
+       "text": "ım",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "Rêzan",
+       "role": "noun"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "kmr": "Navê min Rêzan e."
+     }
+    },
+    {
+     "id": "kti.ogrenciyim",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ben",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "öğrenci",
+       "role": "root"
+      },
+      {
+       "text": "yim",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "kmr": "Ez xwendekar im."
+     },
+     "literal": {
+      "kmr": "ez xwendekar-im"
+     }
+    },
+    {
+     "id": "kti.memnun",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Memnun",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "oldum",
+       "role": "verb"
+      },
+      {
+       "text": "!"
+      }
+     ],
+     "translations": {
+      "kmr": "Kêfxweş bûm!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyvên nû"
+   },
+   "words": [
+    {
+     "entryId": "tr.ad"
+    },
+    {
+     "entryId": "tr.ben"
+    },
+    {
+     "entryId": "tr.sen"
+    },
+    {
+     "entryId": "tr.ne"
+    },
+    {
+     "entryId": "tr.ogrenci"
+    },
+    {
+     "entryId": "tr.ogretmen"
+    },
+    {
+     "entryId": "tr.memnun"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "kti.listen.adin",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan pirs hat gotin?"
+     },
+     "audio": {
+      "text": "Senin adın ne?",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Senin adın ne?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Nasılsın?",
+       "lang": "tr",
+       "why": {
+        "kmr": "Ev 'Tu çawa yî?' ye; di pirsê de peyva 'ad' (nav) hebû."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "Senin adın ne? = Navê te çi ye?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "kti.read.y",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "Kîjan rast e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ben öğrenciyim.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Ben öğrenciim.",
+       "lang": "tr",
+       "why": {
+        "kmr": "Piştî dengdêrê 'y' tê: öğrenci-y-im."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Ben öğrenci im.",
+       "lang": "tr",
+       "why": {
+        "kmr": "Di tirkî de paşgir bi peyvê ve tê nivîsîn."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "öğrenci + y + im."
+     }
+    },
+    {
+     "id": "kti.build.ogretmen",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "syllables",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "'Tu mamoste yî' bi tirkî çêke."
+     },
+     "tiles": [
+      "sin",
+      "öğretmen",
+      "Sen",
+      "im"
+     ],
+     "answers": [
+      [
+       "Sen",
+       "öğretmen",
+       "sin"
+      ]
+     ],
+     "explanation": {
+      "kmr": "Sen öğretmensin: '-sin' ji bo 'tu'."
+     },
+     "stimulus": {
+      "text": "Tu mamoste yî.",
+      "lang": "kmr"
+     }
+    },
+    {
+     "id": "kti.type.name",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Bi tirkî binivîse: 'Navê te çi ye?'"
+     },
+     "answers": [
+      "Adın ne?",
+      "Senin adın ne?",
+      "Adın ne",
+      "Senin adın ne"
+     ],
+     "nearMisses": [
+      {
+       "answer": "Adım ne?",
+       "why": {
+        "kmr": "'adım' navê min e; ji te dipirsî: adın."
+       }
+      }
+     ],
+     "keyboard": [
+      "ı",
+      "ö",
+      "ü",
+      "ç",
+      "ş",
+      "ğ"
+     ],
+     "explanation": {
+      "kmr": "Senin adın ne? / Adın ne?"
+     },
+     "stimulus": {
+      "text": "Navê te çi ye?",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Xwe bi tirkî bide nasîn û tomar bike."
+   },
+   "prompts": [
+    {
+     "text": "Merhaba! Benim adım ... Ben öğrenciyim.",
+     "lang": "tr",
+     "translation": {
+      "kmr": "Silav! Navê min ... e. Ez xwendekar im."
+     }
+    },
+    {
+     "text": "Senin adın ne? — Memnun oldum!",
+     "lang": "tr",
+     "translation": {
+      "kmr": "Navê te çi ye? — Kêfxweş bûm!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Ji kurmancî bo tirkî"
+   },
+   "exercises": [
+    {
+     "id": "kti.tt.student",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Wergerîne tirkî."
+     },
+     "answers": [
+      "Ben öğrenciyim.",
+      "Ben öğrenciyim",
+      "Öğrenciyim.",
+      "Öğrenciyim"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ı",
+      "ö",
+      "ü",
+      "ç",
+      "ş",
+      "ğ"
+     ],
+     "explanation": {
+      "kmr": "Ben öğrenciyim."
+     },
+     "stimulus": {
+      "text": "Ez xwendekar im.",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "Ji tirkî bo kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "kti.ts.memnun",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_source",
+     "lang": "kmr",
+     "prompt": {
+      "kmr": "Wergerîne kurmancî."
+     },
+     "answers": [
+      "Kêfxweş bûm!",
+      "Kêfxweş bûm",
+      "kêfxweş bûm"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ê",
+      "î",
+      "û",
+      "ş"
+     ],
+     "explanation": {
+      "kmr": "Memnun oldum = Kêfxweş bûm."
+     },
+     "stimulus": {
+      "text": "Memnun oldum!",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "kti.a.sen",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "'Tu xwendekar î' bi tirkî:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Sen öğrencisin.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Sen öğrenciyim.",
+       "lang": "tr",
+       "why": {
+        "kmr": "'-yim' ji bo 'ez' e."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Sen öğrenci sin.",
+       "lang": "tr",
+       "why": {
+        "kmr": "Paşgir bi peyvê ve tê nivîsîn."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "Sen öğrencisin."
+     }
+    },
+    {
+     "id": "kti.a.adim",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'Navê min' bi tirkî çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "adım",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "adın",
+       "lang": "tr",
+       "why": {
+        "kmr": "adın = navê te."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ad",
+       "lang": "tr",
+       "why": {
+        "kmr": "ad tenê 'nav' e."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "adım = navê min."
+     }
+    },
+    {
+     "id": "kti.a.suffix",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "Rast e an şaş e?"
+     },
+     "statement": {
+      "kmr": "Di tirkî de lêkera 'bûn' wek peyveke cuda tê nivîsîn, wek 'im' a kurmancî."
+     },
+     "answer": false,
+     "explanation": {
+      "kmr": "Şaş e: di tirkî de paşgir e: öğrenci-yim."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "Benim adım ... · Senin adın ne? · Memnun oldum!"
+    },
+    {
+     "kmr": "ben -(y)ım · sen -sın · o — (paşgir li gorî ahenga dengdêran)"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Kurmancî açıklama ve 'o öğrenci' (3. tekil ek-fiil düşmesi) notu bir öğretmen tarafından gözden geçirilmeli."
+ }
+}
