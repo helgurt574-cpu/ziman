@@ -6,12 +6,13 @@
  * Üretilen sesler "synthetic" olarak işaretlenir ve arayüzde "yapay ses"
  * rozetiyle gösterilir. Anadili konuşuru kayıtları eklendiğinde (origin:
  * "recorded") otomatik olarak bunların önüne geçer. eSpeak'in desteklemediği
- * diller (şu an Soranî ve Arapça) için ses üretilmez — yanlış dilin sesi
- * asla kullanılmaz.
+ * diller için ses üretilmez — yanlış dilin sesi asla kullanılmaz.
+ * Soranî: RegaLabs-TTS "Aran" sesiyle önceden üretilmiş WAV dosyaları kullanılır
+ * (REGA_AUDIO = metin → wav eşlemesi içeren JSON). Arapça için şimdilik ses yok.
  */
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { mkdirSync, mkdtempSync, readdirSync, rmSync, unlinkSync, writeFileSync, existsSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, unlinkSync, writeFileSync, existsSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { loadContentFromDisk, CONTENT_DIR } from './content-fs';
@@ -20,6 +21,27 @@ import type { AudioManifest, Exercise } from '../src/content/schema';
 
 /** Yalnızca o dilin kendi sesi. Kurmancî için eSpeak 'ku' sesi Kurmancîdir. */
 const VOICES: Record<string, string> = { kmr: 'ku', tr: 'tr', en: 'en', fa: 'fa' };
+
+/**
+ * Önceden üretilmiş sesler (bu betik sentezlemez, yalnız MP3'e çevirir).
+ * Soranî: RegaLabs-TTS "Aran" (CosyVoice3 + Soranî LoRA). Ağırlıklar Apache-2.0 + zorunlu atıf;
+ * istem sesi yalnız ticari olmayan kullanım için. Proje sahibi 2026-10-27'de onayladı;
+ * RegaLabs "Powered by RegaLabs" atfını istedi (bkz. LICENSES.md).
+ * REGA_AUDIO tanımlı değilse yalnız mevcut MP3'ler korunur, yeni ses eklenmez.
+ */
+const PRERENDERED: Record<string, { voice: string; license: string; credit: string; env: string }> = {
+  ckb: {
+    voice: 'regalabs:aran', license: 'regalabs-tts',
+    credit: 'Voice synthesized using RegaLabs-TTS by RegaLabs (Aran) · Powered by RegaLabs',
+    env: 'REGA_AUDIO',
+  },
+};
+const prerenderedWavs = (lang: string): Map<string, string> => {
+  const src = PRERENDERED[lang] && process.env[PRERENDERED[lang].env];
+  if (!src || !existsSync(src)) return new Map();
+  const results = JSON.parse(readFileSync(src, 'utf8')) as Record<string, { ok?: boolean; path?: string }>;
+  return new Map(Object.entries(results).filter(([, r]) => r.ok && r.path && existsSync(r.path)).map(([t, r]) => [t.trim(), r.path!]));
+};
 
 /**
  * Daha doğal sinir ağı sesleri (Piper). YALNIZCA lisansı açık olan sesler listelenir:
@@ -65,7 +87,7 @@ const espeakVersion = execFileSync(espeak, ['--version']).toString().match(/\d+\
 const { bundle } = loadContentFromDisk();
 const texts = new Map<string, Set<string>>();
 const add = (lang: string, text: string | undefined) => {
-  if (!text || !VOICES[lang]) return;
+  if (!text || !(VOICES[lang] || PRERENDERED[lang])) return;
   if (!texts.has(lang)) texts.set(lang, new Set());
   texts.get(lang)!.add(text.trim());
 };
@@ -102,8 +124,11 @@ try {
     mkdirSync(dir, { recursive: true });
     const seen = new Set<string>();
     const assets: AudioManifest['assets'] = [];
-    const piper = piperFor(lang);
-    const voiceId = piper ? `piper:${piper.model}` : `espeak-${espeakVersion}:${VOICES[lang]}`;
+    const pre = PRERENDERED[lang];
+    const preWavs = pre ? prerenderedWavs(lang) : new Map<string, string>();
+    let preMissing = 0;
+    const piper = pre ? undefined : piperFor(lang);
+    const voiceId = pre ? pre.voice : piper ? `piper:${piper.model}` : `espeak-${espeakVersion}:${VOICES[lang]}`;
     // Piper işleri toplanır ve tek süreçte (model bir kez yüklenerek) sentezlenir
     const piperJobs: { text: string; wav: string; out: string; speaker: number; length_scale: number }[] = [];
     for (const text of [...set].sort()) {
@@ -114,7 +139,11 @@ try {
       const hash = createHash('sha1').update(`${voiceId}:${lang}:${key}`).digest('hex').slice(0, 12);
       const file = `${lang}/${hash}.mp3`;
       const out = join(publicDir, file);
-      if (!existsSync(out)) {
+      if (!existsSync(out) && pre) {
+        const wav = preWavs.get(text);
+        if (!wav) { preMissing++; continue; }
+        execFileSync('lame', ['--quiet', '-m', 'm', '-b', '48', '--resample', '22.05', wav, out]);
+      } else if (!existsSync(out)) {
         const wav = join(tmp, `${hash}.wav`);
         const single = [...key].length <= 3;
         if (piper) {
@@ -139,8 +168,8 @@ try {
     const manifest: AudioManifest = {
       kind: 'audio', formatVersion: 1, language: lang, assets,
       provenance: {
-        authors: [piper ? `${piper.credit} ile otomatik üretildi (scripts/generate-audio.ts)` : `eSpeak ${espeakVersion} ile otomatik üretildi (scripts/generate-audio.ts)`],
-        license: piper?.license ?? 'cc0-1.0', reviewStatus: 'draft', reviewers: [],
+        authors: [pre ? `${pre.credit} — ses dosyaları önceden üretildi, scripts/generate-audio.ts ile dönüştürüldü` : piper ? `${piper.credit} ile otomatik üretildi (scripts/generate-audio.ts)` : `eSpeak ${espeakVersion} ile otomatik üretildi (scripts/generate-audio.ts)`],
+        license: pre?.license ?? piper?.license ?? 'cc0-1.0', reviewStatus: 'draft', reviewers: [],
         reviewNotes: 'Yapay ses: telaffuz yaklaşık olabilir. Anadili konuşuru kayıtlarıyla değiştirilmelidir.',
       },
     };
@@ -150,7 +179,7 @@ try {
     const used = new Set(assets.map((a) => a.file.split('/')[1]));
     const stale = readdirSync(dir).filter((f) => f.endsWith('.mp3') && !used.has(f));
     stale.forEach((f) => unlinkSync(join(dir, f)));
-    console.log(`${lang}: ${assets.length} ses (${voiceId})${stale.length ? `, ${stale.length} eski dosya silindi` : ''}`);
+    console.log(`${lang}: ${assets.length} ses (${voiceId})${stale.length ? `, ${stale.length} eski dosya silindi` : ''}${preMissing ? `, ${preMissing} metnin önceden üretilmiş sesi yok` : ''}`);
   }
 } finally {
   rmSync(tmp, { recursive: true, force: true });

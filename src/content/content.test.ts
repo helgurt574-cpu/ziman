@@ -110,8 +110,8 @@ describe('yerleşik içerik', () => {
     for (const l of bundle.lessons.values()) expect(l.provenance.reviewStatus).not.toBe('expert_verified');
   });
 
-  it('Soranî ve Arapça için yanlış dilin sesi tanımlanmamış', () => {
-    expect(bundle.audio.has('ckb')).toBe(false);
+  it('Soranî yalnız kendi sesiyle (RegaLabs Aran), Arapça için ses yok', () => {
+    expect([...bundle.audio.get('ckb')!.values()].every((a) => a.origin === 'synthetic' && a.voice === 'regalabs:aran')).toBe(true);
     expect(bundle.audio.has('ar')).toBe(false);
     expect([...bundle.audio.get('kmr')!.values()].every((a) => a.origin === 'synthetic')).toBe(true);
   });

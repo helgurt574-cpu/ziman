@@ -41,11 +41,22 @@ TypeScript (Apache-2.0), Vite, Vitest, ESLint, typescript-eslint, @vitejs/plugin
 | Türkçe | tr_TR-dfki-medium | CC BY-NC-SA 4.0 | ✅ Kullanılıyor — proje sahibinin onayıyla (2026-10-27) |
 | Türkçe | fahrettin, fettah | — | ❌ Piper deposundan kaldırılmış |
 | Arapça | ar_JO-kareem-medium | Belirtilmemiş | ❌ Lisans netleşmeden kullanılmaz |
-| Soranî | — | — | Ses yok |
+| Soranî | — (Piper'da Soranî ses yok) | — | Bkz. RegaLabs bölümü |
 
 **Önemli:** Kurmancî ve Türkçe ses dosyaları **ticari olmayan** lisanslıdır. Uygulama ücretsiz dağıtıldığı sürece kullanılabilir; uygulama satılırsa, reklamla gelir elde edilirse ya da ticari bir kuruma verilirse bu iki dilin sesleri açık lisanslı seslerle ya da anadili kayıtlarıyla değiştirilmelidir. Atıf: "Kurmancî sesler: Piper berfin_renas (Berfin, Renas), CC BY-NC 4.0; Türkçe sesler: Piper dfki, CC BY-NC-SA 4.0".
 
 Uzun vadeli seçenek: Mozilla Common Voice'un CC0 lisanslı Kurmancî ve Soranî kayıtlarıyla açık lisanslı bir ses eğitmek.
+
+## Soranî ses: RegaLabs-TTS "Aran"
+
+Soranî ses dosyaları (`public/audio/ckb/`, `content/audio/ckb.json`) **RegaLabs-TTS** ile üretildi: CosyVoice 3 temel modeli (Apache-2.0) + RegaLabs'ın Soranî ince ayarı ve "Aran" sesi. Model, proje sahibinin bilgisayarındaki *Sorani Okuma* paketinden yerel olarak çalıştırıldı; internet kullanılmadı.
+
+- Lisans: model ağırlıkları ve kod **Apache-2.0 + zorunlu atıf**; hazır istem/örnek sesler **yalnız ticari olmayan** kullanım için. Ziman ücretsiz ve ticari olmadığından kullanılabilir; proje sahibi onayladı (2026-10-27) ve RegaLabs e-postayla olumlu yanıt verip "Powered by RegaLabs" atfını istedi.
+- **Zorunlu atıf:** "Voice synthesized using RegaLabs-TTS by RegaLabs" · **Powered by RegaLabs**. Atıf, ses kaydı bilgisinde (`provenance.authors`), uygulamanın Ayarlar → Hakkında ve lisanslar bölümünde (`content/licenses.json`, kimlik `regalabs-tts`) ve burada yer alır.
+- Yasak kullanımlar (lisansın 4. maddesi): gerçek bir kişinin sesini izinsiz taklit, aldatıcı/zararlı içerik. Ziman yalnızca ders metinlerini seslendirir.
+- Uygulama ticari kullanılırsa bu sesler, ticari kullanıma açık bir istem sesiyle ya da anadili kayıtlarıyla değiştirilmelidir.
+- Yeniden üretim: sesler önce RegaLabs çalışanıyla WAV olarak üretilir, sonra `REGA_AUDIO=<metin→wav JSON> npm run generate:audio` MP3'e çevirir. `REGA_AUDIO` yoksa mevcut MP3'ler korunur.
+- Harf adları (bê, cîm…) seslendirme için Soranî yazısıyla (بێ، جیم…) okutuldu; parantez içindeki Türkçe açıklamalar okunmadı.
 
 ## Örnek cümleler: Tatoeba
 

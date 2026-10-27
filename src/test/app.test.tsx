@@ -108,11 +108,12 @@ describe('ders akışı', () => {
     await waitFor(async () => expect((await db.lessonProgress.get(`${p.id}:${lesson.id}`))?.bestScore).toBe(0), { timeout: 5_000 });
   }, 30_000);
 
-  it('Soranî dersi: ses yoksa dinleme alıştırması dürüstçe atlanır ve puana sayılmaz', async () => {
-    const lesson = bundle.lessons.get('tr-ckb.a0.u1.l1')!;
-    const { view } = await startWith('tr', 'tr', 'tr-ckb', `#/lesson/${lesson.id}`);
+  // Soranî artık RegaLabs sesine sahip; sesi olmayan dil olarak Arapça kullanılır
+  it('Arapça dersi: ses yoksa dinleme alıştırması dürüstçe atlanır ve puana sayılmaz', async () => {
+    const lesson = bundle.lessons.get('tr-ar.a0.u2.l1')!;
+    const { view } = await startWith('tr', 'tr', 'tr-ar', `#/lesson/${lesson.id}`);
     await screen.findByRole('heading', { level: 1 });
-    expect(view.container.textContent).toContain('Soranî için cihazında doğrulanmış ses yok');
+    expect(view.container.textContent).toContain('Arapça (Modern Standart) için cihazında doğrulanmış ses yok');
     const feedback: string[] = [];
     const results = await playLesson(view.container, lesson, { onFeedback: (_id, t) => feedback.push(t) });
     expect(feedback.some((t) => t.includes('puana sayılmadı'))).toBe(true);
