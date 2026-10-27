@@ -84,6 +84,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 2 · 3. Tanışma | ناوت چییە؟ — ناوم ...ە/...یە; من خوێندکارم; ـم'nin iki görevi (adım / öğrenciyim) | |
 | | Ünite 3 · 1. Aile | باوک، دایک، برا، خوشک; باوکم / باوکت (ـم/ـت); ئەمە دایکمە | |
 | | Ünite 3 · 2. Renkler | سوور…ڕەش; izafe ـی: گوڵی سوور; cümle: سێو سوورە; sebze/zerde | |
+| | Ünite 4 · 1. Yemek | ئاوم دەوێت (**kişi eki istenen şeye**: su-m isteniyor), گۆشتم ناوێت, چیت دەوێت؟; برسیمە، تینوومە | |
 | Arapça → İngilizce | 1. P, B, F, V | yazı yönü, büyük/küçük harf, p≠b, v≠f | |
 | | 2. Kısa ünlüler | pen/pin, bed/bad; u = /ʌ/; c = k | |
 | | 3. th, sh, ch | th = ث/ذ, sh = ش, ch; h r l w y k; sıfat isimden önce | |
@@ -101,6 +102,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 2 · 3. Tanışma | مَا اسْمُكَ/اسْمُكِ؟ — اِسْمِي ...; **fiilsiz isim cümlesi** (أَنَا طَالِبٌ); طَالِب/طَالِبَة ↔ talebe, مُعَلِّم ↔ muallim; تَشَرَّفْنَا | |
 | | Ünite 3 · 1. Aile | أَب، أُمّ، أَخ، أُخْت، اِبْن، بِنْت، عَائِلَة (aile); أَبِي; **هَذَا / هَذِهِ**; ة → ت (عَائِلَتِي) | |
 | | Ünite 3 · 2. Renkler | أَفْعَل / فَعْلَاء (eril/dişil); isim + renk, cinsiyet uyumu; Bahr-i Ahmer/Esved, beyaz, Hızır | |
+| | Ünite 4 · 1. Yemek | **أُرِيدُ خُبْزًا (fiil başta, nesne -an)**; لَا أُرِيدُ; lahmacun ← لَحْم; جَائِعٌ/جَائِعَةٌ | |
 | Türkçe → Farsça | 1. Tanıdık kelimeler | yazılmayan kısa ünlüler; پ; â niteliği; **abdest = âb + dast** | |
 | | 2. چ ژ گ ve ilk cümle | Farsça ک/ی; sondaki ه = e; این ... است; Nevruz, mert, gül | |
 | | 3. Aynı sesi yazan harfler | s: ث س ص, z: ذ ز ض ظ, t: ت ط, h: ح ه, ğ: غ ق; ج خ ع ف; can, aşk, hamam | **32/32** |
@@ -109,6 +111,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 2 · 3. Tanışma | اسم شما چیست؟ — اسم من ... است; **izafe** esm-e man (yazılmaz, okunur); هستم/است; شما/تو; معلم ↔ muallim | |
 | | Ünite 3 · 1. Aile | پدر، مادر، برادر (birader), خواهر (sessiz و); مادرم = مادرِ من | |
 | | Ünite 3 · 2. Renkler | قرمز, آبی (← آب), سبز (sebze), زرد (zerde), سفید, سیاه; گلِ قرمز | |
+| | Ünite 4 · 1. Yemek | می‌خواهم / نمی‌خواهم (mi- + sessiz و); peynir ← پنیر, teşne ← تشنه; شیر = süt / aslan | |
 
 | İngilizce → Kurmancî | 3. The ezafe | roja baş, bavê min, diya min | |
 | | Unit 3 · 1. Family and colours | diya min, xwişka min; sêva sor / Sêv sor e | |
