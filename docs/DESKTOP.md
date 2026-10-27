@@ -48,6 +48,7 @@ Notlar:
 
 - [x] Yapılandırma (`src-tauri/tauri.conf.json`, yetkiler yalnız `core:default`)
 - [x] Rust bağımlılıkları indirildi (`cargo fetch`)
-- [ ] Sistem paketleri kuruldu (yukarıdaki `apt` komutu)
+- [x] Sistem paketleri kuruldu (2026-10-27; Kali aynası senkronize olurken `apt update` hata verirse güncellemesiz `sudo apt install …` yeterli)
+- [x] Rust kabuğu derlendi (`cargo build`, geliştirme profili)
 - [ ] `npx tauri dev` duman testi
-- [ ] `npx tauri build` sürüm derlemesi ve pencerede elle deneme
+- [ ] `npx tauri build` sürüm derlemesi ve pencerede elle deneme — içerik tamamlanınca (proje sahibinin kararı)
