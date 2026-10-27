@@ -1,0 +1,689 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-tr.a0.u4.l2",
+ "courseId": "kmr-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "kmr": "Li xwaringehê: Ne kadar?",
+  "en": "At the restaurant: Ne kadar?"
+ },
+ "objective": {
+  "kmr": "Li xwaringehê bi tirkî daxwaz bikin û bihayê bipirsin; hejmarên 11–20 (on bir … yirmi); 'lütfen' û 'hesap'.",
+  "en": "Order and ask prices in Turkish; 11–20."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez dizanim: on bir, on iki, … yirmi.",
+   "en": "I know 11–20."
+  },
+  {
+   "kmr": "Ez dibêjim: İki çay, lütfen.",
+   "en": "I can order."
+  },
+  {
+   "kmr": "Ez dipirsim: Ne kadar? û bersivê fêm dikim.",
+   "en": "I can ask a price."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "kmr-tr.a0.u4.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.num.onbir",
+  "tr.num.oniki",
+  "tr.num.onbes",
+  "tr.num.yirmi",
+  "tr.nekadar",
+  "tr.lutfen",
+  "tr.hesap",
+  "tr.lira"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Bîranîn",
+    "en": "Review"
+   },
+   "points": [
+    {
+     "kmr": "bir … on (1–10); iki çay (piştî hejmarê yekjimar).",
+     "en": "1–10."
+    },
+    {
+     "kmr": "Çay istiyorum.",
+     "en": "I want tea."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Daxwaz û hesab",
+    "en": "Ordering and paying"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Di tirkî de 11–19 du peyv in: on bir (deh + yek), on iki, on üç … on dokuz; 20 = yirmi. Di kurmancî de ew yek peyv in: yazdeh, dozdeh… Rêza tirkî hêsan e: pêşî 'on', paşê yekan.",
+     "en": "Turkish 11–19 = on + unit."
+    },
+    {
+     "kmr": "Bi rûmet daxwaz kirin: İki çay, lütfen. (Du çay, ji kerema xwe.) 'lütfen' li dawiyê an jî li destpêkê tê.",
+     "en": "lütfen."
+    },
+    {
+     "kmr": "Bihayê pirsîn: Ne kadar? an jî Kaç lira? (Bi çiqasî ye?) Bersiv: On beş lira. Ji bo hesabê: Hesap, lütfen. 'hesap' û 'hesab' heman peyva erebî ne.",
+     "en": "Ne kadar? — On beş lira. Hesap lütfen."
+    },
+    {
+     "kmr": "Spas: Teşekkürler! an jî Çok teşekkürler!",
+     "en": "Thanks."
+    }
+   ],
+   "callout": {
+    "kmr": "yazdeh ↔ on bir · pazdeh ↔ on beş · bîst ↔ yirmi",
+    "en": "11, 15, 20"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyv",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.num.onbir"
+    },
+    {
+     "entryId": "tr.num.oniki"
+    },
+    {
+     "entryId": "tr.num.onbes"
+    },
+    {
+     "entryId": "tr.num.yirmi"
+    },
+    {
+     "entryId": "tr.nekadar"
+    },
+    {
+     "entryId": "tr.lutfen"
+    },
+    {
+     "entryId": "tr.hesap"
+    },
+    {
+     "entryId": "tr.lira"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Li xwaringehê",
+    "en": "At the restaurant"
+   },
+   "sentences": [
+    {
+     "id": "ktr.order",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "İki",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çay",
+       "role": "noun"
+      },
+      {
+       "text": ","
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "lütfen",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "kmr": "Du çay, ji kerema xwe.",
+      "en": "Two teas, please."
+     }
+    },
+    {
+     "id": "ktr.price",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ne kadar",
+       "role": "question"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "kmr": "Ev bi çiqasî ye?",
+      "en": "How much is this?"
+     }
+    },
+    {
+     "id": "ktr.answer",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "On beş",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "lira",
+       "role": "noun"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "kmr": "Pazdeh lîre.",
+      "en": "Fifteen lira."
+     }
+    },
+    {
+     "id": "ktr.bill",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hesap",
+       "role": "noun"
+      },
+      {
+       "text": ","
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "lütfen",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "kmr": "Hesab, ji kerema xwe.",
+      "en": "The bill, please."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ktr.listen.price",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Biha çi ye?",
+      "en": "Listen. What is the price?"
+     },
+     "audio": {
+      "text": "Yirmi lira.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Yirmi lira.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "On iki lira.",
+       "lang": "tr",
+       "why": {
+        "kmr": "on iki = 12; te 'yirmi' (20) bihîst.",
+        "en": "12."
+       }
+      },
+      {
+       "id": "c",
+       "text": "On lira.",
+       "lang": "tr",
+       "why": {
+        "kmr": "on = 10.",
+        "en": "10."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "Yirmi lira = bîst lîre.",
+      "en": "20 lira."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ktr.read.12",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "kmr": "'on iki' çend e?",
+      "en": "Which number is 'on iki'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "12",
+       "lang": "und"
+      },
+      {
+       "id": "b",
+       "text": "20",
+       "lang": "und",
+       "why": {
+        "kmr": "20 = yirmi.",
+        "en": "20."
+       }
+      },
+      {
+       "id": "c",
+       "text": "2",
+       "lang": "und",
+       "why": {
+        "kmr": "2 = iki.",
+        "en": "2."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "on (10) + iki (2) = 12.",
+      "en": "12."
+     }
+    },
+    {
+     "id": "ktr.build.bill",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Hevokê ava bike: 'Hesab, ji kerema xwe.'",
+      "en": "Build 'The bill, please.'"
+     },
+     "tiles": [
+      "lütfen",
+      "Hesap,",
+      "teşekkürler"
+     ],
+     "answers": [
+      [
+       "Hesap,",
+       "lütfen"
+      ]
+     ],
+     "explanation": {
+      "kmr": "Hesap, lütfen.",
+      "en": "Hesap, lütfen."
+     },
+     "stimulus": {
+      "text": "Hesab, ji kerema xwe.",
+      "lang": "kmr"
+     }
+    },
+    {
+     "id": "ktr.type.15",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "transcribe",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "15 bi tirkî binivîse.",
+      "en": "Write 15 in Turkish."
+     },
+     "answers": [
+      "on beş",
+      "onbeş"
+     ],
+     "nearMisses": [
+      {
+       "answer": "on bes",
+       "why": {
+        "kmr": "Bi ş: on beş."
+       }
+      }
+     ],
+     "keyboard": [
+      "ş"
+     ],
+     "explanation": {
+      "kmr": "on beş.",
+      "en": "on beş."
+     },
+     "stimulus": {
+      "text": "15",
+      "lang": "und"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin",
+    "en": "Speaking"
+   },
+   "intro": {
+    "kmr": "Bi garson re bi tirkî biaxive û tomar bike.",
+    "en": "Role-play in Turkish."
+   },
+   "prompts": [
+    {
+     "text": "İki çay ve ekmek, lütfen. Ne kadar? Teşekkürler!",
+     "lang": "tr",
+     "translation": {
+      "kmr": "Du çay û nan, ji kerema xwe. Bi çiqasî ye? Spas!",
+      "en": "Two teas and bread, please. How much? Thanks!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Ji kurmancî bo tirkî",
+    "en": "Kurmanji → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ktr.tt.price",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Wergerîne: 'Bi çiqasî ye?'",
+      "en": "Translate: 'How much is it?'"
+     },
+     "answers": [
+      "Ne kadar?",
+      "Ne kadar",
+      "Kaç lira?",
+      "Bu ne kadar?"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "kmr": "Ne kadar?",
+      "en": "Ne kadar?"
+     },
+     "stimulus": {
+      "text": "Bi çiqasî ye?",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "Ji tirkî bo kurmancî",
+    "en": "Turkish → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "ktr.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "on bir",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "yazdeh",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "on beş",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "pazdeh",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "yirmi",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "bîst",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "lütfen",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ji kerema xwe",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "11, 15, 20, lütfen.",
+      "en": "11, 15, 20, please."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "kmr": "Nirxandin",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ktr.a.bill",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Ji bo hesabê çi dibêjî?",
+      "en": "How do you ask for the bill?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hesap, lütfen.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Ne kadar?",
+       "lang": "tr",
+       "why": {
+        "kmr": "Ev bihayê dipirse.",
+        "en": "Asks a price."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Afiyet olsun.",
+       "lang": "tr",
+       "why": {
+        "kmr": "Ev 'noşî can be' ye.",
+        "en": "Enjoy your meal."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "Hesap, lütfen.",
+      "en": "The bill, please."
+     }
+    },
+    {
+     "id": "ktr.a.20",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "kmr": "20 bi tirkî:",
+      "en": "20 in Turkish:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yirmi",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "on on",
+       "lang": "tr",
+       "why": {
+        "kmr": "20 peyveke cuda ye: yirmi.",
+        "en": "One word."
+       }
+      },
+      {
+       "id": "c",
+       "text": "iki on",
+       "lang": "tr",
+       "why": {
+        "kmr": "Na: yirmi.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "yirmi.",
+      "en": "yirmi."
+     }
+    },
+    {
+     "id": "ktr.a.two",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "Rast e an şaş e?",
+      "en": "True or false?"
+     },
+     "statement": {
+      "kmr": "Di tirkî de 11–19 du peyv in: on bir, on iki…",
+      "en": "In Turkish 11–19 are two words."
+     },
+     "answer": true,
+     "explanation": {
+      "kmr": "Rast e.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "kmr": "on bir · on iki · … · on dokuz · yirmi",
+     "en": "11–20"
+    },
+    {
+     "kmr": "… lütfen · Ne kadar? · Hesap, lütfen.",
+     "en": "please · how much · bill"
+    },
+    {
+     "kmr": "Teşekkürler!",
+     "en": "thanks"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Kurmancî açıklama metni ve 'noşî can be' karşılığı bir Kurmancî öğretmenince gözden geçirilmeli."
+ }
+}

@@ -1,0 +1,777 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a0.u4.l1",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "الطعام: I want bread",
+  "en": "Food: I want bread"
+ },
+ "objective": {
+  "ar": "أن تتعلّم أسماء الطعام بالإنجليزية، وتقول I want …، ولا تحذف الضمير I كما في «أريد»، وتقول I am hungry مع am.",
+  "en": "Food words; I want …; never drop 'I'; I am hungry."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف bread, water, milk, meat, cheese, egg, tea.",
+   "en": "I know food words."
+  },
+  {
+   "ar": "أقول I want tea / I don't want meat.",
+   "en": "I can say what I want."
+  },
+  {
+   "ar": "أقول I am hungry / I am thirsty.",
+   "en": "I can say hungry / thirsty."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-en.a0.u3.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.bread",
+  "en.water",
+  "en.milk",
+  "en.meat",
+  "en.cheese",
+  "en.egg",
+  "en.tea",
+  "en.iwant",
+  "en.hungry",
+  "en.thirsty"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ar": "I am fine — لا تحذف am.",
+     "en": "Keep am."
+    },
+    {
+     "ar": "a / an قبل المفرد: a student.",
+     "en": "a/an."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "أريد خبزًا",
+    "en": "I want bread"
+   },
+   "paragraphs": [
+    {
+     "ar": "bread خبز، water ماء، milk حليب، meat لحم، cheese جبن، egg بيضة، tea شاي.",
+     "en": "Food words."
+    },
+    {
+     "ar": "في العربية «أريد» كلمة واحدة فيها الفاعل. في الإنجليزية يجب ذكر الفاعل دائمًا: I want (أنا أريد). قول Want tea خطأ.",
+     "en": "Always say 'I': I want tea."
+    },
+    {
+     "ar": "الترتيب مثل العربية: الفعل ثم المفعول: I want bread. وللنفي: I don't want meat (لا أريد لحمًا). والسؤال: What do you want?",
+     "en": "I don't want …; What do you want?"
+    },
+    {
+     "ar": "«أنا جائع» = I am hungry، «أنا عطشان» = I am thirsty — مع am دائمًا، و hungry لا تتغيّر للمؤنث.",
+     "en": "I am hungry; no feminine form."
+    },
+    {
+     "ar": "ملاحظة: نقول an egg (بيضة واحدة) لكن water و milk و bread لا تُعدّ عادة، فلا نقول a water بل some water.",
+     "en": "an egg, but some water."
+    }
+   ],
+   "callout": {
+    "ar": "أريد شايًا ← I want tea (لا تنسَ I)",
+    "en": "Don't drop I."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الطعام والشراب",
+    "en": "Food and drink"
+   },
+   "words": [
+    {
+     "entryId": "en.bread"
+    },
+    {
+     "entryId": "en.water"
+    },
+    {
+     "entryId": "en.milk"
+    },
+    {
+     "entryId": "en.meat"
+    },
+    {
+     "entryId": "en.cheese"
+    },
+    {
+     "entryId": "en.egg"
+    },
+    {
+     "entryId": "en.tea"
+    },
+    {
+     "entryId": "en.iwant"
+    },
+    {
+     "entryId": "en.hungry"
+    },
+    {
+     "entryId": "en.thirsty"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "على الفطور",
+    "en": "At breakfast"
+   },
+   "sentences": [
+    {
+     "id": "aef4.what",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "What",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "do",
+       "role": "particle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "you",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "want",
+       "role": "verb"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "ar": "ماذا تريد؟",
+      "en": "What do you want?"
+     },
+     "note": {
+      "ar": "you للمذكر والمؤنث.",
+      "en": "Same for m/f."
+     }
+    },
+    {
+     "id": "aef4.tea",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "want",
+       "role": "verb"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tea",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "and",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "an",
+       "role": "particle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "egg",
+       "role": "object"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "أريد شايًا وبيضة.",
+      "en": "I want tea and an egg."
+     }
+    },
+    {
+     "id": "aef4.dont",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "don't",
+       "role": "negation"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "want",
+       "role": "verb"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "meat",
+       "role": "object"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "لا أريد لحمًا.",
+      "en": "I don't want meat."
+     }
+    },
+    {
+     "id": "aef4.hungry",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "am",
+       "role": "copula"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "hungry",
+       "role": "adjective"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "أنا جائع / جائعة.",
+      "en": "I am hungry."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "aef4.listen.thirsty",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟",
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "I am thirsty.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I am thirsty.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I am hungry.",
+       "lang": "en",
+       "why": {
+        "ar": "hungry = جائع.",
+        "en": "hungry."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I want water.",
+       "lang": "en",
+       "why": {
+        "ar": "هذه «أريد ماء».",
+        "en": "I want water."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I am thirsty = أنا عطشان.",
+      "en": "thirsty."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "aef4.read.i",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«أريد حليبًا» بالإنجليزية:",
+      "en": "'urīdu ḥalīban':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I want milk.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Want milk.",
+       "lang": "en",
+       "why": {
+        "ar": "ينقصها I.",
+        "en": "Missing I."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I milk want.",
+       "lang": "en",
+       "why": {
+        "ar": "الفعل قبل المفعول.",
+        "en": "Verb before object."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I want milk.",
+      "en": "I want milk."
+     }
+    },
+    {
+     "id": "aef4.read.an",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "أكمل: I want ___ egg.",
+      "en": "Complete: I want ___ egg."
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "an",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "a",
+       "lang": "en",
+       "why": {
+        "ar": "egg تبدأ بصوت متحرك: an.",
+        "en": "Vowel sound: an."
+       }
+      },
+      {
+       "id": "c",
+       "text": "some",
+       "lang": "en",
+       "why": {
+        "ar": "some للأشياء غير المعدودة.",
+        "en": "For uncountables."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "an egg.",
+      "en": "an egg."
+     }
+    },
+    {
+     "id": "aef4.build.hungry",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب: «أنا جائع».",
+      "en": "Build 'I am hungry'."
+     },
+     "tiles": [
+      "hungry",
+      "I",
+      "am",
+      "is"
+     ],
+     "answers": [
+      [
+       "I",
+       "am",
+       "hungry"
+      ]
+     ],
+     "explanation": {
+      "ar": "I am hungry.",
+      "en": "I am hungry."
+     },
+     "stimulus": {
+      "text": "أنا جائع.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "قل ما تريده على الفطور وسجّل صوتك.",
+    "en": "Say what you want and record."
+   },
+   "prompts": [
+    {
+     "text": "I am hungry. I want bread, cheese and tea.",
+     "lang": "en",
+     "translation": {
+      "ar": "أنا جائع. أريد خبزًا وجبنًا وشايًا.",
+      "en": "I am hungry. I want bread, cheese and tea."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية",
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "aef4.tt.dont",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ar": "ترجم: «لا أريد لحمًا».",
+      "en": "Translate: 'I don't want meat'."
+     },
+     "answers": [
+      "I don't want meat.",
+      "I don't want meat",
+      "I do not want meat.",
+      "I do not want meat"
+     ],
+     "nearMisses": [
+      {
+       "answer": "I not want meat.",
+       "why": {
+        "ar": "النفي يحتاج don't.",
+        "en": "Use don't."
+       }
+      },
+      {
+       "answer": "Don't want meat.",
+       "why": {
+        "ar": "ينقصها I.",
+        "en": "Missing I."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ar": "I don't want meat.",
+      "en": "I don't want meat."
+     },
+     "stimulus": {
+      "text": "لا أريد لحمًا.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية",
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "aef4.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "bread",
+        "lang": "en"
+       },
+       "right": {
+        "text": "خبز",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "water",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ماء",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "cheese",
+        "lang": "en"
+       },
+       "right": {
+        "text": "جبن",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "meat",
+        "lang": "en"
+       },
+       "right": {
+        "text": "لحم",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "bread، water، cheese، meat.",
+      "en": "bread, water, cheese, meat."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "aef4.a.neg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "أي جملة صحيحة؟",
+      "en": "Which is correct?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I don't want tea.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I not want tea.",
+       "lang": "en",
+       "why": {
+        "ar": "النفي: don't + الفعل.",
+        "en": "don't + verb."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I want not tea.",
+       "lang": "en",
+       "why": {
+        "ar": "لا.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I don't want tea.",
+      "en": "I don't want tea."
+     }
+    },
+    {
+     "id": "aef4.a.thirsty",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "ما معنى thirsty؟",
+      "en": "What does 'thirsty' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عطشان",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "جائع",
+       "lang": "ar",
+       "why": {
+        "ar": "جائع = hungry.",
+        "en": "hungry."
+       }
+      },
+      {
+       "id": "c",
+       "text": "شبعان",
+       "lang": "ar",
+       "why": {
+        "ar": "لا.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "thirsty = عطشان.",
+      "en": "thirsty."
+     }
+    },
+    {
+     "id": "aef4.a.pronoun",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صواب أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "يمكن حذف I في الإنجليزية كما نحذف «أنا» في «أريد».",
+      "en": "You can drop 'I' in English as Arabic does."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ: I want — الفاعل ضروري.",
+      "en": "False."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "bread · water · milk · meat · cheese · egg · tea",
+     "en": "food"
+    },
+    {
+     "ar": "I want … · I don't want … · What do you want?",
+     "en": "want"
+    },
+    {
+     "ar": "I am hungry · I am thirsty · an egg / some water",
+     "en": "hungry, thirsty, a/an/some"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Arabic explanation text should be reviewed by an Arabic-speaking English teacher."
+ }
+}

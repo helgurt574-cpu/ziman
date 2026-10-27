@@ -1,0 +1,752 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-kmr.a0.u4.l2",
+ "courseId": "tr-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "tr": "Li xwaringehê: Bi çiqasî ye?",
+  "en": "At the restaurant: how much?"
+ },
+ "objective": {
+  "tr": "Lokantada sipariş vermek ve fiyat sormak; 11–20 sayılarını öğrenmek (yazdeh … bîst); 'lütfen' (ji kerema xwe) ve 'hesap' (hesab) demek.",
+  "en": "Order, ask prices, numbers 11–20."
+ },
+ "outcomes": [
+  {
+   "tr": "yazdeh, dozdeh, sêzdeh, çardeh, pazdeh … bîst sayılarını tanırım.",
+   "en": "I know 11–20."
+  },
+  {
+   "tr": "Du çay, ji kerema xwe. (İki çay, lütfen.) derim.",
+   "en": "I can order politely."
+  },
+  {
+   "tr": "Bi çiqasî ye? diye sorar, 'Pazdeh lîre' cevabını anlarım.",
+   "en": "I can ask and understand a price."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-kmr.a0.u4.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.num.11",
+  "kmr.num.12",
+  "kmr.num.13",
+  "kmr.num.14",
+  "kmr.num.15",
+  "kmr.num.20",
+  "kmr.biciqasi",
+  "kmr.jikerema",
+  "kmr.hesab",
+  "kmr.lira"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "tr": "yek … deh (1–10); sayıdan sonra isim tekil: du çay.",
+     "en": "1–10."
+    },
+    {
+     "tr": "Ez çay dixwazim.",
+     "en": "I want tea."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Sipariş ve hesap",
+    "en": "Ordering and paying"
+   },
+   "paragraphs": [
+    {
+     "tr": "11–19 tek kelimedir ve sonu -deh (on) ile biter: yazdeh 11, dozdeh 12, sêzdeh 13, çardeh 14, pazdeh 15, şazdeh 16, hivdeh 17, hejdeh 18, nozdeh 19; bîst 20. Türkçede ise iki kelimedir: on bir, on iki…",
+     "en": "11–19 end in -deh."
+    },
+    {
+     "tr": "Kibar istek: Du çay, ji kerema xwe. (İki çay, lütfen.) 'ji kerema xwe' kelimesi kelimesine 'kereminden' demektir; Türkçedeki 'keremini esirgeme' ile aynı Arapça kerem kelimesi.",
+     "en": "ji kerema xwe = please."
+    },
+    {
+     "tr": "Fiyat sormak: Bi çiqasî ye? (Ne kadar? / Kaça?) Cevap: Pazdeh lîre. (On beş lira.) Ödemek için: Hesab, ji kerema xwe. (Hesap lütfen.)",
+     "en": "Bi çiqasî ye? — Pazdeh lîre."
+    },
+    {
+     "tr": "Teşekkür: Spas! ya da Gelek spas! (Çok teşekkürler!)",
+     "en": "Spas."
+    }
+   ],
+   "callout": {
+    "tr": "yaz-deh = on bir · çar-deh = on dört · bîst = yirmi",
+    "en": "11 = yazdeh"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "kmr.num.11"
+    },
+    {
+     "entryId": "kmr.num.12"
+    },
+    {
+     "entryId": "kmr.num.13"
+    },
+    {
+     "entryId": "kmr.num.14"
+    },
+    {
+     "entryId": "kmr.num.15"
+    },
+    {
+     "entryId": "kmr.num.20"
+    },
+    {
+     "entryId": "kmr.biciqasi"
+    },
+    {
+     "entryId": "kmr.jikerema"
+    },
+    {
+     "entryId": "kmr.hesab"
+    },
+    {
+     "entryId": "kmr.lira"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Lokantada",
+    "en": "At the restaurant"
+   },
+   "sentences": [
+    {
+     "id": "tkr.order",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Du",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çay",
+       "role": "noun"
+      },
+      {
+       "text": ","
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ji kerema xwe",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "İki çay, lütfen.",
+      "en": "Two teas, please."
+     }
+    },
+    {
+     "id": "tkr.price",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Ev",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bi çiqasî",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ye",
+       "role": "copula"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "tr": "Bu ne kadar?",
+      "en": "How much is this?"
+     }
+    },
+    {
+     "id": "tkr.answer",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Pazdeh",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "lîre",
+       "role": "noun"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "On beş lira.",
+      "en": "Fifteen lira."
+     }
+    },
+    {
+     "id": "tkr.bill",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Hesab",
+       "role": "noun"
+      },
+      {
+       "text": ","
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ji kerema xwe",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Hesap, lütfen.",
+      "en": "The bill, please."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "tkr.listen.dozdeh",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi sayı?",
+      "en": "Listen. Which number?"
+     },
+     "audio": {
+      "text": "dozdeh",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dozdeh",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "du",
+       "lang": "kmr",
+       "why": {
+        "tr": "du = iki; duyduğun 'dozdeh' (12).",
+        "en": "du = two."
+       }
+      },
+      {
+       "id": "c",
+       "text": "deh",
+       "lang": "kmr",
+       "why": {
+        "tr": "deh = on.",
+        "en": "ten."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "dozdeh = on iki.",
+      "en": "twelve."
+     }
+    },
+    {
+     "id": "tkr.listen.price",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Fiyat ne?",
+      "en": "Listen. What is the price?"
+     },
+     "audio": {
+      "text": "Bîst lîre.",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bîst lîre.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Pazdeh lîre.",
+       "lang": "kmr",
+       "why": {
+        "tr": "pazdeh = 15; duyduğun 'bîst' (20).",
+        "en": "15."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Deh lîre.",
+       "lang": "kmr",
+       "why": {
+        "tr": "deh = 10.",
+        "en": "10."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Bîst lîre = yirmi lira.",
+      "en": "20 lira."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "tkr.read.14",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "tr": "'çardeh' kaçtır?",
+      "en": "Which number is 'çardeh'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "14",
+       "lang": "und"
+      },
+      {
+       "id": "b",
+       "text": "40",
+       "lang": "und",
+       "why": {
+        "tr": "çardeh = çar (4) + deh (10) = 14.",
+        "en": "14."
+       }
+      },
+      {
+       "id": "c",
+       "text": "4",
+       "lang": "und",
+       "why": {
+        "tr": "4 = çar.",
+        "en": "4."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "çar + deh = 14.",
+      "en": "14."
+     }
+    },
+    {
+     "id": "tkr.build.bill",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "'Hesap, lütfen.' cümlesini kur.",
+      "en": "Build 'The bill, please.'"
+     },
+     "tiles": [
+      "xwe",
+      "Hesab,",
+      "kerema",
+      "ji",
+      "spas"
+     ],
+     "answers": [
+      [
+       "Hesab,",
+       "ji",
+       "kerema",
+       "xwe"
+      ]
+     ],
+     "explanation": {
+      "tr": "Hesab, ji kerema xwe.",
+      "en": "Hesab, ji kerema xwe."
+     },
+     "stimulus": {
+      "text": "Hesap, lütfen.",
+      "lang": "tr"
+     }
+    },
+    {
+     "id": "tkr.type.20",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "transcribe",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "20 sayısını Kurmancî yaz.",
+      "en": "Write 20 in Kurmanji."
+     },
+     "answers": [
+      "bîst"
+     ],
+     "nearMisses": [
+      {
+       "answer": "bist",
+       "why": {
+        "tr": "î şapkalı: bîst."
+       }
+      }
+     ],
+     "keyboard": [
+      "î"
+     ],
+     "explanation": {
+      "tr": "bîst = yirmi.",
+      "en": "twenty."
+     },
+     "stimulus": {
+      "text": "20",
+      "lang": "und"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma",
+    "en": "Speaking"
+   },
+   "intro": {
+    "tr": "Garsonla kısa bir konuşma yap ve kaydet.",
+    "en": "Role-play with a waiter."
+   },
+   "prompts": [
+    {
+     "text": "Du çay û nan, ji kerema xwe. Bi çiqasî ye? Spas!",
+     "lang": "kmr",
+     "translation": {
+      "tr": "İki çay ve ekmek, lütfen. Ne kadar? Teşekkürler!",
+      "en": "Two teas and bread, please. How much? Thanks!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden Kurmancîye",
+    "en": "Turkish → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "tkr.tt.price",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "tr": "Kurmancîye çevir: 'Ne kadar?'",
+      "en": "Translate: 'How much?'"
+     },
+     "answers": [
+      "Bi çiqasî ye?",
+      "Bi çiqasî ye",
+      "Bi çiqas e?"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ç",
+      "î"
+     ],
+     "explanation": {
+      "tr": "Bi çiqasî ye?",
+      "en": "Bi çiqasî ye?"
+     },
+     "stimulus": {
+      "text": "Ne kadar?",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Kurmancîden Türkçeye",
+    "en": "Kurmanji → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "tkr.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "yazdeh",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "on bir",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "pazdeh",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "on beş",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "bîst",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "yirmi",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "hesab",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "hesap",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "11, 15, 20, hesap.",
+      "en": "11, 15, 20, bill."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tkr.a.please",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'lütfen' hangisi?",
+      "en": "Which is 'please'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ji kerema xwe",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "spas",
+       "lang": "kmr",
+       "why": {
+        "tr": "spas = teşekkürler.",
+        "en": "thanks."
+       }
+      },
+      {
+       "id": "c",
+       "text": "bi xêr hatî",
+       "lang": "kmr",
+       "why": {
+        "tr": "Bu 'hoş geldin'.",
+        "en": "welcome."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "ji kerema xwe = lütfen.",
+      "en": "please."
+     }
+    },
+    {
+     "id": "tkr.a.13",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "tr": "13 hangisi?",
+      "en": "Which is 13?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sêzdeh",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "sê",
+       "lang": "kmr",
+       "why": {
+        "tr": "sê = 3.",
+        "en": "3."
+       }
+      },
+      {
+       "id": "c",
+       "text": "sî",
+       "lang": "kmr",
+       "why": {
+        "tr": "sî = 30.",
+        "en": "30."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "sê + deh = 13.",
+      "en": "13."
+     }
+    },
+    {
+     "id": "tkr.a.oneword",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?",
+      "en": "True or false?"
+     },
+     "statement": {
+      "tr": "Kurmancîde 11–19 sayıları, Türkçedeki gibi iki ayrı kelimeyle söylenir.",
+      "en": "In Kurmanji 11–19 are two separate words, as in Turkish."
+     },
+     "answer": false,
+     "explanation": {
+      "tr": "Yanlış: yazdeh, dozdeh… tek kelime.",
+      "en": "False: one word."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "tr": "yazdeh · dozdeh · sêzdeh · çardeh · pazdeh · … · bîst",
+     "en": "11–20"
+    },
+    {
+     "tr": "… ji kerema xwe · Bi çiqasî ye? · Hesab, ji kerema xwe.",
+     "en": "please · how much · bill"
+    },
+    {
+     "tr": "Spas! · Gelek spas!",
+     "en": "thanks"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "11–19 sayılarının bölgesel biçimleri (hivdeh/hevdeh, nozdeh), 'Bi çiqasî ye?' kalıbı ve lîre kelimesi bir Kurmancî öğretmenince doğrulanmalı; 12 için dwanzdeh/duwazdeh biçimleri de yaygın olabilir."
+ }
+}

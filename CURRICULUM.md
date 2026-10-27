@@ -64,6 +64,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 2 · 1. Selamlaşma | Silav, Rojbaş, Êvarbaş, Şevbaş; Tu çawa yî?; Bi xêr hatî / Bi xêr bimînî; Oxir be | |
 | | Ünite 3 · 3. Mala me | ev eşyaları; **heye/hene/tune** (var/yok) dilbilgisi konusu | |
 | | Ünite 4 · 1. Xwarin | yiyecek-içecek; **dixwazim / naxwazim** (di- / na- + kök + -im; fiil sonda, Türkçe gibi); Ez birçî me, Ez tî me | |
+| | Ünite 4 · 2. Li xwaringehê | yazdeh…bîst (11–19 tek kelime, -deh); ji kerema xwe; Bi çiqasî ye?; Hesab, ji kerema xwe | |
 | | Ünite 3 · 1–2. Malbat; Reng | aile kelimeleri + iyelik (xwişka min, bavê min, diya min); renkler (sêva sor / Sêv sor e) | |
 | | Ünite 2 · 3. Sayılar 1–10 | yek…deh; heft ≠ heşt; sayı + tekil isim (du pirtûk); düşeş/çarşamba bağlantıları | |
 | | Ünite 2 · 2. Kendini tanıtma | Navê min ... e/ye; Navê te çi ye?; **'olmak' ek-fiili** (ez -im, tu -î, ew -e...) dilbilgisi konusu | |
@@ -74,6 +75,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 3 · 2. Var û yok | var/yok (pirjimarî de 'var' naguhere — Kurmancî 'hene' ile karşılaştırmalı); bulunma eki -de/-da/-te/-ta (evde, odada, mutfakta) | |
 | | Ünite 3 · 3. Reng bi tirkî | kırmızı elma (reng pêşî, izafe tune) ↔ sêva sor; Elma kırmızı; kara / siyah | |
 | | Ünite 4 · 1. Xwarin bi tirkî | ekmek, su, peynir…; istiyorum / **istemiyorum (-me- lêkerê de)**; Acıktım / Susadım (geçmiş biçimle şimdiki durum) | |
+| | Ünite 4 · 2. Li xwaringehê | on bir…yirmi (iki kelime); lütfen; Ne kadar?; Hesap, lütfen | |
 | | Ünite 2 · 2–3. Hejmar; Xwe danasîn | bir…on; Benim adım…, Senin adın ne?; Türkçe ek-fiil -(y)ım/-sın (Kurmancî 'im' ile karşılaştırmalı) | |
 | Türkçe → Soranî | 1. Sağdan sola: ilk harfler | yön, bitişme, konum biçimleri, ئ, ڕ | |
 | | 2. Ünlüler | ە ێ ی و وو ۆ; yazılmayan kısa i (bizroke); شێر ≠ شیر | |
@@ -93,6 +95,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 2 · 2. Sayılar 1–10 | one…ten; sessiz harfler (two, eight); ikil yok: two books; 'Arap rakamları' / 'Hint rakamları' adlandırması | |
 | | Ünite 2 · 3. Tanışma | My name is ...; **I am a student (am + a; Arapçada belirsizlik edatı yok)**; my/your isimden önce | |
 | | Ünite 3 · 1–2. Aile; Renkler | my/your/his/her isimden önce (his ≠ her, Arapça ـه/ـها gibi); th = ذ (father, mother); tek 'this'; renk isimden önce ve hiç değişmez (a red car, red cars) | |
+| | Ünite 4 · 1. Yiyecek | I want (özne I atlanmaz — 'أريد' tek kelime); I don't want; I am hungry; an egg / some water | |
 | Türkçe → Arapça | 1. İlk harfler ve harekeler | üstün/esre/ötre/cezm; noktalar (ب ت ث ن ي); ث = th; Türkçedeki Arapça kelimeler | |
 | | 2. ج ح خ / د ذ ر ز | iki harf ailesi; ذ = /ð/; şedde; الْ ve وَ; dar, rical, zeytin bağlantıları | |
 | | 3. Kalın sesler | ص ض ط ظ (ince/kalın eşler), ع غ ق; sabır, tabip, ilim, kalem | |

@@ -95,10 +95,13 @@
 ## Döngü turu 22 (2026-10-27)
 - Yiyecek dersleri: en-ckb, en-fa, en-ar (ünite 4 · 1). 103 ders. Testler 185/185 + 9/9.
 
+## Döngü turu 23 (2026-10-27)
+- tr-kmr ve kmr-tr lokanta (11–20, lütfen, fiyat, hesap), ar-en yiyecek. 106 ders. Testler 188/188 + 9/9.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Sıradaki turlar: (a) ar-en yiyecek (I want / I'd like, a/some); lokanta dersleri (u4.l2: fiyat sorma, 'lütfen', sayılar 11–20); tr-ckb/en-ckb/tr-fa/en-fa/tr-ar ünite 3 (aile, renkler); en-tr ve kmr-tr ünite 3 devamı; (b) A0 ünite 3 (aile, renkler) Soranî/Farsça/Arapça kurslarında; (c) kalan 19 yönden kmr-ckb ve ckb-kmr (Kürtçe lehçeler arası) ile ar-tr, fa-tr için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
+3. Sıradaki turlar: (a) Lokanta dersleri (u4.l2): en-kmr, en-tr, tr-ckb, tr-fa, tr-ar, en-ckb, en-fa, en-ar, ar-en; ardından ünite 5 (zaman: günler, saat); tr-ckb/en-ckb/tr-fa/en-fa/tr-ar ünite 3 (aile, renkler); en-tr ve kmr-tr ünite 3 devamı; (b) A0 ünite 3 (aile, renkler) Soranî/Farsça/Arapça kurslarında; (c) kalan 19 yönden kmr-ckb ve ckb-kmr (Kürtçe lehçeler arası) ile ar-tr, fa-tr için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.
