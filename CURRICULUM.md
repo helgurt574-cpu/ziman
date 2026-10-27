@@ -116,6 +116,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 4 · 1. Yemek | **أُرِيدُ خُبْزًا (fiil başta, nesne -an)**; لَا أُرِيدُ; lahmacun ← لَحْم; جَائِعٌ/جَائِعَةٌ | |
 | | Ünite 4 · 2. Lokantada | أَحَدَ عَشَرَ، اِثْنَا عَشَرَ (İsnâaşeriyye)، عِشْرُونَ; مِنْ فَضْلِكَ/كِ; بِكَمْ هَذَا؟; 11–99 + tekil -an; حِسَاب = hesap | |
 | | Ünite 5 · 1. Günler | الْأَحَد…الْخَمِيس sayı köklerinden; الْجُمُعَة (cuma), السَّبْت (sebt); الْيَوْم، غَدًا، أَمْسِ | |
+| | Ünite 5 · 2. Saat kaç? | كَمِ السَّاعَةُ؟; **saat sıra sayısıyla** (السَّاعَةُ الثَّالِثَةُ = 'üçüncü saat'); وَالنِّصْفُ (nısıf); صَبَاحًا / مَسَاءً | |
 | Türkçe → Farsça | 1. Tanıdık kelimeler | yazılmayan kısa ünlüler; پ; â niteliği; **abdest = âb + dast** | |
 | | 2. چ ژ گ ve ilk cümle | Farsça ک/ی; sondaki ه = e; این ... است; Nevruz, mert, gül | |
 | | 3. Aynı sesi yazan harfler | s: ث س ص, z: ذ ز ض ظ, t: ت ط, h: ح ه, ğ: غ ق; ج خ ع ف; can, aşk, hamam | **32/32** |
@@ -127,6 +128,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 4 · 1. Yemek | می‌خواهم / نمی‌خواهم (mi- + sessiz و); peynir ← پنیر, teşne ← تشنه; شیر = süt / aslan | |
 | | Ünite 4 · 2. Lokantada | یازده…بیست (-dah); لطفاً = lütfen, حساب = hesap, تومان = tümen; چقدر است؟ | |
 | | Ünite 5 · 1. Günler | hafta شنبه ile başlar; sayı + شنبه; çarşamba ← چهارشنبه, perşembe ← پنجشنبه; امروز چندشنبه است؟ | |
+| | Ünite 5 · 2. Saat kaç? | ساعت چند است؟; ساعت سه است; و نیم (buçuk; 'nim'); صبح، ظهر، عصر، شب | |
 
 | İngilizce → Kurmancî | 3. The ezafe | roja baş, bavê min, diya min | |
 | | Unit 3 · 1. Family and colours | diya min, xwişka min; sêva sor / Sêv sor e | |
@@ -172,6 +174,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Unit 4 · 1. Food | می‌خواهم / نمی‌خواهم; naan, chai; شیر = milk / lion | |
 | | Unit 4 · 2. At the restaurant | yâzdah…bist (-dah ~ '-teen'); Sizdah Bedar; lotfan; čeqadr ast?; tomans | |
 | | Unit 5 · 1. Days of the week | week starts on šanbe; do-šanbe = 'two after Saturday'; jom'e; emruz čand-šanbe ast? | |
+| | Unit 5 · 2. What time is it? | sâ'at čand ast?; se o nim = 'three and a half'; sobh, zohr, asr, šab | |
 
 İngilizce kaynaklı kurslar İngilizce konuşan öğrencinin bakış açısıyla yazıldı (İngilizce yazım alışkanlıklarının yarattığı tuzaklar, İngilizcedeki Farsça/Arapça alıntılar); Türkçe kaynaklı kursların çevirisi değildir.
 
