@@ -79,12 +79,14 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 2 · 1. Selamlaşma | سڵاو، چۆنی؟ — باشم، سوپاس; باش-م ↔ iyi-yim; بەیانیت/ئێوارەت/شەو باش (ـت = senin); بەخێربێیت, خوات لەگەڵ | |
 | | Ünite 2 · 2. Sayılar 1–10 | یەک…دە; sayı + tekil isim (سێ کچ = üç kız); سێ ≠ سێو | |
 | | Ünite 2 · 3. Tanışma | ناوت چییە؟ — ناوم ...ە/...یە; من خوێندکارم; ـم'nin iki görevi (adım / öğrenciyim) | |
+| | Ünite 3 · 1. Aile | باوک، دایک، برا، خوشک; باوکم / باوکت (ـم/ـت); ئەمە دایکمە | |
 | Arapça → İngilizce | 1. P, B, F, V | yazı yönü, büyük/küçük harf, p≠b, v≠f | |
 | | 2. Kısa ünlüler | pen/pin, bed/bad; u = /ʌ/; c = k | |
 | | 3. th, sh, ch | th = ث/ذ, sh = ش, ch; h r l w y k; sıfat isimden önce | |
 | | 4. j, q, x, z | qu = /kw/, x = /ks/; ilk okuma metni (The fox is in the box) | **26/26** |
 | | Ünite 2 · 1. Selamlaşma | Hello, How are you? — **I am fine (am atlanmaz; Arapça isim cümlesiyle karşılaştırmalı)**; tek 'you'; Good night yalnız vedada | |
 | | Ünite 2 · 2. Sayılar 1–10 | one…ten; sessiz harfler (two, eight); ikil yok: two books; 'Arap rakamları' / 'Hint rakamları' adlandırması | |
+| | Ünite 2 · 3. Tanışma | My name is ...; **I am a student (am + a; Arapçada belirsizlik edatı yok)**; my/your isimden önce | |
 | Türkçe → Arapça | 1. İlk harfler ve harekeler | üstün/esre/ötre/cezm; noktalar (ب ت ث ن ي); ث = th; Türkçedeki Arapça kelimeler | |
 | | 2. ج ح خ / د ذ ر ز | iki harf ailesi; ذ = /ð/; şedde; الْ ve وَ; dar, rical, zeytin bağlantıları | |
 | | 3. Kalın sesler | ص ض ط ظ (ince/kalın eşler), ع غ ق; sabır, tabip, ilim, kalem | |
@@ -98,6 +100,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 2 · 1. Selamlaşma | سلام، خوبی؟ — خوبم، ممنون; خوب-م ↔ iyi-yim; **sahte eş ممنون ≠ memnun**; hoş ← خوش; صبح/عصر/شب بخیر | |
 | | Ünite 2 · 2. Sayılar ve rakamlar | یک…ده; ۱–۱۰ (۴ ۵ ۶ Farsçaya özgü); düşeş, hafta ← هفت, çarşamba/perşembe; sayı + tekil isim | |
 | | Ünite 2 · 3. Tanışma | اسم شما چیست؟ — اسم من ... است; **izafe** esm-e man (yazılmaz, okunur); هستم/است; شما/تو; معلم ↔ muallim | |
+| | Ünite 3 · 1. Aile | پدر، مادر، برادر (birader), خواهر (sessiz و); مادرم = مادرِ من | |
 
 | İngilizce → Kurmancî | 3. The ezafe | roja baş, bavê min, diya min | |
 | | Unit 3 · 1. Family and colours | diya min, xwişka min; sêva sor / Sêv sor e | |

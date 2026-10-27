@@ -1,0 +1,722 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a0.u2.l3",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "التعارف: My name is ...",
+  "en": "Introductions: My name is ..."
+ },
+ "objective": {
+  "ar": "أن تعرّف بنفسك وتسأل عن الاسم بالإنجليزية، وأن تنتبه إلى أداة النكرة a / an التي لا مقابل لها في العربية، وإلى أن my / your كلمات مستقلة تأتي قبل الاسم.",
+  "en": "Introduce yourself; notice a/an (no Arabic equivalent) and that my/your are separate words before the noun."
+ },
+ "outcomes": [
+  {
+   "ar": "أقول: My name is ... وأسأل: What is your name?",
+   "en": "I can give and ask names."
+  },
+  {
+   "ar": "أقول I am a student وليس I student ولا I am student.",
+   "en": "I say 'I am a student'."
+  },
+  {
+   "ar": "أعرف أن my / your تسبق الاسم، عكس «اسمي / اسمك».",
+   "en": "my/your come before the noun."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-en.a0.u2.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.name",
+  "en.my",
+  "en.your",
+  "en.what",
+  "en.student",
+  "en.teacher",
+  "en.nicetomeetyou"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ar": "I am fine — لا تحذف am.",
+     "en": "Keep am."
+    },
+    {
+     "ar": "you واحدة للمذكر والمؤنث.",
+     "en": "One 'you'."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "ما اسمك؟",
+    "en": "What's your name?"
+   },
+   "paragraphs": [
+    {
+     "ar": "في العربية الملكية لاحقة: اسمـي، اسمـك. في الإنجليزية هي كلمة مستقلة قبل الاسم: my name (اسمي)، your name (اسمك/اسمكِ).",
+     "en": "my name = ismī; your name = ismuka/ismuki."
+    },
+    {
+     "ar": "السؤال: What is your name? (ما اسمك؟) والجواب: My name is Samir. (اسمي سمير). لاحظ is: الإنجليزية تحتاج فعل الكون هنا أيضًا.",
+     "en": "What is your name? — My name is Samir."
+    },
+    {
+     "ar": "للتعريف بالمهنة: I am a student (أنا طالب/طالبة)، I am a teacher (أنا معلّم/معلّمة). كلمة a تعني «واحد ما» وتسمّى أداة النكرة؛ العربية تعبّر عن النكرة بالتنوين فقط (طالبٌ)، أما الإنجليزية فتحتاج إلى a قبل الاسم المفرد. وتصبح an قبل الصوت المتحرك: an engineer.",
+     "en": "a/an is needed before a singular noun: I am a student."
+    },
+    {
+     "ar": "الكلمة student واحدة للطالب والطالبة، و teacher للمعلّم والمعلّمة. وعند التعارف نقول: Nice to meet you (تشرّفنا).",
+     "en": "student/teacher: no gender. Nice to meet you."
+    }
+   ],
+   "callout": {
+    "ar": "أنا طالبٌ ← I am a student (am + a)",
+    "en": "I am a student: am + a"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "en.name"
+    },
+    {
+     "entryId": "en.my"
+    },
+    {
+     "entryId": "en.your"
+    },
+    {
+     "entryId": "en.what"
+    },
+    {
+     "entryId": "en.student"
+    },
+    {
+     "entryId": "en.teacher"
+    },
+    {
+     "entryId": "en.nicetomeetyou"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "حوار التعارف",
+    "en": "Dialogue"
+   },
+   "sentences": [
+    {
+     "id": "aei.what",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "What",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is",
+       "role": "copula"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "your",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "name",
+       "role": "noun"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "ar": "ما اسمك؟",
+      "en": "What's your name?"
+     },
+     "literal": {
+      "ar": "ما يكون اسمك؟",
+      "en": "what is your name?"
+     }
+    },
+    {
+     "id": "aei.my",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "name",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is",
+       "role": "copula"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "Layla",
+       "role": "noun"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "اسمي ليلى.",
+      "en": "My name is Layla."
+     }
+    },
+    {
+     "id": "aei.student",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "am",
+       "role": "copula"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "a",
+       "role": "particle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "student",
+       "role": "noun"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "أنا طالبة.",
+      "en": "I am a student."
+     },
+     "note": {
+      "ar": "am و a كلتاهما ضرورية.",
+      "en": "Both am and a are needed."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "aei.listen.nice",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة سمعت؟",
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Nice to meet you.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Nice to meet you.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Nice to see you.",
+       "lang": "en",
+       "why": {
+        "ar": "سمعتَ meet (نلتقي لأول مرة) لا see.",
+        "en": "You heard 'meet'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "My name is Layla.",
+       "lang": "en",
+       "why": {
+        "ar": "هذه جملة أخرى.",
+        "en": "Different sentence."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Nice to meet you = تشرّفنا.",
+      "en": "Nice to meet you."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "aei.read.a",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "أي جملة صحيحة؟",
+      "en": "Which sentence is correct?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I am a teacher.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I am teacher.",
+       "lang": "en",
+       "why": {
+        "ar": "ينقصها a قبل الاسم المفرد.",
+        "en": "Missing a."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I teacher.",
+       "lang": "en",
+       "why": {
+        "ar": "ينقصها am و a.",
+        "en": "Missing am and a."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I am a teacher.",
+      "en": "I am a teacher."
+     }
+    },
+    {
+     "id": "aei.read.my",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«اسمي» بالإنجليزية:",
+      "en": "'ismī' in English:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "my name",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "name my",
+       "lang": "en",
+       "why": {
+        "ar": "my تأتي قبل الاسم.",
+        "en": "my comes first."
+       }
+      },
+      {
+       "id": "c",
+       "text": "your name",
+       "lang": "en",
+       "why": {
+        "ar": "your = اسمك.",
+        "en": "your = your."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "my name.",
+      "en": "my name."
+     }
+    },
+    {
+     "id": "aei.build.name",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب: «ما اسمك؟»",
+      "en": "Build 'What is your name?'"
+     },
+     "tiles": [
+      "name",
+      "What",
+      "your",
+      "is",
+      "my"
+     ],
+     "answers": [
+      [
+       "What",
+       "is",
+       "your",
+       "name"
+      ]
+     ],
+     "explanation": {
+      "ar": "What is your name?",
+      "en": "What is your name?"
+     },
+     "stimulus": {
+      "text": "ما اسمك؟",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "عرّف بنفسك، سجّل صوتك وقارن.",
+    "en": "Introduce yourself, record, compare."
+   },
+   "prompts": [
+    {
+     "text": "Hello! My name is Samir. I am a student. Nice to meet you.",
+     "lang": "en",
+     "translation": {
+      "ar": "مرحبًا! اسمي سمير. أنا طالب. تشرّفنا.",
+      "en": "Hello! My name is Samir. I am a student. Nice to meet you."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية",
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "aei.tt.student",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ar": "ترجم: «أنا طالب».",
+      "en": "Translate: 'I am a student'."
+     },
+     "answers": [
+      "I am a student.",
+      "I am a student",
+      "I'm a student.",
+      "I'm a student"
+     ],
+     "nearMisses": [
+      {
+       "answer": "I am student.",
+       "why": {
+        "ar": "ينقصها a.",
+        "en": "Missing a."
+       }
+      },
+      {
+       "answer": "I student.",
+       "why": {
+        "ar": "ينقصها am و a.",
+        "en": "Missing am and a."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ar": "I am a student.",
+      "en": "I am a student."
+     },
+     "stimulus": {
+      "text": "أنا طالب.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية",
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "aei.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "name",
+        "lang": "en"
+       },
+       "right": {
+        "text": "اسم",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "teacher",
+        "lang": "en"
+       },
+       "right": {
+        "text": "معلّم",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "what",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ما",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Nice to meet you",
+        "lang": "en"
+       },
+       "right": {
+        "text": "تشرّفنا",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "name، teacher، what، Nice to meet you.",
+      "en": "name, teacher, what, nice to meet you."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "aei.a.reply",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "الجواب المناسب لـ What is your name?",
+      "en": "A reply to 'What is your name?'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "My name is Omar.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I am fine.",
+       "lang": "en",
+       "why": {
+        "ar": "هذا جواب How are you?",
+        "en": "Answer to How are you?"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Nice to meet you.",
+       "lang": "en",
+       "why": {
+        "ar": "تُقال بعد التعارف.",
+        "en": "Said after names."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "My name is Omar.",
+      "en": "My name is Omar."
+     }
+    },
+    {
+     "id": "aei.a.an",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "أكمل: I am ___ engineer.",
+      "en": "Complete: I am ___ engineer."
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "an",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "a",
+       "lang": "en",
+       "why": {
+        "ar": "قبل الصوت المتحرك (e) نستعمل an.",
+        "en": "Before a vowel sound: an."
+       }
+      },
+      {
+       "id": "c",
+       "text": "—",
+       "lang": "und",
+       "why": {
+        "ar": "لا بد من أداة النكرة.",
+        "en": "An article is needed."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "an engineer.",
+      "en": "an engineer."
+     }
+    },
+    {
+     "id": "aei.a.gender",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صواب أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "لكلمة student صيغة مؤنثة خاصة مثل «طالبة».",
+      "en": "'student' has a special feminine form."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ: student للمذكر والمؤنث.",
+      "en": "False."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "What is your name? — My name is ...",
+     "en": "What is your name? — My name is ..."
+    },
+    {
+     "ar": "I am a student / a teacher — am + a",
+     "en": "am + a"
+    },
+    {
+     "ar": "my / your قبل الاسم · Nice to meet you",
+     "en": "my/your first"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Arabic explanation text should be reviewed by an Arabic-speaking English teacher; the 'I am student' error generalisation is pedagogical."
+ }
+}

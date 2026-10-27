@@ -68,10 +68,13 @@
 ## Döngü turu 13 (2026-10-27)
 - en-ar tanışma (ünite 2 tamam), ar-en ünite 2 (Arapça açıklamalı selamlaşma: 'I am fine' — am atlanmaz; sayılar: ikil yok). Ara sıra zaman aşımına düşen bileşen testlerinin süreleri artırıldı. 76 ders. Testler 158/158 + 9/9.
 
+## Döngü turu 14 (2026-10-27)
+- ar-en tanışma (a/an, ünite 2 tamam), tr-ckb ve tr-fa ünite 3 · 1 (aile). 79 ders. Testler 161/161 + 9/9.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Sıradaki turlar: (a) ar-en tanışma (ar-en.a0.u2.l3: My name is ...); tr-ckb/en-ckb/tr-fa/en-fa/tr-ar ünite 3 (aile, renkler); en-tr ve kmr-tr ünite 3 devamı; (b) A0 ünite 3 (aile, renkler) Soranî/Farsça/Arapça kurslarında; (c) kalan 19 yönden kmr-ckb ve ckb-kmr (Kürtçe lehçeler arası) ile ar-tr, fa-tr için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
+3. Sıradaki turlar: (a) tr-ckb/tr-fa renkler (u3.l2), tr-ar aile + renkler (ünite 3), en-ckb/en-fa/en-ar aile; tr-ckb/en-ckb/tr-fa/en-fa/tr-ar ünite 3 (aile, renkler); en-tr ve kmr-tr ünite 3 devamı; (b) A0 ünite 3 (aile, renkler) Soranî/Farsça/Arapça kurslarında; (c) kalan 19 yönden kmr-ckb ve ckb-kmr (Kürtçe lehçeler arası) ile ar-tr, fa-tr için A0 alfabe dersleri (önce en/ar/fa/ckb ana dilli öğrenciler için Kurmancî ve Türkçe); A0 sonrası ilk A1 üniteleri (selamlaşma, tanışma, sayılar).
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.

@@ -1,0 +1,680 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-fa.a0.u3.l1",
+ "courseId": "tr-fa",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "tr": "Aile: مادرم، پدرم",
+  "en": "Family: my mother, my father"
+ },
+ "objective": {
+  "tr": "Farsça aile kelimelerini öğrenmek ve 'annem, babam'ı iki yolla söylemek: ek (مادرم) ve izafe (مادرِ من); خواهر'deki okunmayan و'yu tanımak.",
+  "en": "Learn family words; say 'my mother' with -am or the ezafe; meet the silent و in خواهر."
+ },
+ "outcomes": [
+  {
+   "tr": "پدر، مادر، برادر، خواهر، پسر، دختر kelimelerini bilirim.",
+   "en": "I know family words."
+  },
+  {
+   "tr": "مادرم = مادرِ من = annem olduğunu bilirim.",
+   "en": "I know mâdaram = mâdar-e man."
+  },
+  {
+   "tr": "خواهر kelimesini 'xâhar' diye okurum.",
+   "en": "I read خواهر as xâhar."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-fa.a0.u2.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.pedar",
+  "fa.madar",
+  "fa.baradar",
+  "fa.xahar",
+  "fa.pesar",
+  "fa.doxtar",
+  "fa.xanevade"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "tr": "اسم من = esm-e man (izafe).",
+     "en": "ezafe."
+    },
+    {
+     "tr": "خوبم = iyi-yim: ـم = ben.",
+     "en": "ـم = I."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Annem, babam",
+    "en": "My mother, my father"
+   },
+   "paragraphs": [
+    {
+     "tr": "پدر (pedar) baba, مادر (mâdar) anne, برادر (barâdar) erkek kardeş — Türkçedeki 'birader' buradan —, خواهر (xâhar) kız kardeş, پسر (pesar) oğul, دختر (doxtar) kız, خانواده (xânevâde) aile; 'hane' kelimesi de Farsçadır.",
+     "en": "Family words; Turkish birader, hane."
+    },
+    {
+     "tr": "'Annem' iki yolla söylenir: ek ile مادرم (mâdaram — mâdar + am) ya da izafe ile مادرِ من (mâdar-e man). İkisi de doğrudur; konuşmada ek daha sık kullanılır. Türkçedeki anne-m gibi.",
+     "en": "mâdaram or mâdar-e man."
+    },
+    {
+     "tr": "خواهر'de و okunmaz: 'xâhar'. Bu و eski bir telaffuzun yazıda kalmış izidir; خواستن (istemek) gibi kelimelerde de görülür.",
+     "en": "The و in خواهر is silent."
+    },
+    {
+     "tr": "'Bu annemdir': این مادرم است (in mâdaram ast).",
+     "en": "This is my mother."
+    }
+   ],
+   "callout": {
+    "tr": "مادرم = مادرِ من = annem",
+    "en": "mâdaram = mâdar-e man"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Aile kelimeleri",
+    "en": "Family words"
+   },
+   "words": [
+    {
+     "entryId": "fa.pedar"
+    },
+    {
+     "entryId": "fa.madar"
+    },
+    {
+     "entryId": "fa.baradar",
+     "note": {
+      "tr": "Türkçe 'birader'.",
+      "en": "Turkish birader."
+     }
+    },
+    {
+     "entryId": "fa.xahar",
+     "note": {
+      "tr": "و okunmaz: xâhar.",
+      "en": "Silent و."
+     }
+    },
+    {
+     "entryId": "fa.pesar"
+    },
+    {
+     "entryId": "fa.doxtar"
+    },
+    {
+     "entryId": "fa.xanevade"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Ailemi tanıtıyorum",
+    "en": "Introducing my family"
+   },
+   "sentences": [
+    {
+     "id": "tff.madar",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "مادر",
+       "role": "noun"
+      },
+      {
+       "text": "م",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Bu annem.",
+      "en": "This is my mother."
+     }
+    },
+    {
+     "id": "tff.pedar",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "پدر",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "من",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "tr": "Bu benim babam.",
+      "en": "This is my father."
+     },
+     "note": {
+      "tr": "Okunuş: pedar-e man — izafe yazılmaz.",
+      "en": "Read pedar-e man."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "tff.listen.xahar",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "خواهر",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خواهر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "برادر",
+       "lang": "fa",
+       "why": {
+        "tr": "برادر = erkek kardeş.",
+        "en": "Brother."
+       }
+      },
+      {
+       "id": "c",
+       "text": "مادر",
+       "lang": "fa",
+       "why": {
+        "tr": "مادر = anne.",
+        "en": "Mother."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "خواهر = kız kardeş (xâhar).",
+      "en": "Sister."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "tff.read.both",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'babam' için hangisi YANLIŞ?",
+      "en": "Which is WRONG for 'my father'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "من پدر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پدرم",
+       "lang": "fa",
+       "why": {
+        "tr": "Bu doğru: pedaram.",
+        "en": "Correct."
+       }
+      },
+      {
+       "id": "c",
+       "text": "پدر من",
+       "lang": "fa",
+       "why": {
+        "tr": "Bu doğru: pedar-e man.",
+        "en": "Correct."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "من پدر 'ben baba' olur; sahip sonra gelir.",
+      "en": "Owner comes after."
+     }
+    },
+    {
+     "id": "tff.translit.xahar",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "prompt": {
+      "tr": "Okunduğu gibi Latin harfleriyle yaz.",
+      "en": "Write as pronounced."
+     },
+     "answers": [
+      "xâhar",
+      "xahar",
+      "khahar"
+     ],
+     "nearMisses": [
+      {
+       "answer": "xvâhar",
+       "why": {
+        "tr": "و okunmaz."
+       }
+      }
+     ],
+     "keyboard": [
+      "â"
+     ],
+     "explanation": {
+      "tr": "و okunmaz: xâhar.",
+      "en": "Silent و."
+     },
+     "stimulus": {
+      "text": "خواهر",
+      "lang": "fa"
+     }
+    },
+    {
+     "id": "tff.build.madaram",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "fa",
+     "prompt": {
+      "tr": "'annem' (مادرم) kelimesini yaz.",
+      "en": "Write 'my mother'."
+     },
+     "tiles": [
+      "م",
+      "ر",
+      "د",
+      "ا",
+      "م",
+      "پ"
+     ],
+     "answers": [
+      [
+       "م",
+       "ا",
+       "د",
+       "ر",
+       "م"
+      ]
+     ],
+     "explanation": {
+      "tr": "مادر + م.",
+      "en": "مادر + م."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma",
+    "en": "Speaking"
+   },
+   "intro": {
+    "tr": "Dinle, aileni tanıt ve kaydet.",
+    "en": "Introduce your family and record."
+   },
+   "prompts": [
+    {
+     "text": "این پدرم است. این مادرم است. این خواهرم است.",
+     "lang": "fa",
+     "translation": {
+      "tr": "in pedaram ast. in mâdaram ast. in xâharam ast. (Bu babam. Bu annem. Bu kız kardeşim.)",
+      "en": "This is my father, my mother, my sister."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden Farsçaya",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "tff.tt.brother",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'erkek kardeşim' hangisi?",
+      "en": "Which is 'my brother'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "برادرم",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "خواهرم",
+       "lang": "fa",
+       "why": {
+        "tr": "خواهر = kız kardeş.",
+        "en": "Sister."
+       }
+      },
+      {
+       "id": "c",
+       "text": "برادرت",
+       "lang": "fa",
+       "why": {
+        "tr": "ـت = senin.",
+        "en": "Your."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "برادر + م (birader-im).",
+      "en": "barâdaram."
+     },
+     "stimulus": {
+      "text": "erkek kardeşim",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Farsçadan Türkçeye",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "tff.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "پدر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "baba",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "دختر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "kız",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "پسر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "oğul",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "خانواده",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "aile",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "pedar, doxtar, pesar, xânevâde.",
+      "en": "father, daughter, son, family."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tff.a.birader",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Türkçedeki 'birader' hangi Farsça kelimeden gelir?",
+      "en": "Turkish 'birader' comes from…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "برادر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پدر",
+       "lang": "fa",
+       "why": {
+        "tr": "پدر = baba.",
+        "en": "Father."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دختر",
+       "lang": "fa",
+       "why": {
+        "tr": "دختر = kız.",
+        "en": "Girl."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "barâdar → birader.",
+      "en": "barâdar."
+     }
+    },
+    {
+     "id": "tff.a.silent",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "tr": "خواهر nasıl okunur?",
+      "en": "How is خواهر read?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "xâhar",
+       "lang": "fa-Latn"
+      },
+      {
+       "id": "b",
+       "text": "xvâhar",
+       "lang": "fa-Latn",
+       "why": {
+        "tr": "و okunmaz.",
+        "en": "Silent و."
+       }
+      },
+      {
+       "id": "c",
+       "text": "xuhar",
+       "lang": "fa-Latn",
+       "why": {
+        "tr": "و burada u değil, okunmaz.",
+        "en": "Not u."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "xâhar.",
+      "en": "xâhar."
+     }
+    },
+    {
+     "id": "tff.a.two-ways",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?",
+      "en": "True or false?"
+     },
+     "statement": {
+      "tr": "مادرم ve مادرِ من ikisi de 'annem' demektir.",
+      "en": "مادرم and مادرِ من both mean 'my mother'."
+     },
+     "answer": true,
+     "explanation": {
+      "tr": "Doğru: ek ya da izafe.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "tr": "پدر · مادر · برادر · خواهر · پسر · دختر · خانواده",
+     "en": "family words"
+    },
+    {
+     "tr": "مادرم = مادرِ من",
+     "en": "two ways to say 'my'"
+    },
+    {
+     "tr": "خواهر = xâhar (و okunmaz)",
+     "en": "silent و"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "خواهر'deki و'nun tarihsel açıklaması, iki iyelik yolunun kullanım sıklığı ve 'birader/hane' etimolojileri bir Farsça öğretmenince doğrulanmalı."
+ }
+}
