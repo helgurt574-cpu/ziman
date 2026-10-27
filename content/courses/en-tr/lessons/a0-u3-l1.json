@@ -1,0 +1,653 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a0.u3.l1",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Food: Ekmek istiyorum"
+ },
+ "objective": {
+  "en": "Learn food words, say what you want and don't want (istiyorum / istemiyorum), and say 'I'm hungry / thirsty' the Turkish way: acıktım, susadım."
+ },
+ "outcomes": [
+  {
+   "en": "I know ekmek, su, süt, et, peynir, yumurta, çay."
+  },
+  {
+   "en": "I can say Ekmek istiyorum. / Et istemiyorum."
+  },
+  {
+   "en": "I know Turkish says 'I got hungry' (acıktım) for 'I'm hungry'."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-tr.a0.u2.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.ekmek",
+  "tr.su",
+  "tr.sut",
+  "tr.et",
+  "tr.peynir",
+  "tr.yumurta",
+  "tr.cay",
+  "tr.istiyorum",
+  "tr.istemiyorum",
+  "tr.acim",
+  "tr.susadim"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Verb at the end: Ev mavi. Kitap var."
+    },
+    {
+     "en": "Vowel harmony: -lar / -ler."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "What would you like?"
+   },
+   "paragraphs": [
+    {
+     "en": "ekmek bread, su water, süt milk, et meat, peynir cheese, yumurta egg, çay tea."
+    },
+    {
+     "en": "'I want' = istiyorum: iste- (want) + -iyor- (now) + -um (I). The verb goes LAST: Ekmek istiyorum. = Bread I-want. You don't need 'ben' (I): the ending already says it."
+    },
+    {
+     "en": "'Not' goes INSIDE the verb as -me-: iste-me-yorum → istemiyorum (I don't want). Question: Ne istiyorsun? (What do you want?)"
+    },
+    {
+     "en": "Turkish says 'I'm hungry' with a past form: Acıktım (I got hungry), Susadım (I got thirsty). Açım (I am hungry) is also correct."
+    }
+   ],
+   "callout": {
+    "en": "Ekmek istiyorum. = I want bread. · Et istemiyorum. = I don't want meat."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Food and drink"
+   },
+   "words": [
+    {
+     "entryId": "tr.ekmek"
+    },
+    {
+     "entryId": "tr.su"
+    },
+    {
+     "entryId": "tr.sut"
+    },
+    {
+     "entryId": "tr.et"
+    },
+    {
+     "entryId": "tr.peynir"
+    },
+    {
+     "entryId": "tr.yumurta"
+    },
+    {
+     "entryId": "tr.cay"
+    },
+    {
+     "entryId": "tr.istiyorum"
+    },
+    {
+     "entryId": "tr.istemiyorum"
+    },
+    {
+     "entryId": "tr.acim"
+    },
+    {
+     "entryId": "tr.susadim"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "At breakfast"
+   },
+   "sentences": [
+    {
+     "id": "etf.ne",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ne",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "isti",
+       "role": "root"
+      },
+      {
+       "text": "yor",
+       "role": "suffix"
+      },
+      {
+       "text": "sun",
+       "role": "suffix"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "en": "What do you want?"
+     },
+     "literal": {
+      "en": "what want-now-you?"
+     }
+    },
+    {
+     "id": "etf.peynir",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Peynir",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ve",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çay",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "isti",
+       "role": "root"
+      },
+      {
+       "text": "yor",
+       "role": "suffix"
+      },
+      {
+       "text": "um",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I want cheese and tea."
+     }
+    },
+    {
+     "id": "etf.et",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Et",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "iste",
+       "role": "root"
+      },
+      {
+       "text": "me",
+       "role": "negation"
+      },
+      {
+       "text": "yor",
+       "role": "suffix"
+      },
+      {
+       "text": "um",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I don't want meat."
+     },
+     "literal": {
+      "en": "meat want-not-now-I"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "etf.listen.acik",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Acıktım.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Acıktım.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Susadım.",
+       "lang": "tr",
+       "why": {
+        "en": "Susadım = I'm thirsty."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Ekmek istiyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "That is 'I want bread'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Acıktım = I'm hungry."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "etf.read.neg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'I don't want milk.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Süt istemiyorum.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Süt istiyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "That is 'I want milk'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Süt değil istiyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "'Not' goes inside the verb: iste-me-yorum."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "istemiyorum."
+     }
+    },
+    {
+     "id": "etf.build.su",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build 'I want water.'"
+     },
+     "tiles": [
+      "istiyorum",
+      "Su",
+      "istemiyorum"
+     ],
+     "answers": [
+      [
+       "Su",
+       "istiyorum"
+      ]
+     ],
+     "explanation": {
+      "en": "Su istiyorum."
+     },
+     "stimulus": {
+      "text": "I want water.",
+      "lang": "en"
+     }
+    },
+    {
+     "id": "etf.type.egg",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write 'egg' in Turkish."
+     },
+     "answers": [
+      "yumurta"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "yumurta = egg."
+     },
+     "stimulus": {
+      "text": "egg",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say what you want for breakfast and record it."
+   },
+   "prompts": [
+    {
+     "text": "Acıktım. Ekmek, peynir ve çay istiyorum.",
+     "lang": "tr",
+     "translation": {
+      "en": "I'm hungry. I want bread, cheese and tea."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "etf.tt.tea",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Translate: 'I want tea.'"
+     },
+     "answers": [
+      "Çay istiyorum.",
+      "Çay istiyorum",
+      "Ben çay istiyorum."
+     ],
+     "nearMisses": [
+      {
+       "answer": "İstiyorum çay.",
+       "why": {
+        "en": "The verb goes last: Çay istiyorum."
+       }
+      }
+     ],
+     "keyboard": [
+      "ç",
+      "ı"
+     ],
+     "explanation": {
+      "en": "Çay istiyorum."
+     },
+     "stimulus": {
+      "text": "I want tea.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "etf.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "ekmek",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "bread",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "su",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "water",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "et",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "meat",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "peynir",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "cheese",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "bread, water, meat, cheese."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "etf.a.thirsty",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "'I'm thirsty.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Susadım.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Acıktım.",
+       "lang": "tr",
+       "why": {
+        "en": "Acıktım = I'm hungry."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Su yok.",
+       "lang": "tr",
+       "why": {
+        "en": "That means 'There is no water'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Susadım."
+     }
+    },
+    {
+     "id": "etf.a.where",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Where does 'not' (-me-) go?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "inside the verb",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "before the verb",
+       "lang": "en",
+       "why": {
+        "en": "Not as a separate word: iste-me-yorum."
+       }
+      },
+      {
+       "id": "c",
+       "text": "at the start of the sentence",
+       "lang": "en",
+       "why": {
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "istemiyorum."
+     }
+    },
+    {
+     "id": "etf.a.order",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In 'Ekmek istiyorum', the verb comes last."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: object first, verb last."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "ekmek · su · süt · et · peynir · yumurta · çay"
+    },
+    {
+     "en": "istiyorum / istemiyorum · Ne istiyorsun?"
+    },
+    {
+     "en": "Acıktım · Susadım"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "The literal glosses ('want-now-I') are simplifications; a Turkish teacher should review."
+ }
+}
