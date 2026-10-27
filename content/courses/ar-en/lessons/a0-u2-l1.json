@@ -1,0 +1,723 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a0.u2.l1",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "التحية: Hello, how are you?",
+  "en": "Greetings: Hello, how are you?"
+ },
+ "objective": {
+  "ar": "أن تُحيّي بالإنجليزية وتسأل عن الحال وتجيب وتودّع، وأن تنتبه إلى فعل الكون am / are الذي لا مقابل له في الجملة الاسمية العربية.",
+  "en": "Greet, ask how someone is, answer and say goodbye; notice am/are, which Arabic does not use."
+ },
+ "outcomes": [
+  {
+   "ar": "أقول: Hello, how are you? — I am fine, thank you.",
+   "en": "I can greet and answer."
+  },
+  {
+   "ar": "أعرف أن you واحدة للمذكر والمؤنث.",
+   "en": "I know 'you' is the same for men and women."
+  },
+  {
+   "ar": "لا أحذف am / are: I am fine وليس I fine.",
+   "en": "I don't drop am/are."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-en.a0.u1.l4"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.hello",
+  "en.hi",
+  "en.goodmorning",
+  "en.goodafternoon",
+  "en.goodevening",
+  "en.goodnight",
+  "en.howareyou",
+  "en.imfine",
+  "en.thankyou",
+  "en.yourewelcome",
+  "en.goodbye"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ar": "th في three تُنطق مثل الثاء، وفي this مثل الذال.",
+     "en": "th = ث / ذ."
+    },
+    {
+     "ar": "في الإنجليزية الصفة قبل الاسم: red bus.",
+     "en": "Adjective before noun."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "مرحبًا، كيف حالك؟",
+    "en": "Hello, how are you?"
+   },
+   "paragraphs": [
+    {
+     "ar": "Hello = مرحبًا، و Hi أكثر عفوية. للسؤال عن الحال: How are you? (كيف حالك؟). الجواب: I am fine, thank you (أنا بخير، شكرًا) أو باختصار I'm fine.",
+     "en": "Hello / Hi; How are you? — I am fine, thank you."
+    },
+    {
+     "ar": "انتبه: في العربية نقول «أنا بخير» بلا فعل، أما الإنجليزية فتحتاج دائمًا إلى فعل الكون: I am fine، You are kind. قول I fine خطأ شائع عند الناطقين بالعربية.",
+     "en": "Arabic has no verb here; English needs am/are."
+    },
+    {
+     "ar": "كلمة you واحدة للمذكر والمؤنث والجمع، فلا فرق بين «حالُكَ» و«حالُكِ»: How are you? للجميع.",
+     "en": "'you' is one word for everyone."
+    },
+    {
+     "ar": "التحية بحسب الوقت: Good morning (صباح الخير)، Good afternoon (بعد الظهر)، Good evening (مساء الخير). الصفة good تأتي قبل الاسم، عكس «صباح الخير». و Good night تُقال عند النوم أو الوداع ليلًا فقط، لا للتحية. للشكر: Thank you، والرد: You're welcome (عفوًا). للوداع: Goodbye أو Bye.",
+     "en": "Time-of-day greetings; Good night is for leaving; You're welcome replies to thanks."
+    }
+   ],
+   "callout": {
+    "ar": "أنا بخير ← I am fine (لا تنسَ am!)",
+    "en": "Don't drop 'am'."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "كلمات التحية",
+    "en": "Greeting words"
+   },
+   "words": [
+    {
+     "entryId": "en.hello"
+    },
+    {
+     "entryId": "en.hi"
+    },
+    {
+     "entryId": "en.goodmorning"
+    },
+    {
+     "entryId": "en.goodafternoon"
+    },
+    {
+     "entryId": "en.goodevening"
+    },
+    {
+     "entryId": "en.goodnight",
+     "note": {
+      "ar": "للوداع ليلًا فقط، وليست تحية لقاء.",
+      "en": "Only for leaving at night."
+     }
+    },
+    {
+     "entryId": "en.howareyou"
+    },
+    {
+     "entryId": "en.imfine"
+    },
+    {
+     "entryId": "en.thankyou"
+    },
+    {
+     "entryId": "en.yourewelcome"
+    },
+    {
+     "entryId": "en.goodbye"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "محادثة قصيرة",
+    "en": "A short dialogue"
+   },
+   "sentences": [
+    {
+     "id": "aeg.how",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "How",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "are",
+       "role": "copula"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "you",
+       "role": "subject"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "ar": "كيف حالك؟",
+      "en": "How are you?"
+     },
+     "literal": {
+      "ar": "كيف تكون أنت؟",
+      "en": "how are you?"
+     }
+    },
+    {
+     "id": "aeg.fine",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "am",
+       "role": "copula"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "fine",
+       "role": "adjective"
+      },
+      {
+       "text": ", "
+      },
+      {
+       "text": "thank you",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "أنا بخير، شكرًا.",
+      "en": "I'm fine, thanks."
+     },
+     "note": {
+      "ar": "am ضرورية هنا.",
+      "en": "'am' is required."
+     }
+    },
+    {
+     "id": "aeg.morning",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Good",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "morning",
+       "role": "time"
+      },
+      {
+       "text": "!"
+      }
+     ],
+     "translations": {
+      "ar": "صباح الخير!",
+      "en": "Good morning!"
+     },
+     "literal": {
+      "ar": "جيّد صباح",
+      "en": "good morning"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "aeg.listen.fine",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة سمعت؟",
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "I am fine, thank you.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I am fine, thank you.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I am fine, thank you very much.",
+       "lang": "en",
+       "why": {
+        "ar": "سمعتَ الجملة دون very much.",
+        "en": "No 'very much'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "How are you?",
+       "lang": "en",
+       "why": {
+        "ar": "هذا السؤال لا الجواب.",
+        "en": "That is the question."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I am fine, thank you = أنا بخير، شكرًا.",
+      "en": "I am fine, thank you."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "aeg.read.am",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "أي جملة صحيحة؟",
+      "en": "Which sentence is correct?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I am fine.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I fine.",
+       "lang": "en",
+       "why": {
+        "ar": "ينقصها فعل الكون am.",
+        "en": "Missing 'am'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I is fine.",
+       "lang": "en",
+       "why": {
+        "ar": "مع I نستعمل am لا is.",
+        "en": "With I use am."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I am fine.",
+      "en": "I am fine."
+     }
+    },
+    {
+     "id": "aeg.read.night",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "قابلتَ صديقًا في الثامنة مساءً. ماذا تقول؟",
+      "en": "You meet a friend at 8 p.m. You say…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Good evening!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Good night!",
+       "lang": "en",
+       "why": {
+        "ar": "Good night للوداع ليلًا، لا للقاء.",
+        "en": "Good night is for leaving."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Good morning!",
+       "lang": "en",
+       "why": {
+        "ar": "هذه للصباح.",
+        "en": "Morning only."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Good evening = مساء الخير.",
+      "en": "Good evening."
+     }
+    },
+    {
+     "id": "aeg.build.how",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب: «كيف حالك؟»",
+      "en": "Build 'How are you?'"
+     },
+     "tiles": [
+      "you",
+      "How",
+      "are",
+      "is"
+     ],
+     "answers": [
+      [
+       "How",
+       "are",
+       "you"
+      ]
+     ],
+     "explanation": {
+      "ar": "How are you? — مع you نستعمل are.",
+      "en": "With you: are."
+     },
+     "stimulus": {
+      "text": "كيف حالك؟",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "استمع، سجّل صوتك، وقارن.",
+    "en": "Listen, record, compare."
+   },
+   "prompts": [
+    {
+     "text": "Hello! How are you? — I am fine, thank you.",
+     "lang": "en",
+     "translation": {
+      "ar": "مرحبًا! كيف حالك؟ — أنا بخير، شكرًا.",
+      "en": "Hello! How are you? — I'm fine, thanks."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية",
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "aeg.tt.fine",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ar": "ترجم: «أنا بخير».",
+      "en": "Translate: 'I am fine'."
+     },
+     "answers": [
+      "I am fine.",
+      "I am fine",
+      "I'm fine.",
+      "I'm fine"
+     ],
+     "nearMisses": [
+      {
+       "answer": "I fine.",
+       "why": {
+        "ar": "ينقصها am.",
+        "en": "Missing am."
+       }
+      },
+      {
+       "answer": "I fine",
+       "why": {
+        "ar": "ينقصها am.",
+        "en": "Missing am."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ar": "I am fine — لا تنسَ am.",
+      "en": "I am fine."
+     },
+     "stimulus": {
+      "text": "أنا بخير.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية",
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "aeg.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Goodbye",
+        "lang": "en"
+       },
+       "right": {
+        "text": "مع السلامة",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Thank you",
+        "lang": "en"
+       },
+       "right": {
+        "text": "شكرًا",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "You're welcome",
+        "lang": "en"
+       },
+       "right": {
+        "text": "عفوًا",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Good morning",
+        "lang": "en"
+       },
+       "right": {
+        "text": "صباح الخير",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "Goodbye، Thank you، You're welcome، Good morning.",
+      "en": "goodbye, thanks, you're welcome, good morning."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "aeg.a.reply",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "قال لك أحدهم Thank you. بماذا تردّ؟",
+      "en": "Someone says 'Thank you'. You say…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "You're welcome.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Good night.",
+       "lang": "en",
+       "why": {
+        "ar": "هذه للوداع ليلًا.",
+        "en": "For leaving at night."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I am fine.",
+       "lang": "en",
+       "why": {
+        "ar": "هذا جواب How are you?",
+        "en": "Answer to How are you?"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "You're welcome = عفوًا.",
+      "en": "You're welcome."
+     }
+    },
+    {
+     "id": "aeg.a.you",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "كيف تسأل امرأةً عن حالها؟",
+      "en": "How do you ask a woman how she is?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "How are you?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "How are you (f)?",
+       "lang": "en",
+       "why": {
+        "ar": "لا توجد صيغة مؤنثة لـ you.",
+        "en": "No feminine 'you'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "How is you?",
+       "lang": "en",
+       "why": {
+        "ar": "مع you نستعمل are.",
+        "en": "With you: are."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "How are you? للجميع.",
+      "en": "Same for everyone."
+     }
+    },
+    {
+     "id": "aeg.a.am",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صواب أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "يمكن حذف am في الإنجليزية كما نحذف الفعل في «أنا بخير».",
+      "en": "You can drop 'am' in English as Arabic does."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ: I am fine — am ضرورية.",
+      "en": "False: 'am' is required."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "Hello · How are you? · I am fine, thank you",
+     "en": "greetings"
+    },
+    {
+     "ar": "Good morning / afternoon / evening · Good night للوداع",
+     "en": "times of day"
+    },
+    {
+     "ar": "you واحدة للجميع · لا تحذف am / are",
+     "en": "one 'you'; keep am/are"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Arabic explanation text (MSA) should be reviewed by an Arabic-speaking English teacher; the 'I fine' error claim and Good night usage note are pedagogical generalisations."
+ }
+}

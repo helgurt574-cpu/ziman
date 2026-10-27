@@ -1,0 +1,659 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a0.u2.l2",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "الأعداد 1–10",
+  "en": "Numbers 1–10"
+ },
+ "objective": {
+  "ar": "أن تعدّ من 1 إلى 10 بالإنجليزية، وتنطق الحروف الصامتة (two, eight)، وتعرف أن الاسم بعد العدد 2 فما فوق يكون جمعًا ولا يوجد مثنّى.",
+  "en": "Count 1–10, handle silent letters, and use the plural after 2 (no dual)."
+ },
+ "outcomes": [
+  {
+   "ar": "أعدّ من one إلى ten.",
+   "en": "I can count to ten."
+  },
+  {
+   "ar": "أعرف أن w في two و gh في eight لا تُنطقان.",
+   "en": "I know the silent letters."
+  },
+  {
+   "ar": "أقول two books (لا يوجد مثنى مثل «كتابان»).",
+   "en": "I say two books."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-en.a0.u2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.num.1",
+  "en.num.2",
+  "en.three",
+  "en.num.4",
+  "en.num.5",
+  "en.num.6",
+  "en.num.7",
+  "en.num.8",
+  "en.num.9",
+  "en.num.10"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدرس السابق",
+    "en": "From the last lesson"
+   },
+   "points": [
+    {
+     "ar": "I am fine, thank you.",
+     "en": "I am fine, thank you."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "من واحد إلى عشرة",
+    "en": "One to ten"
+   },
+   "paragraphs": [
+    {
+     "ar": "one 1 · two 2 · three 3 · four 4 · five 5 · six 6 · seven 7 · eight 8 · nine 9 · ten 10.",
+     "en": "1–10."
+    },
+    {
+     "ar": "بعض الحروف لا تُنطق: two تُنطق «تو» (w صامتة)، eight تُنطق «إيت» (gh صامتة)، و one تبدأ بصوت «و»: «وَن».",
+     "en": "Silent letters: two, eight; one = 'wun'."
+    },
+    {
+     "ar": "الأرقام 1 2 3 التي يستعملها الإنجليز تُسمّى في أوروبا «الأرقام العربية»، بينما نسمّي ١ ٢ ٣ في المشرق «الأرقام الهندية»؛ وكلاهما من أصل هندي. وتُقرأ الأعداد من اليسار إلى اليمين في اللغتين.",
+     "en": "Western digits = 'Arabic numerals' in Europe; ١٢٣ are called 'Hindi numerals' in the Arab East."
+    },
+    {
+     "ar": "في العربية: كتاب، كتابان، ثلاثة كتب. أما الإنجليزية فليس فيها مثنّى: a book، two books، three books — الجمع يبدأ من اثنين، ويُصنع غالبًا بإضافة s.",
+     "en": "No dual: one book, two books."
+    }
+   ],
+   "callout": {
+    "ar": "كتابان ← two books (لا مثنّى في الإنجليزية)",
+    "en": "two books — no dual"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الأعداد",
+    "en": "Numbers"
+   },
+   "words": [
+    {
+     "entryId": "en.num.1"
+    },
+    {
+     "entryId": "en.num.2",
+     "note": {
+      "ar": "w لا تُنطق.",
+      "en": "Silent w."
+     }
+    },
+    {
+     "entryId": "en.three"
+    },
+    {
+     "entryId": "en.num.4"
+    },
+    {
+     "entryId": "en.num.5"
+    },
+    {
+     "entryId": "en.num.6"
+    },
+    {
+     "entryId": "en.num.7"
+    },
+    {
+     "entryId": "en.num.8",
+     "note": {
+      "ar": "gh لا تُنطق.",
+      "en": "Silent gh."
+     }
+    },
+    {
+     "entryId": "en.num.9"
+    },
+    {
+     "entryId": "en.num.10"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "عدد + اسم",
+    "en": "Number + noun"
+   },
+   "sentences": [
+    {
+     "id": "aen.two-books",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "two",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "book",
+       "role": "root"
+      },
+      {
+       "text": "s",
+       "role": "suffix"
+      }
+     ],
+     "translations": {
+      "ar": "كتابان",
+      "en": "two books"
+     },
+     "note": {
+      "ar": "جمع بـ s، لا مثنّى.",
+      "en": "Plural -s."
+     }
+    },
+    {
+     "id": "aen.three-cats",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "three",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "dog",
+       "role": "root"
+      },
+      {
+       "text": "s",
+       "role": "suffix"
+      }
+     ],
+     "translations": {
+      "ar": "ثلاثة كلاب",
+      "en": "three dogs"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "aen.listen.eight",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي عدد؟",
+      "en": "Listen. Which number?"
+     },
+     "audio": {
+      "text": "eight",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "eight",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "eighty",
+       "lang": "en",
+       "why": {
+        "ar": "eighty = ثمانون.",
+        "en": "80."
+       }
+      },
+      {
+       "id": "c",
+       "text": "nine",
+       "lang": "en",
+       "why": {
+        "ar": "nine = تسعة.",
+        "en": "Nine."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "eight = ثمانية.",
+      "en": "eight."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "aen.read.two",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "ar": "كيف تُنطق two؟",
+      "en": "How is 'two' pronounced?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "«تو» — w صامتة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "«توو» بواو واضحة",
+       "lang": "ar",
+       "why": {
+        "ar": "w لا تُنطق.",
+        "en": "w is silent."
+       }
+      },
+      {
+       "id": "c",
+       "text": "«تْوِي»",
+       "lang": "ar",
+       "why": {
+        "ar": "لا.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "two = /tuː/.",
+      "en": "/tuː/."
+     }
+    },
+    {
+     "id": "aen.type.seven",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "transcribe",
+     "lang": "en",
+     "prompt": {
+      "ar": "اكتب العدد 7 بالحروف الإنجليزية.",
+      "en": "Write 7 in words."
+     },
+     "answers": [
+      "seven"
+     ],
+     "nearMisses": [
+      {
+       "answer": "sevin",
+       "why": {
+        "ar": "التهجئة: seven."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ar": "seven = سبعة.",
+      "en": "seven."
+     },
+     "stimulus": {
+      "text": "7",
+      "lang": "und"
+     }
+    },
+    {
+     "id": "aen.build.books",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب: «ثلاثة كتب»",
+      "en": "Build 'three books'."
+     },
+     "tiles": [
+      "books",
+      "three",
+      "book"
+     ],
+     "answers": [
+      [
+       "three",
+       "books"
+      ]
+     ],
+     "explanation": {
+      "ar": "three + books (جمع).",
+      "en": "three books."
+     },
+     "stimulus": {
+      "text": "ثلاثة كتب",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "استمع وعُدّ من 1 إلى 10 وسجّل صوتك.",
+    "en": "Count to ten and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "one, two, three, four, five, six, seven, eight, nine, ten",
+     "lang": "en",
+     "translation": {
+      "ar": "واحد … عشرة",
+      "en": "1–10"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية",
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "aen.tt.two",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "«كتابان» بالإنجليزية:",
+      "en": "'kitābān' in English:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "two books",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "two book",
+       "lang": "en",
+       "why": {
+        "ar": "بعد two يكون الاسم جمعًا: books.",
+        "en": "Plural after two."
+       }
+      },
+      {
+       "id": "c",
+       "text": "a books",
+       "lang": "en",
+       "why": {
+        "ar": "a للمفرد فقط.",
+        "en": "a is singular."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "two books.",
+      "en": "two books."
+     },
+     "stimulus": {
+      "text": "كتابان",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية",
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "aen.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "four",
+        "lang": "en"
+       },
+       "right": {
+        "text": "أربعة",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "six",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ستة",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "nine",
+        "lang": "en"
+       },
+       "right": {
+        "text": "تسعة",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "ten",
+        "lang": "en"
+       },
+       "right": {
+        "text": "عشرة",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "4، 6، 9، 10.",
+      "en": "4, 6, 9, 10."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "aen.a.five",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "أي كلمة تعني 5؟",
+      "en": "Which is 5?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "five",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "four",
+       "lang": "en",
+       "why": {
+        "ar": "four = 4.",
+        "en": "4."
+       }
+      },
+      {
+       "id": "c",
+       "text": "fine",
+       "lang": "en",
+       "why": {
+        "ar": "fine = بخير.",
+        "en": "fine = well."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "five = 5.",
+      "en": "five."
+     }
+    },
+    {
+     "id": "aen.a.silent",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "ar": "في أي كلمة حروف صامتة gh؟",
+      "en": "Which word has a silent gh?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "eight",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "seven",
+       "lang": "en",
+       "why": {
+        "ar": "لا حروف صامتة.",
+        "en": "None."
+       }
+      },
+      {
+       "id": "c",
+       "text": "six",
+       "lang": "en",
+       "why": {
+        "ar": "لا حروف صامتة.",
+        "en": "None."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "eight = /eɪt/.",
+      "en": "eight."
+     }
+    },
+    {
+     "id": "aen.a.dual",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صواب أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "في الإنجليزية صيغة مثنّى خاصة مثل «كتابان».",
+      "en": "English has a dual form like Arabic kitābān."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ: two books — جمع عادي.",
+      "en": "False."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "one two three four five six seven eight nine ten",
+     "en": "1–10"
+    },
+    {
+     "ar": "two و eight: حروف صامتة",
+     "en": "silent letters"
+    },
+    {
+     "ar": "لا مثنّى: two books",
+     "en": "no dual"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Arabic explanation text and the 'Hindi numerals' naming note should be reviewed by an Arabic-speaking teacher."
+ }
+}

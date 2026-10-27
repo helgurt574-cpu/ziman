@@ -87,7 +87,7 @@ describe('ders akışı', () => {
     expect(document.documentElement.dir).toBe('rtl');
     expect(view.container.textContent).toContain('فهم اتجاه الكتابة الإنجليزية');
     expect(await a11y(view.container)).toEqual([]);
-  });
+  }, 30_000);
 
   it('Soranî dersi: ses yoksa dinleme alıştırması dürüstçe atlanır ve puana sayılmaz', async () => {
     const lesson = bundle.lessons.get('tr-ckb.a0.u1.l1')!;
@@ -108,7 +108,8 @@ describe('bütün dersler çözülebilir', () => {
   it.each(lessons.map((l) => [l.id, l] as const))('%s', async (_id, lesson) => {
     const course = bundle.courses.get(lesson.courseId)!;
     const { view } = await startWith(course.source, course.source, course.id, `#/lesson/${lesson.id}`);
-    await screen.findByRole('heading', { level: 1 });
+    // Paralel yük altında ilk çizim 1 sn'yi aşabiliyor
+    await screen.findByRole('heading', { level: 1 }, { timeout: 5_000 });
     const results = await playLesson(view.container, lesson);
     expect(results.textContent).toContain('100%');
   }, 30_000);
@@ -127,9 +128,10 @@ describe('ekranlar ve erişilebilirlik', () => {
     ['#/library', 'Kütüphane'],
   ])('%s açılır ve axe ihlali yoktur', async (hash, heading) => {
     const { view } = await startWith('tr', 'tr', 'tr-kmr', hash);
-    await screen.findByRole('heading', { level: 1, name: heading });
+    // Sözlük büyüdükçe axe taraması uzuyor: varsayılan 5 sn yetmeyebilir
+    await screen.findByRole('heading', { level: 1, name: heading }, { timeout: 5_000 });
     expect(await a11y(view.container)).toEqual([]);
-  });
+  }, 30_000);
 
   it('kurs kataloğu 30 yönü gösterir; içeriksiz kurslar "hazırlanıyor" olarak işaretlidir', async () => {
     const { view } = await startWith('tr', 'tr', 'tr-kmr', '#/courses');

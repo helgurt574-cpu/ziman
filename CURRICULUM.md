@@ -83,6 +83,8 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | 2. Kısa ünlüler | pen/pin, bed/bad; u = /ʌ/; c = k | |
 | | 3. th, sh, ch | th = ث/ذ, sh = ش, ch; h r l w y k; sıfat isimden önce | |
 | | 4. j, q, x, z | qu = /kw/, x = /ks/; ilk okuma metni (The fox is in the box) | **26/26** |
+| | Ünite 2 · 1. Selamlaşma | Hello, How are you? — **I am fine (am atlanmaz; Arapça isim cümlesiyle karşılaştırmalı)**; tek 'you'; Good night yalnız vedada | |
+| | Ünite 2 · 2. Sayılar 1–10 | one…ten; sessiz harfler (two, eight); ikil yok: two books; 'Arap rakamları' / 'Hint rakamları' adlandırması | |
 | Türkçe → Arapça | 1. İlk harfler ve harekeler | üstün/esre/ötre/cezm; noktalar (ب ت ث ن ي); ث = th; Türkçedeki Arapça kelimeler | |
 | | 2. ج ح خ / د ذ ر ز | iki harf ailesi; ذ = /ð/; şedde; الْ ve وَ; dar, rical, zeytin bağlantıları | |
 | | 3. Kalın sesler | ص ض ط ظ (ince/kalın eşler), ع غ ق; sabır, tabip, ilim, kalem | |
@@ -113,6 +115,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Unit 2 · 3. Introductions | ناوت چییە؟ — ناوم ...ە/...یە; ـم = my / I am (English order mirrored) | |
 | İngilizce → Arapça | 1–4 | harekeler; ج ح خ / د ذ ر ز (ذ = 'this'); kalın sesler; hemze, ة, güneş/ay harfleri (algebra, as-salāmu ʿalaykum) | **33/33** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | ḥāluka/ḥāluki; call-and-reply greetings; ٠–٩ and 'Arabic numerals'; plural after 3–10, dual -āni | |
+| | Unit 2 · 3. Introductions | mā smuka/smuki? — ismī ...; no 'am/is' in the present (anā ṭālibun); m/f nouns | |
 | İngilizce → Farsça | 1–3 | yazılmayan kısa ünlüler, pajamas; چ ژ گ, شاه/checkmate, bazaar; aynı sesi yazan harfler | **32/32** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | خوب-م ↔ 'I am'; noun-first greetings; haft ~ hepta, dah ~ decem; ۱–۱۰ | |
 | | Unit 2 · 3. Introductions | اسم شما چیست؟ — اسم من ... است; ezafe esm-e man; verb last; شما/تو | |
