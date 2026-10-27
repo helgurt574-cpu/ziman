@@ -1,0 +1,558 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-en.a0.u3.l1",
+ "courseId": "ckb-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ckb": "My family: خێزان؛ he و she"
+ },
+ "objective": {
+  "ckb": "ئەندامانی خێزان؛ This is my …؛ ئینگلیزی بۆ «ئەو» دوو وشەی هەیە: he (پیاو) و she (ئافرەت)."
+ },
+ "outcomes": [
+  {
+   "ckb": "ئەندامانی خێزانم دەناسێنم."
+  },
+  {
+   "ckb": "This is my mother. دەڵێم."
+  },
+  {
+   "ckb": "بۆ پیاو he و بۆ ئافرەت she بەکاردێنم."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "ckb-en.a0.u2.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.family",
+  "en.mother",
+  "en.father",
+  "en.brother",
+  "en.sister",
+  "en.son",
+  "en.daughter",
+  "en.this",
+  "en.my"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "my = ـم، your = ـت."
+    },
+    {
+     "ckb": "th: this، mother."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "خێزان"
+   },
+   "paragraphs": [
+    {
+     "ckb": "mother (دایک)، father (باوک)، brother (برا)، sister (خوشک)، son (کوڕ)، daughter (کچ)، family (خێزان)."
+    },
+    {
+     "ckb": "کوردی بۆ پیاو و ئافرەت یەک وشە بەکاردێنێت: «ئەو». ئینگلیزی جیایان دەکاتەوە: he = ئەو (پیاو)، she = ئەو (ئافرەت). This is my brother. He is a teacher. — This is my sister. She is a student."
+    },
+    {
+     "ckb": "کوردی مام/خاڵ و پوور/مەتی جیا دەکاتەوە؛ ئینگلیزی نا: uncle (مام و خاڵ)، aunt (پوور و مەتی)."
+    }
+   ],
+   "callout": {
+    "ckb": "ئەمە خوشکمە. ئەو خوێندکارە. → This is my sister. SHE is a student."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "خێزان"
+   },
+   "words": [
+    {
+     "entryId": "en.family"
+    },
+    {
+     "entryId": "en.mother"
+    },
+    {
+     "entryId": "en.father"
+    },
+    {
+     "entryId": "en.brother"
+    },
+    {
+     "entryId": "en.sister"
+    },
+    {
+     "entryId": "en.son"
+    },
+    {
+     "entryId": "en.daughter"
+    },
+    {
+     "entryId": "en.this"
+    },
+    {
+     "entryId": "en.my"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "نموونەکان"
+   },
+   "sentences": [
+    {
+     "id": "ckben.u3l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "This is my family."
+      }
+     ],
+     "translations": {
+      "ckb": "ئەمە خێزانەکەمە."
+     }
+    },
+    {
+     "id": "ckben.u3l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "This is my sister. She is a student."
+      }
+     ],
+     "translations": {
+      "ckb": "ئەمە خوشکمە. ئەو خوێندکارە."
+     }
+    },
+    {
+     "id": "ckben.u3l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "This is my father. He is a teacher."
+      }
+     ],
+     "translations": {
+      "ckb": "ئەمە باوکمە. ئەو مامۆستایە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "ckben.u3l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کامەیە؟"
+     },
+     "audio": {
+      "text": "She is my sister.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "She is my sister.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "He is my brother.",
+       "lang": "en",
+       "why": {
+        "ckb": "he و brother: پیاو."
+       }
+      },
+      {
+       "id": "c",
+       "text": "She is my mother.",
+       "lang": "en",
+       "why": {
+        "ckb": "mother = دایک."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "ئەو خوشکمە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "ckben.u3l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«ئەمە دایکمە. ئەو مامۆستایە.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "This is my mother. She is a teacher.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "This is my mother. He is a teacher.",
+       "lang": "en",
+       "why": {
+        "ckb": "بۆ ئافرەت she."
+       }
+      },
+      {
+       "id": "c",
+       "text": "This is mother my. She is teacher.",
+       "lang": "en",
+       "why": {
+        "ckb": "my پێش ناو و a پێش teacher."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "she بۆ ئافرەت."
+     }
+    },
+    {
+     "id": "ckben.u3l1.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ckb": "«ئەمە باوکمە.» دروست بکە."
+     },
+     "tiles": [
+      "This",
+      "is",
+      "my",
+      "father.",
+      "mother."
+     ],
+     "answers": [
+      [
+       "This",
+       "is",
+       "my",
+       "father."
+      ]
+     ],
+     "explanation": {
+      "ckb": "This is my father."
+     },
+     "stimulus": {
+      "text": "ئەمە باوکمە.",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "سێ کەس لە خێزانەکەت بناسێنە."
+   },
+   "prompts": [
+    {
+     "text": "This is my mother. She is a teacher.",
+     "lang": "en",
+     "translation": {
+      "ckb": "ئەمە دایکمە. ئەو مامۆستایە."
+     }
+    },
+    {
+     "text": "This is my brother.",
+     "lang": "en",
+     "translation": {
+      "ckb": "ئەمە برامە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە کوردییەوە بۆ ئینگلیزی"
+   },
+   "exercises": [
+    {
+     "id": "ckben.u3l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ckb": "«ئەو (ئافرەت) خوێندکارە.» بنووسە."
+     },
+     "answers": [
+      "She is a student.",
+      "She is a student",
+      "She's a student.",
+      "She's a student"
+     ],
+     "nearMisses": [
+      {
+       "answer": "He is a student.",
+       "why": {
+        "ckb": "بۆ ئافرەت she."
+       }
+      },
+      {
+       "answer": "She is student.",
+       "why": {
+        "ckb": "a پێش student."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "She is a student."
+     },
+     "stimulus": {
+      "text": "ئەو (ئافرەت) خوێندکارە.",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە ئینگلیزییەوە بۆ کوردی"
+   },
+   "exercises": [
+    {
+     "id": "ckben.u3l1.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "father",
+        "lang": "en"
+       },
+       "right": {
+        "text": "باوک",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "son",
+        "lang": "en"
+       },
+       "right": {
+        "text": "کوڕ",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "brother",
+        "lang": "en"
+       },
+       "right": {
+        "text": "برا",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "daughter",
+        "lang": "en"
+       },
+       "right": {
+        "text": "کچ",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "father = باوک، son = کوڕ، brother = برا، daughter = کچ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ckben.u3l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "بۆ دایک کام جێناو؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "she",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "he",
+       "lang": "en",
+       "why": {
+        "ckb": "he بۆ پیاو."
+       }
+      },
+      {
+       "id": "c",
+       "text": "it",
+       "lang": "en",
+       "why": {
+        "ckb": "it بۆ شت و ئاژەڵ."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "she."
+     }
+    },
+    {
+     "id": "ckben.u3l1.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کامەیە؟"
+     },
+     "audio": {
+      "text": "This is my father.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "This is my father.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "This is my mother.",
+       "lang": "en",
+       "why": {
+        "ckb": "mother = دایک."
+       }
+      },
+      {
+       "id": "c",
+       "text": "This is my brother.",
+       "lang": "en",
+       "why": {
+        "ckb": "brother = برا."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "ئەمە باوکمە."
+     }
+    },
+    {
+     "id": "ckben.u3l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟"
+     },
+     "statement": {
+      "ckb": "ئینگلیزیش وەک کوردی بۆ پیاو و ئافرەت یەک جێناوی هەیە."
+     },
+     "answer": false,
+     "explanation": {
+      "ckb": "هەڵەیە: he و she."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە"
+   },
+   "points": [
+    {
+     "ckb": "mother، father، brother، sister، son، daughter."
+    },
+    {
+     "ckb": "This is my …"
+    },
+    {
+     "ckb": "he = پیاو، she = ئافرەت."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Soranî açıklamalar (yazım, terimler) bir Soranî öğretmenince; İngilizce telaffuz tarifleri ve Soranî karşılaştırmalar bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

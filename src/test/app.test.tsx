@@ -7,7 +7,7 @@ import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/re
 import axe from 'axe-core';
 import App from '../App';
 import { ZimanDB, db, useDatabase } from '../db/db';
-import { createProfile, enroll } from '../db/repo';
+import { createProfile, enroll, saveSetting } from '../db/repo';
 import { loadBuiltinContent } from '../content/builtin';
 import { playLesson } from './lessonBot';
 
@@ -108,8 +108,9 @@ describe('ders akışı', () => {
     await waitFor(async () => expect((await db.lessonProgress.get(`${p.id}:${lesson.id}`))?.bestScore).toBe(0), { timeout: 5_000 });
   }, 30_000);
 
-  // Soranî artık RegaLabs sesine sahip; sesi olmayan dil olarak Arapça kullanılır
-  it('Arapça dersi: ses yoksa dinleme alıştırması dürüstçe atlanır ve puana sayılmaz', async () => {
+  // Her dilin artık bir yapay sesi var; ses yokluğu, yapay ses kapatılınca anadili kaydı olmayan derste sınanır
+  it('yapay ses kapalıyken anadili kaydı olmayan derste dinleme dürüstçe atlanır ve puana sayılmaz', async () => {
+    await saveSetting('syntheticAudio', false);
     const lesson = bundle.lessons.get('tr-ar.a0.u2.l1')!;
     const { view } = await startWith('tr', 'tr', 'tr-ar', `#/lesson/${lesson.id}`);
     await screen.findByRole('heading', { level: 1 });
@@ -149,17 +150,17 @@ describe('ekranlar ve erişilebilirlik', () => {
   ])('%s açılır ve axe ihlali yoktur', async (hash, heading) => {
     const { view } = await startWith('tr', 'tr', 'tr-kmr', hash);
     // Sözlük büyüdükçe axe taraması uzuyor: varsayılan 5 sn yetmeyebilir
-    await screen.findByRole('heading', { level: 1, name: heading }, { timeout: 5_000 });
+    await screen.findByRole('heading', { level: 1, name: heading }, { timeout: 15_000 });
     expect(await a11y(view.container)).toEqual([]);
-  }, 30_000);
+  }, 90_000);
 
   it('kurs kataloğu 30 yönü gösterir; içeriksiz kurslar "hazırlanıyor" olarak işaretlidir', async () => {
     const { view } = await startWith('tr', 'tr', 'tr-kmr', '#/courses');
     await screen.findByRole('heading', { name: 'Bütün kurslar' });
     const cells = view.container.querySelectorAll('.pair-cell');
     expect(cells).toHaveLength(30);
-    expect(view.container.querySelectorAll('.pair-cell.available')).toHaveLength(15);
-    expect(view.container.querySelectorAll('.pair-cell.planned')).toHaveLength(15);
+    expect(view.container.querySelectorAll('.pair-cell.available')).toHaveLength(22);
+    expect(view.container.querySelectorAll('.pair-cell.planned')).toHaveLength(8);
   });
 
   it('içeriği olmayan seviyeler tamamlanmış gibi gösterilmez', async () => {

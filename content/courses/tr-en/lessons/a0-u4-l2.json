@@ -1,0 +1,549 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a0.u4.l2",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "tr": "At the café: kafede"
+ },
+ "objective": {
+  "tr": "Kafede sipariş vermek ve hesap istemek: Can I have …, please? / How much is it? / The bill, please. Acıktım, susadım demek (I'm hungry / thirsty)."
+ },
+ "outcomes": [
+  {
+   "tr": "I'm hungry. I'm thirsty. derim."
+  },
+  {
+   "tr": "Can I have a cup of tea, please? diye sipariş veririm."
+  },
+  {
+   "tr": "The bill, please. diye hesabı isterim."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-en.a0.u4.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.hungry",
+  "en.thirsty",
+  "en.cup",
+  "en.bill",
+  "en.howmuch",
+  "en.drink",
+  "en.eat",
+  "en.thankyou"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "I want …, please."
+    },
+    {
+     "tr": "an egg; water (sayılamayan)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Kafede"
+   },
+   "paragraphs": [
+    {
+     "tr": "Türkçede 'acıktım' bir fiildir; İngilizcede 'aç olmak' denir: I'm hungry. (Açım.) I'm thirsty. (Susadım.) 'I hungry' denmez, am gerekir."
+    },
+    {
+     "tr": "Kibar sipariş: Can I have a cup of tea, please? (Bir fincan çay alabilir miyim?) Garson: Anything else? (Başka bir şey?) — No, thank you."
+    },
+    {
+     "tr": "Ödeme: How much is it? (Ne kadar?) — The bill, please. (Hesap lütfen.) Amerikan İngilizcesinde the check."
+    }
+   ],
+   "callout": {
+    "tr": "please İngilizcede çok sık kullanılır; Türkçede söylenmeyen yerlerde bile eklenir. Eklememek kaba duyulabilir."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kafe kelimeleri"
+   },
+   "words": [
+    {
+     "entryId": "en.hungry"
+    },
+    {
+     "entryId": "en.thirsty"
+    },
+    {
+     "entryId": "en.cup"
+    },
+    {
+     "entryId": "en.bill"
+    },
+    {
+     "entryId": "en.howmuch"
+    },
+    {
+     "entryId": "en.drink"
+    },
+    {
+     "entryId": "en.eat"
+    },
+    {
+     "entryId": "en.thankyou"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "tren.u4l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I'm hungry and thirsty."
+      }
+     ],
+     "translations": {
+      "tr": "Acıktım ve susadım."
+     },
+     "literal": {
+      "tr": "Ben açım ve susuzum."
+     }
+    },
+    {
+     "id": "tren.u4l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Can I have a cup of tea, please?"
+      }
+     ],
+     "translations": {
+      "tr": "Bir fincan çay alabilir miyim?"
+     }
+    },
+    {
+     "id": "tren.u4l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The bill, please."
+      }
+     ],
+     "translations": {
+      "tr": "Hesap, lütfen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "tren.u4l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangisi?"
+     },
+     "audio": {
+      "text": "I'm thirsty.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I'm thirsty.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I'm hungry.",
+       "lang": "en",
+       "why": {
+        "tr": "hungry = aç."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I'm thirty.",
+       "lang": "en",
+       "why": {
+        "tr": "thirty = otuz (yaşındayım); thirsty'de s var."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "I'm thirsty. = Susadım."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "tren.u4l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'Acıktım.' hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I'm hungry.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I hungry.",
+       "lang": "en",
+       "why": {
+        "tr": "am gerekli: I'm hungry."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I hungried.",
+       "lang": "en",
+       "why": {
+        "tr": "hungry bir sıfattır, fiil değil."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "I'm hungry."
+     }
+    },
+    {
+     "id": "tren.u4l2.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "'Hesap, lütfen.' cümlesini kur."
+     },
+     "tiles": [
+      "The",
+      "bill,",
+      "please.",
+      "eat"
+     ],
+     "answers": [
+      [
+       "The",
+       "bill,",
+       "please."
+      ]
+     ],
+     "explanation": {
+      "tr": "The bill, please."
+     },
+     "stimulus": {
+      "text": "Hesap, lütfen.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kafede sipariş ver ve hesabı iste."
+   },
+   "prompts": [
+    {
+     "text": "Can I have a cup of tea, please?",
+     "lang": "en",
+     "translation": {
+      "tr": "Bir fincan çay alabilir miyim?"
+     }
+    },
+    {
+     "text": "The bill, please. Thank you!",
+     "lang": "en",
+     "translation": {
+      "tr": "Hesap lütfen. Teşekkürler!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden İngilizceye"
+   },
+   "exercises": [
+    {
+     "id": "tren.u4l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'Susadım.'"
+     },
+     "answers": [
+      "I'm thirsty.",
+      "I'm thirsty",
+      "I am thirsty.",
+      "I am thirsty"
+     ],
+     "nearMisses": [
+      {
+       "answer": "I thirsty.",
+       "why": {
+        "tr": "am gerekli: I'm thirsty."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "tr": "I'm thirsty."
+     },
+     "stimulus": {
+      "text": "Susadım.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizceden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "tren.u4l2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "hungry",
+        "lang": "en"
+       },
+       "right": {
+        "text": "aç",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "thirsty",
+        "lang": "en"
+       },
+       "right": {
+        "text": "susamış",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "bill",
+        "lang": "en"
+       },
+       "right": {
+        "text": "hesap",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "drink",
+        "lang": "en"
+       },
+       "right": {
+        "text": "içmek",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "hungry = aç, thirsty = susamış, bill = hesap, drink = içmek."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.u4l2.a1",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "tr": "Hesabı istemek için ne dersin?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "The bill, please.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "The bell, please.",
+       "lang": "en",
+       "why": {
+        "tr": "bell = zil."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bill me tea.",
+       "lang": "en",
+       "why": {
+        "tr": "Anlamsız bir cümle."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "The bill, please."
+     }
+    },
+    {
+     "id": "tren.u4l2.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangisi?"
+     },
+     "audio": {
+      "text": "Can I have a cup of tea, please?",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Can I have a cup of tea, please?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Can I have a cup of water, please?",
+       "lang": "en",
+       "why": {
+        "tr": "water = su; duyduğun tea idi."
+       }
+      },
+      {
+       "id": "c",
+       "text": "How much is it?",
+       "lang": "en",
+       "why": {
+        "tr": "Bu: ne kadar?"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Bir fincan çay alabilir miyim?"
+     }
+    },
+    {
+     "id": "tren.u4l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "'I'm hungry' cümlesinde hungry bir fiildir."
+     },
+     "answer": false,
+     "explanation": {
+      "tr": "Yanlış: hungry sıfattır; fiil am'dir."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "I'm hungry. I'm thirsty."
+    },
+    {
+     "tr": "Can I have …, please?"
+    },
+    {
+     "tr": "How much is it? — The bill, please."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe açıklamalar ve İngilizce telaffuz tarifleri (IPA, Türkçe yaklaşık karşılıklar) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

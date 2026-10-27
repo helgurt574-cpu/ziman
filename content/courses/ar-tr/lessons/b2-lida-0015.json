@@ -553,35 +553,35 @@
     },
     {
      "id": "b2-lida-s0015.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "ar": "استمع. أي صفحة هذه؟"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "Sonrasında bir sürü insanın iş olarak bisikletle teslimat yaptığını gördüm. Bisiklet sürebiliyorum, o yüzden büyük bir teslimat şirketine başvurdum. Bana her sipariş başına üç avro vereceklerini söylediler. Her gün 40 avro, eğer şanslıysam ve müşteriler bahşiş verirlerse bazen 60 avro kazanıyorum.",
       "lang": "tr"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
      },
      "options": [
       {
        "id": "a",
-       "text": "Her gün birçok kişi teslimat yolunda kaza geçirip yaralanıyor. Bir gün 25 yaşındaki bir teslimatçı kaza geçirip hayatını kaybettiğinde yetkililer bizi fark etti. Bizi fark etmeleri için onun ölmüş olması çok yazık.",
-       "lang": "tr",
+       "text": "يصاب العديد من عمال التوصيل في كل يوم، ولم تنتبه السلطات لأمرنا إلى أن توفي عامل توصيل يبلغ من العمر 25 عام. إنه من المخزي ان يموت أحدهم قبل أن تنتبه السلطات لأمرنا.",
+       "lang": "ar",
        "why": {
-        "ar": "معنى هذه الصفحة: 'يصاب العديد من عمال التوصيل في كل يوم، ولم تنتبه السلطات لأمرنا إلى أن توفي عامل توصيل يبلغ من العمر 25 عام. إنه من المخزي ان يموت أحدهم قبل أن تنتبه السلطات لأمرنا.'"
+        "ar": "هذا معنى صفحة أخرى: 'Her gün birçok kişi teslimat yolunda kaza geçirip yaralanıyor. Bir gün 25 yaşındaki bir teslimatçı kaza geçirip hayatını kaybettiğinde yetkililer bizi fark etti. Bizi fark etmeleri için onun ölmüş olması çok yazık.'"
        }
       },
       {
        "id": "b",
-       "text": "Sonrasında bir sürü insanın iş olarak bisikletle teslimat yaptığını gördüm. Bisiklet sürebiliyorum, o yüzden büyük bir teslimat şirketine başvurdum. Bana her sipariş başına üç avro vereceklerini söylediler. Her gün 40 avro, eğer şanslıysam ve müşteriler bahşiş verirlerse bazen 60 avro kazanıyorum.",
-       "lang": "tr"
+       "text": "شاهدت العديد من الناس الذين يعملون في توصيل الطعام على الدراجة. لذا طرقت باب إحدى شركات التوصيل الكبرى. عرضوا عليَّ 3 يورو مقابل كل توصيلة. أجني حوالي 40 يورو عندما أكون محظوظاً وأحصل على بقشيش.",
+       "lang": "ar"
       },
       {
        "id": "c",
-       "text": "Birkaç ay önce bir şirkette bina sorumlusu olarak çalışıyordum. Bozuk şeyleri tamir ediyor, kutuları taşıyor ve yardıma ihtiyaç olduğunda yardımcı oluyordum. Bir gün şirket beni işten çıkardı. Nedenini hiç anlayamadım.",
-       "lang": "tr",
+       "text": "منذ بضعة أشهر كنت أعمل بواباً لدى إحدى الشركات. كنت أصلح الأشياء المعطّلة وأحمل الصناديق، وأساعد في أي أمر يحتاج للمساعدة. وفي أحد الأيام تم طردي من العمل. لم أعلم ما هو السبب.",
+       "lang": "ar",
        "why": {
-        "ar": "معنى هذه الصفحة: 'منذ بضعة أشهر كنت أعمل بواباً لدى إحدى الشركات. كنت أصلح الأشياء المعطّلة وأحمل الصناديق، وأساعد في أي أمر يحتاج للمساعدة. وفي أحد الأيام تم طردي من العمل. لم أعلم ما هو السبب.'"
+        "ar": "هذا معنى صفحة أخرى: 'Birkaç ay önce bir şirkette bina sorumlusu olarak çalışıyordum. Bozuk şeyleri tamir ediyor, kutuları taşıyor ve yardıma ihtiyaç olduğunda yardımcı oluyordum. Bir gün şirket beni işten çıkardı. Nedenini hiç anlayamadım.'"
        }
       }
      ],
@@ -615,7 +615,7 @@
    "LIDA Stories — Illustrated by: Billie Cejka Risnes",
    "LIDA Stories — Translated by: Elif İçel",
    "LIDA Stories — Read by: Reyhan Klç",
-   "LIDA Stories — العربية translation: Zahraa",
+   "LIDA Stories — Arabic translation: Zahraa",
    "Ziman (otomatik ders düzeni)"
   ],
   "source": "https://lidastories.net/uk/stories/tr/0015/",

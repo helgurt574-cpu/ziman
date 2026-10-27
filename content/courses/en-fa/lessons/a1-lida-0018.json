@@ -592,35 +592,35 @@
     },
     {
      "id": "a1-lida-s0018.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "اون پیتزا میخوره. پیتزاش خوشمزه است.",
       "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "اون پیتزا میخوره. پیتزاش خوشمزه است.",
-       "lang": "fa"
+       "text": "He is eating pizza. It is tasty.",
+       "lang": "en"
       },
       {
        "id": "b",
-       "text": "او گوشت نمی خوره. او گیاه‌خواره.",
-       "lang": "fa",
+       "text": "She does not eat meat. She is a vegetarian.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'She does not eat meat. She is a vegetarian.'"
+        "en": "That is the meaning of another page: 'او گوشت نمی خوره. او گیاه‌خواره.'"
        }
       },
       {
        "id": "c",
-       "text": "او سبزیجات دوست داره.",
-       "lang": "fa",
+       "text": "She likes vegetables.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'She likes vegetables.'"
+        "en": "That is the meaning of another page: 'او سبزیجات دوست داره.'"
        }
       }
      ],

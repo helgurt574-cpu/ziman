@@ -594,36 +594,36 @@
     },
     {
      "id": "a1-lida-s0020.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "Ez dikarim bikenim!",
       "lang": "kmr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "Ez dikarim xwarinê bipêjim.",
-       "lang": "kmr",
+       "text": "I can cook.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'I can cook.'"
+        "en": "That is the meaning of another page: 'Ez dikarim xwarinê bipêjim.'"
        }
       },
       {
        "id": "b",
-       "text": "Ez dikarim bi sê zimanan biaxivim.",
-       "lang": "kmr",
+       "text": "I can speak three languages.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'I can speak three languages.'"
+        "en": "That is the meaning of another page: 'Ez dikarim bi sê zimanan biaxivim.'"
        }
       },
       {
        "id": "c",
-       "text": "Ez dikarim bikenim!",
-       "lang": "kmr"
+       "text": "I can laugh!",
+       "lang": "en"
       }
      ],
      "correct": "c",

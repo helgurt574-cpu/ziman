@@ -553,36 +553,36 @@
     },
     {
      "id": "b2-lida-s0015.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "kmr": "Guhdarî bike. Kîjan rûpel e?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "من له‌گه‌ڵ دایکم ده‌ژیم، چونکه‌ ناتوانم پارەی کرێ پەیدا بکەم لە دوای جیابوونەوەکە. کرێ زۆر گرانه‌ له‌م شاره‌.",
       "lang": "ckb"
+     },
+     "prompt": {
+      "kmr": "Ev çi tê wateyê?"
      },
      "options": [
       {
        "id": "a",
-       "text": "پێکەوە له‌گه‌ڵ خه‌ڵکانی گه‌یاندن له‌ کۆمپانیایه‌کانی تر، کۆرسێکم وه‌رگرت له‌لای یه‌کێتیه‌کی ناوهخۆ له‌سه‌ر مافی کارکه‌ران. ئه‌وان به‌بێ به‌رامبه‌ر ئامۆژگاری یاساییان پێشکەشکردین. ئێمه‌ ڕه‌نجمان دا تا پێزانین و مافی زیاتر وه‌رگرین.",
-       "lang": "ckb",
+       "text": "Li gel kesên ku ji pargîdaniyên din şandin, ez beşdarî qursek mafên kedê li sendîkayek herêmî bûm. Wan şêwirmendiya hiqûqî ya be pare pêşkêşî me kirin. Ji bo ku em zêdetir nasname û mafên xwe bi dest bixin me têkoşîn kir.",
+       "lang": "kmr",
        "why": {
-        "kmr": "Wateya vê rûpelê: 'Li gel kesên ku ji pargîdaniyên din şandin, ez beşdarî qursek mafên kedê li sendîkayek herêmî bûm. Wan şêwirmendiya hiqûqî ya be pare pêşkêşî me kirin. Ji bo ku em zêdetir nasname û mafên xwe bi dest bixin me têkoşîn kir.'"
+        "kmr": "Ev wateya rûpeleke din e: 'پێکەوە له‌گه‌ڵ خه‌ڵکانی گه‌یاندن له‌ کۆمپانیایه‌کانی تر، کۆرسێکم وه‌رگرت له‌لای یه‌کێتیه‌کی ناوهخۆ له‌سه‌ر مافی کارکه‌ران. ئه‌وان به‌بێ به‌رامبه‌ر ئامۆژگاری یاساییان پێشکەشکردین. ئێمه‌ ڕه‌نجمان دا تا پێزانین و مافی زیاتر وه‌رگرین.'"
        }
       },
       {
        "id": "b",
-       "text": "زۆر که‌سی گه‌یاندن هه‌موو ڕۆژێ له‌ ڕووداوه‌کاندا بریندار ده‌بن. ئنجا، ئەوکاتەی کە کارمه‌ندێکی گه‌یاندنی ته‌مه‌ن ٢٥ ساڵ سه‌یاره‌یەک لێیدا و مرد، ئەوجا کاربەدەستان ده‌ستیانکرد به‌ تێبینیکردنی ئێمه‌. جێگەی داخە پێویستی کرد بمرێت پێش ئەوەی ئەوە ڕووبدات.",
-       "lang": "ckb",
+       "text": "Her roj gelek kesên teslîmkar di qezayan de birîndar dibin. Dûvre rayedaran dest bi ferqa me kirin dema ku teslîmkarekî 25 salî li wesayîtekê qelibî û mir. Heyf e ku berî ku ev yek biqewime bimire.",
+       "lang": "kmr",
        "why": {
-        "kmr": "Wateya vê rûpelê: 'Her roj gelek kesên teslîmkar di qezayan de birîndar dibin. Dûvre rayedaran dest bi ferqa me kirin dema ku teslîmkarekî 25 salî li wesayîtekê qelibî û mir. Heyf e ku berî ku ev yek biqewime bimire.'"
+        "kmr": "Ev wateya rûpeleke din e: 'زۆر که‌سی گه‌یاندن هه‌موو ڕۆژێ له‌ ڕووداوه‌کاندا بریندار ده‌بن. ئنجا، ئەوکاتەی کە کارمه‌ندێکی گه‌یاندنی ته‌مه‌ن ٢٥ ساڵ سه‌یاره‌یەک لێیدا و مرد، ئەوجا کاربەدەستان ده‌ستیانکرد به‌ تێبینیکردنی ئێمه‌. جێگەی داخە پێویستی کرد بمرێت پێش ئەوەی ئەوە ڕووبدات.'"
        }
       },
       {
        "id": "c",
-       "text": "من له‌گه‌ڵ دایکم ده‌ژیم، چونکه‌ ناتوانم پارەی کرێ پەیدا بکەم لە دوای جیابوونەوەکە. کرێ زۆر گرانه‌ له‌م شاره‌.",
-       "lang": "ckb"
+       "text": "Ez bi diya xwe re dijîm, ji ber ku piştî hevberdanê nikarim kirê bidim. Li vî bajarî kirê pir biha ne.",
+       "lang": "kmr"
       }
      ],
      "correct": "c",
@@ -615,7 +615,7 @@
    "LIDA Stories — Illustrated by: Billie Cejka Risnes",
    "LIDA Stories — Translated by: Dler Piran",
    "LIDA Stories — Read by: Azad Sleman",
-   "LIDA Stories — kurmancî translation: Hebûn Stembar",
+   "LIDA Stories — Kurmanji translation: Hebûn Stembar",
    "Ziman (otomatik ders düzeni)"
   ],
   "source": "https://lidastories.net/uk/stories/ckb/0015/",

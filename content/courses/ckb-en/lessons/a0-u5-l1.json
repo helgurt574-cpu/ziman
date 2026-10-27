@@ -1,0 +1,555 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-en.a0.u5.l1",
+ "courseId": "ckb-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ckb": "Days: ڕۆژەکانی هەفتە"
+ },
+ "objective": {
+  "ckb": "ڕۆژەکانی هەفتە؛ پیتی گەورە و on (on Monday)؛ today، tomorrow، yesterday."
+ },
+ "outcomes": [
+  {
+   "ckb": "حەوت ڕۆژی هەفتە دەڵێم."
+  },
+  {
+   "ckb": "on Monday."
+  },
+  {
+   "ckb": "Today is Friday."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "ckb-en.a0.u4.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.monday",
+  "en.tuesday",
+  "en.wednesday",
+  "en.thursday",
+  "en.friday",
+  "en.saturday",
+  "en.sunday",
+  "en.today",
+  "en.tomorrow",
+  "en.yesterday"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "I'm hungry."
+    },
+    {
+     "ckb": "th: Thursday."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "ڕۆژەکان"
+   },
+   "paragraphs": [
+    {
+     "ckb": "Monday (دووشەممە)، Tuesday (سێشەممە)، Wednesday (چوارشەممە)، Thursday (پێنجشەممە)، Friday (هەینی)، Saturday (شەممە)، Sunday (یەکشەممە)."
+    },
+    {
+     "ckb": "ناوی ڕۆژەکانی کوردی بە ژمارە دروست دەبن (یەک‌شەممە، دووشەممە…)؛ لە ئینگلیزیدا دەبێت لەبەریان بکەیت. هەمیشە بە پیتی گەورە دەنووسرێن. «ڕۆژی دووشەممە» = on Monday."
+    },
+    {
+     "ckb": "Wednesday «وێنزدەی» دەخوێنرێتەوە. today (ئەمڕۆ)، tomorrow (سبەینێ)، yesterday (دوێنێ)."
+    }
+   ],
+   "callout": {
+    "ckb": "Monday = دووشەممە، نەک یەکشەممە! Sunday = یەکشەممە."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "ڕۆژەکان"
+   },
+   "words": [
+    {
+     "entryId": "en.monday"
+    },
+    {
+     "entryId": "en.tuesday"
+    },
+    {
+     "entryId": "en.wednesday"
+    },
+    {
+     "entryId": "en.thursday"
+    },
+    {
+     "entryId": "en.friday"
+    },
+    {
+     "entryId": "en.saturday"
+    },
+    {
+     "entryId": "en.sunday"
+    },
+    {
+     "entryId": "en.today"
+    },
+    {
+     "entryId": "en.tomorrow"
+    },
+    {
+     "entryId": "en.yesterday"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "نموونەکان"
+   },
+   "sentences": [
+    {
+     "id": "ckben.u5l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Today is Friday."
+      }
+     ],
+     "translations": {
+      "ckb": "ئەمڕۆ هەینییە."
+     }
+    },
+    {
+     "id": "ckben.u5l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Tomorrow is Saturday."
+      }
+     ],
+     "translations": {
+      "ckb": "سبەینێ شەممەیە."
+     }
+    },
+    {
+     "id": "ckben.u5l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I work on Monday."
+      }
+     ],
+     "translations": {
+      "ckb": "ڕۆژی دووشەممە کار دەکەم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "ckben.u5l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کامەیە؟"
+     },
+     "audio": {
+      "text": "Thursday",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Thursday",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Tuesday",
+       "lang": "en",
+       "why": {
+        "ckb": "سێشەممە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Saturday",
+       "lang": "en",
+       "why": {
+        "ckb": "شەممە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "پێنجشەممە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "ckben.u5l1.read",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "ckb": "'Wednesday' کام ڕۆژە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "چوارشەممە",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سێشەممە",
+       "lang": "ckb",
+       "why": {
+        "ckb": "Tuesday."
+       }
+      },
+      {
+       "id": "c",
+       "text": "پێنجشەممە",
+       "lang": "ckb",
+       "why": {
+        "ckb": "Thursday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "چوارشەممە."
+     },
+     "stimulus": {
+      "text": "Wednesday",
+      "lang": "en"
+     }
+    },
+    {
+     "id": "ckben.u5l1.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ckb": "«ئەمڕۆ یەکشەممەیە.» دروست بکە."
+     },
+     "tiles": [
+      "Today",
+      "is",
+      "Sunday.",
+      "on"
+     ],
+     "answers": [
+      [
+       "Today",
+       "is",
+       "Sunday."
+      ]
+     ],
+     "explanation": {
+      "ckb": "Today is Sunday."
+     },
+     "stimulus": {
+      "text": "ئەمڕۆ یەکشەممەیە.",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "بڵێ ئەمڕۆ، سبەینێ و دوێنێ چ ڕۆژێکە."
+   },
+   "prompts": [
+    {
+     "text": "Today is Monday.",
+     "lang": "en",
+     "translation": {
+      "ckb": "ئەمڕۆ دووشەممەیە."
+     }
+    },
+    {
+     "text": "Yesterday was Sunday.",
+     "lang": "en",
+     "translation": {
+      "ckb": "دوێنێ یەکشەممە بوو."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە کوردییەوە بۆ ئینگلیزی"
+   },
+   "exercises": [
+    {
+     "id": "ckben.u5l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ckb": "«هەینی» بنووسە."
+     },
+     "answers": [
+      "Friday"
+     ],
+     "nearMisses": [
+      {
+       "answer": "friday",
+       "why": {
+        "ckb": "پیتی گەورە."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "Friday."
+     },
+     "stimulus": {
+      "text": "هەینی",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە ئینگلیزییەوە بۆ کوردی"
+   },
+   "exercises": [
+    {
+     "id": "ckben.u5l1.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Monday",
+        "lang": "en"
+       },
+       "right": {
+        "text": "دووشەممە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "Sunday",
+        "lang": "en"
+       },
+       "right": {
+        "text": "یەکشەممە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "today",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ئەمڕۆ",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "tomorrow",
+        "lang": "en"
+       },
+       "right": {
+        "text": "سبەینێ",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "Monday = دووشەممە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ckben.u5l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«ڕۆژی سێشەممە»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "on Tuesday",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "in Tuesday",
+       "lang": "en",
+       "why": {
+        "ckb": "on."
+       }
+      },
+      {
+       "id": "c",
+       "text": "at tuesday",
+       "lang": "en",
+       "why": {
+        "ckb": "on + پیتی گەورە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "on Tuesday."
+     }
+    },
+    {
+     "id": "ckben.u5l1.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کامەیە؟"
+     },
+     "audio": {
+      "text": "yesterday",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yesterday",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "today",
+       "lang": "en",
+       "why": {
+        "ckb": "ئەمڕۆ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "tomorrow",
+       "lang": "en",
+       "why": {
+        "ckb": "سبەینێ."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "دوێنێ."
+     }
+    },
+    {
+     "id": "ckben.u5l1.a3",
+     "type": "true_false",
+     "skill": "reading",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟"
+     },
+     "statement": {
+      "ckb": "Monday واتە یەکشەممە."
+     },
+     "answer": false,
+     "explanation": {
+      "ckb": "هەڵەیە: دووشەممە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە"
+   },
+   "points": [
+    {
+     "ckb": "Monday … Sunday."
+    },
+    {
+     "ckb": "on Monday."
+    },
+    {
+     "ckb": "yesterday – today – tomorrow."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Soranî açıklamalar (yazım, terimler) bir Soranî öğretmenince; İngilizce telaffuz tarifleri ve Soranî karşılaştırmalar bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

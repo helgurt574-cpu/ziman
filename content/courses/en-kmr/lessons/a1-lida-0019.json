@@ -582,36 +582,36 @@
     },
     {
      "id": "a1-lida-s0019.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "Ev dayîka min e.",
       "lang": "kmr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "Du zarokên min hene.",
-       "lang": "kmr",
+       "text": "I have two children.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'I have two children.'"
+        "en": "That is the meaning of another page: 'Du zarokên min hene.'"
        }
       },
       {
        "id": "b",
-       "text": "Ev bavê min e.",
-       "lang": "kmr",
+       "text": "This is my father.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'This is my father.'"
+        "en": "That is the meaning of another page: 'Ev bavê min e.'"
        }
       },
       {
        "id": "c",
-       "text": "Ev dayîka min e.",
-       "lang": "kmr"
+       "text": "This is my mother.",
+       "lang": "en"
       }
      ],
      "correct": "c",

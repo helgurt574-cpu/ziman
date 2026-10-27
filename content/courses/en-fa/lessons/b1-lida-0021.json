@@ -545,36 +545,36 @@
     },
     {
      "id": "b1-lida-s0021.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "علی می‌ره تو و دنبال پیراهن می گرده. پیراهن ها برای اون خیلی بزرگ هستند و خیلی هم گرون هستند.",
       "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "پیراهن علی کهنه است. اون به پیراهن نو احتیاج داره.",
-       "lang": "fa",
+       "text": "Ali’s shirt is old. He needs a new one.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'Ali’s shirt is old. He needs a new one.'"
+        "en": "That is the meaning of another page: 'پیراهن علی کهنه است. اون به پیراهن نو احتیاج داره.'"
        }
       },
       {
        "id": "b",
-       "text": "مغازه دار به سمت دیگه مرکز خرید اشاره میکنه. مغازه لباس در طرف مقابل است!",
-       "lang": "fa",
+       "text": "The shopkeeper points to the other side of the mall. The clothing store is on the opposite side!",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'The shopkeeper points to the other side of the mall. The clothing store is on the opposite side!'"
+        "en": "That is the meaning of another page: 'مغازه دار به سمت دیگه مرکز خرید اشاره میکنه. مغازه لباس در طرف مقابل است!'"
        }
       },
       {
        "id": "c",
-       "text": "علی می‌ره تو و دنبال پیراهن می گرده. پیراهن ها برای اون خیلی بزرگ هستند و خیلی هم گرون هستند.",
-       "lang": "fa"
+       "text": "Ali goes in and looks for a shirt. The shirts are too big for him, and quite expensive.",
+       "lang": "en"
       }
      ],
      "correct": "c",

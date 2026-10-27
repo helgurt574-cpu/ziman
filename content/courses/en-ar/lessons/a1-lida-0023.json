@@ -572,35 +572,35 @@
     },
     {
      "id": "a1-lida-s0023.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "إنها تمطر.",
       "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "إنها تمطر.",
-       "lang": "ar"
+       "text": "It is raining.",
+       "lang": "en"
       },
       {
        "id": "b",
-       "text": "الطقس مشمس.",
-       "lang": "ar",
+       "text": "It is sunny.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'It is sunny.'"
+        "en": "That is the meaning of another page: 'الطقس مشمس.'"
        }
       },
       {
        "id": "c",
-       "text": "الطقس حار.",
-       "lang": "ar",
+       "text": "It is hot.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'It is hot.'"
+        "en": "That is the meaning of another page: 'الطقس حار.'"
        }
       }
      ],

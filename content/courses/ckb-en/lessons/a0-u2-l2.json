@@ -1,0 +1,543 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-en.a0.u2.l2",
+ "courseId": "ckb-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ckb": "What's your name? ناسین"
+ },
+ "objective": {
+  "ckb": "ناوی خۆت بڵێ و بپرسە؛ my و your پێش ناو (بە پێچەوانەی «ناوەکەم / ناوی من»)؛ is لە ناوەڕاستی ڕستە."
+ },
+ "outcomes": [
+  {
+   "ckb": "What's your name? دەپرسم و بە My name is … وەڵام دەدەمەوە."
+  },
+  {
+   "ckb": "Nice to meet you. دەڵێم."
+  },
+  {
+   "ckb": "دەزانم «ناوم / ناوی من» = my name."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "ckb-en.a0.u2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.name",
+  "en.my",
+  "en.your",
+  "en.what",
+  "en.nicetomeetyou",
+  "en.hello",
+  "en.please",
+  "en.yes"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "Hello! How are you? — I'm fine, thank you."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "ناسین"
+   },
+   "paragraphs": [
+    {
+     "ckb": "کوردی خاوەندارێتی بە پاشگر یان ئیزافە دەکات: ناوم، ناوی من. ئینگلیزی وشەی جیا پێش ناو دادەنێت: my name (ناوم)، your name (ناوت)."
+    },
+    {
+     "ckb": "What's your name? (ناوت چییە؟) — My name is Shilan. (ناوم شیلانە.) کورتتر: I'm Shilan. What's = What is."
+    },
+    {
+     "ckb": "دوای ناسین: Nice to meet you. (بە ناسینت خۆشحاڵم.) — Nice to meet you too."
+    }
+   ],
+   "callout": {
+    "ckb": "کوردی: «ناوم شیلانە» (ـە لە کۆتایی). ئینگلیزی: «My name is Shilan» (is لە ناوەڕاست)."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکانی ناسین"
+   },
+   "words": [
+    {
+     "entryId": "en.name"
+    },
+    {
+     "entryId": "en.my"
+    },
+    {
+     "entryId": "en.your"
+    },
+    {
+     "entryId": "en.what"
+    },
+    {
+     "entryId": "en.nicetomeetyou"
+    },
+    {
+     "entryId": "en.hello"
+    },
+    {
+     "entryId": "en.please"
+    },
+    {
+     "entryId": "en.yes"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "نموونەکان"
+   },
+   "sentences": [
+    {
+     "id": "ckben.u2l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "What's your name?"
+      }
+     ],
+     "translations": {
+      "ckb": "ناوت چییە؟"
+     }
+    },
+    {
+     "id": "ckben.u2l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My name is Shilan."
+      }
+     ],
+     "translations": {
+      "ckb": "ناوم شیلانە."
+     }
+    },
+    {
+     "id": "ckben.u2l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Nice to meet you."
+      }
+     ],
+     "translations": {
+      "ckb": "بە ناسینت خۆشحاڵم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "ckben.u2l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کامەیە؟"
+     },
+     "audio": {
+      "text": "What's your name?",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "What's your name?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "My name is Aras.",
+       "lang": "en",
+       "why": {
+        "ckb": "ئەمە وەڵامە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Nice to meet you.",
+       "lang": "en",
+       "why": {
+        "ckb": "ئەمە: خۆشحاڵم."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "ناوت چییە؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "ckben.u2l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«ناوم ئاراسە.» کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "My name is Aras.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Name my is Aras.",
+       "lang": "en",
+       "why": {
+        "ckb": "my پێش ناو."
+       }
+      },
+      {
+       "id": "c",
+       "text": "My name Aras is.",
+       "lang": "en",
+       "why": {
+        "ckb": "is لە ناوەڕاست."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "My name is Aras."
+     }
+    },
+    {
+     "id": "ckben.u2l2.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ckb": "«ناوت چییە؟» دروست بکە."
+     },
+     "tiles": [
+      "What's",
+      "your",
+      "name?",
+      "my"
+     ],
+     "answers": [
+      [
+       "What's",
+       "your",
+       "name?"
+      ]
+     ],
+     "explanation": {
+      "ckb": "What's your name?"
+     },
+     "stimulus": {
+      "text": "ناوت چییە؟",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "خۆت بناسێنە."
+   },
+   "prompts": [
+    {
+     "text": "Hello! My name is Dilan.",
+     "lang": "en",
+     "translation": {
+      "ckb": "سڵاو! ناوم دیلانە."
+     }
+    },
+    {
+     "text": "Nice to meet you.",
+     "lang": "en",
+     "translation": {
+      "ckb": "بە ناسینت خۆشحاڵم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە کوردییەوە بۆ ئینگلیزی"
+   },
+   "exercises": [
+    {
+     "id": "ckben.u2l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ckb": "«ناوم ئاراسە.» بنووسە."
+     },
+     "answers": [
+      "My name is Aras.",
+      "My name is Aras",
+      "I'm Aras.",
+      "I'm Aras"
+     ],
+     "nearMisses": [
+      {
+       "answer": "My name Aras is.",
+       "why": {
+        "ckb": "is لە ناوەڕاست."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "My name is Aras."
+     },
+     "stimulus": {
+      "text": "ناوم ئاراسە.",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە ئینگلیزییەوە بۆ کوردی"
+   },
+   "exercises": [
+    {
+     "id": "ckben.u2l2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "my name",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ناوم",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "your name",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ناوت",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "Nice to meet you.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "خۆشحاڵم.",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "please",
+        "lang": "en"
+       },
+       "right": {
+        "text": "تکایە",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "my name = ناوم، your name = ناوت."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ckben.u2l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "'your' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هی تۆ / ئێوە (ـت)",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "هی من (ـم)",
+       "lang": "ckb",
+       "why": {
+        "ckb": "my."
+       }
+      },
+      {
+       "id": "c",
+       "text": "هی ئەو",
+       "lang": "ckb",
+       "why": {
+        "ckb": "his / her."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "your = ـت."
+     }
+    },
+    {
+     "id": "ckben.u2l2.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کامەیە؟"
+     },
+     "audio": {
+      "text": "Nice to meet you.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Nice to meet you.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "How are you?",
+       "lang": "en",
+       "why": {
+        "ckb": "چۆنی."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Thank you.",
+       "lang": "en",
+       "why": {
+        "ckb": "سوپاس."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "خۆشحاڵم."
+     }
+    },
+    {
+     "id": "ckben.u2l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟"
+     },
+     "statement": {
+      "ckb": "لە ئینگلیزیدا وەک کوردی، خاوەن دوای ناو دێت (name my)."
+     },
+     "answer": false,
+     "explanation": {
+      "ckb": "هەڵەیە: my name."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە"
+   },
+   "points": [
+    {
+     "ckb": "What's your name? — My name is …"
+    },
+    {
+     "ckb": "ناوم → my name."
+    },
+    {
+     "ckb": "is لە ناوەڕاست."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Soranî açıklamalar (yazım, terimler) bir Soranî öğretmenince; İngilizce telaffuz tarifleri ve Soranî karşılaştırmalar bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

@@ -1,0 +1,557 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a0.u2.l1",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "tr": "Hello! Selamlaşma ve vedalaşma"
+ },
+ "objective": {
+  "tr": "Günün saatine göre selamlaşmak (Good morning / afternoon / evening), hal hatır sormak (How are you? — I'm fine, thank you) ve vedalaşmak."
+ },
+ "outcomes": [
+  {
+   "tr": "Sabah, öğleden sonra ve akşam doğru selamı kullanırım."
+  },
+  {
+   "tr": "How are you? sorusuna I'm fine, thank you. diye cevap veririm."
+  },
+  {
+   "tr": "Good night'ın selam değil, iyi geceler (vedalaşma) olduğunu bilirim."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "tr-en.a0.u1.l4"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.hello",
+  "en.hi",
+  "en.goodmorning",
+  "en.goodafternoon",
+  "en.goodevening",
+  "en.goodnight",
+  "en.goodbye",
+  "en.howareyou",
+  "en.imfine",
+  "en.thankyou"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "th: dil ucu dişlerin arasında (thank you)."
+    },
+    {
+     "tr": "Kısa ünlüler: a /æ/, e, i /ɪ/, o, u /ʌ/."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Selamlaşma"
+   },
+   "paragraphs": [
+    {
+     "tr": "Hello en yaygın selamdır; Hi daha samimidir. Günün saatine göre: Good morning (öğleye kadar), Good afternoon (öğleden sonra), Good evening (akşam)."
+    },
+    {
+     "tr": "Good night selam değildir: yatmadan ya da akşam ayrılırken söylenen 'iyi geceler'dir. Ayrılırken Goodbye ya da kısaca Bye denir."
+    },
+    {
+     "tr": "How are you? (Nasılsın?) sorusuna çoğu zaman kısa ve olumlu cevap verilir: I'm fine, thank you. And you? (İyiyim, teşekkürler. Ya sen?). İngilizcede 'sen' ve 'siz' ayrımı yoktur: you ikisini de karşılar."
+    }
+   ],
+   "callout": {
+    "tr": "Türkçedeki gibi 'Günaydın' öğleye kadar söylenir: Good morning. Akşam karşılaşınca 'Good night' değil 'Good evening' de."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Selamlar"
+   },
+   "words": [
+    {
+     "entryId": "en.hello"
+    },
+    {
+     "entryId": "en.hi"
+    },
+    {
+     "entryId": "en.goodmorning"
+    },
+    {
+     "entryId": "en.goodafternoon"
+    },
+    {
+     "entryId": "en.goodevening"
+    },
+    {
+     "entryId": "en.goodnight"
+    },
+    {
+     "entryId": "en.goodbye"
+    },
+    {
+     "entryId": "en.howareyou"
+    },
+    {
+     "entryId": "en.imfine"
+    },
+    {
+     "entryId": "en.thankyou"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "tren.u2l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Good morning! How are you?"
+      }
+     ],
+     "translations": {
+      "tr": "Günaydın! Nasılsın?"
+     }
+    },
+    {
+     "id": "tren.u2l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I'm fine, thank you. And you?"
+      }
+     ],
+     "translations": {
+      "tr": "İyiyim, teşekkürler. Ya sen?"
+     },
+     "note": {
+      "tr": "I'm = I am (ben …-im). Konuşmada hep kısaltılır."
+     }
+    },
+    {
+     "id": "tren.u2l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Goodbye! Good night!"
+      }
+     ],
+     "translations": {
+      "tr": "Hoşça kal! İyi geceler!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "tren.u2l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangisi?"
+     },
+     "audio": {
+      "text": "Good evening!",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Good evening!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Good morning!",
+       "lang": "en",
+       "why": {
+        "tr": "morning = sabah; duyduğun evening (akşam) idi."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Good night!",
+       "lang": "en",
+       "why": {
+        "tr": "Good night vedalaşmadır (iyi geceler)."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Good evening = iyi akşamlar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "tren.u2l1.read",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "tr": "Akşam saat 7'de bir arkadaşla karşılaşınca ne dersin?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Good evening!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Good night!",
+       "lang": "en",
+       "why": {
+        "tr": "Good night ayrılırken ya da yatarken söylenir."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Good morning!",
+       "lang": "en",
+       "why": {
+        "tr": "Good morning öğleye kadar."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Karşılaşmada: Good evening."
+     }
+    },
+    {
+     "id": "tren.u2l1.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "'İyiyim, teşekkürler.' cümlesini kur."
+     },
+     "tiles": [
+      "I'm",
+      "fine,",
+      "thank",
+      "you.",
+      "good"
+     ],
+     "answers": [
+      [
+       "I'm",
+       "fine,",
+       "thank",
+       "you."
+      ]
+     ],
+     "explanation": {
+      "tr": "I'm fine, thank you."
+     },
+     "stimulus": {
+      "text": "İyiyim, teşekkürler.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Bir arkadaşınla sabah selamlaş, hal hatır sor ve vedalaş. Kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "Good morning! How are you?",
+     "lang": "en",
+     "translation": {
+      "tr": "Günaydın! Nasılsın?"
+     }
+    },
+    {
+     "text": "I'm fine, thank you. Goodbye!",
+     "lang": "en",
+     "translation": {
+      "tr": "İyiyim, teşekkürler. Hoşça kal!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden İngilizceye"
+   },
+   "exercises": [
+    {
+     "id": "tren.u2l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'Nasılsın?'"
+     },
+     "answers": [
+      "How are you?",
+      "How are you"
+     ],
+     "nearMisses": [
+      {
+       "answer": "How you are?",
+       "why": {
+        "tr": "Soruda fiil özneden önce gelir: How are you?"
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "tr": "Nasılsın? = How are you?"
+     },
+     "stimulus": {
+      "text": "Nasılsın?",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizceden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "tren.u2l1.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Good morning",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Günaydın",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "Good night",
+        "lang": "en"
+       },
+       "right": {
+        "text": "İyi geceler",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "Goodbye",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Hoşça kal",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "Thank you",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Teşekkür ederim",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "Good morning = günaydın, Good night = iyi geceler, Goodbye = hoşça kal, Thank you = teşekkür ederim."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.u2l1.a1",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "tr": "'How are you?' sorusuna en doğal cevap hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I'm fine, thank you.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Good night.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu bir vedalaşma."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hello, you.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu bir cevap değil."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "I'm fine, thank you."
+     }
+    },
+    {
+     "id": "tren.u2l1.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangisi?"
+     },
+     "audio": {
+      "text": "Good afternoon!",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Good afternoon!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Good evening!",
+       "lang": "en",
+       "why": {
+        "tr": "evening = akşam."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Good morning!",
+       "lang": "en",
+       "why": {
+        "tr": "morning = sabah."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Good afternoon = tünaydın / iyi günler (öğleden sonra)."
+     }
+    },
+    {
+     "id": "tren.u2l1.a3",
+     "type": "true_false",
+     "skill": "reading",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "'Good night' akşam karşılaşınca söylenen selamdır."
+     },
+     "answer": false,
+     "explanation": {
+      "tr": "Yanlış: karşılaşınca Good evening; Good night ayrılırken."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Hello / Hi; Good morning / afternoon / evening."
+    },
+    {
+     "tr": "How are you? — I'm fine, thank you."
+    },
+    {
+     "tr": "Good night = iyi geceler (veda); Goodbye = hoşça kal."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe açıklamalar ve İngilizce telaffuz tarifleri (IPA, Türkçe yaklaşık karşılıklar) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

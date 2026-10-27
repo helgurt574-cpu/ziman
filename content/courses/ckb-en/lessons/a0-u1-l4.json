@@ -1,0 +1,658 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-en.a0.u1.l4",
+ "courseId": "ckb-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ckb": "بزوێنە کورتەکان: a، e، i، o، u و r"
+ },
+ "objective": {
+  "ckb": "پێنج بزوێنی کورتی ئینگلیزی لەگەڵ بزوێنەکانی کوردی بەراورد بکە (pan /æ/، pen ≈ ە، pin ≈ بزرۆکە، dog ≈ ۆ، sun /ʌ/) و r ی ئینگلیزی فێر ببە."
+ },
+ "outcomes": [
+  {
+   "ckb": "pan، pen و pin لە یەک جیا دەکەمەوە."
+  },
+  {
+   "ckb": "دەزانم i ی کورت (pin) نزیکە لە بزرۆکەی کوردی (وەک «دڵ»)."
+  },
+  {
+   "ckb": "r بێ لەرزینی زمان دەڵێم."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "ckb-en.a0.u1.l3"
+ ],
+ "targetLetters": [
+  "en-i",
+  "en-o",
+  "en-u",
+  "en-r",
+  "en-a",
+  "en-e"
+ ],
+ "targetWords": [
+  "en.pan",
+  "en.pen",
+  "en.pin",
+  "en.dog",
+  "en.sun",
+  "en.cup",
+  "en.bus",
+  "en.red"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "sh = ش، ch = چ، th."
+    },
+    {
+     "ckb": "a /æ/ (map)، e = «ە» (pen)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "پێنج پیت، پێنج دەنگی کورت"
+   },
+   "paragraphs": [
+    {
+     "ckb": "لە وشە کورتەکاندا کە بە نەبزوێن کۆتایی دێن: a /æ/ (pan)، e وەک «ە» (pen)، i /ɪ/ (pin)، o /ɒ/ نزیک لە «ۆ» (dog)، u /ʌ/ (sun، cup)."
+    },
+    {
+     "ckb": "i ی کورت (pin، sit) نزیکە لە بزرۆکەی کوردی — ئەو بزوێنە کورتەی کە نانووسرێت (وەک لە «دڵ»، «سڵاو»). «ی»ی درێژی کوردی لە ئینگلیزیدا زۆرجار ee یە (green، cheese). «وو»ی کوردی زۆرجار oo یە (zoo). u لە sun دا «ا»یەکی کورتە: «سان»، bus «باس»."
+    },
+    {
+     "ckb": "کوردی دوو r ی هەیە (ر و ڕ)؛ r ی ئینگلیزی هیچیان نییە: زمان نالەرزێت، سەری زمان کەمێک بۆ دواوە دەچەمێتەوە (red). لە بەریتانیا r دوای بزوێن زۆرجار ناخوێنرێتەوە: car «کا»."
+    }
+   ],
+   "callout": {
+    "ckb": "bus «باس»ە نەک «بوس»؛ sun «سان»ە."
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "ckb": "پیت و دەنگەکان"
+   },
+   "letters": [
+    {
+     "letterId": "en-i",
+     "relation": "similar",
+     "note": {
+      "ckb": "ناوی پیت «ئای». لە وشەی کورتدا /ɪ/: نزیک لە بزرۆکەی کوردی (pin، sit)."
+     },
+     "words": [
+      "en.pin",
+      "en.sit"
+     ]
+    },
+    {
+     "letterId": "en-o",
+     "relation": "similar",
+     "note": {
+      "ckb": "ناوی پیت «ئۆو». لە وشەی کورتدا /ɒ/: «ۆ»یەکی کراوە و کورت (dog، box)."
+     },
+     "words": [
+      "en.dog",
+      "en.box"
+     ]
+    },
+    {
+     "letterId": "en-u",
+     "relation": "different",
+     "note": {
+      "ckb": "ناوی پیت «یوو». لە وشەی کورتدا /ʌ/: «ا»یەکی کورت (sun، cup، bus)."
+     },
+     "words": [
+      "en.sun",
+      "en.cup",
+      "en.bus"
+     ]
+    },
+    {
+     "letterId": "en-a",
+     "relation": "different",
+     "note": {
+      "ckb": "لە وشەی کورتدا /æ/: pan. لەگەڵ pen تێکەڵی مەکە."
+     },
+     "words": [
+      "en.pan"
+     ]
+    },
+    {
+     "letterId": "en-e",
+     "relation": "same",
+     "note": {
+      "ckb": "لە وشەی کورتدا وەک «ە»: pen، red."
+     },
+     "words": [
+      "en.pen",
+      "en.red"
+     ]
+    },
+    {
+     "letterId": "en-r",
+     "relation": "different",
+     "note": {
+      "ckb": "زمان نالەرزێت (نە ر نە ڕ): red. ناوی پیت: «ئا»."
+     },
+     "words": [
+      "en.red"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان"
+   },
+   "words": [
+    {
+     "entryId": "en.pan"
+    },
+    {
+     "entryId": "en.pen"
+    },
+    {
+     "entryId": "en.pin"
+    },
+    {
+     "entryId": "en.dog"
+    },
+    {
+     "entryId": "en.sun"
+    },
+    {
+     "entryId": "en.cup"
+    },
+    {
+     "entryId": "en.bus"
+    },
+    {
+     "entryId": "en.red"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "نموونەکان"
+   },
+   "sentences": [
+    {
+     "id": "ckben.u1l4.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "A red bus."
+      }
+     ],
+     "translations": {
+      "ckb": "پاسێکی سوور."
+     },
+     "note": {
+      "ckb": "ئاوەڵناو پێش ناو و بێ ئیزافە: a red bus (پاسێکی سوور)."
+     }
+    },
+    {
+     "id": "ckben.u1l4.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The dog is in the sun."
+      }
+     ],
+     "translations": {
+      "ckb": "سەگەکە لە بەر خۆرەکەدایە."
+     },
+     "note": {
+      "ckb": "the = ـەکە ی کوردی (ناسراو)، بەڵام پێش ناو: the dog = سەگەکە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "ckben.u1l4.listen1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشەیە؟"
+     },
+     "audio": {
+      "text": "pen",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "pen",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "pan",
+       "lang": "en",
+       "why": {
+        "ckb": "pan /æ/."
+       }
+      },
+      {
+       "id": "c",
+       "text": "pin",
+       "lang": "en",
+       "why": {
+        "ckb": "pin /ɪ/."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "pen = پێنووس."
+     }
+    },
+    {
+     "id": "ckben.u1l4.listen2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشەیە؟"
+     },
+     "audio": {
+      "text": "cup",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cup",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "cop",
+       "lang": "en",
+       "why": {
+        "ckb": "cop بە o."
+       }
+      },
+      {
+       "id": "c",
+       "text": "cap",
+       "lang": "en",
+       "why": {
+        "ckb": "cap /æ/."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "cup = کوپ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "ckben.u1l4.read",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "ckb": "«sun» چۆن دەخوێنرێتەوە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "«سان»",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "«سوون»",
+       "lang": "ckb",
+       "why": {
+        "ckb": "u لێرەدا «وو» نییە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "«سن»",
+       "lang": "ckb",
+       "why": {
+        "ckb": "«ا»یەکی کورتە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "sun = خۆر."
+     }
+    },
+    {
+     "id": "ckben.u1l4.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "en",
+     "prompt": {
+      "ckb": "وشەی «سەگ» بنووسە."
+     },
+     "tiles": [
+      "o",
+      "d",
+      "g",
+      "a"
+     ],
+     "answers": [
+      [
+       "d",
+       "o",
+       "g"
+      ]
+     ],
+     "explanation": {
+      "ckb": "dog = سەگ."
+     },
+     "stimulus": {
+      "text": "سەگ",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "پێنج وشەکە بەدوای یەکدا بخوێنەوە."
+   },
+   "prompts": [
+    {
+     "text": "pan, pen, pin",
+     "lang": "en",
+     "translation": {
+      "ckb": "تاوە، پێنووس، دەرزی"
+     }
+    },
+    {
+     "text": "A red bus.",
+     "lang": "en",
+     "translation": {
+      "ckb": "پاسێکی سوور."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە کوردییەوە بۆ ئینگلیزی"
+   },
+   "exercises": [
+    {
+     "id": "ckben.u1l4.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ckb": "«پاس» بە ئینگلیزی بنووسە."
+     },
+     "answers": [
+      "bus"
+     ],
+     "nearMisses": [
+      {
+       "answer": "bas",
+       "why": {
+        "ckb": "«باس» دەخوێنرێتەوە بەڵام bus دەنووسرێت."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "پاس = bus."
+     },
+     "stimulus": {
+      "text": "پاس",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە ئینگلیزییەوە بۆ کوردی"
+   },
+   "exercises": [
+    {
+     "id": "ckben.u1l4.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "pin",
+        "lang": "en"
+       },
+       "right": {
+        "text": "دەرزی",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "pan",
+        "lang": "en"
+       },
+       "right": {
+        "text": "تاوە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "pen",
+        "lang": "en"
+       },
+       "right": {
+        "text": "پێنووس",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "sun",
+        "lang": "en"
+       },
+       "right": {
+        "text": "خۆر",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "pin = دەرزی، pan = تاوە، pen = پێنووس، sun = خۆر."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ckben.u1l4.a1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشەیە؟"
+     },
+     "audio": {
+      "text": "pin",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "pin",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "pen",
+       "lang": "en",
+       "why": {
+        "ckb": "pen = «ە»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "pan",
+       "lang": "en",
+       "why": {
+        "ckb": "pan /æ/."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "pin = دەرزی."
+     }
+    },
+    {
+     "id": "ckben.u1l4.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«سەگەکە» بە ئینگلیزی؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "the dog",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "a dog",
+       "lang": "en",
+       "why": {
+        "ckb": "a dog = سەگێک."
+       }
+      },
+      {
+       "id": "c",
+       "text": "dog the",
+       "lang": "en",
+       "why": {
+        "ckb": "the پێش ناو دێت."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "سەگەکە = the dog."
+     }
+    },
+    {
+     "id": "ckben.u1l4.a3",
+     "type": "true_false",
+     "skill": "reading",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟"
+     },
+     "statement": {
+      "ckb": "r ی ئینگلیزی وەک «ڕ»ی کوردی دەلەرزێت."
+     },
+     "answer": false,
+     "explanation": {
+      "ckb": "هەڵەیە: زمان نالەرزێت."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە"
+   },
+   "points": [
+    {
+     "ckb": "a /æ/، e = ە، i ≈ بزرۆکە، o ≈ ۆ، u = ا ی کورت."
+    },
+    {
+     "ckb": "the = ـەکە، a = ـێک؛ هەردووکیان پێش ناو."
+    },
+    {
+     "ckb": "r: زمان نالەرزێت."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Soranî açıklamalar (yazım, terimler) bir Soranî öğretmenince; İngilizce telaffuz tarifleri ve Soranî karşılaştırmalar bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

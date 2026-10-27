@@ -1,0 +1,557 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-en.a0.u2.l1",
+ "courseId": "kmr-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "kmr": "Hello! Silav û xatir xwestin"
+ },
+ "objective": {
+  "kmr": "Li gorî demê silav dayîn (Good morning / afternoon / evening), pirsîna rewşê (How are you? — I'm fine, thank you) û xatir xwestin."
+ },
+ "outcomes": [
+  {
+   "kmr": "Sibeh, piştî nîvro û êvarê silava rast dibêjim."
+  },
+  {
+   "kmr": "Bersiva How are you? didim: I'm fine, thank you."
+  },
+  {
+   "kmr": "Dizanim ku Good night ne silav e, şevbaş e."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "kmr-en.a0.u1.l4"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.hello",
+  "en.hi",
+  "en.goodmorning",
+  "en.goodafternoon",
+  "en.goodevening",
+  "en.goodnight",
+  "en.goodbye",
+  "en.howareyou",
+  "en.imfine",
+  "en.thankyou"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "th: serê ziman di navbera diranan de (thank you)."
+    },
+    {
+     "kmr": "Dengdêrên kurt: a, e, i, o, u."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Silav"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Hello silava herî belav e (wek Silav); Hi xwemalîtir e. Li gorî demê: Good morning (heta nîvro), Good afternoon (piştî nîvro), Good evening (êvar)."
+    },
+    {
+     "kmr": "Good night ne silav e: ew \"şevbaş\" e, dema ku mirov diçe razê an êvarê ji hev vediqete tê gotin. Dema xatir xwestinê Goodbye an bi kurtî Bye."
+    },
+    {
+     "kmr": "How are you? (Tu çawa yî?) — I'm fine, thank you. And you? (Ez baş im, spas. Tu çawa yî?). Di îngilîzî de ferqa tu û hûn tune: you ji bo herduyan e."
+    }
+   ],
+   "callout": {
+    "kmr": "Êvarê dema ku hûn hev dibînin 'Good evening' bibêje, ne 'Good night'."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Silav"
+   },
+   "words": [
+    {
+     "entryId": "en.hello"
+    },
+    {
+     "entryId": "en.hi"
+    },
+    {
+     "entryId": "en.goodmorning"
+    },
+    {
+     "entryId": "en.goodafternoon"
+    },
+    {
+     "entryId": "en.goodevening"
+    },
+    {
+     "entryId": "en.goodnight"
+    },
+    {
+     "entryId": "en.goodbye"
+    },
+    {
+     "entryId": "en.howareyou"
+    },
+    {
+     "entryId": "en.imfine"
+    },
+    {
+     "entryId": "en.thankyou"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Mînak"
+   },
+   "sentences": [
+    {
+     "id": "kmren.u2l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Good morning! How are you?"
+      }
+     ],
+     "translations": {
+      "kmr": "Sibehbaş! Tu çawa yî?"
+     }
+    },
+    {
+     "id": "kmren.u2l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I'm fine, thank you. And you?"
+      }
+     ],
+     "translations": {
+      "kmr": "Ez baş im, spas. Tu çawa yî?"
+     },
+     "note": {
+      "kmr": "I'm = I am (ez … im). Wek kurmancî 'ez baş im', di îngilîzî de jî lêkera 'am' heye."
+     }
+    },
+    {
+     "id": "kmren.u2l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Goodbye! Good night!"
+      }
+     ],
+     "translations": {
+      "kmr": "Bi xatirê te! Şevbaş!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "kmren.u2l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan e?"
+     },
+     "audio": {
+      "text": "Good evening!",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Good evening!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Good morning!",
+       "lang": "en",
+       "why": {
+        "kmr": "morning = sibeh; te evening (êvar) bihîst."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Good night!",
+       "lang": "en",
+       "why": {
+        "kmr": "Good night = şevbaş, xatir xwestin e."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "Good evening = êvarbaş."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "kmren.u2l1.read",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "kmr": "Saet 7ê êvarê tu hevalekî xwe dibînî. Çi dibêjî?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Good evening!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Good night!",
+       "lang": "en",
+       "why": {
+        "kmr": "Good night dema veqetînê ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Good morning!",
+       "lang": "en",
+       "why": {
+        "kmr": "Good morning heta nîvro."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "Dema hevdîtinê: Good evening."
+     }
+    },
+    {
+     "id": "kmren.u2l1.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "kmr": "'Ez baş im, spas.' ava bike."
+     },
+     "tiles": [
+      "I'm",
+      "fine,",
+      "thank",
+      "you.",
+      "good"
+     ],
+     "answers": [
+      [
+       "I'm",
+       "fine,",
+       "thank",
+       "you."
+      ]
+     ],
+     "explanation": {
+      "kmr": "I'm fine, thank you."
+     },
+     "stimulus": {
+      "text": "Ez baş im, spas.",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Bi hevalekî xwe re sibehê silav bide, rewşa wî/wê bipirse û xatir bixwaze."
+   },
+   "prompts": [
+    {
+     "text": "Good morning! How are you?",
+     "lang": "en",
+     "translation": {
+      "kmr": "Sibehbaş! Tu çawa yî?"
+     }
+    },
+    {
+     "text": "I'm fine, thank you. Goodbye!",
+     "lang": "en",
+     "translation": {
+      "kmr": "Ez baş im, spas. Bi xatirê te!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Ji kurmancî bo îngilîzî"
+   },
+   "exercises": [
+    {
+     "id": "kmren.u2l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "kmr": "Bi îngilîzî binivîse: 'Tu çawa yî?'"
+     },
+     "answers": [
+      "How are you?",
+      "How are you"
+     ],
+     "nearMisses": [
+      {
+       "answer": "How you are?",
+       "why": {
+        "kmr": "Di pirsê de lêker berî kirdeyê tê: How are you?"
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "kmr": "Tu çawa yî? = How are you?"
+     },
+     "stimulus": {
+      "text": "Tu çawa yî?",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "Ji îngilîzî bo kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "kmren.u2l1.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Good morning",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Sibehbaş",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "Good night",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Şevbaş",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "Goodbye",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Bi xatirê te",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "Thank you",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Spas",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "Good morning = sibehbaş, Good night = şevbaş, Goodbye = bi xatirê te, Thank you = spas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "kmren.u2l1.a1",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "kmr": "Bersiva herî xwezayî ya 'How are you?' kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I'm fine, thank you.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Good night.",
+       "lang": "en",
+       "why": {
+        "kmr": "Ev xatir xwestin e."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hello, you.",
+       "lang": "en",
+       "why": {
+        "kmr": "Ev ne bersiv e."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "I'm fine, thank you."
+     }
+    },
+    {
+     "id": "kmren.u2l1.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan e?"
+     },
+     "audio": {
+      "text": "Good afternoon!",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Good afternoon!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Good evening!",
+       "lang": "en",
+       "why": {
+        "kmr": "evening = êvar."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Good morning!",
+       "lang": "en",
+       "why": {
+        "kmr": "morning = sibeh."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "Good afternoon = rojbaş (piştî nîvro)."
+     }
+    },
+    {
+     "id": "kmren.u2l1.a3",
+     "type": "true_false",
+     "skill": "reading",
+     "prompt": {
+      "kmr": "Rast e an şaş e?"
+     },
+     "statement": {
+      "kmr": "'Good night' silava hevdîtina êvarê ye."
+     },
+     "answer": false,
+     "explanation": {
+      "kmr": "Şaş e: hevdîtin Good evening; Good night dema veqetînê."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "Hello / Hi; Good morning / afternoon / evening."
+    },
+    {
+     "kmr": "How are you? — I'm fine, thank you."
+    },
+    {
+     "kmr": "Good night = şevbaş (veqetîn); Goodbye = bi xatirê te."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Kurmancî açıklamalar (yazım, terimler) bir Kurmancî öğretmenince; İngilizce telaffuz tarifleri ve Kurmancî karşılaştırmalar bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

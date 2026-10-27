@@ -1,0 +1,549 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-en.a0.u4.l1",
+ "courseId": "kmr-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "kmr": "Food: xwarin û vexwarin"
+ },
+ "objective": {
+  "kmr": "Xwarin û vexwarinên bingehîn bibêje; a/an û navdêrên nayên hejmartin (water, bread) nas bike; bi I want … daxwazê bike."
+ },
+ "outcomes": [
+  {
+   "kmr": "Tiştên li ser sifreya taştê dihejmêrim."
+  },
+  {
+   "kmr": "a/an bikar tînim: a cup, an egg."
+  },
+  {
+   "kmr": "I want water, please. dibêjim."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "kmr-en.a0.u3.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.bread",
+  "en.cheese",
+  "en.egg",
+  "en.milk",
+  "en.tea",
+  "en.water",
+  "en.meat",
+  "en.fish",
+  "en.iwant",
+  "en.please"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "Rengdêr berî navdêrê: a red hat."
+    },
+    {
+     "kmr": "Piştî hejmarê pirjimar: two pens."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Xwarin û vexwarin"
+   },
+   "paragraphs": [
+    {
+     "kmr": "bread (nan), cheese (penîr), egg (hêk), milk (şîr), tea (çay), water (av), meat (goşt), fish (masî)."
+    },
+    {
+     "kmr": "a ya îngilîzî wek -ek ya kurmancî ye (hêkek = an egg), lê berî navdêrê tê. Berî peyva ku bi dengdêrê dest pê dike an tê: an egg. Bi navdêrên nayên hejmartin (av, nan, şîr) a nayê bikaranîn: water, some bread (hinek nan)."
+    },
+    {
+     "kmr": "Daxwaz: I want tea, please. (Ez çay dixwazim, ji kerema xwe.) Rêz: I (ez) + want (dixwazim) + tea (çay) — lêker berî tiştî ye, ne li dawiyê wek kurmancî."
+    }
+   ],
+   "callout": {
+    "kmr": "Kurmancî: 'Ez çay dixwazim' (lêker li dawiyê). Îngilîzî: 'I want tea' (lêker li navîn)."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Xwarin"
+   },
+   "words": [
+    {
+     "entryId": "en.bread"
+    },
+    {
+     "entryId": "en.cheese"
+    },
+    {
+     "entryId": "en.egg"
+    },
+    {
+     "entryId": "en.milk"
+    },
+    {
+     "entryId": "en.tea"
+    },
+    {
+     "entryId": "en.water"
+    },
+    {
+     "entryId": "en.meat"
+    },
+    {
+     "entryId": "en.fish"
+    },
+    {
+     "entryId": "en.iwant"
+    },
+    {
+     "entryId": "en.please"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Mînak"
+   },
+   "sentences": [
+    {
+     "id": "kmren.u4l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I want tea, please."
+      }
+     ],
+     "translations": {
+      "kmr": "Ez çay dixwazim, ji kerema xwe."
+     }
+    },
+    {
+     "id": "kmren.u4l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "An egg and some bread."
+      }
+     ],
+     "translations": {
+      "kmr": "Hêkek û hinek nan."
+     },
+     "note": {
+      "kmr": "an berî dengdêrê; some bi navdêrên nayên hejmartin: hinek."
+     }
+    },
+    {
+     "id": "kmren.u4l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Milk or water?"
+      }
+     ],
+     "translations": {
+      "kmr": "Şîr an av?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "kmren.u4l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan e?"
+     },
+     "audio": {
+      "text": "cheese",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cheese",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "chair",
+       "lang": "en",
+       "why": {
+        "kmr": "chair = kursî."
+       }
+      },
+      {
+       "id": "c",
+       "text": "tea",
+       "lang": "en",
+       "why": {
+        "kmr": "tea = çay."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "cheese = penîr."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "kmren.u4l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "Kîjan rast e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "an egg",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "a egg",
+       "lang": "en",
+       "why": {
+        "kmr": "Berî dengdêrê an."
+       }
+      },
+      {
+       "id": "c",
+       "text": "an bread",
+       "lang": "en",
+       "why": {
+        "kmr": "bread bi dengdarê dest pê dike û nayê hejmartin."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "an egg."
+     }
+    },
+    {
+     "id": "kmren.u4l1.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "kmr": "'Ez av dixwazim, ji kerema xwe.' ava bike."
+     },
+     "tiles": [
+      "I",
+      "want",
+      "water,",
+      "please.",
+      "a"
+     ],
+     "answers": [
+      [
+       "I",
+       "want",
+       "water,",
+       "please."
+      ]
+     ],
+     "explanation": {
+      "kmr": "I want water, please."
+     },
+     "stimulus": {
+      "text": "Ez av dixwazim, ji kerema xwe.",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Bibêje ku tu ji bo taştê çi dixwazî."
+   },
+   "prompts": [
+    {
+     "text": "I want tea and bread, please.",
+     "lang": "en",
+     "translation": {
+      "kmr": "Ez çay û nan dixwazim, ji kerema xwe."
+     }
+    },
+    {
+     "text": "An egg, please.",
+     "lang": "en",
+     "translation": {
+      "kmr": "Hêkek, ji kerema xwe."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Ji kurmancî bo îngilîzî"
+   },
+   "exercises": [
+    {
+     "id": "kmren.u4l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "kmr": "Bi îngilîzî binivîse: 'şîr'"
+     },
+     "answers": [
+      "milk"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "kmr": "şîr = milk."
+     },
+     "stimulus": {
+      "text": "şîr",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "Ji îngilîzî bo kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "kmren.u4l1.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "bread",
+        "lang": "en"
+       },
+       "right": {
+        "text": "nan",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "egg",
+        "lang": "en"
+       },
+       "right": {
+        "text": "hêk",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "meat",
+        "lang": "en"
+       },
+       "right": {
+        "text": "goşt",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "water",
+        "lang": "en"
+       },
+       "right": {
+        "text": "av",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "bread = nan, egg = hêk, meat = goşt, water = av."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "kmren.u4l1.a1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'Ez çay dixwazim.' kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I want tea.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I tea want.",
+       "lang": "en",
+       "why": {
+        "kmr": "Lêker piştî kirdeyê tê: I want tea."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Want I tea.",
+       "lang": "en",
+       "why": {
+        "kmr": "Kirde li destpêkê: I want tea."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "I want tea."
+     }
+    },
+    {
+     "id": "kmren.u4l1.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan e?"
+     },
+     "audio": {
+      "text": "meat",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "meat",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "milk",
+       "lang": "en",
+       "why": {
+        "kmr": "milk = şîr."
+       }
+      },
+      {
+       "id": "c",
+       "text": "meet",
+       "lang": "en",
+       "why": {
+        "kmr": "meet (hevdîtin) wek meat tê xwendin ('mît'); li vir xwarin e: meat = goşt."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "meat = goşt."
+     }
+    },
+    {
+     "id": "kmren.u4l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "Rast e an şaş e?"
+     },
+     "statement": {
+      "kmr": "'an egg' rast e ji ber ku egg bi dengdêrê dest pê dike."
+     },
+     "answer": true,
+     "explanation": {
+      "kmr": "Rast e: berî dengdêrê an."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "bread, cheese, egg, milk, tea, water, meat, fish."
+    },
+    {
+     "kmr": "a/an = -ek, lê berî navdêrê; bi av/nan/şîr a tune."
+    },
+    {
+     "kmr": "I want …, please."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Kurmancî açıklamalar (yazım, terimler) bir Kurmancî öğretmenince; İngilizce telaffuz tarifleri ve Kurmancî karşılaştırmalar bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

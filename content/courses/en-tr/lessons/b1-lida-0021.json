@@ -541,35 +541,35 @@
     },
     {
      "id": "b1-lida-s0021.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "Satıcı alışveriş merkezinin diğer tarafını işaret ediyor. Giyim mağazası tam karşıda!",
       "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "Bir mağazaya girip nerede olduğunu soruyor. “Nereden kıyafet alabilirim?” diyor.",
-       "lang": "tr",
+       "text": "He goes into a shop to ask for directions. “Where can I buy clothes?” he asks.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'He goes into a shop to ask for directions. “Where can I buy clothes?” he asks.'"
+        "en": "That is the meaning of another page: 'Bir mağazaya girip nerede olduğunu soruyor. “Nereden kıyafet alabilirim?” diyor.'"
        }
       },
       {
        "id": "b",
-       "text": "Satıcı alışveriş merkezinin diğer tarafını işaret ediyor. Giyim mağazası tam karşıda!",
-       "lang": "tr"
+       "text": "The shopkeeper points to the other side of the mall. The clothing store is on the opposite side!",
+       "lang": "en"
       },
       {
        "id": "c",
-       "text": "Alışveriş merkezinde giyim mağazasını bulamıyor.",
-       "lang": "tr",
+       "text": "In the shopping mall he cannot find the clothing store.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'In the shopping mall he cannot find the clothing store.'"
+        "en": "That is the meaning of another page: 'Alışveriş merkezinde giyim mağazasını bulamıyor.'"
        }
       }
      ],

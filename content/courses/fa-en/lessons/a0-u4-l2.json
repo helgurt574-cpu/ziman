@@ -1,0 +1,546 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-en.a0.u4.l2",
+ "courseId": "fa-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "At the café: در کافه"
+ },
+ "objective": {
+  "fa": "سفارش و صورت‌حساب: Can I have …, please? / How much is it? / The bill, please. گرسنه و تشنه بودن: I'm hungry / thirsty."
+ },
+ "outcomes": [
+  {
+   "fa": "I'm hungry. I'm thirsty. می‌گویم."
+  },
+  {
+   "fa": "Can I have a cup of tea, please? می‌پرسم."
+  },
+  {
+   "fa": "The bill, please. می‌گویم."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "fa-en.a0.u4.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.hungry",
+  "en.thirsty",
+  "en.cup",
+  "en.bill",
+  "en.howmuch",
+  "en.drink",
+  "en.eat",
+  "en.thankyou"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های قبل"
+   },
+   "points": [
+    {
+     "fa": "I want …, please."
+    },
+    {
+     "fa": "an egg؛ water."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "در کافه"
+   },
+   "paragraphs": [
+    {
+     "fa": "خبر خوب: انگلیسی این را مثل فارسی می‌گوید: گرسنه‌ام = I'm hungry، تشنه‌ام = I'm thirsty (صفت + بودن). فقط am قبل از صفت می‌آید."
+    },
+    {
+     "fa": "سفارش مؤدبانه: Can I have a cup of tea, please? (می‌شود یک فنجان چای بگیرم؟) گارسون: Anything else? (چیز دیگری؟) — No, thank you."
+    },
+    {
+     "fa": "صورت‌حساب: How much is it? (چقدر می‌شود؟) — The bill, please. (صورت‌حساب، لطفاً.)"
+    }
+   ],
+   "callout": {
+    "fa": "تعارف فارسی را به انگلیسی ترجمه نکن؛ please و thank you کافی و مؤدبانه است."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "کلمه‌های کافه"
+   },
+   "words": [
+    {
+     "entryId": "en.hungry"
+    },
+    {
+     "entryId": "en.thirsty"
+    },
+    {
+     "entryId": "en.cup"
+    },
+    {
+     "entryId": "en.bill"
+    },
+    {
+     "entryId": "en.howmuch"
+    },
+    {
+     "entryId": "en.drink"
+    },
+    {
+     "entryId": "en.eat"
+    },
+    {
+     "entryId": "en.thankyou"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه‌ها"
+   },
+   "sentences": [
+    {
+     "id": "faen.u4l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I'm hungry and thirsty."
+      }
+     ],
+     "translations": {
+      "fa": "گرسنه و تشنه‌ام."
+     }
+    },
+    {
+     "id": "faen.u4l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Can I have a cup of tea, please?"
+      }
+     ],
+     "translations": {
+      "fa": "می‌شود یک فنجان چای بگیرم، لطفاً؟"
+     }
+    },
+    {
+     "id": "faen.u4l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The bill, please."
+      }
+     ],
+     "translations": {
+      "fa": "صورت‌حساب، لطفاً."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "faen.u4l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام است؟"
+     },
+     "audio": {
+      "text": "I'm thirsty.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I'm thirsty.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I'm hungry.",
+       "lang": "en",
+       "why": {
+        "fa": "hungry = گرسنه."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I'm thirty.",
+       "lang": "en",
+       "why": {
+        "fa": "thirty = سی (ساله)؛ thirsty سین دارد."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "تشنه‌ام."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "faen.u4l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«گرسنه‌ام.» کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I'm hungry.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I hungry.",
+       "lang": "en",
+       "why": {
+        "fa": "am لازم است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hungry I am.",
+       "lang": "en",
+       "why": {
+        "fa": "ترتیب: I am hungry."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "I'm hungry."
+     }
+    },
+    {
+     "id": "faen.u4l2.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "fa": "«صورت‌حساب، لطفاً.» را بساز."
+     },
+     "tiles": [
+      "The",
+      "bill,",
+      "please.",
+      "eat"
+     ],
+     "answers": [
+      [
+       "The",
+       "bill,",
+       "please."
+      ]
+     ],
+     "explanation": {
+      "fa": "The bill, please."
+     },
+     "stimulus": {
+      "text": "صورت‌حساب، لطفاً.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار"
+   },
+   "intro": {
+    "fa": "در کافه سفارش بده و صورت‌حساب بخواه."
+   },
+   "prompts": [
+    {
+     "text": "Can I have a cup of tea, please?",
+     "lang": "en",
+     "translation": {
+      "fa": "می‌شود یک فنجان چای بگیرم؟"
+     }
+    },
+    {
+     "text": "The bill, please. Thank you!",
+     "lang": "en",
+     "translation": {
+      "fa": "صورت‌حساب، لطفاً. ممنون!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به انگلیسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.u4l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "fa": "«تشنه‌ام.» را بنویس."
+     },
+     "answers": [
+      "I'm thirsty.",
+      "I'm thirsty",
+      "I am thirsty.",
+      "I am thirsty"
+     ],
+     "nearMisses": [
+      {
+       "answer": "I thirsty.",
+       "why": {
+        "fa": "am لازم است."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "fa": "I'm thirsty."
+     },
+     "stimulus": {
+      "text": "تشنه‌ام.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از انگلیسی به فارسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.u4l2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جفت کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "hungry",
+        "lang": "en"
+       },
+       "right": {
+        "text": "گرسنه",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "thirsty",
+        "lang": "en"
+       },
+       "right": {
+        "text": "تشنه",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "bill",
+        "lang": "en"
+       },
+       "right": {
+        "text": "صورت‌حساب",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "drink",
+        "lang": "en"
+       },
+       "right": {
+        "text": "نوشیدن",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "hungry = گرسنه، thirsty = تشنه."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "faen.u4l2.a1",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "fa": "برای صورت‌حساب چه می‌گویی؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "The bill, please.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "The bell, please.",
+       "lang": "en",
+       "why": {
+        "fa": "bell = زنگ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bill me tea.",
+       "lang": "en",
+       "why": {
+        "fa": "بی‌معناست."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "The bill, please."
+     }
+    },
+    {
+     "id": "faen.u4l2.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام است؟"
+     },
+     "audio": {
+      "text": "Can I have a cup of tea, please?",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Can I have a cup of tea, please?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Can I have a cup of water, please?",
+       "lang": "en",
+       "why": {
+        "fa": "water = آب."
+       }
+      },
+      {
+       "id": "c",
+       "text": "How much is it?",
+       "lang": "en",
+       "why": {
+        "fa": "این: چقدر است؟"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "یک فنجان چای."
+     }
+    },
+    {
+     "id": "faen.u4l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست است یا نادرست؟"
+     },
+     "statement": {
+      "fa": "«گرسنه‌ام» و «I'm hungry» ساخت مشابهی دارند: صفت + بودن."
+     },
+     "answer": true,
+     "explanation": {
+      "fa": "درست."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "I'm hungry. I'm thirsty."
+    },
+    {
+     "fa": "Can I have …, please?"
+    },
+    {
+     "fa": "How much is it? — The bill, please."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Farsça açıklamalar bir Farsça öğretmenince; İngilizce telaffuz tarifleri ve Farsça karşılaştırmalar (Latin harfli yaklaşık okunuşlar dahil) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

@@ -541,36 +541,36 @@
     },
     {
      "id": "b2-lida-s0030.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "tr": "Dinle. Hangi sayfa?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "Ji dema ku ez hatim Norwêcê hema hema tu pereyê min nemabû. Mêrê min carekê ji bo firavînê pere da min, lê ji ber ku pereyê min pir hindik bû min ew parast. Hevalên min ên li dibistanê dixwazin ji min re bibin alîkar ku karekî peyda bikim. Mêrê min, min ji bo karê paqijiyê minasib nabîne.",
       "lang": "kmr"
+     },
+     "prompt": {
+      "tr": "Bu ne demek?"
      },
      "options": [
       {
        "id": "a",
-       "text": "Piştî demekê me biryar da ku em bizewicin. Ez ji malbateke feqîr hatim, lema jî hebûna mêrekî biyanî yê ku bikaribe debara malbata min bike, bû parekî sedema ku ez bi wî re bizewicim.",
-       "lang": "kmr",
+       "text": "Bir süre sonra evlenmeye karar verdik. Fakir bir aileden geliyorum ve aileme bakabilecek yabancı bir eşimin olması onunla evlenme sebeplerimden biriydi.",
+       "lang": "tr",
        "why": {
-        "tr": "Bu sayfanın anlamı: 'Bir süre sonra evlenmeye karar verdik. Fakir bir aileden geliyorum ve aileme bakabilecek yabancı bir eşimin olması onunla evlenme sebeplerimden biriydi.'"
+        "tr": "Bu başka bir sayfanın anlamı: 'Piştî demekê me biryar da ku em bizewicin. Ez ji malbateke feqîr hatim, lema jî hebûna mêrekî biyanî yê ku bikaribe debara malbata min bike, bû parekî sedema ku ez bi wî re bizewicim.'"
        }
       },
       {
        "id": "b",
-       "text": "Nizanim paşeroj wê çi bi xwe re bîne. Plana min ew e ku ez biçim dibistanek din, lê mêrê min naxwaze ku ez wiya bikim. Ew plan dike ku dûrtir biçe da ku karê min tevlihev bike. Ez dixwazim li ber xwe bidim lê nizanim çawa. Jiyana li welatekî din bi mêrekî pîr re ji ya ku min texmîn dikir dijwartir e.",
-       "lang": "kmr",
+       "text": "Gelecek ne getirir bilmiyorum. Planım başka bir okula daha gitmek fakat eşim bunu istemiyor. Hatta okula gitmemi zorlaştırmak için daha uzağa taşınmayı planlıyor. Karşı koymak istiyorum ama nasıl yapacağımı bilmiyorum. Yabancı bir ülkede yaşlı bir eşle yaşamak sandığım kadar kolay değilmiş.",
+       "lang": "tr",
        "why": {
-        "tr": "Bu sayfanın anlamı: 'Gelecek ne getirir bilmiyorum. Planım başka bir okula daha gitmek fakat eşim bunu istemiyor. Hatta okula gitmemi zorlaştırmak için daha uzağa taşınmayı planlıyor. Karşı koymak istiyorum ama nasıl yapacağımı bilmiyorum. Yabancı bir ülkede yaşlı bir eşle yaşamak sandığım kadar kolay değilmiş.'"
+        "tr": "Bu başka bir sayfanın anlamı: 'Nizanim paşeroj wê çi bi xwe re bîne. Plana min ew e ku ez biçim dibistanek din, lê mêrê min naxwaze ku ez wiya bikim. Ew plan dike ku dûrtir biçe da ku karê min tevlihev bike. Ez dixwazim li ber xwe bidim lê nizanim çawa. Jiyana li welatekî din bi mêrekî pîr re ji ya ku min texmîn dikir dijwartir e.'"
        }
       },
       {
        "id": "c",
-       "text": "Ji dema ku ez hatim Norwêcê hema hema tu pereyê min nemabû. Mêrê min carekê ji bo firavînê pere da min, lê ji ber ku pereyê min pir hindik bû min ew parast. Hevalên min ên li dibistanê dixwazin ji min re bibin alîkar ku karekî peyda bikim. Mêrê min, min ji bo karê paqijiyê minasib nabîne.",
-       "lang": "kmr"
+       "text": "Norveç’e geldiğimden beri doğru düzgün hiç param olmamıştı. Bir keresinde eşim öğle yemeği için bana para vermişti ancak başka hiç param olmadığı için onu harcamamıştım. Okuldan arkadaşlarım bir işe girmem için bana yardımcı olmak istiyor ama kocam çalışmamı istemiyor. Bir temizlikçi olarak çalışmanın bana uygun olmadığını düşünüyor.",
+       "lang": "tr"
       }
      ],
      "correct": "c",
@@ -603,7 +603,7 @@
    "LIDA Stories — Illustrated by: Sunniva Høiby-Øiset",
    "LIDA Stories — Translated by: Hebûn Stembar",
    "LIDA Stories — Read by: Rabia Ege",
-   "LIDA Stories — Türkçe translation: Elif İçel",
+   "LIDA Stories — Turkish translation: Elif İçel",
    "Ziman (otomatik ders düzeni)"
   ],
   "source": "https://lidastories.net/uk/stories/kmr/0030/",

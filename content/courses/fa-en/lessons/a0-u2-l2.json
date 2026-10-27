@@ -1,0 +1,549 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-en.a0.u2.l2",
+ "courseId": "fa-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "What's your name? آشنایی"
+ },
+ "objective": {
+  "fa": "اسم خود را گفتن و پرسیدن؛ my و your قبل از اسم (برعکسِ اضافهٔ فارسی)؛ is در وسط جمله."
+ },
+ "outcomes": [
+  {
+   "fa": "What's your name? می‌پرسم و با My name is … جواب می‌دهم."
+  },
+  {
+   "fa": "Nice to meet you. می‌گویم."
+  },
+  {
+   "fa": "می‌دانم «اسمِ من» در انگلیسی my name است (ترتیب برعکس)."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "fa-en.a0.u2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.name",
+  "en.my",
+  "en.your",
+  "en.what",
+  "en.nicetomeetyou",
+  "en.hello",
+  "en.please",
+  "en.yes"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های قبل"
+   },
+   "points": [
+    {
+     "fa": "Hello! How are you? — I'm fine, thank you."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "آشنایی"
+   },
+   "paragraphs": [
+    {
+     "fa": "در فارسی مالک بعد از اسم با کسرهٔ اضافه می‌آید: اسمِ من، اسمِ شما (یا اسمم). در انگلیسی برعکس: کلمهٔ ملکی قبل از اسم و بدون اضافه: my name، your name."
+    },
+    {
+     "fa": "What's your name? (اسم شما چیست؟) — My name is Sara. (اسم من سارا است.) کوتاه‌تر: I'm Sara. What's = What is."
+    },
+    {
+     "fa": "بعد از آشنایی: Nice to meet you. (از آشنایی‌تان خوشوقتم.) — Nice to meet you too."
+    }
+   ],
+   "callout": {
+    "fa": "فارسی: «اسم من سارا است» (است در آخر). انگلیسی: «My name is Sara» (is در وسط)."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "کلمه‌های آشنایی"
+   },
+   "words": [
+    {
+     "entryId": "en.name"
+    },
+    {
+     "entryId": "en.my"
+    },
+    {
+     "entryId": "en.your"
+    },
+    {
+     "entryId": "en.what"
+    },
+    {
+     "entryId": "en.nicetomeetyou"
+    },
+    {
+     "entryId": "en.hello"
+    },
+    {
+     "entryId": "en.please"
+    },
+    {
+     "entryId": "en.yes"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه‌ها"
+   },
+   "sentences": [
+    {
+     "id": "faen.u2l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "What's your name?"
+      }
+     ],
+     "translations": {
+      "fa": "اسم شما چیست؟"
+     }
+    },
+    {
+     "id": "faen.u2l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My name is Sara."
+      }
+     ],
+     "translations": {
+      "fa": "اسم من سارا است."
+     }
+    },
+    {
+     "id": "faen.u2l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Nice to meet you."
+      }
+     ],
+     "translations": {
+      "fa": "از آشنایی‌تان خوشوقتم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "faen.u2l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام است؟"
+     },
+     "audio": {
+      "text": "What's your name?",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "What's your name?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "My name is Ali.",
+       "lang": "en",
+       "why": {
+        "fa": "این جواب است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Nice to meet you.",
+       "lang": "en",
+       "why": {
+        "fa": "این: خوشوقتم."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "اسم شما چیست؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "faen.u2l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«اسم من علی است.» کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "My name is Ali.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Name my is Ali.",
+       "lang": "en",
+       "why": {
+        "fa": "my قبل از اسم."
+       }
+      },
+      {
+       "id": "c",
+       "text": "My name Ali is.",
+       "lang": "en",
+       "why": {
+        "fa": "is وسط جمله."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "My name is Ali."
+     }
+    },
+    {
+     "id": "faen.u2l2.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "fa": "«اسم شما چیست؟» را بساز."
+     },
+     "tiles": [
+      "What's",
+      "your",
+      "name?",
+      "my"
+     ],
+     "answers": [
+      [
+       "What's",
+       "your",
+       "name?"
+      ]
+     ],
+     "explanation": {
+      "fa": "What's your name?"
+     },
+     "stimulus": {
+      "text": "اسم شما چیست؟",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار"
+   },
+   "intro": {
+    "fa": "خودت را معرفی کن."
+   },
+   "prompts": [
+    {
+     "text": "Hello! My name is Reza.",
+     "lang": "en",
+     "translation": {
+      "fa": "سلام! اسم من رضا است."
+     }
+    },
+    {
+     "text": "Nice to meet you.",
+     "lang": "en",
+     "translation": {
+      "fa": "از آشنایی‌تان خوشوقتم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به انگلیسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.u2l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "fa": "«اسم من علی است.» را بنویس."
+     },
+     "answers": [
+      "My name is Ali.",
+      "My name is Ali",
+      "I'm Ali.",
+      "I'm Ali"
+     ],
+     "nearMisses": [
+      {
+       "answer": "My name Ali is.",
+       "why": {
+        "fa": "is وسط جمله: My name is Ali."
+       }
+      },
+      {
+       "answer": "Name my is Ali.",
+       "why": {
+        "fa": "my قبل از name."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "fa": "My name is Ali."
+     },
+     "stimulus": {
+      "text": "اسم من علی است.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از انگلیسی به فارسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.u2l2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جفت کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "my name",
+        "lang": "en"
+       },
+       "right": {
+        "text": "اسم من",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "your name",
+        "lang": "en"
+       },
+       "right": {
+        "text": "اسم شما",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "Nice to meet you.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "خوشوقتم.",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "please",
+        "lang": "en"
+       },
+       "right": {
+        "text": "لطفاً",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "my name = اسم من، your name = اسم شما."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "faen.u2l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "'your' یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مال تو / شما",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "مال من",
+       "lang": "fa",
+       "why": {
+        "fa": "مال من = my."
+       }
+      },
+      {
+       "id": "c",
+       "text": "مال او",
+       "lang": "fa",
+       "why": {
+        "fa": "مال او = his / her."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "your = مال تو/شما."
+     }
+    },
+    {
+     "id": "faen.u2l2.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام است؟"
+     },
+     "audio": {
+      "text": "Nice to meet you.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Nice to meet you.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "How are you?",
+       "lang": "en",
+       "why": {
+        "fa": "How are you = حالت چطور است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Thank you.",
+       "lang": "en",
+       "why": {
+        "fa": "Thank you = ممنون."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "خوشوقتم."
+     }
+    },
+    {
+     "id": "faen.u2l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست است یا نادرست؟"
+     },
+     "statement": {
+      "fa": "در انگلیسی مثل فارسی، مالک بعد از اسم می‌آید (name my)."
+     },
+     "answer": false,
+     "explanation": {
+      "fa": "نادرست: my name."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "What's your name? — My name is … / I'm …"
+    },
+    {
+     "fa": "اسمِ من → my name (ترتیب برعکس)."
+    },
+    {
+     "fa": "is وسط جمله."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Farsça açıklamalar bir Farsça öğretmenince; İngilizce telaffuz tarifleri ve Farsça karşılaştırmalar (Latin harfli yaklaşık okunuşlar dahil) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

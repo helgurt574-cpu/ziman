@@ -1,0 +1,529 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-en.a1.g1.l1",
+ "courseId": "fa-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "Tomorrow I will…: آینده (will، going to)"
+ },
+ "objective": {
+  "fa": "آینده با will + فعل ساده و be going to؛ منفی won't."
+ },
+ "outcomes": [
+  {
+   "fa": "Tomorrow I will work. می‌گویم."
+  },
+  {
+   "fa": "I won't go."
+  },
+  {
+   "fa": "برای برنامه I'm going to …"
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "fa-en.a1.u2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.will",
+  "en.tomorrow",
+  "en.go",
+  "en.come",
+  "en.work"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های قبل"
+   },
+   "points": [
+    {
+     "fa": "went، ate؛ didn't."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "آینده"
+   },
+   "paragraphs": [
+    {
+     "fa": "فارسی رسمی «خواهم رفت» می‌گوید و در گفتار اغلب حال را به کار می‌برد (فردا می‌روم). انگلیسی will را قبل از فعل ساده می‌گذارد: I will go. برای همه یکسان: she will go. کوتاه: I'll."
+    },
+    {
+     "fa": "منفی: will not = won't: I won't go (نخواهم رفت / نمی‌روم)."
+    },
+    {
+     "fa": "برای برنامه‌های از پیش: be going to: I'm going to visit my mother on Sunday."
+    }
+   ],
+   "callout": {
+    "fa": "«فردا می‌روم» را با حال ساده ترجمه نکن: Tomorrow I will go (یا I'm going to go)."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "آینده"
+   },
+   "words": [
+    {
+     "entryId": "en.will"
+    },
+    {
+     "entryId": "en.tomorrow"
+    },
+    {
+     "entryId": "en.go"
+    },
+    {
+     "entryId": "en.come"
+    },
+    {
+     "entryId": "en.work"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه‌ها"
+   },
+   "sentences": [
+    {
+     "id": "faen.a1g1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Tomorrow I will work at home."
+      }
+     ],
+     "translations": {
+      "fa": "فردا در خانه کار می‌کنم."
+     }
+    },
+    {
+     "id": "faen.a1g1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "She won't come today."
+      }
+     ],
+     "translations": {
+      "fa": "او امروز نمی‌آید."
+     }
+    },
+    {
+     "id": "faen.a1g1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I'm going to go to the zoo on Sunday."
+      }
+     ],
+     "translations": {
+      "fa": "یکشنبه به باغ‌وحش می‌روم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "faen.a1g1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام است؟"
+     },
+     "audio": {
+      "text": "I'll come tomorrow.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I'll come tomorrow.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I came yesterday.",
+       "lang": "en",
+       "why": {
+        "fa": "came گذشته است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I won't come tomorrow.",
+       "lang": "en",
+       "why": {
+        "fa": "won't منفی است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "فردا می‌آیم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "faen.a1g1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«خواهیم رفت.» کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "We will go.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "We will to go.",
+       "lang": "en",
+       "why": {
+        "fa": "to نمی‌آید."
+       }
+      },
+      {
+       "id": "c",
+       "text": "We will goes.",
+       "lang": "en",
+       "why": {
+        "fa": "فعل ساده."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "We will go."
+     }
+    },
+    {
+     "id": "faen.a1g1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "fa": "«او فردا نمی‌آید.» (زن) را بساز."
+     },
+     "tiles": [
+      "She",
+      "won't",
+      "come",
+      "tomorrow.",
+      "will"
+     ],
+     "answers": [
+      [
+       "She",
+       "won't",
+       "come",
+       "tomorrow."
+      ]
+     ],
+     "explanation": {
+      "fa": "She won't come tomorrow."
+     },
+     "stimulus": {
+      "text": "او فردا نمی‌آید.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار"
+   },
+   "intro": {
+    "fa": "دو کاری که فردا می‌کنی را بگو."
+   },
+   "prompts": [
+    {
+     "text": "Tomorrow I will work.",
+     "lang": "en",
+     "translation": {
+      "fa": "فردا کار می‌کنم."
+     }
+    },
+    {
+     "text": "I'm going to read a book.",
+     "lang": "en",
+     "translation": {
+      "fa": "می‌خواهم کتابی بخوانم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به انگلیسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.a1g1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "fa": "«خواهم آمد.» را بنویس."
+     },
+     "answers": [
+      "I will come.",
+      "I will come",
+      "I'll come.",
+      "I'll come"
+     ],
+     "nearMisses": [
+      {
+       "answer": "I will to come.",
+       "why": {
+        "fa": "to نمی‌آید."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "fa": "I will come."
+     },
+     "stimulus": {
+      "text": "خواهم آمد.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از انگلیسی به فارسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.a1g1.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جفت کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "I will go",
+        "lang": "en"
+       },
+       "right": {
+        "text": "خواهم رفت",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "I won't go",
+        "lang": "en"
+       },
+       "right": {
+        "text": "نخواهم رفت",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "I went",
+        "lang": "en"
+       },
+       "right": {
+        "text": "رفتم",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "I go",
+        "lang": "en"
+       },
+       "right": {
+        "text": "می‌روم",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "will go / won't go / went / go."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "faen.a1g1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "'won't' کوتاه‌شدهٔ چیست؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "will not",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "want not",
+       "lang": "en",
+       "why": {
+        "fa": "won't = will not."
+       }
+      },
+      {
+       "id": "c",
+       "text": "was not",
+       "lang": "en",
+       "why": {
+        "fa": "wasn't."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "will not."
+     }
+    },
+    {
+     "id": "faen.a1g1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "کدام درست است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "He will work tomorrow.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "He will works tomorrow.",
+       "lang": "en",
+       "why": {
+        "fa": "will + فعل ساده."
+       }
+      },
+      {
+       "id": "c",
+       "text": "He wills work tomorrow.",
+       "lang": "en",
+       "why": {
+        "fa": "will تغییر نمی‌کند."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "He will work tomorrow."
+     }
+    },
+    {
+     "id": "faen.a1g1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست است یا نادرست؟"
+     },
+     "statement": {
+      "fa": "«be going to» برای برنامه‌های از پیش تعیین‌شده رایج است."
+     },
+     "answer": true,
+     "explanation": {
+      "fa": "درست."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "will + فعل ساده؛ منفی won't."
+    },
+    {
+     "fa": "برنامه: be going to."
+    },
+    {
+     "fa": "will برای همه یکسان."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Farsça açıklamalar bir Farsça öğretmenince; İngilizce telaffuz tarifleri ve Farsça karşılaştırmalar (Latin harfli yaklaşık okunuşlar dahil) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

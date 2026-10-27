@@ -545,35 +545,35 @@
     },
     {
      "id": "b1-lida-s0021.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "tr": "Dinle. Hangi sayfa?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "اشترى زوجا من السراويل بدلاً من ذلك، لأنها كانت ضمن التخفيضات، وقرر أن يشتري القميص في الشهر القادم بعد أخذ راتبه.",
       "lang": "ar"
+     },
+     "prompt": {
+      "tr": "Bu ne demek?"
      },
      "options": [
       {
        "id": "a",
-       "text": "اشترى زوجا من السراويل بدلاً من ذلك، لأنها كانت ضمن التخفيضات، وقرر أن يشتري القميص في الشهر القادم بعد أخذ راتبه.",
-       "lang": "ar"
+       "text": "İndirimde olduğu için gömlek yerine yeni bir pantolon alıyor. Gelecek ay maaşını aldığında yeni bir gömlek almaya karar veriyor.",
+       "lang": "tr"
       },
       {
        "id": "b",
-       "text": "أصبح قميص علي قديماً. إنه بحاجة لواحد جديد.",
-       "lang": "ar",
+       "text": "Ali’nin gömleği eskimiş. Yeni bir tanesine ihtiyacı var.",
+       "lang": "tr",
        "why": {
-        "tr": "Bu sayfanın anlamı: 'Ali’nin gömleği eskimiş. Yeni bir tanesine ihtiyacı var.'"
+        "tr": "Bu başka bir sayfanın anlamı: 'أصبح قميص علي قديماً. إنه بحاجة لواحد جديد.'"
        }
       },
       {
        "id": "c",
-       "text": "ذهب إلى مركز التسوق لشراء ملابس جديدة.",
-       "lang": "ar",
+       "text": "Kendisine yeni kıyafetler bakmak için alışveriş merkezine gidiyor.",
+       "lang": "tr",
        "why": {
-        "tr": "Bu sayfanın anlamı: 'Kendisine yeni kıyafetler bakmak için alışveriş merkezine gidiyor.'"
+        "tr": "Bu başka bir sayfanın anlamı: 'ذهب إلى مركز التسوق لشراء ملابس جديدة.'"
        }
       }
      ],
@@ -607,7 +607,7 @@
    "LIDA Stories — Illustrated by: Sara Sahar Haidari",
    "LIDA Stories — Translated by: Zahraa",
    "LIDA Stories — Read by: Mustafa Mahmoud Ahmed",
-   "LIDA Stories — Türkçe translation: Elif İçel",
+   "LIDA Stories — Turkish translation: Elif İçel",
    "Ziman (otomatik ders düzeni)"
   ],
   "source": "https://lidastories.net/uk/stories/ar/0021/",

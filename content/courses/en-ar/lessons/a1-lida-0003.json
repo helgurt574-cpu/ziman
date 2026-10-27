@@ -590,35 +590,35 @@
     },
     {
      "id": "a1-lida-s0003.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "“هل تريد بعضاً من هذا؟”",
       "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "“هل تريد بعضاً من هذا؟”",
-       "lang": "ar"
+       "text": "“Would you like some of this?”",
+       "lang": "en"
       },
       {
        "id": "b",
-       "text": "“أريد من تلك، لو سمحت.”",
-       "lang": "ar",
+       "text": "“I would like that one, please.”",
+       "lang": "en",
        "why": {
-        "en": "That page means: '“I would like that one, please.”'"
+        "en": "That is the meaning of another page: '“أريد من تلك، لو سمحت.”'"
        }
       },
       {
        "id": "c",
-       "text": "“من فضلك، هل يمكنني رؤية هذه؟”",
-       "lang": "ar",
+       "text": "“Could I see that one, please?”",
+       "lang": "en",
        "why": {
-        "en": "That page means: '“Could I see that one, please?”'"
+        "en": "That is the meaning of another page: '“من فضلك، هل يمكنني رؤية هذه؟”'"
        }
       }
      ],

@@ -1,0 +1,539 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.g1.l2",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "tr": "Sit down, please! Emir kipi"
+ },
+ "objective": {
+  "tr": "Emir kipi: fiilin yalın hâli (Sit down! Read!); olumsuz Don't …!; kibarlık için please ve Let's … (hadi …)."
+ },
+ "outcomes": [
+  {
+   "tr": "Sınıf talimatlarını anlarım: Read, write, sit down."
+  },
+  {
+   "tr": "Olumsuz emir: Don't eat!"
+  },
+  {
+   "tr": "Let's go! (Hadi gidelim!) derim."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-en.a1.g1.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.sit",
+  "en.read",
+  "en.write",
+  "en.come",
+  "en.go",
+  "en.please",
+  "en.dont"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Gelecek: will go, won't go."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Emir"
+   },
+   "paragraphs": [
+    {
+     "tr": "Türkçede emir sen/siz ayrımı yapar (otur / oturun); İngilizcede tek biçim vardır ve fiilin yalın hâlidir: Sit down! Read! Come here! Hem bir kişiye hem kalabalığa söylenir."
+    },
+    {
+     "tr": "Olumsuz emir Don't ile: Don't eat! (Yeme!) Don't go! (Gitme!)"
+    },
+    {
+     "tr": "Kibarlık için please başa ya da sona eklenir: Sit down, please. Kendini de içine katan öneri için Let's: Let's go! (Hadi gidelim!)"
+    }
+   ],
+   "callout": {
+    "tr": "İngilizcede yalın emir sert duyulabilir; yabancılarla please ya da Could you …, please? tercih edilir."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Sınıf fiilleri"
+   },
+   "words": [
+    {
+     "entryId": "en.sit"
+    },
+    {
+     "entryId": "en.read"
+    },
+    {
+     "entryId": "en.write"
+    },
+    {
+     "entryId": "en.come"
+    },
+    {
+     "entryId": "en.go"
+    },
+    {
+     "entryId": "en.please"
+    },
+    {
+     "entryId": "en.dont"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "tren.a1g2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Come here, please."
+      }
+     ],
+     "translations": {
+      "tr": "Buraya gel(in), lütfen."
+     }
+    },
+    {
+     "id": "tren.a1g2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Don't write on the map!"
+      }
+     ],
+     "translations": {
+      "tr": "Haritaya yazma!"
+     }
+    },
+    {
+     "id": "tren.a1g2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Let's eat!"
+      }
+     ],
+     "translations": {
+      "tr": "Hadi yiyelim!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1g2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangisi?"
+     },
+     "audio": {
+      "text": "Don't sit here!",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Don't sit here!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Sit here!",
+       "lang": "en",
+       "why": {
+        "tr": "Don't duymadın mı? Olumsuz emirdi."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Let's sit here!",
+       "lang": "en",
+       "why": {
+        "tr": "Let's = hadi …"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Don't sit here! = Buraya oturma!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1g2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'Yazmayın!' hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Don't write!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "No write!",
+       "lang": "en",
+       "why": {
+        "tr": "Olumsuz emir Don't ile."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Doesn't write!",
+       "lang": "en",
+       "why": {
+        "tr": "Emirde hep Don't."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Don't write!"
+     }
+    },
+    {
+     "id": "tren.a1g2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "'Lütfen oturun.' cümlesini kur."
+     },
+     "tiles": [
+      "Sit",
+      "down,",
+      "please.",
+      "Don't"
+     ],
+     "answers": [
+      [
+       "Sit",
+       "down,",
+       "please."
+      ]
+     ],
+     "explanation": {
+      "tr": "Sit down, please."
+     },
+     "stimulus": {
+      "text": "Lütfen oturun.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Bir arkadaşına üç kibar talimat ver."
+   },
+   "prompts": [
+    {
+     "text": "Come here, please.",
+     "lang": "en",
+     "translation": {
+      "tr": "Buraya gel, lütfen."
+     }
+    },
+    {
+     "text": "Let's go!",
+     "lang": "en",
+     "translation": {
+      "tr": "Hadi gidelim!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden İngilizceye"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1g2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'Gitme!'"
+     },
+     "answers": [
+      "Don't go!",
+      "Don't go",
+      "Do not go!",
+      "Do not go"
+     ],
+     "nearMisses": [
+      {
+       "answer": "No go!",
+       "why": {
+        "tr": "Olumsuz emir: Don't go!"
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "tr": "Don't go!"
+     },
+     "stimulus": {
+      "text": "Gitme!",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizceden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1g2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Read!",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Oku!",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "Sit down!",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Otur!",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "Don't eat!",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Yeme!",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "Let's go!",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Hadi gidelim!",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "Read! / Sit down! / Don't eat! / Let's go!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.a1g2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "İngilizcede emir kipi nasıl kurulur?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "fiilin yalın hâliyle",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "fiile -s ekleyerek",
+       "lang": "tr",
+       "why": {
+        "tr": "-s geniş zamanda he/she/it içindir."
+       }
+      },
+      {
+       "id": "c",
+       "text": "will + fiil",
+       "lang": "tr",
+       "why": {
+        "tr": "will gelecektir."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Emir = yalın fiil: Read!"
+     }
+    },
+    {
+     "id": "tren.a1g2.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangisi?"
+     },
+     "audio": {
+      "text": "Let's read!",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Let's read!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Read!",
+       "lang": "en",
+       "why": {
+        "tr": "Let's yoktu mu? Hadi okuyalım demekti."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Don't read!",
+       "lang": "en",
+       "why": {
+        "tr": "Olumsuz değildi."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Let's read! = Hadi okuyalım!"
+     }
+    },
+    {
+     "id": "tren.a1g2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "İngilizcede bir kişiye ve birkaç kişiye farklı emir biçimi kullanılır."
+     },
+     "answer": false,
+     "explanation": {
+      "tr": "Yanlış: tek biçim (Sit down!) ikisi için de."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Emir = yalın fiil: Sit down! Read!"
+    },
+    {
+     "tr": "Olumsuz: Don't …!"
+    },
+    {
+     "tr": "please; Let's … = hadi …"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe açıklamalar ve İngilizce telaffuz tarifleri (IPA, Türkçe yaklaşık karşılıklar) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

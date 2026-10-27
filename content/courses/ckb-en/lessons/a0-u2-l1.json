@@ -1,0 +1,557 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-en.a0.u2.l1",
+ "courseId": "ckb-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ckb": "Hello! سڵاو و خوات لەگەڵ"
+ },
+ "objective": {
+  "ckb": "سڵاوکردن بە پێی کاتی ڕۆژ (Good morning / afternoon / evening)، پرسینی حاڵ (How are you? — I'm fine, thank you) و ماڵئاوایی."
+ },
+ "outcomes": [
+  {
+   "ckb": "بەیانی، دوای نیوەڕۆ و ئێوارە سڵاوی دروست دەکەم."
+  },
+  {
+   "ckb": "وەڵامی How are you? دەدەمەوە: I'm fine, thank you."
+  },
+  {
+   "ckb": "دەزانم Good night تەنیا بۆ ماڵئاوایییە."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "ckb-en.a0.u1.l4"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.hello",
+  "en.hi",
+  "en.goodmorning",
+  "en.goodafternoon",
+  "en.goodevening",
+  "en.goodnight",
+  "en.goodbye",
+  "en.howareyou",
+  "en.imfine",
+  "en.thankyou"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "th (thank you)."
+    },
+    {
+     "ckb": "بزوێنە کورتەکان."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "سڵاو"
+   },
+   "paragraphs": [
+    {
+     "ckb": "Hello باوترین سڵاوە؛ Hi دۆستانەترە. بە پێی کات: Good morning (تا نیوەڕۆ)، Good afternoon (دوای نیوەڕۆ)، Good evening (ئێوارە، کاتی بینین)."
+    },
+    {
+     "ckb": "Good night وەک «شەوباش» تەنیا کاتی جیابوونەوە یان خەوتن دەگوترێت. بۆ ماڵئاوایی: Goodbye یان Bye."
+    },
+    {
+     "ckb": "How are you? (چۆنی؟) — I'm fine, thank you. And you? (باشم، سوپاس. تۆ چۆنی؟). ئینگلیزی جیاوازی «تۆ» و «ئێوە» ناکات: you بۆ هەردووکیانە."
+    }
+   ],
+   "callout": {
+    "ckb": "ئێوارە کاتێک کەسێک دەبینیت Good evening بڵێ، نەک Good night."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "سڵاوەکان"
+   },
+   "words": [
+    {
+     "entryId": "en.hello"
+    },
+    {
+     "entryId": "en.hi"
+    },
+    {
+     "entryId": "en.goodmorning"
+    },
+    {
+     "entryId": "en.goodafternoon"
+    },
+    {
+     "entryId": "en.goodevening"
+    },
+    {
+     "entryId": "en.goodnight"
+    },
+    {
+     "entryId": "en.goodbye"
+    },
+    {
+     "entryId": "en.howareyou"
+    },
+    {
+     "entryId": "en.imfine"
+    },
+    {
+     "entryId": "en.thankyou"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "نموونەکان"
+   },
+   "sentences": [
+    {
+     "id": "ckben.u2l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Good morning! How are you?"
+      }
+     ],
+     "translations": {
+      "ckb": "بەیانیباش! چۆنی؟"
+     }
+    },
+    {
+     "id": "ckben.u2l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I'm fine, thank you. And you?"
+      }
+     ],
+     "translations": {
+      "ckb": "باشم، سوپاس. تۆ چۆنی؟"
+     },
+     "note": {
+      "ckb": "I'm = I am (من … ـم)."
+     }
+    },
+    {
+     "id": "ckben.u2l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Goodbye! Good night!"
+      }
+     ],
+     "translations": {
+      "ckb": "خوات لەگەڵ! شەوباش!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "ckben.u2l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کامەیە؟"
+     },
+     "audio": {
+      "text": "Good evening!",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Good evening!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Good morning!",
+       "lang": "en",
+       "why": {
+        "ckb": "morning = بەیانی."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Good night!",
+       "lang": "en",
+       "why": {
+        "ckb": "Good night بۆ ماڵئاوایییە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "ئێوارەباش."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "ckben.u2l1.read",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "ckb": "کاتژمێر ٧ی ئێوارە هاوڕێیەکت دەبینیت. چی دەڵێیت؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Good evening!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Good night!",
+       "lang": "en",
+       "why": {
+        "ckb": "Good night بۆ جیابوونەوەیە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Good morning!",
+       "lang": "en",
+       "why": {
+        "ckb": "تا نیوەڕۆ."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "Good evening."
+     }
+    },
+    {
+     "id": "ckben.u2l1.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ckb": "«باشم، سوپاس.» دروست بکە."
+     },
+     "tiles": [
+      "I'm",
+      "fine,",
+      "thank",
+      "you.",
+      "good"
+     ],
+     "answers": [
+      [
+       "I'm",
+       "fine,",
+       "thank",
+       "you."
+      ]
+     ],
+     "explanation": {
+      "ckb": "I'm fine, thank you."
+     },
+     "stimulus": {
+      "text": "باشم، سوپاس.",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "بەیانی سڵاو لە هاوڕێیەک بکە، حاڵی بپرسە و ماڵئاوایی بکە."
+   },
+   "prompts": [
+    {
+     "text": "Good morning! How are you?",
+     "lang": "en",
+     "translation": {
+      "ckb": "بەیانیباش! چۆنی؟"
+     }
+    },
+    {
+     "text": "I'm fine, thank you. Goodbye!",
+     "lang": "en",
+     "translation": {
+      "ckb": "باشم، سوپاس. خوات لەگەڵ!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە کوردییەوە بۆ ئینگلیزی"
+   },
+   "exercises": [
+    {
+     "id": "ckben.u2l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ckb": "«چۆنی؟» بە ئینگلیزی بنووسە."
+     },
+     "answers": [
+      "How are you?",
+      "How are you"
+     ],
+     "nearMisses": [
+      {
+       "answer": "How you are?",
+       "why": {
+        "ckb": "لە پرسیاردا کردار پێش بکەر: How are you?"
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "How are you?"
+     },
+     "stimulus": {
+      "text": "چۆنی؟",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە ئینگلیزییەوە بۆ کوردی"
+   },
+   "exercises": [
+    {
+     "id": "ckben.u2l1.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Good morning",
+        "lang": "en"
+       },
+       "right": {
+        "text": "بەیانیباش",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "Good night",
+        "lang": "en"
+       },
+       "right": {
+        "text": "شەوباش",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "Goodbye",
+        "lang": "en"
+       },
+       "right": {
+        "text": "خوات لەگەڵ",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "Thank you",
+        "lang": "en"
+       },
+       "right": {
+        "text": "سوپاس",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "Good morning = بەیانیباش، Good night = شەوباش."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ckben.u2l1.a1",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "ckb": "سروشتیترین وەڵامی 'How are you?'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I'm fine, thank you.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Good night.",
+       "lang": "en",
+       "why": {
+        "ckb": "ئەمە ماڵئاوایییە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hello, you.",
+       "lang": "en",
+       "why": {
+        "ckb": "ئەمە وەڵام نییە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "I'm fine, thank you."
+     }
+    },
+    {
+     "id": "ckben.u2l1.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کامەیە؟"
+     },
+     "audio": {
+      "text": "Good afternoon!",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Good afternoon!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Good evening!",
+       "lang": "en",
+       "why": {
+        "ckb": "evening = ئێوارە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Good morning!",
+       "lang": "en",
+       "why": {
+        "ckb": "morning = بەیانی."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "ڕۆژباش (دوای نیوەڕۆ)."
+     }
+    },
+    {
+     "id": "ckben.u2l1.a3",
+     "type": "true_false",
+     "skill": "reading",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟"
+     },
+     "statement": {
+      "ckb": "ئینگلیزی بۆ «تۆ» و «ئێوە» دوو وشەی جیای هەیە."
+     },
+     "answer": false,
+     "explanation": {
+      "ckb": "هەڵەیە: you بۆ هەردووکیان."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە"
+   },
+   "points": [
+    {
+     "ckb": "Hello / Hi؛ Good morning / afternoon / evening."
+    },
+    {
+     "ckb": "How are you? — I'm fine, thank you."
+    },
+    {
+     "ckb": "you = تۆ و ئێوە."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Soranî açıklamalar (yazım, terimler) bir Soranî öğretmenince; İngilizce telaffuz tarifleri ve Soranî karşılaştırmalar bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

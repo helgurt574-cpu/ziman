@@ -590,35 +590,35 @@
     },
     {
      "id": "a1-lida-s0020.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "ده‌توانم پێبکه‌نم!",
       "lang": "ckb"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "ده‌توانم پێبکه‌نم!",
-       "lang": "ckb"
+       "text": "I can laugh!",
+       "lang": "en"
       },
       {
        "id": "b",
-       "text": "ده‌توانم به‌ سه‌ختی کاربکه‌م.",
-       "lang": "ckb",
+       "text": "I can work hard.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'I can work hard.'"
+        "en": "That is the meaning of another page: 'ده‌توانم به‌ سه‌ختی کاربکه‌م.'"
        }
       },
       {
        "id": "c",
-       "text": "ده‌توانم به‌ سێ زمان قسه‌ بکه‌م.",
-       "lang": "ckb",
+       "text": "I can speak three languages.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'I can speak three languages.'"
+        "en": "That is the meaning of another page: 'ده‌توانم به‌ سێ زمان قسه‌ بکه‌م.'"
        }
       }
      ],

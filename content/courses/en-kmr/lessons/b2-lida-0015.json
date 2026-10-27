@@ -553,36 +553,36 @@
     },
     {
      "id": "b2-lida-s0015.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "Her roj gelek kesên teslîmkar di qezayan de birîndar dibin. Dûvre rayedaran dest bi ferqa me kirin dema ku teslîmkarekî 25 salî li wesayîtekê qelibî û mir. Heyf e ku berî ku ev yek biqewime bimire.",
       "lang": "kmr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "Ez betlaneya meaş nagirim, heqê nexweşiyê nagirim, hema hema tu mafên min tune. Ez nafikirim ku ev rast e lê ez hewceyê xebatê dikim. Gelekiya karkerên din ji çar aliyên cîhanê koçber in.",
-       "lang": "kmr",
+       "text": "I get no paid holiday, no sick pay, hardly any rights at all. I do not think that is right, but I need the job. Most of the other employees are immigrants from all over the world.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'I get no paid holiday, no sick pay, hardly any rights at all. I do not think that is right, but I need the job. Most of the other employees are immigrants from all over the world.'"
+        "en": "That is the meaning of another page: 'Ez betlaneya meaş nagirim, heqê nexweşiyê nagirim, hema hema tu mafên min tune. Ez nafikirim ku ev rast e lê ez hewceyê xebatê dikim. Gelekiya karkerên din ji çar aliyên cîhanê koçber in.'"
        }
       },
       {
        "id": "b",
-       "text": "Li gel kesên ku ji pargîdaniyên din şandin, ez beşdarî qursek mafên kedê li sendîkayek herêmî bûm. Wan şêwirmendiya hiqûqî ya be pare pêşkêşî me kirin. Ji bo ku em zêdetir nasname û mafên xwe bi dest bixin me têkoşîn kir.",
-       "lang": "kmr",
+       "text": "Together with delivery people from other companies, I took a course on workers’ rights with a local union. They offered us legal advice free of charge. We struggled to get more recognition and rights.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'Together with delivery people from other companies, I took a course on workers’ rights with a local union. They offered us legal advice free of charge. We struggled to get more recognition and rights.'"
+        "en": "That is the meaning of another page: 'Li gel kesên ku ji pargîdaniyên din şandin, ez beşdarî qursek mafên kedê li sendîkayek herêmî bûm. Wan şêwirmendiya hiqûqî ya be pare pêşkêşî me kirin. Ji bo ku em zêdetir nasname û mafên xwe bi dest bixin me têkoşîn kir.'"
        }
       },
       {
        "id": "c",
-       "text": "Her roj gelek kesên teslîmkar di qezayan de birîndar dibin. Dûvre rayedaran dest bi ferqa me kirin dema ku teslîmkarekî 25 salî li wesayîtekê qelibî û mir. Heyf e ku berî ku ev yek biqewime bimire.",
-       "lang": "kmr"
+       "text": "Many delivery people are injured in accidents every day. Then, when a 25-year-old deliveryman was hit by a car and died, the authorities started noticing us. It is a shame he had to die before that happened.",
+       "lang": "en"
       }
      ],
      "correct": "c",

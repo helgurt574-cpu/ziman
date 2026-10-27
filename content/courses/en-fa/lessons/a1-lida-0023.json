@@ -576,35 +576,35 @@
     },
     {
      "id": "a1-lida-s0023.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "باران می بارد.",
       "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "باران می بارد.",
-       "lang": "fa"
+       "text": "It is raining.",
+       "lang": "en"
       },
       {
        "id": "b",
-       "text": "هوا ابری است.",
-       "lang": "fa",
+       "text": "It is cloudy.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'It is cloudy.'"
+        "en": "That is the meaning of another page: 'هوا ابری است.'"
        }
       },
       {
        "id": "c",
-       "text": "هوا گرمه.",
-       "lang": "fa",
+       "text": "It is hot.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'It is hot.'"
+        "en": "That is the meaning of another page: 'هوا گرمه.'"
        }
       }
      ],

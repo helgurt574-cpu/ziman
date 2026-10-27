@@ -1,0 +1,706 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.b1.tbu1.l1",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "tr": "Cümle pratiği B1 · 1"
+ },
+ "objective": {
+  "tr": "8 kısa İngilizce cümleyi okumak, anlamak ve kurmak."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu cümleleri okuyup anlarım."
+  },
+  {
+   "tr": "Kelimeleri doğru sıraya dizerek cümle kurarım."
+  }
+ ],
+ "estimatedMinutes": 10,
+ "difficulty": 4,
+ "prerequisites": [
+  "tr-en.a2.tbu2.l10"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Bildiğin kelimeleri cümlelerin içinde ara."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Cümleler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu dersteki cümleler Tatoeba projesinden; gönüllüler yazdı ve çevirdi. Önce cümleleri oku, sonra alıştırmalara geç."
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "b1-tbu1-l1.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I wish I had known how to do it."
+      }
+     ],
+     "translations": {
+      "tr": "Keşke onu nasıl yapacağımı bilseydim."
+     },
+     "note": {
+      "tr": "Tatoeba #41895"
+     }
+    },
+    {
+     "id": "b1-tbu1-l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I make it a rule to get up at six."
+      }
+     ],
+     "translations": {
+      "tr": "Saat altıda kalkmayı bir kural olarak yaparım."
+     },
+     "note": {
+      "tr": "Tatoeba #252611"
+     }
+    },
+    {
+     "id": "b1-tbu1-l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "He has done it now for a long time."
+      }
+     ],
+     "translations": {
+      "tr": "Uzun zamandır o bunu şimdi yaptı."
+     },
+     "note": {
+      "tr": "Tatoeba #5101713"
+     }
+    },
+    {
+     "id": "b1-tbu1-l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My father used to go to work by bus."
+      }
+     ],
+     "translations": {
+      "tr": "Babam otobüsle işe giderdi."
+     },
+     "note": {
+      "tr": "Tatoeba #319069"
+     }
+    },
+    {
+     "id": "b1-tbu1-l1.s4",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I can do it if you give me a chance."
+      }
+     ],
+     "translations": {
+      "tr": "Bana bir şans verirsen onu yapabilirim."
+     },
+     "note": {
+      "tr": "Tatoeba #20485"
+     }
+    },
+    {
+     "id": "b1-tbu1-l1.s5",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "It's not like I don't want to do it."
+      }
+     ],
+     "translations": {
+      "tr": "Bunu yapmak istemiyorum gibi değil."
+     },
+     "note": {
+      "tr": "Tatoeba #2018845"
+     }
+    },
+    {
+     "id": "b1-tbu1-l1.s6",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Would you like me to wrap it for you?"
+      }
+     ],
+     "translations": {
+      "tr": "Bunu senin için paketlememi ister misin?"
+     },
+     "note": {
+      "tr": "Tatoeba #6435813"
+     }
+    },
+    {
+     "id": "b1-tbu1-l1.s7",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I know I don't have to do that again."
+      }
+     ],
+     "translations": {
+      "tr": "Bunu tekrar yapmak zorunda olmadığımı biliyorum."
+     },
+     "note": {
+      "tr": "Tatoeba #6345731"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "b1-tbu1-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi cümle?"
+     },
+     "audio": {
+      "text": "I wish I had known how to do it.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I wish I had known how to do it.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I can do it if you give me a chance.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu cümlenin anlamı: 'Bana bir şans verirsen onu yapabilirim.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "I can't bear the thought of her with another man.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu cümlenin anlamı: 'Ben onun başka bir adamla birlikte olma düşüncesine dayanamam.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "I wish I had known how to do it. = Keşke onu nasıl yapacağımı bilseydim."
+     }
+    },
+    {
+     "id": "b1-tbu1-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi cümle?"
+     },
+     "audio": {
+      "text": "I make it a rule to get up at six.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I make it a rule to get up at six.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "The climate here is milder than that of Tokyo.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu cümlenin anlamı: 'Buradaki iklim Tokyo'dakinden daha ılıman.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "The transfer student in the other class is a super good-looking guy.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu cümlenin anlamı: 'Diğer sınıftaki nakil öğrenci süper yakışıklı bir tiptir.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "I make it a rule to get up at six. = Saat altıda kalkmayı bir kural olarak yaparım."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "b1-tbu1-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "He has done it now for a long time.",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "Bu cümle ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Uzun zamandır o bunu şimdi yaptı.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Erkek kardeşim karanlıktan korkmadığını söylüyor.",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu başka bir cümlenin anlamı: 'My brother says he isn't afraid of the dark.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bu akşam yapman gereken ne kadar ödev var?",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu başka bir cümlenin anlamı: 'How much homework do you have to do tonight?'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "He has done it now for a long time. = Uzun zamandır o bunu şimdi yaptı."
+     }
+    },
+    {
+     "id": "b1-tbu1-l1.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "Cümleyi kur."
+     },
+     "stimulus": {
+      "text": "Babam otobüsle işe giderdi.",
+      "lang": "tr"
+     },
+     "tiles": [
+      "to",
+      "work",
+      "by",
+      "father",
+      "to",
+      "used",
+      "go",
+      "bus.",
+      "My",
+      "get"
+     ],
+     "answers": [
+      [
+       "My",
+       "father",
+       "used",
+       "to",
+       "go",
+       "to",
+       "work",
+       "by",
+       "bus."
+      ]
+     ],
+     "explanation": {
+      "tr": "My father used to go to work by bus. = Babam otobüsle işe giderdi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Cümleleri sesli oku ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "I wish I had known how to do it.",
+     "lang": "en",
+     "translation": {
+      "tr": "Keşke onu nasıl yapacağımı bilseydim."
+     }
+    },
+    {
+     "text": "I make it a rule to get up at six.",
+     "lang": "en",
+     "translation": {
+      "tr": "Saat altıda kalkmayı bir kural olarak yaparım."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → İngilizce"
+   },
+   "exercises": [
+    {
+     "id": "b1-tbu1-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "Bana bir şans verirsen onu yapabilirim.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "tr": "İngilizce karşılığı hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I can do it if you give me a chance.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I hope you'll have a lot of fun on your trip.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu cümlenin anlamı: 'Gezinde çok eğleneceğini umuyorum.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "What's the best way to get to the City Hall?",
+       "lang": "en",
+       "why": {
+        "tr": "Bu cümlenin anlamı: 'Belediyeye gitmenin en iyi yolu nedir?'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Bana bir şans verirsen onu yapabilirim. = I can do it if you give me a chance."
+     }
+    },
+    {
+     "id": "b1-tbu1-l1.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "Cümleyi kur."
+     },
+     "stimulus": {
+      "text": "Bunu yapmak istemiyorum gibi değil.",
+      "lang": "tr"
+     },
+     "tiles": [
+      "it.",
+      "other",
+      "I",
+      "It's",
+      "to",
+      "don't",
+      "like",
+      "not",
+      "want",
+      "do"
+     ],
+     "answers": [
+      [
+       "It's",
+       "not",
+       "like",
+       "I",
+       "don't",
+       "want",
+       "to",
+       "do",
+       "it."
+      ]
+     ],
+     "explanation": {
+      "tr": "It's not like I don't want to do it. = Bunu yapmak istemiyorum gibi değil."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizce → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "b1-tbu1-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "I wish I had known how to do it.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Keşke onu nasıl yapacağımı bilseydim.",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "I make it a rule to get up at six.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Saat altıda kalkmayı bir kural olarak yaparım.",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "He has done it now for a long time.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Uzun zamandır o bunu şimdi yaptı.",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "My father used to go to work by bus.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Babam otobüsle işe giderdi.",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "I wish I had known how to do it. = Keşke onu nasıl yapacağımı bilseydim. · I make it a rule to get up at six. = Saat altıda kalkmayı bir kural olarak yaparım. · He has done it now for a long time. = Uzun zamandır o bunu şimdi yaptı. · My father used to go to work by bus. = Babam otobüsle işe giderdi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "b1-tbu1-l1.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Would you like me to wrap it for you?",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "Bu cümle ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bunu senin için paketlememi ister misin?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "O beni görmeye geldiğinde çıkmak üzereydim.",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu başka bir cümlenin anlamı: 'I was about to go out when he came to see me.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Dünyanın güneşin etrafında gezindiğinden emindik.",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu başka bir cümlenin anlamı: 'We were sure the Earth went around the Sun.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Would you like me to wrap it for you? = Bunu senin için paketlememi ister misin?"
+     }
+    },
+    {
+     "id": "b1-tbu1-l1.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "Bunu tekrar yapmak zorunda olmadığımı biliyorum.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "tr": "İngilizce karşılığı hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I know I don't have to do that again.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "She studies philosophy at the country's most prestigious university.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu cümlenin anlamı: 'O ülkenin en prestijli üniversitesinde felsefe okuyor.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "We saw a lot of live fish in the pond.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu cümlenin anlamı: 'Gölette birçok canlı balık gördük.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Bunu tekrar yapmak zorunda olmadığımı biliyorum. = I know I don't have to do that again."
+     }
+    },
+    {
+     "id": "b1-tbu1-l1.a.2",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "Cümleyi kur."
+     },
+     "stimulus": {
+      "text": "Keşke onu nasıl yapacağımı bilseydim.",
+      "lang": "tr"
+     },
+     "tiles": [
+      "had",
+      "well",
+      "I",
+      "known",
+      "to",
+      "how",
+      "do",
+      "I",
+      "wish",
+      "it."
+     ],
+     "answers": [
+      [
+       "I",
+       "wish",
+       "I",
+       "had",
+       "known",
+       "how",
+       "to",
+       "do",
+       "it."
+      ]
+     ],
+     "explanation": {
+      "tr": "I wish I had known how to do it. = Keşke onu nasıl yapacağımı bilseydim."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Bu derste 8 cümle çalıştın."
+    },
+    {
+     "tr": "Zorlandığın cümleleri yeniden kur."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman (otomatik)",
+   "Tatoeba katkıcıları"
+  ],
+  "source": "https://tatoeba.org",
+  "license": "cc-by-2.0-fr",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Tatoeba cümle çiftlerinden otomatik üretildi. Cümleler gönüllülerce yazılmıştır; doğallık ve çeviri doğruluğu gözden geçirilmeli."
+ }
+}

@@ -1,0 +1,558 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a0.u2.l2",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "tr": "What's your name? Tanışma"
+ },
+ "objective": {
+  "tr": "Adını söylemek ve sormak (My name is … / What's your name?), Nice to meet you. demek; my/your iyelik sözcüklerini kullanmak."
+ },
+ "outcomes": [
+  {
+   "tr": "What's your name? diye sorar, My name is … diye cevap veririm."
+  },
+  {
+   "tr": "Nice to meet you. ile tanışmayı tamamlarım."
+  },
+  {
+   "tr": "my (benim) ve your (senin/sizin) sözcüklerinin ismin önüne geldiğini bilirim."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "tr-en.a0.u2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.name",
+  "en.my",
+  "en.your",
+  "en.what",
+  "en.nicetomeetyou",
+  "en.hello",
+  "en.please",
+  "en.yes"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Hello! How are you? — I'm fine, thank you."
+    },
+    {
+     "tr": "th: thank you."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Tanışma"
+   },
+   "paragraphs": [
+    {
+     "tr": "Türkçede iyelik eki ismin sonuna gelir (adım, adın); İngilizcede ayrı bir sözcük ismin önüne gelir: my name (benim adım), your name (senin/sizin adın)."
+    },
+    {
+     "tr": "What's your name? (Adın ne?) — My name is Ayşe. (Adım Ayşe.) Kısaca I'm Ayşe. (Ben Ayşe.) de denebilir. What's = What is."
+    },
+    {
+     "tr": "Tanışınca Nice to meet you. (Tanıştığıma memnun oldum.) denir; karşılığı Nice to meet you too. (Ben de memnun oldum.)"
+    }
+   ],
+   "callout": {
+    "tr": "Türkçede 'Adım Ayşe.' cümlesinde fiil yok; İngilizcede 'is' (dır/dir) mutlaka gerekir: My name IS Ayşe."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Tanışma kelimeleri"
+   },
+   "words": [
+    {
+     "entryId": "en.name"
+    },
+    {
+     "entryId": "en.my"
+    },
+    {
+     "entryId": "en.your"
+    },
+    {
+     "entryId": "en.what"
+    },
+    {
+     "entryId": "en.nicetomeetyou"
+    },
+    {
+     "entryId": "en.hello"
+    },
+    {
+     "entryId": "en.please"
+    },
+    {
+     "entryId": "en.yes"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "tren.u2l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "What's your name?"
+      }
+     ],
+     "translations": {
+      "tr": "Adın ne?"
+     },
+     "literal": {
+      "tr": "Ne-dir senin adın?"
+     }
+    },
+    {
+     "id": "tren.u2l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My name is Ayşe."
+      }
+     ],
+     "translations": {
+      "tr": "Adım Ayşe."
+     },
+     "literal": {
+      "tr": "Benim adım-dır Ayşe."
+     }
+    },
+    {
+     "id": "tren.u2l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Nice to meet you."
+      }
+     ],
+     "translations": {
+      "tr": "Tanıştığıma memnun oldum."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "tren.u2l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangisi?"
+     },
+     "audio": {
+      "text": "What's your name?",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "What's your name?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "My name is Ali.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu bir cevap: adım Ali."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Nice to meet you.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu: tanıştığıma memnun oldum."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "What's your name? = Adın ne?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "tren.u2l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'Adım Can.' hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "My name is Can.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "My name Can.",
+       "lang": "en",
+       "why": {
+        "tr": "İngilizcede 'is' gerekli."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Name my is Can.",
+       "lang": "en",
+       "why": {
+        "tr": "my, ismin önüne gelir: my name."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "My name is Can."
+     }
+    },
+    {
+     "id": "tren.u2l2.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "'Adın ne?' sorusunu kur."
+     },
+     "tiles": [
+      "What's",
+      "your",
+      "name?",
+      "my"
+     ],
+     "answers": [
+      [
+       "What's",
+       "your",
+       "name?"
+      ]
+     ],
+     "explanation": {
+      "tr": "What's your name?"
+     },
+     "stimulus": {
+      "text": "Adın ne?",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kendini tanıt: selam ver, adını söyle, memnun olduğunu belirt."
+   },
+   "prompts": [
+    {
+     "text": "Hello! My name is Deniz.",
+     "lang": "en",
+     "translation": {
+      "tr": "Merhaba! Adım Deniz."
+     }
+    },
+    {
+     "text": "Nice to meet you.",
+     "lang": "en",
+     "translation": {
+      "tr": "Tanıştığıma memnun oldum."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden İngilizceye"
+   },
+   "exercises": [
+    {
+     "id": "tren.u2l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'Adım Ali.'"
+     },
+     "answers": [
+      "My name is Ali.",
+      "My name is Ali",
+      "I'm Ali.",
+      "I'm Ali"
+     ],
+     "nearMisses": [
+      {
+       "answer": "My name Ali.",
+       "why": {
+        "tr": "'is' unutulmuş: My name is Ali."
+       }
+      },
+      {
+       "answer": "Name my is Ali.",
+       "why": {
+        "tr": "my ismin önünde: My name is Ali."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "tr": "My name is Ali. (ya da I'm Ali.)"
+     },
+     "stimulus": {
+      "text": "Adım Ali.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizceden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "tren.u2l2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "my name",
+        "lang": "en"
+       },
+       "right": {
+        "text": "adım",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "your name",
+        "lang": "en"
+       },
+       "right": {
+        "text": "adın",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "Nice to meet you.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Memnun oldum.",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "please",
+        "lang": "en"
+       },
+       "right": {
+        "text": "lütfen",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "my name = adım, your name = adın, Nice to meet you = memnun oldum, please = lütfen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.u2l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'your' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "senin / sizin",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "benim",
+       "lang": "tr",
+       "why": {
+        "tr": "benim = my."
+       }
+      },
+      {
+       "id": "c",
+       "text": "onun",
+       "lang": "tr",
+       "why": {
+        "tr": "onun = his / her."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "your = senin/sizin."
+     }
+    },
+    {
+     "id": "tren.u2l2.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangisi?"
+     },
+     "audio": {
+      "text": "Nice to meet you.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Nice to meet you.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "How are you?",
+       "lang": "en",
+       "why": {
+        "tr": "How are you = nasılsın."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Thank you.",
+       "lang": "en",
+       "why": {
+        "tr": "Thank you = teşekkürler."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Nice to meet you = tanıştığıma memnun oldum."
+     }
+    },
+    {
+     "id": "tren.u2l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "'My name Ali.' doğru bir İngilizce cümledir."
+     },
+     "answer": false,
+     "explanation": {
+      "tr": "Yanlış: 'is' gerekir — My name is Ali."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "What's your name? — My name is … / I'm …"
+    },
+    {
+     "tr": "my / your ismin önüne gelir."
+    },
+    {
+     "tr": "Türkçede olmayan 'is' fiili İngilizcede şarttır."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe açıklamalar ve İngilizce telaffuz tarifleri (IPA, Türkçe yaklaşık karşılıklar) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

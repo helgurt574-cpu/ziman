@@ -572,35 +572,35 @@
     },
     {
      "id": "a1-lida-s0023.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "بای هەیە.",
       "lang": "ckb"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "بای هەیە.",
-       "lang": "ckb"
+       "text": "It is windy.",
+       "lang": "en"
       },
       {
        "id": "b",
-       "text": "به‌فر ده‌بارێت.",
-       "lang": "ckb",
+       "text": "It is snowing.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'It is snowing.'"
+        "en": "That is the meaning of another page: 'به‌فر ده‌بارێت.'"
        }
       },
       {
        "id": "c",
-       "text": "هه‌وراویه‌.",
-       "lang": "ckb",
+       "text": "It is cloudy.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'It is cloudy.'"
+        "en": "That is the meaning of another page: 'هه‌وراویه‌.'"
        }
       }
      ],

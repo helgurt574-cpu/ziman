@@ -1,0 +1,558 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-en.a0.u2.l2",
+ "courseId": "kmr-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "kmr": "What's your name? Nasîn"
+ },
+ "objective": {
+  "kmr": "Navê xwe gotin û pirsîn (My name is … / What's your name?), Nice to meet you. gotin; my û your berî navdêrê bikar anîn."
+ },
+ "outcomes": [
+  {
+   "kmr": "What's your name? dipirsim, bi My name is … bersiv didim."
+  },
+  {
+   "kmr": "Bi Nice to meet you. nasînê temam dikim."
+  },
+  {
+   "kmr": "Dizanim ku my/your berî navdêrê tên (my name), ne wek îzafeya kurmancî (navê min)."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "kmr-en.a0.u2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.name",
+  "en.my",
+  "en.your",
+  "en.what",
+  "en.nicetomeetyou",
+  "en.hello",
+  "en.please",
+  "en.yes"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "Hello! How are you? — I'm fine, thank you."
+    },
+    {
+     "kmr": "th: thank you."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Nasîn"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Di kurmancî de xwedî piştî navdêrê bi îzafeyê tê: navê min, navê te. Di îngilîzî de rêz berevajî ye: peyva xwedîtiyê berî navdêrê ye: my name (navê min), your name (navê te/we)."
+    },
+    {
+     "kmr": "What's your name? (Navê te çi ye?) — My name is Rojîn. (Navê min Rojîn e.) Kurtir: I'm Rojîn. (Ez Rojîn im.) What's = What is."
+    },
+    {
+     "kmr": "Piştî nasînê: Nice to meet you. (Bi nasîna te kêfxweş bûm.) Bersiv: Nice to meet you too."
+    }
+   ],
+   "callout": {
+    "kmr": "Kurmancî: 'Navê min Rojîn e' — e di dawiyê de. Îngilîzî: 'My name is Rojîn' — is di navîn de, berî navî."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyvên nasînê"
+   },
+   "words": [
+    {
+     "entryId": "en.name"
+    },
+    {
+     "entryId": "en.my"
+    },
+    {
+     "entryId": "en.your"
+    },
+    {
+     "entryId": "en.what"
+    },
+    {
+     "entryId": "en.nicetomeetyou"
+    },
+    {
+     "entryId": "en.hello"
+    },
+    {
+     "entryId": "en.please"
+    },
+    {
+     "entryId": "en.yes"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Mînak"
+   },
+   "sentences": [
+    {
+     "id": "kmren.u2l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "What's your name?"
+      }
+     ],
+     "translations": {
+      "kmr": "Navê te çi ye?"
+     },
+     "literal": {
+      "kmr": "Çi ye navê te?"
+     }
+    },
+    {
+     "id": "kmren.u2l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My name is Rojîn."
+      }
+     ],
+     "translations": {
+      "kmr": "Navê min Rojîn e."
+     },
+     "literal": {
+      "kmr": "Ya min nav e Rojîn."
+     }
+    },
+    {
+     "id": "kmren.u2l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Nice to meet you."
+      }
+     ],
+     "translations": {
+      "kmr": "Bi nasîna te kêfxweş bûm."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "kmren.u2l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan e?"
+     },
+     "audio": {
+      "text": "What's your name?",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "What's your name?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "My name is Azad.",
+       "lang": "en",
+       "why": {
+        "kmr": "Ev bersiv e: navê min Azad e."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Nice to meet you.",
+       "lang": "en",
+       "why": {
+        "kmr": "Ev: bi nasîna te kêfxweş bûm."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "What's your name? = Navê te çi ye?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "kmren.u2l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "'Navê min Azad e.' kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "My name is Azad.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Name my is Azad.",
+       "lang": "en",
+       "why": {
+        "kmr": "my berî navdêrê tê: my name."
+       }
+      },
+      {
+       "id": "c",
+       "text": "My name Azad.",
+       "lang": "en",
+       "why": {
+        "kmr": "'is' pêwîst e."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "My name is Azad."
+     }
+    },
+    {
+     "id": "kmren.u2l2.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "kmr": "'Navê te çi ye?' ava bike."
+     },
+     "tiles": [
+      "What's",
+      "your",
+      "name?",
+      "my"
+     ],
+     "answers": [
+      [
+       "What's",
+       "your",
+       "name?"
+      ]
+     ],
+     "explanation": {
+      "kmr": "What's your name?"
+     },
+     "stimulus": {
+      "text": "Navê te çi ye?",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Xwe bide nasîn: silav bide, navê xwe bibêje, kêfxweşiya xwe nîşan bide."
+   },
+   "prompts": [
+    {
+     "text": "Hello! My name is Berfîn.",
+     "lang": "en",
+     "translation": {
+      "kmr": "Silav! Navê min Berfîn e."
+     }
+    },
+    {
+     "text": "Nice to meet you.",
+     "lang": "en",
+     "translation": {
+      "kmr": "Bi nasîna te kêfxweş bûm."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Ji kurmancî bo îngilîzî"
+   },
+   "exercises": [
+    {
+     "id": "kmren.u2l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "kmr": "Bi îngilîzî binivîse: 'Navê min Azad e.'"
+     },
+     "answers": [
+      "My name is Azad.",
+      "My name is Azad",
+      "I'm Azad.",
+      "I'm Azad"
+     ],
+     "nearMisses": [
+      {
+       "answer": "Name my is Azad.",
+       "why": {
+        "kmr": "my berî navdêrê: My name is Azad."
+       }
+      },
+      {
+       "answer": "My name Azad.",
+       "why": {
+        "kmr": "'is' kêm e: My name is Azad."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "kmr": "My name is Azad."
+     },
+     "stimulus": {
+      "text": "Navê min Azad e.",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "Ji îngilîzî bo kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "kmren.u2l2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "my name",
+        "lang": "en"
+       },
+       "right": {
+        "text": "navê min",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "your name",
+        "lang": "en"
+       },
+       "right": {
+        "text": "navê te",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "Nice to meet you.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Kêfxweş bûm.",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "please",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ji kerema xwe",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "my name = navê min, your name = navê te."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "kmren.u2l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "'your' tê çi wateyê?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ya/yê te, ya/yê we",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "ya/yê min",
+       "lang": "kmr",
+       "why": {
+        "kmr": "ya min = my."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ya/yê wî",
+       "lang": "kmr",
+       "why": {
+        "kmr": "ya wî = his."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "your = ya te / ya we."
+     }
+    },
+    {
+     "id": "kmren.u2l2.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan e?"
+     },
+     "audio": {
+      "text": "Nice to meet you.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Nice to meet you.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "How are you?",
+       "lang": "en",
+       "why": {
+        "kmr": "How are you = tu çawa yî."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Thank you.",
+       "lang": "en",
+       "why": {
+        "kmr": "Thank you = spas."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "Nice to meet you = bi nasîna te kêfxweş bûm."
+     }
+    },
+    {
+     "id": "kmren.u2l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "Rast e an şaş e?"
+     },
+     "statement": {
+      "kmr": "Di îngilîzî de peyva xwedîtiyê (my) piştî navdêrê tê, wek îzafeya kurmancî."
+     },
+     "answer": false,
+     "explanation": {
+      "kmr": "Şaş e: my berî navdêrê ye: my name."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "What's your name? — My name is … / I'm …"
+    },
+    {
+     "kmr": "my/your berî navdêrê (navê min → my name)."
+    },
+    {
+     "kmr": "is di navîna hevokê de: My name is …"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Kurmancî açıklamalar (yazım, terimler) bir Kurmancî öğretmenince; İngilizce telaffuz tarifleri ve Kurmancî karşılaştırmalar bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

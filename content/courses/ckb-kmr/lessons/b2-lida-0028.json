@@ -541,35 +541,35 @@
     },
     {
      "id": "b2-lida-s0028.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "ckb": "گوێ بگرە. کام لاپەڕەیە؟"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "Yulia westiyabû û bi fikar bû ku keça wê ya piçûk her roj li malê şîdetê bibîne. Yulia fêhm kir ku destdirêjî her dem hebû, her çend ew xwe bi awayên cûrbecûr diyar kir.",
       "lang": "kmr"
+     },
+     "prompt": {
+      "ckb": "ئەمە واتای چییە؟"
      },
      "options": [
       {
        "id": "a",
-       "text": "Dema ku Yulia di dawiyê de neçar ma ku bi destê şikestî biçe oda lezgîn a nexweşxaneyê, wan jê re got ku şîdeta nav malê li Portekîzê pirsgirêkek mezin e. Wan jî got ku ew sûc e û divê ji polîs re ragihînin.",
-       "lang": "kmr",
+       "text": "کاتێک له‌ کۆتاییدا یولیا پێویست بوو بچێته‌ ژووری فریاگوزاری له‌ نه‌خۆشخانه‌ به‌ قۆڵێکی شکاوه‌وه‌، پێیانگوت که‌ توندوتیژی خێزانی کێشه‌یه‌کی زۆر گه‌وره‌یه‌ له‌ پرتوگال. به‌ هه‌مان شێوه‌ پێیانگوت که‌ ئه‌وه‌ تاوانه‌ و ده‌بێ به‌ پۆلیسی ڕابگه‌یه‌نێ.",
+       "lang": "ckb",
        "why": {
-        "ckb": "واتای ئەم لاپەڕەیە: 'کاتێک له‌ کۆتاییدا یولیا پێویست بوو بچێته‌ ژووری فریاگوزاری له‌ نه‌خۆشخانه‌ به‌ قۆڵێکی شکاوه‌وه‌، پێیانگوت که‌ توندوتیژی خێزانی کێشه‌یه‌کی زۆر گه‌وره‌یه‌ له‌ پرتوگال. به‌ هه‌مان شێوه‌ پێیانگوت که‌ ئه‌وه‌ تاوانه‌ و ده‌بێ به‌ پۆلیسی ڕابگه‌یه‌نێ.'"
+        "ckb": "ئەمە واتای لاپەڕەیەکی ترە: 'Dema ku Yulia di dawiyê de neçar ma ku bi destê şikestî biçe oda lezgîn a nexweşxaneyê, wan jê re got ku şîdeta nav malê li Portekîzê pirsgirêkek mezin e. Wan jî got ku ew sûc e û divê ji polîs re ragihînin.'"
        }
       },
       {
        "id": "b",
-       "text": "Yulia westiyabû û bi fikar bû ku keça wê ya piçûk her roj li malê şîdetê bibîne. Yulia fêhm kir ku destdirêjî her dem hebû, her çend ew xwe bi awayên cûrbecûr diyar kir.",
-       "lang": "kmr"
+       "text": "یولیا شه‌که‌ت بوو و نه‌یویست کچه‌ بچووکه‌که‌ی له‌ ماڵێک گه‌وره‌ بێت که‌ هه‌موو ڕۆژێک توندوتیژی ده‌بینی. یولیا درکی کرد که‌ نیشانه‌کانی مامەڵەی خراپ به‌رده‌وام هه‌بوون، هه‌رچه‌نده‌ ئه‌گه‌ر چه‌ندین شێوه‌ی جیاوازیشی وه‌رگرتبێ.",
+       "lang": "ckb"
       },
       {
        "id": "c",
-       "text": "Yulia çû stargeheke jinan, li wir xwe ji her gavê bêtir ewle hîs kir. Ji dema ku serê sibê bi dengê çûkan ji xew şiyar dibû û heta niha, wê wisa hîs nekiribû.",
-       "lang": "kmr",
+       "text": "یولیا چووه‌ داڵده‌یه‌کی ژنان که‌ له‌وێ زیاتر هه‌ستی به‌ سه‌لامه‌تی کرد که‌ ماوه‌یه‌کی زۆر هه‌ستی پێ نه‌کردبوو. ئەو ئەم شێوە هەستکردنەی نەبوو چونکە بەیانیان بە دەنگی باڵندەکان هەڵدەستا.",
+       "lang": "ckb",
        "why": {
-        "ckb": "واتای ئەم لاپەڕەیە: 'یولیا چووه‌ داڵده‌یه‌کی ژنان که‌ له‌وێ زیاتر هه‌ستی به‌ سه‌لامه‌تی کرد که‌ ماوه‌یه‌کی زۆر هه‌ستی پێ نه‌کردبوو. ئەو ئەم شێوە هەستکردنەی نەبوو چونکە بەیانیان بە دەنگی باڵندەکان هەڵدەستا.'"
+        "ckb": "ئەمە واتای لاپەڕەیەکی ترە: 'Yulia çû stargeheke jinan, li wir xwe ji her gavê bêtir ewle hîs kir. Ji dema ku serê sibê bi dengê çûkan ji xew şiyar dibû û heta niha, wê wisa hîs nekiribû.'"
        }
       }
      ],
@@ -603,7 +603,7 @@
    "LIDA Stories — Illustrated by: Vilius Aistis Vilimas",
    "LIDA Stories — Translated by: Hebûn Stembar",
    "LIDA Stories — Read by: Rabia Ege",
-   "LIDA Stories — سۆرانی translation: Dler Piran",
+   "LIDA Stories — Sorani translation: Dler Piran",
    "Ziman (otomatik ders düzeni)"
   ],
   "source": "https://lidastories.net/uk/stories/kmr/0028/",

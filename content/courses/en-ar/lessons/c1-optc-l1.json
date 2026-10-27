@@ -1,0 +1,626 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.c1.optc.l1",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "C1",
+ "title": {
+  "en": "Health C1 · 1"
+ },
+ "objective": {
+  "en": "Read and understand 8 longer Arabic sentences."
+ },
+ "outcomes": [
+  {
+   "en": "I can understand long sentences taken from real texts."
+  },
+  {
+   "en": "I can pick out the meaning of a sentence."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 5,
+ "prerequisites": [
+  "en-ar.b1.lida.s0027"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Look for words and patterns you know."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "About the text"
+   },
+   "paragraphs": [
+    {
+     "en": "These sentences come from the TICO-19 corpus (https://tico-19.github.io), translated by human translators. Read and listen first, then do the exercises."
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Sentences"
+   },
+   "sentences": [
+    {
+     "id": "c1-optc-l1.s0",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "يُعد ذلك أكبر عدد وفيات في يوم واحد بسبب الفيروس."
+      }
+     ],
+     "translations": {
+      "en": "This is the highest number of fatalities in a day due to the virus."
+     }
+    },
+    {
+     "id": "c1-optc-l1.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "لا تقف أو تجلس بالقرب من الأشخاص المحتمل أنهم مرضى."
+      }
+     ],
+     "translations": {
+      "en": "Don't stand or sit near people who might be sick."
+     }
+    },
+    {
+     "id": "c1-optc-l1.s2",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "تتوفر النتائج بشكل عام في غضون بضع ساعات إلى يومين."
+      }
+     ],
+     "translations": {
+      "en": "Results are generally available within a few hours to two days."
+     }
+    },
+    {
+     "id": "c1-optc-l1.s3",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أصدرت لجنة الصحة لبلدية ووهان إشعارًا عامًا في 31 ديسمبر."
+      }
+     ],
+     "translations": {
+      "en": "A public notice was released by Wuhan Municipal Health Commission on 31 December."
+     }
+    },
+    {
+     "id": "c1-optc-l1.s4",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "ألزمت الحكومة النمساوية كل مَن يدخل محل بقالة بارتداء قناع."
+      }
+     ],
+     "translations": {
+      "en": "The Austrian government mandated that everyone entering a grocery store must wear a face mask."
+     }
+    },
+    {
+     "id": "c1-optc-l1.s5",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أبلغ العديد من سكان ووهان وهوبي عن تمييز بسبب أصلهم الإقليمي."
+      }
+     ],
+     "translations": {
+      "en": "Many residents of Wuhan and Hubei have reported discrimination based on their regional origin."
+     }
+    },
+    {
+     "id": "c1-optc-l1.s6",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "من ناحية أخرى، يمكن أن يصاب المرضى المتعافون بالفيروس مرة أخرى."
+      }
+     ],
+     "translations": {
+      "en": "On the other hand, cured patients can be positive for the virus again."
+     }
+    },
+    {
+     "id": "c1-optc-l1.s7",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "تُظهر صورة الرئة متلازمة الضائقة التنفسية الحادة (إيه آر دي إس)."
+      }
+     ],
+     "translations": {
+      "en": "The lung picture resembled acute respiratory distress syndrome (ARDS)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "c1-optc-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "يُعد ذلك أكبر عدد وفيات في يوم واحد بسبب الفيروس.",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "يُعد ذلك أكبر عدد وفيات في يوم واحد بسبب الفيروس.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "يمكن أيضًا العثور على مشروع وثيقة التوجيه لنظافة اليدين المُقدم من المنظمة في موقعها متاحًا لتعليق الجمهور عليه.",
+       "lang": "ar",
+       "why": {
+        "en": "That sentence means: 'The draft guidance of hand hygiene by the organization can also be found at its website for public comment.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تأكد من أن جميع المعلومات والنصائح التي تتلقاها دعمها أطباء وعلماء مرموقون.",
+       "lang": "ar",
+       "why": {
+        "en": "That sentence means: 'Ensure that all information and advice you receive has been backed by reputable doctors and scientists.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "يُعد ذلك أكبر عدد وفيات في يوم واحد بسبب الفيروس. = This is the highest number of fatalities in a day due to the virus."
+     }
+    },
+    {
+     "id": "c1-optc-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "لا تقف أو تجلس بالقرب من الأشخاص المحتمل أنهم مرضى.",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هناك حاجة إلى مزيد من البحث لمعرفة أي من هذه التدابير هو الأكثر فعالية في أماكن الرعاية الصحية المختلفة.",
+       "lang": "ar",
+       "why": {
+        "en": "That sentence means: 'There is a need for more research into which of these interventions are most effective in different healthcare settings.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "لا تقف أو تجلس بالقرب من الأشخاص المحتمل أنهم مرضى.",
+       "lang": "ar"
+      },
+      {
+       "id": "c",
+       "text": "بالرغم من ذلك، تعتمد تأثيراته اعتمادًا كبيرًا على مجموعة من مكونات متعددة في تركيبة تختلف حسب تشخيص المرض بناءً على نظريات الطب الصيني التقليدي.",
+       "lang": "ar",
+       "why": {
+        "en": "That sentence means: 'However, its effects largely rely on a combination of multiple components in a formula that varies depending on the diagnosis of a disease based on the theories of TCM.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "لا تقف أو تجلس بالقرب من الأشخاص المحتمل أنهم مرضى. = Don't stand or sit near people who might be sick."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading"
+   },
+   "exercises": [
+    {
+     "id": "c1-optc-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "تتوفر النتائج بشكل عام في غضون بضع ساعات إلى يومين.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this sentence mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Herein, recombination of SARS-CoV is taken as a typical example, which also showed evidence of positive selection during interspecies transmission events.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another sentence: 'في هذا الصدد، نتناول إعادة تركيب سارس-كوف كمثال نموذجي، وهو ما أظهر أيضًا دليلًا على الانتقاء الإيجابي خلال حوادث الانتقال بين الأنواع.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "After drying, the paper towel should be used to turn off the water (and open any exit door if necessary).",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another sentence: 'بعد التجفيف، يجب استخدام المنشفة الورقية لغلق المياه (وفتح أي باب خروج إذا لزم الأمر).'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Results are generally available within a few hours to two days.",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "تتوفر النتائج بشكل عام في غضون بضع ساعات إلى يومين. = Results are generally available within a few hours to two days."
+     }
+    },
+    {
+     "id": "c1-optc-l1.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "This is the highest number of fatalities in a day due to the virus.",
+      "lang": "en"
+     },
+     "tiles": [
+      "واحد",
+      "في",
+      "أكبر",
+      "النظامية",
+      "يوم",
+      "وفيات",
+      "ذلك",
+      "عدد",
+      "بسبب",
+      "يُعد",
+      "الفيروس."
+     ],
+     "answers": [
+      [
+       "يُعد",
+       "ذلك",
+       "أكبر",
+       "عدد",
+       "وفيات",
+       "في",
+       "يوم",
+       "واحد",
+       "بسبب",
+       "الفيروس."
+      ]
+     ],
+     "explanation": {
+      "en": "يُعد ذلك أكبر عدد وفيات في يوم واحد بسبب الفيروس. = This is the highest number of fatalities in a day due to the virus."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Read the sentences aloud and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "يُعد ذلك أكبر عدد وفيات في يوم واحد بسبب الفيروس.",
+     "lang": "ar",
+     "translation": {
+      "en": "This is the highest number of fatalities in a day due to the virus."
+     }
+    },
+    {
+     "text": "لا تقف أو تجلس بالقرب من الأشخاص المحتمل أنهم مرضى.",
+     "lang": "ar",
+     "translation": {
+      "en": "Don't stand or sit near people who might be sick."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "c1-optc-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "The Austrian government mandated that everyone entering a grocery store must wear a face mask.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Arabic sentence?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هناك حاجة إلى مزيد من البحث لمعرفة أي من هذه التدابير هو الأكثر فعالية في أماكن الرعاية الصحية المختلفة.",
+       "lang": "ar",
+       "why": {
+        "en": "That sentence means: 'There is a need for more research into which of these interventions are most effective in different healthcare settings.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "ألزمت الحكومة النمساوية كل مَن يدخل محل بقالة بارتداء قناع.",
+       "lang": "ar"
+      },
+      {
+       "id": "c",
+       "text": "على أي حال، توصي العديد من الجمعيات المتخصصة والهيئات ذاتية التنظيم بمواصلة استخدام مثبطات الإنزيم المحول للأنجيوتنسين المعتادة، وحاصرات مستقبلات الأنجيوتنسين كعلاج.",
+       "lang": "ar",
+       "why": {
+        "en": "That sentence means: 'However, multiple professional societies and regulatory bodies have recommended continuing standard ACE inhibitor and ARB therapy.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "The Austrian government mandated that everyone entering a grocery store must wear a face mask. = ألزمت الحكومة النمساوية كل مَن يدخل محل بقالة بارتداء قناع."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "c1-optc-l1.ts.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "أبلغ العديد من سكان ووهان وهوبي عن تمييز بسبب أصلهم الإقليمي.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this sentence mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Many residents of Wuhan and Hubei have reported discrimination based on their regional origin.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "In case they can't, make preparations in case you need to stay where you are for an extended period.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another sentence: 'إذا لم يتمكنوا من ذلك، فقم بعمل الاستعدادات في حال احتجت إلى البقاء في مكانك لفترة طويلة.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "It will also be of interest to determine whether any other coreceptor might be required for SARS-CoV-2 transmission.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another sentence: 'من المثير للاهتمام أيضًا تحديد ما إذا كان أي نوع آخر من المستقبِلات المساعدة قد يكون لازمًا لانتقال سارس كوف-2.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "أبلغ العديد من سكان ووهان وهوبي عن تمييز بسبب أصلهم الإقليمي. = Many residents of Wuhan and Hubei have reported discrimination based on their regional origin."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "c1-optc-l1.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "من ناحية أخرى، يمكن أن يصاب المرضى المتعافون بالفيروس مرة أخرى.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this sentence mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "On the other hand, cured patients can be positive for the virus again.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "This means that many medical professionals are not at the facilities where they are most needed during a health crisis.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another sentence: 'يعني هذا أن العديد من المهنيين الطبيين ليست لديهم التسهيلات التي هم في أمسَّ الحاجة إليها خلال أزمة صحية.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "This is the highest number of fatalities in a day due to the virus.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another sentence: 'يُعد ذلك أكبر عدد وفيات في يوم واحد بسبب الفيروس.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "من ناحية أخرى، يمكن أن يصاب المرضى المتعافون بالفيروس مرة أخرى. = On the other hand, cured patients can be positive for the virus again."
+     }
+    },
+    {
+     "id": "c1-optc-l1.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "The lung picture resembled acute respiratory distress syndrome (ARDS).",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Arabic sentence?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بالرغم من ذلك، تمت السيطرة على المرض في النهاية من خلال اتباع تدابير الحجر الصحي والعزل الصارمة.",
+       "lang": "ar",
+       "why": {
+        "en": "That sentence means: 'However, via strict quarantine and isolation, the disease has eventually been put under control.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "قدمت سنغافورة دعمًا ماليًا للمصابين الذين عزلوا أنفسهم وفرضت غرامات كبيرة على مَن لم يفعلوا ذلك.",
+       "lang": "ar",
+       "why": {
+        "en": "That sentence means: 'Singapore provided financial support for those infected who quarantined themselves and imposed large fines for those who failed to do so.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تُظهر صورة الرئة متلازمة الضائقة التنفسية الحادة (إيه آر دي إس).",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "The lung picture resembled acute respiratory distress syndrome (ARDS). = تُظهر صورة الرئة متلازمة الضائقة التنفسية الحادة (إيه آر دي إس)."
+     }
+    },
+    {
+     "id": "c1-optc-l1.a.2",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "لا تقف أو تجلس بالقرب من الأشخاص المحتمل أنهم مرضى.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this sentence mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Patients often develop an atypical pneumonia, acute lung injury, and acute respiratory distress syndrome (ARDS).",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another sentence: 'يعاني المرضى أحيانًا التهابًا رئويًّا غير نمطي، وإصابة حادة في الرئة، ومتلازمة الضائقة التنفسية الحادة (أيه آر دي إس).'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Swabs and sera will be analyzed in PHE reference laboratories.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another sentence: 'ستحلل المسحات والأمصال في المختبرات المرجعية التابعة لهيئة الصحة العامة في إنجلترا.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Don't stand or sit near people who might be sick.",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "لا تقف أو تجلس بالقرب من الأشخاص المحتمل أنهم مرضى. = Don't stand or sit near people who might be sick."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "You read 8 longer sentences."
+    },
+    {
+     "en": "Reread and listen to the ones you found hard."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "TICO-19 çevirmenleri",
+   "OPUS (opus.nlpl.eu)",
+   "Ziman (otomatik)"
+  ],
+  "source": "https://tico-19.github.io",
+  "license": "cc0-1.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "TICO-19 derleminden (OPUS) otomatik üretildi; çeviriler insan çevirmenlerindir ama cümle hizalaması otomatiktir — nadiren eksik ya da kaymış eşleşmeler olabilir. Arayüz metinleri Ziman taslağıdır ve İngilizce için gözden geçirilmeli."
+ }
+}

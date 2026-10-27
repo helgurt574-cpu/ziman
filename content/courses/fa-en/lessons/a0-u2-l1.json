@@ -1,0 +1,557 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-en.a0.u2.l1",
+ "courseId": "fa-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "Hello! سلام و خداحافظی"
+ },
+ "objective": {
+  "fa": "سلام کردن بر اساس وقت روز (Good morning / afternoon / evening)، احوال‌پرسی (How are you? — I'm fine, thank you) و خداحافظی."
+ },
+ "outcomes": [
+  {
+   "fa": "صبح، بعدازظهر و عصر سلام درست را می‌گویم."
+  },
+  {
+   "fa": "به How are you? جواب می‌دهم: I'm fine, thank you."
+  },
+  {
+   "fa": "می‌دانم Good night فقط برای خداحافظی شب است."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "fa-en.a0.u1.l4"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.hello",
+  "en.hi",
+  "en.goodmorning",
+  "en.goodafternoon",
+  "en.goodevening",
+  "en.goodnight",
+  "en.goodbye",
+  "en.howareyou",
+  "en.imfine",
+  "en.thankyou"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های قبل"
+   },
+   "points": [
+    {
+     "fa": "th مثل «ث» (thank you)."
+    },
+    {
+     "fa": "مصوت‌های کوتاه: a فتحه، e کسره، u «آ»ی کوتاه."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "سلام"
+   },
+   "paragraphs": [
+    {
+     "fa": "Hello رایج‌ترین سلام است؛ Hi خودمانی‌تر. بر اساس وقت: Good morning (تا ظهر)، Good afternoon (بعدازظهر)، Good evening (عصر و اول شب، هنگام دیدار)."
+    },
+    {
+     "fa": "Good night مثل «شب بخیر» فارسی فقط هنگام خداحافظی یا خواب گفته می‌شود. برای خداحافظی: Goodbye یا Bye."
+    },
+    {
+     "fa": "How are you? (حالت چطور است؟) — I'm fine, thank you. And you? (خوبم، ممنون. شما چطور؟). انگلیسی «تو» و «شما» ندارد: you برای هر دو است، رسمی و خودمانی."
+    }
+   ],
+   "callout": {
+    "fa": "عصر وقتی کسی را می‌بینی Good evening بگو، نه Good night."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "سلام‌ها"
+   },
+   "words": [
+    {
+     "entryId": "en.hello"
+    },
+    {
+     "entryId": "en.hi"
+    },
+    {
+     "entryId": "en.goodmorning"
+    },
+    {
+     "entryId": "en.goodafternoon"
+    },
+    {
+     "entryId": "en.goodevening"
+    },
+    {
+     "entryId": "en.goodnight"
+    },
+    {
+     "entryId": "en.goodbye"
+    },
+    {
+     "entryId": "en.howareyou"
+    },
+    {
+     "entryId": "en.imfine"
+    },
+    {
+     "entryId": "en.thankyou"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه‌ها"
+   },
+   "sentences": [
+    {
+     "id": "faen.u2l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Good morning! How are you?"
+      }
+     ],
+     "translations": {
+      "fa": "صبح بخیر! حالت چطور است؟"
+     }
+    },
+    {
+     "id": "faen.u2l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I'm fine, thank you. And you?"
+      }
+     ],
+     "translations": {
+      "fa": "خوبم، ممنون. شما چطور؟"
+     },
+     "note": {
+      "fa": "I'm = I am (من … هستم)."
+     }
+    },
+    {
+     "id": "faen.u2l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Goodbye! Good night!"
+      }
+     ],
+     "translations": {
+      "fa": "خداحافظ! شب بخیر!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "faen.u2l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام است؟"
+     },
+     "audio": {
+      "text": "Good evening!",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Good evening!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Good morning!",
+       "lang": "en",
+       "why": {
+        "fa": "morning = صبح."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Good night!",
+       "lang": "en",
+       "why": {
+        "fa": "Good night برای خداحافظی است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "Good evening = عصر بخیر."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "faen.u2l1.read",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "fa": "ساعت ۷ عصر دوستت را می‌بینی. چه می‌گویی؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Good evening!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Good night!",
+       "lang": "en",
+       "why": {
+        "fa": "Good night هنگام خداحافظی است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Good morning!",
+       "lang": "en",
+       "why": {
+        "fa": "Good morning تا ظهر است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "هنگام دیدار: Good evening."
+     }
+    },
+    {
+     "id": "faen.u2l1.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "fa": "«خوبم، ممنون.» را بساز."
+     },
+     "tiles": [
+      "I'm",
+      "fine,",
+      "thank",
+      "you.",
+      "good"
+     ],
+     "answers": [
+      [
+       "I'm",
+       "fine,",
+       "thank",
+       "you."
+      ]
+     ],
+     "explanation": {
+      "fa": "I'm fine, thank you."
+     },
+     "stimulus": {
+      "text": "خوبم، ممنون.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار"
+   },
+   "intro": {
+    "fa": "با یک دوست صبح سلام کن، احوال بپرس و خداحافظی کن."
+   },
+   "prompts": [
+    {
+     "text": "Good morning! How are you?",
+     "lang": "en",
+     "translation": {
+      "fa": "صبح بخیر! حالت چطور است؟"
+     }
+    },
+    {
+     "text": "I'm fine, thank you. Goodbye!",
+     "lang": "en",
+     "translation": {
+      "fa": "خوبم، ممنون. خداحافظ!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به انگلیسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.u2l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "fa": "«حالت چطور است؟» را به انگلیسی بنویس."
+     },
+     "answers": [
+      "How are you?",
+      "How are you"
+     ],
+     "nearMisses": [
+      {
+       "answer": "How you are?",
+       "why": {
+        "fa": "در پرسش فعل قبل از فاعل می‌آید: How are you?"
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "fa": "How are you?"
+     },
+     "stimulus": {
+      "text": "حالت چطور است؟",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از انگلیسی به فارسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.u2l1.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جفت کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Good morning",
+        "lang": "en"
+       },
+       "right": {
+        "text": "صبح بخیر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "Good night",
+        "lang": "en"
+       },
+       "right": {
+        "text": "شب بخیر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "Goodbye",
+        "lang": "en"
+       },
+       "right": {
+        "text": "خداحافظ",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "Thank you",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ممنون",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "Good morning = صبح بخیر، Good night = شب بخیر."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "faen.u2l1.a1",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "fa": "طبیعی‌ترین جواب به 'How are you?' کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I'm fine, thank you.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Good night.",
+       "lang": "en",
+       "why": {
+        "fa": "این خداحافظی است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hello, you.",
+       "lang": "en",
+       "why": {
+        "fa": "این جواب نیست."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "I'm fine, thank you."
+     }
+    },
+    {
+     "id": "faen.u2l1.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام است؟"
+     },
+     "audio": {
+      "text": "Good afternoon!",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Good afternoon!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Good evening!",
+       "lang": "en",
+       "why": {
+        "fa": "evening = عصر."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Good morning!",
+       "lang": "en",
+       "why": {
+        "fa": "morning = صبح."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "Good afternoon = بعدازظهر بخیر."
+     }
+    },
+    {
+     "id": "faen.u2l1.a3",
+     "type": "true_false",
+     "skill": "reading",
+     "prompt": {
+      "fa": "درست است یا نادرست؟"
+     },
+     "statement": {
+      "fa": "انگلیسی برای «تو» و «شما» دو کلمهٔ جدا دارد."
+     },
+     "answer": false,
+     "explanation": {
+      "fa": "نادرست: you برای هر دو."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "Hello / Hi؛ Good morning / afternoon / evening."
+    },
+    {
+     "fa": "How are you? — I'm fine, thank you."
+    },
+    {
+     "fa": "you = تو و شما."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Farsça açıklamalar bir Farsça öğretmenince; İngilizce telaffuz tarifleri ve Farsça karşılaştırmalar (Latin harfli yaklaşık okunuşlar dahil) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

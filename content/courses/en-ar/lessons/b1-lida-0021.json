@@ -545,36 +545,36 @@
     },
     {
      "id": "b1-lida-s0021.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "أصبح قميص علي قديماً. إنه بحاجة لواحد جديد.",
       "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "أشار البائع الى الطرف المقابل من المول. متجر الملابس هناك في المكان المقابل!",
-       "lang": "ar",
+       "text": "The shopkeeper points to the other side of the mall. The clothing store is on the opposite side!",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'The shopkeeper points to the other side of the mall. The clothing store is on the opposite side!'"
+        "en": "That is the meaning of another page: 'أشار البائع الى الطرف المقابل من المول. متجر الملابس هناك في المكان المقابل!'"
        }
       },
       {
        "id": "b",
-       "text": "في المول لم يجد متجر الملابس.",
-       "lang": "ar",
+       "text": "In the shopping mall he cannot find the clothing store.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'In the shopping mall he cannot find the clothing store.'"
+        "en": "That is the meaning of another page: 'في المول لم يجد متجر الملابس.'"
        }
       },
       {
        "id": "c",
-       "text": "أصبح قميص علي قديماً. إنه بحاجة لواحد جديد.",
-       "lang": "ar"
+       "text": "Ali’s shirt is old. He needs a new one.",
+       "lang": "en"
       }
      ],
      "correct": "c",

@@ -545,36 +545,36 @@
     },
     {
      "id": "b1-lida-s0021.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "ar": "استمع. أي صفحة هذه؟"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "He goes into a shop to ask for directions. “Where can I buy clothes?” he asks.",
       "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
      },
      "options": [
       {
        "id": "a",
-       "text": "Ali goes in and looks for a shirt. The shirts are too big for him, and quite expensive.",
-       "lang": "en",
+       "text": "ذهب علي وبحث عن قميص. القمصان مقاسها كبير جداً عليه، وغالية الثمن بعض الشيء.",
+       "lang": "ar",
        "why": {
-        "ar": "معنى هذه الصفحة: 'ذهب علي وبحث عن قميص. القمصان مقاسها كبير جداً عليه، وغالية الثمن بعض الشيء.'"
+        "ar": "هذا معنى صفحة أخرى: 'Ali goes in and looks for a shirt. The shirts are too big for him, and quite expensive.'"
        }
       },
       {
        "id": "b",
-       "text": "He goes to the shopping mall to look for new clothes.",
-       "lang": "en",
+       "text": "ذهب إلى مركز التسوق لشراء ملابس جديدة.",
+       "lang": "ar",
        "why": {
-        "ar": "معنى هذه الصفحة: 'ذهب إلى مركز التسوق لشراء ملابس جديدة.'"
+        "ar": "هذا معنى صفحة أخرى: 'He goes to the shopping mall to look for new clothes.'"
        }
       },
       {
        "id": "c",
-       "text": "He goes into a shop to ask for directions. “Where can I buy clothes?” he asks.",
-       "lang": "en"
+       "text": "ذهب لأحد المتاجر ليسأل. “أين يمكنني شراء الملابس؟” سأل علي.",
+       "lang": "ar"
       }
      ],
      "correct": "c",
@@ -606,7 +606,7 @@
    "LIDA Stories — Written by: Espen Stranger-Johannessen",
    "LIDA Stories — Illustrated by: Sara Sahar Haidari",
    "LIDA Stories — Read by: Pip Hardy",
-   "LIDA Stories — العربية translation: Zahraa",
+   "LIDA Stories — Arabic translation: Zahraa",
    "Ziman (otomatik ders düzeni)"
   ],
   "source": "https://lidastories.net/uk/stories/en/0021/",

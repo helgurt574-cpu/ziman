@@ -1,0 +1,558 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-en.a0.u5.l1",
+ "courseId": "fa-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "Days: روزهای هفته"
+ },
+ "objective": {
+  "fa": "روزهای هفته؛ حرف بزرگ و on (on Monday)؛ today، tomorrow، yesterday."
+ },
+ "outcomes": [
+  {
+   "fa": "هفت روز هفته را به ترتیب می‌گویم."
+  },
+  {
+   "fa": "on Monday می‌گویم."
+  },
+  {
+   "fa": "Today is Friday. می‌گویم."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "fa-en.a0.u4.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.monday",
+  "en.tuesday",
+  "en.wednesday",
+  "en.thursday",
+  "en.friday",
+  "en.saturday",
+  "en.sunday",
+  "en.today",
+  "en.tomorrow",
+  "en.yesterday"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های قبل"
+   },
+   "points": [
+    {
+     "fa": "I'm hungry / thirsty."
+    },
+    {
+     "fa": "th: Thursday."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "روزها"
+   },
+   "paragraphs": [
+    {
+     "fa": "Monday (دوشنبه)، Tuesday (سه‌شنبه)، Wednesday (چهارشنبه)، Thursday (پنجشنبه)، Friday (جمعه)، Saturday (شنبه)، Sunday (یکشنبه)."
+    },
+    {
+     "fa": "هفتهٔ فارسی از شنبه شروع می‌شود و نام روزها با عدد ساخته می‌شود (یک‌شنبه، دوشنبه…)؛ در انگلیسی نام‌ها را باید حفظ کرد و در تقویم‌های انگلیسی هفته معمولاً از دوشنبه (یا یکشنبه) شروع می‌شود."
+    },
+    {
+     "fa": "نام روزها همیشه با حرف بزرگ نوشته می‌شود. «دوشنبه» (در روزِ) = on Monday. Wednesday «وِنزدِی» خوانده می‌شود. today (امروز)، tomorrow (فردا)، yesterday (دیروز)."
+    }
+   ],
+   "callout": {
+    "fa": "Monday = دوشنبه، نه یکشنبه! Sunday = یکشنبه، Saturday = شنبه."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "روزها"
+   },
+   "words": [
+    {
+     "entryId": "en.monday"
+    },
+    {
+     "entryId": "en.tuesday"
+    },
+    {
+     "entryId": "en.wednesday"
+    },
+    {
+     "entryId": "en.thursday"
+    },
+    {
+     "entryId": "en.friday"
+    },
+    {
+     "entryId": "en.saturday"
+    },
+    {
+     "entryId": "en.sunday"
+    },
+    {
+     "entryId": "en.today"
+    },
+    {
+     "entryId": "en.tomorrow"
+    },
+    {
+     "entryId": "en.yesterday"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه‌ها"
+   },
+   "sentences": [
+    {
+     "id": "faen.u5l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Today is Friday."
+      }
+     ],
+     "translations": {
+      "fa": "امروز جمعه است."
+     }
+    },
+    {
+     "id": "faen.u5l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Tomorrow is Saturday."
+      }
+     ],
+     "translations": {
+      "fa": "فردا شنبه است."
+     }
+    },
+    {
+     "id": "faen.u5l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I work on Monday."
+      }
+     ],
+     "translations": {
+      "fa": "دوشنبه کار می‌کنم."
+     },
+     "note": {
+      "fa": "با نام روز on."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "faen.u5l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام است؟"
+     },
+     "audio": {
+      "text": "Thursday",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Thursday",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Tuesday",
+       "lang": "en",
+       "why": {
+        "fa": "Tuesday = سه‌شنبه."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Saturday",
+       "lang": "en",
+       "why": {
+        "fa": "Saturday = شنبه."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "Thursday = پنجشنبه."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "faen.u5l1.read",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "fa": "'Wednesday' کدام روز است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "چهارشنبه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سه‌شنبه",
+       "lang": "fa",
+       "why": {
+        "fa": "سه‌شنبه = Tuesday."
+       }
+      },
+      {
+       "id": "c",
+       "text": "پنجشنبه",
+       "lang": "fa",
+       "why": {
+        "fa": "پنجشنبه = Thursday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "Wednesday = چهارشنبه."
+     },
+     "stimulus": {
+      "text": "Wednesday",
+      "lang": "en"
+     }
+    },
+    {
+     "id": "faen.u5l1.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "fa": "«امروز یکشنبه است.» را بساز."
+     },
+     "tiles": [
+      "Today",
+      "is",
+      "Sunday.",
+      "on"
+     ],
+     "answers": [
+      [
+       "Today",
+       "is",
+       "Sunday."
+      ]
+     ],
+     "explanation": {
+      "fa": "Today is Sunday."
+     },
+     "stimulus": {
+      "text": "امروز یکشنبه است.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار"
+   },
+   "intro": {
+    "fa": "بگو امروز، فردا و دیروز چه روزی است."
+   },
+   "prompts": [
+    {
+     "text": "Today is Monday.",
+     "lang": "en",
+     "translation": {
+      "fa": "امروز دوشنبه است."
+     }
+    },
+    {
+     "text": "Yesterday was Sunday.",
+     "lang": "en",
+     "translation": {
+      "fa": "دیروز یکشنبه بود."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به انگلیسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.u5l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "fa": "«جمعه» را بنویس."
+     },
+     "answers": [
+      "Friday"
+     ],
+     "nearMisses": [
+      {
+       "answer": "friday",
+       "why": {
+        "fa": "با حرف بزرگ: Friday."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "fa": "جمعه = Friday."
+     },
+     "stimulus": {
+      "text": "جمعه",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از انگلیسی به فارسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.u5l1.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جفت کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Monday",
+        "lang": "en"
+       },
+       "right": {
+        "text": "دوشنبه",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "Sunday",
+        "lang": "en"
+       },
+       "right": {
+        "text": "یکشنبه",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "today",
+        "lang": "en"
+       },
+       "right": {
+        "text": "امروز",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "tomorrow",
+        "lang": "en"
+       },
+       "right": {
+        "text": "فردا",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "Monday = دوشنبه، Sunday = یکشنبه."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "faen.u5l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«سه‌شنبه» (در روزِ) کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "on Tuesday",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "in Tuesday",
+       "lang": "en",
+       "why": {
+        "fa": "با روز on."
+       }
+      },
+      {
+       "id": "c",
+       "text": "at tuesday",
+       "lang": "en",
+       "why": {
+        "fa": "on و حرف بزرگ."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "on Tuesday."
+     }
+    },
+    {
+     "id": "faen.u5l1.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام است؟"
+     },
+     "audio": {
+      "text": "yesterday",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yesterday",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "today",
+       "lang": "en",
+       "why": {
+        "fa": "today = امروز."
+       }
+      },
+      {
+       "id": "c",
+       "text": "tomorrow",
+       "lang": "en",
+       "why": {
+        "fa": "tomorrow = فردا."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "yesterday = دیروز."
+     }
+    },
+    {
+     "id": "faen.u5l1.a3",
+     "type": "true_false",
+     "skill": "reading",
+     "prompt": {
+      "fa": "درست است یا نادرست؟"
+     },
+     "statement": {
+      "fa": "Monday یعنی یکشنبه."
+     },
+     "answer": false,
+     "explanation": {
+      "fa": "نادرست: Monday = دوشنبه."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "Monday … Sunday، با حرف بزرگ."
+    },
+    {
+     "fa": "on Monday."
+    },
+    {
+     "fa": "yesterday – today – tomorrow."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Farsça açıklamalar bir Farsça öğretmenince; İngilizce telaffuz tarifleri ve Farsça karşılaştırmalar (Latin harfli yaklaşık okunuşlar dahil) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

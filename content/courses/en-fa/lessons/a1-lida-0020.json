@@ -592,35 +592,35 @@
     },
     {
      "id": "a1-lida-s0020.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "من میتونم دوچرخه‌سواری بکنم.",
       "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "من میتونم دوچرخه‌سواری بکنم.",
-       "lang": "fa"
+       "text": "I can ride a bicycle.",
+       "lang": "en"
       },
       {
        "id": "b",
-       "text": "من میتونم آشپزی کنم.",
-       "lang": "fa",
+       "text": "I can cook.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'I can cook.'"
+        "en": "That is the meaning of another page: 'من میتونم آشپزی کنم.'"
        }
       },
       {
        "id": "c",
-       "text": "من میتونم سخت کار کنم.",
-       "lang": "fa",
+       "text": "I can work hard.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'I can work hard.'"
+        "en": "That is the meaning of another page: 'من میتونم سخت کار کنم.'"
        }
       }
      ],

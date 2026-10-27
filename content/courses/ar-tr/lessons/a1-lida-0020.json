@@ -584,36 +584,36 @@
     },
     {
      "id": "a1-lida-s0020.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "ar": "استمع. أي صفحة هذه؟"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "Şarkı söyleyebilirim.",
       "lang": "tr"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
      },
      "options": [
       {
        "id": "a",
-       "text": "Yemek yapabilirim.",
-       "lang": "tr",
+       "text": "يمكنني أن أطهو.",
+       "lang": "ar",
        "why": {
-        "ar": "معنى هذه الصفحة: 'يمكنني أن أطهو.'"
+        "ar": "هذا معنى صفحة أخرى: 'Yemek yapabilirim.'"
        }
       },
       {
        "id": "b",
-       "text": "Gülebilirim!",
-       "lang": "tr",
+       "text": "يمكنني الضحك!",
+       "lang": "ar",
        "why": {
-        "ar": "معنى هذه الصفحة: 'يمكنني الضحك!'"
+        "ar": "هذا معنى صفحة أخرى: 'Gülebilirim!'"
        }
       },
       {
        "id": "c",
-       "text": "Şarkı söyleyebilirim.",
-       "lang": "tr"
+       "text": "يمكنني أن أغني.",
+       "lang": "ar"
       }
      ],
      "correct": "c",
@@ -646,7 +646,7 @@
    "LIDA Stories — Illustrated by: Selma Buer Hanstad",
    "LIDA Stories — Translated by: Elif İçel",
    "LIDA Stories — Read by: Reyhan Klç",
-   "LIDA Stories — العربية translation: Zahraa",
+   "LIDA Stories — Arabic translation: Zahraa",
    "Ziman (otomatik ders düzeni)"
   ],
   "source": "https://lidastories.net/uk/stories/tr/0020/",

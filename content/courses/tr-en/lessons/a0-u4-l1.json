@@ -1,0 +1,549 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a0.u4.l1",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "tr": "Food: yiyecek ve içecek"
+ },
+ "objective": {
+  "tr": "Temel yiyecek ve içecekleri söylemek; sayılabilen (an egg) ve sayılamayan (water, bread) isimleri ayırt etmek; I want … ile istekte bulunmak."
+ },
+ "outcomes": [
+  {
+   "tr": "Kahvaltı masasındaki yiyecekleri sayarım."
+  },
+  {
+   "tr": "a/an kullanırım: a cup, an egg."
+  },
+  {
+   "tr": "I want water, please. diye isterim."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-en.a0.u3.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.bread",
+  "en.cheese",
+  "en.egg",
+  "en.milk",
+  "en.tea",
+  "en.water",
+  "en.meat",
+  "en.fish",
+  "en.iwant",
+  "en.please"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Sıfat ismin önünde: a red hat."
+    },
+    {
+     "tr": "Sayıdan sonra çoğul: two pens."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yiyecek ve içecek"
+   },
+   "paragraphs": [
+    {
+     "tr": "bread (ekmek), cheese (peynir), egg (yumurta), milk (süt), tea (çay), water (su), meat (et), fish (balık)."
+    },
+    {
+     "tr": "Ünlüyle başlayan kelimeden önce a yerine an gelir: an egg, an apple. Su, ekmek, süt gibi sayılamayan isimlerle a kullanılmaz: water (su), some bread (biraz ekmek)."
+    },
+    {
+     "tr": "İstek: I want tea, please. (Çay istiyorum, lütfen.) Daha kibar: I would like tea, please. / Can I have water, please?"
+    }
+   ],
+   "callout": {
+    "tr": "Türkçede 'bir su' denebilir; İngilizcede 'a water' yerine 'a glass of water' (bir bardak su) ya da sadece 'water' denir."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Yiyecekler"
+   },
+   "words": [
+    {
+     "entryId": "en.bread"
+    },
+    {
+     "entryId": "en.cheese"
+    },
+    {
+     "entryId": "en.egg"
+    },
+    {
+     "entryId": "en.milk"
+    },
+    {
+     "entryId": "en.tea"
+    },
+    {
+     "entryId": "en.water"
+    },
+    {
+     "entryId": "en.meat"
+    },
+    {
+     "entryId": "en.fish"
+    },
+    {
+     "entryId": "en.iwant"
+    },
+    {
+     "entryId": "en.please"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "tren.u4l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I want tea, please."
+      }
+     ],
+     "translations": {
+      "tr": "Çay istiyorum, lütfen."
+     }
+    },
+    {
+     "id": "tren.u4l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "An egg and some bread."
+      }
+     ],
+     "translations": {
+      "tr": "Bir yumurta ve biraz ekmek."
+     },
+     "note": {
+      "tr": "an: ünlüden önce; some: sayılamayanla \"biraz\"."
+     }
+    },
+    {
+     "id": "tren.u4l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Milk or water?"
+      }
+     ],
+     "translations": {
+      "tr": "Süt mü su mu?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "tren.u4l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangisi?"
+     },
+     "audio": {
+      "text": "cheese",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cheese",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "chair",
+       "lang": "en",
+       "why": {
+        "tr": "chair = sandalye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "tea",
+       "lang": "en",
+       "why": {
+        "tr": "tea = çay."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "cheese = peynir."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "tren.u4l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Hangisi doğru?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "an egg",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "a egg",
+       "lang": "en",
+       "why": {
+        "tr": "Ünlüyle başlayan kelimeden önce an."
+       }
+      },
+      {
+       "id": "c",
+       "text": "an bread",
+       "lang": "en",
+       "why": {
+        "tr": "bread ünsüzle başlar ve sayılamaz."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "an egg."
+     }
+    },
+    {
+     "id": "tren.u4l1.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "'Su istiyorum, lütfen.' cümlesini kur."
+     },
+     "tiles": [
+      "I",
+      "want",
+      "water,",
+      "please.",
+      "a"
+     ],
+     "answers": [
+      [
+       "I",
+       "want",
+       "water,",
+       "please."
+      ]
+     ],
+     "explanation": {
+      "tr": "I want water, please."
+     },
+     "stimulus": {
+      "text": "Su istiyorum, lütfen.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kahvaltıda ne istediğini söyle."
+   },
+   "prompts": [
+    {
+     "text": "I want tea and bread, please.",
+     "lang": "en",
+     "translation": {
+      "tr": "Çay ve ekmek istiyorum, lütfen."
+     }
+    },
+    {
+     "text": "An egg, please.",
+     "lang": "en",
+     "translation": {
+      "tr": "Bir yumurta, lütfen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden İngilizceye"
+   },
+   "exercises": [
+    {
+     "id": "tren.u4l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'süt'"
+     },
+     "answers": [
+      "milk"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "tr": "süt = milk."
+     },
+     "stimulus": {
+      "text": "süt",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizceden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "tren.u4l1.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "bread",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ekmek",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "egg",
+        "lang": "en"
+       },
+       "right": {
+        "text": "yumurta",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "meat",
+        "lang": "en"
+       },
+       "right": {
+        "text": "et",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "water",
+        "lang": "en"
+       },
+       "right": {
+        "text": "su",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "bread = ekmek, egg = yumurta, meat = et, water = su."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.u4l1.a1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'Çay istiyorum.' hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I want tea.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I tea want.",
+       "lang": "en",
+       "why": {
+        "tr": "Fiil özneden hemen sonra: I want tea."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Want I tea.",
+       "lang": "en",
+       "why": {
+        "tr": "Özne başta: I want tea."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "I want tea."
+     }
+    },
+    {
+     "id": "tren.u4l1.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangisi?"
+     },
+     "audio": {
+      "text": "meat",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "meat",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "milk",
+       "lang": "en",
+       "why": {
+        "tr": "milk = süt."
+       }
+      },
+      {
+       "id": "c",
+       "text": "meet",
+       "lang": "en",
+       "why": {
+        "tr": "meet 'buluşmak' aynı okunur ama burada yiyecek: meat (et). İkisi de 'miit'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "meat = et. (meet ile aynı okunur!)"
+     }
+    },
+    {
+     "id": "tren.u4l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "'an egg' doğrudur çünkü egg ünlüyle başlar."
+     },
+     "answer": true,
+     "explanation": {
+      "tr": "Doğru: ünlüden önce an."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "bread, cheese, egg, milk, tea, water, meat, fish."
+    },
+    {
+     "tr": "a / an: an egg; sayılamayanla a yok: water, some bread."
+    },
+    {
+     "tr": "I want …, please."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe açıklamalar ve İngilizce telaffuz tarifleri (IPA, Türkçe yaklaşık karşılıklar) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

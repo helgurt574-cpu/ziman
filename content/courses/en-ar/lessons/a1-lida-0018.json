@@ -584,36 +584,36 @@
     },
     {
      "id": "a1-lida-s0018.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "هو يتناول البيتزا. إنها لذيذة.",
       "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "إنها تأكل الدجاج. إنه حار.",
-       "lang": "ar",
+       "text": "She is eating chicken. It is spicy.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'She is eating chicken. It is spicy.'"
+        "en": "That is the meaning of another page: 'إنها تأكل الدجاج. إنه حار.'"
        }
       },
       {
        "id": "b",
-       "text": "هو لا يأكل الفستق. لديه حساسية تجاهه.",
-       "lang": "ar",
+       "text": "He does not eat peanuts. He is allergic to them.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'He does not eat peanuts. He is allergic to them.'"
+        "en": "That is the meaning of another page: 'هو لا يأكل الفستق. لديه حساسية تجاهه.'"
        }
       },
       {
        "id": "c",
-       "text": "هو يتناول البيتزا. إنها لذيذة.",
-       "lang": "ar"
+       "text": "He is eating pizza. It is tasty.",
+       "lang": "en"
       }
      ],
      "correct": "c",

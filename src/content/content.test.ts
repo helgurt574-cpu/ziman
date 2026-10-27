@@ -28,7 +28,7 @@ describe('yerleşik içerik', () => {
 
   it('hazır kurslar beklenen yönlerde, diğerleri planlanıyor olarak görünür', () => {
     const ready = languagePairs(bundle).filter((p) => p.status === 'available').map((p) => p.courseId).sort();
-    expect(ready).toEqual(['ar-en', 'ar-tr', 'ckb-kmr', 'en-ar', 'en-ckb', 'en-fa', 'en-kmr', 'en-tr', 'fa-tr', 'kmr-ckb', 'kmr-tr', 'tr-ar', 'tr-ckb', 'tr-fa', 'tr-kmr']);
+    expect(ready).toEqual(['ar-en', 'ar-kmr', 'ar-tr', 'ckb-en', 'ckb-kmr', 'ckb-tr', 'en-ar', 'en-ckb', 'en-fa', 'en-kmr', 'en-tr', 'fa-en', 'fa-tr', 'kmr-ar', 'kmr-ckb', 'kmr-en', 'kmr-tr', 'tr-ar', 'tr-ckb', 'tr-en', 'tr-fa', 'tr-kmr']);
     const planned = languagePairs(bundle).find((p) => p.courseId === 'fa-ckb')!;
     expect(planned.status).toBe('planned');
     expect(planned.availableLessons).toBe(0);
@@ -113,7 +113,7 @@ describe('yerleşik içerik', () => {
   it('yapay sesler dilin kendi sesi; anadili kayıtları yalnız hikâye kaynaklarından (LIDA, Global ASP)', () => {
     const all = (l: string) => [...(bundle.audio.get(l)?.values() ?? [])];
     expect(all('ckb').filter((a) => a.origin === 'synthetic').every((a) => a.voice === 'regalabs:aran')).toBe(true);
-    expect(all('ar').every((a) => a.origin === 'recorded')).toBe(true);
+    expect(all('ar').filter((a) => a.origin === 'synthetic').every((a) => a.voice === 'nabra-82m')).toBe(true);
     for (const l of ['kmr', 'ckb', 'tr', 'ar', 'fa', 'en']) {
       expect(all(l).filter((a) => a.origin === 'recorded').every((a) =>
         (a.voice === 'lida-stories' && a.file.startsWith(`lida/${l}/`)) || (a.voice === 'global-asp' && a.file.startsWith(`sbc/${l}/`)))).toBe(true);

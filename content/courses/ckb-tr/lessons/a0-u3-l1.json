@@ -1,0 +1,639 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-tr.a0.u3.l1",
+ "courseId": "ckb-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ckb": "خێزان: annem, babam",
+  "en": "Family"
+ },
+ "objective": {
+  "ckb": "وشەکانی خێزان بە تورکی؛ «دایکم، باوکم» بە پاشگری ‑m — ڕێک وەک کوردی!؛ kardeş بۆ برا و خوشک هەردووکیان.",
+  "en": "Family words; -m like Persian; kardeş for both."
+ },
+ "outcomes": [
+  {
+   "ckb": "دەزانم: anne, baba, kardeş, aile, oğul, kız.",
+   "en": "I know family words."
+  },
+  {
+   "ckb": "دەڵێم: Bu annem. Bu babam.",
+   "en": "I can introduce my family."
+  },
+  {
+   "ckb": "دەزانم kardeş = برا یان خوشک.",
+   "en": "kardeş = sibling."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "ckb-tr.a0.u2.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.anne",
+  "tr.baba",
+  "tr.kardes",
+  "tr.aile",
+  "tr.ogul",
+  "tr.kiz"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ckb": "ad-ım = ناو-م.",
+     "en": "ad-ım."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "دایکم، باوکم",
+    "en": "My mother, my father"
+   },
+   "paragraphs": [
+    {
+     "ckb": "anne دایک، baba باوک (بابە!)، kardeş برا/خوشک، aile خێزان (لە عەرەبی «عائلە»وە)، oğul کوڕ، kız کچ.",
+     "en": "Family words."
+    },
+    {
+     "ckb": "خاوەندارێتی وەک کوردی پاشگرە: anne + m = annem (دایکم)، baba + m = babam (باوکم)، aile + m = ailem. دوای نەبزوێن: kardeş + im = kardeşim.",
+     "en": "Suffix -m like Persian."
+    },
+    {
+     "ckb": "kardeş یەک وشەیە بۆ برا و خوشک. بۆ وردی: erkek kardeş (برا)، kız kardeş (خوشک). کوردی بە پێچەوانەوە دوو وشەی جیای هەیە.",
+     "en": "kardeş for both."
+    },
+    {
+     "ckb": "«ئەمە دایکمە»: Bu annem. — «ـە» (بوون) پێویست نییە.",
+     "en": "Bu annem."
+    }
+   ],
+   "callout": {
+    "ckb": "دایک-م = anne-m · باوک-م = baba-m",
+    "en": "same suffix"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکانی خێزان",
+    "en": "Family words"
+   },
+   "words": [
+    {
+     "entryId": "tr.anne"
+    },
+    {
+     "entryId": "tr.baba"
+    },
+    {
+     "entryId": "tr.kardes"
+    },
+    {
+     "entryId": "tr.aile"
+    },
+    {
+     "entryId": "tr.ogul"
+    },
+    {
+     "entryId": "tr.kiz"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "خێزانەکەم دەناسێنم",
+    "en": "Introducing my family"
+   },
+   "sentences": [
+    {
+     "id": "s.fa-tr.annem",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "anne",
+       "role": "root"
+      },
+      {
+       "text": "m",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ckb": "ئەمە دایکمە.",
+      "en": "This is my mother."
+     }
+    },
+    {
+     "id": "s.fa-tr.kardesim",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kardeş",
+       "role": "root"
+      },
+      {
+       "text": "im",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ckb": "ئەمە برامە / خوشکمە.",
+      "en": "This is my sibling."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ft6.listen.ailem",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام ڕستە؟",
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Bu ailem.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu ailem.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bu annem.",
+       "lang": "tr",
+       "why": {
+        "ckb": "anne = دایک.",
+        "en": "mother."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bu babam.",
+       "lang": "tr",
+       "why": {
+        "ckb": "baba = باوک.",
+        "en": "father."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "Bu ailem = ئەمە خێزانەکەمە.",
+      "en": "This is my family."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ft6.read.sister",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "«خوشکەکەم» بە تورکی:",
+      "en": "'my sister':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kız kardeşim",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kızım",
+       "lang": "tr",
+       "why": {
+        "ckb": "kızım = کچەکەم.",
+        "en": "my daughter."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kardeşa",
+       "lang": "tr",
+       "why": {
+        "ckb": "نەخێر.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "kız kardeş + im.",
+      "en": "kız kardeşim."
+     }
+    },
+    {
+     "id": "ft6.read.suffix",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "لە annem دا، ‑m واتە…",
+      "en": "In annem, -m means…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ـم (خاوەندارێتی) — وەک دایکم",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ـم (بوون)",
+       "lang": "ckb",
+       "why": {
+        "ckb": "لێرە خاوەندارێتییە.",
+        "en": "Possession."
+       }
+      },
+      {
+       "id": "c",
+       "text": "کۆ",
+       "lang": "ckb",
+       "why": {
+        "ckb": "کۆ ‑lar ە.",
+        "en": "Plural is -lar."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "anne-m = دایک-م.",
+      "en": "my."
+     }
+    },
+    {
+     "id": "ft6.type.father",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ckb": "بە تورکی بنووسە: «باوکم».",
+      "en": "Write 'my father'."
+     },
+     "answers": [
+      "babam"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "baba + m.",
+      "en": "babam."
+     },
+     "stimulus": {
+      "text": "باوکم",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ckb": "خێزانەکەت بناسێنە و تۆماری بکە.",
+    "en": "Introduce your family."
+   },
+   "prompts": [
+    {
+     "text": "Bu annem. Bu babam. Bu kız kardeşim.",
+     "lang": "tr",
+     "translation": {
+      "ckb": "ئەمە دایکمە. ئەمە باوکمە. ئەمە خوشکمە.",
+      "en": "This is my mother, father, sister."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "کوردی بۆ تورکی",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ft6.tt.family",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "«خێزانەکەم» بە تورکی:",
+      "en": "'my family':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ailem",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "aile benim",
+       "lang": "tr",
+       "why": {
+        "ckb": "خاوەندارێتی پاشگرە.",
+        "en": "Suffix."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ailemiz",
+       "lang": "tr",
+       "why": {
+        "ckb": "ailemiz = خێزانەکەمان.",
+        "en": "our family."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "aile + m.",
+      "en": "ailem."
+     },
+     "stimulus": {
+      "text": "خێزانەکەم",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "تورکی بۆ کوردی",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "ft6.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "anne",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "دایک",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "baba",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "باوک",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "oğul",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "کوڕ",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "aile",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "خێزان",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "anne، baba، oğul، aile.",
+      "en": "family words."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ft6.a.kardes",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "kardeş واتە…",
+      "en": "kardeş means…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "برا یان خوشک",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "تەنیا برا",
+       "lang": "ckb",
+       "why": {
+        "ckb": "بۆ هەردووکیان.",
+        "en": "Both."
+       }
+      },
+      {
+       "id": "c",
+       "text": "هاوڕێ",
+       "lang": "ckb",
+       "why": {
+        "ckb": "هاوڕێ = arkadaş.",
+        "en": "friend."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "برا یان خوشک.",
+      "en": "sibling."
+     }
+    },
+    {
+     "id": "ft6.a.bu",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«ئەمە باوکمە» بە تورکی:",
+      "en": "'This is my father':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu babam.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bu babam var.",
+       "lang": "tr",
+       "why": {
+        "ckb": "var واتە «هەیە»؛ لێرە پێویست نییە.",
+        "en": "No var."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Babam bu değil.",
+       "lang": "tr",
+       "why": {
+        "ckb": "ئەمە «ئەمە باوکم نییە»یە.",
+        "en": "Negative."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "Bu babam.",
+      "en": "Bu babam."
+     }
+    },
+    {
+     "id": "ft6.a.same",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ckb": "پاشگری خاوەندارێتی تورکی ‑m (annem) وەک ‑م ی کوردییە (دایکم).",
+      "en": "Turkish -m works like Persian -am."
+     },
+     "answer": true,
+     "explanation": {
+      "ckb": "ڕاستە.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ckb": "anne · baba · kardeş · aile · oğul · kız",
+     "en": "family"
+    },
+    {
+     "ckb": "annem، babam، kardeşim = دایکم، باوکم، برام",
+     "en": "my"
+    },
+    {
+     "ckb": "kardeş = برا/خوشک",
+     "en": "sibling"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Farsça kursunun (fa-tr) ders yapısı ve Türkçe içeriği temel alındı; açıklamalar Soranî konuşan öğrenciye göre yeniden yazıldı (ortak kelimeler, ح/ع/ق/غ sesleri, bizroke ≈ ı, Soranî ekleri). Soranî metinler bir Soranî öğretmenince, Türkçe–Kürtçe karşılaştırmalar bir Türkçe öğretmenince gözden geçirilmeli."
+ }
+}

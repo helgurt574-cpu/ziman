@@ -1,0 +1,540 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-en.a1.u2.l1",
+ "courseId": "fa-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "Yesterday I worked: گذشتهٔ ساده (Past Simple)"
+ },
+ "objective": {
+  "fa": "Past Simple: باقاعده با ‎-ed، بی‌قاعده با حفظ کردن (went، ate، saw)؛ منفی و پرسشی با did."
+ },
+ "outcomes": [
+  {
+   "fa": "کارهای دیروزم را می‌گویم."
+  },
+  {
+   "fa": "go → went، eat → ate، see → saw را می‌دانم."
+  },
+  {
+   "fa": "منفی: I didn't go."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "fa-en.a1.u1.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.worked",
+  "en.went",
+  "en.ate",
+  "en.drank",
+  "en.saw",
+  "en.wrote",
+  "en.yesterday"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های قبل"
+   },
+   "points": [
+    {
+     "fa": "I work, she works."
+    },
+    {
+     "fa": "don't / doesn't."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "گذشته"
+   },
+   "paragraphs": [
+    {
+     "fa": "فارسی با بن ماضی و شناسه می‌سازد (رفتم، خوردم). انگلیسی: فعل‌های باقاعده ‎-ed (work → worked) و بسیاری از فعل‌های پرکاربرد بی‌قاعده‌اند: go → went، eat → ate، see → saw، drink → drank، write → wrote."
+    },
+    {
+     "fa": "در گذشته همهٔ اشخاص یکسان‌اند، ‎-s ندارد: I worked، she worked."
+    },
+    {
+     "fa": "منفی و پرسشی با did و فعل به شکل ساده برمی‌گردد: I didn't go (نه went!). Did you eat? — Yes, I did."
+    }
+   ],
+   "callout": {
+    "fa": "خطا: «I didn't went.» درست: I didn't go."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "شکل‌های گذشته"
+   },
+   "words": [
+    {
+     "entryId": "en.worked"
+    },
+    {
+     "entryId": "en.went"
+    },
+    {
+     "entryId": "en.ate"
+    },
+    {
+     "entryId": "en.drank"
+    },
+    {
+     "entryId": "en.saw"
+    },
+    {
+     "entryId": "en.wrote"
+    },
+    {
+     "entryId": "en.yesterday"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه‌ها"
+   },
+   "sentences": [
+    {
+     "id": "faen.a1u2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Yesterday I worked at home."
+      }
+     ],
+     "translations": {
+      "fa": "دیروز در خانه کار کردم."
+     }
+    },
+    {
+     "id": "faen.a1u2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "We went to the zoo."
+      }
+     ],
+     "translations": {
+      "fa": "به باغ‌وحش رفتیم."
+     }
+    },
+    {
+     "id": "faen.a1u2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "She didn't eat meat."
+      }
+     ],
+     "translations": {
+      "fa": "او گوشت نخورد."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "faen.a1u2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام است؟"
+     },
+     "audio": {
+      "text": "I went to work.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I went to work.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I go to work.",
+       "lang": "en",
+       "why": {
+        "fa": "go حال است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I didn't go to work.",
+       "lang": "en",
+       "why": {
+        "fa": "didn't نبود."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "سر کار رفتم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "faen.a1u2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "گذشتهٔ 'eat'؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ate",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "eated",
+       "lang": "en",
+       "why": {
+        "fa": "بی‌قاعده: ate."
+       }
+      },
+      {
+       "id": "c",
+       "text": "eats",
+       "lang": "en",
+       "why": {
+        "fa": "eats حال است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "eat → ate."
+     }
+    },
+    {
+     "id": "faen.a1u2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "fa": "«دیروز چای نوشیدم.» را بساز."
+     },
+     "tiles": [
+      "Yesterday",
+      "I",
+      "drank",
+      "tea.",
+      "drink"
+     ],
+     "answers": [
+      [
+       "Yesterday",
+       "I",
+       "drank",
+       "tea."
+      ]
+     ],
+     "explanation": {
+      "fa": "Yesterday I drank tea."
+     },
+     "stimulus": {
+      "text": "دیروز چای نوشیدم.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار"
+   },
+   "intro": {
+    "fa": "سه کاری که دیروز کردی را بگو."
+   },
+   "prompts": [
+    {
+     "text": "Yesterday I went to work.",
+     "lang": "en",
+     "translation": {
+      "fa": "دیروز سر کار رفتم."
+     }
+    },
+    {
+     "text": "I ate bread and cheese.",
+     "lang": "en",
+     "translation": {
+      "fa": "نان و پنیر خوردم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به انگلیسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.a1u2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "fa": "«نرفتم.» را بنویس."
+     },
+     "answers": [
+      "I didn't go.",
+      "I didn't go",
+      "I did not go.",
+      "I did not go"
+     ],
+     "nearMisses": [
+      {
+       "answer": "I didn't went.",
+       "why": {
+        "fa": "بعد از didn't ‏go."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "fa": "I didn't go."
+     },
+     "stimulus": {
+      "text": "نرفتم.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از انگلیسی به فارسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.a1u2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جفت کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "went",
+        "lang": "en"
+       },
+       "right": {
+        "text": "رفت",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "saw",
+        "lang": "en"
+       },
+       "right": {
+        "text": "دید",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "wrote",
+        "lang": "en"
+       },
+       "right": {
+        "text": "نوشت",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "worked",
+        "lang": "en"
+       },
+       "right": {
+        "text": "کار کرد",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "go → went، see → saw، write → wrote."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "faen.a1u2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "کدام درست است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "He didn't see the map.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "He didn't saw the map.",
+       "lang": "en",
+       "why": {
+        "fa": "بعد از didn't ‏see."
+       }
+      },
+      {
+       "id": "c",
+       "text": "He not saw the map.",
+       "lang": "en",
+       "why": {
+        "fa": "منفی با didn't."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "He didn't see the map."
+     }
+    },
+    {
+     "id": "faen.a1u2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "گذشتهٔ 'write'؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "wrote",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "writed",
+       "lang": "en",
+       "why": {
+        "fa": "بی‌قاعده."
+       }
+      },
+      {
+       "id": "c",
+       "text": "written",
+       "lang": "en",
+       "why": {
+        "fa": "written شکل دیگری است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "wrote."
+     }
+    },
+    {
+     "id": "faen.a1u2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست است یا نادرست؟"
+     },
+     "statement": {
+      "fa": "در گذشته با she ‏‎-s هم می‌آید: she wents."
+     },
+     "answer": false,
+     "explanation": {
+      "fa": "نادرست: she went."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "‎-ed یا بی‌قاعده: went، ate، saw."
+    },
+    {
+     "fa": "همهٔ اشخاص یکسان."
+    },
+    {
+     "fa": "didn't / did + فعل ساده."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Farsça açıklamalar bir Farsça öğretmenince; İngilizce telaffuz tarifleri ve Farsça karşılaştırmalar (Latin harfli yaklaşık okunuşlar dahil) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

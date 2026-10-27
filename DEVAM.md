@@ -231,6 +231,19 @@
 - İçerik parçası ~30 MB'a çıktı (gzip ~4 MB); precache sınırı 48 MB'a yükseltildi. Sıradaki: kurs başına tembel içerik yükleme.
 - Ders girişindeki ses uyarısı artık dile göre değil, dersin kendi metinlerine göre (dilde birkaç kayıt olması her dersin sesli olduğu anlamına gelmez).
 
+## Türkçe→İngilizce, Arapça ses, B2–C1 okuma (2026-10-27, gece)
+- Yeni kurs **tr-en** (Türkçe üzerinden İngilizce): Türkçe konuşana göre yazılmış 13 A0 dersi (harf adı ≠ ses, q/w/x, j = c, th, w ≠ v, kısa ünlüler, a/an, sıfatın yeri, I'm hungry, on Monday, half past) ve 5 A1 dilbilgisi dersi (geniş zaman -s, geçmiş -ed/düzensiz + didn't, will/going to, emir, do/does/did soruları); üstüne Tatoeba (60), LIDA (30), Storybooks Canada (40), Infopankki (15). 26/26 harf.
+- **Arapça yapay ses: Nabra-82M** (Apache-2.0) — `scripts/nabra_batch.py` (Piper ortamındaki espeak-ng + libtashkeel); Whisper-small gidiş-dönüş denetimi CER ~0,19 (anadili kaydı ~0,12). Artık her dilin bir sesi var; ses yokluğu testi yapay ses kapatılarak yapılıyor.
+- **B2–C1 okuma (OPUS):** Infopankki (CC BY 4.0; ar/en/fa/tr gündelik hayat, B2) ve TICO-19 (CC0; sağlık, C1) — `scripts/generate_parallel_lessons.py`. Bianet denendi, hizalama kötü olduğu için bırakıldı; TICO Kurmancîsi hatalı olduğundan Kurmancî hedefli TICO dersi yok.
+- Yeni kurs **kmr-en** (Îngilîzî bi kurmancî): 13 A0 + 5 A1 dersi Kurmancî açıklamalı, Kurmancîyle karşılaştırmalı (j = c, c = k, x = ks; îzafe ↔ my name / a red hat; -ek ↔ a/an; ergatîv yok: Min nan xwar → I ate bread; Ez ê biçim ≈ I will go); İngilizce sözlüğe Kurmancî karşılıklar eklendi (128 kayıt). Tatoeba 52, LIDA 30, TICO-19 15 ders.
+- Yeni kurs **fa-en** (انگلیسی برای فارسی‌زبانان): 13 A0 + 5 A1 dersi Farsça açıklamalı (w ≠ v, th = ث/ذ, başta «e» eklememe: student, ship ≠ sheep, ezafe tersine, he/she ayrımı); İngilizce sözlüğe Farsça karşılıklar (128). Tatoeba 60, LIDA 30, Storybooks 40, Infopankki+TICO 30.
+- Yeni kurs **ckb-en** (ئینگلیزی بۆ سۆرانی‌ئاخێوەران): 13 A0 + 5 A1 dersi Soranî açıklamalı (ـێک/ـەکە ↔ a/the, ezafe tersine, he/she, نانم خوارد → I ate); İngilizce sözlüğe Soranî karşılıklar (128). Tatoeba 60, LIDA 30, Storybooks 40, TICO 15. Tatoeba ve Storybooks üreticilerine Soranî arayüz metinleri eklendi.
+- Yeni kurs **ckb-tr** (تورکی بۆ سۆرانی‌ئاخێوەران): fa-tr'nin 16 el yazımı dersi Soranî öğrenciye uyarlandı (`/tmp/zb/build_ckbtr.py`: 785 açıklama + 154 seçenek metni Soranîye yeniden yazıldı; ح/ع/ق/غ, bizroke ≈ ı, ortak kelimeler). Türkçe sözlüğe 104 Soranî karşılık. LIDA 30 + Storybooks 40.
+- Yeni kurs **kmr-ar** (Erebî bi kurmancî): tr-ar'nin 18 el yazımı dersi Kurmancî öğrenciye uyarlandı (`/tmp/zb/build_adapt.py tr-ar kmr-ar tr kmr`; q/x/ẍ, gelo ↔ هَلْ, yek-şem ↔ الْأَحَد, ergatif). Arapça sözlüğe 135 Kurmancî karşılık. LIDA 30.
+- Uyarlama araçları: `/tmp/zb/extract_adapt.py SRC DST OLD` + `/tmp/zb/build_adapt.py SRC DST OLD NEW` (metinler `/tmp/zb/adapt/<DST>/`).
+- Yeni kurs **ar-kmr** (الكرمانجية للناطقين بالعربية): ckb-kmr'nin 16 dersi Arapça konuşana uyarlandı (`build_adapt.py ckb-kmr ar-kmr ckb ar`). Kurmancî sözlüğe 114 Arapça karşılık. LIDA 30.
+- Sıradaki: kurs başına tembel içerik yükleme; eksik 8 yön (ar-ckb, ckb-ar, ar-fa, fa-ar, kmr-fa, fa-kmr, ckb-fa, fa-ckb); Kurmancî/Soranî için B2+ kaynak arayışı.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.

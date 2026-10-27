@@ -1,0 +1,562 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-en.a0.u5.l2",
+ "courseId": "fa-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "What time is it? ساعت چند است؟"
+ },
+ "objective": {
+  "fa": "پرسیدن ساعت و گفتن ساعت‌های کامل و نیم (It's three o'clock / half past three)؛ بخش‌های روز."
+ },
+ "outcomes": [
+  {
+   "fa": "What time is it? می‌پرسم."
+  },
+  {
+   "fa": "It's five o'clock. می‌گویم."
+  },
+  {
+   "fa": "half past two = دو و نیم."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "fa-en.a0.u5.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.whattime",
+  "en.oclock",
+  "en.halfpast",
+  "en.morning",
+  "en.afternoon",
+  "en.evening",
+  "en.night"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های قبل"
+   },
+   "points": [
+    {
+     "fa": "on Monday."
+    },
+    {
+     "fa": "one … twelve."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "ساعت"
+   },
+   "paragraphs": [
+    {
+     "fa": "What time is it? (ساعت چند است؟) ساعت کامل: It's three o'clock. (ساعت سه است.)"
+    },
+    {
+     "fa": "نیم: فارسی «سه و نیم» می‌گوید؛ انگلیسی برعکس: half past three («نیم گذشته از سه»). اول half past، بعد ساعت."
+    },
+    {
+     "fa": "بخش‌های روز: in the morning (صبح)، in the afternoon (بعدازظهر)، in the evening (عصر)، at night (شب). توجه: با night حرف at."
+    }
+   ],
+   "callout": {
+    "fa": "«سه و نیم» = half past three — ترتیب برعکس!"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "زمان"
+   },
+   "words": [
+    {
+     "entryId": "en.whattime"
+    },
+    {
+     "entryId": "en.oclock"
+    },
+    {
+     "entryId": "en.halfpast"
+    },
+    {
+     "entryId": "en.morning"
+    },
+    {
+     "entryId": "en.afternoon"
+    },
+    {
+     "entryId": "en.evening"
+    },
+    {
+     "entryId": "en.night"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه‌ها"
+   },
+   "sentences": [
+    {
+     "id": "faen.u5l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "What time is it? — It's seven o'clock."
+      }
+     ],
+     "translations": {
+      "fa": "ساعت چند است؟ — ساعت هفت است."
+     }
+    },
+    {
+     "id": "faen.u5l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "It's half past two."
+      }
+     ],
+     "translations": {
+      "fa": "ساعت دو و نیم است."
+     }
+    },
+    {
+     "id": "faen.u5l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I work in the morning."
+      }
+     ],
+     "translations": {
+      "fa": "صبح‌ها کار می‌کنم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "faen.u5l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام است؟"
+     },
+     "audio": {
+      "text": "It's half past four.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "It's half past four.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "It's four o'clock.",
+       "lang": "en",
+       "why": {
+        "fa": "four o'clock = ساعت چهار."
+       }
+      },
+      {
+       "id": "c",
+       "text": "It's half past five.",
+       "lang": "en",
+       "why": {
+        "fa": "five = پنج."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "چهار و نیم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "faen.u5l2.read",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "fa": "'half past six' ساعت چند است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "۶:۳۰",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "۵:۳۰",
+       "lang": "fa",
+       "why": {
+        "fa": "half past six = شش و نیم."
+       }
+      },
+      {
+       "id": "c",
+       "text": "۶:۰۰",
+       "lang": "fa",
+       "why": {
+        "fa": "۶:۰۰ = six o'clock."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "۶:۳۰."
+     },
+     "stimulus": {
+      "text": "half past six",
+      "lang": "en"
+     }
+    },
+    {
+     "id": "faen.u5l2.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "fa": "«ساعت چند است؟» را بساز."
+     },
+     "tiles": [
+      "What",
+      "time",
+      "is",
+      "it?",
+      "o'clock"
+     ],
+     "answers": [
+      [
+       "What",
+       "time",
+       "is",
+       "it?"
+      ]
+     ],
+     "explanation": {
+      "fa": "What time is it?"
+     },
+     "stimulus": {
+      "text": "ساعت چند است؟",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار"
+   },
+   "intro": {
+    "fa": "بگو الان ساعت چند است."
+   },
+   "prompts": [
+    {
+     "text": "It's nine o'clock.",
+     "lang": "en",
+     "translation": {
+      "fa": "ساعت نه است."
+     }
+    },
+    {
+     "text": "Good morning! What time is it?",
+     "lang": "en",
+     "translation": {
+      "fa": "صبح بخیر! ساعت چند است؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به انگلیسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.u5l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "fa": "«ساعت ده است.» را بنویس."
+     },
+     "answers": [
+      "It's ten o'clock.",
+      "It's ten o'clock",
+      "It is ten o'clock.",
+      "It's ten.",
+      "It's ten"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "fa": "It's ten o'clock."
+     },
+     "stimulus": {
+      "text": "ساعت ده است.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از انگلیسی به فارسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.u5l2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جفت کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "morning",
+        "lang": "en"
+       },
+       "right": {
+        "text": "صبح",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "afternoon",
+        "lang": "en"
+       },
+       "right": {
+        "text": "بعدازظهر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "evening",
+        "lang": "en"
+       },
+       "right": {
+        "text": "عصر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "night",
+        "lang": "en"
+       },
+       "right": {
+        "text": "شب",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "morning = صبح، afternoon = بعدازظهر، evening = عصر، night = شب."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "faen.u5l2.a1",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "fa": "'۲:۳۰' کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "half past two",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "half past three",
+       "lang": "en",
+       "why": {
+        "fa": "۳:۳۰."
+       }
+      },
+      {
+       "id": "c",
+       "text": "two o'clock",
+       "lang": "en",
+       "why": {
+        "fa": "۲:۰۰."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "half past two."
+     }
+    },
+    {
+     "id": "faen.u5l2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "با 'night' کدام حرف اضافه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "at night",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "in night",
+       "lang": "en",
+       "why": {
+        "fa": "at night."
+       }
+      },
+      {
+       "id": "c",
+       "text": "on night",
+       "lang": "en",
+       "why": {
+        "fa": "at night."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "at night."
+     }
+    },
+    {
+     "id": "faen.u5l2.a3",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام است؟"
+     },
+     "audio": {
+      "text": "What time is it?",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "What time is it?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "How much is it?",
+       "lang": "en",
+       "why": {
+        "fa": "این: چقدر است؟"
+       }
+      },
+      {
+       "id": "c",
+       "text": "What's your name?",
+       "lang": "en",
+       "why": {
+        "fa": "این: اسمت چیست؟"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "ساعت چند است؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "What time is it? — It's … o'clock."
+    },
+    {
+     "fa": "half past + ساعت = … و نیم."
+    },
+    {
+     "fa": "in the morning؛ at night."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Farsça açıklamalar bir Farsça öğretmenince; İngilizce telaffuz tarifleri ve Farsça karşılaştırmalar (Latin harfli yaklaşık okunuşlar dahil) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

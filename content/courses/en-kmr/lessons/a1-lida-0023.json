@@ -572,36 +572,36 @@
     },
     {
      "id": "a1-lida-s0023.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "Berf dibare.",
       "lang": "kmr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "Ewr e.",
-       "lang": "kmr",
+       "text": "It is cloudy.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'It is cloudy.'"
+        "en": "That is the meaning of another page: 'Ewr e.'"
        }
       },
       {
        "id": "b",
-       "text": "Baran dibare.",
-       "lang": "kmr",
+       "text": "It is raining.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'It is raining.'"
+        "en": "That is the meaning of another page: 'Baran dibare.'"
        }
       },
       {
        "id": "c",
-       "text": "Berf dibare.",
-       "lang": "kmr"
+       "text": "It is snowing.",
+       "lang": "en"
       }
      ],
      "correct": "c",

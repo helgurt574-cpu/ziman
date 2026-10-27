@@ -1,0 +1,641 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-kmr.a0.u5.l1",
+ "courseId": "ar-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "أيام الأسبوع بالكرمانجية",
+  "en": "Days of the week in Kurmanji"
+ },
+ "objective": {
+  "ar": "أيام الأسبوع بالكرمانجية: مثل العربية تُبنى من الأعداد (yek-şem ↔ الأحد، du-şem ↔ الاثنين)؛ الجمعة ← în؛ اليوم ← îro، غدًا ← sibê، أمس ← duh.",
+  "en": "Kurmanji days."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف الأيام بالكرمانجية.",
+   "en": "I know the days."
+  },
+  {
+   "ar": "أقول: Îro duşem e.",
+   "en": "I can say what day it is."
+  },
+  {
+   "ar": "أعرف: îro، sibê، duh.",
+   "en": "today, tomorrow, yesterday."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-kmr.a0.u4.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.dusem",
+  "kmr.sesem",
+  "kmr.carsem",
+  "kmr.pencsem",
+  "kmr.in",
+  "kmr.semi",
+  "kmr.yeksem",
+  "kmr.iro",
+  "kmr.sibe",
+  "kmr.duh"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ar": "yek، du، sê، çar، pênc.",
+     "en": "Numbers."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "الأيام",
+    "en": "Familiar days"
+   },
+   "paragraphs": [
+    {
+     "ar": "الأحد ← yekşem، الاثنين ← duşem، الثلاثاء ← sêşem، الأربعاء ← çarşem، الخميس ← pêncşem، السبت ← şemî، الجمعة ← în. لاحظ: yek (١) + şem = الأحد («الأول»)، تمامًا كما في العربية!",
+     "en": "Days."
+    },
+    {
+     "ar": "اليوم ← îro، غدًا ← sibê، أمس ← duh.",
+     "en": "today, tomorrow, yesterday."
+    },
+    {
+     "ar": "«اليوم الاثنين» = Îro duşem e — مع «e» (يكون) في الآخر، بخلاف العربية.",
+     "en": "Îro duşem e."
+    }
+   ],
+   "callout": {
+    "ar": "الجمعة ← în · اليوم ← îro",
+    "en": "differences"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الأيام",
+    "en": "Days"
+   },
+   "words": [
+    {
+     "entryId": "kmr.dusem"
+    },
+    {
+     "entryId": "kmr.sesem"
+    },
+    {
+     "entryId": "kmr.carsem"
+    },
+    {
+     "entryId": "kmr.pencsem"
+    },
+    {
+     "entryId": "kmr.in"
+    },
+    {
+     "entryId": "kmr.semi"
+    },
+    {
+     "entryId": "kmr.yeksem"
+    },
+    {
+     "entryId": "kmr.iro"
+    },
+    {
+     "entryId": "kmr.sibe"
+    },
+    {
+     "entryId": "kmr.duh"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "أمثلة",
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "s.ckb-kmr.iro",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Îro",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "duşem",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "e",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "اليوم الاثنين.",
+      "en": "Today is Monday."
+     }
+    },
+    {
+     "id": "s.ckb-kmr.sibe",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Sibê",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "în",
+       "role": "noun"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "e",
+       "role": "copula"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "غدًا الجمعة.",
+      "en": "Tomorrow is Friday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ck10.listen.in",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي كلمة؟",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "în",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "în",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "îro",
+       "lang": "kmr",
+       "why": {
+        "ar": "îro = اليوم.",
+        "en": "today."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şemî",
+       "lang": "kmr",
+       "why": {
+        "ar": "şemî = السبت.",
+        "en": "Saturday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "în = الجمعة.",
+      "en": "Friday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ck10.read.heyni",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "«الجمعة» بالكرمانجية:",
+      "en": "'Friday':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "în",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "heynî",
+       "lang": "kmr",
+       "why": {
+        "ar": "بالكرمانجية: în.",
+        "en": "în."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şemî",
+       "lang": "kmr",
+       "why": {
+        "ar": "şemî = السبت.",
+        "en": "Saturday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "în.",
+      "en": "în."
+     }
+    },
+    {
+     "id": "ck10.read.emro",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "«اليوم» بالكرمانجية:",
+      "en": "'today':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "îro",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "sibê",
+       "lang": "kmr",
+       "why": {
+        "ar": "sibê = غدًا.",
+        "en": "tomorrow."
+       }
+      },
+      {
+       "id": "c",
+       "text": "duh",
+       "lang": "kmr",
+       "why": {
+        "ar": "duh = أمس.",
+        "en": "yesterday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "îro.",
+      "en": "îro."
+     }
+    },
+    {
+     "id": "ck10.type.duh",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "ar": "اكتب بالكرمانجية: «أمس».",
+      "en": "Write 'yesterday'."
+     },
+     "answers": [
+      "duh"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ar": "duh.",
+      "en": "duh."
+     },
+     "stimulus": {
+      "text": "أمس",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "قل اليوم وغدًا بالكرمانجية.",
+    "en": "Say today and tomorrow."
+   },
+   "prompts": [
+    {
+     "text": "Îro sêşem e. Sibê çarşem e.",
+     "lang": "kmr",
+     "translation": {
+      "ar": "اليوم الثلاثاء. غدًا الأربعاء.",
+      "en": "Today is Tuesday. Tomorrow is Wednesday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الكرمانجية",
+    "en": "Sorani → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "ck10.tt.a",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "ar": "ترجم: «اليوم الجمعة».",
+      "en": "Translate: 'Today is Friday'."
+     },
+     "answers": [
+      "Îro în e.",
+      "Îro în e"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "î"
+     ],
+     "explanation": {
+      "ar": "Îro în e.",
+      "en": "Îro în e."
+     },
+     "stimulus": {
+      "text": "اليوم الجمعة.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الكرمانجية إلى العربية",
+    "en": "Kurmanji → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ck10.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "duşem",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "الاثنين",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "pêncşem",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "الخميس",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "yekşem",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "الأحد",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "sibê",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "غدًا",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "الأيام",
+      "en": "days"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ck10.a.semi",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "ما هو şemî؟",
+      "en": "Which day is şemî?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "السبت",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "الأحد",
+       "lang": "ar",
+       "why": {
+        "ar": "الأحد = yekşem.",
+        "en": "Sunday."
+       }
+      },
+      {
+       "id": "c",
+       "text": "الجمعة",
+       "lang": "ar",
+       "why": {
+        "ar": "الجمعة = în.",
+        "en": "Friday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "şemî = السبت.",
+      "en": "Saturday."
+     }
+    },
+    {
+     "id": "ck10.a.sibe",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "«غدًا» بالكرمانجية:",
+      "en": "'tomorrow':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sibê",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "duh",
+       "lang": "kmr",
+       "why": {
+        "ar": "duh = أمس.",
+        "en": "yesterday."
+       }
+      },
+      {
+       "id": "c",
+       "text": "îro",
+       "lang": "kmr",
+       "why": {
+        "ar": "îro = اليوم.",
+        "en": "today."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "sibê.",
+      "en": "sibê."
+     }
+    },
+    {
+     "id": "ck10.a.same",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صحيح أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "في العربية والكرمانجية تُبنى أسماء بعض الأيام من الأعداد.",
+      "en": "Both dialects build days from numbers."
+     },
+     "answer": true,
+     "explanation": {
+      "ar": "صحيح: الخميس / pêncşem.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "yekşem · duşem · sêşem · çarşem · pêncşem · în · şemî",
+     "en": "days"
+    },
+    {
+     "ar": "îro · sibê · duh",
+     "en": "today, tomorrow, yesterday"
+    },
+    {
+     "ar": "الجمعة ← în",
+     "en": "different word"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Soranî→Kurmancî kursunun (ckb-kmr) ders yapısı ve Kurmancî içeriği temel alındı; açıklamalar Arapça konuşan öğrenciye göre yeniden yazıldı (Arapçada olmayan p/g/v/ç/ê sesleri, Kurmancîdeki Arapça alıntılar, izafe ↔ Arapça izafe, cinsiyet izafede, fiil sonda, ergatif geçmiş). Arapça metinler bir Arapça öğretmenince, Kurmancî–Arapça karşılaştırmalar bir Kurmancî öğretmenince gözden geçirilmeli."
+ }
+}

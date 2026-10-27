@@ -1,0 +1,654 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-kmr.a0.u2.l1",
+ "courseId": "ar-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "التحية بالكرمانجية: Silav, tu çawa yî?",
+  "en": "Greetings in Kurmanji"
+ },
+ "objective": {
+  "ar": "التحية والسؤال عن الحال بالكرمانجية: Silav, tu çawa yî? — Ez baş im, spas. في الكرمانجية فعل «يكون» يُلحق بآخر الجملة: Ez baş im (أنا بخيرٍ أكون).",
+  "en": "Kurmanji greetings; separate pronoun."
+ },
+ "outcomes": [
+  {
+   "ar": "أقول: Silav, tu çawa yî? — Ez baş im, spas.",
+   "en": "I can greet and answer."
+  },
+  {
+   "ar": "أعرف أن «أنا بخير» = Ez baş im.",
+   "en": "I know Ez baş im."
+  },
+  {
+   "ar": "أقول: Bi xêr hatî؛ Oxir be.",
+   "en": "welcome, goodbye."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-kmr.a0.u1.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.silav",
+  "kmr.rojbas",
+  "kmr.evarbas",
+  "kmr.cawa",
+  "kmr.spas",
+  "kmr.bixerhati",
+  "kmr.bixerbimini",
+  "kmr.oxirbe"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ar": "p = پ، g = گ، v = ڤ.",
+     "en": "l."
+    },
+    {
+     "ar": "ح ← h، والعين لا تُكتب غالبًا.",
+     "en": "v ↔ w."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "تحيات مألوفة",
+    "en": "Familiar greetings"
+   },
+   "paragraphs": [
+    {
+     "ar": "Silav = سلام، Spas = شكرًا، Rojbaş = نهارك سعيد، Êvarbaş = مساء الخير. وكثيرون يقولون أيضًا Selam û eleykum.",
+     "en": "Greetings."
+    },
+    {
+     "ar": "السؤال: Tu çawa yî? = كيف حالك؟ — tu = أنت، çawa = كيف، yî = تكون. الجواب: Ez baş im, spas. = أنا بخير، شكرًا. في العربية لا فعل في «أنا بخير»؛ في الكرمانجية يأتي ضمير منفصل (Ez) ولاحقة الكينونة im في آخر الجملة.",
+     "en": "Separate words in Kurmanji."
+    },
+    {
+     "ar": "Bi xêr hatî = أهلًا وسهلًا (حرفيًّا: جئتَ بالخير — «xêr» من العربية «خير»!). للوداع: Oxir be أو Bi xatirê te؛ ويقول الباقي: Bi xêr bimînî.",
+     "en": "Welcome; goodbye."
+    }
+   ],
+   "callout": {
+    "ar": "أنا بخير ← Ez baş im · كيف حالك؟ ← Tu çawa yî?",
+    "en": "separate words"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "كلمات التحية",
+    "en": "Greeting words"
+   },
+   "words": [
+    {
+     "entryId": "kmr.silav"
+    },
+    {
+     "entryId": "kmr.rojbas"
+    },
+    {
+     "entryId": "kmr.evarbas"
+    },
+    {
+     "entryId": "kmr.cawa"
+    },
+    {
+     "entryId": "kmr.spas"
+    },
+    {
+     "entryId": "kmr.bixerhati"
+    },
+    {
+     "entryId": "kmr.bixerbimini"
+    },
+    {
+     "entryId": "kmr.oxirbe"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "حوار قصير",
+    "en": "Dialogue"
+   },
+   "sentences": [
+    {
+     "id": "s.ckb-kmr.cawa",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Silav",
+       "role": "other"
+      },
+      {
+       "text": ", "
+      },
+      {
+       "text": "tu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çawa",
+       "role": "question"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yî",
+       "role": "copula"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "ar": "سلام، كيف حالك؟",
+      "en": "Hello, how are you?"
+     }
+    },
+    {
+     "id": "s.ckb-kmr.bas",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Ez",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "baş",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "im",
+       "role": "copula"
+      },
+      {
+       "text": ", "
+      },
+      {
+       "text": "spas",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "أنا بخير، شكرًا.",
+      "en": "I'm fine, thanks."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ck3.listen.spas",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي كلمة؟",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "Spas!",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Spas!",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Silav!",
+       "lang": "kmr",
+       "why": {
+        "ar": "Silav = سلام.",
+        "en": "hello."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Oxir be!",
+       "lang": "kmr",
+       "why": {
+        "ar": "Oxir be = مع السلامة.",
+        "en": "goodbye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Spas = شكرًا.",
+      "en": "thanks."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ck3.read.bas",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«أنا بخير» بالكرمانجية:",
+      "en": "'I'm fine':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ez baş im.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Başim.",
+       "lang": "kmr",
+       "why": {
+        "ar": "الضمير منفصل ولاحقة الكينونة في الآخر: Ez baş im.",
+        "en": "Separate."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Tu baş î.",
+       "lang": "kmr",
+       "why": {
+        "ar": "هذا «أنت بخير».",
+        "en": "You are fine."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Ez baş im.",
+      "en": "Ez baş im."
+     }
+    },
+    {
+     "id": "ck3.read.welcome",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "«أهلًا وسهلًا» بالكرمانجية:",
+      "en": "'welcome':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bi xêr hatî",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Oxir be",
+       "lang": "kmr",
+       "why": {
+        "ar": "هذا وداع.",
+        "en": "goodbye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Spas",
+       "lang": "kmr",
+       "why": {
+        "ar": "هذا «شكرًا».",
+        "en": "thanks."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Bi xêr hatî.",
+      "en": "Bi xêr hatî."
+     }
+    },
+    {
+     "id": "ck3.type.silav",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "ar": "اكتب بالكرمانجية: «سلام».",
+      "en": "Write 'hello'."
+     },
+     "answers": [
+      "silav",
+      "Silav"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ar": "silav.",
+      "en": "silav."
+     },
+     "stimulus": {
+      "text": "سلام",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "استمع، وسجّل صوتك وقارن.",
+    "en": "Listen, record, compare."
+   },
+   "prompts": [
+    {
+     "text": "Silav, tu çawa yî? — Ez baş im, spas.",
+     "lang": "kmr",
+     "translation": {
+      "ar": "سلام، كيف حالك؟ — أنا بخير، شكرًا.",
+      "en": "Hello, how are you? — I'm fine, thanks."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الكرمانجية",
+    "en": "Sorani → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "ck3.tt.cawa",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "ar": "ترجم: «كيف حالك؟»",
+      "en": "Translate: 'How are you?'"
+     },
+     "answers": [
+      "Tu çawa yî?",
+      "Tu çawa yî",
+      "Çawa yî?"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ç",
+      "î"
+     ],
+     "explanation": {
+      "ar": "Tu çawa yî?",
+      "en": "Tu çawa yî?"
+     },
+     "stimulus": {
+      "text": "كيف حالك؟",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الكرمانجية إلى العربية",
+    "en": "Kurmanji → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ck3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Silav",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "سلام",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Spas",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "شكرًا",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Rojbaş",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "نهارك سعيد",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Bi xêr hatî",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "أهلًا وسهلًا",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "التحيات",
+      "en": "greetings"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ck3.a.reply",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "جواب Tu çawa yî?:",
+      "en": "Reply to Tu çawa yî?:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ez baş im, spas.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Bi xêr hatî.",
+       "lang": "kmr",
+       "why": {
+        "ar": "هذا «أهلًا وسهلًا».",
+        "en": "welcome."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Oxir be.",
+       "lang": "kmr",
+       "why": {
+        "ar": "هذا وداع.",
+        "en": "goodbye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Ez baş im.",
+      "en": "Ez baş im."
+     }
+    },
+    {
+     "id": "ck3.a.ez",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "ما معنى Ez؟",
+      "en": "What does Ez mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أنا",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أنت",
+       "lang": "ar",
+       "why": {
+        "ar": "أنت = tu.",
+        "en": "you."
+       }
+      },
+      {
+       "id": "c",
+       "text": "هو / هي",
+       "lang": "ar",
+       "why": {
+        "ar": "هو/هي = ew.",
+        "en": "he/she."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "ez = أنا.",
+      "en": "I."
+     }
+    },
+    {
+     "id": "ck3.a.sep",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صحيح أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "في الكرمانجية، كما في العربية، تُقال «أنا بخير» بلا فعل كينونة.",
+      "en": "In Kurmanji the pronoun is a suffix like Sorani."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ: Ez baş im — اللاحقة im هي «أكون».",
+      "en": "False."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "Silav · Tu çawa yî? · Ez baş im, spas",
+     "en": "greet"
+    },
+    {
+     "ar": "Rojbaş · Êvarbaş",
+     "en": "times of day"
+    },
+    {
+     "ar": "Bi xêr hatî · Oxir be / Bi xêr bimînî",
+     "en": "welcome, goodbye"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Soranî→Kurmancî kursunun (ckb-kmr) ders yapısı ve Kurmancî içeriği temel alındı; açıklamalar Arapça konuşan öğrenciye göre yeniden yazıldı (Arapçada olmayan p/g/v/ç/ê sesleri, Kurmancîdeki Arapça alıntılar, izafe ↔ Arapça izafe, cinsiyet izafede, fiil sonda, ergatif geçmiş). Arapça metinler bir Arapça öğretmenince, Kurmancî–Arapça karşılaştırmalar bir Kurmancî öğretmenince gözden geçirilmeli."
+ }
+}

@@ -1,0 +1,696 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a2.tbu2.l5",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "tr": "Cümle pratiği A2 · 15"
+ },
+ "objective": {
+  "tr": "8 kısa İngilizce cümleyi okumak, anlamak ve kurmak."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu cümleleri okuyup anlarım."
+  },
+  {
+   "tr": "Kelimeleri doğru sıraya dizerek cümle kurarım."
+  }
+ ],
+ "estimatedMinutes": 10,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-en.a2.tbu2.l4"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Bildiğin kelimeleri cümlelerin içinde ara."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Cümleler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu dersteki cümleler Tatoeba projesinden; gönüllüler yazdı ve çevirdi. Önce cümleleri oku, sonra alıştırmalara geç."
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a2-tbu2-l5.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Maria came down from the seventh floor."
+      }
+     ],
+     "translations": {
+      "tr": "Maria yedinci kattan aşağıya indi."
+     },
+     "note": {
+      "tr": "Tatoeba #4680346"
+     }
+    },
+    {
+     "id": "a2-tbu2-l5.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Whatever she says, I don't believe her."
+      }
+     ],
+     "translations": {
+      "tr": "O ne söylerse söylesin ona inanmıyorum."
+     },
+     "note": {
+      "tr": "Tatoeba #40694"
+     }
+    },
+    {
+     "id": "a2-tbu2-l5.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My staying here is out of the question."
+      }
+     ],
+     "translations": {
+      "tr": "Benim burada kalmam söz konusu olamaz."
+     },
+     "note": {
+      "tr": "Tatoeba #2796782"
+     }
+    },
+    {
+     "id": "a2-tbu2-l5.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I think I mistakenly deleted that file."
+      }
+     ],
+     "translations": {
+      "tr": "O dosyayı yanlışlıkla sildim sanırım."
+     },
+     "note": {
+      "tr": "Tatoeba #1891287"
+     }
+    },
+    {
+     "id": "a2-tbu2-l5.s4",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Unfortunately, I know nothing about Go."
+      }
+     ],
+     "translations": {
+      "tr": "Maalesef go hakkında hiçbir şey bilmiyorum."
+     },
+     "note": {
+      "tr": "Tatoeba #10348818"
+     }
+    },
+    {
+     "id": "a2-tbu2-l5.s5",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I don't think you did this by yourself."
+      }
+     ],
+     "translations": {
+      "tr": "Bunu tek başına yaptığını sanmıyorum."
+     },
+     "note": {
+      "tr": "Tatoeba #3618990"
+     }
+    },
+    {
+     "id": "a2-tbu2-l5.s6",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Since Sunday, the shop has been closed."
+      }
+     ],
+     "translations": {
+      "tr": "Pazardan beri, dükkan kapalı."
+     },
+     "note": {
+      "tr": "Tatoeba #281833"
+     }
+    },
+    {
+     "id": "a2-tbu2-l5.s7",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I can't believe this is taking so long."
+      }
+     ],
+     "translations": {
+      "tr": "Bu kadar uzun sürdüğüne inanamıyorum."
+     },
+     "note": {
+      "tr": "Tatoeba #2301916"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a2-tbu2-l5.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi cümle?"
+     },
+     "audio": {
+      "text": "Maria came down from the seventh floor.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Maria came down from the seventh floor.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I told them to tell you that.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu cümlenin anlamı: 'Onlara onu sana söylemelerini söyledim.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "I think it's enough for me.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu cümlenin anlamı: 'Bence o benim için yeterli.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Maria came down from the seventh floor. = Maria yedinci kattan aşağıya indi."
+     }
+    },
+    {
+     "id": "a2-tbu2-l5.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi cümle?"
+     },
+     "audio": {
+      "text": "Whatever she says, I don't believe her.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Whatever she says, I don't believe her.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "You shouldn't be so picky about food.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu cümlenin anlamı: 'Yiyecek hakkında bu kadar seçici olmamalısın.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Learning without thought is labor lost.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu cümlenin anlamı: 'Düşünce olmadan öğrenme emek kaybıdır.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Whatever she says, I don't believe her. = O ne söylerse söylesin ona inanmıyorum."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a2-tbu2-l5.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "My staying here is out of the question.",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "Bu cümle ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Benim burada kalmam söz konusu olamaz.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bunu tek başına yapmaya kalkışma.",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu başka bir cümlenin anlamı: 'Don't attempt to do this by yourself.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Konferans salonunda yeterli sandalye yok.",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu başka bir cümlenin anlamı: 'There aren't enough chairs in the conference room.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "My staying here is out of the question. = Benim burada kalmam söz konusu olamaz."
+     }
+    },
+    {
+     "id": "a2-tbu2-l5.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "Cümleyi kur."
+     },
+     "stimulus": {
+      "text": "O dosyayı yanlışlıkla sildim sanırım.",
+      "lang": "tr"
+     },
+     "tiles": [
+      "mistakenly",
+      "that",
+      "There",
+      "think",
+      "I",
+      "file.",
+      "deleted",
+      "I"
+     ],
+     "answers": [
+      [
+       "I",
+       "think",
+       "I",
+       "mistakenly",
+       "deleted",
+       "that",
+       "file."
+      ]
+     ],
+     "explanation": {
+      "tr": "I think I mistakenly deleted that file. = O dosyayı yanlışlıkla sildim sanırım."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Cümleleri sesli oku ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "Maria came down from the seventh floor.",
+     "lang": "en",
+     "translation": {
+      "tr": "Maria yedinci kattan aşağıya indi."
+     }
+    },
+    {
+     "text": "Whatever she says, I don't believe her.",
+     "lang": "en",
+     "translation": {
+      "tr": "O ne söylerse söylesin ona inanmıyorum."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → İngilizce"
+   },
+   "exercises": [
+    {
+     "id": "a2-tbu2-l5.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "Maalesef go hakkında hiçbir şey bilmiyorum.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "tr": "İngilizce karşılığı hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Unfortunately, I know nothing about Go.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "There is a school near my house.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu cümlenin anlamı: 'Evimin yanında bir okul vardır.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "They came in one by one.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu cümlenin anlamı: 'Onlar birer birer içeri girdiler.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Maalesef go hakkında hiçbir şey bilmiyorum. = Unfortunately, I know nothing about Go."
+     }
+    },
+    {
+     "id": "a2-tbu2-l5.build.1",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "Cümleyi kur."
+     },
+     "stimulus": {
+      "text": "Bunu tek başına yaptığını sanmıyorum.",
+      "lang": "tr"
+     },
+     "tiles": [
+      "think",
+      "don't",
+      "by",
+      "you",
+      "yourself.",
+      "I",
+      "this",
+      "did",
+      "at"
+     ],
+     "answers": [
+      [
+       "I",
+       "don't",
+       "think",
+       "you",
+       "did",
+       "this",
+       "by",
+       "yourself."
+      ]
+     ],
+     "explanation": {
+      "tr": "I don't think you did this by yourself. = Bunu tek başına yaptığını sanmıyorum."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizce → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a2-tbu2-l5.ts.match",
+     "type": "match_pairs",
+     "skill": "reading",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Maria came down from the seventh floor.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Maria yedinci kattan aşağıya indi.",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "Whatever she says, I don't believe her.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "O ne söylerse söylesin ona inanmıyorum.",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "My staying here is out of the question.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Benim burada kalmam söz konusu olamaz.",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "I think I mistakenly deleted that file.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "O dosyayı yanlışlıkla sildim sanırım.",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "Maria came down from the seventh floor. = Maria yedinci kattan aşağıya indi. · Whatever she says, I don't believe her. = O ne söylerse söylesin ona inanmıyorum. · My staying here is out of the question. = Benim burada kalmam söz konusu olamaz. · I think I mistakenly deleted that file. = O dosyayı yanlışlıkla sildim sanırım."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a2-tbu2-l5.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "Since Sunday, the shop has been closed.",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "Bu cümle ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Pazardan beri, dükkan kapalı.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Lütfen onlara nereye gitmeleri gerektiğini söyle.",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu başka bir cümlenin anlamı: 'Please tell them where they need to go.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Zamanla, şartlar yalnızca kötüleşti.",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu başka bir cümlenin anlamı: 'Over time, things only got worse.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Since Sunday, the shop has been closed. = Pazardan beri, dükkan kapalı."
+     }
+    },
+    {
+     "id": "a2-tbu2-l5.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "Bu kadar uzun sürdüğüne inanamıyorum.",
+      "lang": "tr"
+     },
+     "prompt": {
+      "tr": "İngilizce karşılığı hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I can't believe this is taking so long.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Can I give her a message?",
+       "lang": "en",
+       "why": {
+        "tr": "Bu cümlenin anlamı: 'Ona bir mesaj verebilir miyim?'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Some children swim in the sea.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu cümlenin anlamı: 'Bazı çocuklar denizde yüzerler.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Bu kadar uzun sürdüğüne inanamıyorum. = I can't believe this is taking so long."
+     }
+    },
+    {
+     "id": "a2-tbu2-l5.a.2",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "Cümleyi kur."
+     },
+     "stimulus": {
+      "text": "Maria yedinci kattan aşağıya indi.",
+      "lang": "tr"
+     },
+     "tiles": [
+      "Maria",
+      "from",
+      "seventh",
+      "the",
+      "came",
+      "built",
+      "floor.",
+      "down"
+     ],
+     "answers": [
+      [
+       "Maria",
+       "came",
+       "down",
+       "from",
+       "the",
+       "seventh",
+       "floor."
+      ]
+     ],
+     "explanation": {
+      "tr": "Maria came down from the seventh floor. = Maria yedinci kattan aşağıya indi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Bu derste 8 cümle çalıştın."
+    },
+    {
+     "tr": "Zorlandığın cümleleri yeniden kur."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman (otomatik)",
+   "Tatoeba katkıcıları"
+  ],
+  "source": "https://tatoeba.org",
+  "license": "cc-by-2.0-fr",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Tatoeba cümle çiftlerinden otomatik üretildi. Cümleler gönüllülerce yazılmıştır; doğallık ve çeviri doğruluğu gözden geçirilmeli."
+ }
+}

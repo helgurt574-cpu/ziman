@@ -529,35 +529,35 @@
     },
     {
      "id": "a2-lida-s0026.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "“Şu kara bulutlara bak. Yarın yağmur yağacak. Çok da rüzgâr esecek. Belki fırtına çıkar.”",
       "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "“Şu kara bulutlara bak. Yarın yağmur yağacak. Çok da rüzgâr esecek. Belki fırtına çıkar.”",
-       "lang": "tr"
+       "text": "“Look at those dark clouds. Tomorrow it will rain. It will be very windy too. Perhaps there will be a storm.”",
+       "lang": "en"
       },
       {
        "id": "b",
-       "text": "“Havalar soğumaya başladı. Hava kaç derece?”",
-       "lang": "tr",
+       "text": "“The days are starting to get cold. What is the temperature?”",
+       "lang": "en",
        "why": {
-        "en": "That page means: '“The days are starting to get cold. What is the temperature?”'"
+        "en": "That is the meaning of another page: '“Havalar soğumaya başladı. Hava kaç derece?”'"
        }
       },
       {
        "id": "c",
-       "text": "“Umarım öyle olmaz. Gerçekten kötü havaları, özellikle gök gürültüsünü ve şimşek çakmasını hiç sevmiyorum. Şimşeğin beni çarpmasından çok korkuyorum.”",
-       "lang": "tr",
+       "text": "“I hope not. I really don’t like bad weather, especially thunder and lightning. I’m afraid the lightning might strike me.”",
+       "lang": "en",
        "why": {
-        "en": "That page means: '“I hope not. I really don’t like bad weather, especially thunder and lightning. I’m afraid the lightning might strike me.”'"
+        "en": "That is the meaning of another page: '“Umarım öyle olmaz. Gerçekten kötü havaları, özellikle gök gürültüsünü ve şimşek çakmasını hiç sevmiyorum. Şimşeğin beni çarpmasından çok korkuyorum.”'"
        }
       }
      ],

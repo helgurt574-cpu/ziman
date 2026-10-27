@@ -1,0 +1,550 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-en.a0.u3.l2",
+ "courseId": "fa-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "Colours: رنگ‌ها"
+ },
+ "objective": {
+  "fa": "رنگ‌های اصلی؛ صفت قبل از اسم و بدون کسرهٔ اضافه (کلاهِ قرمز → a red hat)؛ صفت جمع بسته نمی‌شود."
+ },
+ "outcomes": [
+  {
+   "fa": "شش رنگ اصلی را می‌گویم."
+  },
+  {
+   "fa": "a blue bus می‌سازم."
+  },
+  {
+   "fa": "به What colour is it? جواب می‌دهم."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "fa-en.a0.u3.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.red",
+  "en.blue",
+  "en.green",
+  "en.yellow",
+  "en.black",
+  "en.white",
+  "en.hat",
+  "en.bus"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های قبل"
+   },
+   "points": [
+    {
+     "fa": "he / she."
+    },
+    {
+     "fa": "red /e/، black /æ/."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "رنگ‌ها"
+   },
+   "paragraphs": [
+    {
+     "fa": "red (قرمز)، blue (آبی)، green (سبز)، yellow (زرد)، black (سیاه)، white (سفید)."
+    },
+    {
+     "fa": "فارسی صفت را بعد از اسم و با کسرهٔ اضافه می‌آورد (کلاهِ قرمز)؛ انگلیسی قبل از اسم و بدون اضافه: a red hat، a blue bus. صفت جمع نمی‌شود: two red hats."
+    },
+    {
+     "fa": "What colour is it? (چه رنگی است؟) — It's blue. (آبی است.)"
+    }
+   ],
+   "callout": {
+    "fa": "تلفظ: white «وایت» با w (نه v!)، green «گرین» با «ای» بلند."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "رنگ‌ها"
+   },
+   "words": [
+    {
+     "entryId": "en.red"
+    },
+    {
+     "entryId": "en.blue"
+    },
+    {
+     "entryId": "en.green"
+    },
+    {
+     "entryId": "en.yellow"
+    },
+    {
+     "entryId": "en.black"
+    },
+    {
+     "entryId": "en.white"
+    },
+    {
+     "entryId": "en.hat"
+    },
+    {
+     "entryId": "en.bus"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه‌ها"
+   },
+   "sentences": [
+    {
+     "id": "faen.u3l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "A red hat."
+      }
+     ],
+     "translations": {
+      "fa": "یک کلاه قرمز."
+     }
+    },
+    {
+     "id": "faen.u3l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "What colour is it? — It's green."
+      }
+     ],
+     "translations": {
+      "fa": "چه رنگی است؟ — سبز است."
+     }
+    },
+    {
+     "id": "faen.u3l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Two yellow buses."
+      }
+     ],
+     "translations": {
+      "fa": "دو اتوبوس زرد."
+     },
+     "note": {
+      "fa": "صفت ثابت؛ اسم جمع: bus → buses."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "faen.u3l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام است؟"
+     },
+     "audio": {
+      "text": "white",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "white",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "yellow",
+       "lang": "en",
+       "why": {
+        "fa": "yellow = زرد."
+       }
+      },
+      {
+       "id": "c",
+       "text": "red",
+       "lang": "en",
+       "why": {
+        "fa": "red = قرمز."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "white = سفید."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "faen.u3l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«یک اتوبوس آبی» کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "a blue bus",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "a bus blue",
+       "lang": "en",
+       "why": {
+        "fa": "صفت قبل از اسم."
+       }
+      },
+      {
+       "id": "c",
+       "text": "a blues bus",
+       "lang": "en",
+       "why": {
+        "fa": "صفت جمع نمی‌شود."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "a blue bus."
+     }
+    },
+    {
+     "id": "faen.u3l2.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "en",
+     "prompt": {
+      "fa": "کلمهٔ «سیاه» را بنویس."
+     },
+     "tiles": [
+      "b",
+      "l",
+      "a",
+      "c",
+      "k",
+      "e"
+     ],
+     "answers": [
+      [
+       "b",
+       "l",
+       "a",
+       "c",
+       "k"
+      ]
+     ],
+     "explanation": {
+      "fa": "black = سیاه؛ ck = «ک»."
+     },
+     "stimulus": {
+      "text": "سیاه",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار"
+   },
+   "intro": {
+    "fa": "رنگ سه چیز دور و برت را بگو."
+   },
+   "prompts": [
+    {
+     "text": "A black pen.",
+     "lang": "en",
+     "translation": {
+      "fa": "یک خودکار سیاه."
+     }
+    },
+    {
+     "text": "It's white.",
+     "lang": "en",
+     "translation": {
+      "fa": "سفید است."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به انگلیسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.u3l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "fa": "«سبز» را بنویس."
+     },
+     "answers": [
+      "green"
+     ],
+     "nearMisses": [
+      {
+       "answer": "grin",
+       "why": {
+        "fa": "«ای» بلند با ee: green."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "fa": "سبز = green."
+     },
+     "stimulus": {
+      "text": "سبز",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از انگلیسی به فارسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.u3l2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جفت کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "red",
+        "lang": "en"
+       },
+       "right": {
+        "text": "قرمز",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "blue",
+        "lang": "en"
+       },
+       "right": {
+        "text": "آبی",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "yellow",
+        "lang": "en"
+       },
+       "right": {
+        "text": "زرد",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "black",
+        "lang": "en"
+       },
+       "right": {
+        "text": "سیاه",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "red = قرمز، blue = آبی، yellow = زرد، black = سیاه."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "faen.u3l2.a1",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "fa": "«سفید» کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "white",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "yellow",
+       "lang": "en",
+       "why": {
+        "fa": "yellow = زرد."
+       }
+      },
+      {
+       "id": "c",
+       "text": "wheat",
+       "lang": "en",
+       "why": {
+        "fa": "wheat = گندم."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "سفید = white."
+     }
+    },
+    {
+     "id": "faen.u3l2.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام است؟"
+     },
+     "audio": {
+      "text": "green",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "green",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "queen",
+       "lang": "en",
+       "why": {
+        "fa": "queen = ملکه."
+       }
+      },
+      {
+       "id": "c",
+       "text": "grin",
+       "lang": "en",
+       "why": {
+        "fa": "grin با /ɪ/ کوتاه."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "green = سبز."
+     }
+    },
+    {
+     "id": "faen.u3l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست است یا نادرست؟"
+     },
+     "statement": {
+      "fa": "در انگلیسی صفت مثل فارسی بعد از اسم می‌آید (hat red)."
+     },
+     "answer": false,
+     "explanation": {
+      "fa": "نادرست: a red hat."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "red، blue، green، yellow، black، white."
+    },
+    {
+     "fa": "کلاهِ قرمز → a red hat."
+    },
+    {
+     "fa": "What colour is it? — It's …"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Farsça açıklamalar bir Farsça öğretmenince; İngilizce telaffuz tarifleri ve Farsça karşılaştırmalar (Latin harfli yaklaşık okunuşlar dahil) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

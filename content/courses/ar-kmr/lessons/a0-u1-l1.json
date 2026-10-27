@@ -1,0 +1,784 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-kmr.a0.u1.l1",
+ "courseId": "ar-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "الحركات والحروف المختلفة",
+  "en": "Vowels and the special letters"
+ },
+ "objective": {
+  "ar": "قراءة الكرمانجية بالحروف اللاتينية من اليسار إلى اليمين؛ الحروف الصائتة (a e ê i î o u û) والحروف c ç ş j x q w y؛ وكلمات مشتركة مع العربية: qelem، kitêb، xêr.",
+  "en": "Read Kurmanji in Latin letters; vowels; c ç ş j x q w y; shared words."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف أن î = ياء مدّ، û = واو مدّ، ê = إمالة طويلة (بين الفتحة والكسرة).",
+   "en": "I know ê, î, û."
+  },
+  {
+   "ar": "أعرف أن c = ج، ç = چ (تش)، ş = ش، x = خ.",
+   "en": "I know c, ç, ş, x."
+  },
+  {
+   "ar": "أقرأ: nan، roj، şev، av.",
+   "en": "I read shared words."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [],
+ "targetLetters": [
+  "kmr-a",
+  "kmr-e",
+  "kmr-ee",
+  "kmr-i",
+  "kmr-ii",
+  "kmr-o",
+  "kmr-u",
+  "kmr-uu",
+  "kmr-c",
+  "kmr-cc",
+  "kmr-ss",
+  "kmr-j",
+  "kmr-x",
+  "kmr-q",
+  "kmr-w",
+  "kmr-y"
+ ],
+ "targetWords": [
+  "kmr.nan",
+  "kmr.roj",
+  "kmr.sev",
+  "kmr.av",
+  "kmr.sir",
+  "kmr.sev-apple",
+  "kmr.kec",
+  "kmr.cav",
+  "kmr.ciya",
+  "kmr.xani",
+  "kmr.qelem"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "ما تعرفه مسبقًا",
+    "en": "What you already know"
+   },
+   "points": [
+    {
+     "ar": "في الكرمانجية كلمات عربية كثيرة: qelem (قلم)، kitêb (كتاب)، xêr (خير)، dinya (دنيا).",
+     "en": "Two Kurdish dialects; shared words."
+    },
+    {
+     "ar": "الكرمانجية تُكتب بالحروف اللاتينية (أبجدية «هاوار»)، مثل التركية.",
+     "en": "Kurmanji uses the Latin Hawar alphabet."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "من اليسار إلى اليمين",
+    "en": "Left to right"
+   },
+   "paragraphs": [
+    {
+     "ar": "تُكتب الكرمانجية من اليسار إلى اليمين ولا تتصل حروفها. وكل الحركات القصيرة تُكتب حروفًا، بخلاف العربية التي تتركها غالبًا: keç (بنت) تُكتب بحروفها الثلاثة.",
+     "en": "LTR; all vowels written, even short i."
+    },
+    {
+     "ar": "الحروف الصائتة: a = فتحة طويلة، e = فتحة ممالة قصيرة، ê = إمالة طويلة (لا توجد في الفصحى)، i = حركة قصيرة خفيفة، î = ياء مدّ، o = ضمة ممالة، u = ضمة قصيرة، û = واو مدّ. العلامة ^ تُطيل الصوت: e/ê، i/î، u/û.",
+     "en": "Vowel equivalents; the hat."
+    },
+    {
+     "ar": "حروف تختلف عن العربية: c = ج، ç = «تش» (چ)، ş = ش، j = «ژ» (جيم معطّشة)، x = خ، q = ق، w = و، y = ي. وفي الكرمانجية أصوات ليست في العربية الفصحى: p (پ)، ç (چ)، j (ژ)، g (گ)، v.",
+     "en": "Consonant equivalents."
+    },
+    {
+     "ar": "الحرف v (ڤ) كثير في الكرمانجية: av (ماء)، şev (ليل)، sêv (تفاحة). انتبه: الشفة السفلى على الأسنان العليا، وليس «ف».",
+     "en": "v ↔ w."
+    }
+   ],
+   "callout": {
+    "ar": "şev = ليل · av = ماء · sêv = تفاحة",
+    "en": "v ↔ w"
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "ar": "الحروف",
+    "en": "Letters"
+   },
+   "letters": [
+    {
+     "letterId": "kmr-a",
+     "relation": "same",
+     "note": {
+      "ar": "فتحة طويلة: nan.",
+      "en": "a: nan."
+     },
+     "words": [
+      "kmr.nan"
+     ]
+    },
+    {
+     "letterId": "kmr-e",
+     "relation": "same",
+     "note": {
+      "ar": "فتحة ممالة قصيرة: şev.",
+      "en": "e: şev."
+     },
+     "words": [
+      "kmr.sev"
+     ]
+    },
+    {
+     "letterId": "kmr-ee",
+     "relation": "same",
+     "note": {
+      "ar": "إمالة طويلة: sêv.",
+      "en": "ê: sêv."
+     },
+     "words": [
+      "kmr.sev-apple"
+     ]
+    },
+    {
+     "letterId": "kmr-i",
+     "relation": "different",
+     "note": {
+      "ar": "حركة قصيرة خفيفة، كالكسرة المختلسة.",
+      "en": "short i, unwritten in Sorani."
+     },
+     "words": []
+    },
+    {
+     "letterId": "kmr-ii",
+     "relation": "same",
+     "note": {
+      "ar": "ياء مدّ: şîr.",
+      "en": "î: şîr."
+     },
+     "words": [
+      "kmr.sir"
+     ]
+    },
+    {
+     "letterId": "kmr-o",
+     "relation": "same",
+     "note": {
+      "ar": "ضمة ممالة: roj.",
+      "en": "o: roj."
+     },
+     "words": [
+      "kmr.roj"
+     ]
+    },
+    {
+     "letterId": "kmr-u",
+     "relation": "same",
+     "note": {
+      "ar": "ضمة قصيرة.",
+      "en": "u."
+     },
+     "words": []
+    },
+    {
+     "letterId": "kmr-uu",
+     "relation": "same",
+     "note": {
+      "ar": "واو مدّ: dûr.",
+      "en": "û."
+     },
+     "words": []
+    },
+    {
+     "letterId": "kmr-c",
+     "relation": "same",
+     "note": {
+      "ar": "ج: ciya.",
+      "en": "c: ciya."
+     },
+     "words": [
+      "kmr.ciya"
+     ]
+    },
+    {
+     "letterId": "kmr-cc",
+     "relation": "same",
+     "note": {
+      "ar": "«تش» (چ): çav.",
+      "en": "ç: çav."
+     },
+     "words": [
+      "kmr.cav"
+     ]
+    },
+    {
+     "letterId": "kmr-ss",
+     "relation": "same",
+     "note": {
+      "ar": "ش: şev.",
+      "en": "ş: şev."
+     },
+     "words": [
+      "kmr.sev"
+     ]
+    },
+    {
+     "letterId": "kmr-j",
+     "relation": "same",
+     "note": {
+      "ar": "ژ (جيم معطّشة): roj.",
+      "en": "j: roj."
+     },
+     "words": [
+      "kmr.roj"
+     ]
+    },
+    {
+     "letterId": "kmr-x",
+     "relation": "same",
+     "note": {
+      "ar": "خ: xanî.",
+      "en": "x: xanî."
+     },
+     "words": [
+      "kmr.xani"
+     ]
+    },
+    {
+     "letterId": "kmr-q",
+     "relation": "same",
+     "note": {
+      "ar": "ق: qelem.",
+      "en": "q: qelem."
+     },
+     "words": [
+      "kmr.qelem"
+     ]
+    },
+    {
+     "letterId": "kmr-w",
+     "relation": "same",
+     "note": {
+      "ar": "واو (صامتة).",
+      "en": "w."
+     },
+     "words": []
+    },
+    {
+     "letterId": "kmr-y",
+     "relation": "same",
+     "note": {
+      "ar": "ياء (صامتة).",
+      "en": "y."
+     },
+     "words": []
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "كلمات مشتركة",
+    "en": "Shared words"
+   },
+   "words": [
+    {
+     "entryId": "kmr.nan"
+    },
+    {
+     "entryId": "kmr.roj"
+    },
+    {
+     "entryId": "kmr.sev"
+    },
+    {
+     "entryId": "kmr.av",
+     "note": {
+      "ar": "بالعربية: ماء.",
+      "en": "Sorani aw."
+     }
+    },
+    {
+     "entryId": "kmr.sir"
+    },
+    {
+     "entryId": "kmr.sev-apple"
+    },
+    {
+     "entryId": "kmr.kec",
+     "note": {
+      "ar": "بالعربية: بنت.",
+      "en": "Sorani kiç."
+     }
+    },
+    {
+     "entryId": "kmr.cav"
+    },
+    {
+     "entryId": "kmr.ciya"
+    },
+    {
+     "entryId": "kmr.xani"
+    },
+    {
+     "entryId": "kmr.qelem"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ck1.listen.sev",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي كلمة؟",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "şev",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "şev",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "sêv",
+       "lang": "kmr",
+       "why": {
+        "ar": "sêv = تفاحة؛ سمعتَ şev.",
+        "en": "apple."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şîr",
+       "lang": "kmr",
+       "why": {
+        "ar": "şîr = حليب.",
+        "en": "milk."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "şev = ليل.",
+      "en": "night."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ck1.read.ee",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ar": "كيف تُكتب الإمالة الطويلة في الكرمانجية؟",
+      "en": "How is ێ written?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ê",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "e",
+       "lang": "kmr",
+       "why": {
+        "ar": "e فتحة ممالة قصيرة.",
+        "en": "e."
+       }
+      },
+      {
+       "id": "c",
+       "text": "î",
+       "lang": "kmr",
+       "why": {
+        "ar": "î ياء مدّ.",
+        "en": "î."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "ê.",
+      "en": "ê."
+     }
+    },
+    {
+     "id": "ck1.read.c",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ar": "أي صوت يمثّل الحرف c في الكرمانجية؟",
+      "en": "What sound is c?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ج",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "تش (چ)",
+       "lang": "ar",
+       "why": {
+        "ar": "«تش» = ç.",
+        "en": "ç."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ك",
+       "lang": "ar",
+       "why": {
+        "ar": "ك = k.",
+        "en": "k."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "c = ج.",
+      "en": "c = j."
+     }
+    },
+    {
+     "id": "ck1.type.roj",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "ar": "اكتب بالحروف اللاتينية: «نهار / شمس» (roj).",
+      "en": "Write 'day'."
+     },
+     "answers": [
+      "roj"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ar": "r + o + j = roj.",
+      "en": "roj."
+     },
+     "stimulus": {
+      "text": "نهار",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "استمع، وسجّل صوتك وقارن.",
+    "en": "Listen, record, compare."
+   },
+   "prompts": [
+    {
+     "text": "nan, roj, şev, av",
+     "lang": "kmr",
+     "translation": {
+      "ar": "خبز، نهار، ليل، ماء",
+      "en": "bread, day, night, water"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الكرمانجية",
+    "en": "Sorani → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "ck1.tt.av",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "ar": "اكتب بالكرمانجية: «ماء».",
+      "en": "Write 'water'."
+     },
+     "answers": [
+      "av"
+     ],
+     "nearMisses": [
+      {
+       "answer": "aw",
+       "why": {
+        "ar": "بالكرمانجية: av."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ar": "ماء ← av.",
+      "en": "av."
+     },
+     "stimulus": {
+      "text": "ماء",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الكرمانجية إلى العربية",
+    "en": "Kurmanji → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ck1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "nan",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "خبز",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "çav",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "عين",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "keç",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "بنت",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "xanî",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "بيت",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "nan، çav، keç، xanî.",
+      "en": "bread, eye, girl, house."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ck1.a.ss",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ar": "ش بالكرمانجية:",
+      "en": "ش in Kurmanji:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ş",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "s",
+       "lang": "kmr",
+       "why": {
+        "ar": "s = س.",
+        "en": "s."
+       }
+      },
+      {
+       "id": "c",
+       "text": "x",
+       "lang": "kmr",
+       "why": {
+        "ar": "x = خ.",
+        "en": "x."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "ş = ش.",
+      "en": "ş."
+     }
+    },
+    {
+     "id": "ck1.a.sev",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "«ليل» بالكرمانجية:",
+      "en": "'night':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "şev",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "şew",
+       "lang": "kmr",
+       "why": {
+        "ar": "في الكرمانجية v: şev.",
+        "en": "v."
+       }
+      },
+      {
+       "id": "c",
+       "text": "sêv",
+       "lang": "kmr",
+       "why": {
+        "ar": "sêv = تفاحة.",
+        "en": "apple."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "şev.",
+      "en": "şev."
+     }
+    },
+    {
+     "id": "ck1.a.dir",
+     "type": "true_false",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ar": "صحيح أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "الكرمانجية تُكتب مثل العربية من اليمين إلى اليسار.",
+      "en": "Kurmanji is written right to left like Sorani."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ: من اليسار إلى اليمين.",
+      "en": "False."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "a e ê i î o u û — كل الحركات تُكتب",
+     "en": "all vowels"
+    },
+    {
+     "ar": "c = ج · ç = چ · ş = ش · j = ژ · x = خ · q = ق",
+     "en": "consonants"
+    },
+    {
+     "ar": "şev = ليل · av = ماء",
+     "en": "v ↔ w"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Soranî→Kurmancî kursunun (ckb-kmr) ders yapısı ve Kurmancî içeriği temel alındı; açıklamalar Arapça konuşan öğrenciye göre yeniden yazıldı (Arapçada olmayan p/g/v/ç/ê sesleri, Kurmancîdeki Arapça alıntılar, izafe ↔ Arapça izafe, cinsiyet izafede, fiil sonda, ergatif geçmiş). Arapça metinler bir Arapça öğretmenince, Kurmancî–Arapça karşılaştırmalar bir Kurmancî öğretmenince gözden geçirilmeli."
+ }
+}

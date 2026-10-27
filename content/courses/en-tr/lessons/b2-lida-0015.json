@@ -553,35 +553,35 @@
     },
     {
      "id": "b2-lida-s0015.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "Adım Agostino ve 51 yaşındayım. İşim, Bisiklet ile yemek teslimatı yapmak. İki kızım var ama neredeyse hiç konuşmuyoruz. Anneleriyle boşandığımız için artık beraber yaşamıyoruz.",
       "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "Diğer şirketlerden teslimatçılarla beraber yerel bir sendikada işçi hakları üzerine bir kurs aldım. Bize ücretsiz hukuki yardım teklif ettiler. Daha fazla kişi tarafından fark edilmek ve haklarımızı kazanmak için mücadele ettik.",
-       "lang": "tr",
+       "text": "Together with delivery people from other companies, I took a course on workers’ rights with a local union. They offered us legal advice free of charge. We struggled to get more recognition and rights.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'Together with delivery people from other companies, I took a course on workers’ rights with a local union. They offered us legal advice free of charge. We struggled to get more recognition and rights.'"
+        "en": "That is the meaning of another page: 'Diğer şirketlerden teslimatçılarla beraber yerel bir sendikada işçi hakları üzerine bir kurs aldım. Bize ücretsiz hukuki yardım teklif ettiler. Daha fazla kişi tarafından fark edilmek ve haklarımızı kazanmak için mücadele ettik.'"
        }
       },
       {
        "id": "b",
-       "text": "Adım Agostino ve 51 yaşındayım. İşim, Bisiklet ile yemek teslimatı yapmak. İki kızım var ama neredeyse hiç konuşmuyoruz. Anneleriyle boşandığımız için artık beraber yaşamıyoruz.",
-       "lang": "tr"
+       "text": "My name is Agostino and I am 51 years old. My job is delivering food by bicycle. I have two daughters, but we hardly ever speak. Their mother and I no longer live together because we are divorced.",
+       "lang": "en"
       },
       {
        "id": "c",
-       "text": "Boşandıktan sonra tek başıma eve çıkmayı karşılayamadığım için annemle yaşamaya başladım. Bu şehirde kiralar çok yüksek.",
-       "lang": "tr",
+       "text": "I live with my mother, as I cannot afford to pay rent after the divorce. Rent is very expensive in this city.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'I live with my mother, as I cannot afford to pay rent after the divorce. Rent is very expensive in this city.'"
+        "en": "That is the meaning of another page: 'Boşandıktan sonra tek başıma eve çıkmayı karşılayamadığım için annemle yaşamaya başladım. Bu şehirde kiralar çok yüksek.'"
        }
       }
      ],

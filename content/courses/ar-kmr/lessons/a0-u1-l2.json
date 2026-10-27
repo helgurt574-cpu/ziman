@@ -1,0 +1,766 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-kmr.a0.u1.l2",
+ "courseId": "ar-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "بقية الحروف: mal، gul، welat",
+  "en": "The remaining letters"
+ },
+ "objective": {
+  "ar": "إكمال الأبجدية الكرمانجية؛ معرفة أن أصوات الحلق العربية (ح، ع، غ) لا تُكتب بحروف خاصة في الكرمانجية: ح ← h، غ ← x، والعين لا تُكتب غالبًا؛ وتعلّم الأصوات غير الموجودة في العربية: p، g، v.",
+  "en": "Complete the alphabet; ḷ and ř not marked; throat sounds."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف حروف الكرمانجية الـ٣١ كلها.",
+   "en": "I know all 31 letters."
+  },
+  {
+   "ar": "أعرف أن p = پ، g = گ، v = ڤ.",
+   "en": "I know l covers ل and ڵ."
+  },
+  {
+   "ar": "أقرأ: mal، gul، welat، zarok.",
+   "en": "I read words."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-kmr.a0.u1.l1"
+ ],
+ "targetLetters": [
+  "kmr-b",
+  "kmr-d",
+  "kmr-f",
+  "kmr-g",
+  "kmr-h",
+  "kmr-k",
+  "kmr-l",
+  "kmr-m",
+  "kmr-n",
+  "kmr-p",
+  "kmr-r",
+  "kmr-s",
+  "kmr-t",
+  "kmr-v",
+  "kmr-z"
+ ],
+ "targetWords": [
+  "kmr.mal",
+  "kmr.gul",
+  "kmr.bas",
+  "kmr.kur",
+  "kmr.dar",
+  "kmr.welat",
+  "kmr.hesp",
+  "kmr.zarok",
+  "kmr.befr",
+  "kmr.ciwan",
+  "kmr.pirtuk"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدرس السابق",
+    "en": "From the last lesson"
+   },
+   "points": [
+    {
+     "ar": "ê إمالة طويلة، î = ياء مدّ، û = واو مدّ؛ c = ج، ç = چ.",
+     "en": "Vowels, c ç."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "حرف واحد لكل صوت",
+    "en": "One letter, several sounds"
+   },
+   "paragraphs": [
+    {
+     "ar": "في أبجدية هاوار لكل صوت حرف واحد. أصوات الحلق العربية تُبسَّط: ح تُكتب h (أو تُلفظ ḧ في بعض اللهجات)، والعين لا تُكتب غالبًا، والغين تُكتب x أو ẍ: bax ↔ باغ (بستان).",
+     "en": "l = ل/ڵ, r = ر/ڕ."
+    },
+    {
+     "ar": "ولا توجد في الكرمانجية حروف مطبقة مثل ص ض ط ظ: الكلمات العربية الأصل تُكتب بـ s و z و t: sebir (صبر)، tebîb (طبيب).",
+     "en": "Throat sounds."
+    },
+    {
+     "ar": "الحروف الأخرى: b ب، d د، f ف، h ه، k ك، l ل، m م، n ن، r ر، s س، t ت، z ز. أما p (پ) و g (گ) و v (ڤ) فليست في الفصحى: pirtûk (كتاب)، gul (وردة)، av (ماء). احذر: p ليست b، و v ليست f.",
+     "en": "Other letters."
+    },
+    {
+     "ar": "كلمات: welat (وطن — من العربية!)، hesp (حصان)، zarok (طفل)، befr (ثلج)، pirtûk (كتاب).",
+     "en": "Words."
+    }
+   ],
+   "callout": {
+    "ar": "mal = بيت · gul = وردة · welat = وطن",
+    "en": "l, r"
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "ar": "الحروف",
+    "en": "Letters"
+   },
+   "letters": [
+    {
+     "letterId": "kmr-b",
+     "relation": "same",
+     "note": {
+      "ar": "ب: baş.",
+      "en": "b."
+     },
+     "words": [
+      "kmr.bas"
+     ]
+    },
+    {
+     "letterId": "kmr-d",
+     "relation": "same",
+     "note": {
+      "ar": "د: dar.",
+      "en": "d."
+     },
+     "words": [
+      "kmr.dar"
+     ]
+    },
+    {
+     "letterId": "kmr-f",
+     "relation": "same",
+     "note": {
+      "ar": "ف: befr.",
+      "en": "f."
+     },
+     "words": [
+      "kmr.befr"
+     ]
+    },
+    {
+     "letterId": "kmr-g",
+     "relation": "same",
+     "note": {
+      "ar": "گ (لا توجد في الفصحى): gul.",
+      "en": "g."
+     },
+     "words": [
+      "kmr.gul"
+     ]
+    },
+    {
+     "letterId": "kmr-h",
+     "relation": "similar",
+     "note": {
+      "ar": "ه، وكثيرًا ما تقابل ح: hesp.",
+      "en": "h."
+     },
+     "words": [
+      "kmr.hesp"
+     ]
+    },
+    {
+     "letterId": "kmr-k",
+     "relation": "same",
+     "note": {
+      "ar": "ك: kur.",
+      "en": "k."
+     },
+     "words": [
+      "kmr.kur"
+     ]
+    },
+    {
+     "letterId": "kmr-l",
+     "relation": "similar",
+     "note": {
+      "ar": "ل: mal، gul.",
+      "en": "l = ل/ڵ."
+     },
+     "words": [
+      "kmr.mal",
+      "kmr.gul"
+     ]
+    },
+    {
+     "letterId": "kmr-m",
+     "relation": "same",
+     "note": {
+      "ar": "م: mal.",
+      "en": "m."
+     },
+     "words": [
+      "kmr.mal"
+     ]
+    },
+    {
+     "letterId": "kmr-n",
+     "relation": "same",
+     "note": {
+      "ar": "ن.",
+      "en": "n."
+     },
+     "words": []
+    },
+    {
+     "letterId": "kmr-p",
+     "relation": "same",
+     "note": {
+      "ar": "پ (لا توجد في الفصحى): pirtûk.",
+      "en": "p."
+     },
+     "words": [
+      "kmr.pirtuk"
+     ]
+    },
+    {
+     "letterId": "kmr-r",
+     "relation": "similar",
+     "note": {
+      "ar": "ر؛ وتُشدَّد (rr) في بعض الكلمات: kur.",
+      "en": "r = ر/ڕ."
+     },
+     "words": [
+      "kmr.kur"
+     ]
+    },
+    {
+     "letterId": "kmr-s",
+     "relation": "same",
+     "note": {
+      "ar": "س: hesp.",
+      "en": "s."
+     },
+     "words": [
+      "kmr.hesp"
+     ]
+    },
+    {
+     "letterId": "kmr-t",
+     "relation": "same",
+     "note": {
+      "ar": "ت: welat.",
+      "en": "t."
+     },
+     "words": [
+      "kmr.welat"
+     ]
+    },
+    {
+     "letterId": "kmr-v",
+     "relation": "same",
+     "note": {
+      "ar": "ڤ (لا توجد في الفصحى): av، şev.",
+      "en": "v."
+     },
+     "words": []
+    },
+    {
+     "letterId": "kmr-z",
+     "relation": "same",
+     "note": {
+      "ar": "ز: zarok.",
+      "en": "z."
+     },
+     "words": [
+      "kmr.zarok"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "kmr.mal"
+    },
+    {
+     "entryId": "kmr.gul"
+    },
+    {
+     "entryId": "kmr.bas"
+    },
+    {
+     "entryId": "kmr.kur"
+    },
+    {
+     "entryId": "kmr.dar"
+    },
+    {
+     "entryId": "kmr.welat"
+    },
+    {
+     "entryId": "kmr.hesp"
+    },
+    {
+     "entryId": "kmr.zarok",
+     "note": {
+      "ar": "بالعربية: طفل.",
+      "en": "Sorani mindaḷ."
+     }
+    },
+    {
+     "entryId": "kmr.befr"
+    },
+    {
+     "entryId": "kmr.ciwan"
+    },
+    {
+     "entryId": "kmr.pirtuk"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ck2.listen.mal",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي كلمة؟",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "mal",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "mal",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "nan",
+       "lang": "kmr",
+       "why": {
+        "ar": "nan = خبز.",
+        "en": "bread."
+       }
+      },
+      {
+       "id": "c",
+       "text": "dar",
+       "lang": "kmr",
+       "why": {
+        "ar": "dar = شجرة.",
+        "en": "tree."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "mal = بيت.",
+      "en": "house."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ck2.read.l",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ar": "«بيت» بالكرمانجية:",
+      "en": "'maḷ' in Kurmanji:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "mal",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "maḷ",
+       "lang": "kmr",
+       "why": {
+        "ar": "البيت في الكرمانجية: mal.",
+        "en": "No ḷ in Hawar."
+       }
+      },
+      {
+       "id": "c",
+       "text": "mall",
+       "lang": "kmr",
+       "why": {
+        "ar": "لا.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "mal.",
+      "en": "mal."
+     }
+    },
+    {
+     "id": "ck2.read.zarok",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "ماذا تعني zarok؟",
+      "en": "What is zarok?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "طفل",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "كثير",
+       "lang": "ar",
+       "why": {
+        "ar": "لا: zarok = طفل.",
+        "en": "No."
+       }
+      },
+      {
+       "id": "c",
+       "text": "نهار",
+       "lang": "ar",
+       "why": {
+        "ar": "نهار = roj.",
+        "en": "day."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "zarok = طفل.",
+      "en": "child."
+     }
+    },
+    {
+     "id": "ck2.type.gul",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "ar": "اكتب بالكرمانجية: «وردة».",
+      "en": "Write 'flower'."
+     },
+     "answers": [
+      "gul"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ar": "gul (بحرف g).",
+      "en": "gul."
+     },
+     "stimulus": {
+      "text": "وردة",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "استمع، وسجّل صوتك وقارن.",
+    "en": "Listen, record, compare."
+   },
+   "prompts": [
+    {
+     "text": "mal, gul, welat, zarok",
+     "lang": "kmr",
+     "translation": {
+      "ar": "بيت، وردة، وطن، طفل",
+      "en": "house, flower, country, child"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الكرمانجية",
+    "en": "Sorani → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "ck2.tt.welat",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "ar": "اكتب بالكرمانجية: «وطن».",
+      "en": "Write 'country'."
+     },
+     "answers": [
+      "welat"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ar": "welat.",
+      "en": "welat."
+     },
+     "stimulus": {
+      "text": "وطن",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الكرمانجية إلى العربية",
+    "en": "Kurmanji → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ck2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "hesp",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "حصان",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "befr",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "ثلج",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "pirtûk",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "كتاب",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "ciwan",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "جميل",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "hesp، befr، pirtûk، ciwan.",
+      "en": "horse, snow, book, beautiful."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ck2.a.r",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ar": "كيف تُكتب «ح» العربية عادةً في الكرمانجية؟",
+      "en": "How is ڕ written?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "r",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "rr",
+       "lang": "kmr",
+       "why": {
+        "ar": "في هاوار تُكتب h غالبًا.",
+        "en": "Just r."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ř",
+       "lang": "kmr",
+       "why": {
+        "ar": "لا يوجد حرف خاص في هاوار القياسية.",
+        "en": "Not standard."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "h.",
+      "en": "r."
+     }
+    },
+    {
+     "id": "ck2.a.book",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "«كتاب» بالكرمانجية:",
+      "en": "'book':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "pirtûk",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "kitêb",
+       "lang": "kmr",
+       "why": {
+        "ar": "الأكثر في الكرمانجية: pirtûk (وأيضًا kitêb).",
+        "en": "pirtûk."
+       }
+      },
+      {
+       "id": "c",
+       "text": "qelem",
+       "lang": "kmr",
+       "why": {
+        "ar": "qelem = قلم.",
+        "en": "pen."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "pirtûk.",
+      "en": "pirtûk."
+     }
+    },
+    {
+     "id": "ck2.a.l",
+     "type": "true_false",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ar": "صحيح أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "في أبجدية هاوار حرف خاص للحاء والعين.",
+      "en": "Hawar has a separate letter for ڵ."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ: الحاء تُكتب h والعين لا تُكتب غالبًا.",
+      "en": "False."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "٣١ حرفًا: تعرفها الآن كلها.",
+     "en": "all 31 letters"
+    },
+    {
+     "ar": "p = پ · g = گ · v = ڤ — أصوات ليست في الفصحى",
+     "en": "l, r"
+    },
+    {
+     "ar": "mal، gul، welat، zarok، pirtûk",
+     "en": "words"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Soranî→Kurmancî kursunun (ckb-kmr) ders yapısı ve Kurmancî içeriği temel alındı; açıklamalar Arapça konuşan öğrenciye göre yeniden yazıldı (Arapçada olmayan p/g/v/ç/ê sesleri, Kurmancîdeki Arapça alıntılar, izafe ↔ Arapça izafe, cinsiyet izafede, fiil sonda, ergatif geçmiş). Arapça metinler bir Arapça öğretmenince, Kurmancî–Arapça karşılaştırmalar bir Kurmancî öğretmenince gözden geçirilmeli."
+ }
+}

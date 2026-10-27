@@ -1,0 +1,546 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-en.a0.u4.l1",
+ "courseId": "fa-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "Food: خوردنی و نوشیدنی"
+ },
+ "objective": {
+  "fa": "خوراکی‌های اصلی؛ a/an و اسم‌های ناشمردنی؛ درخواست با I want …"
+ },
+ "outcomes": [
+  {
+   "fa": "چیزهای سر میز صبحانه را نام می‌برم."
+  },
+  {
+   "fa": "a/an به کار می‌برم: an egg."
+  },
+  {
+   "fa": "I want water, please. می‌گویم."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "fa-en.a0.u3.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.bread",
+  "en.cheese",
+  "en.egg",
+  "en.milk",
+  "en.tea",
+  "en.water",
+  "en.meat",
+  "en.fish",
+  "en.iwant",
+  "en.please"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های قبل"
+   },
+   "points": [
+    {
+     "fa": "a red hat."
+    },
+    {
+     "fa": "two pens."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "خوردنی و نوشیدنی"
+   },
+   "paragraphs": [
+    {
+     "fa": "bread (نان)، cheese (پنیر)، egg (تخم‌مرغ)، milk (شیر)، tea (چای)، water (آب)، meat (گوشت)، fish (ماهی)."
+    },
+    {
+     "fa": "a مثل «یک / ـی» فارسی است (یک تخم‌مرغ، تخم‌مرغی). قبل از کلمه‌ای که با مصوت شروع می‌شود an: an egg. با اسم‌های ناشمردنی (آب، نان، شیر) a نمی‌آید: water، some bread (کمی نان)."
+    },
+    {
+     "fa": "درخواست: I want tea, please. (چای می‌خواهم، لطفاً.) ترتیب: فاعل + فعل + مفعول؛ فعل وسط است، نه آخر."
+    }
+   ],
+   "callout": {
+    "fa": "فارسی: «من چای می‌خواهم» (فعل آخر). انگلیسی: «I want tea» (فعل وسط)."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "خوراکی‌ها"
+   },
+   "words": [
+    {
+     "entryId": "en.bread"
+    },
+    {
+     "entryId": "en.cheese"
+    },
+    {
+     "entryId": "en.egg"
+    },
+    {
+     "entryId": "en.milk"
+    },
+    {
+     "entryId": "en.tea"
+    },
+    {
+     "entryId": "en.water"
+    },
+    {
+     "entryId": "en.meat"
+    },
+    {
+     "entryId": "en.fish"
+    },
+    {
+     "entryId": "en.iwant"
+    },
+    {
+     "entryId": "en.please"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه‌ها"
+   },
+   "sentences": [
+    {
+     "id": "faen.u4l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I want tea, please."
+      }
+     ],
+     "translations": {
+      "fa": "چای می‌خواهم، لطفاً."
+     }
+    },
+    {
+     "id": "faen.u4l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "An egg and some bread."
+      }
+     ],
+     "translations": {
+      "fa": "یک تخم‌مرغ و کمی نان."
+     }
+    },
+    {
+     "id": "faen.u4l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Milk or water?"
+      }
+     ],
+     "translations": {
+      "fa": "شیر یا آب؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "faen.u4l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام است؟"
+     },
+     "audio": {
+      "text": "cheese",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cheese",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "chair",
+       "lang": "en",
+       "why": {
+        "fa": "chair = صندلی."
+       }
+      },
+      {
+       "id": "c",
+       "text": "tea",
+       "lang": "en",
+       "why": {
+        "fa": "tea = چای."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "cheese = پنیر."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "faen.u4l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "کدام درست است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "an egg",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "a egg",
+       "lang": "en",
+       "why": {
+        "fa": "قبل از مصوت an."
+       }
+      },
+      {
+       "id": "c",
+       "text": "an bread",
+       "lang": "en",
+       "why": {
+        "fa": "bread با همخوان شروع می‌شود و ناشمردنی است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "an egg."
+     }
+    },
+    {
+     "id": "faen.u4l1.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "fa": "«آب می‌خواهم، لطفاً.» را بساز."
+     },
+     "tiles": [
+      "I",
+      "want",
+      "water,",
+      "please.",
+      "a"
+     ],
+     "answers": [
+      [
+       "I",
+       "want",
+       "water,",
+       "please."
+      ]
+     ],
+     "explanation": {
+      "fa": "I want water, please."
+     },
+     "stimulus": {
+      "text": "آب می‌خواهم، لطفاً.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار"
+   },
+   "intro": {
+    "fa": "بگو برای صبحانه چه می‌خواهی."
+   },
+   "prompts": [
+    {
+     "text": "I want tea and bread, please.",
+     "lang": "en",
+     "translation": {
+      "fa": "چای و نان می‌خواهم، لطفاً."
+     }
+    },
+    {
+     "text": "An egg, please.",
+     "lang": "en",
+     "translation": {
+      "fa": "یک تخم‌مرغ، لطفاً."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به انگلیسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.u4l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "fa": "«شیر» (نوشیدنی) را بنویس."
+     },
+     "answers": [
+      "milk"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "fa": "شیر = milk."
+     },
+     "stimulus": {
+      "text": "شیر",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از انگلیسی به فارسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.u4l1.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جفت کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "bread",
+        "lang": "en"
+       },
+       "right": {
+        "text": "نان",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "egg",
+        "lang": "en"
+       },
+       "right": {
+        "text": "تخم‌مرغ",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "meat",
+        "lang": "en"
+       },
+       "right": {
+        "text": "گوشت",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "water",
+        "lang": "en"
+       },
+       "right": {
+        "text": "آب",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "bread = نان، egg = تخم‌مرغ، meat = گوشت، water = آب."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "faen.u4l1.a1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«چای می‌خواهم.» کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I want tea.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I tea want.",
+       "lang": "en",
+       "why": {
+        "fa": "فعل بعد از فاعل: I want tea."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Want I tea.",
+       "lang": "en",
+       "why": {
+        "fa": "فاعل اول."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "I want tea."
+     }
+    },
+    {
+     "id": "faen.u4l1.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام است؟"
+     },
+     "audio": {
+      "text": "meat",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "meat",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "milk",
+       "lang": "en",
+       "why": {
+        "fa": "milk = شیر."
+       }
+      },
+      {
+       "id": "c",
+       "text": "meet",
+       "lang": "en",
+       "why": {
+        "fa": "meet (دیدار) هم «میت» خوانده می‌شود؛ اینجا خوراکی است: meat."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "meat = گوشت."
+     }
+    },
+    {
+     "id": "faen.u4l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست است یا نادرست؟"
+     },
+     "statement": {
+      "fa": "'an egg' درست است چون egg با مصوت شروع می‌شود."
+     },
+     "answer": true,
+     "explanation": {
+      "fa": "درست."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "bread، cheese، egg، milk، tea، water، meat، fish."
+    },
+    {
+     "fa": "a/an؛ با آب و نان a نمی‌آید."
+    },
+    {
+     "fa": "I want …, please."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Farsça açıklamalar bir Farsça öğretmenince; İngilizce telaffuz tarifleri ve Farsça karşılaştırmalar (Latin harfli yaklaşık okunuşlar dahil) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

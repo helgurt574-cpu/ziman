@@ -1,0 +1,626 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.c1.optc.l2",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "C1",
+ "title": {
+  "en": "Health C1 · 2"
+ },
+ "objective": {
+  "en": "Read and understand 8 longer Arabic sentences."
+ },
+ "outcomes": [
+  {
+   "en": "I can understand long sentences taken from real texts."
+  },
+  {
+   "en": "I can pick out the meaning of a sentence."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 5,
+ "prerequisites": [
+  "en-ar.c1.optc.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Look for words and patterns you know."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "About the text"
+   },
+   "paragraphs": [
+    {
+     "en": "These sentences come from the TICO-19 corpus (https://tico-19.github.io), translated by human translators. Read and listen first, then do the exercises."
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Sentences"
+   },
+   "sentences": [
+    {
+     "id": "c1-optc-l2.s0",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "بعض البلدان ستجري لك اختبارًا أيضًا حتى لو لم تكن تعاني أعراضًا."
+      }
+     ],
+     "translations": {
+      "en": "Some countries will also test you even if you don't have symptoms."
+     }
+    },
+    {
+     "id": "c1-optc-l2.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "اطلع على آخر المستجدات—يتغير تفشي المرض وقيود السفر بوتيرة سريعة."
+      }
+     ],
+     "translations": {
+      "en": "Keep up to date—the outbreak and the travel restrictions are changing rapidly."
+     }
+    },
+    {
+     "id": "c1-optc-l2.s2",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "ينتج عن التحدث بصوت عالٍ رذاذ أكثر مما ينتج عن التحدث بشكل طبيعي."
+      }
+     ],
+     "translations": {
+      "en": "Loud talking releases more droplets than normal talking."
+     }
+    },
+    {
+     "id": "c1-optc-l2.s3",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "توجد مدينة ووهان وغالبًا بقية البر الرئيسي للصين على معظم القوائم."
+      }
+     ],
+     "translations": {
+      "en": "The city of Wuhan is on every list and the rest of mainland China is on most."
+     }
+    },
+    {
+     "id": "c1-optc-l2.s4",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "إن هدفنا بسيط، وهو أننا نرغب في خفض المنحنى والحد من تفشي الفيروس."
+      }
+     ],
+     "translations": {
+      "en": "Our goal is simple, we want to bend the curve, and disrupt the spread of the virus."
+     }
+    },
+    {
+     "id": "c1-optc-l2.s5",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "يحتاج حوالي 20-30% من المرضى بعد ذلك إلى عناية مركزة وتنفس اصطناعي."
+      }
+     ],
+     "translations": {
+      "en": "Approximately 20-30% of patients subsequently require intensive care and mechanical ventilation."
+     }
+    },
+    {
+     "id": "c1-optc-l2.s6",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "واستخدم منديلًا للمس الشاشة التي تعمل باللمس أو غيرها من أدوات التحكم."
+      }
+     ],
+     "translations": {
+      "en": "And use a tissue to touch the touch screen or other controls."
+     }
+    },
+    {
+     "id": "c1-optc-l2.s7",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "انتهت جميع حالات الحمل بمواليد أحياء، ولم يُلاحظ أي اختناق وليدي شديد."
+      }
+     ],
+     "translations": {
+      "en": "All of them had live birth pregnancies and no severe neonatal asphyxia was observed."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "c1-optc-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "بعض البلدان ستجري لك اختبارًا أيضًا حتى لو لم تكن تعاني أعراضًا.",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تم تعديل وسائل النقل العام، وأُغلقت المتاحف مؤقتًا في جميع أنحاء الصين.",
+       "lang": "ar",
+       "why": {
+        "en": "That sentence means: 'Public transport was modified, and museums throughout China were temporarily closed.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "بعض البلدان ستجري لك اختبارًا أيضًا حتى لو لم تكن تعاني أعراضًا.",
+       "lang": "ar"
+      },
+      {
+       "id": "c",
+       "text": "يعاني المرضى أحيانًا التهابًا رئويًّا غير نمطي، وإصابة حادة في الرئة، ومتلازمة الضائقة التنفسية الحادة (أيه آر دي إس).",
+       "lang": "ar",
+       "why": {
+        "en": "That sentence means: 'Patients often develop an atypical pneumonia, acute lung injury, and acute respiratory distress syndrome (ARDS).'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "بعض البلدان ستجري لك اختبارًا أيضًا حتى لو لم تكن تعاني أعراضًا. = Some countries will also test you even if you don't have symptoms."
+     }
+    },
+    {
+     "id": "c1-optc-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "اطلع على آخر المستجدات—يتغير تفشي المرض وقيود السفر بوتيرة سريعة.",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اطلع على آخر المستجدات—يتغير تفشي المرض وقيود السفر بوتيرة سريعة.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "من المثير للاهتمام أيضًا أن فيروس كورونا البشري-NL63 يرتبط أيضًا بالإنزيم المحول للأنجيوتنسين 2 ولكن في جزء مختلف من البروتين إس.",
+       "lang": "ar",
+       "why": {
+        "en": "That sentence means: 'Intriguingly, HCoV-NL63 also binds to ACE2 but with a different part of S.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "من ناحية أخرى، يمكن أن يصاب المرضى المتعافون بالفيروس مرة أخرى.",
+       "lang": "ar",
+       "why": {
+        "en": "That sentence means: 'On the other hand, cured patients can be positive for the virus again.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "اطلع على آخر المستجدات—يتغير تفشي المرض وقيود السفر بوتيرة سريعة. = Keep up to date—the outbreak and the travel restrictions are changing rapidly."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading"
+   },
+   "exercises": [
+    {
+     "id": "c1-optc-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "ينتج عن التحدث بصوت عالٍ رذاذ أكثر مما ينتج عن التحدث بشكل طبيعي.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this sentence mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Last but not least, the evolution of novel HCoVs is also driven by the selection pressure in their reservoir hosts.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another sentence: 'وأخيرًا وليس آخرًا، يُدفع تطور فيروسات كورونا الجديدة أيضًا بالضغط الانتقائي في المضيفات المستودعة الخاصة بها.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Loud talking releases more droplets than normal talking.",
+       "lang": "en"
+      },
+      {
+       "id": "c",
+       "text": "And use a tissue to touch the touch screen or other controls.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another sentence: 'واستخدم منديلًا للمس الشاشة التي تعمل باللمس أو غيرها من أدوات التحكم.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "ينتج عن التحدث بصوت عالٍ رذاذ أكثر مما ينتج عن التحدث بشكل طبيعي. = Loud talking releases more droplets than normal talking."
+     }
+    },
+    {
+     "id": "c1-optc-l2.build.0",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "en": "Build the sentence."
+     },
+     "stimulus": {
+      "text": "Keep up to date—the outbreak and the travel restrictions are changing rapidly.",
+      "lang": "en"
+     },
+     "tiles": [
+      "السفر",
+      "أيضًا",
+      "تفشي",
+      "سريعة.",
+      "آخر",
+      "اطلع",
+      "وقيود",
+      "المرض",
+      "على",
+      "بوتيرة",
+      "المستجدات—يتغير"
+     ],
+     "answers": [
+      [
+       "اطلع",
+       "على",
+       "آخر",
+       "المستجدات—يتغير",
+       "تفشي",
+       "المرض",
+       "وقيود",
+       "السفر",
+       "بوتيرة",
+       "سريعة."
+      ]
+     ],
+     "explanation": {
+      "en": "اطلع على آخر المستجدات—يتغير تفشي المرض وقيود السفر بوتيرة سريعة. = Keep up to date—the outbreak and the travel restrictions are changing rapidly."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Read the sentences aloud and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "اطلع على آخر المستجدات—يتغير تفشي المرض وقيود السفر بوتيرة سريعة.",
+     "lang": "ar",
+     "translation": {
+      "en": "Keep up to date—the outbreak and the travel restrictions are changing rapidly."
+     }
+    },
+    {
+     "text": "توجد مدينة ووهان وغالبًا بقية البر الرئيسي للصين على معظم القوائم.",
+     "lang": "ar",
+     "translation": {
+      "en": "The city of Wuhan is on every list and the rest of mainland China is on most."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "c1-optc-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "Our goal is simple, we want to bend the curve, and disrupt the spread of the virus.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Arabic sentence?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تسبب أيضًا مجموعة من الأمراض في حيوانات المزارع والحيوانات الأليفة، ويمكن أن يكون بعضها خطيرًا ويمثل تهديدًا للصناعة الزراعية.",
+       "lang": "ar",
+       "why": {
+        "en": "That sentence means: 'They also cause a range of diseases in farm animals and domesticated pets, some of which can be serious and are a threat to the farming industry.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "يحتوي الجزء المتبقي من الجينوم على قوالب القراءة المفتوحة للبروتينات البنيوية، ومنها سبايك (إس) والغلاف (إي) والغشاء (إم) والبروتين النووي (إن).",
+       "lang": "ar",
+       "why": {
+        "en": "That sentence means: 'The remaining portion of the genome contains ORFs for the structural proteins, including spike (S), envelope (E), membrane (M) and nucleoprotein (N).'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "إن هدفنا بسيط، وهو أننا نرغب في خفض المنحنى والحد من تفشي الفيروس.",
+       "lang": "ar"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "Our goal is simple, we want to bend the curve, and disrupt the spread of the virus. = إن هدفنا بسيط، وهو أننا نرغب في خفض المنحنى والحد من تفشي الفيروس."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "c1-optc-l2.ts.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "يحتاج حوالي 20-30% من المرضى بعد ذلك إلى عناية مركزة وتنفس اصطناعي.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this sentence mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Swabs and sera will be analyzed in PHE reference laboratories.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another sentence: 'ستحلل المسحات والأمصال في المختبرات المرجعية التابعة لهيئة الصحة العامة في إنجلترا.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Herein, recombination of SARS-CoV is taken as a typical example, which also showed evidence of positive selection during interspecies transmission events.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another sentence: 'في هذا الصدد، نتناول إعادة تركيب سارس-كوف كمثال نموذجي، وهو ما أظهر أيضًا دليلًا على الانتقاء الإيجابي خلال حوادث الانتقال بين الأنواع.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Approximately 20-30% of patients subsequently require intensive care and mechanical ventilation.",
+       "lang": "en"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "en": "يحتاج حوالي 20-30% من المرضى بعد ذلك إلى عناية مركزة وتنفس اصطناعي. = Approximately 20-30% of patients subsequently require intensive care and mechanical ventilation."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "c1-optc-l2.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "واستخدم منديلًا للمس الشاشة التي تعمل باللمس أو غيرها من أدوات التحكم.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this sentence mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "After drying, the paper towel should be used to turn off the water (and open any exit door if necessary).",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another sentence: 'بعد التجفيف، يجب استخدام المنشفة الورقية لغلق المياه (وفتح أي باب خروج إذا لزم الأمر).'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "And use a tissue to touch the touch screen or other controls.",
+       "lang": "en"
+      },
+      {
+       "id": "c",
+       "text": "Part of the immune response to infection is the production of antibodies including IgM and IgG.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another sentence: 'ينطوي جزء من الاستجابة المناعية للعدوى على إنتاج الأجسام المضادة، بما في ذلك IgM وIgG.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "واستخدم منديلًا للمس الشاشة التي تعمل باللمس أو غيرها من أدوات التحكم. = And use a tissue to touch the touch screen or other controls."
+     }
+    },
+    {
+     "id": "c1-optc-l2.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "All of them had live birth pregnancies and no severe neonatal asphyxia was observed.",
+      "lang": "en"
+     },
+     "prompt": {
+      "en": "Which is the Arabic sentence?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هم ملائمون بشكل خاص للمناطق التي تفتقر إلى دالة الإمكان وحيث لا يمكن تطبيق النُهج الأكثر تقليدية مثل سلسلة ماركوف مونتي كارلو.",
+       "lang": "ar",
+       "why": {
+        "en": "That sentence means: 'They are particularly suited to situations where likelihood functions are absent and where more traditional approaches such as Markov chain Monte Carlo are impractical.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "انتهت جميع حالات الحمل بمواليد أحياء، ولم يُلاحظ أي اختناق وليدي شديد.",
+       "lang": "ar"
+      },
+      {
+       "id": "c",
+       "text": "إن عتامات الزجاج المُصنفر ثنائية الجانب المتعددة الفصوص مع انتشار محيطي وغير متماثل وخلفي من السمات الشائعة في بداية الإصابة.",
+       "lang": "ar",
+       "why": {
+        "en": "That sentence means: 'Bilateral multilobar ground-glass opacities with a peripheral, asymmetric and posterior distribution are common in early infection.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "en": "All of them had live birth pregnancies and no severe neonatal asphyxia was observed. = انتهت جميع حالات الحمل بمواليد أحياء، ولم يُلاحظ أي اختناق وليدي شديد."
+     }
+    },
+    {
+     "id": "c1-optc-l2.a.2",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "اطلع على آخر المستجدات—يتغير تفشي المرض وقيود السفر بوتيرة سريعة.",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this sentence mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Keep up to date—the outbreak and the travel restrictions are changing rapidly.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Methods include quarantines; travel restrictions; and the closing of schools, workplaces, stadiums, theatres, or shopping centres.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another sentence: 'تشمل الطرق الحجر الصحي؛ وفرض قيود على السفر؛ وإغلاق المدارس، أو أماكن العمل، أو الملاعب، أو المسارح، أو مراكز التسوق.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "On Thursday, Sergei Sobyanin, the mayor of Moscow, extended the city lockdown to May 1.",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of another sentence: 'أعلن السيد سيرجي سوبيانين، عمدة موسكو، في يوم الخميس مد فترة إغلاق المدينة حتى 1 مايو.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "اطلع على آخر المستجدات—يتغير تفشي المرض وقيود السفر بوتيرة سريعة. = Keep up to date—the outbreak and the travel restrictions are changing rapidly."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "You read 8 longer sentences."
+    },
+    {
+     "en": "Reread and listen to the ones you found hard."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "TICO-19 çevirmenleri",
+   "OPUS (opus.nlpl.eu)",
+   "Ziman (otomatik)"
+  ],
+  "source": "https://tico-19.github.io",
+  "license": "cc0-1.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "TICO-19 derleminden (OPUS) otomatik üretildi; çeviriler insan çevirmenlerindir ama cümle hizalaması otomatiktir — nadiren eksik ya da kaymış eşleşmeler olabilir. Arayüz metinleri Ziman taslağıdır ve İngilizce için gözden geçirilmeli."
+ }
+}

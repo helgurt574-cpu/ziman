@@ -1,0 +1,788 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-tr.a0.u1.l2",
+ "courseId": "ckb-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ckb": "پیتەکانی تر و هاوئاهەنگی بزوێنەکان",
+  "en": "Other letters and vowel harmony"
+ },
+ "objective": {
+  "ckb": "تەواوکردنی ئەلفوبێی تورکی بە پیتە ناسراوەکان؛ بینینی ئەوەی کە دەنگە قوڕگییەکانی کوردی (ح، ع، ق، غ) لە تورکیدا نین (ح ← h، ق ← k، ع نانووسرێت)؛ و فێربوونی هاوئاهەنگی بزوێنەکان بە کۆی ‑lar / ‑ler.",
+  "en": "Complete the alphabet; one Turkish letter for several Persian ones; vowel harmony."
+ },
+ "outcomes": [
+  {
+   "ckb": "هەر ٢٩ پیتی تورکی دەناسمەوە.",
+   "en": "I know all 29 letters."
+  },
+  {
+   "ckb": "دەخوێنمەوە: kitap، hesap، saat، oda.",
+   "en": "I read words."
+  },
+  {
+   "ckb": "کۆ دەکەمەوە: kitaplar، evler.",
+   "en": "I form plurals."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "ckb-tr.a0.u1.l1"
+ ],
+ "targetLetters": [
+  "tr-b",
+  "tr-d",
+  "tr-f",
+  "tr-h",
+  "tr-k",
+  "tr-l",
+  "tr-m",
+  "tr-n",
+  "tr-r",
+  "tr-s",
+  "tr-t",
+  "tr-y",
+  "tr-z"
+ ],
+ "targetWords": [
+  "tr.kitap",
+  "tr.hesap",
+  "tr.saat",
+  "tr.merhaba",
+  "tr.ev",
+  "tr.el",
+  "tr.yol",
+  "tr.okul",
+  "tr.oda"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەی پێشوو",
+    "en": "From the last lesson"
+   },
+   "points": [
+    {
+     "ckb": "هەشت بزوێن؛ ç = چ، c = ج.",
+     "en": "Eight vowels; ç, c."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "یەک پیت، یەک دەنگ",
+    "en": "One letter, one sound"
+   },
+   "paragraphs": [
+    {
+     "ckb": "کوردی دەنگە قوڕگییەکانی ح، ع، ق، غ ی هەیە؛ تورکی نیەتی: ح دەبێتە h (hesap = حیساب)، ق دەبێتە k (kitap)، ع نانووسرێت و تەنیا بزوێن درێژ دەکاتەوە (saat = سەعات). بۆیە hesap، saat، kitap وەک دەیانبیستیت دەنووسرێن.",
+     "en": "One letter per sound."
+    },
+    {
+     "ckb": "غ لە تورکیدا زۆرجار دەبێتە ğ یان g. هەر دەنگێک لە تورکیدا تەنیا یەک پیتی هەیە: s، z، t، h.",
+     "en": "q → k; ʿ dropped."
+    },
+    {
+     "ckb": "هاوئاهەنگی بزوێنەکان: پاشگرەکان لەگەڵ کۆتا بزوێنی وشە دەگونجێن. کۆ دوای a ı o u ‏‑lar و دوای e i ö ü ‏‑ler: kitap ← kitaplar، ev ← evler، oda ← odalar. (لە کوردیدا ‑ان / ‑ەکان بە پێی بزوێن ناگۆڕێن.)",
+     "en": "Vowel harmony: -lar / -ler."
+    }
+   ],
+   "callout": {
+    "ckb": "حیساب ← hesap · سەعات ← saat · ئۆدە ← oda",
+    "en": "shared words"
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "ckb": "پیتە ناسراوەکان",
+    "en": "Familiar letters"
+   },
+   "letters": [
+    {
+     "letterId": "tr-b",
+     "relation": "same",
+     "note": {
+      "ckb": "ب.",
+      "en": "ب"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-d",
+     "relation": "same",
+     "note": {
+      "ckb": "د.",
+      "en": "د"
+     },
+     "words": [
+      "tr.oda"
+     ]
+    },
+    {
+     "letterId": "tr-f",
+     "relation": "same",
+     "note": {
+      "ckb": "ف.",
+      "en": "ف"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-h",
+     "relation": "same",
+     "note": {
+      "ckb": "ه، و ح ی کوردیش: hesap.",
+      "en": "ه / ح"
+     },
+     "words": [
+      "tr.hesap"
+     ]
+    },
+    {
+     "letterId": "tr-k",
+     "relation": "same",
+     "note": {
+      "ckb": "ک، و زۆرجار ق: kitap.",
+      "en": "ک / ق"
+     },
+     "words": [
+      "tr.kitap"
+     ]
+    },
+    {
+     "letterId": "tr-l",
+     "relation": "same",
+     "note": {
+      "ckb": "ل.",
+      "en": "ل"
+     },
+     "words": [
+      "tr.el",
+      "tr.yol"
+     ]
+    },
+    {
+     "letterId": "tr-m",
+     "relation": "same",
+     "note": {
+      "ckb": "م: merhaba.",
+      "en": "م"
+     },
+     "words": [
+      "tr.merhaba"
+     ]
+    },
+    {
+     "letterId": "tr-n",
+     "relation": "same",
+     "note": {
+      "ckb": "ن.",
+      "en": "ن"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-r",
+     "relation": "same",
+     "note": {
+      "ckb": "ر (نەک ڕ).",
+      "en": "ر"
+     },
+     "words": [
+      "tr.merhaba"
+     ]
+    },
+    {
+     "letterId": "tr-s",
+     "relation": "same",
+     "note": {
+      "ckb": "س: saat.",
+      "en": "س"
+     },
+     "words": [
+      "tr.saat"
+     ]
+    },
+    {
+     "letterId": "tr-t",
+     "relation": "same",
+     "note": {
+      "ckb": "ت.",
+      "en": "ت"
+     },
+     "words": [
+      "tr.saat"
+     ]
+    },
+    {
+     "letterId": "tr-y",
+     "relation": "same",
+     "note": {
+      "ckb": "ی (نەبزوێن): yol.",
+      "en": "ی"
+     },
+     "words": [
+      "tr.yol"
+     ]
+    },
+    {
+     "letterId": "tr-z",
+     "relation": "same",
+     "note": {
+      "ckb": "ز.",
+      "en": "ز"
+     },
+     "words": []
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.kitap"
+    },
+    {
+     "entryId": "tr.hesap"
+    },
+    {
+     "entryId": "tr.saat"
+    },
+    {
+     "entryId": "tr.merhaba"
+    },
+    {
+     "entryId": "tr.ev"
+    },
+    {
+     "entryId": "tr.el"
+    },
+    {
+     "entryId": "tr.yol"
+    },
+    {
+     "entryId": "tr.okul"
+    },
+    {
+     "entryId": "tr.oda",
+     "note": {
+      "ckb": "«ئۆدە»ی کوردی لە هەمان وشەی تورکییەوە هاتووە.",
+      "en": "Persian otâq is from Turkish."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "کۆ",
+    "en": "Plurals"
+   },
+   "sentences": [
+    {
+     "id": "s.fa-tr.kitaplar",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "kitap",
+       "role": "root"
+      },
+      {
+       "text": "lar",
+       "role": "suffix"
+      }
+     ],
+     "translations": {
+      "ckb": "کتێبەکان",
+      "en": "books"
+     },
+     "note": {
+      "ckb": "کۆتا بزوێن a ← ‑lar.",
+      "en": "a → -lar."
+     }
+    },
+    {
+     "id": "s.fa-tr.evler",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "ev",
+       "role": "root"
+      },
+      {
+       "text": "ler",
+       "role": "suffix"
+      }
+     ],
+     "translations": {
+      "ckb": "ماڵەکان",
+      "en": "houses"
+     },
+     "note": {
+      "ckb": "e ← ‑ler.",
+      "en": "e → -ler."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ft2.listen.saat",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشەیە؟",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "saat",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "saat",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "sahat",
+       "lang": "tr",
+       "why": {
+        "ckb": "«ع» لە تورکیدا نانووسرێت: saat.",
+        "en": "No ʿ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "hesap",
+       "lang": "tr",
+       "why": {
+        "ckb": "hesap = حیساب.",
+        "en": "bill."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "saat = سەعات.",
+      "en": "saat."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ft2.read.s",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ckb": "دەنگی «س» لە تورکیدا بە کام پیت دەنووسرێت؟",
+      "en": "Which letter writes س ث ص?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "s",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "z",
+       "lang": "tr",
+       "why": {
+        "ckb": "z بۆ «ز»یە.",
+        "en": "z is for ز."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ş",
+       "lang": "tr",
+       "why": {
+        "ckb": "ş = ش.",
+        "en": "ş = ش."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "s.",
+      "en": "s."
+     }
+    },
+    {
+     "id": "ft2.type.plural",
+     "type": "type_answer",
+     "skill": "grammar",
+     "mode": "fill_blank",
+     "lang": "tr",
+     "prompt": {
+      "ckb": "کۆی بکەرەوە: oda ← ?",
+      "en": "Plural of oda?"
+     },
+     "answers": [
+      "odalar"
+     ],
+     "nearMisses": [
+      {
+       "answer": "odaler",
+       "why": {
+        "ckb": "a بزوێنی دواوەیە ← ‑lar."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "کۆتا بزوێن a ← ‑lar: odalar.",
+      "en": "odalar."
+     },
+     "stimulus": {
+      "text": "oda → ?",
+      "lang": "tr"
+     }
+    },
+    {
+     "id": "ft2.build.hesap",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "tr",
+     "prompt": {
+      "ckb": "بنووسە: hesap (حیساب).",
+      "en": "Write hesap."
+     },
+     "tiles": [
+      "p",
+      "a",
+      "s",
+      "e",
+      "h",
+      "b"
+     ],
+     "answers": [
+      [
+       "h",
+       "e",
+       "s",
+       "a",
+       "p"
+      ]
+     ],
+     "explanation": {
+      "ckb": "h-e-s-a-p؛ «ح» دەبێتە h و «ب»ی کۆتایی لە تورکیدا دەبێتە p.",
+      "en": "Final b → p."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ckb": "گوێ بگرە، تۆمار بکە و بەراوردی بکە.",
+    "en": "Listen, record, compare."
+   },
+   "prompts": [
+    {
+     "text": "Merhaba! oda, odalar; ev, evler.",
+     "lang": "tr",
+     "translation": {
+      "ckb": "سڵاو! ژوور، ژوورەکان؛ ماڵ، ماڵەکان.",
+      "en": "Hello! room(s), house(s)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "کوردی بۆ تورکی",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ft2.tt.book",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ckb": "بە تورکی بنووسە: «کتێب».",
+      "en": "Write 'book'."
+     },
+     "answers": [
+      "kitap"
+     ],
+     "nearMisses": [
+      {
+       "answer": "ketab",
+       "why": {
+        "ckb": "لە تورکیدا: kitap."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "kitap.",
+      "en": "kitap."
+     },
+     "stimulus": {
+      "text": "کتێب",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "تورکی بۆ کوردی",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "ft2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "ev",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ماڵ",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "el",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "دەست",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "yol",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ڕێگا",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "okul",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "قوتابخانە",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "ev، el، yol، okul.",
+      "en": "house, hand, road, school."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ft2.a.plural",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "کۆی okul:",
+      "en": "Plural of okul:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "okullar",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "okuller",
+       "lang": "tr",
+       "why": {
+        "ckb": "u بزوێنی دواوەیە ← ‑lar.",
+        "en": "u → -lar."
+       }
+      },
+      {
+       "id": "c",
+       "text": "okulha",
+       "lang": "tr",
+       "why": {
+        "ckb": "‑ان کوردییە.",
+        "en": "-hâ is Persian."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "okullar.",
+      "en": "okullar."
+     }
+    },
+    {
+     "id": "ft2.a.oda",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "وشەی «ئۆدە» لە کام زمانەوە هاتووە؟",
+      "en": "Persian otâq comes from…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تورکی (oda)",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "عەرەبی",
+       "lang": "ckb",
+       "why": {
+        "ckb": "نەخێر؛ لە تورکییەوە.",
+        "en": "No."
+       }
+      },
+      {
+       "id": "c",
+       "text": "فەرەنسی",
+       "lang": "ckb",
+       "why": {
+        "ckb": "نەخێر.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "ئۆدە ← oda.",
+      "en": "Turkish."
+     }
+    },
+    {
+     "id": "ft2.a.harmony",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ckb": "پاشگری کۆی تورکی بە پێی کۆتا بزوێنی وشە دەگۆڕێت.",
+      "en": "The Turkish plural depends on the last vowel."
+     },
+     "answer": true,
+     "explanation": {
+      "ckb": "ڕاستە: ‑lar / ‑ler.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ckb": "هەر ٢٩ پیت دەناسیتەوە.",
+     "en": "all 29 letters"
+    },
+    {
+     "ckb": "یەک پیت بۆ یەک دەنگ: s، z، t، h، k؛ ح ← h، ق ← k، ع نانووسرێت",
+     "en": "one letter per sound"
+    },
+    {
+     "ckb": "‑lar دوای a ı o u · ‑ler دوای e i ö ü",
+     "en": "vowel harmony"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Farsça kursunun (fa-tr) ders yapısı ve Türkçe içeriği temel alındı; açıklamalar Soranî konuşan öğrenciye göre yeniden yazıldı (ortak kelimeler, ح/ع/ق/غ sesleri, bizroke ≈ ı, Soranî ekleri). Soranî metinler bir Soranî öğretmenince, Türkçe–Kürtçe karşılaştırmalar bir Türkçe öğretmenince gözden geçirilmeli."
+ }
+}

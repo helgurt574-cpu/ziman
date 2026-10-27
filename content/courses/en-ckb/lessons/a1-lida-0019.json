@@ -580,35 +580,35 @@
     },
     {
      "id": "a1-lida-s0019.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "کچه‌که‌م ته‌نها دوو ساڵه‌.",
       "lang": "ckb"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "ئەمە خێزانه‌که‌مه‌.",
-       "lang": "ckb",
+       "text": "This is my family.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'This is my family.'"
+        "en": "That is the meaning of another page: 'ئەمە خێزانه‌که‌مه‌.'"
        }
       },
       {
        "id": "b",
-       "text": "کچه‌که‌م ته‌نها دوو ساڵه‌.",
-       "lang": "ckb"
+       "text": "My daughter is only two years old.",
+       "lang": "en"
       },
       {
        "id": "c",
-       "text": "کوڕه‌که‌م ته‌مه‌نی پێنج ساڵه‌.",
-       "lang": "ckb",
+       "text": "My son is five years old.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'My son is five years old.'"
+        "en": "That is the meaning of another page: 'کوڕه‌که‌م ته‌مه‌نی پێنج ساڵه‌.'"
        }
       }
      ],

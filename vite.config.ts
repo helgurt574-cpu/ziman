@@ -14,8 +14,16 @@ export default defineConfig({
     chunkSizeWarningLimit: 1500,
     rollupOptions: {
       output: {
-        // Ders/sözlük içeriği ayrı dosyada: yalnız kod değişince büyük içerik yeniden indirilmez
-        manualChunks: (id) => (id.includes('/content/') && id.endsWith('.json') ? 'content' : undefined),
+        // Ders/sözlük içeriği koddan ayrı ve kurs başına ayrı parçalarda: kod ya da tek bir kurs
+        // değişince yalnız o parça yeniden indirilir; her parça precache sınırının altında kalır.
+        manualChunks: (id) => {
+          if (!(id.includes('/content/') && id.endsWith('.json'))) return undefined;
+          const course = id.match(/\/content\/courses\/([a-z]+-[a-z]+)\//);
+          if (course) return `content-${course[1]}`;
+          const audio = id.match(/\/content\/audio\/([a-z]+)/);
+          if (audio) return `content-audio-${audio[1]}`;
+          return 'content-core';
+        },
       },
     },
   },
@@ -46,9 +54,9 @@ export default defineConfig({
           handler: 'CacheFirst',
           options: { cacheName: 'ziman-audio' },
         }],
-        // İçerik şimdilik tek JS parçasına gömülü (~26 MB, sıkıştırılmış aktarımda birkaç MB);
-        // sınır aşılırsa derleme durur. Kalıcı çözüm: kurs başına tembel yükleme (DEVAM.md).
-        maximumFileSizeToCacheInBytes: 48 * 1024 * 1024,
+        // İçerik kurs başına parçalara bölündü (en büyüğü birkaç MB); sınır aşılırsa derleme durur.
+        // Hepsi yine açılışta yüklenir — kalıcı çözüm: kurs başına tembel yükleme (DEVAM.md).
+        maximumFileSizeToCacheInBytes: 24 * 1024 * 1024,
         navigateFallback: 'index.html',
         // Yeni sürüm beklemeden etkinleşsin; açık sayfa bellekteki sürümle devam eder,
         // yeni içerik bir sonraki açılışta gelir.

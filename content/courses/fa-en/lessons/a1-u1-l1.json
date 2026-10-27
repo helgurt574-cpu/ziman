@@ -1,0 +1,555 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-en.a1.u1.l1",
+ "courseId": "fa-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "I work, she works: حال ساده (Present Simple)"
+ },
+ "objective": {
+  "fa": "Present Simple برای عادت‌ها؛ ‎-s برای he/she/it؛ منفی با don't / doesn't."
+ },
+ "outcomes": [
+  {
+   "fa": "I work, you work, he works … صرف می‌کنم."
+  },
+  {
+   "fa": "با he/she/it حرف ‎-s را فراموش نمی‌کنم."
+  },
+  {
+   "fa": "منفی: I don't work. She doesn't work."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "fa-en.a0.u5.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.work",
+  "en.read",
+  "en.write",
+  "en.eat",
+  "en.drink",
+  "en.go",
+  "en.dont",
+  "en.student",
+  "en.teacher"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های قبل"
+   },
+   "points": [
+    {
+     "fa": "What time is it? — It's … o'clock."
+    },
+    {
+     "fa": "he / she."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "حال ساده"
+   },
+   "paragraphs": [
+    {
+     "fa": "فارسی با «می‌» و شناسه صرف می‌کند (کار می‌کنم، کار می‌کنی، کار می‌کند). انگلیسی تقریباً شناسه ندارد: I work, you work, we work, they work."
+    },
+    {
+     "fa": "فقط برای he/she/it حرف ‎-s اضافه می‌شود: he works، she reads. فعل‌هایی که به ‎-sh، ‎-ch، ‎-o ختم می‌شوند ‎-es می‌گیرند: he goes."
+    },
+    {
+     "fa": "منفی: فارسی «نـ» (کار نمی‌کنم)؛ انگلیسی don't + فعل (I don't work)؛ با he/she/it ‏doesn't + فعل ساده (She doesn't work)."
+    },
+    {
+     "fa": "ترتیب: فارسی فعل در آخر (من هر روز چای می‌نوشم)؛ انگلیسی فاعل + فعل + مفعول: I drink tea every day."
+    }
+   ],
+   "callout": {
+    "fa": "خطا: «She work.» یا «She doesn't works.» درست: She works. / She doesn't work."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "فعل‌ها"
+   },
+   "words": [
+    {
+     "entryId": "en.work"
+    },
+    {
+     "entryId": "en.read"
+    },
+    {
+     "entryId": "en.write"
+    },
+    {
+     "entryId": "en.eat"
+    },
+    {
+     "entryId": "en.drink"
+    },
+    {
+     "entryId": "en.go"
+    },
+    {
+     "entryId": "en.dont"
+    },
+    {
+     "entryId": "en.student"
+    },
+    {
+     "entryId": "en.teacher"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه‌ها"
+   },
+   "sentences": [
+    {
+     "id": "faen.a1u1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I drink tea every morning."
+      }
+     ],
+     "translations": {
+      "fa": "هر صبح چای می‌نوشم."
+     }
+    },
+    {
+     "id": "faen.a1u1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "She works in a school."
+      }
+     ],
+     "translations": {
+      "fa": "او (زن) در یک مدرسه کار می‌کند."
+     }
+    },
+    {
+     "id": "faen.a1u1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "He doesn't eat meat."
+      }
+     ],
+     "translations": {
+      "fa": "او (مرد) گوشت نمی‌خورد."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "faen.a1u1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام است؟"
+     },
+     "audio": {
+      "text": "She reads every day.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "She reads every day.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "She read every day.",
+       "lang": "en",
+       "why": {
+        "fa": "تو reads با ‎-s شنیدی."
+       }
+      },
+      {
+       "id": "c",
+       "text": "She doesn't read every day.",
+       "lang": "en",
+       "why": {
+        "fa": "doesn't نبود."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "او هر روز می‌خواند."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "faen.a1u1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«او (مرد) کار می‌کند.» کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "He works.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "He work.",
+       "lang": "en",
+       "why": {
+        "fa": "با he ‏‎-s."
+       }
+      },
+      {
+       "id": "c",
+       "text": "She works.",
+       "lang": "en",
+       "why": {
+        "fa": "she برای زن است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "He works."
+     }
+    },
+    {
+     "id": "faen.a1u1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "fa": "«من گوشت نمی‌خورم.» را بساز."
+     },
+     "tiles": [
+      "I",
+      "don't",
+      "eat",
+      "meat.",
+      "doesn't"
+     ],
+     "answers": [
+      [
+       "I",
+       "don't",
+       "eat",
+       "meat."
+      ]
+     ],
+     "explanation": {
+      "fa": "I don't eat meat."
+     },
+     "stimulus": {
+      "text": "من گوشت نمی‌خورم.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار"
+   },
+   "intro": {
+    "fa": "سه کاری را که هر روز می‌کنی بگو."
+   },
+   "prompts": [
+    {
+     "text": "I drink tea every morning.",
+     "lang": "en",
+     "translation": {
+      "fa": "هر صبح چای می‌نوشم."
+     }
+    },
+    {
+     "text": "I go to work on Monday.",
+     "lang": "en",
+     "translation": {
+      "fa": "دوشنبه سر کار می‌روم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به انگلیسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.a1u1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "fa": "«او (زن) می‌خواند.» را بنویس."
+     },
+     "answers": [
+      "She reads.",
+      "She reads"
+     ],
+     "nearMisses": [
+      {
+       "answer": "She read.",
+       "why": {
+        "fa": "‎-s لازم است."
+       }
+      },
+      {
+       "answer": "He reads.",
+       "why": {
+        "fa": "برای زن she."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "fa": "She reads."
+     },
+     "stimulus": {
+      "text": "او (زن) می‌خواند.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از انگلیسی به فارسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.a1u1.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جفت کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "I work",
+        "lang": "en"
+       },
+       "right": {
+        "text": "کار می‌کنم",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "he works",
+        "lang": "en"
+       },
+       "right": {
+        "text": "کار می‌کند",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "I don't work",
+        "lang": "en"
+       },
+       "right": {
+        "text": "کار نمی‌کنم",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "she doesn't work",
+        "lang": "en"
+       },
+       "right": {
+        "text": "کار نمی‌کند",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "work / works / don't / doesn't."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "faen.a1u1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "کدام درست است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "She doesn't drink milk.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "She don't drink milk.",
+       "lang": "en",
+       "why": {
+        "fa": "با she ‏doesn't."
+       }
+      },
+      {
+       "id": "c",
+       "text": "She doesn't drinks milk.",
+       "lang": "en",
+       "why": {
+        "fa": "بعد از doesn't فعل ساده."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "She doesn't drink milk."
+     }
+    },
+    {
+     "id": "faen.a1u1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "صورت 'go' با he؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "goes",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "gos",
+       "lang": "en",
+       "why": {
+        "fa": "‎-es."
+       }
+      },
+      {
+       "id": "c",
+       "text": "go",
+       "lang": "en",
+       "why": {
+        "fa": "‎-s/-es لازم است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "he goes."
+     }
+    },
+    {
+     "id": "faen.a1u1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست است یا نادرست؟"
+     },
+     "statement": {
+      "fa": "در انگلیسی هر شخص شناسهٔ جدا دارد، مثل فارسی (‎-م، ‎-ی، ‎-د)."
+     },
+     "answer": false,
+     "explanation": {
+      "fa": "نادرست: فقط he/she/it ‏‎-s می‌گیرد."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "I/you/we/they work؛ he/she/it works."
+    },
+    {
+     "fa": "منفی: don't / doesn't + فعل ساده."
+    },
+    {
+     "fa": "فاعل + فعل + مفعول."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Farsça açıklamalar bir Farsça öğretmenince; İngilizce telaffuz tarifleri ve Farsça karşılaştırmalar (Latin harfli yaklaşık okunuşlar dahil) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

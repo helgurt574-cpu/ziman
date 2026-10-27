@@ -596,35 +596,35 @@
     },
     {
      "id": "a1-lida-s0003.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "“Ez dikarim wê yekê bibînim, ji kerema xwe?”",
       "lang": "kmr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "“Kerem ke.”",
-       "lang": "kmr",
+       "text": "“Here you are.”",
+       "lang": "en",
        "why": {
-        "en": "That page means: '“Here you are.”'"
+        "en": "That is the meaning of another page: '“Kerem ke.”'"
        }
       },
       {
        "id": "b",
-       "text": "“Ez dikarim wê yekê bibînim, ji kerema xwe?”",
-       "lang": "kmr"
+       "text": "“Could I see that one, please?”",
+       "lang": "en"
       },
       {
        "id": "c",
-       "text": "“Ma hûn nerazî ne ku ez li vir rûnim?”",
-       "lang": "kmr",
+       "text": "“Is it okay if I sit here?”",
+       "lang": "en",
        "why": {
-        "en": "That page means: '“Is it okay if I sit here?”'"
+        "en": "That is the meaning of another page: '“Ma hûn nerazî ne ku ez li vir rûnim?”'"
        }
       }
      ],

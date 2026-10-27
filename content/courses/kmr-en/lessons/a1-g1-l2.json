@@ -1,0 +1,539 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-en.a1.g1.l2",
+ "courseId": "kmr-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "kmr": "Sit down, please! Fermanî"
+ },
+ "objective": {
+  "kmr": "Fermanî: forma sade ya lêkerê (Sit down! Read!); neyînî Don't …!; bi rêz please û Let's … (were em …)."
+ },
+ "outcomes": [
+  {
+   "kmr": "Fermanên polê fêm dikim: Read, write, sit down."
+  },
+  {
+   "kmr": "Neyînî: Don't eat!"
+  },
+  {
+   "kmr": "Let's go! (Werin em biçin!) dibêjim."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "kmr-en.a1.g1.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.sit",
+  "en.read",
+  "en.write",
+  "en.come",
+  "en.go",
+  "en.please",
+  "en.dont"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "Dema bê: will go, won't go."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Fermanî"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Kurmancî ji bo yek kesî û çend kesan forma cuda bikar tîne (Rûne! / Rûnin!; Bixwîne! / Bixwînin!). Îngilîzî tenê yek form heye: forma sade ya lêkerê: Sit down! Read! Come here!"
+    },
+    {
+     "kmr": "Neyînî bi Don't: Don't eat! (Nexwe! / Mexwe!) Don't go! (Neçe!)"
+    },
+    {
+     "kmr": "Ji bo rêzê please: Sit down, please. Pêşniyar bi Let's: Let's go! (Werin em biçin!)"
+    }
+   ],
+   "callout": {
+    "kmr": "Fermana sade dikare tûj xuya bike; bi kesên nenas re please an Could you …, please? baştir e."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Lêkerên polê"
+   },
+   "words": [
+    {
+     "entryId": "en.sit"
+    },
+    {
+     "entryId": "en.read"
+    },
+    {
+     "entryId": "en.write"
+    },
+    {
+     "entryId": "en.come"
+    },
+    {
+     "entryId": "en.go"
+    },
+    {
+     "entryId": "en.please"
+    },
+    {
+     "entryId": "en.dont"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Mînak"
+   },
+   "sentences": [
+    {
+     "id": "kmren.a1g2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Come here, please."
+      }
+     ],
+     "translations": {
+      "kmr": "Were vir, ji kerema xwe."
+     }
+    },
+    {
+     "id": "kmren.a1g2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Don't write on the map!"
+      }
+     ],
+     "translations": {
+      "kmr": "Li ser nexşeyê nenivîse!"
+     }
+    },
+    {
+     "id": "kmren.a1g2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Let's eat!"
+      }
+     ],
+     "translations": {
+      "kmr": "Werin em bixwin!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "kmren.a1g2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan e?"
+     },
+     "audio": {
+      "text": "Don't sit here!",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Don't sit here!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Sit here!",
+       "lang": "en",
+       "why": {
+        "kmr": "Te Don't nebihîst? Neyînî bû."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Let's sit here!",
+       "lang": "en",
+       "why": {
+        "kmr": "Let's = werin em …"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "Li vir rûnenê!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "kmren.a1g2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "'Nenivîsin!' kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Don't write!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "No write!",
+       "lang": "en",
+       "why": {
+        "kmr": "Neyînî bi Don't."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Doesn't write!",
+       "lang": "en",
+       "why": {
+        "kmr": "Di fermanê de her tim Don't."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "Don't write!"
+     }
+    },
+    {
+     "id": "kmren.a1g2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "kmr": "'Rûnin, ji kerema xwe.' ava bike."
+     },
+     "tiles": [
+      "Sit",
+      "down,",
+      "please.",
+      "Don't"
+     ],
+     "answers": [
+      [
+       "Sit",
+       "down,",
+       "please."
+      ]
+     ],
+     "explanation": {
+      "kmr": "Sit down, please."
+     },
+     "stimulus": {
+      "text": "Rûnin, ji kerema xwe.",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Sê fermanên bi rêz bide hevalekî xwe."
+   },
+   "prompts": [
+    {
+     "text": "Come here, please.",
+     "lang": "en",
+     "translation": {
+      "kmr": "Were vir, ji kerema xwe."
+     }
+    },
+    {
+     "text": "Let's go!",
+     "lang": "en",
+     "translation": {
+      "kmr": "Werin em biçin!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Ji kurmancî bo îngilîzî"
+   },
+   "exercises": [
+    {
+     "id": "kmren.a1g2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "kmr": "Bi îngilîzî binivîse: 'Neçe!'"
+     },
+     "answers": [
+      "Don't go!",
+      "Don't go",
+      "Do not go!",
+      "Do not go"
+     ],
+     "nearMisses": [
+      {
+       "answer": "No go!",
+       "why": {
+        "kmr": "Don't go!"
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "kmr": "Don't go!"
+     },
+     "stimulus": {
+      "text": "Neçe!",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "Ji îngilîzî bo kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "kmren.a1g2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Read!",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Bixwîne!",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "Sit down!",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Rûne!",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "Don't eat!",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Nexwe!",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "Let's go!",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Werin em biçin!",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "Read! / Sit down! / Don't eat! / Let's go!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "kmren.a1g2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "Fermanî di îngilîzî de çawa çêdibe?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bi forma sade ya lêkerê",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "bi -s",
+       "lang": "kmr",
+       "why": {
+        "kmr": "-s ji bo he/she/it ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "bi will",
+       "lang": "kmr",
+       "why": {
+        "kmr": "will dema bê ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "Fermanî = lêkera sade."
+     }
+    },
+    {
+     "id": "kmren.a1g2.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan e?"
+     },
+     "audio": {
+      "text": "Let's read!",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Let's read!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Read!",
+       "lang": "en",
+       "why": {
+        "kmr": "Let's hebû."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Don't read!",
+       "lang": "en",
+       "why": {
+        "kmr": "Ne neyînî bû."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "Werin em bixwînin!"
+     }
+    },
+    {
+     "id": "kmren.a1g2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "Rast e an şaş e?"
+     },
+     "statement": {
+      "kmr": "Di îngilîzî de ji bo yek kesî û çend kesan du formên fermanê hene, wek Rûne!/Rûnin!."
+     },
+     "answer": false,
+     "explanation": {
+      "kmr": "Şaş e: yek form (Sit down!) ji bo herduyan."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "Fermanî = lêkera sade: Sit down! Read!"
+    },
+    {
+     "kmr": "Neyînî: Don't …!"
+    },
+    {
+     "kmr": "please; Let's … = werin em …"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Kurmancî açıklamalar (yazım, terimler) bir Kurmancî öğretmenince; İngilizce telaffuz tarifleri ve Kurmancî karşılaştırmalar bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

@@ -1,0 +1,550 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a0.u3.l2",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "tr": "Colours: renkler"
+ },
+ "objective": {
+  "tr": "Temel renkleri söylemek; sıfatın isimden önce geldiğini ve çoğulda değişmediğini görmek (a red car, red cars)."
+ },
+ "outcomes": [
+  {
+   "tr": "Altı temel rengi söylerim."
+  },
+  {
+   "tr": "Renk sıfatını ismin önüne koyarım: a blue bus."
+  },
+  {
+   "tr": "What colour is it? sorusuna cevap veririm."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "tr-en.a0.u3.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.red",
+  "en.blue",
+  "en.green",
+  "en.yellow",
+  "en.black",
+  "en.white",
+  "en.hat",
+  "en.bus"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "This is my … ile tanıtma."
+    },
+    {
+     "tr": "Kısa ünlüler: red /e/, black /æ/."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Renkler"
+   },
+   "paragraphs": [
+    {
+     "tr": "red (kırmızı), blue (mavi), green (yeşil), yellow (sarı), black (siyah), white (beyaz)."
+    },
+    {
+     "tr": "Sıfat ismin önüne gelir, Türkçedeki gibi: a red hat (kırmızı bir şapka). Sıfat çoğulda değişmez: two red hats."
+    },
+    {
+     "tr": "Soru: What colour is it? (Ne renk?) — It's blue. (Mavi.) Amerikan İngilizcesinde color diye yazılır."
+    }
+   ],
+   "callout": {
+    "tr": "Okunuşa dikkat: blue 'bluu' (uzun u), green 'griin' (uzun i), white 'vayt' değil 'uayt' — w sesi!"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Renkler"
+   },
+   "words": [
+    {
+     "entryId": "en.red"
+    },
+    {
+     "entryId": "en.blue"
+    },
+    {
+     "entryId": "en.green"
+    },
+    {
+     "entryId": "en.yellow"
+    },
+    {
+     "entryId": "en.black"
+    },
+    {
+     "entryId": "en.white"
+    },
+    {
+     "entryId": "en.hat"
+    },
+    {
+     "entryId": "en.bus"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "tren.u3l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "A red hat."
+      }
+     ],
+     "translations": {
+      "tr": "Kırmızı bir şapka."
+     }
+    },
+    {
+     "id": "tren.u3l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "What colour is it? — It's green."
+      }
+     ],
+     "translations": {
+      "tr": "Ne renk? — Yeşil."
+     }
+    },
+    {
+     "id": "tren.u3l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Two yellow buses."
+      }
+     ],
+     "translations": {
+      "tr": "İki sarı otobüs."
+     },
+     "note": {
+      "tr": "Sıfat değişmez; isim çoğul: bus → buses."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "tren.u3l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangisi?"
+     },
+     "audio": {
+      "text": "white",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "white",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "yellow",
+       "lang": "en",
+       "why": {
+        "tr": "yellow = sarı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "red",
+       "lang": "en",
+       "why": {
+        "tr": "red = kırmızı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "white = beyaz; w sesiyle başlar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "tren.u3l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'mavi bir otobüs' hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "a blue bus",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "a bus blue",
+       "lang": "en",
+       "why": {
+        "tr": "Sıfat ismin önüne gelir."
+       }
+      },
+      {
+       "id": "c",
+       "text": "a blues bus",
+       "lang": "en",
+       "why": {
+        "tr": "Sıfat çoğul eki almaz."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "a blue bus."
+     }
+    },
+    {
+     "id": "tren.u3l2.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "en",
+     "prompt": {
+      "tr": "'siyah' kelimesini yaz."
+     },
+     "tiles": [
+      "b",
+      "l",
+      "a",
+      "c",
+      "k",
+      "e"
+     ],
+     "answers": [
+      [
+       "b",
+       "l",
+       "a",
+       "c",
+       "k"
+      ]
+     ],
+     "explanation": {
+      "tr": "black = siyah; ck = k."
+     },
+     "stimulus": {
+      "text": "siyah",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Etrafındaki üç eşyanın rengini söyle."
+   },
+   "prompts": [
+    {
+     "text": "A black pen.",
+     "lang": "en",
+     "translation": {
+      "tr": "Siyah bir kalem."
+     }
+    },
+    {
+     "text": "It's white.",
+     "lang": "en",
+     "translation": {
+      "tr": "Beyaz."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden İngilizceye"
+   },
+   "exercises": [
+    {
+     "id": "tren.u3l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'yeşil'"
+     },
+     "answers": [
+      "green"
+     ],
+     "nearMisses": [
+      {
+       "answer": "grin",
+       "why": {
+        "tr": "Uzun 'ii' sesi ee ile yazılır: green."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "tr": "yeşil = green."
+     },
+     "stimulus": {
+      "text": "yeşil",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizceden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "tren.u3l2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "red",
+        "lang": "en"
+       },
+       "right": {
+        "text": "kırmızı",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "blue",
+        "lang": "en"
+       },
+       "right": {
+        "text": "mavi",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "yellow",
+        "lang": "en"
+       },
+       "right": {
+        "text": "sarı",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "black",
+        "lang": "en"
+       },
+       "right": {
+        "text": "siyah",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "red = kırmızı, blue = mavi, yellow = sarı, black = siyah."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.u3l2.a1",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "tr": "'beyaz' hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "white",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "yellow",
+       "lang": "en",
+       "why": {
+        "tr": "yellow = sarı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "wheat",
+       "lang": "en",
+       "why": {
+        "tr": "wheat = buğday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "beyaz = white."
+     }
+    },
+    {
+     "id": "tren.u3l2.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangisi?"
+     },
+     "audio": {
+      "text": "green",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "green",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "queen",
+       "lang": "en",
+       "why": {
+        "tr": "queen = kraliçe."
+       }
+      },
+      {
+       "id": "c",
+       "text": "grin",
+       "lang": "en",
+       "why": {
+        "tr": "grin = sırıtmak; kısa i."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "green = yeşil."
+     }
+    },
+    {
+     "id": "tren.u3l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "'two reds hats' doğru bir kullanımdır."
+     },
+     "answer": false,
+     "explanation": {
+      "tr": "Yanlış: sıfat çoğul olmaz — two red hats."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "red, blue, green, yellow, black, white."
+    },
+    {
+     "tr": "Sıfat ismin önünde ve değişmez: two red hats."
+    },
+    {
+     "tr": "What colour is it? — It's …"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe açıklamalar ve İngilizce telaffuz tarifleri (IPA, Türkçe yaklaşık karşılıklar) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

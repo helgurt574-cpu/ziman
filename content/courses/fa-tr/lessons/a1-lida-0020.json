@@ -584,35 +584,35 @@
     },
     {
      "id": "a1-lida-s0020.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "fa": "گوش کن. کدام صفحه است؟"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "Gülebilirim!",
       "lang": "tr"
+     },
+     "prompt": {
+      "fa": "معنی این چیست؟"
      },
      "options": [
       {
        "id": "a",
-       "text": "Gülebilirim!",
-       "lang": "tr"
+       "text": "من میتونم بخندم!",
+       "lang": "fa"
       },
       {
        "id": "b",
-       "text": "Bisiklet sürebilirim.",
-       "lang": "tr",
+       "text": "من میتونم دوچرخه‌سواری بکنم.",
+       "lang": "fa",
        "why": {
-        "fa": "معنی این صفحه: 'من میتونم دوچرخه‌سواری بکنم.'"
+        "fa": "این معنی صفحهٔ دیگری است: 'Bisiklet sürebilirim.'"
        }
       },
       {
        "id": "c",
-       "text": "Üç dil konuşabilirim.",
-       "lang": "tr",
+       "text": "من میتونم به سه زبان حرف بزنم.",
+       "lang": "fa",
        "why": {
-        "fa": "معنی این صفحه: 'من میتونم به سه زبان حرف بزنم.'"
+        "fa": "این معنی صفحهٔ دیگری است: 'Üç dil konuşabilirim.'"
        }
       }
      ],
@@ -646,7 +646,7 @@
    "LIDA Stories — Illustrated by: Selma Buer Hanstad",
    "LIDA Stories — Translated by: Elif İçel",
    "LIDA Stories — Read by: Reyhan Klç",
-   "LIDA Stories — فارسی translation: Sam Saf",
+   "LIDA Stories — Persian translation: Sam Saf",
    "Ziman (otomatik ders düzeni)"
   ],
   "source": "https://lidastories.net/uk/stories/tr/0020/",

@@ -592,35 +592,35 @@
     },
     {
      "id": "a1-lida-s0020.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "ar": "استمع. أي صفحة هذه؟"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "I can look after children.",
       "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
      },
      "options": [
       {
        "id": "a",
-       "text": "I can look after children.",
-       "lang": "en"
+       "text": "يمكنني الاعتناء بالاطفال.",
+       "lang": "ar"
       },
       {
        "id": "b",
-       "text": "I can work hard.",
-       "lang": "en",
+       "text": "يمكنني القيام بالأعمال الشاقّة.",
+       "lang": "ar",
        "why": {
-        "ar": "معنى هذه الصفحة: 'يمكنني القيام بالأعمال الشاقّة.'"
+        "ar": "هذا معنى صفحة أخرى: 'I can work hard.'"
        }
       },
       {
        "id": "c",
-       "text": "I can sing.",
-       "lang": "en",
+       "text": "يمكنني أن أغني.",
+       "lang": "ar",
        "why": {
-        "ar": "معنى هذه الصفحة: 'يمكنني أن أغني.'"
+        "ar": "هذا معنى صفحة أخرى: 'I can sing.'"
        }
       }
      ],
@@ -653,7 +653,7 @@
    "LIDA Stories — Written by: Espen Stranger-Johannessen",
    "LIDA Stories — Illustrated by: Selma Buer Hanstad",
    "LIDA Stories — Read by: Pip Hardy",
-   "LIDA Stories — العربية translation: Zahraa",
+   "LIDA Stories — Arabic translation: Zahraa",
    "Ziman (otomatik ders düzeni)"
   ],
   "source": "https://lidastories.net/uk/stories/en/0020/",

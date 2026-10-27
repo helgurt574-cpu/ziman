@@ -1,0 +1,562 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a0.u3.l1",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "tr": "My family: aile"
+ },
+ "objective": {
+  "tr": "Aile üyelerini söylemek (mother, father, brother, sister, son, daughter); This is my … ile tanıtmak; İngilizcede abi/kardeş ve hala/teyze gibi ayrımların olmadığını görmek."
+ },
+ "outcomes": [
+  {
+   "tr": "Aile üyelerimi İngilizce sayarım."
+  },
+  {
+   "tr": "This is my mother. diye tanıtırım."
+  },
+  {
+   "tr": "brother'ın hem abi hem erkek kardeş demek olduğunu bilirim."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "tr-en.a0.u2.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.family",
+  "en.mother",
+  "en.father",
+  "en.brother",
+  "en.sister",
+  "en.son",
+  "en.daughter",
+  "en.this",
+  "en.my"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "my = benim, your = senin."
+    },
+    {
+     "tr": "th: this, mother, father — /ð/."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Aile"
+   },
+   "paragraphs": [
+    {
+     "tr": "Türkçe yaşa ve tarafa göre ayırır (abi, abla, kardeş; amca, dayı); İngilizce ayırmaz: brother = abi ya da erkek kardeş, sister = abla ya da kız kardeş. Gerekirse older/younger eklenir: my older brother (abim)."
+    },
+    {
+     "tr": "Tanıtırken: This is my mother. (Bu annem.) — This is my father. (Bu babam.) Çoğul için These are my sisters. (Bunlar kız kardeşlerim.)"
+    },
+    {
+     "tr": "mother, father, brother kelimelerinde th yumuşaktır /ð/: dil ucu dişlerin arasında, sesli."
+    }
+   ],
+   "callout": {
+    "tr": "Türkçede 'annem' tek kelime; İngilizcede iki: my mother. 'mother my' denmez."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Aile"
+   },
+   "words": [
+    {
+     "entryId": "en.family"
+    },
+    {
+     "entryId": "en.mother"
+    },
+    {
+     "entryId": "en.father"
+    },
+    {
+     "entryId": "en.brother"
+    },
+    {
+     "entryId": "en.sister"
+    },
+    {
+     "entryId": "en.son"
+    },
+    {
+     "entryId": "en.daughter"
+    },
+    {
+     "entryId": "en.this"
+    },
+    {
+     "entryId": "en.my"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "tren.u3l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "This is my family."
+      }
+     ],
+     "translations": {
+      "tr": "Bu benim ailem."
+     }
+    },
+    {
+     "id": "tren.u3l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "This is my mother and this is my father."
+      }
+     ],
+     "translations": {
+      "tr": "Bu annem, bu da babam."
+     }
+    },
+    {
+     "id": "tren.u3l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I have a brother and a sister."
+      }
+     ],
+     "translations": {
+      "tr": "Bir erkek kardeşim ve bir kız kardeşim var."
+     },
+     "note": {
+      "tr": "'… var' için I have … (benim … var) kullanılır."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "tren.u3l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangisi?"
+     },
+     "audio": {
+      "text": "sister",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sister",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "brother",
+       "lang": "en",
+       "why": {
+        "tr": "brother = erkek kardeş/abi."
+       }
+      },
+      {
+       "id": "c",
+       "text": "mother",
+       "lang": "en",
+       "why": {
+        "tr": "mother = anne."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "sister = kız kardeş/abla."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "tren.u3l1.read",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "tr": "'daughter' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kız evlat",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "oğul",
+       "lang": "tr",
+       "why": {
+        "tr": "oğul = son."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kız kardeş",
+       "lang": "tr",
+       "why": {
+        "tr": "kız kardeş = sister."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "daughter = kız (evlat); gh okunmaz: \"dootır\"."
+     },
+     "stimulus": {
+      "text": "daughter",
+      "lang": "en"
+     }
+    },
+    {
+     "id": "tren.u3l1.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "'Bu babam.' cümlesini kur."
+     },
+     "tiles": [
+      "This",
+      "is",
+      "my",
+      "father.",
+      "mother."
+     ],
+     "answers": [
+      [
+       "This",
+       "is",
+       "my",
+       "father."
+      ]
+     ],
+     "explanation": {
+      "tr": "This is my father."
+     },
+     "stimulus": {
+      "text": "Bu babam.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Ailenden üç kişiyi tanıt."
+   },
+   "prompts": [
+    {
+     "text": "This is my mother.",
+     "lang": "en",
+     "translation": {
+      "tr": "Bu annem."
+     }
+    },
+    {
+     "text": "This is my brother.",
+     "lang": "en",
+     "translation": {
+      "tr": "Bu erkek kardeşim / abim."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden İngilizceye"
+   },
+   "exercises": [
+    {
+     "id": "tren.u3l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'annem'"
+     },
+     "answers": [
+      "my mother"
+     ],
+     "nearMisses": [
+      {
+       "answer": "mother my",
+       "why": {
+        "tr": "my ismin önüne gelir: my mother."
+       }
+      },
+      {
+       "answer": "mother",
+       "why": {
+        "tr": "'benim' anlamı için my gerekir: my mother."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "tr": "annem = my mother."
+     },
+     "stimulus": {
+      "text": "annem",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizceden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "tren.u3l1.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "father",
+        "lang": "en"
+       },
+       "right": {
+        "text": "baba",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "son",
+        "lang": "en"
+       },
+       "right": {
+        "text": "oğul",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "brother",
+        "lang": "en"
+       },
+       "right": {
+        "text": "erkek kardeş",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "family",
+        "lang": "en"
+       },
+       "right": {
+        "text": "aile",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "father = baba, son = oğul, brother = erkek kardeş, family = aile."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.u3l1.a1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'abla' İngilizcede nasıl söylenir?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sister",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "brother",
+       "lang": "en",
+       "why": {
+        "tr": "brother erkek."
+       }
+      },
+      {
+       "id": "c",
+       "text": "daughter",
+       "lang": "en",
+       "why": {
+        "tr": "daughter = kız evlat."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "abla = (older) sister."
+     }
+    },
+    {
+     "id": "tren.u3l1.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangisi?"
+     },
+     "audio": {
+      "text": "This is my father.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "This is my father.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "This is my mother.",
+       "lang": "en",
+       "why": {
+        "tr": "mother = anne."
+       }
+      },
+      {
+       "id": "c",
+       "text": "This is my brother.",
+       "lang": "en",
+       "why": {
+        "tr": "brother = erkek kardeş."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "This is my father. = Bu babam."
+     }
+    },
+    {
+     "id": "tren.u3l1.a3",
+     "type": "true_false",
+     "skill": "reading",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "İngilizcede 'abi' ve 'erkek kardeş' için ayrı kelimeler vardır."
+     },
+     "answer": false,
+     "explanation": {
+      "tr": "Yanlış: ikisi de brother; gerekirse older/younger eklenir."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "mother, father, brother, sister, son, daughter."
+    },
+    {
+     "tr": "This is my … ile tanıtma."
+    },
+    {
+     "tr": "brother = abi/erkek kardeş; sister = abla/kız kardeş."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe açıklamalar ve İngilizce telaffuz tarifleri (IPA, Türkçe yaklaşık karşılıklar) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

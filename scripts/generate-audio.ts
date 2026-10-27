@@ -69,6 +69,14 @@ function speakerIndex(v: { speakers?: string[] }, text: string, key: string): nu
   if (!/\s/.test(text.trim())) return 0;
   return createHash('sha1').update(key).digest()[0] % v.speakers.length;
 }
+/**
+ * Arapça (MSA): Nabra-82M (oddadmix, Apache-2.0; Kokoro mimarisi), sherpa-onnx ONNX paketi
+ * (marwanelamami/nabra-82m-sherpa-onnx). NABRA_DIR bu dosyaları içerir; ön işleme Piper ortamındaki
+ * espeak-ng + libtashkeel ile scripts/nabra_batch.py'de yapılır (PIPER_BIN gerekir).
+ * Whisper-small ile gidiş-dönüş denetiminde harf hata oranı ~0,19 (anadili kayıtlarında ~0,12).
+ */
+const NABRA = { voice: 'nabra-82m', license: 'apache-2.0', credit: 'Nabra-82M (oddadmix, Apache-2.0)' };
+const nabraDir = process.env.NABRA_DIR && existsSync(join(process.env.NABRA_DIR, 'model.fp16.onnx')) ? process.env.NABRA_DIR : undefined;
 const piperBin = process.env.PIPER_BIN;
 const piperDir = process.env.PIPER_VOICES;
 const piperFor = (lang: string) => {
@@ -87,7 +95,7 @@ const espeakVersion = execFileSync(espeak, ['--version']).toString().match(/\d+\
 const { bundle } = loadContentFromDisk();
 const texts = new Map<string, Set<string>>();
 const add = (lang: string, text: string | undefined) => {
-  if (!text || !(VOICES[lang] || PRERENDERED[lang])) return;
+  if (!text || !(VOICES[lang] || PRERENDERED[lang] || (lang === 'ar' && nabraDir && piperBin))) return;
   // Anadili konuşuru kaydı olan metinler (ör. LIDA Stories) için yapay ses üretilmez
   if (bundle.audio.get(lang)?.get(audioKey(text))?.origin === 'recorded') return;
   if (!texts.has(lang)) texts.set(lang, new Set());
@@ -129,8 +137,9 @@ try {
     const pre = PRERENDERED[lang];
     const preWavs = pre ? prerenderedWavs(lang) : new Map<string, string>();
     let preMissing = 0;
-    const piper = pre ? undefined : piperFor(lang);
-    const voiceId = pre ? pre.voice : piper ? `piper:${piper.model}` : `espeak-${espeakVersion}:${VOICES[lang]}`;
+    const nabra = lang === 'ar' && nabraDir && piperBin ? NABRA : undefined;
+    const piper = pre || nabra ? undefined : piperFor(lang);
+    const voiceId = pre ? pre.voice : nabra ? nabra.voice : piper ? `piper:${piper.model}` : `espeak-${espeakVersion}:${VOICES[lang]}`;
     // Piper işleri toplanır ve tek süreçte (model bir kez yüklenerek) sentezlenir
     const piperJobs: { text: string; wav: string; out: string; speaker: number; length_scale: number }[] = [];
     for (const text of [...set].sort()) {
@@ -148,7 +157,9 @@ try {
       } else if (!existsSync(out)) {
         const wav = join(tmp, `${hash}.wav`);
         const single = [...key].length <= 3;
-        if (piper) {
+        if (nabra) {
+          piperJobs.push({ text, wav, out, speaker: 0, length_scale: single ? 1.25 : 1 });
+        } else if (piper) {
           // Tek harf/hece için biraz yavaş konuş (length_scale > 1)
           piperJobs.push({ text, wav, out, speaker: speakerIndex(piper, text, key), length_scale: single ? 1.25 : 1.05 });
         } else {
@@ -158,6 +169,13 @@ try {
       }
       const speaker = piper?.speakers?.[speakerIndex(piper, text, key)];
       assets.push({ id: `${lang}.${hash}`, text, file, origin: 'synthetic', voice: voiceId, ...(speaker ? { speaker } : {}) });
+    }
+    if (nabra && piperJobs.length) {
+      const jobsFile = join(tmp, `${lang}-jobs.jsonl`);
+      writeFileSync(jobsFile, piperJobs.map(({ text, wav, length_scale }) => JSON.stringify({ text, wav, speed: 1 / length_scale })).join('\n') + '\n');
+      console.log(`${lang}: ${piperJobs.length} yeni ses sentezleniyor (Nabra)…`);
+      execFileSync(join(dirname(piperBin!), 'python'), [join(import.meta.dirname, 'nabra_batch.py'), nabraDir!, jobsFile], { stdio: ['ignore', 'inherit', 'inherit'] });
+      for (const j of piperJobs) execFileSync('lame', ['--quiet', '-m', 'm', '-b', '48', '--resample', '22.05', j.wav, j.out]);
     }
     if (piper && piperJobs.length) {
       const jobsFile = join(tmp, `${lang}-jobs.jsonl`);
@@ -170,8 +188,8 @@ try {
     const manifest: AudioManifest = {
       kind: 'audio', formatVersion: 1, language: lang, assets,
       provenance: {
-        authors: [pre ? `${pre.credit} — ses dosyaları önceden üretildi, scripts/generate-audio.ts ile dönüştürüldü` : piper ? `${piper.credit} ile otomatik üretildi (scripts/generate-audio.ts)` : `eSpeak ${espeakVersion} ile otomatik üretildi (scripts/generate-audio.ts)`],
-        license: pre?.license ?? piper?.license ?? 'cc0-1.0', reviewStatus: 'draft', reviewers: [],
+        authors: [pre ? `${pre.credit} — ses dosyaları önceden üretildi, scripts/generate-audio.ts ile dönüştürüldü` : nabra ? `${nabra.credit} ile otomatik üretildi (scripts/nabra_batch.py)` : piper ? `${piper.credit} ile otomatik üretildi (scripts/generate-audio.ts)` : `eSpeak ${espeakVersion} ile otomatik üretildi (scripts/generate-audio.ts)`],
+        license: pre?.license ?? nabra?.license ?? piper?.license ?? 'cc0-1.0', reviewStatus: 'draft', reviewers: [],
         reviewNotes: 'Yapay ses: telaffuz yaklaşık olabilir. Anadili konuşuru kayıtlarıyla değiştirilmelidir.',
       },
     };

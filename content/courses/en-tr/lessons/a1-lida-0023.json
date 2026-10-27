@@ -572,35 +572,35 @@
     },
     {
      "id": "a1-lida-s0023.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "Hava bulutlu.",
       "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "Hava bulutlu.",
-       "lang": "tr"
+       "text": "It is cloudy.",
+       "lang": "en"
       },
       {
        "id": "b",
-       "text": "Hava sıcak.",
-       "lang": "tr",
+       "text": "It is hot.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'It is hot.'"
+        "en": "That is the meaning of another page: 'Hava sıcak.'"
        }
       },
       {
        "id": "c",
-       "text": "Yağmur yağıyor.",
-       "lang": "tr",
+       "text": "It is raining.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'It is raining.'"
+        "en": "That is the meaning of another page: 'Yağmur yağıyor.'"
        }
       }
      ],

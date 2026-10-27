@@ -594,36 +594,36 @@
     },
     {
      "id": "a1-lida-s0003.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "tr": "Dinle. Hangi sayfa?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "«بله، لطفا!»",
       "lang": "fa"
+     },
+     "prompt": {
+      "tr": "Bu ne demek?"
      },
      "options": [
       {
        "id": "a",
-       "text": "«شما … دارین؟»",
-       "lang": "fa",
+       "text": "“… var mı?”",
+       "lang": "tr",
        "why": {
-        "tr": "Bu sayfanın anlamı: '“… var mı?”'"
+        "tr": "Bu başka bir sayfanın anlamı: '«شما … دارین؟»'"
        }
       },
       {
        "id": "b",
-       "text": "«اشکالی نداره اینجا بشینم؟»",
-       "lang": "fa",
+       "text": "“Buraya oturabilir miyim?”",
+       "lang": "tr",
        "why": {
-        "tr": "Bu sayfanın anlamı: '“Buraya oturabilir miyim?”'"
+        "tr": "Bu başka bir sayfanın anlamı: '«اشکالی نداره اینجا بشینم؟»'"
        }
       },
       {
        "id": "c",
-       "text": "«بله، لطفا!»",
-       "lang": "fa"
+       "text": "“Evet, lütfen!”",
+       "lang": "tr"
       }
      ],
      "correct": "c",
@@ -656,7 +656,7 @@
    "LIDA Stories — Illustrated by: Aakanee",
    "LIDA Stories — Translated by: Sam Saf",
    "LIDA Stories — Read by: Soheil Rezazadeh",
-   "LIDA Stories — Türkçe translation: Elif İçel",
+   "LIDA Stories — Turkish translation: Elif İçel",
    "Ziman (otomatik ders düzeni)"
   ],
   "source": "https://lidastories.net/uk/stories/fa/0003/",

@@ -588,36 +588,36 @@
     },
     {
      "id": "a1-lida-s0003.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "fa": "گوش کن. کدام صفحه است؟"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "“Şuna bakabilir miyim, lütfen?”",
       "lang": "tr"
+     },
+     "prompt": {
+      "fa": "معنی این چیست؟"
      },
      "options": [
       {
        "id": "a",
-       "text": "“Birazını ister misin?”",
-       "lang": "tr",
+       "text": "«کمی از این می‌خوای؟»",
+       "lang": "fa",
        "why": {
-        "fa": "معنی این صفحه: '«کمی از این می‌خوای؟»'"
+        "fa": "این معنی صفحهٔ دیگری است: '“Birazını ister misin?”'"
        }
       },
       {
        "id": "b",
-       "text": "“… var mı?”",
-       "lang": "tr",
+       "text": "«شما … دارین؟»",
+       "lang": "fa",
        "why": {
-        "fa": "معنی این صفحه: '«شما … دارین؟»'"
+        "fa": "این معنی صفحهٔ دیگری است: '“… var mı?”'"
        }
       },
       {
        "id": "c",
-       "text": "“Şuna bakabilir miyim, lütfen?”",
-       "lang": "tr"
+       "text": "«میشه لطفا اون یکی رو ببینم؟»",
+       "lang": "fa"
       }
      ],
      "correct": "c",
@@ -650,7 +650,7 @@
    "LIDA Stories — Illustrated by: Aakanee",
    "LIDA Stories — Translated by: Elif İçel",
    "LIDA Stories — Read by: Reyhan Klç",
-   "LIDA Stories — فارسی translation: Sam Saf",
+   "LIDA Stories — Persian translation: Sam Saf",
    "Ziman (otomatik ders düzeni)"
   ],
   "source": "https://lidastories.net/uk/stories/tr/0003/",

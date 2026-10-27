@@ -555,36 +555,36 @@
     },
     {
      "id": "a2-lida-s0024.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "ar": "استمع. أي صفحة هذه؟"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "“Tulima, what sort of music do you like?” asks Carlos.",
       "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
      },
      "options": [
       {
        "id": "a",
-       "text": "What sort of music do you like?",
-       "lang": "en",
+       "text": "ما هو نوع الموسيقى المفضل لديك؟",
+       "lang": "ar",
        "why": {
-        "ar": "معنى هذه الصفحة: 'ما هو نوع الموسيقى المفضل لديك؟'"
+        "ar": "هذا معنى صفحة أخرى: 'What sort of music do you like?'"
        }
       },
       {
        "id": "b",
-       "text": "“I come from Colombia. I only listen to salsa. It’s great for dancing,” says Carlos.",
-       "lang": "en",
+       "text": "“أنا من كولومبيا. وأستمع فقط لموسيقى السالسا. إنها رائعة للرقص” يقول كارلوس.",
+       "lang": "ar",
        "why": {
-        "ar": "معنى هذه الصفحة: '“أنا من كولومبيا. وأستمع فقط لموسيقى السالسا. إنها رائعة للرقص” يقول كارلوس.'"
+        "ar": "هذا معنى صفحة أخرى: '“I come from Colombia. I only listen to salsa. It’s great for dancing,” says Carlos.'"
        }
       },
       {
        "id": "c",
-       "text": "“Tulima, what sort of music do you like?” asks Carlos.",
-       "lang": "en"
+       "text": "“توليما، ما هو نوع الموسيقى المفضل لديكِ؟” يسأل كارلوس.",
+       "lang": "ar"
       }
      ],
      "correct": "c",
@@ -616,7 +616,7 @@
    "LIDA Stories — Written by: Espen Stranger-Johannessen",
    "LIDA Stories — Illustrated by: Sara Rumen Krotev",
    "LIDA Stories — Read by: Pip Hardy",
-   "LIDA Stories — العربية translation: Zahraa",
+   "LIDA Stories — Arabic translation: Zahraa",
    "Ziman (otomatik ders düzeni)"
   ],
   "source": "https://lidastories.net/uk/stories/en/0024/",

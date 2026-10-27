@@ -594,35 +594,35 @@
     },
     {
      "id": "a1-lida-s0018.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "ar": "استمع. أي صفحة هذه؟"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "He eats rice every day.",
       "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
      },
      "options": [
       {
        "id": "a",
-       "text": "She does not eat meat. She is a vegetarian.",
-       "lang": "en",
+       "text": "هي لا تأكل اللحوم. إنها نباتية.",
+       "lang": "ar",
        "why": {
-        "ar": "معنى هذه الصفحة: 'هي لا تأكل اللحوم. إنها نباتية.'"
+        "ar": "هذا معنى صفحة أخرى: 'She does not eat meat. She is a vegetarian.'"
        }
       },
       {
        "id": "b",
-       "text": "He eats rice every day.",
-       "lang": "en"
+       "text": "هو يأكل الأرز كل يوم.",
+       "lang": "ar"
       },
       {
        "id": "c",
-       "text": "He is eating pizza. It is tasty.",
-       "lang": "en",
+       "text": "هو يتناول البيتزا. إنها لذيذة.",
+       "lang": "ar",
        "why": {
-        "ar": "معنى هذه الصفحة: 'هو يتناول البيتزا. إنها لذيذة.'"
+        "ar": "هذا معنى صفحة أخرى: 'He is eating pizza. It is tasty.'"
        }
       }
      ],
@@ -655,7 +655,7 @@
    "LIDA Stories — Written by: Espen Stranger-Johannessen",
    "LIDA Stories — Illustrated by: Sara Sahar Haidari",
    "LIDA Stories — Read by: Pip Hardy",
-   "LIDA Stories — العربية translation: Zahraa",
+   "LIDA Stories — Arabic translation: Zahraa",
    "Ziman (otomatik ders düzeni)"
   ],
   "source": "https://lidastories.net/uk/stories/en/0018/",

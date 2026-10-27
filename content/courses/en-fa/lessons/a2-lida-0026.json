@@ -529,35 +529,35 @@
     },
     {
      "id": "a2-lida-s0026.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "«من مشتاقانه منتظر بهارم، اما تابستون رو ترجیح میدم، زمانی که هوا خوب و گرمه.»",
       "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "«به اون ابرهای تیره نگاه کن. فردا بارون میاد. وزش باد هم خیلی شدید خواهد بود. شاید هم طوفان بشه.»",
-       "lang": "fa",
+       "text": "“Look at those dark clouds. Tomorrow it will rain. It will be very windy too. Perhaps there will be a storm.”",
+       "lang": "en",
        "why": {
-        "en": "That page means: '“Look at those dark clouds. Tomorrow it will rain. It will be very windy too. Perhaps there will be a storm.”'"
+        "en": "That is the meaning of another page: '«به اون ابرهای تیره نگاه کن. فردا بارون میاد. وزش باد هم خیلی شدید خواهد بود. شاید هم طوفان بشه.»'"
        }
       },
       {
        "id": "b",
-       "text": "«من مشتاقانه منتظر بهارم، اما تابستون رو ترجیح میدم، زمانی که هوا خوب و گرمه.»",
-       "lang": "fa"
+       "text": "“I’m looking forward to spring, but I prefer summer, when it’s nice and warm.”",
+       "lang": "en"
       },
       {
        "id": "c",
-       "text": "«نُه درجه است. هنوز پاییزه، اما به زودی زمستون میشه.»",
-       "lang": "fa",
+       "text": "“It’s nine degrees. It’s still autumn, but soon it will be winter.”",
+       "lang": "en",
        "why": {
-        "en": "That page means: '“It’s nine degrees. It’s still autumn, but soon it will be winter.”'"
+        "en": "That is the meaning of another page: '«نُه درجه است. هنوز پاییزه، اما به زودی زمستون میشه.»'"
        }
       }
      ],

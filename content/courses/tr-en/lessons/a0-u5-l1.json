@@ -1,0 +1,558 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a0.u5.l1",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "tr": "Days: haftanın günleri"
+ },
+ "objective": {
+  "tr": "Haftanın günlerini söylemek; günlerin büyük harfle yazıldığını ve on ile kullanıldığını öğrenmek (on Monday); today, tomorrow, yesterday."
+ },
+ "outcomes": [
+  {
+   "tr": "Haftanın yedi gününü sırayla sayarım."
+  },
+  {
+   "tr": "on Monday (pazartesi günü) derim."
+  },
+  {
+   "tr": "Today is Friday. Tomorrow is Saturday. derim."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-en.a0.u4.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.monday",
+  "en.tuesday",
+  "en.wednesday",
+  "en.thursday",
+  "en.friday",
+  "en.saturday",
+  "en.sunday",
+  "en.today",
+  "en.tomorrow",
+  "en.yesterday"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "I'm hungry / thirsty."
+    },
+    {
+     "tr": "th: thursday (/θ/)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Günler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Monday (pazartesi), Tuesday (salı), Wednesday (çarşamba), Thursday (perşembe), Friday (cuma), Saturday (cumartesi), Sunday (pazar)."
+    },
+    {
+     "tr": "Gün adları İngilizcede hep büyük harfle başlar. \"Pazartesi günü\" için on kullanılır: on Monday. Her pazartesi: on Mondays."
+    },
+    {
+     "tr": "Wednesday 'Venzdey' değil 'Uenzdey' okunur: ilk d okunmaz, w sesi! today (bugün), tomorrow (yarın), yesterday (dün)."
+    }
+   ],
+   "callout": {
+    "tr": "Türkçede gün adları küçük harfle yazılır (pazartesi); İngilizcede büyük harf zorunlu: Monday."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Günler"
+   },
+   "words": [
+    {
+     "entryId": "en.monday"
+    },
+    {
+     "entryId": "en.tuesday"
+    },
+    {
+     "entryId": "en.wednesday"
+    },
+    {
+     "entryId": "en.thursday"
+    },
+    {
+     "entryId": "en.friday"
+    },
+    {
+     "entryId": "en.saturday"
+    },
+    {
+     "entryId": "en.sunday"
+    },
+    {
+     "entryId": "en.today"
+    },
+    {
+     "entryId": "en.tomorrow"
+    },
+    {
+     "entryId": "en.yesterday"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "tren.u5l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Today is Friday."
+      }
+     ],
+     "translations": {
+      "tr": "Bugün cuma."
+     }
+    },
+    {
+     "id": "tren.u5l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Tomorrow is Saturday."
+      }
+     ],
+     "translations": {
+      "tr": "Yarın cumartesi."
+     }
+    },
+    {
+     "id": "tren.u5l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I work on Monday."
+      }
+     ],
+     "translations": {
+      "tr": "Pazartesi günü çalışıyorum."
+     },
+     "note": {
+      "tr": "Gün adıyla on: on Monday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "tren.u5l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangisi?"
+     },
+     "audio": {
+      "text": "Thursday",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Thursday",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Tuesday",
+       "lang": "en",
+       "why": {
+        "tr": "Tuesday = salı; t ile başlar."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Saturday",
+       "lang": "en",
+       "why": {
+        "tr": "Saturday = cumartesi."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Thursday = perşembe; th /θ/."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "tren.u5l1.read",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "tr": "'Wednesday' hangi gün?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "çarşamba",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "salı",
+       "lang": "tr",
+       "why": {
+        "tr": "salı = Tuesday."
+       }
+      },
+      {
+       "id": "c",
+       "text": "perşembe",
+       "lang": "tr",
+       "why": {
+        "tr": "perşembe = Thursday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Wednesday = çarşamba."
+     },
+     "stimulus": {
+      "text": "Wednesday",
+      "lang": "en"
+     }
+    },
+    {
+     "id": "tren.u5l1.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "'Bugün pazar.' cümlesini kur."
+     },
+     "tiles": [
+      "Today",
+      "is",
+      "Sunday.",
+      "on"
+     ],
+     "answers": [
+      [
+       "Today",
+       "is",
+       "Sunday."
+      ]
+     ],
+     "explanation": {
+      "tr": "Today is Sunday."
+     },
+     "stimulus": {
+      "text": "Bugün pazar.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Bugünü, yarını ve dünü söyle."
+   },
+   "prompts": [
+    {
+     "text": "Today is Monday.",
+     "lang": "en",
+     "translation": {
+      "tr": "Bugün pazartesi."
+     }
+    },
+    {
+     "text": "Yesterday was Sunday.",
+     "lang": "en",
+     "translation": {
+      "tr": "Dün pazardı."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden İngilizceye"
+   },
+   "exercises": [
+    {
+     "id": "tren.u5l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'cuma'"
+     },
+     "answers": [
+      "Friday"
+     ],
+     "nearMisses": [
+      {
+       "answer": "friday",
+       "why": {
+        "tr": "Gün adları büyük harfle yazılır: Friday."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "tr": "cuma = Friday (büyük harfle)."
+     },
+     "stimulus": {
+      "text": "cuma",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizceden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "tren.u5l1.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Monday",
+        "lang": "en"
+       },
+       "right": {
+        "text": "pazartesi",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "Sunday",
+        "lang": "en"
+       },
+       "right": {
+        "text": "pazar",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "today",
+        "lang": "en"
+       },
+       "right": {
+        "text": "bugün",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "tomorrow",
+        "lang": "en"
+       },
+       "right": {
+        "text": "yarın",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "Monday = pazartesi, Sunday = pazar, today = bugün, tomorrow = yarın."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.u5l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'Salı günü' hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "on Tuesday",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "in Tuesday",
+       "lang": "en",
+       "why": {
+        "tr": "Gün adıyla on kullanılır."
+       }
+      },
+      {
+       "id": "c",
+       "text": "at tuesday",
+       "lang": "en",
+       "why": {
+        "tr": "on ve büyük harf: on Tuesday."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "on Tuesday."
+     }
+    },
+    {
+     "id": "tren.u5l1.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangisi?"
+     },
+     "audio": {
+      "text": "yesterday",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yesterday",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "today",
+       "lang": "en",
+       "why": {
+        "tr": "today = bugün."
+       }
+      },
+      {
+       "id": "c",
+       "text": "tomorrow",
+       "lang": "en",
+       "why": {
+        "tr": "tomorrow = yarın."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "yesterday = dün."
+     }
+    },
+    {
+     "id": "tren.u5l1.a3",
+     "type": "true_false",
+     "skill": "reading",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "İngilizcede gün adları küçük harfle yazılır."
+     },
+     "answer": false,
+     "explanation": {
+      "tr": "Yanlış: Monday, Tuesday … büyük harfle."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Monday … Sunday (büyük harfle)."
+    },
+    {
+     "tr": "on Monday = pazartesi günü."
+    },
+    {
+     "tr": "yesterday – today – tomorrow."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe açıklamalar ve İngilizce telaffuz tarifleri (IPA, Türkçe yaklaşık karşılıklar) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

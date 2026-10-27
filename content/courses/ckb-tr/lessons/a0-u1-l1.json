@@ -1,0 +1,817 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-tr.a0.u1.l1",
+ "courseId": "ckb-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ckb": "هەشت بزوێن و پیتە ناسراوەکان",
+  "en": "Eight vowels and familiar letters"
+ },
+ "objective": {
+  "ckb": "خوێندنەوەی تورکی لە چەپەوە بۆ ڕاست؛ هەشت بزوێن کە هەمیشە دەنووسرێن؛ ئەو پیتانەی لە کوردیشدا هەن (پ چ ژ گ ش)؛ و وشە هاوبەشەکانی کوردی و تورکی (çay، pencere، peynir).",
+  "en": "LTR; eight written vowels; p ç j g ş; Persian words in Turkish."
+ },
+ "outcomes": [
+  {
+   "ckb": "دەزانم تورکی هەموو بزوێنەکان دەنووسێت: a e ı i o ö u ü.",
+   "en": "I know the eight vowels."
+  },
+  {
+   "ckb": "ç = چ، ş = ش، j = ژ، c = ج دەناسمەوە.",
+   "en": "I know the special consonants."
+  },
+  {
+   "ckb": "دەخوێنمەوە: çay، pencere، peynir، göz، süt.",
+   "en": "I read first words."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [],
+ "targetLetters": [
+  "tr-a",
+  "tr-e",
+  "tr-idotless",
+  "tr-i",
+  "tr-o",
+  "tr-oe",
+  "tr-u",
+  "tr-ue",
+  "tr-p",
+  "tr-cc",
+  "tr-c",
+  "tr-ss",
+  "tr-j",
+  "tr-g",
+  "tr-gg",
+  "tr-v"
+ ],
+ "targetWords": [
+  "tr.cay",
+  "tr.pencere",
+  "tr.peynir",
+  "tr.goz",
+  "tr.sut",
+  "tr.kiz",
+  "tr.gun",
+  "tr.dag"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "ئەوەی پێشتر دەیزانیت",
+    "en": "What you already know"
+   },
+   "points": [
+    {
+     "ckb": "تورکی و کوردی زۆر وشەی هاوبەشیان هەیە: çay (چا)، pencere (پەنجەرە)، peynir (پەنیر)، hafta (هەفتە)، dost (دۆست).",
+     "en": "Persian words in Turkish."
+    },
+    {
+     "ckb": "کوردیش هەندێک وشەی تورکی بەکاردێنێت: ئۆدە (oda)، خانم (hanım)، قاشوقە (kaşık)، ئاغا (ağa).",
+     "en": "Turkish words in Persian."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "بزوێنەکان دەنووسرێن",
+    "en": "Vowels are written"
+   },
+   "paragraphs": [
+    {
+     "ckb": "تورکی لە ساڵی ١٩٢٨ەوە بە پیتی لاتینی و لە چەپەوە بۆ ڕاست دەنووسرێت. کوردی سۆرانی زۆربەی بزوێنەکان دەنووسێت (ا، ە، ێ، ۆ، و، ی)، بەڵام بزرۆکە (ئەو «ی»ـیە کورتەی لە «دڵ»دا) نانووسرێت؛ لە تورکیدا هەر هەشت بزوێن هەمیشە دەنووسرێن: a e ı i o ö u ü.",
+     "en": "Latin script; all eight vowels written."
+    },
+    {
+     "ckb": "a ی تورکی کورتە: dağ. e وەک «ە»، i وەک «ی»یەکی کورت، o وەک «ۆ»، u وەک «و». ı (بێ خاڵ) زۆر نزیکە لە بزرۆکەی کوردی! ö و ü لە سۆرانیدا نین: ö وەک «ە» بە لێوی خڕ، ü وەک «ی» بە لێوی خڕ.",
+     "en": "Vowel correspondences."
+    },
+    {
+     "ckb": "هەواڵی خۆش: پ، چ، ژ، گ لە کوردیدا هەن؛ کەواتە p، ç (چ)، j (ژ) و g (گ) بۆت ئاسانن. c = ج، ş = ش، v = ڤ. ğ (یومۆشاک گ) نزیکەی ناخوێنرێتەوە و بزوێنی پێش خۆی درێژ دەکاتەوە: dağ = «داا». ئاگاداربە: ğ وەک «غ»ی کوردی نییە.",
+     "en": "p ç j g are easy for Persian speakers."
+    }
+   ],
+   "callout": {
+    "ckb": "çay = چا · pencere = پەنجەرە · peynir = پەنیر",
+    "en": "shared words"
+   }
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "slot": "interactive",
+   "title": {
+    "ckb": "پیتەکان",
+    "en": "Letters"
+   },
+   "letters": [
+    {
+     "letterId": "tr-a",
+     "relation": "different",
+     "note": {
+      "ckb": "a ی کورت: dağ.",
+      "en": "short a"
+     },
+     "words": [
+      "tr.dag"
+     ]
+    },
+    {
+     "letterId": "tr-e",
+     "relation": "similar",
+     "note": {
+      "ckb": "وەک «ە»: pencere.",
+      "en": "like e"
+     },
+     "words": [
+      "tr.pencere"
+     ]
+    },
+    {
+     "letterId": "tr-idotless",
+     "relation": "different",
+     "note": {
+      "ckb": "بێ خاڵ؛ نزیک لە بزرۆکەی کوردی (وەک «دڵ»): kız.",
+      "en": "new vowel"
+     },
+     "words": [
+      "tr.kiz"
+     ]
+    },
+    {
+     "letterId": "tr-i",
+     "relation": "same",
+     "note": {
+      "ckb": "وەک «ی»یەکی کورت: peynir.",
+      "en": "like i"
+     },
+     "words": [
+      "tr.peynir"
+     ]
+    },
+    {
+     "letterId": "tr-o",
+     "relation": "same",
+     "note": {
+      "ckb": "وەک «ۆ».",
+      "en": "like o"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-oe",
+     "relation": "different",
+     "note": {
+      "ckb": "«ە» بە لێوی خڕ: göz.",
+      "en": "rounded e"
+     },
+     "words": [
+      "tr.goz"
+     ]
+    },
+    {
+     "letterId": "tr-u",
+     "relation": "same",
+     "note": {
+      "ckb": "وەک «و».",
+      "en": "like u"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-ue",
+     "relation": "different",
+     "note": {
+      "ckb": "«ی» بە لێوی خڕ: süt، gün.",
+      "en": "rounded i"
+     },
+     "words": [
+      "tr.sut",
+      "tr.gun"
+     ]
+    },
+    {
+     "letterId": "tr-p",
+     "relation": "same",
+     "note": {
+      "ckb": "پ: pencere، peynir.",
+      "en": "پ"
+     },
+     "words": [
+      "tr.pencere",
+      "tr.peynir"
+     ]
+    },
+    {
+     "letterId": "tr-cc",
+     "relation": "same",
+     "note": {
+      "ckb": "چ: çay.",
+      "en": "چ"
+     },
+     "words": [
+      "tr.cay"
+     ]
+    },
+    {
+     "letterId": "tr-c",
+     "relation": "same",
+     "note": {
+      "ckb": "ج (نەک چ!): cam.",
+      "en": "ج"
+     },
+     "words": [
+      "tr.pencere"
+     ]
+    },
+    {
+     "letterId": "tr-ss",
+     "relation": "same",
+     "note": {
+      "ckb": "ش.",
+      "en": "ش"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-j",
+     "relation": "same",
+     "note": {
+      "ckb": "ژ، دەگمەنە: jilet.",
+      "en": "ژ"
+     },
+     "words": []
+    },
+    {
+     "letterId": "tr-g",
+     "relation": "same",
+     "note": {
+      "ckb": "گ: göz، gün.",
+      "en": "گ"
+     },
+     "words": [
+      "tr.goz",
+      "tr.gun"
+     ]
+    },
+    {
+     "letterId": "tr-gg",
+     "relation": "different",
+     "note": {
+      "ckb": "نزیکەی ناخوێنرێتەوە؛ بزوێنی پێشوو درێژ دەکاتەوە: dağ.",
+      "en": "soft g"
+     },
+     "words": [
+      "tr.dag"
+     ]
+    },
+    {
+     "letterId": "tr-v",
+     "relation": "same",
+     "note": {
+      "ckb": "ڤ (v).",
+      "en": "و"
+     },
+     "words": []
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "یەکەم وشەکان",
+    "en": "First words"
+   },
+   "words": [
+    {
+     "entryId": "tr.cay",
+     "note": {
+      "ckb": "هەمان وشەی کوردی.",
+      "en": "Same word."
+     }
+    },
+    {
+     "entryId": "tr.pencere",
+     "note": {
+      "ckb": "هەمان وشەی کوردی.",
+      "en": "Same word."
+     }
+    },
+    {
+     "entryId": "tr.peynir",
+     "note": {
+      "ckb": "هەمان وشەی کوردی.",
+      "en": "Same word."
+     }
+    },
+    {
+     "entryId": "tr.goz"
+    },
+    {
+     "entryId": "tr.sut"
+    },
+    {
+     "entryId": "tr.kiz"
+    },
+    {
+     "entryId": "tr.gun"
+    },
+    {
+     "entryId": "tr.dag"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ft1.listen.kiz",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام نووسین دروستە؟",
+      "en": "Listen. Which spelling?"
+     },
+     "audio": {
+      "text": "kız",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kız",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kiz",
+       "lang": "tr",
+       "why": {
+        "ckb": "ı ی بێ خاڵت بیست، نەک i.",
+        "en": "You heard ı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "köz",
+       "lang": "tr",
+       "why": {
+        "ckb": "ö خڕە؛ تۆ ı ت بیست.",
+        "en": "ö is rounded."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "kız = کچ.",
+      "en": "kız = girl."
+     }
+    },
+    {
+     "id": "ft1.listen.dag",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشەیە؟",
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "dağ",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dağ",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "dak",
+       "lang": "tr",
+       "why": {
+        "ckb": "ğ وەک k نییە؛ نزیکەی ناخوێنرێتەوە.",
+        "en": "ğ is not k."
+       }
+      },
+      {
+       "id": "c",
+       "text": "daş",
+       "lang": "tr",
+       "why": {
+        "ckb": "ş = ش.",
+        "en": "ş."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "dağ = چیا.",
+      "en": "mountain."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ft1.read.c",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ckb": "c لە تورکیدا کام دەنگە؟",
+      "en": "What sound is Turkish c?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ج",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "چ",
+       "lang": "ckb",
+       "why": {
+        "ckb": "چ = ç (بە کلک).",
+        "en": "ç."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ک",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ک = k.",
+        "en": "k."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "c = ج.",
+      "en": "c = j."
+     }
+    },
+    {
+     "id": "ft1.read.a",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ckb": "a لە dağ دا چۆنە؟",
+      "en": "How is a in dağ?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کورت، وەک «ا»ی کورت",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "درێژ، وەک «ا»ی کوردی",
+       "lang": "ckb",
+       "why": {
+        "ckb": "a ی تورکی کورتە.",
+        "en": "Short."
+       }
+      },
+      {
+       "id": "c",
+       "text": "وەک «ە»",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەوە e یە.",
+        "en": "That is e."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "a ی کورت.",
+      "en": "short a."
+     }
+    },
+    {
+     "id": "ft1.build.cay",
+     "type": "build",
+     "skill": "writing",
+     "unit": "letters",
+     "lang": "tr",
+     "prompt": {
+      "ckb": "بنووسە: çay (چا).",
+      "en": "Write çay."
+     },
+     "tiles": [
+      "y",
+      "a",
+      "ç",
+      "c",
+      "i"
+     ],
+     "answers": [
+      [
+       "ç",
+       "a",
+       "y"
+      ]
+     ],
+     "explanation": {
+      "ckb": "ç + a + y؛ c ی بێ کلک = ج.",
+      "en": "ç + a + y."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ckb": "گوێ بگرە، دەنگی خۆت تۆمار بکە و بەراوردی بکە.",
+    "en": "Listen, record, compare."
+   },
+   "prompts": [
+    {
+     "text": "çay, pencere, peynir, göz, süt",
+     "lang": "tr",
+     "translation": {
+      "ckb": "چا، پەنجەرە، پەنیر، چاو، شیر",
+      "en": "tea, window, cheese, eye, milk"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "کوردی بۆ تورکی",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ft1.tt.window",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ckb": "بە تورکی بنووسە: «پەنجەرە».",
+      "en": "Write 'window'."
+     },
+     "answers": [
+      "pencere"
+     ],
+     "nearMisses": [
+      {
+       "answer": "pençere",
+       "why": {
+        "ckb": "«ج» = c (بێ کلک): pencere."
+       }
+      }
+     ],
+     "keyboard": [
+      "ç"
+     ],
+     "explanation": {
+      "ckb": "pencere — هەمان پەنجەرە.",
+      "en": "pencere."
+     },
+     "stimulus": {
+      "text": "پەنجەرە",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "تورکی بۆ کوردی",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "ft1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "göz",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "چاو",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "süt",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "شیر",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "gün",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ڕۆژ",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "dağ",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "چیا",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "göz، süt، gün، dağ.",
+      "en": "eye, milk, day, mountain."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ft1.a.vowels",
+     "type": "multiple_choice",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ckb": "تورکی چەند بزوێنی هەیە؟",
+      "en": "How many vowels?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هەشت",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "شەش",
+       "lang": "ckb",
+       "why": {
+        "ckb": "بیر لە بزوێنە نووسراوەکانی کوردی بکەرەوە؛ تورکی هەشتی هەیە.",
+        "en": "Persian has six."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سێ",
+       "lang": "ckb",
+       "why": {
+        "ckb": "نەخێر.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "a e ı i o ö u ü.",
+      "en": "eight."
+     }
+    },
+    {
+     "id": "ft1.a.gg",
+     "type": "true_false",
+     "skill": "letter_recognition",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ckb": "ğ وەک «غ»ی کوردی دەخوێنرێتەوە.",
+      "en": "ğ is pronounced like Persian غ."
+     },
+     "answer": false,
+     "explanation": {
+      "ckb": "هەڵەیە: نزیکەی ناخوێنرێتەوە.",
+      "en": "False."
+     }
+    },
+    {
+     "id": "ft1.a.cheese",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ckb": "بە تورکی بنووسە: «پەنیر».",
+      "en": "Write 'cheese'."
+     },
+     "answers": [
+      "peynir"
+     ],
+     "nearMisses": [
+      {
+       "answer": "panir",
+       "why": {
+        "ckb": "لە تورکیدا: peynir."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "peynir.",
+      "en": "peynir."
+     },
+     "stimulus": {
+      "text": "پەنیر",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ckb": "هەشت بزوێن هەمیشە دەنووسرێن: a e ı i o ö u ü.",
+     "en": "eight vowels"
+    },
+    {
+     "ckb": "ç = چ · c = ج · ş = ش · j = ژ · g = گ · ğ نزیکەی بێدەنگ",
+     "en": "consonants"
+    },
+    {
+     "ckb": "çay، pencere، peynir — وشە هاوبەشەکان",
+     "en": "shared words"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Farsça kursunun (fa-tr) ders yapısı ve Türkçe içeriği temel alındı; açıklamalar Soranî konuşan öğrenciye göre yeniden yazıldı (ortak kelimeler, ح/ع/ق/غ sesleri, bizroke ≈ ı, Soranî ekleri). Soranî metinler bir Soranî öğretmenince, Türkçe–Kürtçe karşılaştırmalar bir Türkçe öğretmenince gözden geçirilmeli."
+ }
+}

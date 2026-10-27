@@ -590,35 +590,35 @@
     },
     {
      "id": "a1-lida-s0003.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "“تکایه‌ ده‌توانم ئه‌وه‌یان ببینم؟”",
       "lang": "ckb"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "“تکایه‌ ده‌توانم ئه‌وه‌یان ببینم؟”",
-       "lang": "ckb"
+       "text": "“Could I see that one, please?”",
+       "lang": "en"
       },
       {
        "id": "b",
-       "text": "“فه‌رموو.”",
-       "lang": "ckb",
+       "text": "“Here you are.”",
+       "lang": "en",
        "why": {
-        "en": "That page means: '“Here you are.”'"
+        "en": "That is the meaning of another page: '“فه‌رموو.”'"
        }
       },
       {
        "id": "c",
-       "text": "“ئه‌و دانه‌یه‌م ده‌وێت، تکایه‌.”",
-       "lang": "ckb",
+       "text": "“I would like that one, please.”",
+       "lang": "en",
        "why": {
-        "en": "That page means: '“I would like that one, please.”'"
+        "en": "That is the meaning of another page: '“ئه‌و دانه‌یه‌م ده‌وێت، تکایه‌.”'"
        }
       }
      ],

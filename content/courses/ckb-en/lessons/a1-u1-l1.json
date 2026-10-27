@@ -1,0 +1,555 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-en.a1.u1.l1",
+ "courseId": "ckb-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ckb": "I work, she works: ڕانەبردووی سادە (Present Simple)"
+ },
+ "objective": {
+  "ckb": "Present Simple بۆ خووەکان؛ -s بۆ he/she/it؛ نەرێ بە don't / doesn't."
+ },
+ "outcomes": [
+  {
+   "ckb": "I work, you work, he works …"
+  },
+  {
+   "ckb": "-s بۆ he/she/it لەبیر ناکەم."
+  },
+  {
+   "ckb": "I don't work. She doesn't work."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "ckb-en.a0.u5.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.work",
+  "en.read",
+  "en.write",
+  "en.eat",
+  "en.drink",
+  "en.go",
+  "en.dont",
+  "en.student",
+  "en.teacher"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "What time is it?"
+    },
+    {
+     "ckb": "he / she."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "ڕانەبردوو"
+   },
+   "paragraphs": [
+    {
+     "ckb": "سۆرانی بە پێشگری «دە-» و پاشگری کەس دەگۆڕێت (کار دەکەم، کار دەکەیت، کار دەکات). ئینگلیزی نزیکەی پاشگری نییە: I work, you work, we work, they work."
+    },
+    {
+     "ckb": "تەنیا بۆ he/she/it -s زیاد دەبێت: he works، she reads. ئەوانەی بە -sh، -ch، -o کۆتایی دێن -es: he goes."
+    },
+    {
+     "ckb": "نەرێ: سۆرانی «نا-» (کار ناکەم)؛ ئینگلیزی don't + کردار (I don't work)؛ بۆ he/she/it ‏doesn't + کرداری سادە."
+    },
+    {
+     "ckb": "ڕیز: سۆرانی کردار لە کۆتایی (من هەموو ڕۆژێک چا دەخۆمەوە)؛ ئینگلیزی بکەر + کردار + بەرکار: I drink tea every day."
+    }
+   ],
+   "callout": {
+    "ckb": "هەڵە: «She work.» یان «She doesn't works.» دروست: She works. / She doesn't work."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "کردارەکان"
+   },
+   "words": [
+    {
+     "entryId": "en.work"
+    },
+    {
+     "entryId": "en.read"
+    },
+    {
+     "entryId": "en.write"
+    },
+    {
+     "entryId": "en.eat"
+    },
+    {
+     "entryId": "en.drink"
+    },
+    {
+     "entryId": "en.go"
+    },
+    {
+     "entryId": "en.dont"
+    },
+    {
+     "entryId": "en.student"
+    },
+    {
+     "entryId": "en.teacher"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "نموونەکان"
+   },
+   "sentences": [
+    {
+     "id": "ckben.a1u1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I drink tea every morning."
+      }
+     ],
+     "translations": {
+      "ckb": "هەموو بەیانییەک چا دەخۆمەوە."
+     }
+    },
+    {
+     "id": "ckben.a1u1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "She works in a school."
+      }
+     ],
+     "translations": {
+      "ckb": "ئەو (ئافرەت) لە قوتابخانەیەک کار دەکات."
+     }
+    },
+    {
+     "id": "ckben.a1u1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "He doesn't eat meat."
+      }
+     ],
+     "translations": {
+      "ckb": "ئەو (پیاو) گۆشت ناخوات."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "ckben.a1u1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کامەیە؟"
+     },
+     "audio": {
+      "text": "She reads every day.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "She reads every day.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "She read every day.",
+       "lang": "en",
+       "why": {
+        "ckb": "reads بە -s."
+       }
+      },
+      {
+       "id": "c",
+       "text": "She doesn't read every day.",
+       "lang": "en",
+       "why": {
+        "ckb": "doesn't نەبوو."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "هەموو ڕۆژێک دەخوێنێتەوە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "ckben.a1u1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«ئەو (پیاو) کار دەکات.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "He works.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "He work.",
+       "lang": "en",
+       "why": {
+        "ckb": "-s."
+       }
+      },
+      {
+       "id": "c",
+       "text": "She works.",
+       "lang": "en",
+       "why": {
+        "ckb": "she بۆ ئافرەتە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "He works."
+     }
+    },
+    {
+     "id": "ckben.a1u1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ckb": "«من گۆشت ناخۆم.» دروست بکە."
+     },
+     "tiles": [
+      "I",
+      "don't",
+      "eat",
+      "meat.",
+      "doesn't"
+     ],
+     "answers": [
+      [
+       "I",
+       "don't",
+       "eat",
+       "meat."
+      ]
+     ],
+     "explanation": {
+      "ckb": "I don't eat meat."
+     },
+     "stimulus": {
+      "text": "من گۆشت ناخۆم.",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "سێ کار بڵێ کە هەموو ڕۆژێک دەیکەیت."
+   },
+   "prompts": [
+    {
+     "text": "I drink tea every morning.",
+     "lang": "en",
+     "translation": {
+      "ckb": "هەموو بەیانییەک چا دەخۆمەوە."
+     }
+    },
+    {
+     "text": "I go to work on Monday.",
+     "lang": "en",
+     "translation": {
+      "ckb": "دووشەممە دەچمە سەر کار."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە کوردییەوە بۆ ئینگلیزی"
+   },
+   "exercises": [
+    {
+     "id": "ckben.a1u1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ckb": "«ئەو (ئافرەت) دەخوێنێتەوە.»"
+     },
+     "answers": [
+      "She reads.",
+      "She reads"
+     ],
+     "nearMisses": [
+      {
+       "answer": "She read.",
+       "why": {
+        "ckb": "-s."
+       }
+      },
+      {
+       "answer": "He reads.",
+       "why": {
+        "ckb": "she."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "She reads."
+     },
+     "stimulus": {
+      "text": "ئەو (ئافرەت) دەخوێنێتەوە.",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە ئینگلیزییەوە بۆ کوردی"
+   },
+   "exercises": [
+    {
+     "id": "ckben.a1u1.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "I work",
+        "lang": "en"
+       },
+       "right": {
+        "text": "کار دەکەم",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "he works",
+        "lang": "en"
+       },
+       "right": {
+        "text": "کار دەکات",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "I don't work",
+        "lang": "en"
+       },
+       "right": {
+        "text": "کار ناکەم",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "she doesn't work",
+        "lang": "en"
+       },
+       "right": {
+        "text": "کار ناکات",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "work / works / don't / doesn't."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ckben.a1u1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "کامەیان دروستە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "She doesn't drink milk.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "She don't drink milk.",
+       "lang": "en",
+       "why": {
+        "ckb": "doesn't."
+       }
+      },
+      {
+       "id": "c",
+       "text": "She doesn't drinks milk.",
+       "lang": "en",
+       "why": {
+        "ckb": "کرداری سادە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "She doesn't drink milk."
+     }
+    },
+    {
+     "id": "ckben.a1u1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "'go' لەگەڵ he؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "goes",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "gos",
+       "lang": "en",
+       "why": {
+        "ckb": "-es."
+       }
+      },
+      {
+       "id": "c",
+       "text": "go",
+       "lang": "en",
+       "why": {
+        "ckb": "-s/-es."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "he goes."
+     }
+    },
+    {
+     "id": "ckben.a1u1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟"
+     },
+     "statement": {
+      "ckb": "لە ئینگلیزیدا هەر کەسێک پاشگری جیای هەیە وەک کوردی."
+     },
+     "answer": false,
+     "explanation": {
+      "ckb": "هەڵەیە: تەنیا he/she/it ‏-s."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە"
+   },
+   "points": [
+    {
+     "ckb": "I/you/we/they work؛ he/she/it works."
+    },
+    {
+     "ckb": "don't / doesn't + کرداری سادە."
+    },
+    {
+     "ckb": "بکەر + کردار + بەرکار."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Soranî açıklamalar (yazım, terimler) bir Soranî öğretmenince; İngilizce telaffuz tarifleri ve Soranî karşılaştırmalar bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

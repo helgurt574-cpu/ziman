@@ -541,36 +541,36 @@
     },
     {
      "id": "b2-lida-s0028.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "عندما دخلت يوليا إلى غرفة العناية المشددة في المشفى بسبب كسر في يدها، أخبروها بأن العنف المنزلي يعدّ جريمة في البرتغال، وقالوا لها بأن عليها أن تخبر الشرطة.",
       "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "ذهبت يوليا الى مأوى للنساء، حيث شعرت بأمانٍ لم تشهد مثله منذ زمن بعيد، فهي لم تشعر بهذا الأمان منذ أن كانت تستيقظ على اصوات العصافير في الصباح.",
-       "lang": "ar",
+       "text": "Yulia went to a women’s shelter, where she felt safer than she had in a long time. She had not felt like that since she was woken up by the sound of birds in the morning.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'Yulia went to a women’s shelter, where she felt safer than she had in a long time. She had not felt like that since she was woken up by the sound of birds in the morning.'"
+        "en": "That is the meaning of another page: 'ذهبت يوليا الى مأوى للنساء، حيث شعرت بأمانٍ لم تشهد مثله منذ زمن بعيد، فهي لم تشعر بهذا الأمان منذ أن كانت تستيقظ على اصوات العصافير في الصباح.'"
        }
       },
       {
        "id": "b",
-       "text": "يوليا كانت متعبة، ولم تكن ترغب بأن تكبر ابنتُها وهي تشاهد العنف في المنزل كل يوم. أدركت يوليا ان سوء المعاملة سيبقى موجوداً مهما حاولت من حلول لمعالجته.",
-       "lang": "ar",
+       "text": "Yulia was exhausted and did not want her little daughter to grow up in a home where she witnessed violence every day. Yulia realised that the signs of abuse had been there all along, even if it took many different forms.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'Yulia was exhausted and did not want her little daughter to grow up in a home where she witnessed violence every day. Yulia realised that the signs of abuse had been there all along, even if it took many different forms.'"
+        "en": "That is the meaning of another page: 'يوليا كانت متعبة، ولم تكن ترغب بأن تكبر ابنتُها وهي تشاهد العنف في المنزل كل يوم. أدركت يوليا ان سوء المعاملة سيبقى موجوداً مهما حاولت من حلول لمعالجته.'"
        }
       },
       {
        "id": "c",
-       "text": "عندما دخلت يوليا إلى غرفة العناية المشددة في المشفى بسبب كسر في يدها، أخبروها بأن العنف المنزلي يعدّ جريمة في البرتغال، وقالوا لها بأن عليها أن تخبر الشرطة.",
-       "lang": "ar"
+       "text": "When Yulia finally had to go to the emergency room in the hospital with a broken arm, they told her that domestic violence was a huge problem in Portugal. They also said that it was a crime and she should report it to the police.",
+       "lang": "en"
       }
      ],
      "correct": "c",

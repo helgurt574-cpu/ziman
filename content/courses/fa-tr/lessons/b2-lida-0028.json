@@ -541,35 +541,35 @@
     },
     {
      "id": "b2-lida-s0028.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "fa": "گوش کن. کدام صفحه است؟"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "Yulia kolu kırıldığı için acile gitmesi gerektiğinde ona aile içi şiddetin Portekiz’de büyük bir problem olduğunu söylediler. Hatta bunun bir suç olduğunu ve polise şikayet etmesi gerektiğini de belirttiler.",
       "lang": "tr"
+     },
+     "prompt": {
+      "fa": "معنی این چیست؟"
      },
      "options": [
       {
        "id": "a",
-       "text": "Yulia kolu kırıldığı için acile gitmesi gerektiğinde ona aile içi şiddetin Portekiz’de büyük bir problem olduğunu söylediler. Hatta bunun bir suç olduğunu ve polise şikayet etmesi gerektiğini de belirttiler.",
-       "lang": "tr"
+       "text": "وقتی بالاخره یولیا مجبور شد با دست شکسته به اورژانس بیمارستان بره، بهش گفتن که خشونت خانگی در پرتغال یه مسأله و مشکل بزرگه. اونها این رو هم گفتن که این یک جرمه و باید به پلیس گزارش بده.",
+       "lang": "fa"
       },
       {
        "id": "b",
-       "text": "Yulia çok yorulmuştu ve küçük kızının her gün şiddete tanık olduğu bir evde büyümesini istemiyordu. Yulia, birçok farklı şekilde de olsa istismar belirtilerinin başından beri var olduğunu fark etti.",
-       "lang": "tr",
+       "text": "یولیا خسته شده بود و نمی خواست دختر کوچیکش تو خونه ای بزرگ بشه که هر روز شاهد خشونت باشه. یولیا متوجه شد که نشانه‌های سوءاستفاده و آزار و اذیت در تمام مدت وجود داشته، حتی اگر به شکل متفاوتی بوده.",
+       "lang": "fa",
        "why": {
-        "fa": "معنی این صفحه: 'یولیا خسته شده بود و نمی خواست دختر کوچیکش تو خونه ای بزرگ بشه که هر روز شاهد خشونت باشه. یولیا متوجه شد که نشانه‌های سوءاستفاده و آزار و اذیت در تمام مدت وجود داشته، حتی اگر به شکل متفاوتی بوده.'"
+        "fa": "این معنی صفحهٔ دیگری است: 'Yulia çok yorulmuştu ve küçük kızının her gün şiddete tanık olduğu bir evde büyümesini istemiyordu. Yulia, birçok farklı şekilde de olsa istismar belirtilerinin başından beri var olduğunu fark etti.'"
        }
       },
       {
        "id": "c",
-       "text": "Bir gün Yulia’ya bağırmaya başladı. Sonrasında onu itip kaktı. Bağırmaları ve ona vurmaları zaman geçtikçe arttı, özellikle içtiği zamanlarda çok kötü oluyordu. Yulia kendisi ve çocuğu için çok korkuyor ancak ne yapacağını bilemiyordu.",
-       "lang": "tr",
+       "text": "یک روز اون شروع کرد به داد زدن سر یولیا. بعد شروع به هل دادنش کرد. این وضع داد و فریاد و ضرب و شتم شروع به بیشتر و بدتر شدن کرد، مخصوصاً وقتی مست بود. یولیا برای خودش و دخترش می ترسید، اما نمی دانست چیکار می‌تونه بکنه.",
+       "lang": "fa",
        "why": {
-        "fa": "معنی این صفحه: 'یک روز اون شروع کرد به داد زدن سر یولیا. بعد شروع به هل دادنش کرد. این وضع داد و فریاد و ضرب و شتم شروع به بیشتر و بدتر شدن کرد، مخصوصاً وقتی مست بود. یولیا برای خودش و دخترش می ترسید، اما نمی دانست چیکار می‌تونه بکنه.'"
+        "fa": "این معنی صفحهٔ دیگری است: 'Bir gün Yulia’ya bağırmaya başladı. Sonrasında onu itip kaktı. Bağırmaları ve ona vurmaları zaman geçtikçe arttı, özellikle içtiği zamanlarda çok kötü oluyordu. Yulia kendisi ve çocuğu için çok korkuyor ancak ne yapacağını bilemiyordu.'"
        }
       }
      ],
@@ -603,7 +603,7 @@
    "LIDA Stories — Illustrated by: Vilius Aistis Vilimas",
    "LIDA Stories — Translated by: Elif İçel",
    "LIDA Stories — Read by: Reyhan Klç",
-   "LIDA Stories — فارسی translation: Sam Saf",
+   "LIDA Stories — Persian translation: Sam Saf",
    "Ziman (otomatik ders düzeni)"
   ],
   "source": "https://lidastories.net/uk/stories/tr/0028/",

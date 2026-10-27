@@ -555,35 +555,35 @@
     },
     {
      "id": "a2-lida-s0024.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "tr": "Dinle. Hangi sayfa?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "آنیتا میگه: «من از آهنگ‌ها و موسیقی‌های عاشقانه‌ای که من و خوشحال می‌کنه، خوشم میاد.»",
       "lang": "fa"
+     },
+     "prompt": {
+      "tr": "Bu ne demek?"
      },
      "options": [
       {
        "id": "a",
-       "text": "آنیتا میگه: «من از آهنگ‌ها و موسیقی‌های عاشقانه‌ای که من و خوشحال می‌کنه، خوشم میاد.»",
-       "lang": "fa"
+       "text": "Anita ise, “Romantik şarkıları ve beni mutlu eden müzikleri dinlemeyi seviyorum,” diye cevaplıyor.",
+       "lang": "tr"
       },
       {
        "id": "b",
-       "text": "شما چه نوع موسیقی دوست دارین؟",
-       "lang": "fa",
+       "text": "Sen hangi tür müzik dinlemeyi seversin?",
+       "lang": "tr",
        "why": {
-        "tr": "Bu sayfanın anlamı: 'Sen hangi tür müzik dinlemeyi seversin?'"
+        "tr": "Bu başka bir sayfanın anlamı: 'شما چه نوع موسیقی دوست دارین؟'"
        }
       },
       {
        "id": "c",
-       "text": "«من موسیقی غربی رو دوست دارم، اما موسیقی کشورم، اتیوپی را ترجیح می دم.»",
-       "lang": "fa",
+       "text": "“Batı müziği dinlemeyi seviyorum ama ülkem Etiyopya’ya ait müzikleri dinlemeyi tercih ediyorum.”",
+       "lang": "tr",
        "why": {
-        "tr": "Bu sayfanın anlamı: '“Batı müziği dinlemeyi seviyorum ama ülkem Etiyopya’ya ait müzikleri dinlemeyi tercih ediyorum.”'"
+        "tr": "Bu başka bir sayfanın anlamı: '«من موسیقی غربی رو دوست دارم، اما موسیقی کشورم، اتیوپی را ترجیح می دم.»'"
        }
       }
      ],
@@ -617,7 +617,7 @@
    "LIDA Stories — Illustrated by: Sara Rumen Krotev",
    "LIDA Stories — Translated by: Sam Saf",
    "LIDA Stories — Read by: Soheil Rezazadeh",
-   "LIDA Stories — Türkçe translation: Elif İçel",
+   "LIDA Stories — Turkish translation: Elif İçel",
    "Ziman (otomatik ders düzeni)"
   ],
   "source": "https://lidastories.net/uk/stories/fa/0024/",

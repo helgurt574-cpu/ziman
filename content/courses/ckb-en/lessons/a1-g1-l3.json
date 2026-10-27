@@ -1,0 +1,534 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-en.a1.g1.l3",
+ "courseId": "ckb-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ckb": "Questions: Do you…? Where…? پرسیار"
+ },
+ "objective": {
+  "ckb": "پرسیاری بەڵێ/نەخێر بە do/does/did و گۆڕینی ڕیزی is/are؛ وشەکانی پرسیار؛ وەڵامی کورت."
+ },
+ "outcomes": [
+  {
+   "ckb": "Do you work? — Yes, I do. / No, I don't."
+  },
+  {
+   "ckb": "Where do you live?"
+  },
+  {
+   "ckb": "دەزانم کوردی بە ئاواز یان «ئایا» دەپرسێت، ئینگلیزی بە do."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "ckb-en.a1.g1.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.what",
+  "en.where",
+  "en.when",
+  "en.who",
+  "en.why",
+  "en.do"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "Sit down! Don't go!"
+    },
+    {
+     "ckb": "I work, she works."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "پرسیار"
+   },
+   "paragraphs": [
+    {
+     "ckb": "سۆرانی پرسیاری بەڵێ/نەخێر بە ئاوازی دەنگ (کار دەکەیت؟) یان «ئایا» دروست دەکات. ئینگلیزی: لەگەڵ am/is/are بکەر و کردار جێگۆڕکێ دەکەن: You are tired. → Are you tired?"
+    },
+    {
+     "ckb": "لەگەڵ کردارەکانی تر do/does (ڕابردوو did) دێتە سەرەتا و کردار سادە دەمێنێتەوە: Do you work? Does she work? Did you go? وەڵامی کورت: Yes, I do. / No, she doesn't."
+    },
+    {
+     "ckb": "وشەی پرسیار لە سەرەتای ڕستەیە: What (چی)، Where (لە کوێ)، When (کەی)، Who (کێ)، Why (بۆچی)، How (چۆن). Where do you work? (لە کوێ کار دەکەیت؟)"
+    }
+   ],
+   "callout": {
+    "ckb": "هەڵە: «Where you work?» — do نییە. دروست: Where do you work?"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکانی پرسیار"
+   },
+   "words": [
+    {
+     "entryId": "en.what"
+    },
+    {
+     "entryId": "en.where"
+    },
+    {
+     "entryId": "en.when"
+    },
+    {
+     "entryId": "en.who"
+    },
+    {
+     "entryId": "en.why"
+    },
+    {
+     "entryId": "en.do"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "نموونەکان"
+   },
+   "sentences": [
+    {
+     "id": "ckben.a1g3.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Do you drink tea? — Yes, I do."
+      }
+     ],
+     "translations": {
+      "ckb": "چا دەخۆیتەوە؟ — بەڵێ."
+     }
+    },
+    {
+     "id": "ckben.a1g3.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Where does she work?"
+      }
+     ],
+     "translations": {
+      "ckb": "ئەو لە کوێ کار دەکات؟"
+     }
+    },
+    {
+     "id": "ckben.a1g3.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Why did you go?"
+      }
+     ],
+     "translations": {
+      "ckb": "بۆچی ڕۆیشتیت؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "ckben.a1g3.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کامەیە؟"
+     },
+     "audio": {
+      "text": "When do you work?",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "When do you work?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Where do you work?",
+       "lang": "en",
+       "why": {
+        "ckb": "where = لە کوێ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Why do you work?",
+       "lang": "en",
+       "why": {
+        "ckb": "why = بۆچی."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "کەی کار دەکەیت؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "ckben.a1g3.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«ئەو (ئافرەت) دەخوێنێتەوە؟»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Does she read?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Do she read?",
+       "lang": "en",
+       "why": {
+        "ckb": "does."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Does she reads?",
+       "lang": "en",
+       "why": {
+        "ckb": "کرداری سادە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "Does she read?"
+     }
+    },
+    {
+     "id": "ckben.a1g3.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ckb": "«لە کوێ کار دەکەیت؟» دروست بکە."
+     },
+     "tiles": [
+      "Where",
+      "do",
+      "you",
+      "work?",
+      "does"
+     ],
+     "answers": [
+      [
+       "Where",
+       "do",
+       "you",
+       "work?"
+      ]
+     ],
+     "explanation": {
+      "ckb": "Where do you work?"
+     },
+     "stimulus": {
+      "text": "لە کوێ کار دەکەیت؟",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "سێ پرسیار لە هاوڕێکەت بکە."
+   },
+   "prompts": [
+    {
+     "text": "What is your name?",
+     "lang": "en",
+     "translation": {
+      "ckb": "ناوت چییە؟"
+     }
+    },
+    {
+     "text": "Where do you work?",
+     "lang": "en",
+     "translation": {
+      "ckb": "لە کوێ کار دەکەیت؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە کوردییەوە بۆ ئینگلیزی"
+   },
+   "exercises": [
+    {
+     "id": "ckben.a1g3.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ckb": "«چا دەخۆیتەوە؟»"
+     },
+     "answers": [
+      "Do you drink tea?",
+      "Do you drink tea"
+     ],
+     "nearMisses": [
+      {
+       "answer": "You drink tea?",
+       "why": {
+        "ckb": "پرسیاری دروست: Do you drink tea?"
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "Do you drink tea?"
+     },
+     "stimulus": {
+      "text": "چا دەخۆیتەوە؟",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە ئینگلیزییەوە بۆ کوردی"
+   },
+   "exercises": [
+    {
+     "id": "ckben.a1g3.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "What",
+        "lang": "en"
+       },
+       "right": {
+        "text": "چی",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "Where",
+        "lang": "en"
+       },
+       "right": {
+        "text": "لە کوێ",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "When",
+        "lang": "en"
+       },
+       "right": {
+        "text": "کەی",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "Who",
+        "lang": "en"
+       },
+       "right": {
+        "text": "کێ",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "what = چی، where = لە کوێ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ckben.a1g3.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "کامەیان دروستە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Did you eat?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Did you ate?",
+       "lang": "en",
+       "why": {
+        "ckb": "did + سادە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "You did eat?",
+       "lang": "en",
+       "why": {
+        "ckb": "did سەرەتا."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "Did you eat?"
+     }
+    },
+    {
+     "id": "ckben.a1g3.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "وەڵامی کورتی نەرێی 'Do you work?'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "No, I don't.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "No, I not.",
+       "lang": "en",
+       "why": {
+        "ckb": "No, I don't."
+       }
+      },
+      {
+       "id": "c",
+       "text": "No, I doesn't.",
+       "lang": "en",
+       "why": {
+        "ckb": "I → don't."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "No, I don't."
+     }
+    },
+    {
+     "id": "ckben.a1g3.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟"
+     },
+     "statement": {
+      "ckb": "'Where you live?' پرسیارێکی دروستە."
+     },
+     "answer": false,
+     "explanation": {
+      "ckb": "هەڵەیە: Where do you live?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە"
+   },
+   "points": [
+    {
+     "ckb": "be: جێگۆڕکێ (Are you …?)."
+    },
+    {
+     "ckb": "Do/Does/Did + بکەر + کرداری سادە؟"
+    },
+    {
+     "ckb": "وشەی پرسیار لە سەرەتا."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Soranî açıklamalar (yazım, terimler) bir Soranî öğretmenince; İngilizce telaffuz tarifleri ve Soranî karşılaştırmalar bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

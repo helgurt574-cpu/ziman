@@ -545,35 +545,35 @@
     },
     {
      "id": "b1-lida-s0021.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "Ew diçe nav firoşgehekê da ku navnîşanê bipirse. “Ez dikarim ji ku cilan bikirim?” ew dipirse.",
       "lang": "kmr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "Ew diçe nav firoşgehekê da ku navnîşanê bipirse. “Ez dikarim ji ku cilan bikirim?” ew dipirse.",
-       "lang": "kmr"
+       "text": "He goes into a shop to ask for directions. “Where can I buy clothes?” he asks.",
+       "lang": "en"
       },
       {
        "id": "b",
-       "text": "Xwediyê dikanê bi îşaretan ber bi aliyê dijberê navendê ve diçe. Li aliyê din firoşgeha cilan e.",
-       "lang": "kmr",
+       "text": "The shopkeeper points to the other side of the mall. The clothing store is on the opposite side!",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'The shopkeeper points to the other side of the mall. The clothing store is on the opposite side!'"
+        "en": "That is the meaning of another page: 'Xwediyê dikanê bi îşaretan ber bi aliyê dijberê navendê ve diçe. Li aliyê din firoşgeha cilan e.'"
        }
       },
       {
        "id": "c",
-       "text": "Nikare firoşgeha cilan li navendê bibîne.",
-       "lang": "kmr",
+       "text": "In the shopping mall he cannot find the clothing store.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'In the shopping mall he cannot find the clothing store.'"
+        "en": "That is the meaning of another page: 'Nikare firoşgeha cilan li navendê bibîne.'"
        }
       }
      ],

@@ -1,0 +1,543 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.g1.l3",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "tr": "Questions: Do you…? Where…? Soru kalıpları"
+ },
+ "objective": {
+  "tr": "Evet/hayır sorularını do/does/did ve is/are ile kurmak; soru kelimeleri (what, where, when, who, why) ile soru sormak; kısa cevaplar."
+ },
+ "outcomes": [
+  {
+   "tr": "Do you work? — Yes, I do. / No, I don't."
+  },
+  {
+   "tr": "Where do you live? gibi soru kelimeli sorular kurarım."
+  },
+  {
+   "tr": "Türkçedeki -mı ekinin İngilizcede yer değiştirme ya da do ile yapıldığını bilirim."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-en.a1.g1.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.what",
+  "en.where",
+  "en.when",
+  "en.who",
+  "en.why",
+  "en.do"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Emir: Sit down! Don't go!"
+    },
+    {
+     "tr": "Geniş zaman: I work, she works; don't/doesn't."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Sorular"
+   },
+   "paragraphs": [
+    {
+     "tr": "Türkçede soru eki -mı eklenir (Çalışıyor musun?); İngilizcede iki yol var. be fiilinde (am/is/are) özne ile fiil yer değiştirir: You are tired. → Are you tired?"
+    },
+    {
+     "tr": "Diğer fiillerde başa do/does (geçmişte did) gelir ve fiil yalın kalır: Do you work? Does she work? Did you go? Kısa cevap: Yes, I do. / No, she doesn't."
+    },
+    {
+     "tr": "Soru kelimeleri en başa gelir: What (ne), Where (nerede), When (ne zaman), Who (kim), Why (neden), How (nasıl). Where do you work? (Nerede çalışıyorsun?) Türkçede soru kelimesi fiilden hemen önce gelir; İngilizcede cümle başındadır."
+    }
+   ],
+   "callout": {
+    "tr": "Hata: 'Where you work?' — do unutulmuş. Doğrusu: Where do you work?"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Soru kelimeleri"
+   },
+   "words": [
+    {
+     "entryId": "en.what"
+    },
+    {
+     "entryId": "en.where"
+    },
+    {
+     "entryId": "en.when"
+    },
+    {
+     "entryId": "en.who"
+    },
+    {
+     "entryId": "en.why"
+    },
+    {
+     "entryId": "en.do"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "tren.a1g3.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Do you drink tea? — Yes, I do."
+      }
+     ],
+     "translations": {
+      "tr": "Çay içer misin? — Evet, içerim."
+     }
+    },
+    {
+     "id": "tren.a1g3.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Where does she work?"
+      }
+     ],
+     "translations": {
+      "tr": "O nerede çalışıyor?"
+     },
+     "note": {
+      "tr": "does + yalın fiil: work."
+     }
+    },
+    {
+     "id": "tren.a1g3.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Why did you go?"
+      }
+     ],
+     "translations": {
+      "tr": "Neden gittin?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1g3.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangisi?"
+     },
+     "audio": {
+      "text": "When do you work?",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "When do you work?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Where do you work?",
+       "lang": "en",
+       "why": {
+        "tr": "where = nerede; duyduğun when (ne zaman) idi."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Why do you work?",
+       "lang": "en",
+       "why": {
+        "tr": "why = neden."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "When do you work? = Ne zaman çalışıyorsun?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1g3.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'O (kadın) okur mu?' hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Does she read?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Do she read?",
+       "lang": "en",
+       "why": {
+        "tr": "she ile does."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Does she reads?",
+       "lang": "en",
+       "why": {
+        "tr": "does + yalın fiil."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Does she read?"
+     }
+    },
+    {
+     "id": "tren.a1g3.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "'Nerede çalışıyorsun?' sorusunu kur."
+     },
+     "tiles": [
+      "Where",
+      "do",
+      "you",
+      "work?",
+      "does"
+     ],
+     "answers": [
+      [
+       "Where",
+       "do",
+       "you",
+       "work?"
+      ]
+     ],
+     "explanation": {
+      "tr": "Where do you work?"
+     },
+     "stimulus": {
+      "text": "Nerede çalışıyorsun?",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Bir arkadaşına üç soru sor."
+   },
+   "prompts": [
+    {
+     "text": "What is your name?",
+     "lang": "en",
+     "translation": {
+      "tr": "Adın ne?"
+     }
+    },
+    {
+     "text": "Where do you work?",
+     "lang": "en",
+     "translation": {
+      "tr": "Nerede çalışıyorsun?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden İngilizceye"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1g3.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'Çay içer misin?'"
+     },
+     "answers": [
+      "Do you drink tea?",
+      "Do you drink tea"
+     ],
+     "nearMisses": [
+      {
+       "answer": "You drink tea?",
+       "why": {
+        "tr": "Konuşmada duyulabilir ama doğru soru: Do you drink tea?"
+       }
+      },
+      {
+       "answer": "Drink you tea?",
+       "why": {
+        "tr": "İngilizcede fiil başa alınmaz; do eklenir."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "tr": "Do you drink tea?"
+     },
+     "stimulus": {
+      "text": "Çay içer misin?",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizceden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1g3.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "What",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ne",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "Where",
+        "lang": "en"
+       },
+       "right": {
+        "text": "nerede",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "When",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ne zaman",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "Who",
+        "lang": "en"
+       },
+       "right": {
+        "text": "kim",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "what = ne, where = nerede, when = ne zaman, who = kim."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.a1g3.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Hangisi doğru?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Did you eat?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Did you ate?",
+       "lang": "en",
+       "why": {
+        "tr": "did + yalın fiil: eat."
+       }
+      },
+      {
+       "id": "c",
+       "text": "You did eat?",
+       "lang": "en",
+       "why": {
+        "tr": "Soruda did başa gelir."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Did you eat?"
+     }
+    },
+    {
+     "id": "tren.a1g3.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'Do you work?' sorusuna olumsuz kısa cevap?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "No, I don't.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "No, I not.",
+       "lang": "en",
+       "why": {
+        "tr": "Kısa cevap: No, I don't."
+       }
+      },
+      {
+       "id": "c",
+       "text": "No, I doesn't.",
+       "lang": "en",
+       "why": {
+        "tr": "I ile don't."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "No, I don't."
+     }
+    },
+    {
+     "id": "tren.a1g3.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "'Where you live?' doğru bir sorudur."
+     },
+     "answer": false,
+     "explanation": {
+      "tr": "Yanlış: Where do you live?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "be: yer değiştir (Are you …?)."
+    },
+    {
+     "tr": "Diğer fiiller: Do/Does/Did + özne + yalın fiil?"
+    },
+    {
+     "tr": "Soru kelimesi başta: Where do you work?"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe açıklamalar ve İngilizce telaffuz tarifleri (IPA, Türkçe yaklaşık karşılıklar) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

@@ -541,36 +541,36 @@
     },
     {
      "id": "b1-lida-s0021.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "fa": "گوش کن. کدام صفحه است؟"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "Alışveriş merkezinde giyim mağazasını bulamıyor.",
       "lang": "tr"
+     },
+     "prompt": {
+      "fa": "معنی این چیست؟"
      },
      "options": [
       {
        "id": "a",
-       "text": "İndirimde olduğu için gömlek yerine yeni bir pantolon alıyor. Gelecek ay maaşını aldığında yeni bir gömlek almaya karar veriyor.",
-       "lang": "tr",
+       "text": "بجاش اون، یه شلوار نو می‌خره چون تخفیف خورده. اون تصمیم می گیره که ماه آینده وقتی حقوقش گرفت، پیراهن بخره.",
+       "lang": "fa",
        "why": {
-        "fa": "معنی این صفحه: 'بجاش اون، یه شلوار نو می‌خره چون تخفیف خورده. اون تصمیم می گیره که ماه آینده وقتی حقوقش گرفت، پیراهن بخره.'"
+        "fa": "این معنی صفحهٔ دیگری است: 'İndirimde olduğu için gömlek yerine yeni bir pantolon alıyor. Gelecek ay maaşını aldığında yeni bir gömlek almaya karar veriyor.'"
        }
       },
       {
        "id": "b",
-       "text": "Bir mağazaya girip nerede olduğunu soruyor. “Nereden kıyafet alabilirim?” diyor.",
-       "lang": "tr",
+       "text": "او به مغازه ای میره تا مسیر رو بپرسه. می پرسه. «از کجا میتونم لباس بخرم؟»",
+       "lang": "fa",
        "why": {
-        "fa": "معنی این صفحه: 'او به مغازه ای میره تا مسیر رو بپرسه. می پرسه. «از کجا میتونم لباس بخرم؟»'"
+        "fa": "این معنی صفحهٔ دیگری است: 'Bir mağazaya girip nerede olduğunu soruyor. “Nereden kıyafet alabilirim?” diyor.'"
        }
       },
       {
        "id": "c",
-       "text": "Alışveriş merkezinde giyim mağazasını bulamıyor.",
-       "lang": "tr"
+       "text": "در مرکز خرید او نمی‌تونه فروشگاه لباس رو پیدا کنه.",
+       "lang": "fa"
       }
      ],
      "correct": "c",
@@ -603,7 +603,7 @@
    "LIDA Stories — Illustrated by: Sara Sahar Haidari",
    "LIDA Stories — Translated by: Elif İçel",
    "LIDA Stories — Read by: Reyhan Klç",
-   "LIDA Stories — فارسی translation: Sam Saf",
+   "LIDA Stories — Persian translation: Sam Saf",
    "Ziman (otomatik ders düzeni)"
   ],
   "source": "https://lidastories.net/uk/stories/tr/0021/",

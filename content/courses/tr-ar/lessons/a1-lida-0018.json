@@ -584,35 +584,35 @@
     },
     {
      "id": "a1-lida-s0018.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "tr": "Dinle. Hangi sayfa?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "هو يتناول البيتزا. إنها لذيذة.",
       "lang": "ar"
+     },
+     "prompt": {
+      "tr": "Bu ne demek?"
      },
      "options": [
       {
        "id": "a",
-       "text": "هو يتناول البيتزا. إنها لذيذة.",
-       "lang": "ar"
+       "text": "O lezzetli bir pizza yiyor.",
+       "lang": "tr"
       },
       {
        "id": "b",
-       "text": "هو لا يأكل الفستق. لديه حساسية تجاهه.",
-       "lang": "ar",
+       "text": "O yer fıstığı yemiyor çünkü alerjisi var.",
+       "lang": "tr",
        "why": {
-        "tr": "Bu sayfanın anlamı: 'O yer fıstığı yemiyor çünkü alerjisi var.'"
+        "tr": "Bu başka bir sayfanın anlamı: 'هو لا يأكل الفستق. لديه حساسية تجاهه.'"
        }
       },
       {
        "id": "c",
-       "text": "إنهم يطبخون. الرائحة زكية!",
-       "lang": "ar",
+       "text": "Yemek pişiriyorlar. Çok güzel kokuyor!",
+       "lang": "tr",
        "why": {
-        "tr": "Bu sayfanın anlamı: 'Yemek pişiriyorlar. Çok güzel kokuyor!'"
+        "tr": "Bu başka bir sayfanın anlamı: 'إنهم يطبخون. الرائحة زكية!'"
        }
       }
      ],
@@ -646,7 +646,7 @@
    "LIDA Stories — Illustrated by: Sara Sahar Haidari",
    "LIDA Stories — Translated by: Zahraa",
    "LIDA Stories — Read by: Mustafa Mahmoud Ahmed",
-   "LIDA Stories — Türkçe translation: Elif İçel",
+   "LIDA Stories — Turkish translation: Elif İçel",
    "Ziman (otomatik ders düzeni)"
   ],
   "source": "https://lidastories.net/uk/stories/ar/0018/",

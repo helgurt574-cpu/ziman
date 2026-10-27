@@ -578,35 +578,35 @@
     },
     {
      "id": "a1-lida-s0019.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "این خانواده منه.",
       "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "این خانواده منه.",
-       "lang": "fa"
+       "text": "This is my family.",
+       "lang": "en"
       },
       {
        "id": "b",
-       "text": "این مادر منه.",
-       "lang": "fa",
+       "text": "This is my mother.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'This is my mother.'"
+        "en": "That is the meaning of another page: 'این مادر منه.'"
        }
       },
       {
        "id": "c",
-       "text": "اسم همسرم مونا هستش.",
-       "lang": "fa",
+       "text": "My wife’s name is Mona.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'My wife’s name is Mona.'"
+        "en": "That is the meaning of another page: 'اسم همسرم مونا هستش.'"
        }
       }
      ],

@@ -285,13 +285,42 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 · داهاتوو، فەرمان، پرسیار | Ez ê biçim (سۆرانی: داهاتووی جیا نییە); Biçe!/Here!, Meke!/Neke!; kî, çi, kengî… | |
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 
+| Türkçe → İngilizce | Unit 1 · 1. Tanıdık harfler, farklı adlar | harf adı ≠ ses (A "ey", E "i"); b d f k l m n p s t z; a /æ/; sondaki d sertleşmez (bed ≠ bet) | a b d e f k l m n p s t z |
+| | Unit 1 · 2. Q, W, X ve tuzaklı J, C, Y | q, w, x Türkçede yok; j = Türkçe c, c = k/s; w ≠ v | c g h j q w x y |
+| | Unit 1 · 3. th, sh, ch | sh = ş, ch = ç; th /θ/ /ð/ (three ≠ tree, this ≠ dis) | v (+ h, s, c, t) |
+| | Unit 1 · 4. Kısa ünlüler ve r | pan/pen/pin/dog/sun; u = kısa "a" (bus); r titremez | i o u r — **26/26** |
+| | Unit 2 · Selamlaşma, tanışma, sayılar | Good morning/evening ≠ Good night; My name IS …; -teen/-ty vurgusu; sayıdan sonra çoğul | |
+| | Unit 3 · Aile, renkler | brother = abi/kardeş; my + isim; sıfat önde ve çoğulsuz | |
+| | Unit 4 · Yiyecek, kafe | a/an; sayılamayan isimler; I'm hungry (sıfat + am); Can I have …, please? | |
+| | Unit 5 · Günler, saat | büyük harfli gün adları, on Monday; half past; at night | |
+| | A1 · geniş zaman, geçmiş zaman | he works (-s), don't/doesn't; worked / went, didn't + yalın fiil | |
+| | A1 · gelecek, emir, sorular | will / going to, won't; Sit down! Don't …! Let's …; Do/Does/Did …?, Where do you …? | |
+| | A1–B1 cümle pratiği, A1–B2 hikâyeler | Tatoeba (60 ders), LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
+| Kurmancî → İngilizce | Unit 1 · Tîp û deng (4 ders) | navê tîpê ≠ deng; j = c ya kurmancî, c = k/s, x = "ks", qu = "kw"; w/y wek kurmancî; sh = ş, ch = ç, th nû; i ≈ i ya kurmancî, ee ≈ î, oo ≈ û | **26/26** |
+| | Unit 2–5 · Silav, nasîn, hejmar, malbat, reng, xwarin, kafe, roj, saet | navê min → my name (îzafe berevajî); kumê sor → a red hat; -ek → a/an (berî navdêrê); Ez birçî me = I'm hungry; sê û nîv → half past three | |
+| | A1 · dema niha, borî, bê, fermanî, pirs | di- → -s/don't; ergatîv tune (Min nan xwar → I ate bread); Ez ê biçim ≈ I will go; Rûne!/Rûnin! → Sit down!; do-support | |
+| | A1–B1 cümle pratiği, hikâyeler, C1 sağlık | Tatoeba (52), LIDA Stories (30), TICO-19 (15) | taslak (needs_native_review) |
+| Farsça → İngilizce | Unit 1 · حروف و صداها (4 ders) | soldan sağa yazı, büyük/küçük harf; a = fetha /æ/; w ≠ v (water «vâter» hatası); th = Arapça ث/ذ; st-/sk- başında «e» eklememe (student); ship ≠ sheep | **26/26** |
+| | Unit 2–5 · selam, tanışma, sayılar, aile, renkler, yiyecek, kafe, günler, saat | ezafe tersine (esm-e man → my name, kolâh-e qermez → a red hat); **he/she ayrımı** (Farsçada tek «u»); sayıdan sonra çoğul; hafta Farsçada cumartesi başlar | |
+| | A1 · geniş zaman, geçmiş, gelecek, emir, sorular | mi- + şahıs eki → -s/don't; «fardâ miram» → will; boro/beravid → tek emir biçimi; âyâ/tonlama → do-support | |
+| | A1–B1 cümle, hikâyeler, B2–C1 okuma | Tatoeba (60), LIDA (30), Storybooks Canada (40), Infopankki + TICO-19 (30) | taslak (needs_native_review) |
+| Soranî → İngilizce | Unit 1 · پیت و دەنگەکان (4 ders) | soldan sağa; w = و (kolay), v = ڤ; q/x/c yeni; th = ث/ذ; i ≈ bizroke, ee ≈ ی, oo ≈ وو | **26/26** |
+| | Unit 2–5 · selam, tanışma, sayılar, aile, renkler, yiyecek, kafe, günler, saat | **ـێک → a/an, ـەکە → the** (ikisi de isimden önce); ezafe tersine (ناوم → my name, کڵاوی سوور → a red hat); he/she ayrımı | |
+| | A1 · geniş zaman, geçmiş, gelecek, emir, sorular | دە- → -s/don't; geçmişte iyelik ekli özne yok (نانم خوارد → I ate bread); «سبەینێ دەچم» → will; tek emir biçimi; do-support | |
+| | A1–B1 cümle, hikâyeler, C1 sağlık | Tatoeba (60), LIDA (30), Storybooks Canada (40), TICO-19 (15) | taslak (needs_native_review) |
+| Soranî → Türkçe | A0–A1 (16 ders; Türkçe→Farsça kursunun yapısından Soranî öğrenciye uyarlandı) | ح/ع/ق/غ Türkçede yok (hesap, saat, kitap); bizroke ≈ ı; -m iyelik ve şahıs ekleri Soranîyle aynı mantık (annem = دایکم, iyiyim = باشم); renk/sıfat önde (گوڵی سوور → kırmızı gül); çarşamba/perşembe ≈ چوارشەممە/پێنجشەممە; olumsuzluk fiilin içinde (-me-) | **29/29** |
+| | A1–B1 hikâyeler | LIDA Stories (30), Storybooks Canada (40) — Tatoeba'da Soranî–Türkçe çift yok | taslak (needs_native_review) |
+| Kurmancî → Arapça | A0–A1 (18 ders; Türkçe→Arapça kursunun yapısından Kurmancî öğrenciye uyarlandı) | q/x/ẍ Kurmancîde zaten var (ق خ غ kolay); w = و; ث/ذ Kurmancî alıntılarda s/z; zayend Kurmancîde izafede, Arapçada sıfat ve «bu»da; gelo ↔ هَلْ; Kurmancî gün adları da sayılardan (yek-şem ↔ الْأَحَد); ergatif geçmiş ↔ Arapça mazi | **33/33** |
+| | A1–B2 hikâyeler | LIDA Stories (30) | taslak (needs_native_review) |
+| Arapça → Kurmancî | A0–A1 (16 ders; Soranî→Kurmancî kursunun yapısından Arapça konuşan öğrenciye uyarlandı) | Arapçada olmayan p/g/v/ç/ê; Hawar'da ح → h, ع yazılmaz; navê min ↔ Arapça izafe; cinsiyet izafede (bavê / xwişka) — sıfat ve «ev» değişmez; fiil sonda (Ez nan dixwazim ↔ أريد خبزًا); ma ≈ هل; ergatif geçmiş (Min nan xwar) | **31/31** |
+| | A1–B2 hikâyeler | LIDA Stories (30) | taslak (needs_native_review) |
 İngilizce kaynaklı kurslar İngilizce konuşan öğrencinin bakış açısıyla yazıldı (İngilizce yazım alışkanlıklarının yarattığı tuzaklar, İngilizcedeki Farsça/Arapça alıntılar); Türkçe kaynaklı kursların çevirisi değildir.
 
 Arapça alfabe verisine ة (tâ merbûta) ve آ / أ / إ eklendi; Türkçe→Arapça 4. derste öğretiliyor.
 
 Bütün dersler "İnceleme bekliyor" durumundadır.
 
-Diğer 19 yön ve bu kursların sonraki dersleri "planlanıyor" olarak listelenir.
+Diğer 8 yön ve bu kursların sonraki dersleri "planlanıyor" olarak listelenir.
 
 **İki yönün farkı:** Türkçe→Kurmancî, Türkçede olmayan harflere (ê, î, û, x, q, w) ve izafeye odaklanır; Kurmancî→Türkçe ise Kurmancîde olmayan harflerle (ı, ö, ü, ğ) ve ünlü uyumuyla başlar. Açıklamalar her kursta öğrencinin kendi dilinde, kendi bakış açısından yazılmıştır.
 

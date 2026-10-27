@@ -78,6 +78,14 @@ Okuma dersleri (`*.lida.s<no>`) ve `public/audio/lida/` altındaki sesler [LIDA 
 
 Resimli hikâye dersleri (`*.sbc.s<no>`) [Storybooks Canada](https://storybookscanada.ca) çevirilerinden alınmıştır; metinler projenin açık deposu [global-asp/sbc-source](https://github.com/global-asp/sbc-source) üzerinden indirildi (2026-10-27). Hikâyelerin aslı [African Storybook](https://africanstorybook.org)'tandır; lisans her hikâye için ASP ana listesine göre ([MASTER.md](https://github.com/global-asp/global-asp/blob/master/MASTER.md)) **CC BY 3.0** (29 hikâye) ya da **CC BY-NC 3.0** (11 hikâye). Yazar, resimleyen ve çevirmen adları her dersin `provenance` alanındadır. Arapça sayfa sesleri [global-asp/gasp-audio](https://github.com/global-asp/gasp-audio) deposundaki gönüllü kayıtlardır (aynı lisanslar; `public/audio/sbc/ar/`, `content/audio/ar.sbc.json`). Üretim: `python3 -I scripts/import_storybooks.py <sbc-source> <MASTER.md> <gasp-audio> <sbc.json>` ve `python3 -I scripts/generate_story_lessons.py <sbc.json> <gasp-audio> sbc`.
 
+## Arapça yapay ses: Nabra-82M
+
+Arapça yapay sesler [Nabra-82M](https://huggingface.co/oddadmix/Nabra-82M-v0.1) (oddadmix; Kokoro-82M ince ayarı, **Apache-2.0**) ile üretildi; ONNX dosyaları [marwanelamami/nabra-82m-sherpa-onnx](https://huggingface.co/marwanelamami/nabra-82m-sherpa-onnx) (Apache-2.0). Ön işleme (hareke tamamlama ve fonemleme) Piper paketindeki libtashkeel ve espeak-ng ile `scripts/nabra_batch.py` içinde yapılır; Nabra'nın eğitim hattındaki fonem temizliği bu betikte yeniden yazıldı (yayımcının G2P betiği çalıştırılmadı). Kalite denetimi: 25 cümlelik örnekte Whisper-small ile gidiş-dönüş harf hata oranı Nabra'da ~0,19, LIDA anadili kayıtlarında ~0,12 (Whisper yalnız denetim için kullanıldı, uygulamaya girmez). Üretim: `NABRA_DIR=<nabra> PIPER_BIN=… npm run generate:audio`.
+
+## B2–C1 okuma: Infopankki ve TICO-19 (OPUS)
+
+`*.opip.*` dersleri [Infopankki](https://www.infopankki.fi) metinlerinden (Finlandiya'da göçmenler için gündelik hayat bilgisi; OPUS sürümü v1, **CC BY 4.0**), `*.optc.*` dersleri [TICO-19](https://tico-19.github.io) çeviri belleğinden (COVID-19 sağlık metinleri, **CC0**) üretildi; ikisi de [OPUS](https://opus.nlpl.eu) üzerinden indirildi (2026-10-27). Cümle hizalaması otomatik olduğu için kısaltma/sayı tutarlılığı, uzunluk oranı ve noktalama ile süzüldü. TICO-19'un Kurmancî çevirilerinde yazım hataları sık olduğundan Kurmancî yalnız açıklama dili olarak kullanılır. Bianet (CC BY-SA 4.0) denendi, eşleşmeler çoğu zaman çeviri olmadığı için kullanılmadı. Üretim: `python3 -I scripts/generate_parallel_lessons.py <opus-klasörü>`.
+
 ## Başvuru kaynakları (uygulamaya kopyalanmaz)
 
 Kullanıcının indirdiği AnkiWeb desteleri (Kurmancî/Soranî; lisansları belirtilmemiş) yalnız yazım ve anlam **doğrulaması** için okunur; içerikleri depoya aktarılmaz.

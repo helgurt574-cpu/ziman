@@ -590,36 +590,36 @@
     },
     {
      "id": "a1-lida-s0003.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "tr": "Dinle. Hangi sayfa?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "“أجل، من فضلك!”",
       "lang": "ar"
+     },
+     "prompt": {
+      "tr": "Bu ne demek?"
      },
      "options": [
       {
        "id": "a",
-       "text": "“هل تريد بعضاً من هذا؟”",
-       "lang": "ar",
+       "text": "“Birazını ister misin?”",
+       "lang": "tr",
        "why": {
-        "tr": "Bu sayfanın anlamı: '“Birazını ister misin?”'"
+        "tr": "Bu başka bir sayfanın anlamı: '“هل تريد بعضاً من هذا؟”'"
        }
       },
       {
        "id": "b",
-       "text": "“من فضلك، هل يمكنني رؤية هذه؟”",
-       "lang": "ar",
+       "text": "“Şuna bakabilir miyim, lütfen?”",
+       "lang": "tr",
        "why": {
-        "tr": "Bu sayfanın anlamı: '“Şuna bakabilir miyim, lütfen?”'"
+        "tr": "Bu başka bir sayfanın anlamı: '“من فضلك، هل يمكنني رؤية هذه؟”'"
        }
       },
       {
        "id": "c",
-       "text": "“أجل، من فضلك!”",
-       "lang": "ar"
+       "text": "“Evet, lütfen!”",
+       "lang": "tr"
       }
      ],
      "correct": "c",
@@ -652,7 +652,7 @@
    "LIDA Stories — Illustrated by: Aakanee",
    "LIDA Stories — Translated by: Zahraa",
    "LIDA Stories — Read by: Mustafa Mahmoud Ahmed",
-   "LIDA Stories — Türkçe translation: Elif İçel",
+   "LIDA Stories — Turkish translation: Elif İçel",
    "Ziman (otomatik ders düzeni)"
   ],
   "source": "https://lidastories.net/uk/stories/ar/0003/",

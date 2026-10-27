@@ -558,35 +558,35 @@
     },
     {
      "id": "a2-lida-s0024.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "“توليما، ما هو نوع الموسيقى المفضل لديكِ؟” يسأل كارلوس.",
       "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "“توليما، ما هو نوع الموسيقى المفضل لديكِ؟” يسأل كارلوس.",
-       "lang": "ar"
+       "text": "“Tulima, what sort of music do you like?” asks Carlos.",
+       "lang": "en"
       },
       {
        "id": "b",
-       "text": "“أنا من كولومبيا. وأستمع فقط لموسيقى السالسا. إنها رائعة للرقص” يقول كارلوس.",
-       "lang": "ar",
+       "text": "“I come from Colombia. I only listen to salsa. It’s great for dancing,” says Carlos.",
+       "lang": "en",
        "why": {
-        "en": "That page means: '“I come from Colombia. I only listen to salsa. It’s great for dancing,” says Carlos.'"
+        "en": "That is the meaning of another page: '“أنا من كولومبيا. وأستمع فقط لموسيقى السالسا. إنها رائعة للرقص” يقول كارلوس.'"
        }
       },
       {
        "id": "c",
-       "text": "“أحب الموسيقى الشرقية، ولكنني أفضل الموسيقى المحلية لبلدي إثيوبيا.”",
-       "lang": "ar",
+       "text": "“I like Western music, but I prefer music from my country, Ethiopia.”",
+       "lang": "en",
        "why": {
-        "en": "That page means: '“I like Western music, but I prefer music from my country, Ethiopia.”'"
+        "en": "That is the meaning of another page: '“أحب الموسيقى الشرقية، ولكنني أفضل الموسيقى المحلية لبلدي إثيوبيا.”'"
        }
       }
      ],

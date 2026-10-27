@@ -584,35 +584,35 @@
     },
     {
      "id": "a1-lida-s0020.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "Şarkı söyleyebilirim.",
       "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "Dikiş dikebilirim.",
-       "lang": "tr",
+       "text": "I can sew.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'I can sew.'"
+        "en": "That is the meaning of another page: 'Dikiş dikebilirim.'"
        }
       },
       {
        "id": "b",
-       "text": "Şarkı söyleyebilirim.",
-       "lang": "tr"
+       "text": "I can sing.",
+       "lang": "en"
       },
       {
        "id": "c",
-       "text": "Üç dil konuşabilirim.",
-       "lang": "tr",
+       "text": "I can speak three languages.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'I can speak three languages.'"
+        "en": "That is the meaning of another page: 'Üç dil konuşabilirim.'"
        }
       }
      ],

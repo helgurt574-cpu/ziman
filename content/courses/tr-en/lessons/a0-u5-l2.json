@@ -1,0 +1,572 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a0.u5.l2",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "tr": "What time is it? Saat kaç?"
+ },
+ "objective": {
+  "tr": "Saati sormak ve tam/buçuk saatleri söylemek (It's three o'clock. It's half past three.); günün bölümleri (morning, afternoon, evening, night)."
+ },
+ "outcomes": [
+  {
+   "tr": "What time is it? diye sorarım."
+  },
+  {
+   "tr": "It's five o'clock. derim."
+  },
+  {
+   "tr": "half past'ı doğru kullanırım: half past two = iki buçuk."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-en.a0.u5.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.whattime",
+  "en.oclock",
+  "en.halfpast",
+  "en.morning",
+  "en.afternoon",
+  "en.evening",
+  "en.night"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Monday … Sunday; on Monday."
+    },
+    {
+     "tr": "Sayılar: one … twelve."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Saat"
+   },
+   "paragraphs": [
+    {
+     "tr": "Soru: What time is it? (Saat kaç?) Tam saat: It's three o'clock. (Saat üç.) o'clock yalnız tam saatlerde kullanılır."
+    },
+    {
+     "tr": "Buçuk: half past three (üç buçuk) — 'üçü yarım geçe'. Türkçedeki 'üç buçuk' ile sıra farklıdır: önce half past, sonra saat."
+    },
+    {
+     "tr": "Günün bölümleri: in the morning (sabah), in the afternoon (öğleden sonra), in the evening (akşam), at night (gece). Dikkat: night ile at kullanılır."
+    }
+   ],
+   "callout": {
+    "tr": "'half past three' = 3:30. 'half three' İngiltere'de konuşmada 3:30 demektir; Almanca gibi 2:30 değil!"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Zaman"
+   },
+   "words": [
+    {
+     "entryId": "en.whattime"
+    },
+    {
+     "entryId": "en.oclock"
+    },
+    {
+     "entryId": "en.halfpast"
+    },
+    {
+     "entryId": "en.morning"
+    },
+    {
+     "entryId": "en.afternoon"
+    },
+    {
+     "entryId": "en.evening"
+    },
+    {
+     "entryId": "en.night"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "tren.u5l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "What time is it? — It's seven o'clock."
+      }
+     ],
+     "translations": {
+      "tr": "Saat kaç? — Saat yedi."
+     }
+    },
+    {
+     "id": "tren.u5l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "It's half past two."
+      }
+     ],
+     "translations": {
+      "tr": "Saat iki buçuk."
+     },
+     "literal": {
+      "tr": "Saat ikiyi yarım geçiyor."
+     }
+    },
+    {
+     "id": "tren.u5l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I work in the morning."
+      }
+     ],
+     "translations": {
+      "tr": "Sabahları çalışıyorum."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "tren.u5l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangisi?"
+     },
+     "audio": {
+      "text": "It's half past four.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "It's half past four.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "It's four o'clock.",
+       "lang": "en",
+       "why": {
+        "tr": "four o'clock = saat dört (tam)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "It's half past five.",
+       "lang": "en",
+       "why": {
+        "tr": "five = beş; duyduğun four idi."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "half past four = dört buçuk."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "tren.u5l2.read",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "tr": "'half past six' saat kaç?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "6:30",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "5:30",
+       "lang": "tr",
+       "why": {
+        "tr": "half past six: altıyı yarım geçe = 6:30."
+       }
+      },
+      {
+       "id": "c",
+       "text": "6:00",
+       "lang": "tr",
+       "why": {
+        "tr": "6:00 = six o'clock."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "half past six = 6:30."
+     },
+     "stimulus": {
+      "text": "half past six",
+      "lang": "en"
+     }
+    },
+    {
+     "id": "tren.u5l2.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "'Saat kaç?' sorusunu kur."
+     },
+     "tiles": [
+      "What",
+      "time",
+      "is",
+      "it?",
+      "o'clock"
+     ],
+     "answers": [
+      [
+       "What",
+       "time",
+       "is",
+       "it?"
+      ]
+     ],
+     "explanation": {
+      "tr": "What time is it?"
+     },
+     "stimulus": {
+      "text": "Saat kaç?",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Şu an saatin kaç olduğunu ve sabah ne yaptığını söyle."
+   },
+   "prompts": [
+    {
+     "text": "It's nine o'clock.",
+     "lang": "en",
+     "translation": {
+      "tr": "Saat dokuz."
+     }
+    },
+    {
+     "text": "Good morning! What time is it?",
+     "lang": "en",
+     "translation": {
+      "tr": "Günaydın! Saat kaç?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden İngilizceye"
+   },
+   "exercises": [
+    {
+     "id": "tren.u5l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'Saat on.'"
+     },
+     "answers": [
+      "It's ten o'clock.",
+      "It's ten o'clock",
+      "It is ten o'clock.",
+      "It's ten.",
+      "It's ten"
+     ],
+     "nearMisses": [
+      {
+       "answer": "Ten o'clock it is.",
+       "why": {
+        "tr": "Cümle It's ile başlar: It's ten o'clock."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "tr": "It's ten o'clock."
+     },
+     "stimulus": {
+      "text": "Saat on.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizceden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "tren.u5l2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "morning",
+        "lang": "en"
+       },
+       "right": {
+        "text": "sabah",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "afternoon",
+        "lang": "en"
+       },
+       "right": {
+        "text": "öğleden sonra",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "evening",
+        "lang": "en"
+       },
+       "right": {
+        "text": "akşam",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "night",
+        "lang": "en"
+       },
+       "right": {
+        "text": "gece",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "morning = sabah, afternoon = öğleden sonra, evening = akşam, night = gece."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.u5l2.a1",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "tr": "'2:30' hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "half past two",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "half past three",
+       "lang": "en",
+       "why": {
+        "tr": "3:30."
+       }
+      },
+      {
+       "id": "c",
+       "text": "two o'clock",
+       "lang": "en",
+       "why": {
+        "tr": "2:00."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "2:30 = half past two."
+     }
+    },
+    {
+     "id": "tren.u5l2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'gece' ile hangi edat kullanılır?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "at night",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "in night",
+       "lang": "en",
+       "why": {
+        "tr": "night istisnadır: at night."
+       }
+      },
+      {
+       "id": "c",
+       "text": "on night",
+       "lang": "en",
+       "why": {
+        "tr": "at night."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "at night; ama in the morning / afternoon / evening."
+     }
+    },
+    {
+     "id": "tren.u5l2.a3",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangisi?"
+     },
+     "audio": {
+      "text": "What time is it?",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "What time is it?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "How much is it?",
+       "lang": "en",
+       "why": {
+        "tr": "Bu: ne kadar?"
+       }
+      },
+      {
+       "id": "c",
+       "text": "What's your name?",
+       "lang": "en",
+       "why": {
+        "tr": "Bu: adın ne?"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "What time is it? = Saat kaç?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "What time is it? — It's … o'clock."
+    },
+    {
+     "tr": "half past + saat = buçuk: half past two = 2:30."
+    },
+    {
+     "tr": "in the morning / afternoon / evening; at night."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe açıklamalar ve İngilizce telaffuz tarifleri (IPA, Türkçe yaklaşık karşılıklar) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

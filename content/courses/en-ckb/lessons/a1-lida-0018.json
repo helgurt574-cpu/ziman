@@ -588,35 +588,35 @@
     },
     {
      "id": "a1-lida-s0018.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "en": "Listen. Which page is it?"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "ئه‌و پیتزا ده‌خوات. پیتزاکه‌ به‌تامه‌.",
       "lang": "ckb"
+     },
+     "prompt": {
+      "en": "What does this mean?"
      },
      "options": [
       {
        "id": "a",
-       "text": "ئه‌و مریشک ده‌خوات. مریشکه‌که‌ پڕە لە بەهارات.",
-       "lang": "ckb",
+       "text": "She is eating chicken. It is spicy.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'She is eating chicken. It is spicy.'"
+        "en": "That is the meaning of another page: 'ئه‌و مریشک ده‌خوات. مریشکه‌که‌ پڕە لە بەهارات.'"
        }
       },
       {
        "id": "b",
-       "text": "ئه‌و پیتزا ده‌خوات. پیتزاکه‌ به‌تامه‌.",
-       "lang": "ckb"
+       "text": "He is eating pizza. It is tasty.",
+       "lang": "en"
       },
       {
        "id": "c",
-       "text": "ئه‌و هه‌موو ڕۆژێک برنج ده‌خوات.",
-       "lang": "ckb",
+       "text": "He eats rice every day.",
+       "lang": "en",
        "why": {
-        "en": "That page means: 'He eats rice every day.'"
+        "en": "That is the meaning of another page: 'ئه‌و هه‌موو ڕۆژێک برنج ده‌خوات.'"
        }
       }
      ],

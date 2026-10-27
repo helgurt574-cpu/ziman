@@ -1,0 +1,535 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.g1.l1",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "tr": "Tomorrow I will…: gelecek (will, going to)"
+ },
+ "objective": {
+  "tr": "Gelecek zamanı will + yalın fiil ve be going to + fiil ile kurmak; olumsuz won't; ikisinin kullanım farkını sezmek."
+ },
+ "outcomes": [
+  {
+   "tr": "Tomorrow I will work. derim."
+  },
+  {
+   "tr": "Olumsuz: I won't go."
+  },
+  {
+   "tr": "Plan için I'm going to … kullanırım."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-en.a1.u2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.will",
+  "en.tomorrow",
+  "en.go",
+  "en.come",
+  "en.work"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Past Simple: went, ate; didn't + yalın fiil."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Gelecek"
+   },
+   "paragraphs": [
+    {
+     "tr": "Türkçede gelecek eki fiile gelir (gideceğim); İngilizcede fiilin önüne will gelir ve fiil yalın kalır: I will go. Bütün kişilerde aynı: she will go (wills/goes yok). Konuşmada kısalır: I'll, she'll."
+    },
+    {
+     "tr": "Olumsuz: will not = won't: I won't go. (Gitmeyeceğim.)"
+    },
+    {
+     "tr": "Önceden verilmiş kararlar ve planlar için çoğu zaman be going to kullanılır: I'm going to visit my mother on Sunday. (Pazar annemi ziyaret edeceğim.) Anlık kararlar için will: The phone is ringing — I'll answer it."
+    }
+   ],
+   "callout": {
+    "tr": "Hata: 'I will to go.' — will'den sonra to yok: I will go."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Gelecek"
+   },
+   "words": [
+    {
+     "entryId": "en.will"
+    },
+    {
+     "entryId": "en.tomorrow"
+    },
+    {
+     "entryId": "en.go"
+    },
+    {
+     "entryId": "en.come"
+    },
+    {
+     "entryId": "en.work"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "tren.a1g1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Tomorrow I will work at home."
+      }
+     ],
+     "translations": {
+      "tr": "Yarın evde çalışacağım."
+     }
+    },
+    {
+     "id": "tren.a1g1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "She won't come today."
+      }
+     ],
+     "translations": {
+      "tr": "O bugün gelmeyecek."
+     },
+     "note": {
+      "tr": "won't = will not."
+     }
+    },
+    {
+     "id": "tren.a1g1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I'm going to go to the zoo on Sunday."
+      }
+     ],
+     "translations": {
+      "tr": "Pazar günü hayvanat bahçesine gideceğim."
+     },
+     "note": {
+      "tr": "Plan: be going to."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1g1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangisi?"
+     },
+     "audio": {
+      "text": "I'll come tomorrow.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I'll come tomorrow.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I came yesterday.",
+       "lang": "en",
+       "why": {
+        "tr": "came geçmiş: geldim."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I won't come tomorrow.",
+       "lang": "en",
+       "why": {
+        "tr": "won't olumsuz; duyduğun I'll idi."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "I'll come tomorrow. = Yarın geleceğim."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1g1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'Gideceğiz.' hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "We will go.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "We will to go.",
+       "lang": "en",
+       "why": {
+        "tr": "will'den sonra to yok."
+       }
+      },
+      {
+       "id": "c",
+       "text": "We will goes.",
+       "lang": "en",
+       "why": {
+        "tr": "will + yalın fiil."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "We will go."
+     }
+    },
+    {
+     "id": "tren.a1g1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "'O yarın gelmeyecek.' cümlesini kur."
+     },
+     "tiles": [
+      "She",
+      "won't",
+      "come",
+      "tomorrow.",
+      "will"
+     ],
+     "answers": [
+      [
+       "She",
+       "won't",
+       "come",
+       "tomorrow."
+      ]
+     ],
+     "explanation": {
+      "tr": "She won't come tomorrow."
+     },
+     "stimulus": {
+      "text": "O yarın gelmeyecek.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Yarın yapacağın iki şeyi söyle."
+   },
+   "prompts": [
+    {
+     "text": "Tomorrow I will work.",
+     "lang": "en",
+     "translation": {
+      "tr": "Yarın çalışacağım."
+     }
+    },
+    {
+     "text": "I'm going to read a book.",
+     "lang": "en",
+     "translation": {
+      "tr": "Bir kitap okuyacağım."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden İngilizceye"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1g1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'Geleceğim.'"
+     },
+     "answers": [
+      "I will come.",
+      "I will come",
+      "I'll come.",
+      "I'll come"
+     ],
+     "nearMisses": [
+      {
+       "answer": "I will to come.",
+       "why": {
+        "tr": "to yok: I will come."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "tr": "I will come."
+     },
+     "stimulus": {
+      "text": "Geleceğim.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizceden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1g1.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "I will go",
+        "lang": "en"
+       },
+       "right": {
+        "text": "gideceğim",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "I won't go",
+        "lang": "en"
+       },
+       "right": {
+        "text": "gitmeyeceğim",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "I went",
+        "lang": "en"
+       },
+       "right": {
+        "text": "gittim",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "I go",
+        "lang": "en"
+       },
+       "right": {
+        "text": "giderim",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "will go / won't go / went / go."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.a1g1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'won't' neyin kısaltması?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "will not",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "want not",
+       "lang": "en",
+       "why": {
+        "tr": "won't = will not."
+       }
+      },
+      {
+       "id": "c",
+       "text": "was not",
+       "lang": "en",
+       "why": {
+        "tr": "was not = wasn't."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "won't = will not."
+     }
+    },
+    {
+     "id": "tren.a1g1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Hangisi doğru?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "He will work tomorrow.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "He will works tomorrow.",
+       "lang": "en",
+       "why": {
+        "tr": "will + yalın fiil."
+       }
+      },
+      {
+       "id": "c",
+       "text": "He wills work tomorrow.",
+       "lang": "en",
+       "why": {
+        "tr": "will değişmez."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "He will work tomorrow."
+     }
+    },
+    {
+     "id": "tren.a1g1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "Önceden planlanmış işler için 'be going to' sık kullanılır."
+     },
+     "answer": true,
+     "explanation": {
+      "tr": "Doğru: I'm going to visit my mother."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "will + yalın fiil (I'll go); olumsuz won't."
+    },
+    {
+     "tr": "Planlar: be going to."
+    },
+    {
+     "tr": "will bütün kişilerde aynı."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe açıklamalar ve İngilizce telaffuz tarifleri (IPA, Türkçe yaklaşık karşılıklar) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

@@ -541,36 +541,36 @@
     },
     {
      "id": "b2-lida-s0028.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "ar": "استمع. أي صفحة هذه؟"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "Yulia en sonunda uzun zamandır hiç olmadığı kadar güvende hissettiği kadın koruma evinde kalmaya başladı. En son kuş sesleriyle uyandığından beri böyle iyi hissetmemişti.",
       "lang": "tr"
+     },
+     "prompt": {
+      "ar": "ما معنى هذا؟"
      },
      "options": [
       {
        "id": "a",
-       "text": "Yulia çok yorulmuştu ve küçük kızının her gün şiddete tanık olduğu bir evde büyümesini istemiyordu. Yulia, birçok farklı şekilde de olsa istismar belirtilerinin başından beri var olduğunu fark etti.",
-       "lang": "tr",
+       "text": "يوليا كانت متعبة، ولم تكن ترغب بأن تكبر ابنتُها وهي تشاهد العنف في المنزل كل يوم. أدركت يوليا ان سوء المعاملة سيبقى موجوداً مهما حاولت من حلول لمعالجته.",
+       "lang": "ar",
        "why": {
-        "ar": "معنى هذه الصفحة: 'يوليا كانت متعبة، ولم تكن ترغب بأن تكبر ابنتُها وهي تشاهد العنف في المنزل كل يوم. أدركت يوليا ان سوء المعاملة سيبقى موجوداً مهما حاولت من حلول لمعالجته.'"
+        "ar": "هذا معنى صفحة أخرى: 'Yulia çok yorulmuştu ve küçük kızının her gün şiddete tanık olduğu bir evde büyümesini istemiyordu. Yulia, birçok farklı şekilde de olsa istismar belirtilerinin başından beri var olduğunu fark etti.'"
        }
       },
       {
        "id": "b",
-       "text": "Kocası sürekli yeteri kadar paraları olmamasından şikayet ediyor ve çok içki içiyordu. Portekiz’de şanslarını denemeye karar verdiler. Belki orada bir ev inşa etmek için daha fazla para kazanıp ailelerine daha iyi bir gelecek hazırlayabilirlerdi.",
-       "lang": "tr",
+       "text": "زوجها كان يشتكي دوماً من الفقر، وكان يشرب الكحول كثيراً. قررا أن يجربا حظهما في البرتغال. فربما يجنون المال هناك ويتمكنان من بناء منزل وتأمين مستقبل أفضل لعائلتهما.",
+       "lang": "ar",
        "why": {
-        "ar": "معنى هذه الصفحة: 'زوجها كان يشتكي دوماً من الفقر، وكان يشرب الكحول كثيراً. قررا أن يجربا حظهما في البرتغال. فربما يجنون المال هناك ويتمكنان من بناء منزل وتأمين مستقبل أفضل لعائلتهما.'"
+        "ar": "هذا معنى صفحة أخرى: 'Kocası sürekli yeteri kadar paraları olmamasından şikayet ediyor ve çok içki içiyordu. Portekiz’de şanslarını denemeye karar verdiler. Belki orada bir ev inşa etmek için daha fazla para kazanıp ailelerine daha iyi bir gelecek hazırlayabilirlerdi.'"
        }
       },
       {
        "id": "c",
-       "text": "Yulia en sonunda uzun zamandır hiç olmadığı kadar güvende hissettiği kadın koruma evinde kalmaya başladı. En son kuş sesleriyle uyandığından beri böyle iyi hissetmemişti.",
-       "lang": "tr"
+       "text": "ذهبت يوليا الى مأوى للنساء، حيث شعرت بأمانٍ لم تشهد مثله منذ زمن بعيد، فهي لم تشعر بهذا الأمان منذ أن كانت تستيقظ على اصوات العصافير في الصباح.",
+       "lang": "ar"
       }
      ],
      "correct": "c",
@@ -603,7 +603,7 @@
    "LIDA Stories — Illustrated by: Vilius Aistis Vilimas",
    "LIDA Stories — Translated by: Elif İçel",
    "LIDA Stories — Read by: Reyhan Klç",
-   "LIDA Stories — العربية translation: Zahraa",
+   "LIDA Stories — Arabic translation: Zahraa",
    "Ziman (otomatik ders düzeni)"
   ],
   "source": "https://lidastories.net/uk/stories/tr/0028/",

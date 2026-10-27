@@ -1,0 +1,564 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-en.a0.u3.l1",
+ "courseId": "fa-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "My family: خانواده؛ he و she"
+ },
+ "objective": {
+  "fa": "اعضای خانواده؛ This is my …؛ و مهم‌تر: انگلیسی برای «او» دو کلمه دارد — he (مرد) و she (زن)."
+ },
+ "outcomes": [
+  {
+   "fa": "اعضای خانواده‌ام را به انگلیسی می‌گویم."
+  },
+  {
+   "fa": "This is my mother. می‌گویم."
+  },
+  {
+   "fa": "برای مرد he و برای زن she به کار می‌برم."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 1,
+ "prerequisites": [
+  "fa-en.a0.u2.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.family",
+  "en.mother",
+  "en.father",
+  "en.brother",
+  "en.sister",
+  "en.son",
+  "en.daughter",
+  "en.this",
+  "en.my"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های قبل"
+   },
+   "points": [
+    {
+     "fa": "my = مال من، your = مال تو."
+    },
+    {
+     "fa": "th: this، mother، father."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "خانواده"
+   },
+   "paragraphs": [
+    {
+     "fa": "mother (مادر)، father (پدر)، brother (برادر)، sister (خواهر)، son (پسر)، daughter (دختر)، family (خانواده)."
+    },
+    {
+     "fa": "فارسی «او» را برای مرد و زن یکسان می‌گوید؛ انگلیسی جدا می‌کند: he = او (مرد)، she = او (زن). This is my brother. He is a teacher. — This is my sister. She is a student. این از رایج‌ترین خطاهای فارسی‌زبانان است!"
+    },
+    {
+     "fa": "فارسی عمو/دایی و عمه/خاله را جدا می‌کند؛ انگلیسی نه: uncle (عمو و دایی)، aunt (عمه و خاله)."
+    }
+   ],
+   "callout": {
+    "fa": "این خواهرم است. او دانشجوست. → This is my sister. SHE is a student. (نه he!)"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "خانواده"
+   },
+   "words": [
+    {
+     "entryId": "en.family"
+    },
+    {
+     "entryId": "en.mother"
+    },
+    {
+     "entryId": "en.father"
+    },
+    {
+     "entryId": "en.brother"
+    },
+    {
+     "entryId": "en.sister"
+    },
+    {
+     "entryId": "en.son"
+    },
+    {
+     "entryId": "en.daughter"
+    },
+    {
+     "entryId": "en.this"
+    },
+    {
+     "entryId": "en.my"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه‌ها"
+   },
+   "sentences": [
+    {
+     "id": "faen.u3l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "This is my family."
+      }
+     ],
+     "translations": {
+      "fa": "این خانوادهٔ من است."
+     }
+    },
+    {
+     "id": "faen.u3l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "This is my sister. She is a student."
+      }
+     ],
+     "translations": {
+      "fa": "این خواهرم است. او دانشجوست."
+     },
+     "note": {
+      "fa": "زن → she."
+     }
+    },
+    {
+     "id": "faen.u3l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "This is my father. He is a teacher."
+      }
+     ],
+     "translations": {
+      "fa": "این پدرم است. او معلم است."
+     },
+     "note": {
+      "fa": "مرد → he."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "faen.u3l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام است؟"
+     },
+     "audio": {
+      "text": "She is my sister.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "She is my sister.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "He is my brother.",
+       "lang": "en",
+       "why": {
+        "fa": "he و brother: مرد."
+       }
+      },
+      {
+       "id": "c",
+       "text": "She is my mother.",
+       "lang": "en",
+       "why": {
+        "fa": "mother = مادر."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "او خواهرم است."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "faen.u3l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«این مادرم است. او معلم است.» کدام درست است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "This is my mother. She is a teacher.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "This is my mother. He is a teacher.",
+       "lang": "en",
+       "why": {
+        "fa": "برای زن she."
+       }
+      },
+      {
+       "id": "c",
+       "text": "This is mother my. She is teacher.",
+       "lang": "en",
+       "why": {
+        "fa": "my قبل از اسم و a قبل از teacher."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "She برای زن."
+     }
+    },
+    {
+     "id": "faen.u3l1.build",
+     "type": "build",
+     "skill": "writing",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "fa": "«این پدرم است.» را بساز."
+     },
+     "tiles": [
+      "This",
+      "is",
+      "my",
+      "father.",
+      "mother."
+     ],
+     "answers": [
+      [
+       "This",
+       "is",
+       "my",
+       "father."
+      ]
+     ],
+     "explanation": {
+      "fa": "This is my father."
+     },
+     "stimulus": {
+      "text": "این پدرم است.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار"
+   },
+   "intro": {
+    "fa": "سه نفر از خانواده‌ات را معرفی کن و برای هر کدام he یا she بگو."
+   },
+   "prompts": [
+    {
+     "text": "This is my mother. She is a teacher.",
+     "lang": "en",
+     "translation": {
+      "fa": "این مادرم است. او معلم است."
+     }
+    },
+    {
+     "text": "This is my brother.",
+     "lang": "en",
+     "translation": {
+      "fa": "این برادرم است."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به انگلیسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.u3l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "fa": "«او (زن) دانشجوست.» را بنویس."
+     },
+     "answers": [
+      "She is a student.",
+      "She is a student",
+      "She's a student.",
+      "She's a student"
+     ],
+     "nearMisses": [
+      {
+       "answer": "He is a student.",
+       "why": {
+        "fa": "برای زن she."
+       }
+      },
+      {
+       "answer": "She is student.",
+       "why": {
+        "fa": "قبل از شغل a می‌آید: a student."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "fa": "She is a student."
+     },
+     "stimulus": {
+      "text": "او (زن) دانشجوست.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از انگلیسی به فارسی"
+   },
+   "exercises": [
+    {
+     "id": "faen.u3l1.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جفت کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "father",
+        "lang": "en"
+       },
+       "right": {
+        "text": "پدر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "son",
+        "lang": "en"
+       },
+       "right": {
+        "text": "پسر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "brother",
+        "lang": "en"
+       },
+       "right": {
+        "text": "برادر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "daughter",
+        "lang": "en"
+       },
+       "right": {
+        "text": "دختر",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "father = پدر، son = پسر، brother = برادر، daughter = دختر."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "faen.u3l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "برای مادر کدام ضمیر؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "she",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "he",
+       "lang": "en",
+       "why": {
+        "fa": "he برای مرد."
+       }
+      },
+      {
+       "id": "c",
+       "text": "it",
+       "lang": "en",
+       "why": {
+        "fa": "it برای اشیا و حیوانات."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "mother → she."
+     }
+    },
+    {
+     "id": "faen.u3l1.a2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام است؟"
+     },
+     "audio": {
+      "text": "This is my father.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "This is my father.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "This is my mother.",
+       "lang": "en",
+       "why": {
+        "fa": "mother = مادر."
+       }
+      },
+      {
+       "id": "c",
+       "text": "This is my brother.",
+       "lang": "en",
+       "why": {
+        "fa": "brother = برادر."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "این پدرم است."
+     }
+    },
+    {
+     "id": "faen.u3l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست است یا نادرست؟"
+     },
+     "statement": {
+      "fa": "انگلیسی هم مثل فارسی برای مرد و زن یک ضمیر دارد."
+     },
+     "answer": false,
+     "explanation": {
+      "fa": "نادرست: he (مرد)، she (زن)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "mother، father، brother، sister، son، daughter."
+    },
+    {
+     "fa": "This is my …"
+    },
+    {
+     "fa": "he = مرد، she = زن."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Farsça açıklamalar bir Farsça öğretmenince; İngilizce telaffuz tarifleri ve Farsça karşılaştırmalar (Latin harfli yaklaşık okunuşlar dahil) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

@@ -1,0 +1,625 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-kmr.a0.u3.l2",
+ "courseId": "ar-kmr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "الألوان بالكرمانجية: gula sor",
+  "en": "Colours in Kurmanji"
+ },
+ "objective": {
+  "ar": "الألوان بالكرمانجية؛ يأتي اللون بعد الاسم مثل العربية، لكن بحرف إضافة يتغيّر حسب الجنس: gula sor (مؤنث ‑a)، xaniyê spî (مذكّر ‑ê)؛ واللون نفسه لا يتغيّر.",
+  "en": "Colours; ezafe by gender."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف الألوان بالكرمانجية.",
+   "en": "I know the colours."
+  },
+  {
+   "ar": "أقول: gula sor، xaniyê spî.",
+   "en": "phrases"
+  },
+  {
+   "ar": "أقول: Gul sor e.",
+   "en": "statement"
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "ar-kmr.a0.u3.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.sor",
+  "kmr.sin",
+  "kmr.kesk",
+  "kmr.zer",
+  "kmr.spi",
+  "kmr.res"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدرس السابق",
+    "en": "From the last lesson"
+   },
+   "points": [
+    {
+     "ar": "bavê min (‑ê)، xwişka min (‑a).",
+     "en": "gender."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "الألوان",
+    "en": "Familiar colours"
+   },
+   "paragraphs": [
+    {
+     "ar": "sor = أحمر، şîn = أزرق، kesk = أخضر، zer = أصفر، spî = أبيض، reş = أسود.",
+     "en": "Colours; kesk."
+    },
+    {
+     "ar": "كما في العربية يأتي اللون بعد الاسم (وردة حمراء)، لكن بينهما حرف إضافة يتغيّر حسب الجنس: gul (مؤنث) ← gula sor؛ xanî (مذكّر) ← xaniyê spî. وفي العربية يتغيّر اللون نفسه (أحمر/حمراء)، أما في الكرمانجية فالكلمة sor ثابتة.",
+     "en": "Ezafe by gender."
+    },
+    {
+     "ar": "جملة: Gul sor e. = الوردة حمراء (و«e» = يكون).",
+     "en": "Statement."
+    }
+   ],
+   "callout": {
+    "ar": "وردة حمراء ← gula sor · بيت أبيض ← xaniyê spî",
+    "en": "-a / -ê"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الألوان",
+    "en": "Colours"
+   },
+   "words": [
+    {
+     "entryId": "kmr.sor"
+    },
+    {
+     "entryId": "kmr.sin"
+    },
+    {
+     "entryId": "kmr.kesk",
+     "note": {
+      "ar": "بالعربية: أخضر.",
+      "en": "Sorani sewz."
+     }
+    },
+    {
+     "entryId": "kmr.zer"
+    },
+    {
+     "entryId": "kmr.spi"
+    },
+    {
+     "entryId": "kmr.res"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "أمثلة",
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "s.ckb-kmr.gula",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "gul",
+       "role": "noun"
+      },
+      {
+       "text": "a",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "sor",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "ar": "وردة حمراء",
+      "en": "a red flower"
+     },
+     "note": {
+      "ar": "gul مؤنث ← ‑a.",
+      "en": "feminine."
+     }
+    },
+    {
+     "id": "s.ckb-kmr.xani",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "xani",
+       "role": "noun"
+      },
+      {
+       "text": "yê",
+       "role": "izafe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "spî",
+       "role": "adjective"
+      }
+     ],
+     "translations": {
+      "ar": "بيت أبيض",
+      "en": "a white house"
+     },
+     "note": {
+      "ar": "xanî مذكّر ← ‑yê.",
+      "en": "masculine."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ck7.listen.kesk",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي لون؟",
+      "en": "Listen. Which colour?"
+     },
+     "audio": {
+      "text": "kesk",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kesk",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "reş",
+       "lang": "kmr",
+       "why": {
+        "ar": "reş = أسود.",
+        "en": "black."
+       }
+      },
+      {
+       "id": "c",
+       "text": "zer",
+       "lang": "kmr",
+       "why": {
+        "ar": "zer = أصفر.",
+        "en": "yellow."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "kesk = أخضر.",
+      "en": "green."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ck7.read.sewz",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "«أخضر» بالكرمانجية:",
+      "en": "'green':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kesk",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "sewz",
+       "lang": "kmr",
+       "why": {
+        "ar": "بالكرمانجية: kesk.",
+        "en": "kesk."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şîn",
+       "lang": "kmr",
+       "why": {
+        "ar": "şîn = أزرق.",
+        "en": "blue."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "kesk.",
+      "en": "kesk."
+     }
+    },
+    {
+     "id": "ck7.read.gula",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«وردة حمراء» بالكرمانجية:",
+      "en": "'a red flower':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "gula sor",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "gulê sor",
+       "lang": "kmr",
+       "why": {
+        "ar": "gul مؤنث ← ‑a.",
+        "en": "feminine."
+       }
+      },
+      {
+       "id": "c",
+       "text": "guli sor",
+       "lang": "kmr",
+       "why": {
+        "ar": "لا بد من حرف الإضافة: gula.",
+        "en": "No -î."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "gula sor.",
+      "en": "gula sor."
+     }
+    },
+    {
+     "id": "ck7.type.white",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "ar": "اكتب بالكرمانجية: «أبيض».",
+      "en": "Write 'white'."
+     },
+     "answers": [
+      "spî"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "î"
+     ],
+     "explanation": {
+      "ar": "spî.",
+      "en": "spî."
+     },
+     "stimulus": {
+      "text": "أبيض",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "قل ثلاثة أشياء بألوانها وسجّل صوتك.",
+    "en": "Describe three things."
+   },
+   "prompts": [
+    {
+     "text": "gula sor, xaniyê spî, pisîka reş",
+     "lang": "kmr",
+     "translation": {
+      "ar": "وردة حمراء، بيت أبيض، قطة سوداء",
+      "en": "red flower, white house, black cat"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الكرمانجية",
+    "en": "Sorani → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "ck7.tt.stmt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "ar": "ترجم: «الوردة حمراء».",
+      "en": "Translate: 'The flower is red'."
+     },
+     "answers": [
+      "Gul sor e.",
+      "Gul sor e"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ar": "Gul sor e.",
+      "en": "Gul sor e."
+     },
+     "stimulus": {
+      "text": "الوردة حمراء.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الكرمانجية إلى العربية",
+    "en": "Kurmanji → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "ck7.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "sor",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "أحمر",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "şîn",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "أزرق",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "zer",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "أصفر",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "reş",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "أسود",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "الألوان",
+      "en": "colours"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ck7.a.xani",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«بيت أبيض» بالكرمانجية:",
+      "en": "'a white house':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "xaniyê spî",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "xaniya spî",
+       "lang": "kmr",
+       "why": {
+        "ar": "xanî مذكّر ← ‑yê.",
+        "en": "masculine."
+       }
+      },
+      {
+       "id": "c",
+       "text": "spî xanî",
+       "lang": "kmr",
+       "why": {
+        "ar": "اللون يأتي بعد الاسم.",
+        "en": "after."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "xaniyê spî.",
+      "en": "xaniyê spî."
+     }
+    },
+    {
+     "id": "ck7.a.kesk",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "ما معنى kesk؟",
+      "en": "What is kesk?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أخضر",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أزرق",
+       "lang": "ar",
+       "why": {
+        "ar": "أزرق = şîn.",
+        "en": "blue."
+       }
+      },
+      {
+       "id": "c",
+       "text": "أصفر",
+       "lang": "ar",
+       "why": {
+        "ar": "أصفر = zer.",
+        "en": "yellow."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "kesk = أخضر.",
+      "en": "green."
+     }
+    },
+    {
+     "id": "ck7.a.gender",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صحيح أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "في الكرمانجية يتغيّر حرف الإضافة قبل اللون حسب جنس الاسم.",
+      "en": "In Kurmanji the ezafe depends on the noun's gender."
+     },
+     "answer": true,
+     "explanation": {
+      "ar": "صحيح: gula / xaniyê.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "sor · şîn · kesk · zer · spî · reş",
+     "en": "colours"
+    },
+    {
+     "ar": "gula sor (مؤنث) · xaniyê spî (مذكّر)",
+     "en": "gender"
+    },
+    {
+     "ar": "اللون ثابت؛ الإضافة تتغيّر",
+     "en": "different word"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Soranî→Kurmancî kursunun (ckb-kmr) ders yapısı ve Kurmancî içeriği temel alındı; açıklamalar Arapça konuşan öğrenciye göre yeniden yazıldı (Arapçada olmayan p/g/v/ç/ê sesleri, Kurmancîdeki Arapça alıntılar, izafe ↔ Arapça izafe, cinsiyet izafede, fiil sonda, ergatif geçmiş). Arapça metinler bir Arapça öğretmenince, Kurmancî–Arapça karşılaştırmalar bir Kurmancî öğretmenince gözden geçirilmeli."
+ }
+}

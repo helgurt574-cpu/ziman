@@ -1,0 +1,662 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-tr.a0.u4.l2",
+ "courseId": "ckb-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ckb": "لە چێشتخانە: Ne kadar?",
+  "en": "At the restaurant"
+ },
+ "objective": {
+  "ckb": "داواکردنی بەڕێز (lütfen = تکایە)، پرسینی نرخ (Ne kadar?) و حیساب (hesap = حیساب)؛ ژمارەکانی ١١ تا ٢٠ کە لە تورکیدا دوو وشەن: on bir، on iki … yirmi.",
+  "en": "Order, price, bill; 11–20 as two words."
+ },
+ "outcomes": [
+  {
+   "ckb": "دەژمێرم: on bir … yirmi.",
+   "en": "I know 11–20."
+  },
+  {
+   "ckb": "دەڵێم: İki çay, lütfen.",
+   "en": "I can order."
+  },
+  {
+   "ckb": "دەپرسم: Ne kadar? و دەڵێم: Hesap, lütfen.",
+   "en": "price and bill."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "ckb-tr.a0.u4.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.num.onbir",
+  "tr.num.oniki",
+  "tr.num.onbes",
+  "tr.num.yirmi",
+  "tr.nekadar",
+  "tr.lutfen",
+  "tr.hesap",
+  "tr.lira"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ckb": "üç kitap — دوای ژمارە تاک، وەک کوردی.",
+     "en": "Singular."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "داواکردن و حیساب",
+    "en": "Ordering and paying"
+   },
+   "paragraphs": [
+    {
+     "ckb": "لە کوردیدا ١١ تا ١٩ یەک وشەن (یازدە، دوازدە…). لە تورکیدا دوو وشە: on (دە) + یەکان: on bir ١١، on iki ١٢، on beş ١٥ … و yirmi ٢٠.",
+     "en": "11–19 two words."
+    },
+    {
+     "ckb": "lütfen لە «لوتف»ی عەرەبییەوە هاتووە (هەمان «لوتف»ی کوردی) و واتای «تکایە»یە: İki çay, lütfen. (دوو چا، تکایە) — وەک کوردی دوای ژمارە تاک.",
+     "en": "lütfen = lotfan."
+    },
+    {
+     "ckb": "نرخ: Ne kadar? (بە چەندە؟) وەڵام: On beş lira. حیساب: Hesap, lütfen. — hesap = حیساب.",
+     "en": "Ne kadar? Hesap."
+    },
+    {
+     "ckb": "سوپاس: Teşekkürler. گارسۆن ڕەنگە بڵێت: Afiyet olsun (نۆشی گیان).",
+     "en": "Afiyet olsun = nuš-e jân."
+    }
+   ],
+   "callout": {
+    "ckb": "تکایە = lütfen · حیساب = hesap",
+    "en": "shared words"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.num.onbir"
+    },
+    {
+     "entryId": "tr.num.oniki"
+    },
+    {
+     "entryId": "tr.num.onbes"
+    },
+    {
+     "entryId": "tr.num.yirmi"
+    },
+    {
+     "entryId": "tr.nekadar"
+    },
+    {
+     "entryId": "tr.lutfen"
+    },
+    {
+     "entryId": "tr.hesap"
+    },
+    {
+     "entryId": "tr.lira"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "لە چێشتخانە",
+    "en": "At the restaurant"
+   },
+   "sentences": [
+    {
+     "id": "s.fa-tr.order",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "İki",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çay",
+       "role": "noun"
+      },
+      {
+       "text": ","
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "lütfen",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ckb": "دوو چا، تکایە.",
+      "en": "Two teas, please."
+     }
+    },
+    {
+     "id": "s.fa-tr.price",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ne kadar",
+       "role": "question"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "ckb": "ئەمە بە چەندە؟",
+      "en": "How much is this?"
+     }
+    },
+    {
+     "id": "s.fa-tr.bill",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hesap",
+       "role": "noun"
+      },
+      {
+       "text": ","
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "lütfen",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ckb": "حیساب، تکایە.",
+      "en": "The bill, please."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ft9.listen.price",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. نرخەکە چەندە؟",
+      "en": "Listen. What is the price?"
+     },
+     "audio": {
+      "text": "Yirmi lira.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Yirmi lira.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "On iki lira.",
+       "lang": "tr",
+       "why": {
+        "ckb": "on iki = ١٢؛ تۆ yirmi ت بیست.",
+        "en": "12."
+       }
+      },
+      {
+       "id": "c",
+       "text": "On lira.",
+       "lang": "tr",
+       "why": {
+        "ckb": "on = ١٠.",
+        "en": "10."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "بیست لیرە.",
+      "en": "20 lira."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ft9.read.12",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "ckb": "on iki چەندە؟",
+      "en": "What is on iki?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "۱۲",
+       "lang": "und"
+      },
+      {
+       "id": "b",
+       "text": "۲",
+       "lang": "und",
+       "why": {
+        "ckb": "٢ = iki.",
+        "en": "2."
+       }
+      },
+      {
+       "id": "c",
+       "text": "۲۰",
+       "lang": "und",
+       "why": {
+        "ckb": "٢٠ = yirmi.",
+        "en": "20."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "on + iki = ١٢.",
+      "en": "12."
+     }
+    },
+    {
+     "id": "ft9.read.lutfen",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "lütfen لە کام وشەوە هاتووە؟",
+      "en": "lütfen is the same as…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "لوتف (تکایە)",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "لەتیف",
+       "lang": "ckb",
+       "why": {
+        "ckb": "هاوڕەگن، بەڵام وشەکە «لوتف»ە.",
+        "en": "Same root."
+       }
+      },
+      {
+       "id": "c",
+       "text": "تکا",
+       "lang": "ckb",
+       "why": {
+        "ckb": "نەخێر.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "لوتف.",
+      "en": "lotfan."
+     }
+    },
+    {
+     "id": "ft9.type.15",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "transcribe",
+     "lang": "tr",
+     "prompt": {
+      "ckb": "١٥ بە تورکی بنووسە.",
+      "en": "Write 15."
+     },
+     "answers": [
+      "on beş",
+      "onbeş"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ş"
+     ],
+     "explanation": {
+      "ckb": "on + beş.",
+      "en": "on beş."
+     },
+     "stimulus": {
+      "text": "15",
+      "lang": "und"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ckb": "لەگەڵ گارسۆن گفتوگۆ بکە و تۆماری بکە.",
+    "en": "Role-play and record."
+   },
+   "prompts": [
+    {
+     "text": "İki çay ve ekmek, lütfen. Ne kadar? Teşekkürler!",
+     "lang": "tr",
+     "translation": {
+      "ckb": "دوو چا و نان، تکایە. بە چەندە؟ سوپاس!",
+      "en": "Two teas and bread, please. How much? Thanks!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "کوردی بۆ تورکی",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ft9.tt.price",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ckb": "وەریبگێڕە: «ئەمە بە چەندە؟»",
+      "en": "Translate: 'How much is this?'"
+     },
+     "answers": [
+      "Bu ne kadar?",
+      "Bu ne kadar",
+      "Ne kadar?"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "Bu ne kadar?",
+      "en": "Bu ne kadar?"
+     },
+     "stimulus": {
+      "text": "ئەمە بە چەندە؟",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "تورکی بۆ کوردی",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "ft9.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "on bir",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "یازدە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "on beş",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "پازدە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "yirmi",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "بیست",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "hesap",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "حیساب",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "١١، ١٥، ٢٠، حیساب.",
+      "en": "11, 15, 20, bill."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ft9.a.bill",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بۆ حیساب چی دەڵێیت؟",
+      "en": "How do you ask for the bill?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hesap, lütfen.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Ne kadar?",
+       "lang": "tr",
+       "why": {
+        "ckb": "ئەمە نرخ دەپرسێت.",
+        "en": "price."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Afiyet olsun.",
+       "lang": "tr",
+       "why": {
+        "ckb": "ئەمە «نۆشی گیان»ە.",
+        "en": "enjoy."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "Hesap, lütfen.",
+      "en": "Hesap, lütfen."
+     }
+    },
+    {
+     "id": "ft9.a.two",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "١١ تا ١٩ لە تورکیدا…",
+      "en": "Turkish 11–19 are…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دوو وشەن: on bir",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "یەک وشەن وەک یازدە",
+       "lang": "ckb",
+       "why": {
+        "ckb": "نەخێر؛ دوو وشەن.",
+        "en": "Two words."
+       }
+      },
+      {
+       "id": "c",
+       "text": "لە کوردییەوە وەرگیراون",
+       "lang": "ckb",
+       "why": {
+        "ckb": "نەخێر.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "on + یەکان.",
+      "en": "two words."
+     }
+    },
+    {
+     "id": "ft9.a.lutfen",
+     "type": "true_false",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ckb": "lütfen ی تورکی و «لوتف»ی کوردی لە یەک ڕەگن.",
+      "en": "lütfen and lotfan are the same word."
+     },
+     "answer": true,
+     "explanation": {
+      "ckb": "ڕاستە: هەردووکیان لە عەرەبییەوە.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ckb": "on bir … on dokuz · yirmi",
+     "en": "11–20"
+    },
+    {
+     "ckb": "… lütfen · Ne kadar? · Hesap, lütfen.",
+     "en": "please, price, bill"
+    },
+    {
+     "ckb": "Teşekkürler · Afiyet olsun",
+     "en": "thanks, enjoy"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe→Farsça kursunun (fa-tr) ders yapısı ve Türkçe içeriği temel alındı; açıklamalar Soranî konuşan öğrenciye göre yeniden yazıldı (ortak kelimeler, ح/ع/ق/غ sesleri, bizroke ≈ ı, Soranî ekleri). Soranî metinler bir Soranî öğretmenince, Türkçe–Kürtçe karşılaştırmalar bir Türkçe öğretmenince gözden geçirilmeli."
+ }
+}

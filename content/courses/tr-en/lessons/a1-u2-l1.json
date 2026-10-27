@@ -1,0 +1,549 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.u2.l1",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "tr": "Yesterday I worked: geçmiş zaman (Past Simple)"
+ },
+ "objective": {
+  "tr": "Past Simple'ı kurmak: düzenli fiillerde -ed (worked), düzensizlerde ezber biçim (went, ate, saw); olumsuz ve soru için did."
+ },
+ "outcomes": [
+  {
+   "tr": "Dün yaptıklarımı anlatırım: Yesterday I worked."
+  },
+  {
+   "tr": "Sık düzensiz fiilleri bilirim: go → went, eat → ate, see → saw, drink → drank, write → wrote."
+  },
+  {
+   "tr": "Olumsuz: I didn't go. (didn't + yalın fiil)"
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-en.a1.u1.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.worked",
+  "en.went",
+  "en.ate",
+  "en.drank",
+  "en.saw",
+  "en.wrote",
+  "en.yesterday"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Present Simple: I work, she works."
+    },
+    {
+     "tr": "don't / doesn't."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Geçmiş zaman"
+   },
+   "paragraphs": [
+    {
+     "tr": "Türkçede -dı eki her fiile gelir (çalıştım, gittim); İngilizcede düzenli fiiller -ed alır (work → worked), ama en sık fiillerin çoğu düzensizdir ve ezberlenir: go → went, eat → ate, see → saw, drink → drank, write → wrote."
+    },
+    {
+     "tr": "Güzel haber: geçmişte bütün kişiler aynıdır, -s yok: I worked, she worked, they went."
+    },
+    {
+     "tr": "Olumsuz ve soru did ile kurulur ve fiil yalın hâline döner: I didn't go (went değil!). Did you eat? — Yes, I did."
+    }
+   ],
+   "callout": {
+    "tr": "Hata: 'I didn't went.' Doğrusu: I didn't go. Geçmiş bilgisi zaten did'de."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Geçmiş biçimler"
+   },
+   "words": [
+    {
+     "entryId": "en.worked"
+    },
+    {
+     "entryId": "en.went"
+    },
+    {
+     "entryId": "en.ate"
+    },
+    {
+     "entryId": "en.drank"
+    },
+    {
+     "entryId": "en.saw"
+    },
+    {
+     "entryId": "en.wrote"
+    },
+    {
+     "entryId": "en.yesterday"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "tren.a1u2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Yesterday I worked at home."
+      }
+     ],
+     "translations": {
+      "tr": "Dün evde çalıştım."
+     }
+    },
+    {
+     "id": "tren.a1u2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "We went to the zoo."
+      }
+     ],
+     "translations": {
+      "tr": "Hayvanat bahçesine gittik."
+     }
+    },
+    {
+     "id": "tren.a1u2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "She didn't eat meat."
+      }
+     ],
+     "translations": {
+      "tr": "O et yemedi."
+     },
+     "note": {
+      "tr": "didn't + eat (yalın)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangisi?"
+     },
+     "audio": {
+      "text": "I went to work.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I went to work.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I go to work.",
+       "lang": "en",
+       "why": {
+        "tr": "go şimdiki/geniş zaman; duyduğun went idi."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I didn't go to work.",
+       "lang": "en",
+       "why": {
+        "tr": "didn't yoktu."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "I went to work. = İşe gittim."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'eat' fiilinin geçmiş biçimi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ate",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "eated",
+       "lang": "en",
+       "why": {
+        "tr": "eat düzensizdir: ate."
+       }
+      },
+      {
+       "id": "c",
+       "text": "eats",
+       "lang": "en",
+       "why": {
+        "tr": "eats geniş zaman (he/she)."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "eat → ate."
+     }
+    },
+    {
+     "id": "tren.a1u2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "'Dün çay içtim.' cümlesini kur."
+     },
+     "tiles": [
+      "Yesterday",
+      "I",
+      "drank",
+      "tea.",
+      "drink"
+     ],
+     "answers": [
+      [
+       "Yesterday",
+       "I",
+       "drank",
+       "tea."
+      ]
+     ],
+     "explanation": {
+      "tr": "Yesterday I drank tea."
+     },
+     "stimulus": {
+      "text": "Dün çay içtim.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Dün yaptığın üç şeyi anlat."
+   },
+   "prompts": [
+    {
+     "text": "Yesterday I went to work.",
+     "lang": "en",
+     "translation": {
+      "tr": "Dün işe gittim."
+     }
+    },
+    {
+     "text": "I ate bread and cheese.",
+     "lang": "en",
+     "translation": {
+      "tr": "Ekmek ve peynir yedim."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden İngilizceye"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'Gitmedim.'"
+     },
+     "answers": [
+      "I didn't go.",
+      "I didn't go",
+      "I did not go.",
+      "I did not go"
+     ],
+     "nearMisses": [
+      {
+       "answer": "I didn't went.",
+       "why": {
+        "tr": "didn't'tan sonra yalın fiil: go."
+       }
+      },
+      {
+       "answer": "I don't go.",
+       "why": {
+        "tr": "Bu geniş zaman: gitmem. Geçmiş için didn't."
+       }
+      }
+     ],
+     "keyboard": [],
+     "explanation": {
+      "tr": "I didn't go."
+     },
+     "stimulus": {
+      "text": "Gitmedim.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizceden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "went",
+        "lang": "en"
+       },
+       "right": {
+        "text": "gitti",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "saw",
+        "lang": "en"
+       },
+       "right": {
+        "text": "gördü",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "wrote",
+        "lang": "en"
+       },
+       "right": {
+        "text": "yazdı",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "worked",
+        "lang": "en"
+       },
+       "right": {
+        "text": "çalıştı",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "go → went, see → saw, write → wrote, work → worked."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.a1u2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Hangisi doğru?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "He didn't see the map.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "He didn't saw the map.",
+       "lang": "en",
+       "why": {
+        "tr": "didn't + yalın fiil: see."
+       }
+      },
+      {
+       "id": "c",
+       "text": "He not saw the map.",
+       "lang": "en",
+       "why": {
+        "tr": "Olumsuz için didn't gerekir."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "He didn't see the map."
+     }
+    },
+    {
+     "id": "tren.a1u2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "'write' fiilinin geçmişi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "wrote",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "writed",
+       "lang": "en",
+       "why": {
+        "tr": "Düzensiz: wrote."
+       }
+      },
+      {
+       "id": "c",
+       "text": "written",
+       "lang": "en",
+       "why": {
+        "tr": "written başka bir biçim (have written)."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "write → wrote."
+     }
+    },
+    {
+     "id": "tren.a1u2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "Past Simple'da she ile fiile ayrıca -s eklenir: she wents."
+     },
+     "answer": false,
+     "explanation": {
+      "tr": "Yanlış: geçmişte -s yok: she went."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Düzenli: -ed (worked). Düzensiz: went, ate, saw, drank, wrote."
+    },
+    {
+     "tr": "Bütün kişiler aynı biçim."
+    },
+    {
+     "tr": "Olumsuz/soru: didn't / did + yalın fiil."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Türkçe açıklamalar ve İngilizce telaffuz tarifleri (IPA, Türkçe yaklaşık karşılıklar) bir İngilizce öğretmenince gözden geçirilmeli. Telaffuz İngiliz İngilizcesi (RP) temel alınarak anlatıldı."
+ }
+}

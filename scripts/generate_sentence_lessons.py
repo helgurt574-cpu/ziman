@@ -15,7 +15,7 @@ TATOEBA = {'kmr': 'kmr', 'ckb': 'ckb', 'tr': 'tur', 'ar': 'ara', 'fa': 'pes', 'e
 # kurs → (açıklama dili, hedef dil)
 COURSES = {'en-ckb': ('en', 'ckb'), 'en-ar': ('en', 'ar'), 'en-fa': ('en', 'fa'), 'en-kmr': ('en', 'kmr'), 'en-tr': ('en', 'tr'),
            'tr-ar': ('tr', 'ar'), 'tr-fa': ('tr', 'fa'), 'tr-kmr': ('tr', 'kmr'), 'kmr-tr': ('kmr', 'tr'),
-           'ar-en': ('ar', 'en'), 'ar-tr': ('ar', 'tr'), 'fa-tr': ('fa', 'tr')}
+           'ar-en': ('ar', 'en'), 'ar-tr': ('ar', 'tr'), 'fa-tr': ('fa', 'tr'), 'tr-en': ('tr', 'en'), 'kmr-en': ('kmr', 'en'), 'fa-en': ('fa', 'en'), 'ckb-en': ('ckb', 'en')}
 LEVELS = [('A1', 2, 5), ('A2', 6, 8), ('B1', 9, 12)]
 PER_LESSON, PER_UNIT, MAX_LESSONS = 8, 10, 20
 HAS_AUDIO = {'kmr', 'tr', 'en', 'fa'}  # Arapça yok; Soranî sesleri yalnız önceden üretilmiş metinler için
@@ -42,7 +42,7 @@ UI = {
   speak_intro='Read the sentences aloud and record yourself.', listen_p='Listen. Which sentence?', meaning_p='What does this sentence mean?', choose_p='Which is the {T} sentence?', build_p='Build the sentence.',
   match_p='Match.', why_other="That is the meaning of another sentence: '{o}'", why_target="That sentence means: '{g}'", sum1='You practised {count} sentences.', sum2='Rebuild the ones you found hard.',
   notes='Automatically generated from Tatoeba sentence pairs. Sentences were written by volunteers; naturalness and translation accuracy should be reviewed.'),
- 'kmr': dict(T={'tr': 'tirkî'}, S='kurmancî',
+ 'kmr': dict(T={'tr': 'tirkî', 'en': 'îngilîzî'}, S='kurmancî',
   title='Hevok {lv} · {n}', unit='Hevok {lv} · {u}', unit_desc='Hevokên kurt ên rastîn ên {T} ji Tatoebayê.',
   objective='{count} hevokên kurt ên {T} bixwîne, fêm bike û ava bike.', out1='Ez van hevokan dixwînim û fêm dikim.', out2='Ez peyvan rêz dikim û hevokê ava dikim.',
   review='Ji dersên berê', rev1='Di hevokan de li peyvên ku tu dizanî bigere.', intro='Hevok', p1='Ev hevok ji projeya Tatoeba ne; dilxwazan nivîsandine û wergerandine. Pêşî bixwîne, paşê here ser hînkirinan.',
@@ -50,6 +50,14 @@ UI = {
   speak_intro='Hevokan bi dengekî bilind bixwîne û xwe tomar bike.', listen_p='Guhdarî bike. Kîjan hevok?', meaning_p='Ev hevok çi tê wateyê?', choose_p='Bi {T} kîjan e?', build_p='Hevokê ava bike.',
   match_p='Li hev bîne.', why_other="Ev wateya hevokeke din e: '{o}'", why_target="Wateya vê hevokê: '{g}'", sum1='Te di vê dersê de {count} hevok xebitandin.', sum2='Hevokên ku zehmet bûn dîsa ava bike.',
   notes='Bi awayekî otomatîk ji cotên hevokan ên Tatoeba hatiye çêkirin. Divê werger û xwezayîbûn werin kontrolkirin.'),
+ 'ckb': dict(T={'en': 'ئینگلیزی', 'tr': 'تورکی', 'kmr': 'کورمانجی'}, S='کوردی (سۆرانی)',
+  title='ڕاهێنانی ڕستە {lv} · {n}', unit='ڕاهێنانی ڕستە {lv} · {u}', unit_desc='ڕستەی کورتی ڕاستەقینەی {T} لە Tatoeba.',
+  objective='خوێندنەوە، تێگەیشتن و دروستکردنی {count} ڕستەی کورتی {T}.', out1='ئەم ڕستانە دەخوێنمەوە و تێیان دەگەم.', out2='بە ڕیزکردنی وشەکان ڕستە دروست دەکەم.',
+  review='لە وانەکانی پێشوو', rev1='لە ڕستەکاندا بەدوای ئەو وشانەدا بگەڕێ کە دەیانزانیت.', intro='ڕستەکان', p1='ئەم ڕستانە لە پرۆژەی Tatoeba ـەوەن؛ خۆبەخشان نووسیویانن و وەریانگێڕاون. سەرەتا بیانخوێنەوە، پاشان بڕۆ سەر ڕاهێنانەکان.',
+  sentences='ڕستەی نموونە', listening='گوێگرتن', rw='خوێندنەوە و نووسین', to_target='لە {S}ـەوە بۆ {T}', to_source='لە {T}ـەوە بۆ {S}', assessment='هەڵسەنگاندن', summary='کورتە', speaking='قسەکردن',
+  speak_intro='ڕستەکان بە دەنگی بەرز بخوێنەوە و دەنگی خۆت تۆمار بکە.', listen_p='گوێ بگرە. کام ڕستە؟', meaning_p='واتای ئەم ڕستەیە چییە؟', choose_p='بە {T} کامەیە؟', build_p='ڕستەکە دروست بکە.',
+  match_p='بیانگونجێنە.', why_other="ئەمە واتای ڕستەیەکی ترە: '{o}'", why_target="واتای ئەم ڕستەیە: '{g}'", sum1='لەم وانەیەدا {count} ڕستەت ڕاهێنا.', sum2='ڕستە قورسەکان دووبارە دروست بکەوە.',
+  notes='Automatically generated from Tatoeba sentence pairs; Sorani interface text and translations should be reviewed.'),
  'ar': dict(T={'en': 'الإنجليزية', 'tr': 'التركية'}, S='العربية',
   title='تدريب على الجمل {lv} · {n}', unit='تدريب على الجمل {lv} · {u}', unit_desc='جمل قصيرة حقيقية باللغة {T} من مشروع Tatoeba.',
   objective='قراءة {count} جمل قصيرة باللغة {T} وفهمها وتركيبها.', out1='أقرأ هذه الجمل وأفهمها.', out2='أركّب الجملة بترتيب الكلمات.',
@@ -58,7 +66,7 @@ UI = {
   speak_intro='اقرأ الجمل بصوت عالٍ وسجّل صوتك.', listen_p='استمع. أي جملة؟', meaning_p='ما معنى هذه الجملة؟', choose_p='أي جملة باللغة {T}؟', build_p='رتّب الجملة.',
   match_p='صِل.', why_other="هذا معنى جملة أخرى: '{o}'", why_target="معنى هذه الجملة: '{g}'", sum1='تدرّبت على {count} جمل.', sum2='أعد تركيب الجمل الصعبة.',
   notes='Automatically generated from Tatoeba sentence pairs; Arabic interface text and translations should be reviewed.'),
- 'fa': dict(T={'tr': 'ترکی'}, S='فارسی',
+ 'fa': dict(T={'tr': 'ترکی', 'en': 'انگلیسی'}, S='فارسی',
   title='تمرین جمله {lv} · {n}', unit='تمرین جمله {lv} · {u}', unit_desc='جمله‌های کوتاه واقعی به {T} از پروژهٔ Tatoeba.',
   objective='خواندن، فهمیدن و ساختن {count} جملهٔ کوتاه به {T}.', out1='این جمله‌ها را می‌خوانم و می‌فهمم.', out2='با مرتب کردن کلمه‌ها جمله می‌سازم.',
   review='از درس‌های قبل', rev1='در جمله‌ها دنبال کلمه‌هایی بگرد که می‌دانی.', intro='جمله‌ها', p1='این جمله‌ها از پروژهٔ Tatoeba هستند و داوطلبان آن‌ها را نوشته و ترجمه کرده‌اند. اول بخوان، بعد سراغ تمرین‌ها برو.',
@@ -74,6 +82,7 @@ def _fix_script(lang, v):
     if lang == 'ar': return v.replace('ی', 'ي').replace('ک', 'ك')
     return v
 UI = {k: _fix_script(k, v) for k, v in UI.items()}
+UI['ckb'] = {k: (v.replace('ي', 'ی').replace('ك', 'ک') if isinstance(v, str) else v) for k, v in UI['ckb'].items()}
 
 def norm(lang, s):
     s = unicodedata.normalize('NFC', s.strip())

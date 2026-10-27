@@ -553,36 +553,36 @@
     },
     {
      "id": "b2-lida-s0015.a.2",
-     "type": "listen_choose",
-     "skill": "listening",
-     "prompt": {
-      "fa": "گوش کن. کدام صفحه است؟"
-     },
-     "audio": {
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
       "text": "Tatil günlerinde, hasta olup işe gitmediğimde hiç ödeme almıyorum. Genel olarak hiç hakkım yok. Bunun doğru olduğunu düşünmüyorum ama bu işe ihtiyacım var. İş arkadaşlarımın çoğu dünyanın her yerinden gelen göçmenler.",
       "lang": "tr"
+     },
+     "prompt": {
+      "fa": "معنی این چیست؟"
      },
      "options": [
       {
        "id": "a",
-       "text": "Adım Agostino ve 51 yaşındayım. İşim, Bisiklet ile yemek teslimatı yapmak. İki kızım var ama neredeyse hiç konuşmuyoruz. Anneleriyle boşandığımız için artık beraber yaşamıyoruz.",
-       "lang": "tr",
+       "text": "اسم من آگوستینو هستش و پنجاه و یک سالمه. کار من دلیوری غذا با دوچرخه است. من دو تا دختر دارم اما ما بندرت با هم حرف میزنیم. من و مادرشون با هم زندگی نمی کنیم چون که ما از هم طلاق گرفتیم.",
+       "lang": "fa",
        "why": {
-        "fa": "معنی این صفحه: 'اسم من آگوستینو هستش و پنجاه و یک سالمه. کار من دلیوری غذا با دوچرخه است. من دو تا دختر دارم اما ما بندرت با هم حرف میزنیم. من و مادرشون با هم زندگی نمی کنیم چون که ما از هم طلاق گرفتیم.'"
+        "fa": "این معنی صفحهٔ دیگری است: 'Adım Agostino ve 51 yaşındayım. İşim, Bisiklet ile yemek teslimatı yapmak. İki kızım var ama neredeyse hiç konuşmuyoruz. Anneleriyle boşandığımız için artık beraber yaşamıyoruz.'"
        }
       },
       {
        "id": "b",
-       "text": "Uzun bir süreden sonra tüm emeklerimizin karşılığını aldık. Büyük bir teslimat şirketi çok büyük para cezası ödemek ve işçilerine kalıcı işler vermek zorunda kaldı. Bu tüm dünya çapında ilk kez yaşandı. Görünüşe göre işler iyileşmeye başlıyor.",
-       "lang": "tr",
+       "text": "بعد از مدتهای مدید تمام زحمات ما نتیجه داد. یک شرکت بزرگ دلیوری باید جریمه هنگفتی می‌پرداخت و به کارگران شغل دائمی میداد. این اولین بار بود که در تمام دنیا چنین اتفاقی می افتاد. به نظر می رسید اوضاع در حال بهبود و اصلاح است.",
+       "lang": "fa",
        "why": {
-        "fa": "معنی این صفحه: 'بعد از مدتهای مدید تمام زحمات ما نتیجه داد. یک شرکت بزرگ دلیوری باید جریمه هنگفتی می‌پرداخت و به کارگران شغل دائمی میداد. این اولین بار بود که در تمام دنیا چنین اتفاقی می افتاد. به نظر می رسید اوضاع در حال بهبود و اصلاح است.'"
+        "fa": "این معنی صفحهٔ دیگری است: 'Uzun bir süreden sonra tüm emeklerimizin karşılığını aldık. Büyük bir teslimat şirketi çok büyük para cezası ödemek ve işçilerine kalıcı işler vermek zorunda kaldı. Bu tüm dünya çapında ilk kez yaşandı. Görünüşe göre işler iyileşmeye başlıyor.'"
        }
       },
       {
        "id": "c",
-       "text": "Tatil günlerinde, hasta olup işe gitmediğimde hiç ödeme almıyorum. Genel olarak hiç hakkım yok. Bunun doğru olduğunu düşünmüyorum ama bu işe ihtiyacım var. İş arkadaşlarımın çoğu dünyanın her yerinden gelen göçmenler.",
-       "lang": "tr"
+       "text": "اونها برای روزهای تعطیل و روزهایی که مریضم چیزی پرداخت نمی‌کنن، در واقع اونجا من هیچ حقی ندارم. من این رو درست نمیدونم، اما من به کار احتیاج دارم. بیشتر کسانی که اونجا کار می‌کنن مهاجرانی از سراسر دنیا هستن.",
+       "lang": "fa"
       }
      ],
      "correct": "c",
@@ -615,7 +615,7 @@
    "LIDA Stories — Illustrated by: Billie Cejka Risnes",
    "LIDA Stories — Translated by: Elif İçel",
    "LIDA Stories — Read by: Reyhan Klç",
-   "LIDA Stories — فارسی translation: Sam Saf",
+   "LIDA Stories — Persian translation: Sam Saf",
    "Ziman (otomatik ders düzeni)"
   ],
   "source": "https://lidastories.net/uk/stories/tr/0015/",
