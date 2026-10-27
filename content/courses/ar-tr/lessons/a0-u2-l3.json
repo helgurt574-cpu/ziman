@@ -1,0 +1,693 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-tr.a0.u2.l3",
+ "courseId": "ar-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "التعارف: Benim adım …",
+  "en": "Introductions: Benim adım …"
+ },
+ "objective": {
+  "ar": "أن تعرّف بنفسك بالتركية: Benim adım Samir. Senin adın ne? Ben öğrenciyim. — وتلاحظ أن الملكية لاحقة مثل العربية (ad-ım = اسم-ي)، وأن «أنا طالب» تحتاج لاحقة ‑im.",
+  "en": "Introduce yourself; possessive suffix like Arabic; copula suffix."
+ },
+ "outcomes": [
+  {
+   "ar": "أقول: Benim adım … / Senin adın ne?",
+   "en": "I can give and ask names."
+  },
+  {
+   "ar": "أقول: Ben öğrenciyim / Ben öğretmenim.",
+   "en": "I can say what I am."
+  },
+  {
+   "ar": "أعرف أن öğrenci للطالب والطالبة.",
+   "en": "No gender."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-tr.a0.u2.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.ad",
+  "tr.ben",
+  "tr.sen",
+  "tr.ne",
+  "tr.ogrenci",
+  "tr.ogretmen",
+  "tr.memnun"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ar": "İyi-yim = بخير-أنا: الضمير لاحقة.",
+     "en": "Suffix."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "اسمي سمير",
+    "en": "My name is Samir"
+   },
+   "paragraphs": [
+    {
+     "ar": "ad = اسم. «اسمي» = adım: ad + ım، تمامًا مثل اسم + ي. و«اسمك» = adın. ويمكن إضافة الضمير للتوكيد: Benim adım (اسمي أنا)، Senin adın.",
+     "en": "ad-ım = ism-ī."
+    },
+    {
+     "ar": "السؤال: Senin adın ne? (اسمك ما؟) — الفعل والسؤال في آخر الجملة. الجواب: Benim adım Samir.",
+     "en": "Senin adın ne?"
+    },
+    {
+     "ar": "في العربية «أنا طالب» بلا فعل. في التركية تُضاف لاحقة «أكون» إلى الاسم: Ben öğrenciyim (أنا طالب/طالبة)، Ben öğretmenim. وöğrenci و öğretmen للمذكر والمؤنث معًا. (في التركية القديمة كانوا يقولون talebe و muallim — من «طلبة» و«معلّم»!)",
+     "en": "öğrenci-yim; no gender; talebe/muallim."
+    },
+    {
+     "ar": "عند التعارف: Memnun oldum (تشرّفنا). كلمة memnun عربية الأصل (ممنون) لكن معناها في التركية «مسرور»، لا «شاكر».",
+     "en": "Memnun oldum; false friend."
+    }
+   ],
+   "callout": {
+    "ar": "ad-ım = اسم-ي · öğrenci-yim = طالب-أنا",
+    "en": "suffixes"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.ad"
+    },
+    {
+     "entryId": "tr.ben"
+    },
+    {
+     "entryId": "tr.sen"
+    },
+    {
+     "entryId": "tr.ne"
+    },
+    {
+     "entryId": "tr.ogrenci"
+    },
+    {
+     "entryId": "tr.ogretmen"
+    },
+    {
+     "entryId": "tr.memnun",
+     "note": {
+      "ar": "صديق مزيّف: memnun = مسرور، لا «ممنون» بمعنى شاكر.",
+      "en": "False friend."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "حوار التعارف",
+    "en": "Dialogue"
+   },
+   "sentences": [
+    {
+     "id": "s.ar-tr.adin",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Senin",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ad",
+       "role": "root"
+      },
+      {
+       "text": "ın",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ne",
+       "role": "question"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "ar": "ما اسمك؟",
+      "en": "What's your name?"
+     },
+     "literal": {
+      "ar": "لك اسمُك ما؟",
+      "en": "your name-your what?"
+     }
+    },
+    {
+     "id": "s.ar-tr.adim",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Benim",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ad",
+       "role": "root"
+      },
+      {
+       "text": "ım",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "Leyla",
+       "role": "noun"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "اسمي ليلى.",
+      "en": "My name is Leyla."
+     }
+    },
+    {
+     "id": "s.ar-tr.ogrenci",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ben",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "öğrenci",
+       "role": "root"
+      },
+      {
+       "text": "yim",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "أنا طالب / طالبة.",
+      "en": "I'm a student."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "at5.listen.ogretmen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي جملة؟",
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Ben öğretmenim.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ben öğretmenim.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Ben öğrenciyim.",
+       "lang": "tr",
+       "why": {
+        "ar": "öğrenci = طالب؛ سمعتَ öğretmen (معلّم).",
+        "en": "student."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Benim adım Ömer.",
+       "lang": "tr",
+       "why": {
+        "ar": "هذه جملة أخرى.",
+        "en": "Different."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Ben öğretmenim = أنا معلّم/معلّمة.",
+      "en": "I'm a teacher."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "at5.read.adim",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«اسمي» بالتركية:",
+      "en": "'my name':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "adım",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "adın",
+       "lang": "tr",
+       "why": {
+        "ar": "adın = اسمك.",
+        "en": "your name."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ad ben",
+       "lang": "tr",
+       "why": {
+        "ar": "الملكية لاحقة: ad-ım.",
+        "en": "Suffix."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "ad + ım.",
+      "en": "adım."
+     }
+    },
+    {
+     "id": "at5.read.memnun",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "ما معنى memnun في التركية؟",
+      "en": "What does memnun mean in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مسرور، راضٍ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "شاكر، ممتنّ",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا المعنى العربي؛ في التركية: مسرور.",
+        "en": "Arabic meaning."
+       }
+      },
+      {
+       "id": "c",
+       "text": "مشغول",
+       "lang": "ar",
+       "why": {
+        "ar": "لا.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Memnun oldum = سُررتُ (بلقائك).",
+      "en": "pleased."
+     }
+    },
+    {
+     "id": "at5.build.student",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ar": "رتّب: «أنا طالب».",
+      "en": "Build 'I'm a student'."
+     },
+     "tiles": [
+      "öğrenciyim",
+      "Ben",
+      "öğretmenim",
+      "sen"
+     ],
+     "answers": [
+      [
+       "Ben",
+       "öğrenciyim"
+      ]
+     ],
+     "explanation": {
+      "ar": "Ben öğrenciyim.",
+      "en": "Ben öğrenciyim."
+     },
+     "stimulus": {
+      "text": "أنا طالب.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "عرّف بنفسك وسجّل صوتك.",
+    "en": "Introduce yourself."
+   },
+   "prompts": [
+    {
+     "text": "Merhaba! Benim adım Samir. Ben öğrenciyim. Memnun oldum.",
+     "lang": "tr",
+     "translation": {
+      "ar": "مرحبًا! اسمي سمير. أنا طالب. تشرّفنا.",
+      "en": "Hello! My name is Samir. I'm a student. Pleased to meet you."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى التركية",
+    "en": "Arabic → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "at5.tt.name",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ar": "ترجم: «ما اسمك؟»",
+      "en": "Translate: 'What's your name?'"
+     },
+     "answers": [
+      "Senin adın ne?",
+      "Adın ne?",
+      "Senin adın ne",
+      "Adın ne"
+     ],
+     "nearMisses": [
+      {
+       "answer": "Ne senin adın?",
+       "why": {
+        "ar": "السؤال في الآخر: Senin adın ne?"
+       }
+      }
+     ],
+     "keyboard": [
+      "ı"
+     ],
+     "explanation": {
+      "ar": "Senin adın ne?",
+      "en": "Senin adın ne?"
+     },
+     "stimulus": {
+      "text": "ما اسمك؟",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من التركية إلى العربية",
+    "en": "Turkish → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "at5.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "ad",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "اسم",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "ben",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "أنا",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "sen",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "أنت",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "ne",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ما",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "ad، ben، sen، ne.",
+      "en": "name, I, you, what."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "at5.a.woman",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "امرأة تقول «أنا معلّمة»:",
+      "en": "A woman says 'I'm a teacher':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ben öğretmenim.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Ben öğretmeneyim.",
+       "lang": "tr",
+       "why": {
+        "ar": "لا تأنيث في التركية.",
+        "en": "No feminine."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Ben öğretmen.",
+       "lang": "tr",
+       "why": {
+        "ar": "ينقصها ‑im.",
+        "en": "Missing -im."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Ben öğretmenim.",
+      "en": "Ben öğretmenim."
+     }
+    },
+    {
+     "id": "at5.a.reply",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "الردّ المناسب على Senin adın ne?",
+      "en": "Reply to 'Senin adın ne?'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Benim adım Ömer.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "İyiyim, teşekkürler.",
+       "lang": "tr",
+       "why": {
+        "ar": "هذا ردّ Nasılsın.",
+        "en": "Reply to Nasılsın."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Güle güle.",
+       "lang": "tr",
+       "why": {
+        "ar": "هذه للوداع.",
+        "en": "Goodbye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Benim adım …",
+      "en": "My name is …"
+     }
+    },
+    {
+     "id": "at5.a.suffix",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صواب أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "في adım، اللاحقة ‑ım تعني «ـي» (الملكية) كما في «اسمي».",
+      "en": "In adım, -ım means 'my' like Arabic -ī."
+     },
+     "answer": true,
+     "explanation": {
+      "ar": "صحيح.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "Benim adım … · Senin adın ne?",
+     "en": "names"
+    },
+    {
+     "ar": "Ben öğrenciyim / öğretmenim (للجنسين)",
+     "en": "I am …"
+    },
+    {
+     "ar": "Memnun oldum — memnun = مسرور",
+     "en": "pleased to meet you"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Arabic explanation text and the talebe/muallim and memnun notes should be reviewed by an Arabic-speaking Turkish teacher."
+ }
+}

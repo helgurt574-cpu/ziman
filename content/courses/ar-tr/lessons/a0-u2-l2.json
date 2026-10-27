@@ -1,0 +1,642 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-tr.a0.u2.l2",
+ "courseId": "ar-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "الأعداد 1–10: bir, iki, üç …",
+  "en": "Numbers 1–10"
+ },
+ "objective": {
+  "ar": "أن تعدّ من 1 إلى 10 بالتركية، وتعرف أن الاسم بعد العدد يبقى مفردًا دائمًا (üç kitap = ثلاثة كتب)، وأن العدد يسبق الاسم ولا يتغيّر مع المذكر والمؤنث.",
+  "en": "Count 1–10; singular noun after numbers; no gender."
+ },
+ "outcomes": [
+  {
+   "ar": "أعدّ: bir, iki, üç … on.",
+   "en": "I can count to ten."
+  },
+  {
+   "ar": "أقول üç kitap لا üç kitaplar.",
+   "en": "Singular after numbers."
+  },
+  {
+   "ar": "أعرف أن العدد لا يتغيّر مع المؤنث.",
+   "en": "No gender agreement."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-tr.a0.u2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.num.bir",
+  "tr.num.iki",
+  "tr.num.uc",
+  "tr.num.dort",
+  "tr.num.bes",
+  "tr.num.alti",
+  "tr.num.yedi",
+  "tr.num.sekiz",
+  "tr.num.dokuz",
+  "tr.num.on"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدرس السابق",
+    "en": "From the last lesson"
+   },
+   "points": [
+    {
+     "ar": "Merhaba, nasılsın? — İyiyim.",
+     "en": "Greetings."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "من واحد إلى عشرة",
+    "en": "One to ten"
+   },
+   "paragraphs": [
+    {
+     "ar": "bir 1، iki 2، üç 3، dört 4، beş 5، altı 6، yedi 7، sekiz 8، dokuz 9، on 10.",
+     "en": "1–10."
+    },
+    {
+     "ar": "في العربية: «ثلاثة كتب» بالجمع، و«ثلاث بنات» بتغيير العدد مع المؤنث. في التركية الأمر أسهل بكثير: العدد قبل الاسم، والاسم مفرد دائمًا، ولا تذكير ولا تأنيث: üç kitap (ثلاثة كتب)، üç kız (ثلاث بنات).",
+     "en": "Singular noun, no gender."
+    },
+    {
+     "ar": "كما تعرف من درس الكتابة، الأرقام 1 2 3 هي التي يسمّيها الأوروبيون «أرقامًا عربية»، وتُكتب من اليسار إلى اليمين.",
+     "en": "1 2 3 digits."
+    }
+   ],
+   "callout": {
+    "ar": "ثلاثة كتب ← üç kitap (لا kitaplar)",
+    "en": "three books = üç kitap"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الأعداد",
+    "en": "Numbers"
+   },
+   "words": [
+    {
+     "entryId": "tr.num.bir"
+    },
+    {
+     "entryId": "tr.num.iki"
+    },
+    {
+     "entryId": "tr.num.uc"
+    },
+    {
+     "entryId": "tr.num.dort"
+    },
+    {
+     "entryId": "tr.num.bes"
+    },
+    {
+     "entryId": "tr.num.alti"
+    },
+    {
+     "entryId": "tr.num.yedi"
+    },
+    {
+     "entryId": "tr.num.sekiz"
+    },
+    {
+     "entryId": "tr.num.dokuz"
+    },
+    {
+     "entryId": "tr.num.on"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "عدد + اسم",
+    "en": "Number + noun"
+   },
+   "sentences": [
+    {
+     "id": "s.ar-tr.uckitap",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "üç",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kitap",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "ar": "ثلاثة كتب",
+      "en": "three books"
+     },
+     "literal": {
+      "ar": "ثلاثة كتاب",
+      "en": "three book"
+     }
+    },
+    {
+     "id": "s.ar-tr.ikikiz",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "iki",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kız",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "ar": "بنتان",
+      "en": "two girls"
+     },
+     "note": {
+      "ar": "لا مثنّى في التركية: iki + مفرد.",
+      "en": "No dual."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "at4.listen.sekiz",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أي عدد؟",
+      "en": "Listen. Which number?"
+     },
+     "audio": {
+      "text": "sekiz",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sekiz",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "dokuz",
+       "lang": "tr",
+       "why": {
+        "ar": "dokuz = 9.",
+        "en": "9."
+       }
+      },
+      {
+       "id": "c",
+       "text": "altı",
+       "lang": "tr",
+       "why": {
+        "ar": "altı = 6.",
+        "en": "6."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "sekiz = 8.",
+      "en": "8."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "at4.read.plural",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«خمسة كتب» بالتركية:",
+      "en": "'five books':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "beş kitap",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "beş kitaplar",
+       "lang": "tr",
+       "why": {
+        "ar": "بعد العدد يبقى الاسم مفردًا.",
+        "en": "Singular after numbers."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kitap beş",
+       "lang": "tr",
+       "why": {
+        "ar": "العدد قبل الاسم.",
+        "en": "Number first."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "beş kitap.",
+      "en": "beş kitap."
+     }
+    },
+    {
+     "id": "at4.read.dual",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«بنتان» بالتركية:",
+      "en": "'two girls':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "iki kız",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kızlar iki",
+       "lang": "tr",
+       "why": {
+        "ar": "لا.",
+        "en": "No."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kızan",
+       "lang": "tr",
+       "why": {
+        "ar": "لا مثنّى في التركية.",
+        "en": "No dual."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "iki kız.",
+      "en": "iki kız."
+     }
+    },
+    {
+     "id": "at4.type.ten",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "transcribe",
+     "lang": "tr",
+     "prompt": {
+      "ar": "اكتب العدد 10 بالتركية.",
+      "en": "Write 10 in Turkish."
+     },
+     "answers": [
+      "on"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ar": "on = عشرة.",
+      "en": "on."
+     },
+     "stimulus": {
+      "text": "10",
+      "lang": "und"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "النطق",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "عُدّ من 1 إلى 10 وسجّل صوتك.",
+    "en": "Count and record."
+   },
+   "prompts": [
+    {
+     "text": "bir, iki, üç, dört, beş, altı, yedi, sekiz, dokuz, on",
+     "lang": "tr",
+     "translation": {
+      "ar": "واحد … عشرة",
+      "en": "1–10"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى التركية",
+    "en": "Arabic → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "at4.tt.three",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ar": "ترجم: «ثلاث بنات».",
+      "en": "Translate: 'three girls'."
+     },
+     "answers": [
+      "üç kız"
+     ],
+     "nearMisses": [
+      {
+       "answer": "üç kızlar",
+       "why": {
+        "ar": "بعد العدد: مفرد."
+       }
+      },
+      {
+       "answer": "uc kiz",
+       "why": {
+        "ar": "انتبه إلى ü و ı."
+       }
+      }
+     ],
+     "keyboard": [
+      "ü",
+      "ı"
+     ],
+     "explanation": {
+      "ar": "üç kız.",
+      "en": "üç kız."
+     },
+     "stimulus": {
+      "text": "ثلاث بنات",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من التركية إلى العربية",
+    "en": "Turkish → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "at4.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "bir",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "واحد",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "dört",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "أربعة",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "yedi",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "سبعة",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "on",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "عشرة",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "1، 4، 7، 10.",
+      "en": "1, 4, 7, 10."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "at4.a.six",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "أي كلمة تعني 6؟",
+      "en": "Which is 6?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "altı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yedi",
+       "lang": "tr",
+       "why": {
+        "ar": "yedi = 7.",
+        "en": "7."
+       }
+      },
+      {
+       "id": "c",
+       "text": "iki",
+       "lang": "tr",
+       "why": {
+        "ar": "iki = 2.",
+        "en": "2."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "altı = 6.",
+      "en": "6."
+     }
+    },
+    {
+     "id": "at4.a.agree",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«ثلاثة رجال / ثلاث نساء» — هل يتغيّر üç؟",
+      "en": "Does üç change for women?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "لا، üç دائمًا",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "نعم، تصير üçe",
+       "lang": "ar",
+       "why": {
+        "ar": "لا تذكير ولا تأنيث.",
+        "en": "No gender."
+       }
+      },
+      {
+       "id": "c",
+       "text": "نعم، تصير üçler",
+       "lang": "ar",
+       "why": {
+        "ar": "لا.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "üç adam / üç kadın.",
+      "en": "üç always."
+     }
+    },
+    {
+     "id": "at4.a.plural",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صواب أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "في التركية يُجمع الاسم بعد الأعداد 3–10 كما في العربية.",
+      "en": "Turkish uses a plural noun after 3–10, like Arabic."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ: üç kitap.",
+      "en": "False."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "bir iki üç dört beş altı yedi sekiz dokuz on",
+     "en": "1–10"
+    },
+    {
+     "ar": "عدد + اسم مفرد: üç kitap",
+     "en": "singular noun"
+    },
+    {
+     "ar": "لا مثنّى ولا تأنيث",
+     "en": "no dual, no gender"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Arabic explanation text should be reviewed; 'adam', 'kadın' are not in the lexicon."
+ }
+}

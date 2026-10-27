@@ -1,0 +1,679 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-tr.a0.u2.l1",
+ "courseId": "ar-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "ar": "التحية: Merhaba, nasılsın?",
+  "en": "Greetings: Merhaba, nasılsın?"
+ },
+ "objective": {
+  "ar": "أن تحيّي بالتركية وتسأل عن الحال وتودّع، وتلاحظ التحيات العربية الأصل (merhaba، selamünaleyküm، teşekkür)، وأن «مع السلامة» لها كلمتان: Hoşça kal للمغادر و Güle güle للمقيم.",
+  "en": "Greet, ask how someone is, say goodbye; Arabic-origin greetings; two goodbyes."
+ },
+ "outcomes": [
+  {
+   "ar": "أقول: Merhaba, nasılsın? — İyiyim, teşekkürler.",
+   "en": "I can greet and answer."
+  },
+  {
+   "ar": "أعرف أن nasılsın واحدة للرجل والمرأة.",
+   "en": "I know nasılsın has no gender."
+  },
+  {
+   "ar": "أميّز Hoşça kal من Güle güle.",
+   "en": "I know the two goodbyes."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-tr.a0.u1.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.merhaba",
+  "tr.gunaydin",
+  "tr.iyiaksamlar",
+  "tr.iyigeceler",
+  "tr.nasilsin",
+  "tr.iyiyim",
+  "tr.tesekkurler",
+  "tr.hosgeldin",
+  "tr.hosbulduk",
+  "tr.hoscakal",
+  "tr.gulegule"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "ar": "ü و ı و ş و ç — أحرف خاصة.",
+     "en": "Special letters."
+    },
+    {
+     "ar": "الكلمات العربية في التركية: hesap، saat، kitap.",
+     "en": "Arabic loanwords."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "تحيات تعرفها",
+    "en": "Greetings you know"
+   },
+   "paragraphs": [
+    {
+     "ar": "Merhaba هي «مرحبًا»، و Selamünaleyküm — Aleykümselam هي «السلام عليكم — وعليكم السلام» (تُقال أكثر بين المتديّنين وكبار السن). teşekkür من «تشكّر»: Teşekkürler = شكرًا.",
+     "en": "Arabic-origin greetings."
+    },
+    {
+     "ar": "Nasılsın? = كيف حالك؟ — والكلمة واحدة للرجل والمرأة، فالتركية لا تفرّق بين المذكر والمؤنث أبدًا (لا «حالكَ / حالكِ»). الجواب: İyiyim, teşekkürler. (أنا بخير، شكرًا). iyi-yim = بخير-أنا: الضمير لاحقة.",
+     "en": "nasılsın has no gender; iyi-yim."
+    },
+    {
+     "ar": "Günaydın = صباح الخير، İyi akşamlar = مساء الخير، İyi geceler = تصبح على خير.",
+     "en": "Time-of-day greetings."
+    },
+    {
+     "ar": "الضيف: Hoş geldin! (أهلًا وسهلًا) والجواب الثابت: Hoş bulduk! — مثل «صباح الخير / صباح النور». وفي الوداع كلمتان: المغادر يقول Hoşça kal، والمقيم يقول Güle güle.",
+     "en": "Hoş geldin — Hoş bulduk; two goodbyes."
+    }
+   ],
+   "callout": {
+    "ar": "Hoşça kal (المغادر) ↔ Güle güle (المقيم)",
+    "en": "leaver vs stayer"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "كلمات التحية",
+    "en": "Greeting words"
+   },
+   "words": [
+    {
+     "entryId": "tr.merhaba"
+    },
+    {
+     "entryId": "tr.gunaydin"
+    },
+    {
+     "entryId": "tr.iyiaksamlar"
+    },
+    {
+     "entryId": "tr.iyigeceler"
+    },
+    {
+     "entryId": "tr.nasilsin"
+    },
+    {
+     "entryId": "tr.iyiyim"
+    },
+    {
+     "entryId": "tr.tesekkurler"
+    },
+    {
+     "entryId": "tr.hosgeldin"
+    },
+    {
+     "entryId": "tr.hosbulduk"
+    },
+    {
+     "entryId": "tr.hoscakal"
+    },
+    {
+     "entryId": "tr.gulegule"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "حوار قصير",
+    "en": "A short dialogue"
+   },
+   "sentences": [
+    {
+     "id": "s.ar-tr.nasil",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Merhaba",
+       "role": "other"
+      },
+      {
+       "text": ", "
+      },
+      {
+       "text": "nasıl",
+       "role": "question"
+      },
+      {
+       "text": "sın",
+       "role": "suffix"
+      },
+      {
+       "text": "?"
+      }
+     ],
+     "translations": {
+      "ar": "مرحبًا، كيف حالك؟",
+      "en": "Hello, how are you?"
+     },
+     "literal": {
+      "ar": "مرحبًا، كيف-أنت؟",
+      "en": "hello, how-you.are?"
+     }
+    },
+    {
+     "id": "s.ar-tr.iyiyim",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "İyi",
+       "role": "root"
+      },
+      {
+       "text": "yim",
+       "role": "suffix"
+      },
+      {
+       "text": ", "
+      },
+      {
+       "text": "teşekkürler",
+       "role": "other"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "أنا بخير، شكرًا.",
+      "en": "I'm fine, thanks."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "at3.listen.hosbulduk",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. ماذا سمعت؟",
+      "en": "Listen. What did you hear?"
+     },
+     "audio": {
+      "text": "Hoş bulduk!",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hoş bulduk!",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Hoş geldin!",
+       "lang": "tr",
+       "why": {
+        "ar": "هذه التحية الأولى؛ سمعتَ الردّ.",
+        "en": "That is the greeting."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hoşça kal!",
+       "lang": "tr",
+       "why": {
+        "ar": "هذه للوداع.",
+        "en": "Goodbye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Hoş bulduk = ردّ الضيف.",
+      "en": "The guest's reply."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "at3.read.leave",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "أنت تغادر بيت صديقك. ماذا تقول؟",
+      "en": "You are leaving. You say…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hoşça kal!",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Güle güle!",
+       "lang": "tr",
+       "why": {
+        "ar": "يقولها من يبقى.",
+        "en": "Said by the one staying."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hoş geldin!",
+       "lang": "tr",
+       "why": {
+        "ar": "هذه للاستقبال.",
+        "en": "Welcome."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "المغادر: Hoşça kal.",
+      "en": "Hoşça kal."
+     }
+    },
+    {
+     "id": "at3.read.woman",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "كيف تسأل امرأة «كيف حالكِ؟»",
+      "en": "Ask a woman how she is:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Nasılsın?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Nasılsınız? فقط",
+       "lang": "tr",
+       "why": {
+        "ar": "Nasılsınız للاحترام أو الجمع، لا للمؤنث.",
+        "en": "Polite/plural, not feminine."
+       }
+      },
+      {
+       "id": "c",
+       "text": "لا يمكن بالتركية",
+       "lang": "ar",
+       "why": {
+        "ar": "بل يمكن: الكلمة نفسها.",
+        "en": "It's the same word."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "لا فرق بين المذكر والمؤنث.",
+      "en": "No gender."
+     }
+    },
+    {
+     "id": "at3.type.thanks",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ar": "اكتب بالتركية: «شكرًا».",
+      "en": "Write 'thanks'."
+     },
+     "answers": [
+      "teşekkürler",
+      "teşekkür ederim",
+      "Teşekkürler"
+     ],
+     "nearMisses": [
+      {
+       "answer": "tesekkurler",
+       "why": {
+        "ar": "انتبه إلى ş و ü."
+       }
+      }
+     ],
+     "keyboard": [
+      "ş",
+      "ü"
+     ],
+     "explanation": {
+      "ar": "teşekkürler (من «تشكّر»).",
+      "en": "teşekkürler."
+     },
+     "stimulus": {
+      "text": "شكرًا",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "استمع وسجّل وقارن.",
+    "en": "Listen, record, compare."
+   },
+   "prompts": [
+    {
+     "text": "Merhaba, nasılsın? — İyiyim, teşekkürler.",
+     "lang": "tr",
+     "translation": {
+      "ar": "مرحبًا، كيف حالك؟ — أنا بخير، شكرًا.",
+      "en": "Hello, how are you? — I'm fine, thanks."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى التركية",
+    "en": "Arabic → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "at3.tt.welcome",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "«أهلًا وسهلًا» بالتركية:",
+      "en": "'ahlan wa-sahlan':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hoş geldin!",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Güle güle!",
+       "lang": "tr",
+       "why": {
+        "ar": "هذه للوداع.",
+        "en": "Goodbye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Günaydın!",
+       "lang": "tr",
+       "why": {
+        "ar": "صباح الخير.",
+        "en": "Good morning."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Hoş geldin.",
+      "en": "Hoş geldin."
+     },
+     "stimulus": {
+      "text": "أهلًا وسهلًا",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من التركية إلى العربية",
+    "en": "Turkish → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "at3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Günaydın",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "صباح الخير",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "İyi akşamlar",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "مساء الخير",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "İyi geceler",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "تصبح على خير",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Teşekkürler",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "شكرًا",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "Günaydın، İyi akşamlar، İyi geceler، Teşekkürler.",
+      "en": "greetings"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "at3.a.reply",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "الردّ على Hoş geldin:",
+      "en": "Reply to Hoş geldin:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hoş bulduk!",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Hoş geldin!",
+       "lang": "tr",
+       "why": {
+        "ar": "لا تكرّرها؛ الردّ Hoş bulduk.",
+        "en": "Reply is Hoş bulduk."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Güle güle!",
+       "lang": "tr",
+       "why": {
+        "ar": "هذه للوداع.",
+        "en": "Goodbye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Hoş bulduk.",
+      "en": "Hoş bulduk."
+     }
+    },
+    {
+     "id": "at3.a.origin",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "أي كلمة تركية من أصل عربي؟",
+      "en": "Which greeting is of Arabic origin?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Merhaba",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Günaydın",
+       "lang": "tr",
+       "why": {
+        "ar": "Günaydın تركية: gün (يوم) + aydın (منير).",
+        "en": "Turkic."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Güle güle",
+       "lang": "tr",
+       "why": {
+        "ar": "تركية: «ضاحكًا».",
+        "en": "Turkic."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Merhaba = مرحبًا.",
+      "en": "Merhaba."
+     }
+    },
+    {
+     "id": "at3.a.gender",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صواب أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "في التركية نقول للمرأة كلمة مختلفة عن Nasılsın.",
+      "en": "Turkish uses a different word for a woman."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ: لا مذكر ولا مؤنث في التركية.",
+      "en": "False."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "Merhaba · Nasılsın? — İyiyim, teşekkürler.",
+     "en": "greet"
+    },
+    {
+     "ar": "Hoş geldin — Hoş bulduk · Hoşça kal / Güle güle",
+     "en": "welcome, goodbyes"
+    },
+    {
+     "ar": "لا تذكير ولا تأنيث في التركية.",
+     "en": "no gender"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Arabic explanation text and the usage note on Selamünaleyküm should be reviewed by an Arabic-speaking Turkish teacher."
+ }
+}

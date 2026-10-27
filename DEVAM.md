@@ -137,10 +137,13 @@
 ## Döngü turu 34 (2026-10-27)
 - **Yeni kurs: Arapça → Türkçe (ar-tr)**, ünite 1: sekiz ünlü ve özel harfler; tanıdık harfler ve Arapça kökenli kelimeler (Türkçe alfabe 29/29). Kurs kataloğu testleri 12 hazır / 18 planlı olarak güncellendi. 139 ders, 12 kurs. Testler 222/222 + 9/9.
 
+## Döngü turu 35 (2026-10-27)
+- ar-tr ünite 2: selamlaşma, sayılar, tanışma. 142 ders. Testler 225/225 + 9/9.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.
-3. Sıradaki turlar: (a) ar-tr ünite 2 (selamlaşma, sayılar — Türkçedeki Arapça kökenli selamlar), sonra fa-tr kursu (A0 alfabe); (b) kmr-ckb / ckb-kmr (Kürtçe lehçeler arası); (c) A1 üniteleri; (d) dil uzmanı incelemesi için açık noktalar listesi.
+3. Sıradaki turlar: (a) fa-tr kursu (Farsça açıklamalı Türkçe): A0 alfabe ünitesi; (b) ar-tr ünite 3 (aile, renkler); (c) kmr-ckb / ckb-kmr; (d) A1 üniteleri; (e) dil uzmanı incelemesi için açık noktalar listesi.
 3b. Arapça alfabe verisine ة (tâ merbûta) ve آ/أ/إ gibi hemze taşıyıcılarını eklemek.
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.

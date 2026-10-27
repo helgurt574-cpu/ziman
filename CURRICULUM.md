@@ -181,6 +181,9 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Unit 5 · 2. What time is it? | sâ'at čand ast?; se o nim = 'three and a half'; sobh, zohr, asr, šab | |
 | Arapça → Türkçe | Ünite 1 · 1. Sekiz ünlü ve özel harfler | ünlüler yazılır (Arapçada 3 kısa hareke yazılmaz); **p ≠ b, v ≠ f**; ç = تش, c = ج, ş = ش, g = Mısır cimi, ğ; çay = شاي | |
 | | Ünite 1 · 2. Tanıdık harfler ve Arapça kökenli kelimeler | ح/خ → h, ق → k, ص → s, ط → t, ع düşer (حساب → hesap, ساعة → saat); -lar/-ler | **29/29** |
+| | Ünite 2 · 1. Selamlaşma | Merhaba, Selamünaleyküm, teşekkür (تشكّر); **nasılsın cinsiyetsiz**; Hoş geldin — Hoş bulduk; Hoşça kal (giden) / Güle güle (kalan) | |
+| | Ünite 2 · 2. Sayılar 1–10 | sayıdan sonra tekil (üç kitap ↔ ثلاثة كتب); ikil ve cinsiyet uyumu yok | |
+| | Ünite 2 · 3. Tanışma | ad-ım = اسم-ي; öğrenci-yim (Arapçada fiilsiz); talebe/muallim; **memnun = sevinçli (Arapça ممنون'dan farklı)** | |
 
 İngilizce kaynaklı kurslar İngilizce konuşan öğrencinin bakış açısıyla yazıldı (İngilizce yazım alışkanlıklarının yarattığı tuzaklar, İngilizcedeki Farsça/Arapça alıntılar); Türkçe kaynaklı kursların çevirisi değildir.
 
