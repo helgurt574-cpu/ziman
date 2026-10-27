@@ -1,0 +1,695 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-tr.a1.u1.l1",
+ "courseId": "fa-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "fa": "یک روز من به ترکی: okuyorum, gidiyorum",
+  "en": "My day in Turkish"
+ },
+ "objective": {
+  "fa": "حال ترکی: ریشه + ‎-(i)yor + شناسه (oku-yor-um = می‌خوانم). شناسه‌ها مثل فارسی در آخر می‌آیند، اما ترکی پیشوندی مثل «می» ندارد؛ ‎-yor کار «می» را می‌کند.",
+  "en": "Turkish present: -yor plays the role of mi-."
+ },
+ "outcomes": [
+  {
+   "fa": "صرف می‌کنم: okuyorum، okuyorsun، okuyor.",
+   "en": "I can conjugate."
+  },
+  {
+   "fa": "روزم را به ترکی توصیف می‌کنم.",
+   "en": "I can describe my day."
+  },
+  {
+   "fa": "منفی: okumuyorum.",
+   "en": "Negative."
+  }
+ ],
+ "estimatedMinutes": 30,
+ "difficulty": 3,
+ "prerequisites": [
+  "fa-tr.a0.u5.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kalkiyorum",
+  "tr.yiyorum",
+  "tr.gidiyorum",
+  "tr.calisiyorum",
+  "tr.okuyorum",
+  "tr.geliyorum"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از A0",
+    "en": "From A0"
+   },
+   "points": [
+    {
+     "fa": "istiyorum = می‌خواهم: ist-iyor-um.",
+     "en": "istiyorum."
+    },
+    {
+     "fa": "فعل ترکی هم مثل فارسی آخر جمله است.",
+     "en": "Verb last."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "زمان حال",
+    "en": "Present tense"
+   },
+   "paragraphs": [
+    {
+     "fa": "ساختار: ریشه + ‎-(i)yor + شناسه. مقایسه: می-خوان-م ↔ oku-yor-um. در فارسی «می» پیش از ریشه است، در ترکی ‎-yor پس از ریشه.",
+     "en": "Structure."
+    },
+    {
+     "fa": "شناسه‌ها: ben ‎-um (‎-am فارسی)، sen ‎-sun (‎-i)، o بدون شناسه (‎-ad)، biz ‎-uz، siz ‎-sunuz، onlar ‎-lar.",
+     "en": "Endings."
+    },
+    {
+     "fa": "هماهنگی واکه‌ها: ‎-iyor بسته به آخرین واکهٔ ریشه ‎-ıyor، ‎-uyor یا ‎-üyor می‌شود: geliyorum، kalkıyorum. اگر ریشه به واکه ختم شود فقط ‎-yor: okuyorum.",
+     "en": "Vowel harmony."
+    },
+    {
+     "fa": "تغییرها: git → gidiyorum، ye → yiyorum. منفی: ‎-m- پیش از ‎-iyor: okumuyorum (نمی‌خوانم). در فارسی «نـ» اول می‌آید، در ترکی وسط فعل.",
+     "en": "Changes; negative."
+    }
+   ],
+   "callout": {
+    "fa": "می-خوان-م ↔ oku-yor-um",
+    "en": "mi- ↔ -yor"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "فعل‌های روزانه",
+    "en": "Daily verbs"
+   },
+   "words": [
+    {
+     "entryId": "tr.kalkiyorum"
+    },
+    {
+     "entryId": "tr.yiyorum"
+    },
+    {
+     "entryId": "tr.gidiyorum"
+    },
+    {
+     "entryId": "tr.calisiyorum"
+    },
+    {
+     "entryId": "tr.okuyorum"
+    },
+    {
+     "entryId": "tr.geliyorum"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "یک روز من",
+    "en": "My day"
+   },
+   "sentences": [
+    {
+     "id": "a1.ft.kalk",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Sabah",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kalk",
+       "role": "root"
+      },
+      {
+       "text": "ıyor",
+       "role": "suffix"
+      },
+      {
+       "text": "um",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "fa": "صبح بیدار می‌شوم.",
+      "en": "I get up in the morning."
+     }
+    },
+    {
+     "id": "a1.ft.is",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "İş",
+       "role": "place"
+      },
+      {
+       "text": "e",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "gid",
+       "role": "root"
+      },
+      {
+       "text": "iyor",
+       "role": "suffix"
+      },
+      {
+       "text": "um",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "fa": "سر کار می‌روم.",
+      "en": "I go to work."
+     },
+     "literal": {
+      "fa": "کار-به می‌روم",
+      "en": "work-to go-ing-I"
+     }
+    },
+    {
+     "id": "a1.ft.okumuyor",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ali",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kitap",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "oku",
+       "role": "root"
+      },
+      {
+       "text": "mu",
+       "role": "negation"
+      },
+      {
+       "text": "yor",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "fa": "علی کتاب نمی‌خواند.",
+      "en": "Ali isn't reading a book."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1.ft.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. چه کسی کار می‌کند؟",
+      "en": "Listen."
+     },
+     "audio": {
+      "text": "Çalışıyorsun.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کار می‌کنی.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "کار می‌کنم.",
+       "lang": "fa",
+       "why": {
+        "fa": "‎-um = من؛ شنیدی ‎-sun.",
+        "en": "I."
+       }
+      },
+      {
+       "id": "c",
+       "text": "کار می‌کند.",
+       "lang": "fa",
+       "why": {
+        "fa": "او: بدون شناسه: çalışıyor.",
+        "en": "he/she."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "‎-sun = تو.",
+      "en": "you."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1.ft.read.go",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«می‌روم» به ترکی:",
+      "en": "'I go':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Gidiyorum.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Gitiyorum.",
+       "lang": "tr",
+       "why": {
+        "fa": "t به d تبدیل می‌شود.",
+        "en": "t → d."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Gidiyor.",
+       "lang": "tr",
+       "why": {
+        "fa": "این «می‌رود» است.",
+        "en": "he goes."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "gid-iyor-um.",
+      "en": "gidiyorum."
+     }
+    },
+    {
+     "id": "a1.ft.read.neg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«نمی‌خوانم» به ترکی:",
+      "en": "'I don't read':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Okumuyorum.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Nokuyorum.",
+       "lang": "tr",
+       "why": {
+        "fa": "ترکی پیشوند منفی ندارد؛ ‎-m- وسط فعل است.",
+        "en": "No negative prefix."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Okuyorum değil.",
+       "lang": "tr",
+       "why": {
+        "fa": "نه، ‎-m-.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "oku-mu-yor-um.",
+      "en": "okumuyorum."
+     }
+    },
+    {
+     "id": "a1.ft.type",
+     "type": "type_answer",
+     "skill": "grammar",
+     "mode": "fill_blank",
+     "lang": "tr",
+     "prompt": {
+      "fa": "کامل کن: Akşam eve ___ . (می‌آیم)",
+      "en": "Fill: I come."
+     },
+     "answers": [
+      "geliyorum"
+     ],
+     "nearMisses": [
+      {
+       "answer": "geliyor",
+       "why": {
+        "fa": "این «می‌آید» است؛ برای «من» ‎-um اضافه کن."
+       }
+      }
+     ],
+     "keyboard": [
+      "ı",
+      "ş",
+      "ç",
+      "ğ",
+      "ö",
+      "ü"
+     ],
+     "explanation": {
+      "fa": "gel-iyor-um.",
+      "en": "geliyorum."
+     },
+     "stimulus": {
+      "text": "Akşam eve ___ .",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار",
+    "en": "Speaking"
+   },
+   "intro": {
+    "fa": "روزت را با چهار جمله به ترکی بگو.",
+    "en": "Describe your day."
+   },
+   "prompts": [
+    {
+     "text": "Sabah kalkıyorum. Ekmek yiyorum. İşe gidiyorum. Akşam eve geliyorum.",
+     "lang": "tr",
+     "translation": {
+      "fa": "صبح بیدار می‌شوم. نان می‌خورم. سر کار می‌روم. عصر به خانه می‌آیم.",
+      "en": "My day."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به ترکی",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a1.ft.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "fa": "ترجمه کن: «می‌خوانم.»",
+      "en": "Translate 'I read'."
+     },
+     "answers": [
+      "Okuyorum.",
+      "Okuyorum",
+      "Ben okuyorum."
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "fa": "oku-yor-um.",
+      "en": "okuyorum."
+     },
+     "stimulus": {
+      "text": "می‌خوانم.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از ترکی به فارسی",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "a1.ft.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "وصل کن.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "kalkıyorum",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "بیدار می‌شوم",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "yiyorum",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "می‌خورم",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "geliyorum",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "می‌آیم",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "çalışıyorum",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "کار می‌کنم",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "فعل‌های روزانه",
+      "en": "daily verbs"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "a1.ft.a.o",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«می‌خواند» به ترکی:",
+      "en": "'He/She reads':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Okuyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Okuyorum.",
+       "lang": "tr",
+       "why": {
+        "fa": "‎-um = من.",
+        "en": "I."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Okuyorsun.",
+       "lang": "tr",
+       "why": {
+        "fa": "‎-sun = تو.",
+        "en": "you."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "o بدون شناسه.",
+      "en": "no ending."
+     }
+    },
+    {
+     "id": "a1.ft.a.mi",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست یا نادرست؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "fa": "در ترکی پیشوندی مثل «می» پیش از ریشه می‌آید.",
+      "en": "Turkish has a prefix like mi-."
+     },
+     "answer": false,
+     "explanation": {
+      "fa": "نادرست: ‎-yor پس از ریشه است.",
+      "en": "False."
+     }
+    },
+    {
+     "id": "a1.ft.a.eat",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "«می‌خورم» به ترکی:",
+      "en": "'I eat':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Yiyorum.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Yeyorum.",
+       "lang": "tr",
+       "why": {
+        "fa": "ye به yi تبدیل می‌شود.",
+        "en": "ye → yi."
+       }
+      },
+      {
+       "id": "c",
+       "text": "İstiyorum.",
+       "lang": "tr",
+       "why": {
+        "fa": "istiyorum = می‌خواهم.",
+        "en": "I want."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "yiyorum.",
+      "en": "yiyorum."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "fa": "ریشه + ‎-(i)yor + ‎-um/-sun/—",
+     "en": "present"
+    },
+    {
+     "fa": "منفی: ‎-m-: okumuyorum",
+     "en": "negative"
+    },
+    {
+     "fa": "می-خوان-م ↔ oku-yor-um",
+     "en": "mi- ↔ -yor"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Persian explanation text should be checked by a Persian-speaking Turkish teacher."
+ }
+}

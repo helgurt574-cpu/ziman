@@ -1,0 +1,691 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-tr.a1.u1.l1",
+ "courseId": "ar-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "يومي بالتركية: okuyorum, gidiyorum",
+  "en": "My day in Turkish"
+ },
+ "objective": {
+  "ar": "الحاضر التركي: جذر الفعل + ‎-(i)yor + لاحقة الشخص (oku-yor-um = أقرأ). في العربية الشخص في أول الفعل (أَ-قرأ)، وفي التركية في آخره.",
+  "en": "Turkish present: person at the end."
+ },
+ "outcomes": [
+  {
+   "ar": "أصرّف: okuyorum، okuyorsun، okuyor.",
+   "en": "I can conjugate."
+  },
+  {
+   "ar": "أصف يومي بالتركية.",
+   "en": "I can describe my day."
+  },
+  {
+   "ar": "أنفي: okumuyorum.",
+   "en": "Negative."
+  }
+ ],
+ "estimatedMinutes": 30,
+ "difficulty": 3,
+ "prerequisites": [
+  "ar-tr.a0.u5.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kalkiyorum",
+  "tr.yiyorum",
+  "tr.gidiyorum",
+  "tr.calisiyorum",
+  "tr.okuyorum",
+  "tr.geliyorum"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من A0",
+    "en": "From A0"
+   },
+   "points": [
+    {
+     "ar": "istiyorum = أريد: ist-iyor-um.",
+     "en": "istiyorum."
+    },
+    {
+     "ar": "الفعل التركي في آخر الجملة.",
+     "en": "Verb last."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "زمن الحاضر",
+    "en": "Present tense"
+   },
+   "paragraphs": [
+    {
+     "ar": "البناء: جذر + ‎-(i)yor + الشخص: oku (اقرأ) ← oku-yor-um = أقرأ / أنا أقرأ الآن. كل شيء لواحق؛ لا بادئات في التركية.",
+     "en": "Structure."
+    },
+    {
+     "ar": "لواحق الشخص: ben ‎-um (أنا)، sen ‎-sun (أنت)، o بلا لاحقة (هو/هي)، biz ‎-uz، siz ‎-sunuz، onlar ‎-lar. لا فرق بين المذكر والمؤنث: okuyor = يقرأ / تقرأ.",
+     "en": "Endings; no gender."
+    },
+    {
+     "ar": "انسجام الحركات: ‎-iyor تصبح ‎-ıyor أو ‎-uyor أو ‎-üyor حسب آخر حركة في الجذر: geliyorum، kalkıyorum، görüyorum. إذا انتهى الجذر بحركة: ‎-yor فقط (okuyorum).",
+     "en": "Vowel harmony."
+    },
+    {
+     "ar": "تغيّرات: git → gidiyorum (t ← d)، ye → yiyorum. النفي: ‎-m- قبل ‎-iyor: okumuyorum (لا أقرأ)، gitmiyorum.",
+     "en": "Changes; negative."
+    }
+   ],
+   "callout": {
+    "ar": "أَ-قرأ ↔ oku-yor-UM: الشخص في البداية ↔ في النهاية",
+    "en": "prefix vs suffix"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "أفعال يومية",
+    "en": "Daily verbs"
+   },
+   "words": [
+    {
+     "entryId": "tr.kalkiyorum"
+    },
+    {
+     "entryId": "tr.yiyorum"
+    },
+    {
+     "entryId": "tr.gidiyorum"
+    },
+    {
+     "entryId": "tr.calisiyorum"
+    },
+    {
+     "entryId": "tr.okuyorum"
+    },
+    {
+     "entryId": "tr.geliyorum"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "يومي",
+    "en": "My day"
+   },
+   "sentences": [
+    {
+     "id": "a1.at.kalk",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Sabah",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kalk",
+       "role": "root"
+      },
+      {
+       "text": "ıyor",
+       "role": "suffix"
+      },
+      {
+       "text": "um",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "أستيقظ صباحًا.",
+      "en": "I get up in the morning."
+     }
+    },
+    {
+     "id": "a1.at.is",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "İş",
+       "role": "place"
+      },
+      {
+       "text": "e",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "gid",
+       "role": "root"
+      },
+      {
+       "text": "iyor",
+       "role": "suffix"
+      },
+      {
+       "text": "um",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "أذهب إلى العمل.",
+      "en": "I go to work."
+     },
+     "literal": {
+      "ar": "العمل-إلى أذهب",
+      "en": "work-to go-ing-I"
+     }
+    },
+    {
+     "id": "a1.at.okuyor",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ayşe",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kitap",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "oku",
+       "role": "root"
+      },
+      {
+       "text": "yor",
+       "role": "suffix"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "ar": "عائشة تقرأ كتابًا.",
+      "en": "Ayşe is reading a book."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "استماع",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1.at.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. من يعمل؟",
+      "en": "Listen."
+     },
+     "audio": {
+      "text": "Çalışıyorsun.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أنت تعمل.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أنا أعمل.",
+       "lang": "ar",
+       "why": {
+        "ar": "‎-um = أنا؛ سمعت ‎-sun.",
+        "en": "I."
+       }
+      },
+      {
+       "id": "c",
+       "text": "هو يعمل.",
+       "lang": "ar",
+       "why": {
+        "ar": "هو: بلا لاحقة: çalışıyor.",
+        "en": "he."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "‎-sun = أنت.",
+      "en": "you."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "قراءة وكتابة",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1.at.read.go",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«أذهب» بالتركية:",
+      "en": "'I go':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Gidiyorum.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Gitiyorum.",
+       "lang": "tr",
+       "why": {
+        "ar": "t تصبح d: gidiyorum.",
+        "en": "t → d."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Gidiyor.",
+       "lang": "tr",
+       "why": {
+        "ar": "هذا «يذهب».",
+        "en": "he goes."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "gid-iyor-um.",
+      "en": "gidiyorum."
+     }
+    },
+    {
+     "id": "a1.at.read.neg",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«لا أقرأ» بالتركية:",
+      "en": "'I don't read':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Okumuyorum.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Değil okuyorum.",
+       "lang": "tr",
+       "why": {
+        "ar": "النفي لاحقة ‎-m-، لا كلمة منفصلة.",
+        "en": "Suffix."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Okuyormuyum.",
+       "lang": "tr",
+       "why": {
+        "ar": "الترتيب: oku-mu-yor-um.",
+        "en": "Order."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "okumuyorum.",
+      "en": "okumuyorum."
+     }
+    },
+    {
+     "id": "a1.at.type",
+     "type": "type_answer",
+     "skill": "grammar",
+     "mode": "fill_blank",
+     "lang": "tr",
+     "prompt": {
+      "ar": "أكمل: Akşam eve ___ . (آتي)",
+      "en": "Fill: I come."
+     },
+     "answers": [
+      "geliyorum"
+     ],
+     "nearMisses": [
+      {
+       "answer": "geliyor",
+       "why": {
+        "ar": "هذا «يأتي»؛ أضف ‎-um لـ«أنا»."
+       }
+      }
+     ],
+     "keyboard": [
+      "ı",
+      "ş",
+      "ç",
+      "ğ",
+      "ö",
+      "ü"
+     ],
+     "explanation": {
+      "ar": "gel-iyor-um.",
+      "en": "geliyorum."
+     },
+     "stimulus": {
+      "text": "Akşam eve ___ .",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "محادثة",
+    "en": "Speaking"
+   },
+   "intro": {
+    "ar": "صف يومك بالتركية بأربع جمل.",
+    "en": "Describe your day."
+   },
+   "prompts": [
+    {
+     "text": "Sabah kalkıyorum. Ekmek yiyorum. İşe gidiyorum. Akşam eve geliyorum.",
+     "lang": "tr",
+     "translation": {
+      "ar": "أستيقظ صباحًا. آكل الخبز. أذهب إلى العمل. أعود إلى البيت مساءً.",
+      "en": "My day."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى التركية",
+    "en": "Arabic → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a1.at.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ar": "ترجم: «أقرأ.»",
+      "en": "Translate 'I read'."
+     },
+     "answers": [
+      "Okuyorum.",
+      "Okuyorum",
+      "Ben okuyorum."
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ar": "oku-yor-um.",
+      "en": "okuyorum."
+     },
+     "stimulus": {
+      "text": "أقرأ.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من التركية إلى العربية",
+    "en": "Turkish → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a1.at.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "kalkıyorum",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "أستيقظ",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "yiyorum",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "آكل",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "geliyorum",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "آتي",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "çalışıyorum",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "أعمل",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "أفعال يومية",
+      "en": "daily verbs"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "تقييم",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "a1.at.a.o",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«هي تقرأ» بالتركية:",
+      "en": "'She reads':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Okuyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Okuyorum.",
+       "lang": "tr",
+       "why": {
+        "ar": "‎-um = أنا.",
+        "en": "I."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Okuyorsun.",
+       "lang": "tr",
+       "why": {
+        "ar": "‎-sun = أنت.",
+        "en": "you."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "لا لاحقة لـ o، ولا تأنيث.",
+      "en": "No ending, no gender."
+     }
+    },
+    {
+     "id": "a1.at.a.prefix",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صحيح أم خطأ؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "ar": "في التركية يأتي الشخص في أول الفعل كما في العربية.",
+      "en": "Person comes first in Turkish."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ: في آخره (oku-yor-um).",
+      "en": "False."
+     }
+    },
+    {
+     "id": "a1.at.a.eat",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "«آكل» بالتركية:",
+      "en": "'I eat':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Yiyorum.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Yeyorum.",
+       "lang": "tr",
+       "why": {
+        "ar": "ye تصبح yi.",
+        "en": "ye → yi."
+       }
+      },
+      {
+       "id": "c",
+       "text": "İstiyorum.",
+       "lang": "tr",
+       "why": {
+        "ar": "istiyorum = أريد.",
+        "en": "I want."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "yiyorum.",
+      "en": "yiyorum."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "ملخص",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "ar": "جذر + ‎-(i)yor + ‎-um/-sun/—",
+     "en": "present"
+    },
+    {
+     "ar": "النفي: ‎-m-: okumuyorum",
+     "en": "negative"
+    },
+    {
+     "ar": "لا تأنيث: okuyor = يقرأ/تقرأ",
+     "en": "no gender"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Arabic explanation text should be checked by an Arabic-speaking Turkish teacher."
+ }
+}
