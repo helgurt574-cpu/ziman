@@ -1,0 +1,619 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ckb.a1.g1.l1",
+ "courseId": "en-ckb",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Future: سبەینێ دەچم"
+ },
+ "objective": {
+  "en": "Sorani has no separate future: the present (دە-) plus a time word: سبەینێ دەچم 'I'll go tomorrow'."
+ },
+ "outcomes": [
+  {
+   "en": "I can talk about tomorrow."
+  },
+  {
+   "en": "I can say what I want to do."
+  },
+  {
+   "en": "Negative."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-ckb.a1.u2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.sbeyne",
+  "ckb.dwatir",
+  "ckb.demewet",
+  "ckb.bicim"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "Remember"
+   },
+   "points": [
+    {
+     "en": "دەچم = I go"
+    },
+    {
+     "en": "tomorrow"
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Future"
+   },
+   "paragraphs": [
+    {
+     "en": "The present tense + a time word: سبەینێ دەچم 'I'll go tomorrow', دواتر دەخۆین 'we'll eat later'."
+    },
+    {
+     "en": "Intention: دەمەوێت + subjunctive (بـ-): دەمەوێت بچم 'I want to go'."
+    },
+    {
+     "en": "Negative: سبەینێ ناچم."
+    },
+    {
+     "en": "English needs 'will' (or 'going to'); Sorani simply uses the present with a time word, like English 'I'm leaving tomorrow'."
+    }
+   ],
+   "callout": {
+    "en": "I'll go tomorrow = سبەینێ دەچم"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ckb.sbeyne"
+    },
+    {
+     "entryId": "ckb.dwatir"
+    },
+    {
+     "entryId": "ckb.demewet"
+    },
+    {
+     "entryId": "ckb.bicim"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "en-ckb.g1.s0",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "سبەینێ",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "دەچم",
+       "role": "verb"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بۆ",
+       "role": "preposition"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بازاڕ",
+       "role": "place"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I'll go to the market tomorrow."
+     },
+     "literal": {
+      "en": "tomorrow I-go to market"
+     }
+    },
+    {
+     "id": "en-ckb.g1.s1",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "دواتر",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "نان",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "دەخۆین",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "We'll eat later."
+     }
+    },
+    {
+     "id": "en-ckb.g1.s2",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "دەمەوێت",
+       "role": "verb"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بچم",
+       "role": "verb"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بۆ",
+       "role": "preposition"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "هەولێر",
+       "role": "place"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "I want to go to Erbil."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "en-ckb.g1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen."
+     },
+     "audio": {
+      "text": "سبەینێ ناچم.",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سبەینێ ناچم.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سبەینێ دەچم.",
+       "lang": "ckb",
+       "why": {
+        "en": "Positive."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دوێنێ نەچووم.",
+       "lang": "ckb",
+       "why": {
+        "en": "Past."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "I won't go."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "en-ckb.g1.mc0",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'I'll write tomorrow'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سبەینێ دەنووسم",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "دوێنێ نووسیم",
+       "lang": "ckb",
+       "why": {
+        "en": "Past."
+       }
+      },
+      {
+       "id": "c",
+       "text": "بنووسە",
+       "lang": "ckb",
+       "why": {
+        "en": "Imperative."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "present + tomorrow."
+     }
+    },
+    {
+     "id": "en-ckb.g1.mc1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'I want to read'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دەمەوێت بخوێنم",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "دەمەوێت دەخوێنم",
+       "lang": "ckb",
+       "why": {
+        "en": "Use the subjunctive بـ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دەخوێنم دەمەوێت",
+       "lang": "ckb",
+       "why": {
+        "en": "Order."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "demewêt bixwênim."
+     }
+    },
+    {
+     "id": "en-ckb.g1.tl",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "prompt": {
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "sbeynê",
+      "sbeyne",
+      "sibeynê"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "sbeynê."
+     },
+     "stimulus": {
+      "text": "سبەینێ",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say your plans for tomorrow."
+   },
+   "prompts": [
+    {
+     "text": "سبەینێ دەچم بۆ کار، دواتر دەمەوێت کتێب بخوێنم.",
+     "lang": "ckb",
+     "translation": {
+      "en": "Tomorrow I'll go to work, later I want to read a book."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "Into the target language"
+   },
+   "exercises": [
+    {
+     "id": "en-ckb.g1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "ckb",
+     "prompt": {
+      "en": "Build: 'I'll go tomorrow.'"
+     },
+     "tiles": [
+      "سبەینێ",
+      "دەچم",
+      "دوێنێ",
+      "چووم"
+     ],
+     "answers": [
+      [
+       "سبەینێ",
+       "دەچم"
+      ]
+     ],
+     "explanation": {
+      "en": "sbeynê deçim."
+     },
+     "stimulus": {
+      "text": "I'll go tomorrow.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Into your language"
+   },
+   "exercises": [
+    {
+     "id": "en-ckb.g1.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "سبەینێ",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "tomorrow",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دواتر",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "later",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دەمەوێت",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "I want",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "بچم",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "(that) I go",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "future"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "en-ckb.g1.a0",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'I won't come tomorrow'?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سبەینێ نایەم",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سبەینێ نەهاتم",
+       "lang": "ckb",
+       "why": {
+        "en": "Past form."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سبەینێ دێم",
+       "lang": "ckb",
+       "why": {
+        "en": "Positive."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "nayem."
+     }
+    },
+    {
+     "id": "en-ckb.g1.a1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "What is دواتر?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دواتر",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "دوێنێ",
+       "lang": "ckb",
+       "why": {
+        "en": "yesterday"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ئەمڕۆ",
+       "lang": "ckb",
+       "why": {
+        "en": "today"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "later."
+     }
+    },
+    {
+     "id": "en-ckb.g1.tf",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Sorani has a separate future suffix."
+     },
+     "answer": false,
+     "explanation": {
+      "en": "False: present + time word."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "present + time word"
+    },
+    {
+     "en": "want + subjunctive"
+    },
+    {
+     "en": "negative"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Sorani future-by-present and 'نایەم' form need checking by a native Sorani speaker; some dialects use other markers."
+ }
+}

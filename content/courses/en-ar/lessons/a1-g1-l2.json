@@ -1,0 +1,596 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a1.g1.l2",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Imperative: اُكْتُبْ! اِجْلِسْ!"
+ },
+ "objective": {
+  "en": "Imperative from the 'you' imperfect: drop ت, add a helping vowel; negative with لا."
+ },
+ "outcomes": [
+  {
+   "en": "I can give commands."
+  },
+  {
+   "en": "Feminine and plural forms."
+  },
+  {
+   "en": "Negative."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-ar.a1.g1.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.uktub",
+  "ar.idhhab",
+  "ar.ijlis",
+  "ar.kul",
+  "ar.minfadlik"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "Remember"
+   },
+   "points": [
+    {
+     "en": "تَكْتُبُ = you write."
+    },
+    {
+     "en": "please"
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "The imperative"
+   },
+   "paragraphs": [
+    {
+     "en": "Method: drop ت and the final vowel, add a prefix vowel: اُكْتُبْ uktub, اِذْهَبْ idhhab, اِجْلِسْ ijlis."
+    },
+    {
+     "en": "Masc. اُكْتُبْ, fem. اُكْتُبِي, plural اُكْتُبُوا. Irregular: كُلْ 'eat!'."
+    },
+    {
+     "en": "Negative: لا + jussive: لا تَذْهَبْ 'don't go!'. Add مِنْ فَضْلِكَ to be polite."
+    },
+    {
+     "en": "English has one imperative for everyone ('Write!'); Arabic chooses by the listener: اُكْتُبْ to a man, اُكْتُبِي to a woman, اُكْتُبُوا to a group. 'Don't' becomes لا + the 'you' verb."
+    }
+   ],
+   "callout": {
+    "en": "تَكْتُبُ → اُكْتُبْ"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.uktub"
+    },
+    {
+     "entryId": "ar.idhhab"
+    },
+    {
+     "entryId": "ar.ijlis"
+    },
+    {
+     "entryId": "ar.kul"
+    },
+    {
+     "entryId": "ar.minfadlik"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "en-ar.g2.s0",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "اِجْلِسْ",
+       "role": "verb"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "مِنْ فَضْلِكَ",
+       "role": "particle"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Please sit down. (to a man)"
+     }
+    },
+    {
+     "id": "en-ar.g2.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "اُكْتُبِي",
+       "role": "verb"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "اِسْمَكِ",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "هُنَا",
+       "role": "place"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Write your name here. (to a woman)"
+     }
+    },
+    {
+     "id": "en-ar.g2.s2",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "لا",
+       "role": "negation"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "تَذْهَبْ",
+       "role": "verb"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "الآنَ",
+       "role": "time"
+      },
+      {
+       "text": "!"
+      }
+     ],
+     "translations": {
+      "en": "Don't go now!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "en-ar.g2.listen",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "prompt": {
+      "en": "Read: which is \"Go!\" to a group?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اِذْهَبُوا!",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "اِذْهَبْ!",
+       "lang": "ar",
+       "why": {
+        "en": "To one man."
+       }
+      },
+      {
+       "id": "c",
+       "text": "اِذْهَبِي!",
+       "lang": "ar",
+       "why": {
+        "en": "To a woman."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "-ū = to a group."
+     },
+     "stimulus": {
+      "text": "اِذْهَبُوا!",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "en-ar.g2.mc0",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'Sit!' to a man:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اِجْلِسْ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "تَجْلِسُ",
+       "lang": "ar",
+       "why": {
+        "en": "You sit."
+       }
+      },
+      {
+       "id": "c",
+       "text": "اِجْلِسِي",
+       "lang": "ar",
+       "why": {
+        "en": "To a woman."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ijlis."
+     }
+    },
+    {
+     "id": "en-ar.g2.mc1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'Don't write!' (man):"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "لا تَكْتُبْ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "لا اُكْتُبْ",
+       "lang": "ar",
+       "why": {
+        "en": "Use لا + تَكْتُبْ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "مَا كَتَبْتُ",
+       "lang": "ar",
+       "why": {
+        "en": "Past negative."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "lā taktub."
+     }
+    },
+    {
+     "id": "en-ar.g2.tl",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ar-Latn",
+     "prompt": {
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "uktub"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "uktub."
+     },
+     "stimulus": {
+      "text": "اُكْتُبْ",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Give a friend three instructions."
+   },
+   "prompts": [
+    {
+     "text": "اِجْلِسْ، وَاكْتُبْ اِسْمَكَ، وَلا تَذْهَبْ!",
+     "lang": "ar",
+     "translation": {
+      "en": "Sit down, write your name and don't go!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "Into the target language"
+   },
+   "exercises": [
+    {
+     "id": "en-ar.g2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "en": "Build: 'Please sit down.'"
+     },
+     "tiles": [
+      "اِجْلِسْ",
+      "مِنْ فَضْلِكَ",
+      "تَجْلِسُ"
+     ],
+     "answers": [
+      [
+       "اِجْلِسْ",
+       "مِنْ فَضْلِكَ"
+      ]
+     ],
+     "explanation": {
+      "en": "ijlis min faḍlika."
+     },
+     "stimulus": {
+      "text": "Please sit down.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Into your language"
+   },
+   "exercises": [
+    {
+     "id": "en-ar.g2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "اُكْتُبْ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "write!",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "اِذْهَبْ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "go!",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "اِجْلِسْ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "sit!",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "كُلْ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "eat!",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "imperative"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "en-ar.g2.a0",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'Write!' to a woman:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اُكْتُبِي",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "اُكْتُبْ",
+       "lang": "ar",
+       "why": {
+        "en": "To a man."
+       }
+      },
+      {
+       "id": "c",
+       "text": "اُكْتُبُوا",
+       "lang": "ar",
+       "why": {
+        "en": "To a group."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "-ī = feminine."
+     }
+    },
+    {
+     "id": "en-ar.g2.a1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "What is كُلْ?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "كُلْ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "اِذْهَبْ",
+       "lang": "ar",
+       "why": {
+        "en": "go!"
+       }
+      },
+      {
+       "id": "c",
+       "text": "اُكْتُبْ",
+       "lang": "ar",
+       "why": {
+        "en": "write!"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kul = eat!"
+     }
+    },
+    {
+     "id": "en-ar.g2.tf",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "The Arabic imperative changes with the listener's gender."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "from you-form"
+    },
+    {
+     "en": "masc / fem / plural"
+    },
+    {
+     "en": "negative"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Imperative formation simplified (hamzat al-wasl, prefix vowel rule). Check by an Arabic teacher."
+ }
+}

@@ -1,0 +1,585 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ckb.a1.g1.l2",
+ "courseId": "en-ckb",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Imperative: بڕۆ! وەرە!"
+ },
+ "objective": {
+  "en": "Imperative: بـ + present stem; plural +ن; negative مە-."
+ },
+ "outcomes": [
+  {
+   "en": "Commands."
+  },
+  {
+   "en": "Plural."
+  },
+  {
+   "en": "Negative."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-ckb.a1.g1.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.biro",
+  "ckb.were",
+  "ckb.bixo",
+  "ckb.binuse",
+  "ckb.danise",
+  "ckb.mero"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "Remember"
+   },
+   "points": [
+    {
+     "en": "stem خۆ"
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Imperative"
+   },
+   "paragraphs": [
+    {
+     "en": "be- + present stem: بخۆ, بنووسە, بڕۆ; consonant stems often add ـە."
+    },
+    {
+     "en": "Irregular: وەرە 'come!', دانیشە 'sit!'. Plural: +ن."
+    },
+    {
+     "en": "Negative: مە- replaces بـ: مەڕۆ."
+    },
+    {
+     "en": "English uses the bare verb; Sorani adds بـ in front (بخۆ 'eat!'), adds ـن for several people (وەرن 'come, all of you'), and uses مە- instead of 'don't' (مەڕۆ 'don't go!')."
+    }
+   ],
+   "callout": {
+    "en": "go! = بڕۆ · don't go! = مەڕۆ"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ckb.biro"
+    },
+    {
+     "entryId": "ckb.were"
+    },
+    {
+     "entryId": "ckb.bixo"
+    },
+    {
+     "entryId": "ckb.binuse"
+    },
+    {
+     "entryId": "ckb.danise"
+    },
+    {
+     "entryId": "ckb.mero"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "en-ckb.g2.s0",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "وەرە",
+       "role": "verb"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ئێرە",
+       "role": "place"
+      },
+      {
+       "text": "!"
+      }
+     ],
+     "translations": {
+      "en": "Come here!"
+     }
+    },
+    {
+     "id": "en-ckb.g2.s1",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "تکایە",
+       "role": "particle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "دانیشن",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Please sit down."
+     }
+    },
+    {
+     "id": "en-ckb.g2.s2",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "ئەمڕۆ",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "مەڕۆ",
+       "role": "verb"
+      },
+      {
+       "text": "!"
+      }
+     ],
+     "translations": {
+      "en": "Don't go today!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "en-ckb.g2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen."
+     },
+     "audio": {
+      "text": "وەرن!",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "وەرن!",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "وەرە!",
+       "lang": "ckb",
+       "why": {
+        "en": "To one person."
+       }
+      },
+      {
+       "id": "c",
+       "text": "مەیەن!",
+       "lang": "ckb",
+       "why": {
+        "en": "Don't come!"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "plural."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "en-ckb.g2.mc0",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'Eat!'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بخۆ",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "دەخۆ",
+       "lang": "ckb",
+       "why": {
+        "en": "No دە- in commands."
+       }
+      },
+      {
+       "id": "c",
+       "text": "خواردی",
+       "lang": "ckb",
+       "why": {
+        "en": "Past."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "bixo."
+     }
+    },
+    {
+     "id": "en-ckb.g2.mc1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'Don't write!'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مەنووسە",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "نابنووسە",
+       "lang": "ckb",
+       "why": {
+        "en": "Use مە-."
+       }
+      },
+      {
+       "id": "c",
+       "text": "بنووسە",
+       "lang": "ckb",
+       "why": {
+        "en": "Positive."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "menûse."
+     }
+    },
+    {
+     "id": "en-ckb.g2.tl",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "ckb-Latn",
+     "prompt": {
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "binûse",
+      "binuse"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "binûse."
+     },
+     "stimulus": {
+      "text": "بنووسە",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Give a guest three instructions."
+   },
+   "prompts": [
+    {
+     "text": "وەرە ژوورەوە، دانیشە، نان بخۆ.",
+     "lang": "ckb",
+     "translation": {
+      "en": "Come in, sit down, eat."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "Into the target language"
+   },
+   "exercises": [
+    {
+     "id": "en-ckb.g2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "ckb",
+     "prompt": {
+      "en": "Build: 'Please sit down.'"
+     },
+     "tiles": [
+      "تکایە",
+      "دانیشن",
+      "دانیشە",
+      "مەڕۆ"
+     ],
+     "answers": [
+      [
+       "تکایە",
+       "دانیشن"
+      ]
+     ],
+     "explanation": {
+      "en": "tikaye danîşin."
+     },
+     "stimulus": {
+      "text": "Please sit down.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Into your language"
+   },
+   "exercises": [
+    {
+     "id": "en-ckb.g2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "بڕۆ",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "go!",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "وەرە",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "come!",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "بخۆ",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "eat!",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دانیشە",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "sit!",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "imperative"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "en-ckb.g2.a0",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'Go!' (plural)"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بڕۆن",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "بڕۆ",
+       "lang": "ckb",
+       "why": {
+        "en": "Singular."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دەڕۆن",
+       "lang": "ckb",
+       "why": {
+        "en": "They go."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "biřon."
+     }
+    },
+    {
+     "id": "en-ckb.g2.a1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "What is وەرە?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "وەرە",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "بڕۆ",
+       "lang": "ckb",
+       "why": {
+        "en": "go!"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مەڕۆ",
+       "lang": "ckb",
+       "why": {
+        "en": "don't go!"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "come!"
+     }
+    },
+    {
+     "id": "en-ckb.g2.tf",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Sorani negative imperative uses مە-."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "be- + stem"
+    },
+    {
+     "en": "plural -n"
+    },
+    {
+     "en": "negative me-"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Sorani imperative forms (danîşe/danîşin, neyên/مەیەن) need checking by a native speaker."
+ }
+}

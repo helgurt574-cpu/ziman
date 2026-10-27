@@ -1,0 +1,595 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a1.g1.l2",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Imperative: برو! بیا!"
+ },
+ "objective": {
+  "en": "Imperative: be- + present stem; plural/polite -id; negative na-."
+ },
+ "outcomes": [
+  {
+   "en": "Commands."
+  },
+  {
+   "en": "Polite forms."
+  },
+  {
+   "en": "Negative."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-fa.a1.g1.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.boro",
+  "fa.biya",
+  "fa.benevis",
+  "fa.beneshin",
+  "fa.befarmayid"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "Remember"
+   },
+   "points": [
+    {
+     "en": "present stems"
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "The imperative"
+   },
+   "paragraphs": [
+    {
+     "en": "be- + present stem: برو, بخور, بنویس; vowel stems: بیا."
+    },
+    {
+     "en": "Plural/polite: -id: بروید; بفرمایید 'please'."
+    },
+    {
+     "en": "Negative: na- replaces be-: نرو."
+    },
+    {
+     "en": "English uses the bare verb ('Go!') for everyone; Persian adds بـ in front, has a polite/plural form with -id (بروید), and replaces 'don't' with the prefix نـ (نرو)."
+    }
+   ],
+   "callout": {
+    "en": "go! = برو · don't go! = نرو"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.boro"
+    },
+    {
+     "entryId": "fa.biya"
+    },
+    {
+     "entryId": "fa.benevis"
+    },
+    {
+     "entryId": "fa.beneshin"
+    },
+    {
+     "entryId": "fa.befarmayid"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "en-fa.g2.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "لطفاً",
+       "role": "particle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بنشینید",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Please sit down."
+     }
+    },
+    {
+     "id": "en-fa.g2.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "اسمت",
+       "role": "object"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "را",
+       "role": "particle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "اینجا",
+       "role": "place"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بنویس",
+       "role": "verb"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "en": "Write your name here."
+     }
+    },
+    {
+     "id": "en-fa.g2.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "امروز",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "نرو",
+       "role": "verb"
+      },
+      {
+       "text": "!"
+      }
+     ],
+     "translations": {
+      "en": "Don't go today!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "en-fa.g2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen."
+     },
+     "audio": {
+      "text": "بیا!",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بیا!",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "برو!",
+       "lang": "fa",
+       "why": {
+        "en": "go!"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نیا!",
+       "lang": "fa",
+       "why": {
+        "en": "don't come!"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "come!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "en-fa.g2.mc0",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'Write!'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بنویس",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "می‌نویسی",
+       "lang": "fa",
+       "why": {
+        "en": "You write."
+       }
+      },
+      {
+       "id": "c",
+       "text": "نوشت",
+       "lang": "fa",
+       "why": {
+        "en": "Past."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "benevis."
+     }
+    },
+    {
+     "id": "en-fa.g2.mc1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'Don't go!'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نرو",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نبرو",
+       "lang": "fa",
+       "why": {
+        "en": "na- replaces be-."
+       }
+      },
+      {
+       "id": "c",
+       "text": "برو نه",
+       "lang": "fa",
+       "why": {
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "naro."
+     }
+    },
+    {
+     "id": "en-fa.g2.tl",
+     "type": "type_answer",
+     "skill": "reading",
+     "mode": "transcribe",
+     "lang": "fa-Latn",
+     "prompt": {
+      "en": "Write in Latin letters."
+     },
+     "answers": [
+      "beneshin",
+      "benešin"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "beneshin."
+     },
+     "stimulus": {
+      "text": "بنشین",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Give a guest three polite instructions."
+   },
+   "prompts": [
+    {
+     "text": "بفرمایید، بنشینید، چای بخورید.",
+     "lang": "fa",
+     "translation": {
+      "en": "Please come in, sit down, have some tea."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "Into the target language"
+   },
+   "exercises": [
+    {
+     "id": "en-fa.g2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "fa",
+     "prompt": {
+      "en": "Build: 'Please sit down.'"
+     },
+     "tiles": [
+      "لطفاً",
+      "بنشینید",
+      "بنشین",
+      "نشین"
+     ],
+     "answers": [
+      [
+       "لطفاً",
+       "بنشینید"
+      ]
+     ],
+     "explanation": {
+      "en": "lotfan beneshinid."
+     },
+     "stimulus": {
+      "text": "Please sit down.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Into your language"
+   },
+   "exercises": [
+    {
+     "id": "en-fa.g2.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "برو",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "go!",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "بیا",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "come!",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "بنویس",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "write!",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "بنشین",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "sit!",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "imperative"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "en-fa.g2.a0",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'Come!' (polite)"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بیایید",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "بیا",
+       "lang": "fa",
+       "why": {
+        "en": "Informal."
+       }
+      },
+      {
+       "id": "c",
+       "text": "آمدید",
+       "lang": "fa",
+       "why": {
+        "en": "Past."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "biyâyid."
+     }
+    },
+    {
+     "id": "en-fa.g2.a1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "What is بفرمایید?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بفرمایید",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "برو",
+       "lang": "fa",
+       "why": {
+        "en": "go!"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نیا",
+       "lang": "fa",
+       "why": {
+        "en": "don't come!"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "please (go ahead)."
+     }
+    },
+    {
+     "id": "en-fa.g2.tf",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "The imperative uses the present stem."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "be- + present stem"
+    },
+    {
+     "en": "-id polite"
+    },
+    {
+     "en": "negative"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Imperative prefix vowel (be/bo/bi) simplified; check by a Persian teacher."
+ }
+}
