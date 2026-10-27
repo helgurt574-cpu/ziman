@@ -1,0 +1,627 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-tr.a0.u2.l2",
+ "courseId": "fa-tr",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "fa": "عددهای ۱ تا ۱۰: bir, iki, üç …",
+  "en": "Numbers 1–10"
+ },
+ "objective": {
+  "fa": "شمردن از ۱ تا ۱۰ به ترکی؛ دیدن اینکه مثل فارسی، اسم پس از عدد مفرد می‌ماند (سه کتاب = üç kitap)؛ و ردّ پای عددهای فارسی در ترکی (düşeş، şeşbeş).",
+  "en": "Count 1–10; singular after numbers like Persian; Persian numbers in Turkish."
+ },
+ "outcomes": [
+  {
+   "fa": "می‌شمارم: bir … on.",
+   "en": "I can count to ten."
+  },
+  {
+   "fa": "می‌گویم üç kitap (مثل «سه کتاب»).",
+   "en": "Singular after numbers."
+  },
+  {
+   "fa": "düşeş را توضیح می‌دهم: دو + شش.",
+   "en": "I can explain düşeş."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "fa-tr.a0.u2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.num.bir",
+  "tr.num.iki",
+  "tr.num.uc",
+  "tr.num.dort",
+  "tr.num.bes",
+  "tr.num.alti",
+  "tr.num.yedi",
+  "tr.num.sekiz",
+  "tr.num.dokuz",
+  "tr.num.on"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس پیش",
+    "en": "From the last lesson"
+   },
+   "points": [
+    {
+     "fa": "Merhaba, nasılsın? — İyiyim.",
+     "en": "Greetings."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "یک تا ده",
+    "en": "One to ten"
+   },
+   "paragraphs": [
+    {
+     "fa": "bir ۱، iki ۲، üç ۳، dört ۴، beş ۵، altı ۶، yedi ۷، sekiz ۸، dokuz ۹، on ۱۰. عددهای ترکی با فارسی خویشاوند نیستند (ترکی زبانی ترکی است، نه هندواروپایی).",
+     "en": "1–10; not related to Persian."
+    },
+    {
+     "fa": "اما قاعده آشناست: مثل فارسی، اسم پس از عدد مفرد می‌ماند: سه کتاب = üç kitap (نه kitaplar).",
+     "en": "Singular after numbers."
+    },
+    {
+     "fa": "ردّ فارسی در ترکی: در تخته‌نرد ترک‌ها هنوز می‌گویند düşeş (دو و شش) و şeşbeş (شش و پنج)، و yek (یک) در یکپارچه (yekpare). ترکی از رقم‌های ۱ ۲ ۳ استفاده می‌کند، نه ۱ ۲ ۳ فارسی.",
+     "en": "düşeş, şeşbeş; Western digits."
+    }
+   ],
+   "callout": {
+    "fa": "سه کتاب = üç kitap — دقیقاً مثل فارسی",
+    "en": "same rule"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "عددها",
+    "en": "Numbers"
+   },
+   "words": [
+    {
+     "entryId": "tr.num.bir"
+    },
+    {
+     "entryId": "tr.num.iki"
+    },
+    {
+     "entryId": "tr.num.uc"
+    },
+    {
+     "entryId": "tr.num.dort"
+    },
+    {
+     "entryId": "tr.num.bes"
+    },
+    {
+     "entryId": "tr.num.alti"
+    },
+    {
+     "entryId": "tr.num.yedi"
+    },
+    {
+     "entryId": "tr.num.sekiz"
+    },
+    {
+     "entryId": "tr.num.dokuz"
+    },
+    {
+     "entryId": "tr.num.on"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "عدد + اسم",
+    "en": "Number + noun"
+   },
+   "sentences": [
+    {
+     "id": "s.fa-tr.uckitap",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "üç",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kitap",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "fa": "سه کتاب",
+      "en": "three books"
+     }
+    },
+    {
+     "id": "s.fa-tr.beskiz",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "beş",
+       "role": "other"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kız",
+       "role": "noun"
+      }
+     ],
+     "translations": {
+      "fa": "پنج دختر",
+      "en": "five girls"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "ft4.listen.dokuz",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کنید. کدام عدد؟",
+      "en": "Listen. Which number?"
+     },
+     "audio": {
+      "text": "dokuz",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dokuz",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "sekiz",
+       "lang": "tr",
+       "why": {
+        "fa": "sekiz = ۸.",
+        "en": "8."
+       }
+      },
+      {
+       "id": "c",
+       "text": "dört",
+       "lang": "tr",
+       "why": {
+        "fa": "dört = ۴.",
+        "en": "4."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "dokuz = ۹.",
+      "en": "9."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "ft4.read.plural",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«چهار کتاب» به ترکی:",
+      "en": "'four books':"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dört kitap",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "dört kitaplar",
+       "lang": "tr",
+       "why": {
+        "fa": "پس از عدد مفرد، مثل فارسی.",
+        "en": "Singular."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kitap dört",
+       "lang": "tr",
+       "why": {
+        "fa": "عدد پیش از اسم.",
+        "en": "Number first."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "dört kitap.",
+      "en": "dört kitap."
+     }
+    },
+    {
+     "id": "ft4.read.duses",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "düşeş در تخته‌نرد یعنی…",
+      "en": "düşeş means…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دو و شش (جفت شش)",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دو و سه",
+       "lang": "fa",
+       "why": {
+        "fa": "نه.",
+        "en": "No."
+       }
+      },
+      {
+       "id": "c",
+       "text": "شش و پنج",
+       "lang": "fa",
+       "why": {
+        "fa": "آن şeşbeş است.",
+        "en": "That is şeşbeş."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "dü (دو) + şeş (شش).",
+      "en": "double six."
+     }
+    },
+    {
+     "id": "ft4.type.seven",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "transcribe",
+     "lang": "tr",
+     "prompt": {
+      "fa": "عدد ۷ را به ترکی بنویسید.",
+      "en": "Write 7 in Turkish."
+     },
+     "answers": [
+      "yedi"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "fa": "yedi = هفت.",
+      "en": "yedi."
+     },
+     "stimulus": {
+      "text": "7",
+      "lang": "und"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار",
+    "en": "Speaking"
+   },
+   "intro": {
+    "fa": "از ۱ تا ۱۰ بشمارید و ضبط کنید.",
+    "en": "Count and record."
+   },
+   "prompts": [
+    {
+     "text": "bir, iki, üç, dört, beş, altı, yedi, sekiz, dokuz, on",
+     "lang": "tr",
+     "translation": {
+      "fa": "یک … ده",
+      "en": "1–10"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "فارسی به ترکی",
+    "en": "Persian → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "ft4.tt.two",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "fa": "ترجمه کنید: «دو دختر».",
+      "en": "Translate: 'two girls'."
+     },
+     "answers": [
+      "iki kız"
+     ],
+     "nearMisses": [
+      {
+       "answer": "iki kızlar",
+       "why": {
+        "fa": "پس از عدد مفرد."
+       }
+      }
+     ],
+     "keyboard": [
+      "ı"
+     ],
+     "explanation": {
+      "fa": "iki kız.",
+      "en": "iki kız."
+     },
+     "stimulus": {
+      "text": "دو دختر",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "ترکی به فارسی",
+    "en": "Turkish → Persian"
+   },
+   "exercises": [
+    {
+     "id": "ft4.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "وصل کنید.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "bir",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "یک",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "beş",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "پنج",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "altı",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "شش",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "on",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ده",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "۱، ۵، ۶، ۱۰.",
+      "en": "1, 5, 6, 10."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ft4.a.three",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "کدام ۳ است؟",
+      "en": "Which is 3?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "üç",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "iki",
+       "lang": "tr",
+       "why": {
+        "fa": "iki = ۲.",
+        "en": "2."
+       }
+      },
+      {
+       "id": "c",
+       "text": "sekiz",
+       "lang": "tr",
+       "why": {
+        "fa": "sekiz = ۸.",
+        "en": "8."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "üç = سه.",
+      "en": "3."
+     }
+    },
+    {
+     "id": "ft4.a.related",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "عددهای ترکی و فارسی…",
+      "en": "Turkish and Persian numbers…"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خویشاوند نیستند",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "یکی هستند",
+       "lang": "fa",
+       "why": {
+        "fa": "نه؛ ترکی از خانوادهٔ دیگری است.",
+        "en": "No."
+       }
+      },
+      {
+       "id": "c",
+       "text": "فقط ۱ تا ۵ یکی است",
+       "lang": "fa",
+       "why": {
+        "fa": "نه.",
+        "en": "No."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "ترکی هندواروپایی نیست.",
+      "en": "unrelated."
+     }
+    },
+    {
+     "id": "ft4.a.plural",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست یا نادرست؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "fa": "در ترکی، مثل فارسی، اسم پس از عدد مفرد است.",
+      "en": "In Turkish, as in Persian, the noun after a number is singular."
+     },
+     "answer": true,
+     "explanation": {
+      "fa": "درست: üç kitap = سه کتاب.",
+      "en": "True."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "fa": "bir iki üç dört beş altı yedi sekiz dokuz on",
+     "en": "1–10"
+    },
+    {
+     "fa": "عدد + اسم مفرد: üç kitap",
+     "en": "singular noun"
+    },
+    {
+     "fa": "düşeş، şeşbeş — عددهای فارسی در ترکی",
+     "en": "Persian traces"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Persian explanation text and backgammon terms should be reviewed by a Persian-speaking teacher of Turkish; 'kitap', 'kız' sentences fine."
+ }
+}

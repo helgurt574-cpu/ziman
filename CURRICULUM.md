@@ -186,6 +186,9 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | Ünite 2 · 3. Tanışma | ad-ım = اسم-ي; öğrenci-yim (Arapçada fiilsiz); talebe/muallim; **memnun = sevinçli (Arapça ممنون'dan farklı)** | |
 | Farsça → Türkçe | Ünite 1 · 1. Sekiz ünlü ve tanıdık harfler | Farsçada kısa ünlüler yazılmaz, Türkçede hepsi yazılır; a kısa (â değil); **p ç j g Farsçada da var**; çay, pencere, peynir | |
 | | Ünite 1 · 2. Diğer harfler ve ünlü uyumu | bir ses bir harf (s = س ث ص, z = ز ذ ض ظ, h = ه ح); oda ↔ اتاق (Türkçeden Farsçaya); -lar/-ler | **29/29** |
+| | Ünite 2 · 1. Selamlaşma | iyi-yim ↔ خوب-م; hoş geldin ↔ خوش آمدی (hoş = خوش); Hoş bulduk; Hoşça kal / Güle güle | |
+| | Ünite 2 · 2. Sayılar 1–10 | Farsçayla akraba değil; sayıdan sonra tekil (Farsçadaki gibi); düşeş, şeşbeş | |
+| | Ünite 2 · 3. Tanışma | ad-ım ↔ اسم-م; öğrenci-yim ↔ دانشجو-ام; fiil sonda; **memnun ≠ ممنون** | |
 
 İngilizce kaynaklı kurslar İngilizce konuşan öğrencinin bakış açısıyla yazıldı (İngilizce yazım alışkanlıklarının yarattığı tuzaklar, İngilizcedeki Farsça/Arapça alıntılar); Türkçe kaynaklı kursların çevirisi değildir.
 
