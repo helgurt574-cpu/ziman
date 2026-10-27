@@ -217,6 +217,12 @@
 - Toplam 1.452 ders. İçerik parçası 17,7 MB (gzip 2,6 MB); sesler 242 MB — APK ve masaüstü paketi bu boyutta olur. Sıradaki teknik iş: içeriği kurs başına tembel yüklemek ve sesleri isteğe bağlı paketlere ayırmak.
 - Sıradaki içerik: dil bilgisi derslerini A1–A2'de derinleştirmek (şimdiki/geçmiş zamandan sonra: gelecek zaman, emir, soru kalıpları), Soranî/Arapça kelime listeleri, Common Voice gerçek sesleri.
 
+## Dilbilgisi derinleştirme (2026-10-27)
+- A1 gelecek zaman, emir ve soru kalıpları 15 kursun hepsinde (ana oturum 21 ders: kmr/tr hedefli; fork 24 ders: ar/fa/ckb/en hedefli, 306eaa3).
+- A2 yapabilmek/gerekmek ve karşılaştırma: tr-kmr, en-kmr, kmr-tr, en-tr (8 ders).
+- Emir dersi Hînker 1 (Enstîtuya Kurdî ya Stenbolê) ile karşılaştırıldı ve düzeltildi: 'biçe' de doğru emir biçimi; olumsuz emirde me- yanında ne- de kullanılır. Hînker kitapları (kullanıcının PDF'leri) yalnız doğrulama için kullanılıyor, içerik kopyalanmıyor.
+- 1.505 ders, 1.591 + 9 test.
+
 ## Sıradaki adaylar
 1. APK'yı gerçek bir telefonda / emülatörde denemek.
 2. Arayüz çevirilerini tamamlamak (kmr, ckb, ar, fa) — anadili konuşuru incelemesiyle.

@@ -72,12 +72,12 @@
      "en": "The imperative takes bi- plus -e for one person and -in for several: xwendin → Bixwîne! (read!) / Bixwînin!; nivîsandin → Binivîse! / Binivîsin!; xwarin → Bixwe! / Bixwin!"
     },
     {
-     "tr": "Sık kullanılan düzensizler: hatin → Were! / Werin! (gel / gelin), çûn → Here! / Herin! (git), rûniştin → Rûne! / Rûnin! (otur), kirin → Bike! / Bikin! (yap).",
-     "en": "Common irregular ones: hatin → Were! / Werin! (come), çûn → Here! / Herin! (go), rûniştin → Rûne! / Rûnin! (sit), kirin → Bike! / Bikin! (do)."
+     "tr": "Sık kullanılanlar: hatin → Were! / Werin! (gel / gelin, düzensiz), çûn → Biçe! / Biçin! ya da Here! / Herin! (git), rûniştin → Rûne! / Rûnin! (otur), kirin → Bike! / Bikin! (yap).",
+     "en": "Common ones: hatin → Were! / Werin! (come, irregular), çûn → Biçe! / Biçin! or Here! / Herin! (go), rûniştin → Rûne! / Rûnin! (sit), kirin → Bike! / Bikin! (do)."
     },
     {
-     "tr": "Olumsuz emirde bi- yerine me- gelir: Meke! (yapma), Mexwe! (yeme), Mexwînin! (okumayın). Kibarlık için ji kerema xwe eklenir: Rûne, ji kerema xwe.",
-     "en": "Negative commands use me- instead of bi-: Meke! (don't do it), Mexwe! (don't eat). Add ji kerema xwe for politeness: Rûne, ji kerema xwe."
+     "tr": "Olumsuz emirde bi- yerine me- gelir: Meke! (yapma), Mexwe! (yeme), Meçe! (gitme). ne- ile de söylenir: Neke!, Neçe!. Kibarlık için ji kerema xwe eklenir: Rûne, ji kerema xwe.",
+     "en": "Negative commands use me- instead of bi-: Meke! (don't do it), Mexwe! (don't eat), Meçe! (don't go). ne- is also used: Neke!, Neçe!. Add ji kerema xwe for politeness: Rûne, ji kerema xwe."
     },
     {
      "tr": "Türkçedeki 'Gelin!' gibi Kurmancî -in de hem çoğul hem kibar kullanılabilir.",
@@ -347,17 +347,11 @@
      },
      "answers": [
       "Mexwe!",
-      "Mexwe"
+      "Mexwe",
+      "Nexwe!",
+      "Nexwe"
      ],
-     "nearMisses": [
-      {
-       "answer": "Nexwe!",
-       "why": {
-        "tr": "ne- değil me-: olumsuz emir me- ile.",
-        "en": "Negative commands use me-, not ne-."
-       }
-      }
-     ],
+     "nearMisses": [],
      "keyboard": [
       "ê"
      ],
@@ -420,11 +414,11 @@
       },
       {
        "id": "b",
-       "text": "Biçe!",
+       "text": "Diçe!",
        "lang": "kmr",
        "why": {
-        "tr": "çûn'un emri düzensiz: Here!",
-        "en": "The imperative of çûn is irregular: Here!"
+        "tr": "di- şimdiki zaman: gidiyor.",
+        "en": "di- is the present: he/she goes."
        }
       },
       {
@@ -439,8 +433,8 @@
      ],
      "correct": "a",
      "explanation": {
-      "tr": "Here! = Git!",
-      "en": "Here! = Go!"
+      "tr": "Here! ya da Biçe! = Git!",
+      "en": "Here! or Biçe! = Go!"
      }
     }
    ]
@@ -576,11 +570,11 @@
       },
       {
        "id": "b",
-       "text": "ne-",
+       "text": "di-",
        "lang": "kmr",
        "why": {
-        "tr": "ne- bildirme kipinde olumsuzluk; emirde me-.",
-        "en": "ne- negates statements; commands use me-."
+        "tr": "di- şimdiki zamandır.",
+        "en": "di- marks the present."
        }
       },
       {
@@ -595,8 +589,8 @@
      ],
      "correct": "a",
      "explanation": {
-      "tr": "me-.",
-      "en": "me-."
+      "tr": "me- (bazı ağızlarda ne- de).",
+      "en": "me- (ne- is also heard)."
      }
     },
     {
@@ -633,12 +627,12 @@
      "en": "bi- + stem + -e / -in"
     },
     {
-     "tr": "Were! Here! Rûne! Bike!",
-     "en": "Were! Here! Rûne! Bike!"
+     "tr": "Were! Biçe!/Here! Rûne! Bike!",
+     "en": "Were! Biçe!/Here! Rûne! Bike!"
     },
     {
-     "tr": "olumsuz: me- (Meke!)",
-     "en": "negative: me- (Meke!)"
+     "tr": "olumsuz: me- ya da ne- (Meke! / Neke!)",
+     "en": "negative: me- or ne- (Meke! / Neke!)"
     }
    ]
   }
@@ -650,6 +644,6 @@
   "license": "cc-by-sa-4.0",
   "reviewStatus": "needs_native_review",
   "reviewers": [],
-  "reviewNotes": "Olumsuz emir biçimleri (me-/ne- bölgesel kullanım), Were/Here düzensizleri ve Rûne biçimi bir Kurmancî öğretmenince doğrulanmalı."
+  "reviewNotes": "Hînker 1 (Enstîtuya Kurdî ya Stenbolê, s. 72) ile karşılaştırıldı: biçe/here, meçe/neçe, bike/bikin doğrulandı. Rûne biçimi ve bölgesel farklar yine de bir öğretmence gözden geçirilmeli."
  }
 }
