@@ -1,0 +1,656 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-tr.a2.g1.l2",
+ "courseId": "fa-tr",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "fa": "Daha büyük, en büyük: مقایسه",
+  "en": "Daha büyük, en büyük: comparison"
+ },
+ "objective": {
+  "fa": "مقایسه: daha + صفت (daha büyük = بزرگ‌تر)، ‏-den/-dan + daha (Ankara İzmir'den daha büyük = آنکارا از ازمیر بزرگ‌تر است)، صفت عالی با en (en büyük = بزرگ‌ترین).",
+  "en": "Comparison: daha + adjective (daha büyük = bigger), -den/-dan for 'than' (Ankara İzmir'den daha büyük), en for the superlative (en büyük = the biggest)."
+ },
+ "outcomes": [
+  {
+   "fa": "می‌گویم: daha sıcak، daha küçük.",
+   "en": "I can say daha sıcak, daha küçük."
+  },
+  {
+   "fa": "مقایسه می‌کنم: Çay kahveden daha sıcak.",
+   "en": "I can compare with -den."
+  },
+  {
+   "fa": "می‌گویم: en iyi (بهترین).",
+   "en": "I can say en iyi (the best)."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "fa-tr.a2.g1.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.buyuk",
+  "tr.kz.kucuk",
+  "tr.kz.sicak",
+  "tr.kz.soguk",
+  "tr.kz.daha",
+  "tr.en-sup"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های پیش",
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "fa": "-de/-da (در)، ‏-den/-dan (از).",
+     "en": "-de/-da (in), -den/-dan (from)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "…تر، …ترین",
+    "en": "-er than, the -est"
+   },
+   "paragraphs": [
+    {
+     "fa": "فارسی پسوند «-تر» به صفت می‌دهد؛ ترکی واژهٔ «daha» را پیش از صفت می‌گذارد: büyük ← daha büyük (بزرگ ← بزرگ‌تر).",
+     "en": "Turkish puts 'daha' (more) before the adjective; the adjective never changes: büyük → daha büyük (big → bigger)."
+    },
+    {
+     "fa": "مقایسه‌شونده -den/-dan (-ten/-tan) می‌گیرد، مثل «از» فارسی — و ترتیبش هم مثل فارسی است: Ankara İzmir'den daha büyük. (آنکارا از ازمیر بزرگ‌تر است.) در گفتار گاهی daha حذف می‌شود: İzmir'den büyük.",
+     "en": "'than' is the suffix -den/-dan (-ten/-tan) on the compared thing: Ankara İzmir'den daha büyük (Ankara is bigger than İzmir). In speech 'daha' is often dropped: İzmir'den büyük."
+    },
+    {
+     "fa": "…ترین: en: en büyük (بزرگ‌ترین)، en iyi (بهترین).",
+     "en": "Superlative: en: en büyük (the biggest), en iyi (the best)."
+    }
+   ],
+   "callout": {
+    "fa": "büyük ← daha büyük ← en büyük = بزرگ ← بزرگ‌تر ← بزرگ‌ترین",
+    "en": "büyük → daha büyük → en büyük = big → bigger → biggest"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌ها",
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.buyuk"
+    },
+    {
+     "entryId": "tr.kz.kucuk"
+    },
+    {
+     "entryId": "tr.kz.sicak"
+    },
+    {
+     "entryId": "tr.kz.soguk"
+    },
+    {
+     "entryId": "tr.kz.daha"
+    },
+    {
+     "entryId": "tr.en-sup"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه‌ها",
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "kmrta2g2.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ankara",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "İzmir'",
+       "role": "noun"
+      },
+      {
+       "text": "den",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "daha",
+       "role": "particle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "büyük",
+       "role": "adjective"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "fa": "آنکارا از ازمیر بزرگ‌تر است.",
+      "en": "Ankara is bigger than İzmir."
+     }
+    },
+    {
+     "id": "kmrta2g2.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bugün",
+       "role": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "dün",
+       "role": "time"
+      },
+      {
+       "text": "den",
+       "role": "suffix"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "daha",
+       "role": "particle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "sıcak",
+       "role": "adjective"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "fa": "امروز از دیروز گرم‌تر است.",
+      "en": "Today is warmer than yesterday."
+     }
+    },
+    {
+     "id": "kmrta2g2.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu",
+       "role": "subject"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "en",
+       "role": "particle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "iyi",
+       "role": "adjective"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kitap",
+       "role": "noun"
+      },
+      {
+       "text": "."
+      }
+     ],
+     "translations": {
+      "fa": "این بهترین کتاب است.",
+      "en": "This is the best book."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن",
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "kmrta2g2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام جمله؟",
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Bu daha küçük.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu daha küçük.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bu en küçük.",
+       "lang": "tr",
+       "why": {
+        "fa": "en = …ترین.",
+        "en": "en = the most."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bu küçük.",
+       "lang": "tr",
+       "why": {
+        "fa": "daha ندارد.",
+        "en": "No 'daha'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "daha küçük = کوچک‌تر.",
+      "en": "daha küçük = smaller."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن",
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "kmrta2g2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«چای از قهوه گرم‌تر است.»",
+      "en": "'Tea is hotter than coffee.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Çay kahveden daha sıcak.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Çay kahve daha sıcak.",
+       "lang": "tr",
+       "why": {
+        "fa": "-den جا افتاده.",
+        "en": "Missing -den."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Çay kahveden en sıcak.",
+       "lang": "tr",
+       "why": {
+        "fa": "en = …ترین، نه daha.",
+        "en": "en is the superlative."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "kahve-den daha sıcak.",
+      "en": "kahve-den daha sıcak."
+     }
+    },
+    {
+     "id": "kmrta2g2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "fa": "جمله را بساز: «این بهترین کتاب است.»",
+      "en": "Build 'This is the best book.'"
+     },
+     "tiles": [
+      "kitap.",
+      "Bu",
+      "en",
+      "iyi",
+      "daha"
+     ],
+     "answers": [
+      [
+       "Bu",
+       "en",
+       "iyi",
+       "kitap."
+      ]
+     ],
+     "explanation": {
+      "fa": "en + صفت + اسم.",
+      "en": "en + adjective + noun."
+     },
+     "stimulus": {
+      "text": "این بهترین کتاب است.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار",
+    "en": "Speaking"
+   },
+   "intro": {
+    "fa": "دو شهر را به ترکی مقایسه کن.",
+    "en": "Compare two cities in Turkish."
+   },
+   "prompts": [
+    {
+     "text": "İstanbul Ankara'dan daha büyük ama benim için en güzel şehir Amed.",
+     "lang": "tr",
+     "translation": {
+      "fa": "استانبول از آنکارا بزرگ‌تر است، ولی زیباترین شهر برای من تبریز است.",
+      "en": "Istanbul is bigger than Ankara, but for me the most beautiful city is Amed."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به ترکی",
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "kmrta2g2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "fa": "به ترکی: «بزرگ‌ترین»",
+      "en": "Turkish: 'the biggest'"
+     },
+     "answers": [
+      "en büyük",
+      "En büyük"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ü"
+     ],
+     "explanation": {
+      "fa": "en + büyük.",
+      "en": "en + büyük."
+     },
+     "stimulus": {
+      "text": "بزرگ‌ترین",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از ترکی به فارسی",
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "kmrta2g2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جور کن.",
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "daha büyük",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "بزرگ‌تر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "daha soğuk",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "سردتر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "en küçük",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "کوچک‌ترین",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "en iyi",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "بهترین",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "daha و en.",
+      "en": "daha and en."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی",
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "kmrta2g2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«از»ِ مقایسه به ترکی:",
+      "en": "'than' in Turkish:"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "-den / -dan",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "-de / -da",
+       "lang": "tr",
+       "why": {
+        "fa": "-de = در.",
+        "en": "-de = in/at."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ile",
+       "lang": "tr",
+       "why": {
+        "fa": "ile = با.",
+        "en": "ile = with."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "-den/-dan.",
+      "en": "-den/-dan."
+     }
+    },
+    {
+     "id": "kmrta2g2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«گرم‌ترین»",
+      "en": "'the hottest'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "en sıcak",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "daha sıcak",
+       "lang": "tr",
+       "why": {
+        "fa": "این گرم‌تر است.",
+        "en": "That is hotter."
+       }
+      },
+      {
+       "id": "c",
+       "text": "çok sıcak",
+       "lang": "tr",
+       "why": {
+        "fa": "این خیلی گرم است.",
+        "en": "That is very hot."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "en sıcak.",
+      "en": "en sıcak."
+     }
+    },
+    {
+     "id": "kmrta2g2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست یا نادرست؟",
+      "en": "True or false?"
+     },
+     "statement": {
+      "fa": "در ترکی صفت مثل «-تر» پسوند مقایسه می‌گیرد (büyüktir).",
+      "en": "Turkish adjectives take a suffix like English -er (büyükter)."
+     },
+     "answer": false,
+     "explanation": {
+      "fa": "نادرست: daha پیش از آن می‌آید.",
+      "en": "False: 'daha' goes before."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه",
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "fa": "daha + صفت",
+     "en": "daha + adjective"
+    },
+    {
+     "fa": "X Y-den daha … = X از Y …تر است",
+     "en": "X Y-den daha … = X is …-er than Y"
+    },
+    {
+     "fa": "en + صفت = …ترین",
+     "en": "en + adjective = the most …"
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A2 dilbilgisi dersi (kmr-tr a2-g1) fa açıklamalarla uyarlandı (karîn/divê ↔ -ebil/-meli; -tir/herî ↔ daha/en; öğrencinin dilindeki karşılıklarla). Açıklamalar bir anadili öğretmenince, karşılaştırmalar hedef dil öğretmenince gözden geçirilmeli."
+ }
+}

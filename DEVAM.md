@@ -252,7 +252,8 @@
 - Yeni kurs **ckb-fa** (فارسی بۆ سۆرانی‌ئاخێوەران): tr-fa'nın 17 dersi Soranîye uyarlandı (دە- ↔ می‌، izafe -î ↔ -e, ergatif olmayan Farsça geçmiş). Farsça sözlüğe 127 Soranî karşılık. LIDA 30 + Storybooks 40.
 - Yeni kurs **fa-ckb** (کردی سورانی برای فارسی‌زبانان): tr-ckb'nin 18 dersi Farsçaya uyarlandı (Farsçada birleşen gırtlak sesleri Soranîde ayrı, دە- ↔ می‌، ergatif geçmiş). Soranî sözlüğe 123 Farsça karşılık. LIDA 30 + Storybooks 40.
 - **30 yönün hepsi artık içerikli** (en az A0–A1 + hikâyeler). Bu turdaki 7 yeni yön (kmr-fa, ar-ckb, fa-ar, ar-fa, ckb-fa, fa-ckb; önceki turda ckb-ar, fa-kmr) Türkçe kaynaklı kursların uyarlamasıdır; her biri anadili konuşuru incelemesi bekliyor.
-- Sıradaki: kurs başına tembel içerik yükleme; yeni 8 yönü A2 dilbilgisi ve kelime dersleriyle derinleştirmek; Kurmancî/Soranî için B2+ kaynak arayışı; Kurmancî/Soranî için B2+ kaynak arayışı.
+- A2 dilbilgisi (yapabilmek/gerekmek/karşılaştırma, 2 ders) 6 kursa daha uyarlandı: ar-kmr, fa-kmr, ckb-kmr (tr-kmr'den) ve ar-tr, fa-tr, ckb-tr (kmr-tr'den). Uyarlama araçlarına ders öneki süzgeci eklendi (`extract_adapt.py SRC DST OLD a2-g1`, `build_adapt.py SRC DST OLD NEW a2-g1`). Kurmancî/Türkçe sözlüğe 55 Arapça/Farsça/Soranî karşılık.
+- Sıradaki: kurs başına tembel içerik yükleme (≈10 ekran + ders çözücü testleri etkilenir; ayrı tur); ar/fa/ckb/en hedefli kurslara A2 dilbilgisi yazmak (kaynak yok, sıfırdan) ve kelime dersleriyle derinleştirmek; Kurmancî/Soranî için B2+ kaynak arayışı; Kurmancî/Soranî için B2+ kaynak arayışı.
 
 
 ## Sıradaki adaylar
