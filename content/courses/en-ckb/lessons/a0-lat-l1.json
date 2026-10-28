@@ -1,0 +1,547 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ckb.a0.lat.l1",
+ "courseId": "en-ckb",
+ "version": 1,
+ "level": "A0",
+ "title": {
+  "en": "Sorani in Latin letters"
+ },
+ "objective": {
+  "en": "Read Sorani in Latin script: which Arabic letter is written with which Latin letter; the unwritten short i."
+ },
+ "outcomes": [
+  {
+   "en": "I recognise the special letters ř ł ḧ ẍ ʿ ê î û."
+  },
+  {
+   "en": "I can tell the two readings of و (w/u) and ی (y/î)."
+  },
+  {
+   "en": "I know the unwritten short i: کردن = kirdin."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-ckb.a0.u1.l4"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.a1.hewa",
+  "ckb.a1.sard",
+  "ckb.a1.befr",
+  "ckb.a1.germ"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Soranî Latin yazım tanıtım dersi (kullanıcı kararı 2026-10-28); Latin yazım düzeni (ř ł ḧ ẍ ʿ) ve örnek okunuşlar bir Soranî öğretmenince gözden geçirilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "The 33 Arabic letters of the Sorani alphabet."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Two scripts, one language"
+   },
+   "paragraphs": [
+    {
+     "en": "In this app Sorani is shown in Latin letters first, with the original Arabic-script spelling small underneath. In Iraq and Iran Sorani is mostly written in Arabic script; the Latin spelling makes reading and pronunciation easier. You can choose just one in Settings."
+    },
+    {
+     "en": "Sounds English lacks: ř (strong, rolled r), ł (dark l, as in \"full\"), ḧ (h from the throat), ẍ (throaty gh), ʿ (throat squeeze). Vowels: ê (like \"ay\"), î (\"ee\"), û (\"oo\"), e (short e), o."
+    },
+    {
+     "en": "The Arabic script leaves out the short i: کردن = kirdin, بچم = biçim. The Latin spelling writes it. Also و is w next to vowels and u between consonants (شەو = şew, دوکان = dukan); ی is y or î."
+    }
+   ],
+   "callout": {
+    "en": "ř = strong r · ł = dark l · ê î û = long vowels · short i is not written in Arabic script"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ckb.a1.hewa"
+    },
+    {
+     "entryId": "ckb.a1.sard"
+    },
+    {
+     "entryId": "ckb.a1.befr"
+    },
+    {
+     "entryId": "ckb.a1.germ"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "enckb.a0latl1.s1",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "ئەمڕۆ"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "هەوا"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ساردە."
+      }
+     ],
+     "translations": {
+      "en": "It is cold today."
+     },
+     "note": {
+      "en": "emřo: ř is a strong r."
+     }
+    },
+    {
+     "id": "enckb.a0latl1.s2",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "سڵاو،"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "چۆنی؟"
+      }
+     ],
+     "translations": {
+      "en": "Hello, how are you?"
+     },
+     "note": {
+      "en": "siław: ł is a dark l."
+     }
+    },
+    {
+     "id": "enckb.a0latl1.s3",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "دوکان"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "لە"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "کوێیە؟"
+      }
+     ],
+     "translations": {
+      "en": "Where is the shop?"
+     },
+     "note": {
+      "en": "dukan: here و is u."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "enckb.a0latl1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "سڵاو",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سڵاو",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ئەمڕۆ",
+       "lang": "ckb",
+       "why": {
+        "en": "ئەمڕۆ = emřo."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دوکان",
+       "lang": "ckb",
+       "why": {
+        "en": "دوکان = dukan."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ř and ł: ڕ and ڵ in Arabic script."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "enckb.a0latl1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Which is \"emřo\" (today) in Arabic script?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ئەمڕۆ",
+       "lang": "ckb-Arab"
+      },
+      {
+       "id": "b",
+       "text": "ئەمرۆ",
+       "lang": "ckb-Arab",
+       "why": {
+        "en": "That r is soft; strong r is ڕ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ئەمڕو",
+       "lang": "ckb-Arab",
+       "why": {
+        "en": "Final ۆ = o, not و."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ئ + ە + م + ڕ + ۆ = emřo."
+     }
+    },
+    {
+     "id": "enckb.a0latl1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "ckb",
+     "prompt": {
+      "en": "Build: \"Hello, how are you?\""
+     },
+     "tiles": [
+      "سڵاو،",
+      "چۆنی؟",
+      "باشم"
+     ],
+     "answers": [
+      [
+       "سڵاو،",
+       "چۆنی؟"
+      ]
+     ],
+     "explanation": {
+      "en": "siław + çonî?"
+     },
+     "stimulus": {
+      "text": "Hello, how are you?",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Read it using the Latin spelling."
+   },
+   "prompts": [
+    {
+     "text": "ئەمڕۆ هەوا ساردە.",
+     "lang": "ckb",
+     "translation": {
+      "en": "It is cold today."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "enckb.a0latl1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "ckb",
+     "prompt": {
+      "en": "Write this word in Latin letters"
+     },
+     "answers": [
+      "siław",
+      "silaw"
+     ],
+     "nearMisses": [
+      {
+       "answer": "slaw",
+       "why": {
+        "en": "The Latin spelling keeps the i: siław."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "سڵاو = siław (ł = dark l)."
+     },
+     "stimulus": {
+      "text": "سڵاو",
+      "lang": "ckb-Arab"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Sorani → English"
+   },
+   "exercises": [
+    {
+     "id": "enckb.a0latl1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "ڕ",
+        "lang": "ckb-Arab"
+       },
+       "right": {
+        "text": "ř",
+        "lang": "und"
+       }
+      },
+      {
+       "left": {
+        "text": "ڵ",
+        "lang": "ckb-Arab"
+       },
+       "right": {
+        "text": "ł",
+        "lang": "und"
+       }
+      },
+      {
+       "left": {
+        "text": "ێ",
+        "lang": "ckb-Arab"
+       },
+       "right": {
+        "text": "ê",
+        "lang": "und"
+       }
+      },
+      {
+       "left": {
+        "text": "وو",
+        "lang": "ckb-Arab"
+       },
+       "right": {
+        "text": "û",
+        "lang": "und"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Arabic letter → Latin letter."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "enckb.a0latl1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Which is \"dukan\" (shop) in Arabic script?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دوکان",
+       "lang": "ckb-Arab"
+      },
+      {
+       "id": "b",
+       "text": "دووکان",
+       "lang": "ckb-Arab",
+       "why": {
+        "en": "وو = û (long); here it is short u."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دەکان",
+       "lang": "ckb-Arab",
+       "why": {
+        "en": "ە = e."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "د + و (u) + ک + ا + ن."
+     }
+    },
+    {
+     "id": "enckb.a0latl1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Which Arabic letter is Latin \"ê\"?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ێ",
+       "lang": "ckb-Arab"
+      },
+      {
+       "id": "b",
+       "text": "ە",
+       "lang": "ckb-Arab",
+       "why": {
+        "en": "That is short e."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ی",
+       "lang": "ckb-Arab",
+       "why": {
+        "en": "That is y / î."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ێ = ê."
+     }
+    },
+    {
+     "id": "enckb.a0latl1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Arabic-script Sorani does not write the short i; the Latin spelling does."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: کردن = kirdin."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "ڕ = ř · ڵ = ł · ح = ḧ · غ = ẍ · ع = ʿ"
+    },
+    {
+     "en": "ێ = ê · وو = û · و = w/u · ی = y/î · short i not written"
+    }
+   ]
+  }
+ ]
+}

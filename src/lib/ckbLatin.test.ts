@@ -45,6 +45,12 @@ describe('Soranî Latin yazım', () => {
     expect(ckbToLatin('می‌بارد')).toBe('می‌بارد');
   });
 
+  it('tek başına yazılmış harfi harf değeriyle verir', () => {
+    expect(ckbToLatin('ڕ = ř')).toBe('ř = ř');
+    expect(ckbToLatin('وو')).toBe('û');
+    expect(ckbToLatin('ێ')).toBe('ê');
+  });
+
   it('sözlük okunuşları kuralların önüne geçer', () => {
     setCkbLatinOverrides(new Map([['گەرم', 'germ']]));
     expect(ckbWordToLatin('گەرم')).toBe('germ');

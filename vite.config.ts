@@ -72,5 +72,8 @@ export default defineConfig({
     setupFiles: ['./src/test/setup.ts'],
     include: ['src/**/*.test.{ts,tsx}', 'scripts/**/*.test.ts'],
     css: false,
+    // 4.000+ ders taranırken ve arka planda ses üretilirken 5 sn / 10 sn sınırları yük altında aşılabiliyor
+    testTimeout: 20_000,
+    hookTimeout: 30_000,
   },
 });

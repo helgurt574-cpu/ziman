@@ -124,6 +124,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1–B1 resimli hikâyeler (`*.sbc.s<no>`) | Storybooks Canada (African Storybook): 40 hikâye, sayfa sayfa metin + karşılığı; Arapça hedefte gönüllü anadili kaydı, diğerlerinde yapay ses (Soranîde ses yok) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma: دەتوانم / دەبێت + istek kipi; لە … -تر, -ترین | taslak (needs_native_review) |
 | | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | دە + geçmiş kök: دەچووم، کتێبم دەخوێندەوە; کاتێک = -dığında/-ken | taslak (needs_native_review) |
+| | A0 · Latin harflerle Soranî (1 ders) | ř ł ḧ ẍ ʿ · ê î û · و = w/u, ی = y/î · yazılmayan kısa i (کردن = kirdin) | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş: … لە کوێیە؟، لای ڕاست/چەپ؛ ئەمە بە چەندە؟، گران/هەرزان | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | سەرم دێشێت؛ نەخۆشم؛ دەبێت بچم بۆ لای دکتۆر؛ دەرمانخانە؛ خوا شیفات بدات | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | هەوا چۆنە؟، هەوا گەرمە/ساردە، بەفر دەبارێت؛ بەهار، هاوین، پاییز، زستان؛ لە زستاندا | taslak (needs_native_review) |
@@ -262,6 +263,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1–B1 resimli hikâyeler (`*.sbc.s<no>`) | Storybooks Canada (African Storybook): 40 hikâye, sayfa sayfa metin + karşılığı; Arapça hedefte gönüllü anadili kaydı, diğerlerinde yapay ses (Soranîde ses yok) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma: دەتوانم / دەبێت; لە … -تر, -ترین (İngilizce açıklamalı) | taslak (needs_native_review) |
 | | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | دە + past stem: دەچووم، کتێبم دەخوێندەوە; کاتێک = when/while | taslak (needs_native_review) |
+| | A0 · Latin harflerle Soranî (1 ders) | ř ł ḧ ẍ ʿ · ê î û · و = w/u, ی = y/î · yazılmayan kısa i (کردن = kirdin) | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — Türkçe kaynaklı kurstan İngilizce açıklamalı uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | سەرم دێشێت؛ نەخۆشم؛ دەبێت بچم بۆ لای دکتۆر؛ دەرمانخانە؛ خوا شیفات بدات | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | هەوا چۆنە؟، بەفر دەبارێت؛ بەهار، هاوین، پاییز، زستان؛ لە زستاندا | taslak (needs_native_review) |
@@ -362,6 +364,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Kurmancî açıklamalı uyarlama | taslak (needs_native_review) |
 | | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | دە + geçmiş kök: دەچووم، کتێبم دەخوێندەوە; کاتێک (uyarlama) | taslak (needs_native_review) |
+| | A0 · Latin harflerle Soranî (1 ders) | ř ł ḧ ẍ ʿ · ê î û · و = w/u, ی = y/î · yazılmayan kısa i (کردن = kirdin) | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-ckb kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | سەرم دێشێت؛ نەخۆشم؛ دەبێت بچم بۆ لای دکتۆر؛ دەرمانخانە؛ خوا شیفات بدات | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | هەوا چۆنە؟، بەفر دەبارێت؛ بەهار، هاوین، پاییز، زستان؛ لە زستاندا (uyarlama) | taslak (needs_native_review) |
@@ -495,6 +498,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1–B2 hikâyeler | LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Arapça açıklamalı uyarlama | taslak (needs_native_review) |
 | | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | دە + geçmiş kök: دەچووم، کتێبم دەخوێندەوە; کاتێک (uyarlama) | taslak (needs_native_review) |
+| | A0 · Latin harflerle Soranî (1 ders) | ř ł ḧ ẍ ʿ · ê î û · و = w/u, ی = y/î · yazılmayan kısa i (کردن = kirdin) | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-ckb kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | سەرم دێشێت؛ نەخۆشم؛ دەبێت بچم بۆ لای دکتۆر؛ دەرمانخانە؛ خوا شیفات بدات | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | هەوا چۆنە؟، بەفر دەبارێت؛ بەهار، هاوین، پاییز، زستان؛ لە زستاندا (uyarlama) | taslak (needs_native_review) |
@@ -531,6 +535,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1–B2 hikâyeler | LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Farsça açıklamalı uyarlama | taslak (needs_native_review) |
 | | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | دە + geçmiş kök: دەچووم، کتێبم دەخوێندەوە; کاتێک (uyarlama) | taslak (needs_native_review) |
+| | A0 · Latin harflerle Soranî (1 ders) | ř ł ḧ ẍ ʿ · ê î û · و = w/u, ی = y/î · yazılmayan kısa i (کردن = kirdin) | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-ckb kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | سەرم دێشێت؛ نەخۆشم؛ دەبێت بچم بۆ لای دکتۆر؛ دەرمانخانە؛ خوا شیفات بدات | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | هەوا چۆنە؟، بەفر دەبارێت؛ بەهار، هاوین، پاییز، زستان؛ لە زستاندا (uyarlama) | taslak (needs_native_review) |

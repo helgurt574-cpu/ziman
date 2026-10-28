@@ -125,8 +125,13 @@ export function ckbWordToLatin(word: string): string {
   const o = overrides.get(word);
   if (o) return o;
   if (FOREIGN.test(word)) return word;
+  // Tek başına yazılmış harf (alfabe anlatımlarında): kelime gibi değil, harfin kendi değeriyle
+  if (word === 'وو') return 'û';
+  if (word.length === 1) return LETTER_NAMES[word] ?? VOWELS[word] ?? CONS[word] ?? word;
   return bizroke(phonemes(word));
 }
+
+const LETTER_NAMES: Record<string, string> = { 'و': 'w/u', 'ی': 'y/î', 'ئ': 'ʔ' };
 
 /** Metindeki Arap harfi sayısı (çevrilmeyen yabancı kelimeleri anlamak için). */
 export const arabicLetterCount = (text: string) => (text.match(/[ء-يٮ-ۓە-ۿ]/g) ?? []).length;

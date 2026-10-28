@@ -5,6 +5,8 @@ Derlemler (Moses biçimi, https://opus.nlpl.eu, 2026-10-27 indirildi):
   - Infopankki v1 (CC BY 4.0): Finlandiya'daki göçmenler için gündelik hayat metinleri — ar, en, fa, tr
   (Bianet Türkçe–Kurmancî haber derlemi denendi ve kullanılmadı: cümle eşleşmeleri çoğu zaman çeviri değil,
    içerik büyük ölçüde gözaltı/darbe haberleri.)
+  - InterdialectCorpus (KurdishBLARK, CC BY-NC-SA 4.0, 2026-10-28 indirildi): Soranî–Kurmancî 12.326, İngilizce–Kurmancî 1.796,
+    İngilizce–Soranî 649 haber cümlesi; siyaset/şiddet içerikli cümleler Kürtçe sözcük listesiyle elenir (KU_BLOCK).
   - TICO-19 v2020-10-28 (CC0): COVID-19 sağlık metinleri — ar, en, fa, ckb, kmr (Türkçe yok).
     Kurmancî çevirilerde yazım hataları sık olduğundan Kurmancî yalnız açıklama (kaynak) dili olarak kullanılır.
 Her ders 8 cümle çifti: okuma, anlam seçme, (kısa cümlelerde) cümle kurma, eşleştirme, dinleme ve değerlendirme.
@@ -27,12 +29,19 @@ CORPORA = {
                    'tico-19_en-ku/tico-19.en-ku', 'tico-19_ckb-ku/tico-19.ckb-ku'],
             levels=[('C1', 10, 24)], no_target={'kmr'},
             topic={'tr': 'Sağlık', 'en': 'Health', 'ar': 'الصحة', 'fa': 'سلامت', 'kmr': 'Tendurustî', 'ckb': 'تەندروستی'}),
+ 'ic': dict(name='InterdialectCorpus (KurdishBLARK)', url='https://github.com/KurdishBLARK/InterdialectCorpus', license='cc-by-nc-sa-4.0', icon='📰',
+            files=['interdialect_ckb-ku/interdialect.ckb-ku', 'interdialect_en-ku/interdialect.en-ku', 'interdialect_ckb-en/interdialect.ckb-en'],
+            levels=[('B1', 6, 11), ('B2', 12, 20)],
+            topic={'tr': 'Haber dili', 'en': 'News language', 'ar': 'لغة الأخبار', 'fa': 'زبان خبر', 'kmr': 'Zimanê nûçeyan', 'ckb': 'زمانی هەواڵ'}),
 }
 PER_LESSON, MAX_LESSONS = 8, 15
 HAS_AUDIO = {'kmr', 'tr', 'en', 'fa', 'ar'}
 # Öğrenme uygulamasına uygun olmayan şiddet/suç sözcükleri (İngilizce/Türkçe tarafında aranır)
 BLOCK = re.compile(r'\b(kill\w*|murder\w*|dead|death\w*|die[sd]?|dying|gun\w*|shot|shoot\w*|bomb\w*|terror\w*|attack\w*|massacre\w*|tortur\w*|rap(e|ed|ing)|suicide|war|arm(ed|y)|soldier\w*|militan\w*|guerrilla\w*|PKK|ISIS|blood\w*|drug\w*|alcohol\w*|sex\w*|'
                    r'öldür\w*|ölü\w*|ölüm\w*|silah\w*|bomba\w*|terör\w*|saldırı\w*|katliam\w*|işkence\w*|tecavüz\w*|intihar\w*|savaş\w*|asker\w*|militan\w*|gerilla\w*|kan\b|kanlı|uyuşturucu\w*|alkol\w*|cinsel\w*|şehit\w*|çatışma\w*)\b', re.I)
+# Kürtçe haber derleminde siyaset/şiddet içerikli cümleler öğrenme uygulamasına alınmaz (Kurmancî Latin + Soranî Arap harfli)
+KU_BLOCK = re.compile(r'(gerîla|\bşer(r)?\b|\bşerê|PKK|PYD|YPG|YPJ|HDP|AKP|KCK|DAIŞ|DAEŞ|Daiş|IŞÎD|artêş|leşker|kuşt|\bmir(in|î|in)\b|şehîd|şehad|\bçek\b|çekdar|bomb|êrîş|zindan|girtîgeh|operasyon|qetlîam|teror|gulle|polîs|siyas|partî|hilbijartin|hikûmet|dewlet|serok|komkuj|tank|fûze|esker|'
+                      r'گەریلا|شەڕ|کوشت|کوژرا|کوژران|شەهید|چەک|بۆمب|هێرش|زیندان|تیرۆر|سوپا|سەرباز|داعش|پارت|سیاس|هەڵبژاردن|حکوم|دەوڵەت|سەرۆک|پۆلیس|ئۆپەراسیۆن|کۆمەڵکوژ|گولـ|موشەک|تانک)', re.I)
 JUNK = re.compile(r'https?://|www\.|@|\d{3,}|[<>{}\[\]|_#]')
 
 NAMES = {
@@ -126,6 +135,7 @@ def ok_pair(t, s, tgt, src):
     if at != as_ and (LATIN.search(t) and LATIN.search(s) or (at and as_)): return False
     if set(DIGITS.findall(t)) != set(DIGITS.findall(s)): return False
     if any(BLOCK.search(x) for x, l in ((t, tgt), (s, src)) if l in ('en', 'tr')): return False
+    if any(KU_BLOCK.search(x) for x, l in ((t, tgt), (s, src)) if l in ('kmr', 'ckb')): return False
     # Hizalama denetimi: uzunluk oranı makul olmalı; cümle sonu noktalaması
     r = len(t) / max(1, len(s))
     if r < 0.5 or r > 2.0: return False
@@ -147,7 +157,7 @@ def main():
         cdir = ROOT / 'content/courses' / cid
         course = json.loads((cdir / 'course.json').read_text(encoding='utf-8'))
         for f in (cdir / 'lessons').glob('*-op*-l*.json'): f.unlink()
-        for lvl in course['levels']: lvl['units'] = [u for u in lvl['units'] if not re.search(r'\.op(ip|bn|tc)\d*$', u['id'])]
+        for lvl in course['levels']: lvl['units'] = [u for u in lvl['units'] if not re.search(r'\.op(ip|bn|tc|ic)\d*$', u['id'])]
         total = 0
         for key, cfg in CORPORA.items():
             pairs = data.get((key, tgt, src))  # (hedef, kaynak)
