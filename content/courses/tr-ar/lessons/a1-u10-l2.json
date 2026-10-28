@@ -1,0 +1,546 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-ar.a1.u10.l2",
+ "courseId": "tr-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "اِلْبَسْ مِعْطَفَكَ!: giy, çıkar"
+ },
+ "objective": {
+  "tr": "Giyinmeyle ilgili rica ve öğütler: اِلْبَسْ مِعْطَفَكَ! (paltonu giy!), اِخْلَعْ حِذَاءَكَ! (ayakkabını çıkar!), الْجَوُّ بَارِدٌ (hava soğuk)."
+ },
+ "outcomes": [
+  {
+   "tr": "اِلْبَسْ! ile \"giy!\" derim."
+  },
+  {
+   "tr": "اِخْلَعْ! ile \"çıkar!\" derim."
+  },
+  {
+   "tr": "ـكَ ile \"senin …\" derim: مِعْطَفُكَ."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-ar.a1.u10.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.a1.mitaf",
+  "ar.a1.qubbaa",
+  "ar.a1.labisa",
+  "ar.a1.khalaa"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 tematik ünite (giysiler) sıfırdan yazıldı; renk sıfatlarında cinsiyet uyumu (أَحْمَر / حَمْرَاء), emir biçimleri (اِلْبَسْ، اِخْلَعْ، لَا تَلْبَسْ) ve Türkçe akrabalık notu (libas) bir Arapça öğretmenince doğrulanmalı."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "الْجَوُّ بَارِدٌ / حَارٌّ (hava soğuk / sıcak); emir: تَعَالَ!، اِذْهَبْ!"
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Giy, çıkar!"
+   },
+   "paragraphs": [
+    {
+     "tr": "Emir muzariden yapılır: تَلْبَسُ → اِلْبَسْ! (giy!), تَخْلَعُ → اِخْلَعْ! (çıkar!). Kadına: اِلْبَسِي!، اِخْلَعِي! Olumsuz emir لَا ile: لَا تَلْبَسْ! (giyme!)."
+    },
+    {
+     "tr": "\"Senin paltonu\": مِعْطَفَكَ — ـكَ (erkeğe) / ـكِ (kadına) ismin sonuna eklenir: حِذَاءَكَ (ayakkabını)، قُبَّعَتَكَ (şapkanı; ة → ت)."
+    },
+    {
+     "tr": "Hava ile birlikte: الْجَوُّ بَارِدٌ، اِلْبَسْ مِعْطَفَكَ! (hava soğuk, paltonu giy!). الْجَوُّ حَارٌّ، اِخْلَعْ قُبَّعَتَكَ! (hava sıcak, şapkanı çıkar!). Eve girerken: اِخْلَعْ حِذَاءَكَ!"
+    }
+   ],
+   "callout": {
+    "tr": "الْجَوُّ بَارِدٌ، اِلْبَسْ مِعْطَفَكَ!"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "ar.a1.mitaf"
+    },
+    {
+     "entryId": "ar.a1.qubbaa"
+    },
+    {
+     "entryId": "ar.a1.labisa"
+    },
+    {
+     "entryId": "ar.a1.khalaa"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "trar.a1u10l2.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "اِلْبَسْ"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "مِعْطَفَكَ!"
+      }
+     ],
+     "translations": {
+      "tr": "Paltonu giy! (erkeğe)"
+     }
+    },
+    {
+     "id": "trar.a1u10l2.s2",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "اِخْلَعْ"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "حِذَاءَكَ!"
+      }
+     ],
+     "translations": {
+      "tr": "Ayakkabını çıkar!"
+     },
+     "note": {
+      "tr": "تَخْلَعُ → اِخْلَعْ."
+     }
+    },
+    {
+     "id": "trar.a1u10l2.s3",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الْجَوُّ"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "حَارٌّ،"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "اِخْلَعْ"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "قُبَّعَتَكَ."
+      }
+     ],
+     "translations": {
+      "tr": "Hava sıcak, şapkanı çıkar."
+     },
+     "note": {
+      "tr": "ة → ت + كَ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "trar.a1u10l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi cümle?"
+     },
+     "audio": {
+      "text": "اِلْبَسْ مِعْطَفَكَ!",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اِلْبَسْ مِعْطَفَكَ!",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "اِخْلَعْ مِعْطَفَكَ!",
+       "lang": "ar",
+       "why": {
+        "tr": "اِخْلَعْ = çıkar."
+       }
+      },
+      {
+       "id": "c",
+       "text": "اِلْبَسْ قُبَّعَتَكَ!",
+       "lang": "ar",
+       "why": {
+        "tr": "قُبَّعَة = şapka."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "اِلْبَسْ = giy."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "trar.a1u10l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Ayakkabını çıkar!\" (erkeğe)"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اِخْلَعْ حِذَاءَكَ!",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "اِلْبَسْ حِذَاءَكَ!",
+       "lang": "ar",
+       "why": {
+        "tr": "اِلْبَسْ = giy."
+       }
+      },
+      {
+       "id": "c",
+       "text": "اِخْلَعْ حِذَائِي!",
+       "lang": "ar",
+       "why": {
+        "tr": "ـي = benim; senin için ـكَ."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "اِخْلَعْ + حِذَاءَكَ."
+     }
+    },
+    {
+     "id": "trar.a1u10l2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "tr": "\"Paltonu giy!\" cümlesini kur."
+     },
+     "tiles": [
+      "اِلْبَسْ",
+      "مِعْطَفَكَ!",
+      "اِخْلَعْ"
+     ],
+     "answers": [
+      [
+       "اِلْبَسْ",
+       "مِعْطَفَكَ!"
+      ]
+     ],
+     "explanation": {
+      "tr": "اِلْبَسْ + مِعْطَفَكَ!"
+     },
+     "stimulus": {
+      "text": "Paltonu giy!",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Küçük kardeşine hava için öğüt ver."
+   },
+   "prompts": [
+    {
+     "text": "الْجَوُّ بَارِدٌ. اِلْبَسْ مِعْطَفَكَ وَقُبَّعَتَكَ!",
+     "lang": "ar",
+     "translation": {
+      "tr": "Hava soğuk. Paltonu ve şapkanı giy!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden Arapçaya"
+   },
+   "exercises": [
+    {
+     "id": "trar.a1u10l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "ar",
+     "prompt": {
+      "tr": "Arapça yaz: \"giy!\" (erkeğe)"
+     },
+     "answers": [
+      "البس",
+      "البس!",
+      "اِلْبَسْ",
+      "اِلْبَسْ!"
+     ],
+     "nearMisses": [
+      {
+       "answer": "تلبس",
+       "why": {
+        "tr": "Bu \"giyiyorsun\"; emir: اِلْبَسْ!"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "تَلْبَسُ → اِلْبَسْ."
+     },
+     "stimulus": {
+      "text": "giy!",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Arapçadan Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "trar.a1u10l2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "اِلْبَسْ!",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "giy!",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "اِخْلَعْ!",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "çıkar!",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "الْجَوُّ بَارِدٌ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "hava soğuk",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "قُبَّعَة",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "şapka",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "Giyinme."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "trar.a1u10l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Hava sıcak, paltonu çıkar.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الْجَوُّ حَارٌّ، اِخْلَعْ مِعْطَفَكَ.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "الْجَوُّ بَارِدٌ، اِخْلَعْ مِعْطَفَكَ.",
+       "lang": "ar",
+       "why": {
+        "tr": "بَارِد = soğuk."
+       }
+      },
+      {
+       "id": "c",
+       "text": "الْجَوُّ حَارٌّ، اِلْبَسْ مِعْطَفَكَ.",
+       "lang": "ar",
+       "why": {
+        "tr": "اِلْبَسْ = giy."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "حَارّ + اِخْلَعْ."
+     }
+    },
+    {
+     "id": "trar.a1u10l2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"لَا تَلْبَسْ!\" ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "giyme!",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "giy!",
+       "lang": "tr",
+       "why": {
+        "tr": "O اِلْبَسْ!"
+       }
+      },
+      {
+       "id": "c",
+       "text": "çıkar!",
+       "lang": "tr",
+       "why": {
+        "tr": "O اِخْلَعْ!"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "لَا + muzari = olumsuz emir."
+     }
+    },
+    {
+     "id": "trar.a1u10l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "Türkçedeki \"libas\" (giysi) kelimesi Arapça لَبِسَ (giymek) ile aynı köktendir."
+     },
+     "answer": true,
+     "explanation": {
+      "tr": "Doğru: kök ل ب س."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "اِلْبَسْ! (giy!) · اِخْلَعْ! (çıkar!) · لَا تَلْبَسْ! (giyme!)"
+    },
+    {
+     "tr": "مِعْطَفَكَ = paltonu (erkeğe)"
+    }
+   ]
+  }
+ ]
+}

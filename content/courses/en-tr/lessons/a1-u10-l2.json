@@ -1,0 +1,546 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.u10.l2",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Montunu giy!: put on, take off"
+ },
+ "objective": {
+  "en": "Give advice about clothes: Montunu giy! (put on your coat!), Ayakkabılarını çıkar! (take off your shoes!), Hava soğuk (it's cold)."
+ },
+ "outcomes": [
+  {
+   "en": "I can say \"put on!\" with giy!"
+  },
+  {
+   "en": "I can say \"take off!\" with çıkar!"
+  },
+  {
+   "en": "I can say \"your …\" with -(I)n + -I: montunu."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.a1.u10.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.a1.mont",
+  "tr.a1.sapka",
+  "tr.a1.giymek",
+  "tr.a1.cikarmak"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 thematic unit (clothes) written from scratch; examples should be reviewed by a Turkish teacher."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Hava soğuk / sıcak (it's cold / hot); imperatives: gel!, git!"
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Put on, take off!"
+   },
+   "paragraphs": [
+    {
+     "en": "The imperative is the bare verb stem: giy! (put on!), çıkar! (take off!). Negative: -mA: giyme! (don't put it on!), çıkarma! (don't take it off!)."
+    },
+    {
+     "en": "\"Your coat\" as an object: mont + un (your) + u (object) = montunu. Ayakkabı + ların + ı = ayakkabılarını (your shoes). Şapka + n + ı = şapkanı (your hat)."
+    },
+    {
+     "en": "With the weather: Hava soğuk, montunu giy! (it's cold, put on your coat!). Hava sıcak, şapkanı çıkar! (it's hot, take off your hat!). At the door: Ayakkabılarını çıkar!"
+    }
+   ],
+   "callout": {
+    "en": "Hava soğuk, montunu giy!"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.a1.mont"
+    },
+    {
+     "entryId": "tr.a1.sapka"
+    },
+    {
+     "entryId": "tr.a1.giymek"
+    },
+    {
+     "entryId": "tr.a1.cikarmak"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "entr.a1u10l2.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Montunu"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "giy!"
+      }
+     ],
+     "translations": {
+      "en": "Put on your coat!"
+     }
+    },
+    {
+     "id": "entr.a1u10l2.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ayakkabılarını"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çıkar!"
+      }
+     ],
+     "translations": {
+      "en": "Take off your shoes!"
+     },
+     "note": {
+      "en": "ayakkabı + ların + ı."
+     }
+    },
+    {
+     "id": "entr.a1u10l2.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hava"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "sıcak,"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "şapkanı"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çıkar."
+      }
+     ],
+     "translations": {
+      "en": "It's hot, take off your hat."
+     },
+     "note": {
+      "en": "şapka + n + ı."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u10l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Montunu giy!",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Montunu giy!",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Montunu çıkar!",
+       "lang": "tr",
+       "why": {
+        "en": "çıkar = take off."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Şapkanı giy!",
+       "lang": "tr",
+       "why": {
+        "en": "şapka = hat."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "giy = put on."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u10l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"Take off your shoes!\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ayakkabılarını çıkar!",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Ayakkabılarını giy!",
+       "lang": "tr",
+       "why": {
+        "en": "giy = put on."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Ayakkabılarımı çıkar!",
+       "lang": "tr",
+       "why": {
+        "en": "-m- = my; for \"your\": -ın-."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ayakkabılarını + çıkar."
+     }
+    },
+    {
+     "id": "entr.a1u10l2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build: \"Put on your coat!\""
+     },
+     "tiles": [
+      "Montunu",
+      "giy!",
+      "çıkar!"
+     ],
+     "answers": [
+      [
+       "Montunu",
+       "giy!"
+      ]
+     ],
+     "explanation": {
+      "en": "Montunu + giy!"
+     },
+     "stimulus": {
+      "text": "Put on your coat!",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Give your little brother advice about the weather."
+   },
+   "prompts": [
+    {
+     "text": "Hava soğuk. Montunu ve şapkanı giy!",
+     "lang": "tr",
+     "translation": {
+      "en": "It's cold. Put on your coat and your hat!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u10l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: \"take off!\""
+     },
+     "answers": [
+      "çıkar",
+      "çıkar!",
+      "Çıkar",
+      "Çıkar!"
+     ],
+     "nearMisses": [
+      {
+       "answer": "cikar",
+       "why": {
+        "en": "Turkish letters: çıkar."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "çıkar = take off."
+     },
+     "stimulus": {
+      "text": "take off!",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u10l2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "giy!",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "put on!",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "çıkar!",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "take off!",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "hava soğuk",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "it's cold",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "şapka",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "hat",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Getting dressed."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.a1u10l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"It's hot, take off your coat.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hava sıcak, montunu çıkar.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Hava soğuk, montunu çıkar.",
+       "lang": "tr",
+       "why": {
+        "en": "soğuk = cold."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hava sıcak, montunu giy.",
+       "lang": "tr",
+       "why": {
+        "en": "giy = put on."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "sıcak + çıkar."
+     }
+    },
+    {
+     "id": "entr.a1u10l2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "What does \"giyme!\" mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "don't put it on!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "put it on!",
+       "lang": "en",
+       "why": {
+        "en": "That is giy!"
+       }
+      },
+      {
+       "id": "c",
+       "text": "take it off!",
+       "lang": "en",
+       "why": {
+        "en": "That is çıkar!"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "-me = negative imperative."
+     }
+    },
+    {
+     "id": "entr.a1u10l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "The Turkish imperative is the bare verb stem: giy!, çıkar!"
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: no ending for \"you\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "giy! (put on!) · çıkar! (take off!) · giyme! (don't put on!)"
+    },
+    {
+     "en": "montunu = your coat (object)"
+    }
+   ]
+  }
+ ]
+}

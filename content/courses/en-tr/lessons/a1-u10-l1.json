@@ -1,0 +1,548 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.u10.l1",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Kırmızı bir gömlek giyiyorum: what are you wearing?"
+ },
+ "objective": {
+  "en": "Say what you are wearing: Ne giyiyorsun? (what are you wearing?), Kırmızı bir gömlek giyiyorum (I'm wearing a red shirt)."
+ },
+ "outcomes": [
+  {
+   "en": "I can name clothes: gömlek, pantolon, mont, ayakkabı, şapka."
+  },
+  {
+   "en": "I can say \"I'm wearing\" with giyiyorum."
+  },
+  {
+   "en": "I can put the colour before bir: kırmızı bir gömlek."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.a1.u9.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.gomlek",
+  "tr.a1.pantolon",
+  "tr.a1.mont",
+  "tr.kz.ayakkabi"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 thematic unit (clothes) written from scratch; examples should be reviewed by a Turkish teacher."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Colours: kırmızı, mavi, siyah, beyaz, yeşil, sarı."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "What are you wearing?"
+   },
+   "paragraphs": [
+    {
+     "en": "Clothes: gömlek (shirt), pantolon (trousers — singular in Turkish!), mont (coat, jacket), ayakkabı (shoes), şapka (hat)."
+    },
+    {
+     "en": "The colour comes before the noun, as in English — but \"a\" (bir) comes after the colour: kırmızı bir gömlek (a red shirt). Without bir: kırmızı gömlek (the red shirt / red shirt)."
+    },
+    {
+     "en": "\"What are you wearing?\": Ne giyiyorsun? Answer: Kırmızı bir gömlek giyiyorum. giy + iyor + um = I'm wearing. Pantolon is singular: Pantolonum mavi (my trousers are blue)."
+    }
+   ],
+   "callout": {
+    "en": "Ne giyiyorsun? — Kırmızı bir gömlek giyiyorum."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.gomlek"
+    },
+    {
+     "entryId": "tr.a1.pantolon"
+    },
+    {
+     "entryId": "tr.a1.mont"
+    },
+    {
+     "entryId": "tr.kz.ayakkabi"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "entr.a1u10l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ne"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "giyiyorsun?"
+      }
+     ],
+     "translations": {
+      "en": "What are you wearing?"
+     }
+    },
+    {
+     "id": "entr.a1u10l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kırmızı"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bir"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "gömlek"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "giyiyorum."
+      }
+     ],
+     "translations": {
+      "en": "I'm wearing a red shirt."
+     },
+     "note": {
+      "en": "colour + bir + noun."
+     }
+    },
+    {
+     "id": "entr.a1u10l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Pantolonum"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "mavi."
+      }
+     ],
+     "translations": {
+      "en": "My trousers are blue."
+     },
+     "note": {
+      "en": "pantolon is singular."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u10l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Kırmızı bir gömlek giyiyorum.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Kırmızı bir gömlek giyiyorum.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Mavi bir gömlek giyiyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "mavi = blue."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Siyah bir mont giyiyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "mont = coat."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kırmızı = red."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u10l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"I'm wearing a black coat.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Siyah bir mont giyiyorum.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bir siyah mont giyiyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "bir comes after the colour: siyah bir mont."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Beyaz bir mont giyiyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "beyaz = white."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "siyah + bir + mont."
+     }
+    },
+    {
+     "id": "entr.a1u10l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build: \"I'm wearing a red shirt.\""
+     },
+     "tiles": [
+      "Kırmızı",
+      "bir",
+      "gömlek",
+      "giyiyorum",
+      "mavi"
+     ],
+     "answers": [
+      [
+       "Kırmızı",
+       "bir",
+       "gömlek",
+       "giyiyorum"
+      ]
+     ],
+     "explanation": {
+      "en": "Kırmızı bir gömlek + giyiyorum."
+     },
+     "stimulus": {
+      "text": "I'm wearing a red shirt.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say what you are wearing today."
+   },
+   "prompts": [
+    {
+     "text": "Bugün beyaz bir gömlek ve mavi bir pantolon giyiyorum.",
+     "lang": "tr",
+     "translation": {
+      "en": "Today I'm wearing a white shirt and blue trousers."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u10l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: \"a red shirt\""
+     },
+     "answers": [
+      "kırmızı bir gömlek",
+      "Kırmızı bir gömlek"
+     ],
+     "nearMisses": [
+      {
+       "answer": "bir kırmızı gömlek",
+       "why": {
+        "en": "bir usually comes after the colour: kırmızı bir gömlek."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "kırmızı + bir + gömlek."
+     },
+     "stimulus": {
+      "text": "a red shirt",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u10l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "gömlek",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "shirt",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "pantolon",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "trousers",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "mont",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "coat",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "ayakkabı",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "shoes",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Clothes."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.a1u10l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"What are you wearing?\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ne giyiyorsun?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Ne yiyorsun?",
+       "lang": "tr",
+       "why": {
+        "en": "yemek = to eat."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Neredesin?",
+       "lang": "tr",
+       "why": {
+        "en": "nerede = where."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "giymek = to wear."
+     }
+    },
+    {
+     "id": "entr.a1u10l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "What does \"şapka\" mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hat",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "shoes",
+       "lang": "en",
+       "why": {
+        "en": "That is ayakkabı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "shirt",
+       "lang": "en",
+       "why": {
+        "en": "That is gömlek."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "şapka = hat."
+     }
+    },
+    {
+     "id": "entr.a1u10l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In Turkish, \"trousers\" (pantolon) is a singular noun."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: Pantolonum mavi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "gömlek · pantolon · mont · ayakkabı · şapka"
+    },
+    {
+     "en": "Ne giyiyorsun? — Kırmızı bir gömlek giyiyorum"
+    }
+   ]
+  }
+ ]
+}

@@ -84,6 +84,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 7 · Ulaşım (2 ders) | Tu bi çi diçî?, bi otobûsê / bi trênê (bi … -ê), bi peyatî; Rawestgeha otobûsê li ku ye?, Biletek bo Amedê, ji kerema xwe | taslak (needs_native_review) |
 | | A1 ünite 8 · Boş zaman (2 ders) | Tu ji çi hez dikî?, Ez ji muzîkê hez dikim, ji xwendinê; Dawiya hefteyê, hergav / carinan / qet | taslak (needs_native_review) |
 | | A1 ünite 9 · Evde (2 ders) | Diya te li ku ye? li mitbaxê (li … -ê); Kî firaxan dişo?, paqij dikim, çê dikim | taslak (needs_native_review) |
+| | A1 ünite 10 · Giysiler (2 ders) | Tu çi li xwe dikî? kirasekî sor (li xwe kirin, -ekî + izafe); Qapûtê xwe li xwe bike!, derxe! (xwe) | taslak (needs_native_review) |
 | Kurmancî → Türkçe | 1. ı, ö, ü, ğ | Kurmancî açıklamalarla; Türkçe ı = Kurmancî i; ğ sessiz | |
 | | 2. Ortak harfler ve ünlü uyumu | 24 ortak harf; kalın/ince ünlüler; -lar/-ler | **29/29** |
 | Kurmancî → Türkçe | Ünite 2 · 1. Silav bi tirkî | Kurmancî açıklamalı selamlaşma; Hoşça kal ↔ Güle güle | |
@@ -136,6 +137,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 7 · Ulaşım (2 ders) | بە چی دەچیت؟، بە پاس، بە پێ؛ وێستگەی پاس لە کوێیە؟، بلیتێک بۆ هەولێر، تکایە | taslak (needs_native_review) |
 | | A1 ünite 8 · Boş zaman (2 ders) | حەزت لە چییە؟، حەزم لە مۆسیقایە؛ کۆتایی هەفتە، هەمیشە / هەندێک جار / هەرگیز | taslak (needs_native_review) |
 | | A1 ünite 9 · Evde (2 ders) | دایکت لە کوێیە؟ لە چێشتخانەیە؛ کێ قاپەکان دەشوات؟، ـەکە / ـەکان | taslak (needs_native_review) |
+| | A1 ünite 10 · Giysiler (2 ders) | چی لەبەر دەکەیت؟ کراسێکی سوور؛ پاڵتۆکەت لەبەر بکە!، دابکەنە! (ـەکەت) | taslak (needs_native_review) |
 | Arapça → İngilizce | 1. P, B, F, V | yazı yönü, büyük/küçük harf, p≠b, v≠f | |
 | | 2. Kısa ünlüler | pen/pin, bed/bad; u = /ʌ/; c = k | |
 | | 3. th, sh, ch | th = ث/ذ, sh = ش, ch; h r l w y k; sıfat isimden önce | |
@@ -189,6 +191,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 7 · Ulaşım (2 ders) | كَيْفَ تَذْهَبُ؟، بِالْحَافِلَةِ، مَشْيًا؛ أَيْنَ مَوْقِفُ الْحَافِلَاتِ؟، تَذْكِرَةٌ إِلَى بَغْدَادَ (tezkere) | taslak (needs_native_review) |
 | | A1 ünite 8 · Boş zaman (2 ders) | مَاذَا تُحِبُّ؟، أُحِبُّ القِرَاءَةَ (masdar)؛ نِهَايَةُ الأُسْبُوعِ، دَائِمًا / أَحْيَانًا / لَا … أَبَدًا | taslak (needs_native_review) |
 | | A1 ünite 9 · Evde (2 ders) | أَيْنَ أُمُّكَ؟ فِي الْمَطْبَخِ؛ مَنْ يَغْسِلُ الصُّحُونَ؟ (matbah, nezafet) | taslak (needs_native_review) |
+| | A1 ünite 10 · Giysiler (2 ders) | مَاذَا تَلْبَسُ؟ قَمِيصًا أَحْمَرَ (dişil حَمْرَاء)؛ اِلْبَسْ مِعْطَفَكَ!، اِخْلَعْ! (libas) | taslak (needs_native_review) |
 | Türkçe → Farsça | 1. Tanıdık kelimeler | yazılmayan kısa ünlüler; پ; â niteliği; **abdest = âb + dast** | |
 | | 2. چ ژ گ ve ilk cümle | Farsça ک/ی; sondaki ه = e; این ... است; Nevruz, mert, gül | |
 | | 3. Aynı sesi yazan harfler | s: ث س ص, z: ذ ز ض ظ, t: ت ط, h: ح ه, ğ: غ ق; ج خ ع ف; can, aşk, hamam | **32/32** |
@@ -215,6 +218,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 7 · Ulaşım (2 ders) | با چی می‌روی؟، با اتوبوس، پیاده (piyade)؛ ایستگاه اتوبوس کجاست؟، یک بلیت به تبریز، لطفاً (lütfen) | taslak (needs_native_review) |
 | | A1 ünite 8 · Boş zaman (2 ders) | چه چیزی دوست داری؟، موسیقی را دوست دارم (را)؛ آخر هفته، همیشه / گاهی / هرگز | taslak (needs_native_review) |
 | | A1 ünite 9 · Evde (2 ders) | مادرت کجاست؟ در آشپزخانه؛ چه کسی ظرف‌ها را می‌شوید؟ (را) | taslak (needs_native_review) |
+| | A1 ünite 10 · Giysiler (2 ders) | چه پوشیده‌ای؟ یک پیراهن قرمز پوشیده‌ام (پوشیده‌ام / می‌پوشم)؛ پالتویت را بپوش!، دربیاور! | taslak (needs_native_review) |
 
 | İngilizce → Kurmancî | 3. The ezafe | roja baş, bavê min, diya min | |
 | | Unit 3 · 1. Family and colours | diya min, xwişka min; sêva sor / Sêv sor e | |
@@ -262,6 +266,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 7 · Ulaşım (2 ders) | İşe neyle gidiyorsun?, otobüsle / arabayla (-(y)lA); Otobüs durağı nerede?, Ankara'ya bir bilet (-(y)A) (sıfırdan) | taslak (needs_native_review) |
 | | A1 ünite 8 · Boş zaman (2 ders) | Ne yapmayı seversin?, Müziği / okumayı severim (-(y)I); hafta sonu, her zaman / bazen / hiç + olumsuz fiil (sıfırdan) | taslak (needs_native_review) |
 | | A1 ünite 9 · Evde (2 ders) | Annen nerede? Mutfakta (-DA, -ta/-te); Bulaşıkları kim yıkar?, evi (-(y)I) (sıfırdan) | taslak (needs_native_review) |
+| | A1 ünite 10 · Giysiler (2 ders) | Ne giyiyorsun? Kırmızı bir gömlek (renk + bir); Montunu giy!, çıkar! (-(I)n + -I) (sıfırdan) | taslak (needs_native_review) |
 | | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | -(I)yor + -du: okuyordum; -DIğImdA (geldiğimde), -ken (okurken) (sıfırdan) | taslak (needs_native_review) |
 | İngilizce → Soranî | 1–4 | yön ve bitişme; ünlüler; boğaz sesleri ve ڵ ('full'daki kalın l); son harfler ve ilk cümle | **33/33** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | باش-م = fine-I.am; noun-first greetings; goodbye ↔ 'God be with ye'; Hint-Avrupa akrabalığı (dû ~ two, de ~ decem); ١–١٠ rakamları; sayı + tekil isim | |
@@ -439,6 +444,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 7 · Ulaşım (2 ders) | How do you get to work?, by bus (the yok), on foot; Where is the bus stop?, A ticket to London, please | taslak (needs_native_review) |
 | | A1 ünite 8 · Boş zaman (2 ders) | What do you like doing?, I like reading (-ing); at the weekend, always / sometimes / never (+ olumlu fiil) | taslak (needs_native_review) |
 | | A1 ünite 9 · Evde (2 ders) | Where's your mum? In the kitchen (is gerekli); Who washes the dishes? — My dad does | taslak (needs_native_review) |
+| | A1 ünite 10 · Giysiler (2 ders) | What are you wearing? I'm wearing a red shirt (trousers çoğul); Put on / Take off your coat! | taslak (needs_native_review) |
 | Kurmancî → İngilizce | Unit 1 · Tîp û deng (4 ders) | navê tîpê ≠ deng; j = c ya kurmancî, c = k/s, x = "ks", qu = "kw"; w/y wek kurmancî; sh = ş, ch = ç, th nû; i ≈ i ya kurmancî, ee ≈ î, oo ≈ û | **26/26** |
 | | Unit 2–5 · Silav, nasîn, hejmar, malbat, reng, xwarin, kafe, roj, saet | navê min → my name (îzafe berevajî); kumê sor → a red hat; -ek → a/an (berî navdêrê); Ez birçî me = I'm hungry; sê û nîv → half past three | |
 | | A1 · dema niha, borî, bê, fermanî, pirs | di- → -s/don't; ergatîv tune (Min nan xwar → I ate bread); Ez ê biçim ≈ I will go; Rûne!/Rûnin! → Sit down!; do-support | |
