@@ -1,0 +1,602 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-en.a1.u7.l1",
+ "courseId": "ckb-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ckb": "By bus: بە چی دەچیت؟"
+ },
+ "objective": {
+  "ckb": "گوتنی هۆکاری گواستنەوە: How do you get to work? (بە چی دەچیت بۆ کار؟)، I go by bus (بە پاس دەچم)."
+ },
+ "outcomes": [
+  {
+   "ckb": "دەپرسم: How do you get to work?"
+  },
+  {
+   "ckb": "بە by «بە …» دەڵێم: by bus، by train."
+  },
+  {
+   "ckb": "دەڵێم: on foot (بە پێ)."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "ckb-en.a1.u6.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.bus",
+  "en.a1.train",
+  "en.a1.taxi",
+  "en.a1.car"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 ünite 7 (ulaşım) tr-en'den ckb açıklamalarla uyarlandı; açıklamalar (ckb) anadili öğretmenince, hedef dil içeriği bir en öğretmenince gözden geçirilmeli. Araç (bi/بە/با/بِـ/by) ve yön (bo/بۆ/به/إِلَى/to) karşılaştırmaları ve akrabalık notları özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "I go (دەچم)، you go (دەچیت)؛ Where is …? (… لە کوێیە؟)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "بە چی دەچیت؟"
+   },
+   "paragraphs": [
+    {
+     "ckb": "«بە چی دەچیت بۆ کار؟»: How do you get to work? (get to = گەیشتن بە). سادەتر: How do you go to work?"
+    },
+    {
+     "ckb": "«بە پاس»: by bus. وەک بە ی سۆرانی، by پێش ناو دێت و the یش نایەت: by bus، by train (بە شەمەندەفەر)، by taxi (بە تەکسی)، by car (بە ئۆتۆمبێل)."
+    },
+    {
+     "ckb": "«بە پێ»: on foot (نەک by!) یان I walk. I go to school on foot = بە پێ دەچم بۆ قوتابخانە. بۆ خوو ڕانەبردووی سادە: I go … ."
+    }
+   ],
+   "callout": {
+    "ckb": "How do you get to work? — I go by bus."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان"
+   },
+   "words": [
+    {
+     "entryId": "en.bus"
+    },
+    {
+     "entryId": "en.a1.train"
+    },
+    {
+     "entryId": "en.a1.taxi"
+    },
+    {
+     "entryId": "en.a1.car"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "نموونەکان"
+   },
+   "sentences": [
+    {
+     "id": "tren.a1u7l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "How"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "do"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "you"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "get"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "to"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "work?"
+      }
+     ],
+     "translations": {
+      "ckb": "بە چی دەچیت بۆ کار؟"
+     }
+    },
+    {
+     "id": "tren.a1u7l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "go"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "by"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bus."
+      }
+     ],
+     "translations": {
+      "ckb": "بە پاس دەچم."
+     },
+     "note": {
+      "ckb": "by = بە."
+     }
+    },
+    {
+     "id": "tren.a1u7l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "father"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "goes"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "to"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "work"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "by"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "car."
+      }
+     ],
+     "translations": {
+      "ckb": "باوکم بە ئۆتۆمبێل دەچێت بۆ کار."
+     },
+     "note": {
+      "ckb": "he → goes."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u7l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام ڕستە؟"
+     },
+     "audio": {
+      "text": "by train",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "by train",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "by bus",
+       "lang": "en",
+       "why": {
+        "ckb": "bus = پاس."
+       }
+      },
+      {
+       "id": "c",
+       "text": "by taxi",
+       "lang": "en",
+       "why": {
+        "ckb": "taxi = تەکسی."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "train = شەمەندەفەر."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u7l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«بە پاس دەچم.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I go by bus.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I go by the bus.",
+       "lang": "en",
+       "why": {
+        "ckb": "لەگەڵ by ـدا the نایەت."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I go with bus.",
+       "lang": "en",
+       "why": {
+        "ckb": "بۆ هۆکاری گواستنەوە by."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "I go + by bus."
+     }
+    },
+    {
+     "id": "tren.a1u7l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ckb": "ڕستەی «بە شەمەندەفەر دەچم.» دروست بکە."
+     },
+     "tiles": [
+      "I",
+      "go",
+      "by",
+      "train",
+      "the"
+     ],
+     "answers": [
+      [
+       "I",
+       "go",
+       "by",
+       "train"
+      ]
+     ],
+     "explanation": {
+      "ckb": "I go + by train."
+     },
+     "stimulus": {
+      "text": "بە شەمەندەفەر دەچم.",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "بڵێ بە چی دەچیت بۆ کار یان قوتابخانە."
+   },
+   "prompts": [
+    {
+     "text": "I go to work by bus, but my brother goes to school on foot.",
+     "lang": "en",
+     "translation": {
+      "ckb": "من بە پاس دەچم بۆ کار، بەڵام براکەم بە پێ دەچێت بۆ قوتابخانە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە کوردییەوە بۆ ئینگلیزی"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u7l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ckb": "بە ئینگلیزی بنووسە: «بە پێ»"
+     },
+     "answers": [
+      "on foot",
+      "On foot"
+     ],
+     "nearMisses": [
+      {
+       "answer": "by foot",
+       "why": {
+        "ckb": "ڕاستەکەی: on foot."
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "on foot = بە پێ."
+     },
+     "stimulus": {
+      "text": "بە پێ",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە ئینگلیزییەوە بۆ کوردی"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u7l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "bus",
+        "lang": "en"
+       },
+       "right": {
+        "text": "پاس",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "train",
+        "lang": "en"
+       },
+       "right": {
+        "text": "شەمەندەفەر",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "taxi",
+        "lang": "en"
+       },
+       "right": {
+        "text": "تەکسی",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "car",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ئۆتۆمبێل",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "گواستنەوە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.a1u7l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«بە تەکسی»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "by taxi",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "by a taxi",
+       "lang": "en",
+       "why": {
+        "ckb": "لەگەڵ by ـدا a نایەت."
+       }
+      },
+      {
+       "id": "c",
+       "text": "on taxi",
+       "lang": "en",
+       "why": {
+        "ckb": "بۆ هۆکاری گواستنەوە by."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "by + taxi."
+     }
+    },
+    {
+     "id": "tren.a1u7l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«on foot» واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بە پێ",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "بە ئۆتۆمبێل",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەوە by car ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "بە پاس",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەوە by bus ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "foot = پێ؛ on foot = بە پێ."
+     }
+    },
+    {
+     "id": "tren.a1u7l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "ڕاست یان هەڵە؟"
+     },
+     "statement": {
+      "ckb": "لە ئینگلیزیدا «بە پاس» by bus ـە؛ پێش هۆکارەکە the نایەت."
+     },
+     "answer": true,
+     "explanation": {
+      "ckb": "ڕاستە: by bus، by train."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "پوختە"
+   },
+   "points": [
+    {
+     "ckb": "How do you get to work? — I go by bus / by train"
+    },
+    {
+     "ckb": "on foot = بە پێ"
+    }
+   ]
+  }
+ ]
+}

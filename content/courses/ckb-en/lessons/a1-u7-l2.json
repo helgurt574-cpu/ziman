@@ -1,0 +1,580 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-en.a1.u7.l2",
+ "courseId": "ckb-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ckb": "Bus stop and ticket: وێستگە و بلیت"
+ },
+ "objective": {
+  "ckb": "پرسیاری وێستگە و کڕینی بلیت: Where is the bus stop? (وێستگەی پاس لە کوێیە؟)، A ticket to London, please."
+ },
+ "outcomes": [
+  {
+   "ckb": "دەپرسم: Where is the bus stop?"
+  },
+  {
+   "ckb": "بلیت دەخوازم: A ticket to …, please."
+  },
+  {
+   "ckb": "«بۆ» بە to دەڵێم."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "ckb-en.a1.u7.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.a1.stop",
+  "en.a1.ticket",
+  "en.please",
+  "en.bus"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 ünite 7 (ulaşım) tr-en'den ckb açıklamalarla uyarlandı; açıklamalar (ckb) anadili öğretmenince, hedef dil içeriği bir en öğretmenince gözden geçirilmeli. Araç (bi/بە/با/بِـ/by) ve yön (bo/بۆ/به/إِلَى/to) karşılaştırmaları ve akrabalık notları özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "Where is …? (… لە کوێیە؟)؛ please (تکایە)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "وێستگە و بلیت"
+   },
+   "paragraphs": [
+    {
+     "ckb": "«وێستگەی پاس»: the bus stop — ڕیزبەندی پێچەوانەیە: ئینگلیزی یەکەم bus دەڵێت. «لە کوێیە؟»: Where is the bus stop? وێستگەی شەمەندەفەر: the train station."
+    },
+    {
+     "ckb": "داوای بلیت: A ticket to London, please (بلیتێک بۆ لەندەن، تکایە). a = ـێک؛ to = بۆ. دوو بلیت: two tickets."
+    },
+    {
+     "ckb": "پرسیاری نرخ: How much is it? (بە چەندە؟). چوون و هاتنەوە: a return ticket (ئەمریکا: round-trip)."
+    }
+   ],
+   "callout": {
+    "ckb": "Where is the bus stop? · A ticket to London, please."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان"
+   },
+   "words": [
+    {
+     "entryId": "en.a1.stop"
+    },
+    {
+     "entryId": "en.a1.ticket"
+    },
+    {
+     "entryId": "en.please"
+    },
+    {
+     "entryId": "en.bus"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "نموونەکان"
+   },
+   "sentences": [
+    {
+     "id": "tren.a1u7l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Where"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bus"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "stop?"
+      }
+     ],
+     "translations": {
+      "ckb": "وێستگەی پاس لە کوێیە؟"
+     }
+    },
+    {
+     "id": "tren.a1u7l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "A"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ticket"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "to"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "London,"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "please."
+      }
+     ],
+     "translations": {
+      "ckb": "بلیتێک بۆ لەندەن، تکایە."
+     },
+     "note": {
+      "ckb": "to = بۆ."
+     }
+    },
+    {
+     "id": "tren.a1u7l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "How"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "much"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "it?"
+      }
+     ],
+     "translations": {
+      "ckb": "بە چەندە؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u7l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام ڕستە؟"
+     },
+     "audio": {
+      "text": "A ticket to London.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "A ticket to London.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "A ticket to Leeds.",
+       "lang": "en",
+       "why": {
+        "ckb": "Leeds شارێکە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Two tickets to London.",
+       "lang": "en",
+       "why": {
+        "ckb": "two = دوو."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "London = لەندەن."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u7l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«وێستگەی پاس لە کوێیە؟»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Where is the bus stop?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Where is the bus?",
+       "lang": "en",
+       "why": {
+        "ckb": "ئەمە «پاس لە کوێیە؟»ە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "How much is the bus stop?",
+       "lang": "en",
+       "why": {
+        "ckb": "ئەمە «وێستگە بە چەندە؟»یە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "Where is + the bus stop?"
+     }
+    },
+    {
+     "id": "tren.a1u7l2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ckb": "ڕستەی «بلیتێک، تکایە.» دروست بکە."
+     },
+     "tiles": [
+      "A",
+      "ticket,",
+      "please",
+      "to"
+     ],
+     "answers": [
+      [
+       "A",
+       "ticket,",
+       "please"
+      ]
+     ],
+     "explanation": {
+      "ckb": "A ticket + please."
+     },
+     "stimulus": {
+      "text": "بلیتێک، تکایە.",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "لە گیشە بلیتێک بۆ لیدز بخوازە و نرخەکەی بپرسە."
+   },
+   "prompts": [
+    {
+     "text": "A ticket to Leeds, please. How much is it?",
+     "lang": "en",
+     "translation": {
+      "ckb": "بلیتێک بۆ لیدز، تکایە. بە چەندە؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە کوردییەوە بۆ ئینگلیزی"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u7l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ckb": "بە ئینگلیزی بنووسە: «بلیت»"
+     },
+     "answers": [
+      "ticket",
+      "Ticket",
+      "a ticket"
+     ],
+     "nearMisses": [
+      {
+       "answer": "tiket",
+       "why": {
+        "ckb": "ڕێنووس: ticket."
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "ticket = بلیت."
+     },
+     "stimulus": {
+      "text": "بلیت",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە ئینگلیزییەوە بۆ کوردی"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u7l2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "bus stop",
+        "lang": "en"
+       },
+       "right": {
+        "text": "وێستگەی پاس",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "ticket",
+        "lang": "en"
+       },
+       "right": {
+        "text": "بلیت",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "please",
+        "lang": "en"
+       },
+       "right": {
+        "text": "تکایە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "How much?",
+        "lang": "en"
+       },
+       "right": {
+        "text": "بە چەندە؟",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "دەستەواژەکانی گەشت."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.a1u7l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«بلیتێک بۆ لەندەن»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "a ticket to London",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "a ticket in London",
+       "lang": "en",
+       "why": {
+        "ckb": "in = لە؛ بۆ ئاراستە to."
+       }
+      },
+      {
+       "id": "c",
+       "text": "a ticket London",
+       "lang": "en",
+       "why": {
+        "ckb": "to نییە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "a ticket + to + London."
+     }
+    },
+    {
+     "id": "tren.a1u7l2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«bus stop» واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "وێستگەی پاس",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "بلیت",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەوە ticket ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "وێستگەی شەمەندەفەر",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەوە train station ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "stop = وەستان؛ bus stop = وێستگەی پاس."
+     }
+    },
+    {
+     "id": "tren.a1u7l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "ڕاست یان هەڵە؟"
+     },
+     "statement": {
+      "ckb": "لە ئینگلیزیدا بۆ ئاراستە (بۆ) to بەکاردێت: a ticket to London."
+     },
+     "answer": true,
+     "explanation": {
+      "ckb": "ڕاستە: to = بۆ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "پوختە"
+   },
+   "points": [
+    {
+     "ckb": "Where is the bus stop? · the train station"
+    },
+    {
+     "ckb": "A ticket to London, please · How much is it?"
+    }
+   ]
+  }
+ ]
+}
