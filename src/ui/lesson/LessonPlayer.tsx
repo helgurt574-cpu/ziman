@@ -1,9 +1,11 @@
 import { useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useNavigate, useParams } from 'react-router-dom';
+import { CkbEmbedContext, isCkb, useCkbEmbed, useCkbScript } from '../ckbScript';
+import { ckbToLatin } from '../../lib/ckbLatin';
 import { useApp, useCourseLessons } from '../../state/AppContext';
 import { completeLesson, enroll, recordAttempt } from '../../db/repo';
-import { LBlock, Notice, ProgressBar, ReviewBadge } from '../components/common';
+import { LBlock, Notice, ProgressBar, ReviewBadge, Txt } from '../components/common';
 import { ExerciseView, Feedback, type Verdict } from './exercises';
 import { SectionView } from './sections';
 import { ExplanationLang, useAudioVersion, useLanguageName, useLText } from '../hooks';
@@ -66,10 +68,12 @@ export function LessonPlayer() {
   const ready = useCourseLessons(lessonId.split('.')[0] || undefined);
   const lesson = bundle.lessons.get(lessonId);
   if (!lesson) return ready ? <Notice kind="error">404</Notice> : <p role="status" className="muted">{t('common.loading')}</p>;
-  const source = bundle.courses.get(lesson.courseId)?.source;
+  const course = bundle.courses.get(lesson.courseId);
   return (
-    <ExplanationLang.Provider value={source}>
-      <LessonRun key={lesson.id + lesson.version} lesson={lesson} />
+    <ExplanationLang.Provider value={course?.source}>
+      <CkbEmbedContext.Provider value={course?.target === 'ckb'}>
+        <LessonRun key={lesson.id + lesson.version} lesson={lesson} />
+      </CkbEmbedContext.Provider>
     </ExplanationLang.Provider>
   );
 }
@@ -90,6 +94,13 @@ function LessonRun({ lesson }: { lesson: Lesson }) {
   const step = steps[index];
   const isLast = index === steps.length - 1;
   const label = (s: Step) => resolve(s.kind === 'intro' ? lesson.title : s.section.title);
+  const ckbScript = useCkbScript();
+  const ckbEmbed = useCkbEmbed();
+  // Açılır listede ruby gösterilemez: Soranî parçalar yalnız Latin harfle
+  const plainLabel = (s: Step) => {
+    const l = label(s);
+    return ckbScript !== 'arab' && (isCkb(l.lang) || ckbEmbed) ? ckbToLatin(l.text) : l.text;
+  };
 
   const go = (i: number) => {
     setVerdict(undefined);
@@ -147,7 +158,7 @@ function LessonRun({ lesson }: { lesson: Lesson }) {
           <select value={index} onChange={(e) => go(Number(e.target.value))} title={t('lesson.jumpTo')}>
             {steps.map((s, i) => (
               <option key={i} value={i}>
-                {i + 1}. {s.kind === 'exercise' && s.retry ? '↻ ' : ''}{label(s).text}
+                {i + 1}. {s.kind === 'exercise' && s.retry ? '↻ ' : ''}{plainLabel(s)}
                 {s.kind === 'exercise' && outcomes.has(s.exercise.id) && !s.retry ? ` ✓` : ''}
               </option>
             ))}
@@ -161,7 +172,7 @@ function LessonRun({ lesson }: { lesson: Lesson }) {
           {step.kind === 'exercise' && step.retry ? `↻ ${t('lesson.retry')} · ` : ''}
           {step.kind !== 'intro' && t(`slots.${step.section.slot}`)}
         </div>
-        <h1 id="step-title" ref={headingRef} tabIndex={-1} lang={label(step).lang} dir={directionOf(label(step).lang)}>{label(step).text}</h1>
+        <h1 id="step-title" ref={headingRef} tabIndex={-1} lang={label(step).lang} dir={isCkb(label(step).lang) && ckbScript !== 'arab' ? 'ltr' : directionOf(label(step).lang)}><Txt text={label(step).text} lang={label(step).lang} /></h1>
 
         {step.kind === 'intro' && <LessonIntro lesson={lesson} />}
         {step.kind === 'section' && <SectionView section={step.section} course={course} />}

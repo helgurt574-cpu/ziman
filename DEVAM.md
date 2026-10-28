@@ -278,6 +278,17 @@
 - Yeni A1 ünitesi **a1.u7 Ulaşım** (neyle gidiyorsun?; durak ve bilet, 2 ders) Türkçe kaynaklı 5 kursa ve en-tr'ye sıfırdan yazıldı (12 ders); mevcut otobûs/trên/bilet/durak kayıtları yeniden kullanıldı.
 - Sıradaki: a1.u7'yi diğer 24 kursa uyarlamak; yeni Soranî metinler için Aran sesiyle ek ses üretimi; Kurmancî/Soranî için B2+ kaynak arayışı.
 - Kullanıcı kararı (2026-10-28): masaüstü (Tauri) ve APK derlemesi içerik bitene kadar yapılmayacak; öncelik müfredat.
+- **Soranî Latin harfle (kullanıcı kararı, 2026-10-28):** Soranî her yerde Latin harfle öne, Arap harfli yazım altta küçük gösterilir (Ayarlar → Görünüm → Soranî yazısı: Latin+Arap / yalnız Latin / yalnız Arap). Çeviri çalışma anında `src/lib/ckbLatin.ts` ile yapılır (içerik dosyaları ve sesler Arap harfli kalır); yazım düzeni ř ł ḧ ẍ ʿ ê î û; yazılmayan kısa i (bizroke) hece kurallarıyla tahmin edilir (sözlük örneklerinin ~%95'i), sözlükteki elle yazılmış okunuşlar önce gelir. Hedefi Soranî olan kurslarda açıklamaların içindeki Soranî parçalar da Latin harfle gösterilir; Arapça/Farsça alıntılar (hareke, ZWNJ, Arapçaya özgü harf) çevrilmez. Yazılan cevaplar Latin harfle de kabul edilir (rr/ll, h/x gevşek). Eksikler: arayüz metinleri (ckb arayüz dili) hâlâ Arap harfli; özel adlar küçük harfle çıkabilir; A0 alfabe dersleri Arap harflerini öğretiyor — Latin harf tablosu dersi eklenmeli.
+- **Kullanıcının önerdiği kaynaklar (2026-10-28) — değerlendirme:**
+  - KTC (Kurdish Textbooks Corpus, github.com/KurdishBLARK/KTC): Soranî okul kitapları 1–12. sınıf, ~694 bin kelime, CC BY-NC-SA 4.0 → B1–C1 okuma dersleri (ders lisansı NC-SA olarak işaretlenmeli).
+  - InterdialectCorpus (github.com/KurdishBLARK/InterdialectCorpus): Soranî–Kurmancî 12.327 paralel cümle (+ İngilizce az), haber dili, CC BY-NC-SA 4.0 → ckb-kmr / kmr-ckb B1–B2 cümle pratiği.
+  - Mendeley wgp928kh4z (UKH + Kürt Akademisi, 2026): temizlenmiş Soranî akademik metin derlemi, 15 alan, CC BY 4.0 → C1–C2 okuma (en serbest lisans).
+  - Mem û Zîn (Ehmedê Xanî, Wikisource): Kurmancî klasik, kamu malı metin (Wikisource CC BY-SA) → C2 edebiyat; sayfada yalnız Destpêk var, diğer bölümler aranmalı.
+  - Common Voice 27.0 Kurmancî (Mozilla Data Collective): 95 bin klip, 709 konuşmacı, CC0 → insan sesli Kurmancî cümleler; ama sayfa 'yeniden barındırma/paylaşma yasak' diyor: uygulamaya klip koymanın bu şarta uyup uymadığı netleşmeli; indirme hesap gerektirebilir (kullanıcı indirir).
+  - Central Kurdish TTS 1.0 (Melbourne Üni., MDC): tek konuşmacılı 2 saat 18 dk Soranî ses, CC BY 4.0 → ticari olmayan şartı olmayan bir Soranî ses modeli eğitmek için aday (RegaLabs NC sesinin yerine).
+  - Kurdiname (DergiPark): açık erişim, CC BY-NC 4.0, Kurmancî/Zazaca/Soranî makaleler → C1 okuma.
+  - Qalaai Zanist (LFU): CC BY 4.0; dergi İngilizce/Kürtçe/Arapça → Soranî akademik makaleler C1–C2.
+  - DOAJ 2717-0039: sayfa erişimi engelledi (403), değerlendirilemedi.
 
 
 ## Sıradaki adaylar

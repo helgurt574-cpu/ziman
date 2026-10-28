@@ -153,6 +153,12 @@ export function SettingsPage() {
           <input type="range" min={0.85} max={1.6} step={0.05} value={settings.fontScale} onChange={(e) => setSetting('fontScale', Number(e.target.value))} />
         </label>
         <label className="check"><input type="checkbox" checked={settings.reduceMotion} onChange={(e) => setSetting('reduceMotion', e.target.checked)} /> {t('settings.reduceMotion')}</label>
+        <label className="field"><span>{t('settings.ckbScript.label')}</span>
+          <select className="text-input" value={settings.ckbScript} onChange={(e) => setSetting('ckbScript', e.target.value as 'both')}>
+            {(['both', 'latin', 'arab'] as const).map((x) => <option key={x} value={x}>{t(`settings.ckbScript.${x}`)}</option>)}
+          </select>
+        </label>
+        <p className="small muted">{t('settings.ckbScript.help')}</p>
       </section>
 
       <section className="card" aria-labelledby="s-game">

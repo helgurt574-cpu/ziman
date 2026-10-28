@@ -14,8 +14,16 @@ function exercisesById(lesson: Lesson) {
   return m;
 }
 
+/** Düğmedeki asıl metin: Soranî Latin + Arap harfli gösterimde asıl yazım alttaki (rt / .ckb-arab) metindir. */
+function originalText(b: Element) {
+  const c = b.cloneNode(true) as Element;
+  c.querySelectorAll('ruby').forEach((r) => r.replaceWith(r.querySelector('rt')?.textContent ?? ''));
+  c.querySelectorAll('.ckb-latin').forEach((x) => x.remove());
+  return (c.textContent ?? '').trim();
+}
+
 function buttonsWithText(root: Element, selector: string, text: string) {
-  return [...root.querySelectorAll<HTMLButtonElement>(selector)].filter((b) => b.textContent?.trim() === text && !b.disabled);
+  return [...root.querySelectorAll<HTMLButtonElement>(selector)].filter((b) => !b.disabled && (b.textContent?.trim() === text || originalText(b) === text.trim()));
 }
 
 async function answer(root: HTMLElement, ex: Exercise, wrong: boolean) {

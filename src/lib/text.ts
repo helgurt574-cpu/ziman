@@ -1,3 +1,4 @@
+import { ckbToLatin, hasArabicScript, looseCkbLatin } from './ckbLatin';
 /**
  * Çok dilli metin işlemleri: cevap karşılaştırma, harekeler, yazı yönü,
  * Arap yazısında harf biçimleri. Kurmancî ê/î/û gibi işaretler anlam
@@ -64,6 +65,21 @@ export function checkTypedAnswer(input: string, spec: TypedAnswerSpec, caseLocal
   };
   const given = norm(input);
   if (!given) return { status: 'wrong', canonical };
+
+  // Soranî: Latin harfle yazılan cevap da kabul edilir (ř/rr, ł/ll, ḧ/h … gevşek karşılaştırma)
+  if (/^ckb(-|$)/.test(spec.lang) && !hasArabicScript(input)) {
+    const latinGiven = looseCkbLatin(input);
+    const asLatin = (a: string) => looseCkbLatin(ckbToLatin(a));
+    for (const a of spec.answers) {
+      if (asLatin(a) === latinGiven) return { status: 'correct', matched: a, canonical, alternative: a !== canonical };
+    }
+    for (const nm of spec.nearMisses ?? []) {
+      if (asLatin(nm.answer) === latinGiven) return { status: 'near_miss', canonical, why: nm.why, reason: 'known' };
+    }
+    const fold = (x: string) => x.normalize('NFD').replace(/\p{M}/gu, '').replace(/ı/g, 'i');
+    if (spec.answers.some((a) => fold(asLatin(a)) === fold(latinGiven))) return { status: 'near_miss', canonical, reason: 'marks' };
+    return { status: 'wrong', canonical };
+  }
 
   for (const a of spec.answers) {
     if (norm(a) === given) {

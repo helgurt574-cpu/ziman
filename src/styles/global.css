@@ -355,3 +355,11 @@ a { color: var(--primary); }
 /* Yön okları RTL düzende aynalanır */
 [dir='rtl'] .arrow { display: inline-block; transform: scaleX(-1); }
 .coverage .progress { max-inline-size: 16rem; }
+
+/* Soranî: Latin üstte, Arap harfli yazım altta küçük */
+.ckb-dual ruby { ruby-position: under; ruby-align: center; }
+.ckb-dual rt { font-size: 0.72em; line-height: 1.2; color: var(--muted); font-weight: normal; }
+.ckb-dual-block { display: block; }
+.ckb-dual-block .ckb-latin { display: block; }
+.ckb-dual-block .ckb-arab { display: block; font-size: 0.8em; color: var(--muted); text-align: end; margin-top: 0.15em; }
+.sentence-arab { margin: 0.1rem 0 0; }

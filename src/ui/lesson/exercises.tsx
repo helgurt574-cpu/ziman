@@ -8,6 +8,10 @@ import { useTranslation } from 'react-i18next';
 import { useApp } from '../../state/AppContext';
 import { checkTypedAnswer, directionOf, sequenceEquals, shuffle } from '../../lib/text';
 import { AudioButton, LBlock, LetterKeys, Notice, Txt } from '../components/common';
+import { isCkb, useCkbScript } from '../ckbScript';
+
+/** Soranî Latin yazımında standart klavyede olmayan harfler (Arap harfiyle yazmak da kabul edilir). */
+const CKB_LATIN_KEYS = ['ê', 'î', 'û', 'ç', 'ş', 'ř', 'ł', 'ḧ', 'ẍ'];
 import { useAudioVersion, useLText } from '../hooks';
 import type { Exercise, LText } from '../../content/schema';
 
@@ -167,7 +171,8 @@ function Build({ exercise, locked, onChecked }: Props<Extract<Exercise, { type: 
   const tiles = useMemo(() => shuffle(exercise.tiles.map((text, i) => ({ text, i }))), [exercise]);
   const [picked, setPicked] = useState<number[]>([]);
   const sep = exercise.unit === 'words' ? ' ' : '';
-  const dir = directionOf(exercise.lang);
+  const ckbScript = useCkbScript();
+  const dir = isCkb(exercise.lang) && ckbScript !== 'arab' ? 'ltr' : directionOf(exercise.lang);
   const built = picked.map((i) => exercise.tiles[i]);
   const joined = built.join(sep);
   const check = () => {
@@ -181,7 +186,7 @@ function Build({ exercise, locked, onChecked }: Props<Extract<Exercise, { type: 
         {picked.map((i, pos) => (
           <button key={`${i}-${pos}`} type="button" className="tile placed" disabled={locked}
             onClick={() => setPicked((p) => p.filter((_, k) => k !== pos))} aria-label={t('exercise.removeTile', { tile: exercise.tiles[i] })}>
-            {exercise.tiles[i]}
+            <Txt text={exercise.tiles[i]} lang={exercise.lang} />
           </button>
         ))}
         {exercise.unit !== 'words' && picked.length > 1 && <span className="build-preview" aria-hidden="true">= {joined}</span>}
@@ -189,7 +194,7 @@ function Build({ exercise, locked, onChecked }: Props<Extract<Exercise, { type: 
       <div className="tiles" lang={exercise.lang} dir={dir} role="group" aria-label={t('exercise.tiles')}>
         {tiles.map(({ text, i }) => (
           <button key={i} type="button" className="tile" disabled={locked || picked.includes(i)} onClick={() => setPicked((p) => [...p, i])}>
-            {text}
+            <Txt text={text} lang={exercise.lang} />
           </button>
         ))}
       </div>
@@ -205,7 +210,10 @@ function TypeAnswer({ exercise, locked, onChecked }: Props<Extract<Exercise, { t
   const [value, setValue] = useState('');
   const input = useRef<HTMLInputElement>(null);
   const baseLang = exercise.lang.split('-')[0];
-  const dir = directionOf(exercise.lang);
+  const ckbScript = useCkbScript();
+  const ckbLatin = isCkb(exercise.lang) && ckbScript !== 'arab';
+  const dir = ckbLatin ? 'auto' : directionOf(exercise.lang);
+  const keys = ckbLatin ? CKB_LATIN_KEYS : exercise.keyboard;
   if (exercise.mode === 'dictation' && exercise.audio && !audio.canPlay(exercise.audio.text, exercise.audio.lang)) {
     return <AudioRequired lang={exercise.audio.lang} onSkip={() => onChecked({ correct: false, skipped: true, answer: '' })} />;
   }
@@ -241,7 +249,7 @@ function TypeAnswer({ exercise, locked, onChecked }: Props<Extract<Exercise, { t
         <input id={`in-${exercise.id}`} ref={input} className={`text-input ${dir === 'rtl' ? 'script-arab' : ''}`} lang={baseLang} dir={dir}
           value={value} onChange={(e) => setValue(e.target.value)} disabled={locked}
           autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck={false} placeholder={t('exercise.typeHere')} />
-        {!locked && <LetterKeys keys={exercise.keyboard} onKey={insert} lang={baseLang} />}
+        {!locked && <LetterKeys keys={keys} onKey={insert} lang={ckbLatin ? 'ckb-Latn' : baseLang} />}
         {!locked && <button type="submit" className="btn btn-primary" disabled={!value.trim()}>{t('exercise.check')}</button>}
       </form>
     </>

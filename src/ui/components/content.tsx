@@ -6,6 +6,8 @@ import { directionOf, positionalForms } from '../../lib/text';
 import { addWordToReview } from '../../db/repo';
 import { db } from '../../db/db';
 import { AudioButton, LBlock, ReviewBadge, Txt } from './common';
+import { ckbToLatin, isSentence, upperFirst } from '../../lib/ckbLatin';
+import { isCkb, useCkbScript } from '../ckbScript';
 import { useLText } from '../hooks';
 import type { AlphabetCharacter, GrammarTopic, Language, LText, Sentence, VocabularyEntry } from '../../content/schema';
 
@@ -16,10 +18,12 @@ export function LetterCard({ letter, language, relation, note, wordIds = [] }: {
   const { bundle } = useApp();
   const lexicon = bundle.lexicons.get(language.code);
   const forms = language.script === 'Arab' ? positionalForms(letter.glyph, letter.joinsNext ?? false) : null;
+  // Alfabe kartı yazının kendisini öğretir: harf her zaman asıl (Arap) yazısıyla gösterilir
+  const glyphLang = language.script === 'Arab' ? `${language.code}-Arab` : language.code;
   return (
     <article className="letter-card card" aria-label={t('alphabet.letter', { letter: letter.glyph })}>
       <div className="letter-head">
-        <Txt className="letter-glyph" lang={language.code} text={language.hasCase && letter.upper ? `${letter.upper} ${letter.glyph}` : letter.glyph} />
+        <Txt className="letter-glyph" lang={glyphLang} text={language.hasCase && letter.upper ? `${letter.upper} ${letter.glyph}` : letter.glyph} />
         <AudioButton text={letter.spoken ?? letter.name} lang={language.code} label={t('alphabet.playLetter', { letter: letter.glyph })} showOrigin />
       </div>
       <dl className="letter-meta">
@@ -32,7 +36,7 @@ export function LetterCard({ letter, language, relation, note, wordIds = [] }: {
         <div className="forms" aria-label={t('alphabet.forms')}>
           {(['isolated', 'initial', 'medial', 'final'] as const).map((f) => (
             <div key={f} className="form-cell">
-              <Txt className="form-glyph" lang={language.code} text={forms[f]} />
+              <Txt className="form-glyph" lang={glyphLang} text={forms[f]} />
               <span className="small muted">{t(`alphabet.positions.${f}`)}</span>
             </div>
           ))}
@@ -162,16 +166,23 @@ export function SentenceView({ sentence, showLegend = false }: { sentence: Sente
   const tr = resolve(sentence.translations);
   const lit = sentence.literal ? resolve(sentence.literal) : undefined;
   const roles = [...new Set(sentence.segments.map((s) => s.role).filter(Boolean))];
+  const ckbScript = useCkbScript();
+  const latin = isCkb(sentence.lang) && ckbScript !== 'arab';
+  const lang = latin ? 'ckb-Latn' : sentence.lang;
+  const dir = latin ? 'ltr' : directionOf(sentence.lang);
   return (
     <figure className="sentence card">
       <div className="row gap">
-        <p className={`sentence-text ${directionOf(sentence.lang) === 'rtl' ? 'script-arab' : ''}`} lang={sentence.lang} dir={directionOf(sentence.lang)}>
-          <bdi>
-            {sentence.segments.map((s, i) => (
-              <span key={i} className={s.role ? `seg seg-${s.role}` : undefined} title={s.role ? t(`roles.${s.role}`) : undefined}>{s.text}</span>
-            ))}
-          </bdi>
-        </p>
+        <div>
+          <p className={`sentence-text ${dir === 'rtl' ? 'script-arab' : ''}`} lang={lang} dir={dir}>
+            <bdi>
+              {sentence.segments.map((s, i) => (
+                <span key={i} className={s.role ? `seg seg-${s.role}` : undefined} title={s.role ? t(`roles.${s.role}`) : undefined}>{latin ? (i === 0 && isSentence(text) ? upperFirst(ckbToLatin(s.text)) : ckbToLatin(s.text)) : s.text}</span>
+              ))}
+            </bdi>
+          </p>
+          {latin && ckbScript === 'both' && <p className="sentence-arab script-arab small muted" lang="ckb" dir="rtl">{text}</p>}
+        </div>
         <AudioButton text={text} lang={sentence.lang} slowToggle showOrigin />
       </div>
       <figcaption>

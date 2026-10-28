@@ -28,6 +28,7 @@ Ziman, bir dili **bildiğin dil üzerinden, sıfırdan ve sistemli biçimde** ö
 | Çevrimdışı (PWA) | ✅ Çalışıyor, e2e testli | İlk açılıştan sonra ders, ses, yazı tipi, kayıt internetsiz |
 | Yedekleme / geri yükleme | ✅ Çalışıyor, e2e testli | Tek JSON dosyası |
 | İçerik paketleri (USB ile aktarım) | ✅ Çalışıyor, testli | `.ziman.json` ya da `.ziman.zip`, kurulmadan önce doğrulanır |
+| Soranî yazısı | ✅ / ⚠️ | Soranî Latin harfle öne, Arap harfli yazım altta küçük (Ayarlar'dan yalnız Latin ya da yalnız Arap seçilebilir). Latin yazım Arap harfli metinden otomatik üretilir; yazılmayan kısa "i" tahmin edildiği için bazı kelimelerde hatalı olabilir. Cevaplar iki yazıyla da yazılabilir |
 | Arayüz dilleri | ⚠️ Kısmi | Türkçe ve İngilizce tam; Kurmancî, Soranî, Arapça, Farsça çekirdek çeviriler (eksikler İngilizce görünür) |
 | Öğretmen / içerik yönetim paneli | ❌ Yok | İçerik şimdilik JSON dosyalarıyla ve doğrulayıcıyla üretilir |
 | Android (Capacitor) | ⚠️ Debug APK derlendi, cihazda denenmedi | 6,7 MB; bu ortamda emülatör/telefon yoktu |

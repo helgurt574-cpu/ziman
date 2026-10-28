@@ -184,7 +184,7 @@ const ar: PartialMessages = {
     profile: 'الملف الشخصي', uiLanguage: 'لغة الواجهة', nativeLanguage: 'اللغة التي أعرفها (لغة الشرح)', extraExplanation: 'لغة شرح إضافية (اختياري)', none: 'لا شيء',
     myCourses: 'دوراتي', addCourse: 'أضف دورة جديدة', unenroll: 'انسحب من الدورة', confirmUnenroll: 'هل تريد الانسحاب من الدورة؟ لن تُحذف بيانات تقدّمك.',
     profiles: 'ملفات المتعلّمين', active: 'نشط', switch: 'انتقل', newProfile: 'ملف جديد', confirmDeleteProfile: 'هل تريد حذف الملف «{{name}}» وكل تقدّمه؟',
-    appearance: 'المظهر', theme: 'السمة', themes: { system: 'النظام', light: 'فاتح', dark: 'داكن' }, fontSize: 'حجم الخط', reduceMotion: 'قلّل الحركة',
+    ckbScript: { label: 'كتابة الكردية السورانية', both: 'حروف لاتينية وتحتها الحروف العربية', latin: 'حروف لاتينية فقط', arab: 'حروف عربية فقط', help: 'تُولَّد الكتابة اللاتينية تلقائيًا من الكتابة العربية؛ وتُقدَّر الحركة القصيرة «i» غير المكتوبة، فقد تخطئ أحيانًا.' }, appearance: 'المظهر', theme: 'السمة', themes: { system: 'النظام', light: 'فاتح', dark: 'داكن' }, fontSize: 'حجم الخط', reduceMotion: 'قلّل الحركة',
     motivation: 'التحفيز', gamification: 'أظهر النقاط والأوسمة والهدف اليومي', streaks: 'أظهر عدّاد الأيام المتتالية', dailyGoal: 'الهدف اليومي للتمارين',
     noNotifications: 'لا يرسل التطبيق إشعارات.',
     audio: 'الصوت', syntheticAudio: 'استخدم الأصوات الاصطناعية (Piper وeSpeak وTTS على الجهاز دون اتصال)',

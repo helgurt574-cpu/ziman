@@ -120,4 +120,12 @@ describe('splitWords', () => {
     expect(splitWords('Rojbaş! Ev nan e.', 'kmr')).toEqual(['Rojbaş', 'Ev', 'nan', 'e']);
     expect(splitWords('نان، دار.', 'ckb')).toEqual(['نان', 'دار']);
   });
+
+  it('Soranî cevap Latin harfle de yazılabilir (ř/rr, ł/ll gevşek)', () => {
+    expect(checkTypedAnswer('baran', { answers: ['باران'], lang: 'ckb' })).toMatchObject({ status: 'correct' });
+    expect(checkTypedAnswer('Emrro', { answers: ['ئەمڕۆ'], lang: 'ckb' })).toMatchObject({ status: 'correct' });
+    expect(checkTypedAnswer('emro', { answers: ['ئەمڕۆ'], lang: 'ckb' })).toMatchObject({ status: 'correct' });
+    expect(checkTypedAnswer('sur', { answers: ['سوور'], lang: 'ckb' })).toMatchObject({ status: 'near_miss', reason: 'marks' });
+    expect(checkTypedAnswer('nan', { answers: ['باران'], lang: 'ckb' })).toMatchObject({ status: 'wrong' });
+  });
 });

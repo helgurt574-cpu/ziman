@@ -1,4 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
+import { CkbScriptContext } from '../ui/ckbScript';
+import { normalizeCkbLatin, setCkbLatinOverrides } from '../lib/ckbLatin';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { db, type Enrollment, type LearnerProfile } from '../db/db';
 import { DEFAULT_SETTINGS, loadSettings, saveSetting, type AppSettings } from '../db/repo';
@@ -54,6 +56,15 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => { audio.setBundle(bundle); }, [audio, bundle]);
 
+  // Soranî sözlüğündeki elle yazılmış Latin okunuşlar, otomatik çevirinin önüne geçer
+  useEffect(() => {
+    const map = new Map<string, string>();
+    for (const e of bundle.lexicons.get('ckb')?.values() ?? []) {
+      if (e.translit) map.set(e.lemma, normalizeCkbLatin(e.translit));
+    }
+    setCkbLatinOverrides(map);
+  }, [bundle]);
+
   useEffect(() => {
     void reloadContent();
     void loadSettings().then((s) => { setSettings(s); setSettingsLoaded(true); });
@@ -106,7 +117,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     loadedCourses, ensureLessons,
   }), [bundle, reloadContent, settings, setSetting, profiles, profile, enrollments, activeCourseId, setActiveCourse, audio, settingsLoaded, loadedCourses, ensureLessons]);
 
-  return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
+  return <Ctx.Provider value={value}><CkbScriptContext.Provider value={settings.ckbScript}>{children}</CkbScriptContext.Provider></Ctx.Provider>;
 }
 
 export function useApp(): AppState {

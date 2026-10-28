@@ -177,7 +177,7 @@ const fa: PartialMessages = {
     profile: 'نمایه', uiLanguage: 'زبان رابط', nativeLanguage: 'زبانی که می‌دانم (زبان توضیح)', extraExplanation: 'زبان توضیح افزوده (اختیاری)', none: 'هیچ',
     myCourses: 'دوره‌های من', addCourse: 'افزودن دورهٔ تازه', unenroll: 'خروج از دوره', confirmUnenroll: 'از دوره خارج می‌شوید؟ دادهٔ پیشرفت شما پاک نمی‌شود.',
     profiles: 'نمایه‌های زبان‌آموزان', active: 'فعال', switch: 'جابه‌جایی', newProfile: 'نمایهٔ تازه', confirmDeleteProfile: 'نمایهٔ «{{name}}» و همهٔ پیشرفتش حذف شود؟',
-    appearance: 'ظاهر', theme: 'پوسته', themes: { system: 'سیستم', light: 'روشن', dark: 'تیره' }, fontSize: 'اندازهٔ قلم', reduceMotion: 'کاهش حرکت',
+    ckbScript: { label: 'خط کردی سورانی', both: 'حروف لاتین، زیرش خط عربی', latin: 'فقط حروف لاتین', arab: 'فقط خط عربی', help: 'نوشتار لاتین به‌طور خودکار از خط عربی ساخته می‌شود؛ واکهٔ کوتاه «i» که نوشته نمی‌شود حدس زده می‌شود، پس گاهی ممکن است نادرست باشد.' }, appearance: 'ظاهر', theme: 'پوسته', themes: { system: 'سیستم', light: 'روشن', dark: 'تیره' }, fontSize: 'اندازهٔ قلم', reduceMotion: 'کاهش حرکت',
     motivation: 'انگیزه', gamification: 'نمایش امتیاز، نشان و هدف روزانه', streaks: 'نمایش شمارندهٔ روزهای پیاپی', dailyGoal: 'هدف روزانهٔ تمرین',
     noNotifications: 'برنامه اعلان نمی‌فرستد.',
     audio: 'صدا', syntheticAudio: 'استفاده از صداهای مصنوعی (Piper، eSpeak و TTS آفلاین دستگاه)',

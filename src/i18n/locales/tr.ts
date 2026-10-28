@@ -157,7 +157,7 @@ const tr = {
     profile: 'Profil', uiLanguage: 'Arayüz dili', nativeLanguage: 'Bildiğim dil (açıklama dili)', extraExplanation: 'Ek açıklama dili (isteğe bağlı)', none: 'Yok',
     myCourses: 'Kurslarım', addCourse: 'Yeni kurs ekle', unenroll: 'Kurstan çık', confirmUnenroll: 'Kurstan çıkılsın mı? İlerleme verin silinmez.',
     profiles: 'Öğrenci profilleri', active: 'aktif', switch: 'Geç', newProfile: 'Yeni profil', confirmDeleteProfile: '"{{name}}" profili ve bütün ilerlemesi silinsin mi?',
-    appearance: 'Görünüm', theme: 'Tema', themes: { system: 'Sistem', light: 'Açık', dark: 'Koyu' }, fontSize: 'Yazı boyutu', reduceMotion: 'Hareketleri azalt',
+    ckbScript: { label: 'Soranî yazısı', both: 'Latin harfler, altında Arap harfleri', latin: 'Yalnız Latin harfler', arab: 'Yalnız Arap harfleri', help: 'Latin yazım Arap harfli yazımdan otomatik üretilir; yazılmayan kısa "i" ünlüsü tahmin edildiği için nadiren hatalı olabilir.' }, appearance: 'Görünüm', theme: 'Tema', themes: { system: 'Sistem', light: 'Açık', dark: 'Koyu' }, fontSize: 'Yazı boyutu', reduceMotion: 'Hareketleri azalt',
     motivation: 'Motivasyon', gamification: 'Puan, rozet ve günlük hedefi göster', streaks: 'Seri göstergesini göster', dailyGoal: 'Günlük alıştırma hedefi',
     noNotifications: 'Uygulama bildirim göndermez.',
     audio: 'Ses', syntheticAudio: 'Yapay sesleri kullan (Piper, eSpeak ve cihazdaki çevrimdışı TTS)',

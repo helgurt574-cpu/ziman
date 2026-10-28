@@ -7,6 +7,7 @@ import { enroll } from '../../db/repo';
 import { languagePairs, orderedLanguageCodes } from '../../lib/pairs';
 import { lessonStates } from './progressModel';
 import { alphabetCoverage } from '../../lib/coverage';
+import { CkbEmbedContext } from '../ckbScript';
 import { ExplanationLang, useLanguageName, useLText } from '../hooks';
 import { LBlock, Notice, ProgressBar, ReviewBadge, Txt } from '../components/common';
 
@@ -58,7 +59,9 @@ export function CourseMap() {
   const { courseId = '' } = useParams();
   return (
     <ExplanationLang.Provider value={courseId.split('-')[0]}>
-      <CourseMapInner />
+      <CkbEmbedContext.Provider value={courseId.endsWith('-ckb')}>
+        <CourseMapInner />
+      </CkbEmbedContext.Provider>
     </ExplanationLang.Provider>
   );
 }
@@ -139,7 +142,7 @@ function CourseMapInner() {
             {level.units.length === 0 && <p className="muted small">{t('courses.levelEmpty')}</p>}
             {level.units.map((unit) => (
               <section key={unit.id} className="unit card" aria-labelledby={`u-${unit.id}`}>
-                <h3 id={`u-${unit.id}`}><span aria-hidden="true">{unit.icon} </span>{l(unit.title)}</h3>
+                <h3 id={`u-${unit.id}`}><span aria-hidden="true">{unit.icon} </span><Txt text={l(unit.title)} lang={source} /></h3>
                 <LBlock value={unit.description} className="small muted" />
                 <ol className="lesson-path">
                   {unit.lessons.map((ref, i) => {
@@ -150,7 +153,7 @@ function CourseMapInner() {
                     const inner = (
                       <>
                         <span className={`node node-${st.state}`} aria-hidden="true">{icon}</span>
-                        <span className="lesson-title">{title}</span>
+                        <Txt className="lesson-title" text={title} lang={source} />
                         <span className="small muted">
                           {t(`courses.lessonState.${st.state}`)}
                           {st.progress && ` · ${Math.round(st.progress.bestScore * 100)}%`}

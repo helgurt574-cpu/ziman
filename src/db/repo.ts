@@ -19,6 +19,8 @@ export interface AppSettings {
   reduceMotion: boolean;
   /** İnceleme modu: bütün hazır dersler kilitsiz açılır (öğretmen/uzman incelemesi için). */
   unlockAll: boolean;
+  /** Soranî yazısı: Latin önde + Arap harfli altta (varsayılan), yalnız Latin ya da yalnız Arap harfli. */
+  ckbScript: 'both' | 'latin' | 'arab';
 }
 
 export const DEFAULT_SETTINGS: AppSettings = {
@@ -26,6 +28,8 @@ export const DEFAULT_SETTINGS: AppSettings = {
   syntheticAudio: true, reduceMotion: false,
   // İçerik inceleme aşamasında kilitler kapalı (proje sahibinin isteği, 2026-10-27)
   unlockAll: true,
+  // Soranî Latin harfle öne, Arap harfli altta (proje sahibinin isteği, 2026-10-28)
+  ckbScript: 'both',
 };
 
 export async function loadSettings(): Promise<AppSettings> {
