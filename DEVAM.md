@@ -262,7 +262,9 @@
 - a1.u3 Şehirde 7 kursa daha uyarlandı: Türkçe hedefli kmr-tr, ckb-tr, ar-tr, fa-tr (en-tr'den) ve Kurmancî hedefli ckb-kmr, ar-kmr, fa-kmr (tr-kmr'den): 14 ders.
 - a1.u3 Şehirde Arapça ve Farsça hedefli 6 kursa daha uyarlandı (kmr-ar, ckb-ar, fa-ar, kmr-fa, ckb-fa, ar-fa): 12 ders.
 - a1.u3 Şehirde Soranî ve İngilizce hedefli 7 kursa daha uyarlandı: **30 kursun hepsinde artık A1 Şehirde ünitesi var.**
-- Sıradaki: A2'ye ikinci dilbilgisi birimi (geçmişin sürekli/hikâye biçimleri), A1 sağlık ünitesi; yeni Soranî metinler için Aran sesiyle ek ses üretimi; Kurmancî/Soranî için B2+ kaynak arayışı; masaüstü sürüm derlemesi.
+- Yeni A1 ünitesi **a1.u4 Sağlık** (ağrılar; doktor ve eczane, 2 ders) Türkçe kaynaklı 5 kursa ve en-tr'ye sıfırdan yazıldı (12 ders); her hedef dile 8 sözlük kaydı.
+- Soranî ses: yeni Soranî metinlerin (≈2.000) Aran sesiyle üretimi arka planda (`/tmp/zb/ckb_tts2/run3.py`, sonuçlar `/tmp/zb/ckb_tts2/results.json`; bitince `/tmp/zb/ckb_tts/results.json` ile birleştirilip `REGA_AUDIO` ile `generate:audio`).
+- Sıradaki: a1.u4'ü diğer 24 kursa uyarlamak; A2'ye ikinci dilbilgisi birimi (geçmişin sürekli/hikâye biçimleri); yeni Soranî metinler için Aran sesiyle ek ses üretimi; Kurmancî/Soranî için B2+ kaynak arayışı; masaüstü sürüm derlemesi.
 
 
 ## Sıradaki adaylar

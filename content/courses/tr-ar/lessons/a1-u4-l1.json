@@ -1,0 +1,551 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-ar.a1.u4.l1",
+ "courseId": "tr-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "رَأْسِي يُؤْلِمُنِي: ağrılar"
+ },
+ "objective": {
+  "tr": "Ağrıyı ve hastalığı söylemek: رَأْسِي يُؤْلِمُنِي (başım ağrıyor), بَطْنِي يُؤْلِمُنِي, أَنَا مَرِيضٌ (hastayım)."
+ },
+ "outcomes": [
+  {
+   "tr": "رَأْسِي يُؤْلِمُنِي derim."
+  },
+  {
+   "tr": "أَنَا مَرِيضٌ / مَرِيضَةٌ derim."
+  },
+  {
+   "tr": "Vücut kelimelerini (رَأْس، بَطْن، يَد، سِنّ) bilirim."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-ar.a1.u3.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.a1.ras",
+  "ar.a1.batn",
+  "ar.a1.yulim",
+  "ar.a1.marid"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 tematik ünite (sağlık) sıfırdan yazıldı; يُؤْلِمُنِي / عِنْدِي صُدَاعٌ tercihi, سَلَامَتُكَ kalıbı ve harekeler bir Arapça öğretmenince doğrulanmalı."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "ـِي = benim: أَبِي، اِسْمِي — رَأْسِي de aynı."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Neren ağrıyor?"
+   },
+   "paragraphs": [
+    {
+     "tr": "\"Başım ağrıyor\" Arapçada \"başım beni ağrıtıyor\" diye söylenir: رَأْسِي يُؤْلِمُنِي (raʾsī yuʾlimunī). رَأْس (baş) + ـِي (benim); يُؤْلِمُ (acıtır) + ـنِي (beni)."
+    },
+    {
+     "tr": "Diğer yerler: بَطْنِي يُؤْلِمُنِي (karnım ağrıyor), يَدِي تُؤْلِمُنِي (elim ağrıyor — يَد dişil olduğu için تُؤْلِمُ). Baş ağrısı için kısaca عِنْدِي صُدَاعٌ (başağrım var) da denir."
+    },
+    {
+     "tr": "Hasta olmak: أَنَا مَرِيضٌ (erkek) / أَنَا مَرِيضَةٌ (kadın). Ateş: عِنْدِي حُمَّى (ateşim var). Türkçedeki \"maraz\" (hastalık) aynı köktendir."
+    }
+   ],
+   "callout": {
+    "tr": "رَأْسِي يُؤْلِمُنِي = Başım ağrıyor · أَنَا مَرِيضٌ = Hastayım"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "ar.a1.ras"
+    },
+    {
+     "entryId": "ar.a1.batn"
+    },
+    {
+     "entryId": "ar.a1.yulim"
+    },
+    {
+     "entryId": "ar.a1.marid"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "trar.a1u4l1.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "رَأْسِي"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "يُؤْلِمُنِي."
+      }
+     ],
+     "translations": {
+      "tr": "Başım ağrıyor."
+     }
+    },
+    {
+     "id": "trar.a1u4l1.s2",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَنَا"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "مَرِيضٌ،"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "عِنْدِي"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "حُمَّى."
+      }
+     ],
+     "translations": {
+      "tr": "Hastayım, ateşim var."
+     },
+     "note": {
+      "tr": "عِنْدِي = bende var."
+     }
+    },
+    {
+     "id": "trar.a1u4l1.s3",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "هَلْ"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بَطْنُكَ"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "يُؤْلِمُكَ؟"
+      }
+     ],
+     "translations": {
+      "tr": "Karnın ağrıyor mu?"
+     },
+     "note": {
+      "tr": "ـكَ = senin / seni."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "trar.a1u4l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi cümle?"
+     },
+     "audio": {
+      "text": "رَأْسِي يُؤْلِمُنِي.",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "رَأْسِي يُؤْلِمُنِي.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بَطْنِي يُؤْلِمُنِي.",
+       "lang": "ar",
+       "why": {
+        "tr": "بَطْن = karın."
+       }
+      },
+      {
+       "id": "c",
+       "text": "يَدِي تُؤْلِمُنِي.",
+       "lang": "ar",
+       "why": {
+        "tr": "يَد = el."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "رَأْس = baş."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "trar.a1u4l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Hastayım.\" (erkek)"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَنَا مَرِيضٌ.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أَنَا بِخَيْرٍ.",
+       "lang": "ar",
+       "why": {
+        "tr": "بِخَيْرٍ = iyiyim."
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَنَا جَائِعٌ.",
+       "lang": "ar",
+       "why": {
+        "tr": "جَائِع = aç."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "مَرِيض = hasta."
+     }
+    },
+    {
+     "id": "trar.a1u4l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "tr": "\"Karnım ağrıyor.\" cümlesini kur."
+     },
+     "tiles": [
+      "يُؤْلِمُنِي",
+      "بَطْنِي",
+      "رَأْسِي"
+     ],
+     "answers": [
+      [
+       "بَطْنِي",
+       "يُؤْلِمُنِي"
+      ]
+     ],
+     "explanation": {
+      "tr": "بَطْن + ـِي + يُؤْلِمُنِي."
+     },
+     "stimulus": {
+      "text": "Karnım ağrıyor.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Doktora neren ağrıdığını anlat."
+   },
+   "prompts": [
+    {
+     "text": "أَنَا مَرِيضٌ. رَأْسِي يُؤْلِمُنِي وَعِنْدِي حُمَّى.",
+     "lang": "ar",
+     "translation": {
+      "tr": "Hastayım. Başım ağrıyor ve ateşim var."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden Arapçaya"
+   },
+   "exercises": [
+    {
+     "id": "trar.a1u4l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "ar",
+     "prompt": {
+      "tr": "Arapça yaz: \"hasta\" (erkek)"
+     },
+     "answers": [
+      "مَرِيضٌ",
+      "مريض",
+      "مَرِيض"
+     ],
+     "nearMisses": [
+      {
+       "answer": "مريضة",
+       "why": {
+        "tr": "Bu dişil biçim; eril: مَرِيضٌ."
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "مَرِيضٌ = hasta."
+     },
+     "stimulus": {
+      "text": "hasta",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Arapçadan Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "trar.a1u4l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "رَأْس",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "baş",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "بَطْن",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "karın",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "يَد",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "el",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "سِنّ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "diş",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "Vücut kelimeleri."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "trar.a1u4l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Başım ağrıyor.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "رَأْسِي يُؤْلِمُنِي.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "رَأْسُكَ يُؤْلِمُنِي.",
+       "lang": "ar",
+       "why": {
+        "tr": "ـكَ = senin."
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَنَا رَأْسِي.",
+       "lang": "ar",
+       "why": {
+        "tr": "Fiil eksik."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "رَأْسِي + يُؤْلِمُنِي."
+     }
+    },
+    {
+     "id": "trar.a1u4l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"مَرِيض\" ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hasta",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "iyi",
+       "lang": "tr",
+       "why": {
+        "tr": "O بِخَيْرٍ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "aç",
+       "lang": "tr",
+       "why": {
+        "tr": "O جَائِع."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "مَرِيض = hasta (Türkçe \"maraz\")."
+     }
+    },
+    {
+     "id": "trar.a1u4l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "Bir kadın \"Hastayım\" derken أَنَا مَرِيضَةٌ der."
+     },
+     "answer": true,
+     "explanation": {
+      "tr": "Doğru: dişil ة eklenir."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "… ـِي يُؤْلِمُنِي = …-m ağrıyor"
+    },
+    {
+     "tr": "أَنَا مَرِيضٌ / مَرِيضَةٌ · عِنْدِي حُمَّى"
+    }
+   ]
+  }
+ ]
+}

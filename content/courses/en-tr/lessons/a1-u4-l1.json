@@ -1,0 +1,547 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.u4.l1",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Başım ağrıyor: aches"
+ },
+ "objective": {
+  "en": "Saying where it hurts: Başım ağrıyor (my head hurts), Karnım ağrıyor, Hastayım (I'm ill)."
+ },
+ "outcomes": [
+  {
+   "en": "I can say Başım ağrıyor."
+  },
+  {
+   "en": "I can say Hastayım."
+  },
+  {
+   "en": "I know body words: baş, karın, el, diş."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.a1.u3.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.a1.bas",
+  "tr.a1.karin",
+  "tr.a1.agrimak",
+  "tr.a1.hasta"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 thematic unit (health) written from scratch with English explanations; to be checked by a Turkish teacher (ağrıyor / ağrım var, Geçmiş olsun usage)."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Possessive suffix -(ı)m = my: adım (my name), annem (my mother)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Where does it hurt?"
+   },
+   "paragraphs": [
+    {
+     "en": "\"My head hurts\": Başım ağrıyor. baş (head) + -ım (my) + ağrıyor (is hurting). \"My\" is a suffix on the noun, and the vowel follows harmony: başım, elim, dişim."
+    },
+    {
+     "en": "Other places: Karnım ağrıyor (my stomach hurts), Elim ağrıyor (my hand hurts), Dişim ağrıyor (my tooth hurts). The verb ağrıyor stays the same."
+    },
+    {
+     "en": "Being ill: Hastayım (I'm ill) — hasta (ill) + -yım (I am). Fever: Ateşim var (I have a fever; ateş also means \"fire\")."
+    }
+   ],
+   "callout": {
+    "en": "Başım ağrıyor = My head hurts · Hastayım = I'm ill"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.a1.bas"
+    },
+    {
+     "entryId": "tr.a1.karin"
+    },
+    {
+     "entryId": "tr.a1.agrimak"
+    },
+    {
+     "entryId": "tr.a1.hasta"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "entr.a1u4l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Başım"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ağrıyor."
+      }
+     ],
+     "translations": {
+      "en": "My head hurts."
+     }
+    },
+    {
+     "id": "entr.a1u4l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hastayım,"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ateşim"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "var."
+      }
+     ],
+     "translations": {
+      "en": "I'm ill, I have a fever."
+     },
+     "note": {
+      "en": "var = there is / I have."
+     }
+    },
+    {
+     "id": "entr.a1u4l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Karnın"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ağrıyor"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "mu?"
+      }
+     ],
+     "translations": {
+      "en": "Does your stomach hurt?"
+     },
+     "note": {
+      "en": "-ın = your; mu = question."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u4l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Başım ağrıyor.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Başım ağrıyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Karnım ağrıyor.",
+       "lang": "tr",
+       "why": {
+        "en": "karın = stomach."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Elim ağrıyor.",
+       "lang": "tr",
+       "why": {
+        "en": "el = hand."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "baş = head."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u4l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"I'm ill.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hastayım.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "İyiyim.",
+       "lang": "tr",
+       "why": {
+        "en": "iyi = fine."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Açım.",
+       "lang": "tr",
+       "why": {
+        "en": "aç = hungry."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "hasta + -yım."
+     }
+    },
+    {
+     "id": "entr.a1u4l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build \"My stomach hurts.\""
+     },
+     "tiles": [
+      "ağrıyor",
+      "Karnım",
+      "Başım"
+     ],
+     "answers": [
+      [
+       "Karnım",
+       "ağrıyor"
+      ]
+     ],
+     "explanation": {
+      "en": "karn-ım + ağrıyor."
+     },
+     "stimulus": {
+      "text": "My stomach hurts.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Tell the doctor where it hurts."
+   },
+   "prompts": [
+    {
+     "text": "Hastayım. Başım ağrıyor ve ateşim var.",
+     "lang": "tr",
+     "translation": {
+      "en": "I'm ill. My head hurts and I have a fever."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u4l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: \"I'm ill.\""
+     },
+     "answers": [
+      "Hastayım.",
+      "Hastayım"
+     ],
+     "nearMisses": [
+      {
+       "answer": "Hasta.",
+       "why": {
+        "en": "Add -yım (I am): Hastayım."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "hasta + -yım."
+     },
+     "stimulus": {
+      "text": "I'm ill.",
+      "lang": "en"
+     },
+     "keyboard": [
+      "ı"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u4l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "baş",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "head",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "karın",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "stomach",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "el",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "hand",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "diş",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "tooth",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Body words."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.a1u4l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"My head hurts.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Başım ağrıyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Başın ağrıyor.",
+       "lang": "tr",
+       "why": {
+        "en": "-ın = your."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Baş ağrıyor.",
+       "lang": "tr",
+       "why": {
+        "en": "-ım (my) is missing."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "baş + -ım + ağrıyor."
+     }
+    },
+    {
+     "id": "entr.a1u4l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "What does \"ateş\" mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "fever; fire",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "pain",
+       "lang": "en",
+       "why": {
+        "en": "That is ağrı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "medicine",
+       "lang": "en",
+       "why": {
+        "en": "That is ilaç."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ateş = fever, fire."
+     }
+    },
+    {
+     "id": "entr.a1u4l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In Turkish, \"my\" is a suffix on the noun: başım = my head."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: baş + -ım."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "…-(ı)m ağrıyor = my … hurts"
+    },
+    {
+     "en": "Hastayım · Ateşim var"
+    }
+   ]
+  }
+ ]
+}
