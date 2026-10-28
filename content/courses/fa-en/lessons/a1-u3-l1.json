@@ -1,0 +1,604 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-en.a1.u3.l1",
+ "courseId": "fa-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "fa": "Where is…? پرسیدن راه"
+ },
+ "objective": {
+  "fa": "پرسیدن جای یک مکان و فهمیدن نشانی: Where is …?، Go straight on، on the left / on the right، near / far."
+ },
+ "outcomes": [
+  {
+   "fa": "می‌پرسم: Excuse me, where is the hospital?"
+  },
+  {
+   "fa": "straight on، left و right را می‌فهمم."
+  },
+  {
+   "fa": "پاسخ‌های It's near / It's far را می‌فهمم."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "fa-en.a1.u2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.a1.right",
+  "en.a1.left",
+  "en.a1.straight",
+  "en.a1.near"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 ünite 3 (Şehirde) tr-en'den fa açıklamalarla uyarlandı; açıklamalar anadili öğretmenince, hedef dil içeriği bir en öğretmenince gözden geçirilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های پیش"
+   },
+   "points": [
+    {
+     "fa": "واژه‌های پرسشی در آغاز: where (کجا)، when، why."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "پرسیدن راه"
+   },
+   "paragraphs": [
+    {
+     "fa": "آغاز مؤدبانه: Excuse me (ببخشید). برای پرسیدن: Where is …? (… کجاست؟): Excuse me, where is the hospital? واژهٔ پرسشی در آغاز و فعل (is) بلافاصله پس از آن می‌آید — برعکس فارسی."
+    },
+    {
+     "fa": "جهت‌ها: straight on (مستقیم)، left (چپ)، right (راست). «سمت چپ» = on the left، «سمت راست» = on the right. امر: Go straight on (مستقیم بروید)، Turn left (بپیچید به چپ)."
+    },
+    {
+     "fa": "فاصله: It's near (نزدیک است)، It's far (دور است). تشکر: Thank you! — You're welcome (خواهش می‌کنم)."
+    }
+   ],
+   "callout": {
+    "fa": "Where is …? = … کجاست؟ · on the left / on the right = سمت چپ / راست"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌ها"
+   },
+   "words": [
+    {
+     "entryId": "en.a1.right"
+    },
+    {
+     "entryId": "en.a1.left"
+    },
+    {
+     "entryId": "en.a1.straight"
+    },
+    {
+     "entryId": "en.a1.near"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه‌ها"
+   },
+   "sentences": [
+    {
+     "id": "tren.a1u3l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Excuse"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "me,"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "where"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "hospital?"
+      }
+     ],
+     "translations": {
+      "fa": "ببخشید، بیمارستان کجاست؟"
+     }
+    },
+    {
+     "id": "tren.a1u3l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Go"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "straight"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "on,"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "then"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "turn"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "left."
+      }
+     ],
+     "translations": {
+      "fa": "مستقیم بروید، بعد بپیچید به چپ."
+     },
+     "note": {
+      "fa": "then = بعد، سپس."
+     }
+    },
+    {
+     "id": "tren.a1u3l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "It"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "isn't"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "far,"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "it's"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "near."
+      }
+     ],
+     "translations": {
+      "fa": "دور نیست، نزدیک است."
+     },
+     "note": {
+      "fa": "isn't = is not (نیست)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u3l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام جمله؟"
+     },
+     "audio": {
+      "text": "on the left",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "on the left",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "on the right",
+       "lang": "en",
+       "why": {
+        "fa": "right = راست."
+       }
+      },
+      {
+       "id": "c",
+       "text": "straight on",
+       "lang": "en",
+       "why": {
+        "fa": "این «مستقیم» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "left = چپ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u3l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«سمت راست» چطور گفته می‌شود؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "on the right",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "on the left",
+       "lang": "en",
+       "why": {
+        "fa": "left = چپ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "straight on",
+       "lang": "en",
+       "why": {
+        "fa": "straight on = مستقیم."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "on the + right."
+     }
+    },
+    {
+     "id": "tren.a1u3l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "fa": "جملهٔ «مدرسه کجاست؟» را بساز."
+     },
+     "tiles": [
+      "the",
+      "Where",
+      "school",
+      "is",
+      "far"
+     ],
+     "answers": [
+      [
+       "Where",
+       "is",
+       "the",
+       "school"
+      ]
+     ],
+     "explanation": {
+      "fa": "Where + is + اسم."
+     },
+     "stimulus": {
+      "text": "مدرسه کجاست؟",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار"
+   },
+   "intro": {
+    "fa": "مؤدبانه از رهگذری راه را بپرس و تشکر کن."
+   },
+   "prompts": [
+    {
+     "text": "Excuse me, where is the shop? Thank you!",
+     "lang": "en",
+     "translation": {
+      "fa": "ببخشید، مغازه کجاست؟ ممنون!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به انگلیسی"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u3l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "fa": "به انگلیسی بنویس: «دور نیست.»"
+     },
+     "answers": [
+      "It isn't far.",
+      "It is not far.",
+      "It's not far.",
+      "It isn't far"
+     ],
+     "nearMisses": [
+      {
+       "answer": "It is far.",
+       "why": {
+        "fa": "این «دور است» است؛ منفی: isn't."
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "It + isn't + far."
+     },
+     "stimulus": {
+      "text": "دور نیست.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از انگلیسی به فارسی"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u3l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جور کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "left",
+        "lang": "en"
+       },
+       "right": {
+        "text": "چپ",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "right",
+        "lang": "en"
+       },
+       "right": {
+        "text": "راست",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "straight on",
+        "lang": "en"
+       },
+       "right": {
+        "text": "مستقیم",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "near",
+        "lang": "en"
+       },
+       "right": {
+        "text": "نزدیک",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "جهت‌ها و فاصله."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.a1u3l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«بیمارستان کجاست؟»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Where is the hospital?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Where the hospital is?",
+       "lang": "en",
+       "why": {
+        "fa": "در پرسش is جلو می‌آید."
+       }
+      },
+      {
+       "id": "c",
+       "text": "What is the hospital?",
+       "lang": "en",
+       "why": {
+        "fa": "what = چه."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "Where + is + …?"
+     }
+    },
+    {
+     "id": "tren.a1u3l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«far» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دور",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نزدیک",
+       "lang": "fa",
+       "why": {
+        "fa": "آن near است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "راست",
+       "lang": "fa",
+       "why": {
+        "fa": "آن right است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "far = دور."
+     }
+    },
+    {
+     "id": "tren.a1u3l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست یا نادرست؟"
+     },
+     "statement": {
+      "fa": "در انگلیسی «right» هم «راست (سمت)» و هم «درست» معنا می‌دهد."
+     },
+     "answer": true,
+     "explanation": {
+      "fa": "درست: turn right (بپیچ به راست)، you're right (حق با توست) — درست مثل «راست» فارسی."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "Excuse me, where is …?"
+    },
+    {
+     "fa": "straight on · on the left / right · near / far"
+    }
+   ]
+  }
+ ]
+}

@@ -137,6 +137,7 @@ try {
     const pre = PRERENDERED[lang];
     const preWavs = pre ? prerenderedWavs(lang) : new Map<string, string>();
     let preMissing = 0;
+    const missingTexts: string[] = [];
     const nabra = lang === 'ar' && nabraDir && piperBin ? NABRA : undefined;
     const piper = pre || nabra ? undefined : piperFor(lang);
     const voiceId = pre ? pre.voice : nabra ? nabra.voice : piper ? `piper:${piper.model}` : `espeak-${espeakVersion}:${VOICES[lang]}`;
@@ -152,7 +153,7 @@ try {
       const out = join(publicDir, file);
       if (!existsSync(out) && pre) {
         const wav = preWavs.get(text);
-        if (!wav) { preMissing++; continue; }
+        if (!wav) { preMissing++; missingTexts.push(text); continue; }
         execFileSync('lame', ['--quiet', '-m', 'm', '-b', '48', '--resample', '22.05', wav, out]);
       } else if (!existsSync(out)) {
         const wav = join(tmp, `${hash}.wav`);
@@ -199,6 +200,7 @@ try {
     const used = new Set(assets.map((a) => a.file.split('/')[1]));
     const stale = readdirSync(dir).filter((f) => f.endsWith('.mp3') && !used.has(f));
     stale.forEach((f) => unlinkSync(join(dir, f)));
+    if (missingTexts.length && process.env.MISSING_OUT) writeFileSync(join(process.env.MISSING_OUT, `${lang}.missing.json`), JSON.stringify(missingTexts, null, 1));
     console.log(`${lang}: ${assets.length} ses (${voiceId})${stale.length ? `, ${stale.length} eski dosya silindi` : ''}${preMissing ? `, ${preMissing} metnin önceden üretilmiş sesi yok` : ''}`);
   }
 } finally {

@@ -261,7 +261,8 @@
 - a1.u3 Şehirde İngilizce açıklamalı 4 kursa uyarlandı (en-kmr, en-ar, en-fa, en-ckb) ve Türkçe hedef için en-tr'ye sıfırdan yazıldı (tr sözlüğe 8 kayıt): 10 ders.
 - a1.u3 Şehirde 7 kursa daha uyarlandı: Türkçe hedefli kmr-tr, ckb-tr, ar-tr, fa-tr (en-tr'den) ve Kurmancî hedefli ckb-kmr, ar-kmr, fa-kmr (tr-kmr'den): 14 ders.
 - a1.u3 Şehirde Arapça ve Farsça hedefli 6 kursa daha uyarlandı (kmr-ar, ckb-ar, fa-ar, kmr-fa, ckb-fa, ar-fa): 12 ders.
-- Sıradaki: a1.u3'ü kalan 7 kursa uyarlamak (Soranî hedefli kmr-ckb, ar-ckb, fa-ckb; İngilizce hedefli kmr-en, ckb-en, ar-en, fa-en ← tr-en) (`extract_adapt.py tr-X DST tr a1-u3` + `build_adapt.py … a1-u3`; course.json'a `add_unit`); sonra A2'ye ikinci dilbilgisi birimi (geçmişin sürekli/hikâye biçimleri) ve A1 sağlık ünitesi ve kelime dersleriyle derinleştirmek; Kurmancî/Soranî için B2+ kaynak arayışı; Kurmancî/Soranî için B2+ kaynak arayışı.
+- a1.u3 Şehirde Soranî ve İngilizce hedefli 7 kursa daha uyarlandı: **30 kursun hepsinde artık A1 Şehirde ünitesi var.**
+- Sıradaki: A2'ye ikinci dilbilgisi birimi (geçmişin sürekli/hikâye biçimleri), A1 sağlık ünitesi; yeni Soranî metinler için Aran sesiyle ek ses üretimi; Kurmancî/Soranî için B2+ kaynak arayışı; masaüstü sürüm derlemesi.
 
 
 ## Sıradaki adaylar

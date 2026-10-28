@@ -1,0 +1,626 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-en.a1.u3.l2",
+ "courseId": "ckb-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ckb": "How much is it? کڕین"
+ },
+ "objective": {
+  "ckb": "کڕین: I'd like to buy this (دەمەوێت ئەمە بکڕم)، How much is this?، expensive (گران)، cheap (هەرزان)."
+ },
+ "outcomes": [
+  {
+   "ckb": "دەڵێم: I'd like to buy this."
+  },
+  {
+   "ckb": "نرخ دەپرسم: How much is this?"
+  },
+  {
+   "ckb": "دەڵێم: It's too expensive! / Do you have a cheaper one?"
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "ckb-en.a1.u3.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.a1.buy",
+  "en.a1.expensive",
+  "en.a1.cheap",
+  "en.a1.shop"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 ünite 3 (Şehirde) tr-en'den ckb açıklamalarla uyarlandı; açıklamalar anadili öğretmenince, hedef dil içeriği bir en öğretmenince gözden geçirilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "I want … (دەمەوێت)؛ How much? (بە چەند؟)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "لە دوکاندا"
+   },
+   "paragraphs": [
+    {
+     "ckb": "کڕین: buy. داواکاریی بەڕێز: I'd like to buy this (دەمەوێت ئەمە بکڕم) — I'd like = I would like، لە «I want» بەڕێزترە."
+    },
+    {
+     "ckb": "نرخ: How much is this? (ئەمە بە چەندە؟) وەڵام: It's ten pounds / ten dollars. ئەگەر گران بوو: It's too expensive! (زۆر گرانە!) بۆ هەرزانتر: Do you have a cheaper one? (هەرزانترت هەیە؟)"
+    },
+    {
+     "ckb": "shop (بەریتانیا) = store (ئەمریکا) = دوکان. too = زیاد لە پێویست: too expensive."
+    }
+   ],
+   "callout": {
+    "ckb": "How much is this? = ئەمە بە چەندە؟ · expensive = گران · cheap = هەرزان"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان"
+   },
+   "words": [
+    {
+     "entryId": "en.a1.buy"
+    },
+    {
+     "entryId": "en.a1.expensive"
+    },
+    {
+     "entryId": "en.a1.cheap"
+    },
+    {
+     "entryId": "en.a1.shop"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "نموونەکان"
+   },
+   "sentences": [
+    {
+     "id": "tren.a1u3l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I'd"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "like"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "to"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "buy"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "this."
+      }
+     ],
+     "translations": {
+      "ckb": "دەمەوێت ئەمە بکڕم."
+     },
+     "note": {
+      "ckb": "I'd like = I would like (بەڕێز)."
+     }
+    },
+    {
+     "id": "tren.a1u3l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "How"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "much"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "this?"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "—"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "It's"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ten"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "pounds."
+      }
+     ],
+     "translations": {
+      "ckb": "ئەمە بە چەندە؟ — دە پاوەند."
+     }
+    },
+    {
+     "id": "tren.a1u3l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "It's"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "too"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "expensive!"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "Do"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "you"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "have"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "a"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "cheaper"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "one?"
+      }
+     ],
+     "translations": {
+      "ckb": "زۆر گرانە! هەرزانترت هەیە؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u3l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام ڕستەیە؟"
+     },
+     "audio": {
+      "text": "It's too expensive!",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "It's too expensive!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "It's very cheap!",
+       "lang": "en",
+       "why": {
+        "ckb": "cheap = هەرزان."
+       }
+      },
+      {
+       "id": "c",
+       "text": "It's very good!",
+       "lang": "en",
+       "why": {
+        "ckb": "good = باش."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "expensive = گران."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u3l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«ئەمە بە چەندە؟»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "How much is this?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "What is this?",
+       "lang": "en",
+       "why": {
+        "ckb": "ئەمە «ئەمە چییە؟»ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Where is this?",
+       "lang": "en",
+       "why": {
+        "ckb": "ئەمە «ئەمە لە کوێیە؟»ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "How much = بە چەند."
+     }
+    },
+    {
+     "id": "tren.a1u3l2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ckb": "ڕستەی «دەمەوێت ئەمە بکڕم.» دروست بکە."
+     },
+     "tiles": [
+      "this",
+      "I'd like",
+      "to buy",
+      "bought"
+     ],
+     "answers": [
+      [
+       "I'd like",
+       "to buy",
+       "this"
+      ]
+     ],
+     "explanation": {
+      "ckb": "I'd like + to + کردار."
+     },
+     "stimulus": {
+      "text": "دەمەوێت ئەمە بکڕم.",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "لە دوکاندا نرخی شتێک بپرسە و سەودا بکە."
+   },
+   "prompts": [
+    {
+     "text": "How much is this? It's too expensive! Do you have a cheaper one?",
+     "lang": "en",
+     "translation": {
+      "ckb": "ئەمە بە چەندە؟ زۆر گرانە! هەرزانترت هەیە؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە سۆرانییەوە بۆ ئینگلیزی"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u3l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ckb": "بە ئینگلیزی بنووسە: «هەرزان»"
+     },
+     "answers": [
+      "cheap"
+     ],
+     "nearMisses": [
+      {
+       "answer": "chip",
+       "why": {
+        "ckb": "chip = چیپس/چیپ؛ هەرزان: cheap."
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "cheap = هەرزان."
+     },
+     "stimulus": {
+      "text": "هەرزان",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە ئینگلیزییەوە بۆ سۆرانی"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u3l2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "expensive",
+        "lang": "en"
+       },
+       "right": {
+        "text": "گران",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "cheap",
+        "lang": "en"
+       },
+       "right": {
+        "text": "هەرزان",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "shop",
+        "lang": "en"
+       },
+       "right": {
+        "text": "دوکان",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "buy",
+        "lang": "en"
+       },
+       "right": {
+        "text": "کڕین",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "وشەکانی کڕین."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.a1u3l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«زۆر گرانە!»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "It's too expensive!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "It's too cheap!",
+       "lang": "en",
+       "why": {
+        "ckb": "cheap = هەرزان."
+       }
+      },
+      {
+       "id": "c",
+       "text": "It's how much!",
+       "lang": "en",
+       "why": {
+        "ckb": "how much = بە چەند."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "too + expensive."
+     }
+    },
+    {
+     "id": "tren.a1u3l2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«Do you have a cheaper one?» چ واتایەکی هەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هەرزانترت هەیە؟",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ئەمە بە چەندە؟",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەوە How much is this? ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "زۆر گرانە!",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەوە It's too expensive! ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "cheaper one = هەرزانترەکە."
+     }
+    },
+    {
+     "id": "tren.a1u3l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟"
+     },
+     "statement": {
+      "ckb": "«I'd like» شێوەیەکی بەڕێزی داواکارییە (I would like)."
+     },
+     "answer": true,
+     "explanation": {
+      "ckb": "ڕاستە: I'd like = I would like."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە"
+   },
+   "points": [
+    {
+     "ckb": "I'd like to buy this · How much is this?"
+    },
+    {
+     "ckb": "expensive ↔ cheap · Do you have a cheaper one?"
+    }
+   ]
+  }
+ ]
+}
