@@ -1,0 +1,553 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a2.g1.l1",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "tr": "Can, must: -ebilmek ve -meli"
+ },
+ "objective": {
+  "tr": "Yetenek ve zorunluluk: I can go (gidebilirim), I can't go (gidemem), I must go (gitmeliyim); can ve must'tan sonra fiil yalın gelir."
+ },
+ "outcomes": [
+  {
+   "tr": "I can speak English derim."
+  },
+  {
+   "tr": "I must go derim."
+  },
+  {
+   "tr": "can't (yapamam) olumsuzunu kullanırım."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-en.a1.g1.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.a2.can",
+  "en.a2.must",
+  "en.a2.speak"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "İngilizce A2 dilbilgisi (can/must, karşılaştırma) sıfırdan yazıldı; bir İngilizce öğretmenince gözden geçirilmeli (must / have to farkı yalnızca anıldı)."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Gelecek: I will go (gideceğim) — will'den sonra da fiil yalın."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yapabilmek ve gerekmek"
+   },
+   "paragraphs": [
+    {
+     "tr": "Türkçede yetenek fiile eklenir (gid-ebil-ir-im). İngilizcede ayrı bir yardımcı fiil vardır: can + yalın fiil: I can go (gidebilirim), you can speak (konuşabilirsin). can hiç değişmez: he can (o yapabilir), \"he cans\" denmez; fiile -s de gelmez: he can speak."
+    },
+    {
+     "tr": "Olumsuz: can't (cannot): I can't go (gidemem). Zorunluluk için must + yalın fiil: I must go (gitmeliyim), you must study (ders çalışmalısın). Konuşmada sıkça have to da kullanılır: I have to go."
+    },
+    {
+     "tr": "Zorunluluğun olumsuzu: mustn't (must not): You mustn't go (gitmemelisin, yasak). Dikkat: don't have to \"gerek yok\" demektir, \"yasak\" değil."
+    }
+   ],
+   "callout": {
+    "tr": "I can go = gidebilirim · I must go = gitmeliyim"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.a2.can"
+    },
+    {
+     "entryId": "en.a2.must"
+    },
+    {
+     "entryId": "en.a2.speak"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "tren.a2g1l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "can"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "speak"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "English."
+      }
+     ],
+     "translations": {
+      "tr": "İngilizce konuşabilirim."
+     }
+    },
+    {
+     "id": "tren.a2g1l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "can't"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "come."
+      }
+     ],
+     "translations": {
+      "tr": "Gelemem."
+     },
+     "note": {
+      "tr": "can't = cannot."
+     }
+    },
+    {
+     "id": "tren.a2g1l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "We"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "must"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "go."
+      }
+     ],
+     "translations": {
+      "tr": "Gitmeliyiz."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "tren.a2g1l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi cümle?"
+     },
+     "audio": {
+      "text": "I can't go.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I can't go.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I can go.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu olumlu: gidebilirim."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I must go.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu \"gitmeliyim\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "can't = yapamam."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "tren.a2g1l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Okuyabilirsin.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "You can read.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "You can to read.",
+       "lang": "en",
+       "why": {
+        "tr": "can'ten sonra to gelmez."
+       }
+      },
+      {
+       "id": "c",
+       "text": "You cans read.",
+       "lang": "en",
+       "why": {
+        "tr": "can değişmez."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "can + yalın fiil."
+     }
+    },
+    {
+     "id": "tren.a2g1l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "\"Gitmeliyim.\" cümlesini kur."
+     },
+     "tiles": [
+      "go",
+      "must",
+      "I",
+      "to"
+     ],
+     "answers": [
+      [
+       "I",
+       "must",
+       "go"
+      ]
+     ],
+     "explanation": {
+      "tr": "must + yalın fiil (to yok)."
+     },
+     "stimulus": {
+      "text": "Gitmeliyim.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Yapabildiğin ve yapman gereken iki şeyi söyle."
+   },
+   "prompts": [
+    {
+     "text": "I can read English. I must study every day.",
+     "lang": "en",
+     "translation": {
+      "tr": "İngilizce okuyabilirim. Her gün ders çalışmalıyım."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden İngilizceye"
+   },
+   "exercises": [
+    {
+     "id": "tren.a2g1l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: \"Gelemem.\""
+     },
+     "answers": [
+      "I can't come.",
+      "I cannot come.",
+      "I can not come.",
+      "I can't come"
+     ],
+     "nearMisses": [
+      {
+       "answer": "I can't to come.",
+       "why": {
+        "tr": "can'tten sonra to gelmez."
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "I + can't + come."
+     },
+     "stimulus": {
+      "text": "Gelemem.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizceden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "tren.a2g1l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "I can",
+        "lang": "en"
+       },
+       "right": {
+        "text": "yapabilirim",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "I can't",
+        "lang": "en"
+       },
+       "right": {
+        "text": "yapamam",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "I must",
+        "lang": "en"
+       },
+       "right": {
+        "text": "-meliyim",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "you can",
+        "lang": "en"
+       },
+       "right": {
+        "text": "yapabilirsin",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "can ve must."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.a2g1l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Konuşmalıyız.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "We must speak.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "We must to speak.",
+       "lang": "en",
+       "why": {
+        "tr": "must'tan sonra to gelmez."
+       }
+      },
+      {
+       "id": "c",
+       "text": "We musts speak.",
+       "lang": "en",
+       "why": {
+        "tr": "must değişmez."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "We must speak."
+     }
+    },
+    {
+     "id": "tren.a2g1l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"I can't\" ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yapamam",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yapmalıyım",
+       "lang": "tr",
+       "why": {
+        "tr": "O I must."
+       }
+      },
+      {
+       "id": "c",
+       "text": "yapacağım",
+       "lang": "tr",
+       "why": {
+        "tr": "O I will."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "can + not."
+     }
+    },
+    {
+     "id": "tren.a2g1l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "İngilizcede \"he\" ile can, cans olur (he cans)."
+     },
+     "answer": false,
+     "explanation": {
+      "tr": "Yanlış: can hiç değişmez — he can."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "can / can't + yalın fiil"
+    },
+    {
+     "tr": "must + yalın fiil · mustn't = -memeli (yasak)"
+    }
+   ]
+  }
+ ]
+}

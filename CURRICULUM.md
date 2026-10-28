@@ -110,6 +110,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 Dilbilgisi · Gelecek, emir, soru | ayrı gelecek eki yok (سبەینێ دەچم), دەمەوێت بچم; بـ + kök, وەرە, -ن çoğul, مە- olumsuz; کێ، لە کوێ، کەی، بۆچی، چۆن | |
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1–B1 resimli hikâyeler (`*.sbc.s<no>`) | Storybooks Canada (African Storybook): 40 hikâye, sayfa sayfa metin + karşılığı; Arapça hedefte gönüllü anadili kaydı, diğerlerinde yapay ses (Soranîde ses yok) | taslak (needs_native_review) |
+| | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma: دەتوانم / دەبێت + istek kipi; لە … -تر, -ترین | taslak (needs_native_review) |
 | Arapça → İngilizce | 1. P, B, F, V | yazı yönü, büyük/küçük harf, p≠b, v≠f | |
 | | 2. Kısa ünlüler | pen/pin, bed/bad; u = /ʌ/; c = k | |
 | | 3. th, sh, ch | th = ث/ذ, sh = ش, ch; h r l w y k; sıfat isimden önce | |
@@ -145,6 +146,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 Dilbilgisi · Gelecek, emir, soru | سَـ/سَوْفَ + muzari, لَنْ; اُكْتُبْ (erkek/kadın/çoğul), لا تَفْعَلْ; هَلْ ve soru kelimeleri başta, مَا / مَاذَا | |
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1–B1 resimli hikâyeler (`*.sbc.s<no>`) | Storybooks Canada (African Storybook): 40 hikâye, sayfa sayfa metin + karşılığı; Arapça hedefte gönüllü anadili kaydı, diğerlerinde yapay ses (Soranîde ses yok) | taslak (needs_native_review) |
+| | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma: أَسْتَطِيعُ أَنْ / يَجِبُ أَنْ (+ mansub muzari); أَفْعَلُ مِنْ, الْأَفْعَلُ | taslak (needs_native_review) |
 | Türkçe → Farsça | 1. Tanıdık kelimeler | yazılmayan kısa ünlüler; پ; â niteliği; **abdest = âb + dast** | |
 | | 2. چ ژ گ ve ilk cümle | Farsça ک/ی; sondaki ه = e; این ... است; Nevruz, mert, gül | |
 | | 3. Aynı sesi yazan harfler | s: ث س ص, z: ذ ز ض ظ, t: ت ط, h: ح ه, ğ: غ ق; ج خ ع ف; can, aşk, hamam | **32/32** |
@@ -162,6 +164,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 Dilbilgisi · Gelecek, emir, soru | خواهم + geçmiş kök (نخواهم رفت), konuşmada فردا می‌روم; بـ + şimdiki kök, -ید kibar, نـ olumsuz, بفرمایید; آیا, کی ki/key | |
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1–B1 resimli hikâyeler (`*.sbc.s<no>`) | Storybooks Canada (African Storybook): 40 hikâye, sayfa sayfa metin + karşılığı; Arapça hedefte gönüllü anadili kaydı, diğerlerinde yapay ses (Soranîde ses yok) | taslak (needs_native_review) |
+| | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma: می‌توانم / باید + istek kipi; -تر از, -ترین (isimden önce); خوب → بهتر | taslak (needs_native_review) |
 
 | İngilizce → Kurmancî | 3. The ezafe | roja baş, bavê min, diya min | |
 | | Unit 3 · 1. Family and colours | diya min, xwişka min; sêva sor / Sêv sor e | |
@@ -208,6 +211,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 Grammar · Future, commands, questions | no future marker; b- imperative, wara irregular, -n plural, ma- negative; question words, âyâ | |
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1–B1 resimli hikâyeler (`*.sbc.s<no>`) | Storybooks Canada (African Storybook): 40 hikâye, sayfa sayfa metin + karşılığı; Arapça hedefte gönüllü anadili kaydı, diğerlerinde yapay ses (Soranîde ses yok) | taslak (needs_native_review) |
+| | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma: دەتوانم / دەبێت; لە … -تر, -ترین (İngilizce açıklamalı) | taslak (needs_native_review) |
 | İngilizce → Arapça | 1–4 | harekeler; ج ح خ / د ذ ر ز (ذ = 'this'); kalın sesler; hemze, ة, güneş/ay harfleri (algebra, as-salāmu ʿalaykum) | **33/33** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | ḥāluka/ḥāluki; call-and-reply greetings; ٠–٩ and 'Arabic numerals'; plural after 3–10, dual -āni | |
 | | Unit 2 · 3. Introductions | mā smuka/smuki? — ismī ...; no 'am/is' in the present (anā ṭālibun); m/f nouns | |
@@ -222,6 +226,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 Grammar · Future, commands, questions | sa-/sawfa + present, lan; imperative m/f/pl, lā taf‘al; hal + question words first | |
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1–B1 resimli hikâyeler (`*.sbc.s<no>`) | Storybooks Canada (African Storybook): 40 hikâye, sayfa sayfa metin + karşılığı; Arapça hedefte gönüllü anadili kaydı, diğerlerinde yapay ses (Soranîde ses yok) | taslak (needs_native_review) |
+| | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma: أَسْتَطِيعُ أَنْ / يَجِبُ أَنْ; أَفْعَلُ مِنْ, الْأَفْعَلُ (İngilizce açıklamalı) | taslak (needs_native_review) |
 | İngilizce → Farsça | 1–3 | yazılmayan kısa ünlüler, pajamas; چ ژ گ, شاه/checkmate, bazaar; aynı sesi yazan harfler | **32/32** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | خوب-م ↔ 'I am'; noun-first greetings; haft ~ hepta, dah ~ decem; ۱–۱۰ | |
 | | Unit 2 · 3. Introductions | اسم شما چیست؟ — اسم من ... است; ezafe esm-e man; verb last; شما/تو | |
@@ -236,6 +241,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 Grammar · Future, commands, questions | khâham + past stem; be- imperative, -id polite, na- negative; intonation / âyâ | |
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1–B1 resimli hikâyeler (`*.sbc.s<no>`) | Storybooks Canada (African Storybook): 40 hikâye, sayfa sayfa metin + karşılığı; Arapça hedefte gönüllü anadili kaydı, diğerlerinde yapay ses (Soranîde ses yok) | taslak (needs_native_review) |
+| | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma: می‌توانم / باید; -تر از, -ترین (İngilizce açıklamalı) | taslak (needs_native_review) |
 | Arapça → Türkçe | Ünite 1 · 1. Sekiz ünlü ve özel harfler | ünlüler yazılır (Arapçada 3 kısa hareke yazılmaz); **p ≠ b, v ≠ f**; ç = تش, c = ج, ş = ش, g = Mısır cimi, ğ; çay = شاي | |
 | | Ünite 1 · 2. Tanıdık harfler ve Arapça kökenli kelimeler | ح/خ → h, ق → k, ص → s, ط → t, ع düşer (حساب → hesap, ساعة → saat); -lar/-ler | **29/29** |
 | | Ünite 2 · 1. Selamlaşma | Merhaba, Selamünaleyküm, teşekkür (تشكّر); **nasılsın cinsiyetsiz**; Hoş geldin — Hoş bulduk; Hoşça kal (giden) / Güle güle (kalan) | |
@@ -299,6 +305,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 · geniş zaman, geçmiş zaman | he works (-s), don't/doesn't; worked / went, didn't + yalın fiil | |
 | | A1 · gelecek, emir, sorular | will / going to, won't; Sit down! Don't …! Let's …; Do/Does/Did …?, Where do you …? | |
 | | A1–B1 cümle pratiği, A1–B2 hikâyeler | Tatoeba (60 ders), LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
+| | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma: can / must + yalın fiil; -er / more … than, the -est; good → better → best | taslak (needs_native_review) |
 | Kurmancî → İngilizce | Unit 1 · Tîp û deng (4 ders) | navê tîpê ≠ deng; j = c ya kurmancî, c = k/s, x = "ks", qu = "kw"; w/y wek kurmancî; sh = ş, ch = ç, th nû; i ≈ i ya kurmancî, ee ≈ î, oo ≈ û | **26/26** |
 | | Unit 2–5 · Silav, nasîn, hejmar, malbat, reng, xwarin, kafe, roj, saet | navê min → my name (îzafe berevajî); kumê sor → a red hat; -ek → a/an (berî navdêrê); Ez birçî me = I'm hungry; sê û nîv → half past three | |
 | | A1 · dema niha, borî, bê, fermanî, pirs | di- → -s/don't; ergatîv tune (Min nan xwar → I ate bread); Ez ê biçim ≈ I will go; Rûne!/Rûnin! → Sit down!; do-support | |

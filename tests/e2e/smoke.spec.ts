@@ -7,6 +7,8 @@ test('ilk açılış: dil seçimi → kurs → öğrenme haritası; hiçbir dı�
 
   await onboard(page, { ui: 'Türkçe', name: 'Ali', native: 'Türkçe', target: 'Kurmancî' });
   await expect(page.getByRole('heading', { level: 1, name: 'Türkçe üzerinden Kurmancî' })).toBeVisible();
+  // Dersler kurs açılınca yüklenir: önce harita gelsin
+  await expect(page.locator('.lesson-link.available').first()).toBeVisible();
   // İnceleme modu varsayılan olarak açık: hiçbir ders kilitli değil
   await expect(page.locator('.lesson-link.locked')).toHaveCount(0);
   expect(await page.locator('.lesson-link.available').count()).toBeGreaterThan(1);
