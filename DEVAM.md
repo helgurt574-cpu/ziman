@@ -265,7 +265,8 @@
 - Yeni A1 ünitesi **a1.u4 Sağlık** (ağrılar; doktor ve eczane, 2 ders) Türkçe kaynaklı 5 kursa ve en-tr'ye sıfırdan yazıldı (12 ders); her hedef dile 8 sözlük kaydı.
 - Soranî ses: yeni Soranî metinlerin (≈2.000) Aran sesiyle üretimi arka planda (`/tmp/zb/ckb_tts2/run3.py`, sonuçlar `/tmp/zb/ckb_tts2/results.json`; bitince `/tmp/zb/ckb_tts/results.json` ile birleştirilip `REGA_AUDIO` ile `generate:audio`).
 - a1.u4 Sağlık 8 kursa daha uyarlandı: İngilizce açıklamalı en-kmr, en-ar, en-fa, en-ckb (tr-X'ten) ve Türkçe hedefli kmr-tr, ckb-tr, ar-tr, fa-tr (en-tr'den): 16 ders; toplam 14 kurs.
-- Sıradaki: a1.u4'ü kalan 16 kursa uyarlamak (ar/fa/ckb/en hedefli kmr/ckb/ar/fa kaynaklı kurslar; ckb-kmr, ar-kmr, fa-kmr); A2'ye ikinci dilbilgisi birimi (geçmişin sürekli/hikâye biçimleri); yeni Soranî metinler için Aran sesiyle ek ses üretimi; Kurmancî/Soranî için B2+ kaynak arayışı; masaüstü sürüm derlemesi.
+- a1.u4 Sağlık kalan 16 kursa uyarlandı (X-en, X-kmr, X-ar, X-fa, X-ckb; tr-X'ten, açıklamalar kaynak dilde, akraba kelimeler: derd/درد, dermanxane/داروخانه, نەخۆش/nexweş): 32 ders. **30 kursun hepsinde artık A1 Sağlık ünitesi var.**
+- Sıradaki: A2'ye ikinci dilbilgisi birimi (geçmişin sürekli/hikâye biçimleri); yeni Soranî metinler için Aran sesiyle ek ses üretimi; Kurmancî/Soranî için B2+ kaynak arayışı; masaüstü sürüm derlemesi.
 
 
 ## Sıradaki adaylar
