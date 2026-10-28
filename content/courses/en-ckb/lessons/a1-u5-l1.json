@@ -1,0 +1,552 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ckb.a1.u5.l1",
+ "courseId": "en-ckb",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "هەوا چۆنە؟ The weather"
+ },
+ "objective": {
+  "en": "Ask about and describe the weather: هەوا چۆنە؟ (what's the weather like?), هەوا گەرمە / ساردە، باران دەبارێت، بەفر دەبارێت."
+ },
+ "outcomes": [
+  {
+   "en": "I can ask هەوا چۆنە؟"
+  },
+  {
+   "en": "I can say هەوا گەرمە / ساردە / خۆشە."
+  },
+  {
+   "en": "I can say باران دەبارێت، بەفر دەبارێت."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-ckb.a1.u4.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.a1.hewa",
+  "ckb.a1.germ",
+  "ckb.a1.sard",
+  "ckb.a1.befr"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 ünite 5 (hava ve mevsimler) tr-ckb'den en açıklamalarla uyarlandı; açıklamalar (en) anadili öğretmenince, hedef dil içeriği bir ckb öğretmenince gözden geçirilmeli. 'Güneşli' karşılıkları ve akrabalık notları özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "ـە / ـیە = is: ئەمە ماڵە (this is a house)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "What's the weather like?"
+   },
+   "paragraphs": [
+    {
+     "en": "\"What's the weather like?\": هەوا چۆنە؟ (hewa çone — هەوا = weather, چۆن = how, ـە = is). No dummy \"it\": هەوا گەرمە (it's hot), هەوا ساردە (it's cold), هەوا خۆشە (it's nice)."
+    },
+    {
+     "en": "Rain and snow: باران دەبارێت (it's raining), بەفر دەبارێت (it's snowing) — literally \"rain rains\". The verb is بارین (to fall, of rain or snow)."
+    },
+    {
+     "en": "دەبارێت means both \"it is raining\" and \"it rains\". هەوا comes from Arabic هَوَاء (air)."
+    }
+   ],
+   "callout": {
+    "en": "هەوا چۆنە؟ — هەوا گەرمە. · باران دەبارێت."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ckb.a1.hewa"
+    },
+    {
+     "entryId": "ckb.a1.germ"
+    },
+    {
+     "entryId": "ckb.a1.sard"
+    },
+    {
+     "entryId": "ckb.a1.befr"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "trckb.a1u5l1.s1",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "هەوا"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "چۆنە؟"
+      }
+     ],
+     "translations": {
+      "en": "What's the weather like?"
+     }
+    },
+    {
+     "id": "trckb.a1u5l1.s2",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "ئەمڕۆ"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "هەوا"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ساردە"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "و"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بەفر"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "دەبارێت."
+      }
+     ],
+     "translations": {
+      "en": "It's cold today and it's snowing."
+     },
+     "note": {
+      "en": "ئەمڕۆ = today."
+     }
+    },
+    {
+     "id": "trckb.a1u5l1.s3",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "هەوا"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "گەرمە."
+      }
+     ],
+     "translations": {
+      "en": "It's hot."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "trckb.a1u5l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "بەفر دەبارێت.",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بەفر دەبارێت.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "باران دەبارێت.",
+       "lang": "ckb",
+       "why": {
+        "en": "باران = rain."
+       }
+      },
+      {
+       "id": "c",
+       "text": "هەوا گەرمە.",
+       "lang": "ckb",
+       "why": {
+        "en": "گەرم = hot, warm."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بەفر = snow."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "trckb.a1u5l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"It's cold.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هەوا ساردە.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "هەوا گەرمە.",
+       "lang": "ckb",
+       "why": {
+        "en": "گەرم = hot, warm."
+       }
+      },
+      {
+       "id": "c",
+       "text": "هەوا خۆشە.",
+       "lang": "ckb",
+       "why": {
+        "en": "خۆش = nice."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سارد = cold."
+     }
+    },
+    {
+     "id": "trckb.a1u5l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "ckb",
+     "prompt": {
+      "en": "Build: \"What's the weather like?\""
+     },
+     "tiles": [
+      "هەوا",
+      "چۆنە؟",
+      "گەرمە"
+     ],
+     "answers": [
+      [
+       "هەوا",
+       "چۆنە؟"
+      ]
+     ],
+     "explanation": {
+      "en": "هەوا + چۆنە؟"
+     },
+     "stimulus": {
+      "text": "What's the weather like?",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say what today's weather is like."
+   },
+   "prompts": [
+    {
+     "text": "ئەمڕۆ هەوا خۆشە، نە گەرمە نە ساردە.",
+     "lang": "ckb",
+     "translation": {
+      "en": "The weather is nice today; it's neither hot nor cold."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "trckb.a1u5l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "ckb",
+     "prompt": {
+      "en": "Write in Sorani: \"snow\""
+     },
+     "answers": [
+      "بەفر"
+     ],
+     "nearMisses": [
+      {
+       "answer": "باران",
+       "why": {
+        "en": "باران = rain."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "بەفر = snow."
+     },
+     "stimulus": {
+      "text": "snow",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Sorani → English"
+   },
+   "exercises": [
+    {
+     "id": "trckb.a1u5l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "هەوا",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "weather",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "گەرم",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "hot",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "سارد",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "cold",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "بەفر",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "snow",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Weather words."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "trckb.a1u5l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"It's raining.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "باران دەبارێت.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "بەفر دەبارێت.",
+       "lang": "ckb",
+       "why": {
+        "en": "بەفر = snow."
+       }
+      },
+      {
+       "id": "c",
+       "text": "هەوا ساردە.",
+       "lang": "ckb",
+       "why": {
+        "en": "That is \"it's cold\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "باران + دەبارێت."
+     }
+    },
+    {
+     "id": "trckb.a1u5l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "What does \"گەرم\" mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hot",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "cold",
+       "lang": "en",
+       "why": {
+        "en": "That is سارد."
+       }
+      },
+      {
+       "id": "c",
+       "text": "nice",
+       "lang": "en",
+       "why": {
+        "en": "That is خۆش."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "گەرم = hot, warm."
+     }
+    },
+    {
+     "id": "trckb.a1u5l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Sorani هەوا (weather, air) is originally an Arabic word."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: from Arabic هَوَاء."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "هەوا چۆنە؟ — هەوا گەرمە / ساردە / خۆشە"
+    },
+    {
+     "en": "باران دەبارێت · بەفر دەبارێت"
+    }
+   ]
+  }
+ ]
+}

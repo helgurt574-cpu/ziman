@@ -99,6 +99,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — en-tr kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | Başım ağrıyor (= Serê min diêşe, -ım = min); Hastayım; Doktora gitmem lazım; eczane; Geçmiş olsun! | taslak (needs_native_review) |
+| | A1 ünite 5 · Hava ve mevsimler (2 ders) | Hava nasıl?, Kar yağıyor; ilkbahar, yaz, sonbahar, kış; kışın (= di zivistanê de) | taslak (needs_native_review) |
 | Türkçe → Soranî | 1. Sağdan sola: ilk harfler | yön, bitişme, konum biçimleri, ئ, ڕ | |
 | | 2. Ünlüler | ە ێ ی و وو ۆ; yazılmayan kısa i (bizroke); شێر ≠ شیر | |
 | | 3. Boğaz sesleri ve ڵ | ح ع غ خ ق; ince ل / kalın ڵ | |
@@ -207,6 +208,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — Türkçe kaynaklı kurstan İngilizce açıklamalı uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | Serê min diêşe (my head hurts); Ez nexweş im; Divê ez herim cem bijîşk; dermanxane; Derbas be! | taslak (needs_native_review) |
+| | A1 ünite 5 · Hava ve mevsimler (2 ders) | Hewa çawa ye?, Berf dibare; bihar, havîn, payîz, zivistan; di zivistanê de | taslak (needs_native_review) |
 | İngilizce → Türkçe | Unit 2 · 2. Family and home | iyelik -(ı)m, dörtlü ünlü uyumu (evim, okulum, gözüm, oğlum) | |
 | | Unit 2 · 3. Colours | colour before noun (as in English); kırmızı ~ crimson, mavi, beyaz, siyah borrowed; kara (Karadeniz); no plural on colours | |
 | | Unit 3 · 1. Food | istiyorum / istemiyorum (-me- inside the verb); verb last; Acıktım = I'm hungry | |
@@ -245,6 +247,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | دە + past stem: دەچووم، کتێبم دەخوێندەوە; کاتێک = when/while | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — Türkçe kaynaklı kurstan İngilizce açıklamalı uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | سەرم دێشێت؛ نەخۆشم؛ دەبێت بچم بۆ لای دکتۆر؛ دەرمانخانە؛ خوا شیفات بدات | taslak (needs_native_review) |
+| | A1 ünite 5 · Hava ve mevsimler (2 ders) | هەوا چۆنە؟، بەفر دەبارێت؛ بەهار، هاوین، پاییز، زستان؛ لە زستاندا | taslak (needs_native_review) |
 | İngilizce → Arapça | 1–4 | harekeler; ج ح خ / د ذ ر ز (ذ = 'this'); kalın sesler; hemze, ة, güneş/ay harfleri (algebra, as-salāmu ʿalaykum) | **33/33** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | ḥāluka/ḥāluki; call-and-reply greetings; ٠–٩ and 'Arabic numerals'; plural after 3–10, dual -āni | |
 | | Unit 2 · 3. Introductions | mā smuka/smuki? — ismī ...; no 'am/is' in the present (anā ṭālibun); m/f nouns | |
@@ -263,6 +266,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | كَانَ + present: كُنْتُ أَقْرَأُ; عِنْدَمَا = when, بَيْنَمَا = while | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — Türkçe kaynaklı kurstan İngilizce açıklamalı uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | رَأْسِي يُؤْلِمُنِي؛ أَنَا مَرِيضٌ؛ أَحْتَاجُ إِلَى طَبِيبٍ؛ صَيْدَلِيَّة؛ سَلَامَتُكَ | taslak (needs_native_review) |
+| | A1 ünite 5 · Hava ve mevsimler (2 ders) | كَيْفَ الطَّقْسُ؟، تُثْلِجُ؛ الرَّبِيع، الصَّيْف، الْخَرِيف، الشِّتَاء؛ فِي الشِّتَاءِ | taslak (needs_native_review) |
 | İngilizce → Farsça | 1–3 | yazılmayan kısa ünlüler, pajamas; چ ژ گ, شاه/checkmate, bazaar; aynı sesi yazan harfler | **32/32** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | خوب-م ↔ 'I am'; noun-first greetings; haft ~ hepta, dah ~ decem; ۱–۱۰ | |
 | | Unit 2 · 3. Introductions | اسم شما چیست؟ — اسم من ... است; ezafe esm-e man; verb last; شما/تو | |
@@ -281,6 +285,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | می + past stem: می‌رفتم، داشتم … می‌خواندم; وقتی (که) = when/while | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — Türkçe kaynaklı kurstan İngilizce açıklamalı uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | سرم درد می‌کند؛ مریضم؛ باید پیش دکتر بروم؛ داروخانه؛ خدا بد نده | taslak (needs_native_review) |
+| | A1 ünite 5 · Hava ve mevsimler (2 ders) | هوا چطور است؟، برف می‌بارد؛ بهار، تابستان، پاییز، زمستان؛ در زمستان | taslak (needs_native_review) |
 | Arapça → Türkçe | Ünite 1 · 1. Sekiz ünlü ve özel harfler | ünlüler yazılır (Arapçada 3 kısa hareke yazılmaz); **p ≠ b, v ≠ f**; ç = تش, c = ج, ş = ش, g = Mısır cimi, ğ; çay = شاي | |
 | | Ünite 1 · 2. Tanıdık harfler ve Arapça kökenli kelimeler | ح/خ → h, ق → k, ص → s, ط → t, ع düşer (حساب → hesap, ساعة → saat); -lar/-ler | **29/29** |
 | | Ünite 2 · 1. Selamlaşma | Merhaba, Selamünaleyküm, teşekkür (تشكّر); **nasılsın cinsiyetsiz**; Hoş geldin — Hoş bulduk; Hoşça kal (giden) / Güle güle (kalan) | |
@@ -298,6 +303,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | -(I)yor + -du: okuyordum (= كُنْتُ أَقْرَأُ, tek kelime); geldiğimde, okurken | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — en-tr kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | Başım ağrıyor (-ım = ياء المتكلم); Hastayım; Doktora gitmem lazım (lazım ← لازم); eczane ← أجزاء; Geçmiş olsun! | taslak (needs_native_review) |
+| | A1 ünite 5 · Hava ve mevsimler (2 ders) | Hava nasıl? (hava ← هَوَاء), Kar yağıyor; kışın (= فِي الشِّتَاءِ) | taslak (needs_native_review) |
 | Farsça → Türkçe | Ünite 1 · 1. Sekiz ünlü ve tanıdık harfler | Farsçada kısa ünlüler yazılmaz, Türkçede hepsi yazılır; a kısa (â değil); **p ç j g Farsçada da var**; çay, pencere, peynir | |
 | | Ünite 1 · 2. Diğer harfler ve ünlü uyumu | bir ses bir harf (s = س ث ص, z = ز ذ ض ظ, h = ه ح); oda ↔ اتاق (Türkçeden Farsçaya); -lar/-ler | **29/29** |
 | | Ünite 2 · 1. Selamlaşma | iyi-yim ↔ خوب-م; hoş geldin ↔ خوش آمدی (hoş = خوش); Hoş bulduk; Hoşça kal / Güle güle | |
@@ -315,6 +321,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | -(I)yor + -du: okuyordum (= می‌خواندم); geldiğimde, okurken | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — en-tr kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | Başım ağrıyor (-ım = ـَم); Hastayım (hasta ← خسته); ateş ← آتش; Doktora gitmem lazım; eczane; Geçmiş olsun! | taslak (needs_native_review) |
+| | A1 ünite 5 · Hava ve mevsimler (2 ders) | Hava nasıl? (hava = هوا), Kar yağıyor; bahar = بهار; kışın (= در زمستان) | taslak (needs_native_review) |
 | Kurmancî → Soranî | Ünite 1 · 1. Yekem tîp | sağdan sola, bitişmeyen harfler; tüm ünlüler yazılır (kısa i hariç); **Kurmancî v ↔ Soranî w** (şev ↔ شەو, av ↔ ئاو); ڕ | |
 | | Ünite 1 · 2. Tîpên mayî | **l ↔ ڵ** (mal ↔ ماڵ, gul ↔ گوڵ, qelem ↔ قەڵەم); ح ع غ خ ق; sahte eş زۆر (pir) | **33/33** |
 | | Ünite 2 · 1–2. Silav; Hejmar | سڵاو ↔ silav (l → ڵ); باشم = ez baş im (zamir ek olur); بەخێربێیت, خوات لەگەڵ; 1–10 neredeyse aynı (heft ↔ حەوت, neh ↔ نۆ, deh ↔ دە); سێ ≠ سێو | |
@@ -392,6 +399,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | -(I)yor + -du: okuyordum (= دەمخوێندەوە); geldiğimde, okurken | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — en-tr kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | Başım ağrıyor (-ım = ـم); Hastayım; Doktora gitmem lazım; eczane; Geçmiş olsun! | taslak (needs_native_review) |
+| | A1 ünite 5 · Hava ve mevsimler (2 ders) | Hava nasıl?, Kar yağıyor; ilkbahar, yaz, sonbahar, kış; kışın (= لە زستاندا) | taslak (needs_native_review) |
 | Kurmancî → Arapça | A0–A1 (18 ders; Türkçe→Arapça kursunun yapısından Kurmancî öğrenciye uyarlandı) | q/x/ẍ Kurmancîde zaten var (ق خ غ kolay); w = و; ث/ذ Kurmancî alıntılarda s/z; zayend Kurmancîde izafede, Arapçada sıfat ve «bu»da; gelo ↔ هَلْ; Kurmancî gün adları da sayılardan (yek-şem ↔ الْأَحَد); ergatif geçmiş ↔ Arapça mazi | **33/33** |
 | | A1–B2 hikâyeler | LIDA Stories (30) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Kurmancî açıklamalı uyarlama (karîn/divê, دەتوانم/دەبێت, می‌توانم/باید, أستطيع/يجب karşılıklarıyla) | taslak (needs_native_review) |

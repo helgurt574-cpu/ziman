@@ -1,0 +1,553 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-tr.a1.u5.l1",
+ "courseId": "ar-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "Hava nasıl? كيف الطقس؟"
+ },
+ "objective": {
+  "ar": "السؤال عن الطقس ووصفه: Hava nasıl?، Hava sıcak / soğuk، Yağmur yağıyor، Kar yağıyor."
+ },
+ "outcomes": [
+  {
+   "ar": "أسأل: Hava nasıl?"
+  },
+  {
+   "ar": "أقول: Hava sıcak / soğuk / güzel."
+  },
+  {
+   "ar": "أقول: Yağmur yağıyor، Kar yağıyor."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "ar-tr.a1.u4.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.a1.hava",
+  "tr.a1.sicak",
+  "tr.a1.soguk",
+  "tr.a1.kar"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 ünite 5 (hava ve mevsimler) en-tr'den ar açıklamalarla uyarlandı; açıklamalar (ar) anadili öğretmenince, hedef dil içeriği bir tr öğretmenince gözden geçirilmeli. 'Güneşli' karşılıkları ve akrabalık notları özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "لا حاجة إلى فعل الكون: Ev büyük (البيت كبير)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "كيف الطقس؟"
+   },
+   "paragraphs": [
+    {
+     "ar": "«كيف الطقس؟» بالتركية Hava nasıl? (hava = الطقس، من العربية «هواء»؛ nasıl = كيف). كما في العربية لا يوجد فعل للكون في الجملة."
+    },
+    {
+     "ar": "الجواب: Hava sıcak (الطقس حارّ)، Hava soğuk (بارد)، Hava güzel (جميل)، Hava güneşli (مشمس)."
+    },
+    {
+     "ar": "المطر والثلج: Yağmur yağıyor (تمطر — حرفيًا «المطر يهطل»)، Kar yağıyor (تثلج). yağmak = يهطل؛ -ıyor للحاضر."
+    }
+   ],
+   "callout": {
+    "ar": "Hava nasıl? — Hava sıcak. · Yağmur yağıyor."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات"
+   },
+   "words": [
+    {
+     "entryId": "tr.a1.hava"
+    },
+    {
+     "entryId": "tr.a1.sicak"
+    },
+    {
+     "entryId": "tr.a1.soguk"
+    },
+    {
+     "entryId": "tr.a1.kar"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "أمثلة"
+   },
+   "sentences": [
+    {
+     "id": "entr.a1u5l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hava"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "nasıl?"
+      }
+     ],
+     "translations": {
+      "ar": "كيف الطقس؟"
+     }
+    },
+    {
+     "id": "entr.a1u5l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bugün"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "hava"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "soğuk"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ve"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kar"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yağıyor."
+      }
+     ],
+     "translations": {
+      "ar": "اليوم الطقس بارد وتثلج."
+     },
+     "note": {
+      "ar": "bugün = اليوم."
+     }
+    },
+    {
+     "id": "entr.a1u5l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hava"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "sıcak."
+      }
+     ],
+     "translations": {
+      "ar": "الطقس حارّ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u5l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ جملة؟"
+     },
+     "audio": {
+      "text": "Kar yağıyor.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Kar yağıyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Yağmur yağıyor.",
+       "lang": "tr",
+       "why": {
+        "ar": "yağmur = مطر."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hava sıcak.",
+       "lang": "tr",
+       "why": {
+        "ar": "sıcak = حارّ."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "kar = ثلج."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u5l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«الطقس بارد.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hava soğuk.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Hava sıcak.",
+       "lang": "tr",
+       "why": {
+        "ar": "sıcak = حارّ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hava güzel.",
+       "lang": "tr",
+       "why": {
+        "ar": "güzel = جميل."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "soğuk = بارد."
+     }
+    },
+    {
+     "id": "entr.a1u5l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ar": "كوّن جملة «السماء تمطر.»"
+     },
+     "tiles": [
+      "Yağmur",
+      "yağıyor",
+      "Kar"
+     ],
+     "answers": [
+      [
+       "Yağmur",
+       "yağıyor"
+      ]
+     ],
+     "explanation": {
+      "ar": "yağmur + yağıyor."
+     },
+     "stimulus": {
+      "text": "السماء تمطر.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "قل كيف الطقس اليوم."
+   },
+   "prompts": [
+    {
+     "text": "Bugün hava güzel; ne sıcak ne soğuk.",
+     "lang": "tr",
+     "translation": {
+      "ar": "اليوم الطقس جميل؛ ليس حارًّا ولا باردًا."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى التركية"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u5l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ar": "اكتب بالتركية: «ثلج»"
+     },
+     "answers": [
+      "kar",
+      "Kar"
+     ],
+     "nearMisses": [
+      {
+       "answer": "yağmur",
+       "why": {
+        "ar": "yağmur = مطر."
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "kar = ثلج."
+     },
+     "stimulus": {
+      "text": "ثلج",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من التركية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u5l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "طابِق."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "hava",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "طقس، هواء",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "sıcak",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "حارّ",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "soğuk",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "بارد",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "kar",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ثلج",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "كلمات الطقس."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.a1u5l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«السماء تمطر.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Yağmur yağıyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Kar yağıyor.",
+       "lang": "tr",
+       "why": {
+        "ar": "هذه «تثلج»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hava soğuk.",
+       "lang": "tr",
+       "why": {
+        "ar": "هذه «الطقس بارد»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "yağmur + yağıyor."
+     }
+    },
+    {
+     "id": "entr.a1u5l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "ماذا تعني «sıcak»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "حارّ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بارد",
+       "lang": "ar",
+       "why": {
+        "ar": "تلك soğuk."
+       }
+      },
+      {
+       "id": "c",
+       "text": "جميل",
+       "lang": "ar",
+       "why": {
+        "ar": "تلك güzel."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "sıcak = حارّ."
+     }
+    },
+    {
+     "id": "entr.a1u5l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صح أم خطأ؟"
+     },
+     "statement": {
+      "ar": "تقول التركية «Hava sıcak» دون أي كلمة بمعنى «يكون»."
+     },
+     "answer": true,
+     "explanation": {
+      "ar": "صحيح: hava (الطقس) + sıcak (حارّ)، كالجملة الاسمية في العربية."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة"
+   },
+   "points": [
+    {
+     "ar": "Hava nasıl? — Hava sıcak / soğuk / güzel"
+    },
+    {
+     "ar": "Yağmur yağıyor · Kar yağıyor"
+    }
+   ]
+  }
+ ]
+}
