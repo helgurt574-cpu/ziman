@@ -1,0 +1,548 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.u9.l2",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Bulaşık yıkarım: chores"
+ },
+ "objective": {
+  "en": "Talk about chores: Bulaşık yıkarım (I wash the dishes), Evi temizlerim (I clean the house), Yemek yaparım (I cook); Bulaşıkları kim yıkar? (who washes the dishes?)."
+ },
+ "outcomes": [
+  {
+   "en": "I can name three chores."
+  },
+  {
+   "en": "I can ask \"who?\" with kim."
+  },
+  {
+   "en": "I can use -(y)I for a definite object: evi."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.a1.u9.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.a1.bulasik",
+  "tr.kz.yikamak",
+  "tr.a1.temizlemek",
+  "tr.kz.yemek"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 thematic unit (home and chores) written from scratch; examples should be reviewed by a Turkish teacher."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "mutfakta (in the kitchen); the aorist: okurum, oynarım."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Who does what at home?"
+   },
+   "paragraphs": [
+    {
+     "en": "Chores: bulaşık yıkamak (to wash the dishes), ev temizlemek (to clean the house), yemek yapmak (to cook). In the aorist: bulaşık yıkarım, evi temizlerim, yemek yaparım."
+    },
+    {
+     "en": "A specific object takes -(y)I: Evi temizlerim (I clean the house — this house). A general activity does not: Bulaşık yıkarım (I do dishwashing) ↔ Bulaşıkları yıkarım (I wash the dishes — these ones)."
+    },
+    {
+     "en": "\"Who washes the dishes?\": Bulaşıkları kim yıkar? (kim = who; question words go right before the verb). Answer: Babam yıkar (my dad does)."
+    }
+   ],
+   "callout": {
+    "en": "Bulaşıkları kim yıkar? — Babam yıkar."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.a1.bulasik"
+    },
+    {
+     "entryId": "tr.kz.yikamak"
+    },
+    {
+     "entryId": "tr.a1.temizlemek"
+    },
+    {
+     "entryId": "tr.kz.yemek"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "entr.a1u9l2.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bulaşıkları"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kim"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yıkar?"
+      }
+     ],
+     "translations": {
+      "en": "Who washes the dishes?"
+     }
+    },
+    {
+     "id": "entr.a1u9l2.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Evi"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "temizlerim."
+      }
+     ],
+     "translations": {
+      "en": "I clean the house."
+     },
+     "note": {
+      "en": "ev + i."
+     }
+    },
+    {
+     "id": "entr.a1u9l2.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Annem"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yemek"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yapar."
+      }
+     ],
+     "translations": {
+      "en": "My mum cooks."
+     },
+     "note": {
+      "en": "yap + ar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u9l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Bulaşık yıkarım.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bulaşık yıkarım.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Evi temizlerim.",
+       "lang": "tr",
+       "why": {
+        "en": "temizlemek = to clean."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Yemek yaparım.",
+       "lang": "tr",
+       "why": {
+        "en": "yemek yapmak = to cook."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "bulaşık yıkamak = to wash the dishes."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u9l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"I clean the house.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Evi temizlerim.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Evi yıkarım.",
+       "lang": "tr",
+       "why": {
+        "en": "yıkamak = to wash."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Ev temizlerim.",
+       "lang": "tr",
+       "why": {
+        "en": "A specific object needs -i: evi."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ev + i + temizlerim."
+     }
+    },
+    {
+     "id": "entr.a1u9l2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build: \"Who washes the dishes?\""
+     },
+     "tiles": [
+      "Bulaşıkları",
+      "kim",
+      "yıkar?",
+      "ne"
+     ],
+     "answers": [
+      [
+       "Bulaşıkları",
+       "kim",
+       "yıkar?"
+      ]
+     ],
+     "explanation": {
+      "en": "Bulaşıkları + kim + yıkar?"
+     },
+     "stimulus": {
+      "text": "Who washes the dishes?",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say who does which chore at home."
+   },
+   "prompts": [
+    {
+     "text": "Annem yemek yapar, babam bulaşık yıkar, ben de evi temizlerim.",
+     "lang": "tr",
+     "translation": {
+      "en": "My mum cooks, my dad washes the dishes and I clean the house."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u9l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: \"who?\""
+     },
+     "answers": [
+      "kim",
+      "Kim",
+      "kim?",
+      "Kim?"
+     ],
+     "nearMisses": [
+      {
+       "answer": "ne",
+       "why": {
+        "en": "ne = what."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "kim = who."
+     },
+     "stimulus": {
+      "text": "who?",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u9l2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "bulaşık",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "the dishes",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "yıkamak",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "to wash",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "temizlemek",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "to clean",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "yemek yapmak",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "to cook",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Chores."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.a1u9l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"My dad washes the dishes.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Babam bulaşık yıkar.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Babam bulaşık yıkarım.",
+       "lang": "tr",
+       "why": {
+        "en": "-m = I; for \"he\": yıkar."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Babam bulaşık temizler.",
+       "lang": "tr",
+       "why": {
+        "en": "For dishes Turkish uses yıkamak."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "yıka + r."
+     }
+    },
+    {
+     "id": "entr.a1u9l2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "What does \"kim\" mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "who",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "what",
+       "lang": "en",
+       "why": {
+        "en": "That is ne."
+       }
+      },
+      {
+       "id": "c",
+       "text": "where",
+       "lang": "en",
+       "why": {
+        "en": "That is nerede."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kim = who."
+     }
+    },
+    {
+     "id": "entr.a1u9l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In Turkish a specific object takes -(y)I: Evi temizlerim."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: ev + i."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "bulaşık yıkarım · evi temizlerim · yemek yaparım"
+    },
+    {
+     "en": "kim? = who · -(y)I = specific object"
+    }
+   ]
+  }
+ ]
+}
