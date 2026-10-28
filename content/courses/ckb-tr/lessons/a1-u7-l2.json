@@ -1,0 +1,555 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-tr.a1.u7.l2",
+ "courseId": "ckb-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ckb": "Durak ve bilet: وێستگە و بلیت"
+ },
+ "objective": {
+  "ckb": "پرسیاری وێستگە و کڕینی بلیت: Otobüs durağı nerede? (وێستگەی پاس لە کوێیە؟)، Ankara'ya bir bilet, lütfen."
+ },
+ "outcomes": [
+  {
+   "ckb": "دەپرسم: Otobüs durağı nerede?"
+  },
+  {
+   "ckb": "بلیت دەکڕم: …'ya bir bilet, lütfen."
+  },
+  {
+   "ckb": "«بۆ» بە ‎-(y)A دەڵێم."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "ckb-tr.a1.u7.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.durak",
+  "tr.kz.bilet",
+  "tr.lutfen",
+  "tr.kz.otobus"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 ünite 7 (ulaşım) en-tr'den ckb açıklamalarla uyarlandı; açıklamalar (ckb) anadili öğretmenince, hedef dil içeriği bir tr öğretmenince gözden geçirilmeli. Yön (-e) ve araç (-le) yapılarının karşılaştırmaları özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "… nerede? (… لە کوێیە؟)؛ lütfen (تکایە)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "وێستگە و بلیت"
+   },
+   "paragraphs": [
+    {
+     "ckb": "«وێستگەی پاس»: otobüs durağı (otobüs + durak + ı؛ پێش بزوێن k دەبێتە ğ). ڕیزبەندی پێچەوانەیە: تورکی یەکەم «پاس» دەڵێت. «لە کوێیە؟»: Otobüs durağı nerede? وێستگەی شەمەندەفەر: tren istasyonu."
+    },
+    {
+     "ckb": "کڕینی بلیت: Ankara'ya bir bilet, lütfen (بلیتێک بۆ ئەنقەرە، تکایە). «بۆ» پاشگری ‎-(y)A یە: Ankara + ya، İzmir + e. پێش پاشگری ناوی تایبەت ' دادەنرێت."
+    },
+    {
+     "ckb": "پرسیاری نرخ: Ne kadar? (بە چەندە؟). بلیتی چوون و هاتنەوە: gidiş-dönüş bilet."
+    }
+   ],
+   "callout": {
+    "ckb": "Otobüs durağı nerede? · Ankara'ya bir bilet, lütfen."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.durak"
+    },
+    {
+     "entryId": "tr.kz.bilet"
+    },
+    {
+     "entryId": "tr.lutfen"
+    },
+    {
+     "entryId": "tr.kz.otobus"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "نموونەکان"
+   },
+   "sentences": [
+    {
+     "id": "entr.a1u7l2.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Otobüs"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "durağı"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "nerede?"
+      }
+     ],
+     "translations": {
+      "ckb": "وێستگەی پاس لە کوێیە؟"
+     }
+    },
+    {
+     "id": "entr.a1u7l2.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ankara'ya"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bir"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bilet,"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "lütfen."
+      }
+     ],
+     "translations": {
+      "ckb": "بلیتێک بۆ ئەنقەرە، تکایە."
+     },
+     "note": {
+      "ckb": "‎-ya = بۆ."
+     }
+    },
+    {
+     "id": "entr.a1u7l2.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bilet"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ne"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kadar?"
+      }
+     ],
+     "translations": {
+      "ckb": "بلیتەکە بە چەندە؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u7l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام ڕستە؟"
+     },
+     "audio": {
+      "text": "Ankara'ya bir bilet.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ankara'ya bir bilet.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "İzmir'e bir bilet.",
+       "lang": "tr",
+       "why": {
+        "ckb": "İzmir شارێکە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Ankara'ya iki bilet.",
+       "lang": "tr",
+       "why": {
+        "ckb": "iki = دوو."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "Ankara'ya = بۆ ئەنقەرە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u7l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«وێستگەی پاس لە کوێیە؟»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Otobüs durağı nerede?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Otobüs nerede?",
+       "lang": "tr",
+       "why": {
+        "ckb": "ئەمە «پاس لە کوێیە؟»ە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Otobüs durağı ne kadar?",
+       "lang": "tr",
+       "why": {
+        "ckb": "ئەمە «وێستگە بە چەندە؟»یە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "otobüs durağı + nerede?"
+     }
+    },
+    {
+     "id": "entr.a1u7l2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ckb": "ڕستەی «بلیتێک، تکایە.» دروست بکە."
+     },
+     "tiles": [
+      "Bir",
+      "bilet,",
+      "lütfen",
+      "iki"
+     ],
+     "answers": [
+      [
+       "Bir",
+       "bilet,",
+       "lütfen"
+      ]
+     ],
+     "explanation": {
+      "ckb": "bir bilet + lütfen."
+     },
+     "stimulus": {
+      "text": "بلیتێک، تکایە.",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "لە گیشە بلیتێک بۆ ئیزمیر بخوازە و نرخەکەی بپرسە."
+   },
+   "prompts": [
+    {
+     "text": "İzmir'e bir bilet, lütfen. Ne kadar?",
+     "lang": "tr",
+     "translation": {
+      "ckb": "بلیتێک بۆ ئیزمیر، تکایە. بە چەندە؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە کوردییەوە بۆ تورکی"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u7l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ckb": "بە تورکی بنووسە: «بۆ ئەنقەرە»"
+     },
+     "answers": [
+      "Ankara'ya",
+      "Ankaraya"
+     ],
+     "nearMisses": [
+      {
+       "answer": "Ankara'a",
+       "why": {
+        "ckb": "دوای بزوێن y زیاد بکە: Ankara'ya."
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "Ankara + ya."
+     },
+     "stimulus": {
+      "text": "بۆ ئەنقەرە",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە تورکییەوە بۆ کوردی"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u7l2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "durak",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "وێستگە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "bilet",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "بلیت",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "lütfen",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "تکایە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "Ne kadar?",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "بە چەندە؟",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "دەستەواژەکانی گەشت."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.a1u7l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«بۆ ئیزمیر»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "İzmir'e",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "İzmir'a",
+       "lang": "tr",
+       "why": {
+        "ckb": "هاوئاهەنگیی بزوێن: i → ‎-e."
+       }
+      },
+      {
+       "id": "c",
+       "text": "İzmir'de",
+       "lang": "tr",
+       "why": {
+        "ckb": "‎-de = لە (شوێن)."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "İzmir + e."
+     }
+    },
+    {
+     "id": "entr.a1u7l2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«durak» واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "وێستگە",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "بلیت",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەوە bilet ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "شەمەندەفەر",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەوە tren ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "dur- (وەستان) + ‎-ak = وێستگە."
+     }
+    },
+    {
+     "id": "entr.a1u7l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "ڕاست یان هەڵە؟"
+     },
+     "statement": {
+      "ckb": "لە تورکیدا «بۆ ئەنقەرە» پاشگرێکە: Ankara'ya."
+     },
+     "answer": true,
+     "explanation": {
+      "ckb": "ڕاستە: ‎-(y)A = بۆ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "پوختە"
+   },
+   "points": [
+    {
+     "ckb": "Otobüs durağı nerede? · tren istasyonu"
+    },
+    {
+     "ckb": "Ankara'ya bir bilet, lütfen · Ne kadar?"
+    }
+   ]
+  }
+ ]
+}
