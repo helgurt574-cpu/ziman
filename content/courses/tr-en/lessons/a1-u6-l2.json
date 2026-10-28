@@ -1,0 +1,593 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.u6.l2",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Where do you work? İş yeri"
+ },
+ "objective": {
+  "tr": "Nerede çalıştığını sormak ve söylemek: Where do you work? (nerede çalışıyorsun?), I work at a school."
+ },
+ "outcomes": [
+  {
+   "tr": "Where do you work? diye sorarım."
+  },
+  {
+   "tr": "at / in ile \"-de\" derim: at a school, in a hospital."
+  },
+  {
+   "tr": "he/she ile -s eklerim: My mother works …"
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-en.a1.u6.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.work",
+  "en.a1.school",
+  "en.a1.hospital",
+  "en.a1.office"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 tematik ünite (meslekler ve iş yeri) sıfırdan yazıldı; örnekler bir İngilizce öğretmenince gözden geçirilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "What do you do? — I'm a teacher."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Nerede çalışıyorsun?"
+   },
+   "paragraphs": [
+    {
+     "tr": "\"Nerede çalışıyorsun?\": Where do you work? Cevap: I work at a school (bir okulda çalışıyorum), I work in a hospital (bir hastanede), I work in an office (bir ofiste)."
+    },
+    {
+     "tr": "İş yeri için at ya da in kullanılır; Türkçedeki -de eki gibidir ama önce gelir. Okul, hastane gibi yerlerde iki edat da duyulur."
+    },
+    {
+     "tr": "he / she / it ile fiile -s gelir: My mother works in a hospital (annem bir hastanede çalışıyor). Türkçedeki \"-iyor\" yerine burada geniş zaman kullanılır, çünkü iş düzenli bir durumdur."
+    }
+   ],
+   "callout": {
+    "tr": "Where do you work? — I work at a school."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.work"
+    },
+    {
+     "entryId": "en.a1.school"
+    },
+    {
+     "entryId": "en.a1.hospital"
+    },
+    {
+     "entryId": "en.a1.office"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "tren.a1u6l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Where"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "do"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "you"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "work?"
+      }
+     ],
+     "translations": {
+      "tr": "Nerede çalışıyorsun?"
+     }
+    },
+    {
+     "id": "tren.a1u6l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "work"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "at"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "a"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "school."
+      }
+     ],
+     "translations": {
+      "tr": "Bir okulda çalışıyorum."
+     },
+     "note": {
+      "tr": "at = -de."
+     }
+    },
+    {
+     "id": "tren.a1u6l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "mother"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "works"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "in"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "a"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "hospital."
+      }
+     ],
+     "translations": {
+      "tr": "Annem bir hastanede çalışıyor."
+     },
+     "note": {
+      "tr": "she → works."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u6l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi cümle?"
+     },
+     "audio": {
+      "text": "in a hospital",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "in a hospital",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "at a school",
+       "lang": "en",
+       "why": {
+        "tr": "school = okul."
+       }
+      },
+      {
+       "id": "c",
+       "text": "in an office",
+       "lang": "en",
+       "why": {
+        "tr": "office = ofis."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "hospital = hastane."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u6l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Bir ofiste çalışıyorum.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I work in an office.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I work in a office.",
+       "lang": "en",
+       "why": {
+        "tr": "Ünlüden önce an."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I works in an office.",
+       "lang": "en",
+       "why": {
+        "tr": "I ile -s gelmez."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "I work + in an office."
+     }
+    },
+    {
+     "id": "tren.a1u6l2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "\"Bir okulda çalışıyorum.\" cümlesini kur."
+     },
+     "tiles": [
+      "I",
+      "work",
+      "at",
+      "a",
+      "school",
+      "works"
+     ],
+     "answers": [
+      [
+       "I",
+       "work",
+       "at",
+       "a",
+       "school"
+      ]
+     ],
+     "explanation": {
+      "tr": "I + work + at a school."
+     },
+     "stimulus": {
+      "text": "Bir okulda çalışıyorum.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Ailende kimin nerede çalıştığını anlat."
+   },
+   "prompts": [
+    {
+     "text": "My father is a driver. My mother works in a hospital.",
+     "lang": "en",
+     "translation": {
+      "tr": "Babam şoför. Annem bir hastanede çalışıyor."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden İngilizceye"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u6l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: \"hastane\""
+     },
+     "answers": [
+      "hospital",
+      "Hospital",
+      "a hospital"
+     ],
+     "nearMisses": [
+      {
+       "answer": "hostel",
+       "why": {
+        "tr": "hostel = yurt, pansiyon."
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "hospital = hastane."
+     },
+     "stimulus": {
+      "text": "hastane",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizceden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u6l2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "school",
+        "lang": "en"
+       },
+       "right": {
+        "text": "okul",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "hospital",
+        "lang": "en"
+       },
+       "right": {
+        "text": "hastane",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "office",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ofis",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "I work",
+        "lang": "en"
+       },
+       "right": {
+        "text": "çalışıyorum",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "İş yerleri."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.a1u6l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Annem bir hastanede çalışıyor.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "My mother works in a hospital.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "My mother work in a hospital.",
+       "lang": "en",
+       "why": {
+        "tr": "she ile -s gerekir: works."
+       }
+      },
+      {
+       "id": "c",
+       "text": "My mother works hospital.",
+       "lang": "en",
+       "why": {
+        "tr": "in a eksik."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "she → works + in a hospital."
+     }
+    },
+    {
+     "id": "tren.a1u6l2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Where do you work?\" ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Nerede çalışıyorsun?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Ne iş yapıyorsun?",
+       "lang": "tr",
+       "why": {
+        "tr": "O What do you do?"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Ne zaman çalışıyorsun?",
+       "lang": "tr",
+       "why": {
+        "tr": "O When do you work?"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "where = nerede."
+     }
+    },
+    {
+     "id": "tren.a1u6l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "İngilizcede he / she ile work fiili works olur."
+     },
+     "answer": true,
+     "explanation": {
+      "tr": "Doğru: My mother works …"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Where do you work? — I work at a school / in a hospital"
+    },
+    {
+     "tr": "he / she → works"
+    }
+   ]
+  }
+ ]
+}

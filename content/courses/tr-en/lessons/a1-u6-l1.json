@@ -1,0 +1,568 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.u6.l1",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "What do you do? Meslekler"
+ },
+ "objective": {
+  "tr": "Meslek sormak ve söylemek: What do you do? (ne iş yapıyorsun?), I'm a teacher (öğretmenim), I'm a student (öğrenciyim)."
+ },
+ "outcomes": [
+  {
+   "tr": "What do you do? diye sorarım."
+  },
+  {
+   "tr": "Mesleğimi söylerim: I'm a teacher."
+  },
+  {
+   "tr": "Meslekten önce a / an kullanırım."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-en.a1.u5.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.teacher",
+  "en.student",
+  "en.a1.worker",
+  "en.a1.driver"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 tematik ünite (meslekler ve iş yeri) sıfırdan yazıldı; örnekler bir İngilizce öğretmenince gözden geçirilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "I'm = -ım: I'm fine (iyiyim), I'm hungry (açım)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "İşin ne?"
+   },
+   "paragraphs": [
+    {
+     "tr": "\"Ne iş yapıyorsun?\": What do you do? (kelimesi kelimesine \"ne yaparsın?\"). Daha doğrudan: What's your job?"
+    },
+    {
+     "tr": "Cevap: I'm a + meslek: I'm a teacher (öğretmenim), I'm a student (öğrenciyim), I'm a driver (şoförüm), I'm a worker (işçiyim). Türkçede \"bir\" gerekmez, İngilizcede a şarttır!"
+    },
+    {
+     "tr": "Ünlüyle başlayan meslekte a yerine an: I'm an engineer (mühendisim). Başkası için: My father is a driver (babam şoför)."
+    }
+   ],
+   "callout": {
+    "tr": "What do you do? — I'm a teacher. · I'm a student."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.teacher"
+    },
+    {
+     "entryId": "en.student"
+    },
+    {
+     "entryId": "en.a1.worker"
+    },
+    {
+     "entryId": "en.a1.driver"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "tren.a1u6l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "What"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "do"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "you"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "do?"
+      }
+     ],
+     "translations": {
+      "tr": "Ne iş yapıyorsun?"
+     }
+    },
+    {
+     "id": "tren.a1u6l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I'm"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "a"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "teacher."
+      }
+     ],
+     "translations": {
+      "tr": "Öğretmenim."
+     },
+     "note": {
+      "tr": "a şart."
+     }
+    },
+    {
+     "id": "tren.a1u6l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "father"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "a"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "driver."
+      }
+     ],
+     "translations": {
+      "tr": "Babam şoför."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u6l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi cümle?"
+     },
+     "audio": {
+      "text": "I'm a student.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I'm a student.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I'm a teacher.",
+       "lang": "en",
+       "why": {
+        "tr": "teacher = öğretmen."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I'm a worker.",
+       "lang": "en",
+       "why": {
+        "tr": "worker = işçi."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "student = öğrenci."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u6l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Öğretmenim.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I'm a teacher.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I'm teacher.",
+       "lang": "en",
+       "why": {
+        "tr": "a eksik."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I'm a student.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu \"öğrenciyim\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "I'm + a + teacher."
+     }
+    },
+    {
+     "id": "tren.a1u6l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "\"Şoförüm.\" cümlesini kur."
+     },
+     "tiles": [
+      "I'm",
+      "a",
+      "driver",
+      "an"
+     ],
+     "answers": [
+      [
+       "I'm",
+       "a",
+       "driver"
+      ]
+     ],
+     "explanation": {
+      "tr": "I'm + a + driver."
+     },
+     "stimulus": {
+      "text": "Şoförüm.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kendini ve mesleğini tanıt."
+   },
+   "prompts": [
+    {
+     "text": "My name is Dilan. I'm a teacher.",
+     "lang": "en",
+     "translation": {
+      "tr": "Benim adım Dilan. Öğretmenim."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden İngilizceye"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u6l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: \"işçi\""
+     },
+     "answers": [
+      "worker",
+      "Worker",
+      "a worker"
+     ],
+     "nearMisses": [
+      {
+       "answer": "work",
+       "why": {
+        "tr": "work = iş, çalışmak; işçi: worker."
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "work + -er = worker."
+     },
+     "stimulus": {
+      "text": "işçi",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizceden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u6l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "teacher",
+        "lang": "en"
+       },
+       "right": {
+        "text": "öğretmen",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "student",
+        "lang": "en"
+       },
+       "right": {
+        "text": "öğrenci",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "worker",
+        "lang": "en"
+       },
+       "right": {
+        "text": "işçi",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "driver",
+        "lang": "en"
+       },
+       "right": {
+        "text": "şoför",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "Meslekler."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.a1u6l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Öğrenciyim.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I'm a student.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I'm student.",
+       "lang": "en",
+       "why": {
+        "tr": "a eksik."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I'm an student.",
+       "lang": "en",
+       "why": {
+        "tr": "an ünlüden önce; student ünsüzle başlar."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "I'm + a + student."
+     }
+    },
+    {
+     "id": "tren.a1u6l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"worker\" ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "işçi",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "öğretmen",
+       "lang": "tr",
+       "why": {
+        "tr": "O teacher."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şoför",
+       "lang": "tr",
+       "why": {
+        "tr": "O driver."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "work (çalışmak) + -er = işçi."
+     }
+    },
+    {
+     "id": "tren.a1u6l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "İngilizcede meslek söylerken a / an kullanılır: I'm a teacher."
+     },
+     "answer": true,
+     "explanation": {
+      "tr": "Doğru: Türkçede yok, İngilizcede şart."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "What do you do? — I'm a teacher / a student"
+    },
+    {
+     "tr": "Meslekten önce a / an: an engineer"
+    }
+   ]
+  }
+ ]
+}

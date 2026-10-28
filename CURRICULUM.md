@@ -80,6 +80,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş: … li ku ye?, li aliyê çepê/rastê, rasterast; Ev bi çiqasî ye?, biha/erzan | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | Serê min diêşe; Ez nexweş im; Divê ez herim cem bijîşk; dermanxane; Derbas be! | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | Hewa çawa ye?, Hewa germ/sar e, Berf dibare; bihar, havîn, payîz, zivistan; di zivistanê de | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | Karê te çi ye?, Ez mamoste me / xwendekar im (me ↔ im); Tu li ku dixebitî?, li dibistanê (nexweşxane = hasta + hane) | taslak (needs_native_review) |
 | Kurmancî → Türkçe | 1. ı, ö, ü, ğ | Kurmancî açıklamalarla; Türkçe ı = Kurmancî i; ğ sessiz | |
 | | 2. Ortak harfler ve ünlü uyumu | 24 ortak harf; kalın/ince ünlüler; -lar/-ler | **29/29** |
 | Kurmancî → Türkçe | Ünite 2 · 1. Silav bi tirkî | Kurmancî açıklamalı selamlaşma; Hoşça kal ↔ Güle güle | |
@@ -123,6 +124,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş: … لە کوێیە؟، لای ڕاست/چەپ؛ ئەمە بە چەندە؟، گران/هەرزان | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | سەرم دێشێت؛ نەخۆشم؛ دەبێت بچم بۆ لای دکتۆر؛ دەرمانخانە؛ خوا شیفات بدات | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | هەوا چۆنە؟، هەوا گەرمە/ساردە، بەفر دەبارێت؛ بەهار، هاوین، پاییز، زستان؛ لە زستاندا | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | کارت چییە؟، من مامۆستام (ـم = -ım); لە کوێ کار دەکەیت؟، لە قوتابخانە (نەخۆشخانە = hastane) | taslak (needs_native_review) |
 | Arapça → İngilizce | 1. P, B, F, V | yazı yönü, büyük/küçük harf, p≠b, v≠f | |
 | | 2. Kısa ünlüler | pen/pin, bed/bad; u = /ʌ/; c = k | |
 | | 3. th, sh, ch | th = ث/ذ, sh = ش, ch; h r l w y k; sıfat isimden önce | |
@@ -168,6 +170,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş: أَيْنَ …؟، عَلَى الْيَمِينِ/الْيَسَارِ؛ بِكَمْ هَذَا؟، غَالٍ/رَخِيص (dükkân ← دُكَّان) | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | رَأْسِي يُؤْلِمُنِي؛ أَنَا مَرِيضٌ؛ أَحْتَاجُ إِلَى طَبِيبٍ؛ صَيْدَلِيَّة؛ سَلَامَتُكَ (tabip, deva, maraz) | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | كَيْفَ الطَّقْسُ؟، حَارٌّ/بَارِدٌ، تُثْلِجُ؛ الرَّبِيع، الصَّيْف، الْخَرِيف، الشِّتَاء؛ فِي الشِّتَاءِ (sayfiye ← صَيْف) | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | مَا عَمَلُكَ/عَمَلُكِ؟، أَنَا مُعَلِّمٌ / مُعَلِّمَةٌ (muallim, talebe, amele); أَيْنَ تَعْمَلُ؟، فِي مَدْرَسَةٍ (medrese, mektep) | taslak (needs_native_review) |
 | Türkçe → Farsça | 1. Tanıdık kelimeler | yazılmayan kısa ünlüler; پ; â niteliği; **abdest = âb + dast** | |
 | | 2. چ ژ گ ve ilk cümle | Farsça ک/ی; sondaki ه = e; این ... است; Nevruz, mert, gül | |
 | | 3. Aynı sesi yazan harfler | s: ث س ص, z: ذ ز ض ظ, t: ت ط, h: ح ه, ğ: غ ق; ج خ ع ف; can, aşk, hamam | **32/32** |
@@ -190,6 +193,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş: … کجاست؟، سمت راست/چپ؛ این چقدر است؟، گران/ارزان (pazar ← بازار) | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | سرم درد می‌کند؛ مریضم؛ باید پیش دکتر بروم؛ داروخانه؛ خدا بد نده (dert ← درد) | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | هوا چطور است؟، هوا گرم/سرد است، برف می‌بارد؛ بهار، تابستان، پاییز، زمستان؛ در زمستان (bahar ← بهار) | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | شغلت چیست؟، من معلم هستم (muallim); کجا کار می‌کنی؟، در مدرسه (medrese), اداره (idare) | taslak (needs_native_review) |
 
 | İngilizce → Kurmancî | 3. The ezafe | roja baş, bavê min, diya min | |
 | | Unit 3 · 1. Family and colours | diya min, xwişka min; sêva sor / Sêv sor e | |
@@ -229,6 +233,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — sıfırdan (… nerede?, sağda/solda; Bu ne kadar?, pahalı/ucuz) | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | Başım ağrıyor; Hastayım; Doktora gitmem lazım; eczane; Geçmiş olsun! (sıfırdan) | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | Hava nasıl?, Hava sıcak/soğuk, Kar yağıyor; ilkbahar, yaz, sonbahar, kış; kışın, yazın; Kışın kar yağar (sıfırdan) | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | Ne iş yapıyorsun?, Öğretmenim / Öğrenciyim (-(y)Im); Nerede çalışıyorsun?, okulda / ofiste (-DA) (sıfırdan) | taslak (needs_native_review) |
 | | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | -(I)yor + -du: okuyordum; -DIğImdA (geldiğimde), -ken (okurken) (sıfırdan) | taslak (needs_native_review) |
 | İngilizce → Soranî | 1–4 | yön ve bitişme; ünlüler; boğaz sesleri ve ڵ ('full'daki kalın l); son harfler ve ilk cümle | **33/33** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | باش-م = fine-I.am; noun-first greetings; goodbye ↔ 'God be with ye'; Hint-Avrupa akrabalığı (dû ~ two, de ~ decem); ١–١٠ rakamları; sayı + tekil isim | |
@@ -372,6 +377,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş: Where is …?, on the left/right; How much is this?, expensive/cheap | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | My head hurts / I have a headache; I'm ill; I need a doctor; pharmacy; Get well soon! | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | What's the weather like?, It's hot/cold, It's snowing (boş it); spring, summer, autumn/fall, winter; in winter it snows | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | What do you do?, I'm a teacher (a/an şart); Where do you work?, at a school, My mother works … | taslak (needs_native_review) |
 | Kurmancî → İngilizce | Unit 1 · Tîp û deng (4 ders) | navê tîpê ≠ deng; j = c ya kurmancî, c = k/s, x = "ks", qu = "kw"; w/y wek kurmancî; sh = ş, ch = ç, th nû; i ≈ i ya kurmancî, ee ≈ î, oo ≈ û | **26/26** |
 | | Unit 2–5 · Silav, nasîn, hejmar, malbat, reng, xwarin, kafe, roj, saet | navê min → my name (îzafe berevajî); kumê sor → a red hat; -ek → a/an (berî navdêrê); Ez birçî me = I'm hungry; sê û nîv → half past three | |
 | | A1 · dema niha, borî, bê, fermanî, pirs | di- → -s/don't; ergatîv tune (Min nan xwar → I ate bread); Ez ê biçim ≈ I will go; Rûne!/Rûnin! → Sit down!; do-support | |
