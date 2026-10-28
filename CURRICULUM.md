@@ -344,6 +344,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | Kurmancî → Arapça | A0–A1 (18 ders; Türkçe→Arapça kursunun yapısından Kurmancî öğrenciye uyarlandı) | q/x/ẍ Kurmancîde zaten var (ق خ غ kolay); w = و; ث/ذ Kurmancî alıntılarda s/z; zayend Kurmancîde izafede, Arapçada sıfat ve «bu»da; gelo ↔ هَلْ; Kurmancî gün adları da sayılardan (yek-şem ↔ الْأَحَد); ergatif geçmiş ↔ Arapça mazi | **33/33** |
 | | A1–B2 hikâyeler | LIDA Stories (30) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Kurmancî açıklamalı uyarlama (karîn/divê, دەتوانم/دەبێت, می‌توانم/باید, أستطيع/يجب karşılıklarıyla) | taslak (needs_native_review) |
+| | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-ar kursundan uyarlama | taslak (needs_native_review) |
 | Arapça → Kurmancî | A0–A1 (16 ders; Soranî→Kurmancî kursunun yapısından Arapça konuşan öğrenciye uyarlandı) | Arapçada olmayan p/g/v/ç/ê; Hawar'da ح → h, ع yazılmaz; navê min ↔ Arapça izafe; cinsiyet izafede (bavê / xwişka) — sıfat ve «ev» değişmez; fiil sonda (Ez nan dixwazim ↔ أريد خبزًا); ma ≈ هل; ergatif geçmiş (Min nan xwar) | **31/31** |
 | | A1–B2 hikâyeler | LIDA Stories (30) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma (karîn/divê, -tir/herî); öğrencinin dilindeki karşılıklarla | taslak (needs_native_review) |
@@ -351,6 +352,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | Soranî → Arapça | A0–A1 (18 ders; Türkçe→Arapça kursunun yapısından Soranî öğrenciye uyarlandı) | aynı yazı yönü ve bağlanma kuralları; ح/ع/ق/غ Soranîde zaten var; ي/ك biçimleri; ـِي ↔ ـم (اِسْمِي = ناوم); ئایا ↔ هَلْ; Soranî gün adları da sayılardan (یەکشەممە ↔ الْأَحَد) | **33/33** |
 | | A1–B2 hikâyeler | LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Soranî açıklamalı uyarlama (karîn/divê, دەتوانم/دەبێت, می‌توانم/باید, أستطيع/يجب karşılıklarıyla) | taslak (needs_native_review) |
+| | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-ar kursundan uyarlama | taslak (needs_native_review) |
 | Farsça → Kurmancî | A0–A1 (16 ders; Soranî→Kurmancî kursunun yapısından Farsça konuşan öğrenciye uyarlandı) | iki İran dili: ortak kelimeler (nan, şev, roj, av); izafe ↔ kesre-i izafe ama cinsiyetli (-ê/-a); di- ≈ mî-, bi- ≈ be-, me- ≈ eski Farsça ma-; w ≠ v; ergatif geçmiş (Min nan xwar) | **31/31** |
 | | A1–B2 hikâyeler | LIDA Stories (30) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma (karîn/divê, -tir/herî); öğrencinin dilindeki karşılıklarla | taslak (needs_native_review) |
@@ -358,18 +360,22 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | Kurmancî → Farsça | A0–A1 (17 ders; Türkçe→Farsça kursunun yapısından Kurmancî öğrenciye uyarlandı) | iki İran dili: ortak kelimeler (nan, av, dest, roj); di-xwîn-im ↔ می‌خوانم, bi- ↔ بـ; izafe Farsçada cinsiyetsiz; Farsça geçmiş ergatif değil (Min nan xwar ↔ نان خوردم); Latin → Arap-Fars yazısı, yazılmayan kısa ünlüler | **32/32** |
 | | A1–B2 hikâyeler | LIDA Stories (30) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Kurmancî açıklamalı uyarlama (karîn/divê, دەتوانم/دەبێت, می‌توانم/باید, أستطيع/يجب karşılıklarıyla) | taslak (needs_native_review) |
+| | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-fa kursundan uyarlama | taslak (needs_native_review) |
 | Arapça → Soranî | A0–A1 (18 ders; Türkçe→Soranî kursunun yapısından Arapça konuşan öğrenciye uyarlandı) | aynı yazı ve bağlanma kuralları; ح/ع/غ/خ/ق zaten tanıdık; yeni harfler پ چ ژ گ ڤ ڕ ڵ ێ ۆ ە; ünlüler yazılır; sayıdan sonra tekil isim (سێ کچ ↔ ثلاث بنات); haftanın günleri sayıyla (یەکشەممە ↔ الأحد); gelecek eki yok (سـ/سوف yok); ergatif geçmiş (نانم خوارد) | **33/33** |
 | | A1–B2 hikâyeler | LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Arapça açıklamalı uyarlama | taslak (needs_native_review) |
 | Farsça → Arapça | A0–A1 (18 ders; Türkçe→Arapça kursunun yapısından Farsça konuşan öğrenciye uyarlandı) | aynı yazı, ama Farsçada birleşen sesler ayrılır (ث/س/ص, ذ/ز/ض/ظ, ت/ط, ح/ه, غ/ق); ي/ك ↔ ی/ک, ٤٥٦ ↔ ۴۵۶; binlerce ortak kelime (کتاب، قلم، صبر، طبیب); fiil başta (أُرِيدُ خُبْزًا ↔ نان می‌خواهم); cinsiyet; sayıdan sonra çoğul; saat sıra sayısıyla; هَلْ ↔ آیا | **33/33** |
 | | A1–B2 hikâyeler | LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Farsça açıklamalı uyarlama (karîn/divê, دەتوانم/دەبێت, می‌توانم/باید, أستطيع/يجب karşılıklarıyla) | taslak (needs_native_review) |
+| | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-ar kursundan uyarlama | taslak (needs_native_review) |
 | Arapça → Farsça | A0–A1 (17 ders; Türkçe→Farsça kursunun yapısından Arapça konuşan öğrenciye uyarlandı) | aynı yazı + پ چ ژ گ; ک/ی ↔ ك/ي; Arapça alıntılar Farsçada gırtlak sesi ve kalınlık olmadan (ث/س/ص = s, ض = z, ح = h, ع ≈ duraklama); Arapçadaki Farsça alıntılar (دستور، شيش بيش، خوش، سبزي، قرمزي); fiil sonda; cinsiyet yok; sayıdan sonra tekil; gün adları Arapçadaki gibi sayıyla (یکشنبه ↔ الأحد) | **32/32** |
 | | A1–B2 hikâyeler | LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Arapça açıklamalı uyarlama (karîn/divê, دەتوانم/دەبێت, می‌توانم/باید, أستطيع/يجب karşılıklarıyla) | taslak (needs_native_review) |
+| | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-fa kursundan uyarlama | taslak (needs_native_review) |
 | Soranî → Farsça | A0–A1 (17 ders; Türkçe→Farsça kursunun yapısından Soranî konuşan öğrenciye uyarlandı) | iki İran dili: ortak kelimeler (nan, dest/dast, dost/dust, roj/ruz) ve aynı پ چ ژ گ; Farsçada kısa ünlüler yazılmaz, ڵ ڕ ێ ۆ ە yok, و = v; izafe -e ↔ Soranî -î; دە- ↔ می‌; gün adları ikisinde de sayıyla; Farsça geçmiş ergatif değil (نانم خوارد ↔ نان خوردم) | **32/32** |
 | | A1–B2 hikâyeler | LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Soranî açıklamalı uyarlama (karîn/divê, دەتوانم/دەبێت, می‌توانم/باید, أستطيع/يجب karşılıklarıyla) | taslak (needs_native_review) |
+| | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-fa kursundan uyarlama | taslak (needs_native_review) |
 | Farsça → Soranî | A0–A1 (18 ders; Türkçe→Soranî kursunun yapısından Farsça konuşan öğrenciye uyarlandı) | aynı yazı ama Soranîde ünlüler yazılır; yeni harfler ڕ ڵ ێ ۆ ە ڤ, و = w; Farsçada birleşen ح/ه, ع, غ/ق Soranîde ayrı; ortak kelimeler ve aynı gün adları; izafe -î ↔ -e; دە- ↔ می‌; gelecek eki yok (سبەینێ دەچم ↔ فردا خواهم رفت); ergatif geçmiş (نانم خوارد ↔ نان خوردم) | **33/33** |
 | | A1–B2 hikâyeler | LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Farsça açıklamalı uyarlama | taslak (needs_native_review) |

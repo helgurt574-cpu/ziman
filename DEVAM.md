@@ -260,7 +260,8 @@
 - Yeni tematik A1 ünitesi **a1.u3 Şehirde** (yol sorma + alışveriş, 2 ders) Türkçe kaynaklı 5 kursa sıfırdan yazıldı (tr-kmr, tr-ar, tr-fa, tr-ckb, tr-en); her hedef dile 8 yeni sözlük kaydı (`*.a1.*`). Not: yeni Soranî metinlerin sesi yok (RegaLabs sesleri yalnız önceden üretilmiş metinler için; yeni metinler için Aran sesiyle ek üretim gerekir). Üretici artık birim/seviye alıyor (`build(..., unit='a1.u3', level='A1')`, `add_unit(..., after='a1.g1')`).
 - a1.u3 Şehirde İngilizce açıklamalı 4 kursa uyarlandı (en-kmr, en-ar, en-fa, en-ckb) ve Türkçe hedef için en-tr'ye sıfırdan yazıldı (tr sözlüğe 8 kayıt): 10 ders.
 - a1.u3 Şehirde 7 kursa daha uyarlandı: Türkçe hedefli kmr-tr, ckb-tr, ar-tr, fa-tr (en-tr'den) ve Kurmancî hedefli ckb-kmr, ar-kmr, fa-kmr (tr-kmr'den): 14 ders.
-- Sıradaki: a1.u3'ü kalan 13 kursa uyarlamak (Arapça hedefli kmr-ar, ckb-ar, fa-ar; Farsça hedefli kmr-fa, ckb-fa, ar-fa; Soranî hedefli kmr-ckb, ar-ckb, fa-ckb; İngilizce hedefli kmr-en, ckb-en, ar-en, fa-en — bunun için önce tr-en'deki a1.u3 kaynak) (`extract_adapt.py tr-X DST tr a1-u3` + `build_adapt.py … a1-u3`; course.json'a `add_unit`); sonra A2'ye ikinci dilbilgisi birimi (geçmişin sürekli/hikâye biçimleri) ve A1 sağlık ünitesi ve kelime dersleriyle derinleştirmek; Kurmancî/Soranî için B2+ kaynak arayışı; Kurmancî/Soranî için B2+ kaynak arayışı.
+- a1.u3 Şehirde Arapça ve Farsça hedefli 6 kursa daha uyarlandı (kmr-ar, ckb-ar, fa-ar, kmr-fa, ckb-fa, ar-fa): 12 ders.
+- Sıradaki: a1.u3'ü kalan 7 kursa uyarlamak (Soranî hedefli kmr-ckb, ar-ckb, fa-ckb; İngilizce hedefli kmr-en, ckb-en, ar-en, fa-en ← tr-en) (`extract_adapt.py tr-X DST tr a1-u3` + `build_adapt.py … a1-u3`; course.json'a `add_unit`); sonra A2'ye ikinci dilbilgisi birimi (geçmişin sürekli/hikâye biçimleri) ve A1 sağlık ünitesi ve kelime dersleriyle derinleştirmek; Kurmancî/Soranî için B2+ kaynak arayışı; Kurmancî/Soranî için B2+ kaynak arayışı.
 
 
 ## Sıradaki adaylar
