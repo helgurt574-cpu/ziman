@@ -1,0 +1,552 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.u12.l1",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Tatilde nereye gittin?: where did you go?"
+ },
+ "objective": {
+  "en": "Say where you went on holiday: Tatilde nereye gittin? (where did you go on holiday?), Deniz kenarına gittim (I went to the seaside), Dağa gittik (we went to the mountains)."
+ },
+ "outcomes": [
+  {
+   "en": "I can ask Tatilde nereye gittin?"
+  },
+  {
+   "en": "Past tense: gittim, gittin, gittik (-DI)."
+  },
+  {
+   "en": "I can say places with -(y)A: deniz kenarına, dağa."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.a1.u11.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.tatil",
+  "tr.a1.deniz-kenari",
+  "tr.dag",
+  "tr.a1.yuzmek"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 thematic unit (holidays) written from scratch; examples should be reviewed by a Turkish teacher."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Dün gittim (I went yesterday); gitmek = to go."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Where did you go?"
+   },
+   "paragraphs": [
+    {
+     "en": "\"On holiday\": tatilde (tatil + de). \"Where did you go?\": Nereye gittin? (nere + ye = to where)."
+    },
+    {
+     "en": "The past tense uses -DI + person: git → gitti (t → d before a vowel in gitmek: gid-iyor, but git-ti). gittim (I went), gittin (you went), gitti (he/she went), gittik (we went). -DI has eight forms by vowel harmony and voicing: -dı -di -du -dü -tı -ti -tu -tü."
+    },
+    {
+     "en": "Places with -(y)A (\"to\"): deniz kenarına (to the seaside), dağa (to the mountains), köye (to the village), dedemin köyüne (to my grandfather's village)."
+    }
+   ],
+   "callout": {
+    "en": "Tatilde nereye gittin? — Deniz kenarına gittim."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.tatil"
+    },
+    {
+     "entryId": "tr.a1.deniz-kenari"
+    },
+    {
+     "entryId": "tr.dag"
+    },
+    {
+     "entryId": "tr.a1.yuzmek"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "entr.a1u12l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Tatilde"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "nereye"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "gittin?"
+      }
+     ],
+     "translations": {
+      "en": "Where did you go on holiday?"
+     }
+    },
+    {
+     "id": "entr.a1u12l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Deniz"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kenarına"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "gittim."
+      }
+     ],
+     "translations": {
+      "en": "I went to the seaside."
+     },
+     "note": {
+      "en": "git + ti + m."
+     }
+    },
+    {
+     "id": "entr.a1u12l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Dedemin"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "köyüne"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "gittik."
+      }
+     ],
+     "translations": {
+      "en": "We went to my grandfather's village."
+     },
+     "note": {
+      "en": "git + ti + k."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u12l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Deniz kenarına gittim.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Deniz kenarına gittim.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Dağa gittim.",
+       "lang": "tr",
+       "why": {
+        "en": "dağ = mountain."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Köye gittim.",
+       "lang": "tr",
+       "why": {
+        "en": "köy = village."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "deniz kenarı = seaside."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u12l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"We went to the mountains.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Dağa gittik.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Dağa gittim.",
+       "lang": "tr",
+       "why": {
+        "en": "That is \"I went\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Dağa gidiyoruz.",
+       "lang": "tr",
+       "why": {
+        "en": "That is \"we are going\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "git + ti + k."
+     }
+    },
+    {
+     "id": "entr.a1u12l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build: \"Where did you go on holiday?\""
+     },
+     "tiles": [
+      "Tatilde",
+      "nereye",
+      "gittin?",
+      "gidiyorsun?"
+     ],
+     "answers": [
+      [
+       "Tatilde",
+       "nereye",
+       "gittin?"
+      ]
+     ],
+     "explanation": {
+      "en": "Tatilde + nereye + gittin?"
+     },
+     "stimulus": {
+      "text": "Where did you go on holiday?",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say where you went on your last holiday."
+   },
+   "prompts": [
+    {
+     "text": "Tatilde deniz kenarına gittik. Sonra dedemin köyüne gittim.",
+     "lang": "tr",
+     "translation": {
+      "en": "On holiday we went to the seaside. Then I went to my grandfather's village."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u12l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: \"I went\""
+     },
+     "answers": [
+      "gittim",
+      "Gittim"
+     ],
+     "nearMisses": [
+      {
+       "answer": "gitdim",
+       "why": {
+        "en": "After t the ending is -ti: gittim."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "git + ti + m."
+     },
+     "stimulus": {
+      "text": "I went",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u12l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "tatil",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "holiday",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "deniz kenarı",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "seaside",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "dağ",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "mountain",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "köy",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "village",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Holiday places."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.a1u12l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"Where did you go?\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Nereye gittin?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Nereye gidiyorsun?",
+       "lang": "tr",
+       "why": {
+        "en": "That is \"where are you going?\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Nerelisin?",
+       "lang": "tr",
+       "why": {
+        "en": "That is \"where are you from?\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "gittin = you went."
+     }
+    },
+    {
+     "id": "entr.a1u12l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "What does \"gittik\" mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "we went",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "we are going",
+       "lang": "en",
+       "why": {
+        "en": "That is gidiyoruz."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I went",
+       "lang": "en",
+       "why": {
+        "en": "That is gittim."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "git + ti + k."
+     }
+    },
+    {
+     "id": "entr.a1u12l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "The Turkish past tense ending -DI becomes -ti after t: gittim."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: t is voiceless."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "Tatilde nereye gittin? — Deniz kenarına gittim"
+    },
+    {
+     "en": "gittim · gittin · gitti · gittik"
+    }
+   ]
+  }
+ ]
+}
