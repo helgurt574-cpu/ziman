@@ -186,6 +186,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 Grammar · Future, commands, questions | Ez ê biçim; Bixwîne!, Biçe!/Here!, Meke!/Neke!; question words stay before the verb | |
 | | A2 Grammar · Can, must, comparison | Ez dikarim biçim, Divê ez biçim; mezintir, ji … -tir, herî | |
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
+| | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — Türkçe kaynaklı kurstan İngilizce açıklamalı uyarlama | taslak (needs_native_review) |
 | İngilizce → Türkçe | Unit 2 · 2. Family and home | iyelik -(ı)m, dörtlü ünlü uyumu (evim, okulum, gözüm, oğlum) | |
 | | Unit 2 · 3. Colours | colour before noun (as in English); kırmızı ~ crimson, mavi, beyaz, siyah borrowed; kara (Karadeniz); no plural on colours | |
 | | Unit 3 · 1. Food | istiyorum / istemiyorum (-me- inside the verb); verb last; Acıktım = I'm hungry | |
@@ -202,6 +203,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 Grammar · Can, must, comparison | gidebilirim, gidemem, gitmeliyim; daha, -den daha, en | |
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1–B1 resimli hikâyeler (`*.sbc.s<no>`) | Storybooks Canada (African Storybook): 40 hikâye, sayfa sayfa metin + karşılığı; Arapça hedefte gönüllü anadili kaydı, diğerlerinde yapay ses (Soranîde ses yok) | taslak (needs_native_review) |
+| | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — sıfırdan (… nerede?, sağda/solda; Bu ne kadar?, pahalı/ucuz) | taslak (needs_native_review) |
 | İngilizce → Soranî | 1–4 | yön ve bitişme; ünlüler; boğaz sesleri ve ڵ ('full'daki kalın l); son harfler ve ilk cümle | **33/33** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | باش-م = fine-I.am; noun-first greetings; goodbye ↔ 'God be with ye'; Hint-Avrupa akrabalığı (dû ~ two, de ~ decem); ١–١٠ rakamları; sayı + tekil isim | |
 | | Unit 2 · 3. Introductions | ناوت چییە؟ — ناوم ...ە/...یە; ـم = my / I am (English order mirrored) | |
@@ -217,6 +219,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1–B1 resimli hikâyeler (`*.sbc.s<no>`) | Storybooks Canada (African Storybook): 40 hikâye, sayfa sayfa metin + karşılığı; Arapça hedefte gönüllü anadili kaydı, diğerlerinde yapay ses (Soranîde ses yok) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma: دەتوانم / دەبێت; لە … -تر, -ترین (İngilizce açıklamalı) | taslak (needs_native_review) |
+| | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — Türkçe kaynaklı kurstan İngilizce açıklamalı uyarlama | taslak (needs_native_review) |
 | İngilizce → Arapça | 1–4 | harekeler; ج ح خ / د ذ ر ز (ذ = 'this'); kalın sesler; hemze, ة, güneş/ay harfleri (algebra, as-salāmu ʿalaykum) | **33/33** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | ḥāluka/ḥāluki; call-and-reply greetings; ٠–٩ and 'Arabic numerals'; plural after 3–10, dual -āni | |
 | | Unit 2 · 3. Introductions | mā smuka/smuki? — ismī ...; no 'am/is' in the present (anā ṭālibun); m/f nouns | |
@@ -232,6 +235,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1–B1 resimli hikâyeler (`*.sbc.s<no>`) | Storybooks Canada (African Storybook): 40 hikâye, sayfa sayfa metin + karşılığı; Arapça hedefte gönüllü anadili kaydı, diğerlerinde yapay ses (Soranîde ses yok) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma: أَسْتَطِيعُ أَنْ / يَجِبُ أَنْ; أَفْعَلُ مِنْ, الْأَفْعَلُ (İngilizce açıklamalı) | taslak (needs_native_review) |
+| | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — Türkçe kaynaklı kurstan İngilizce açıklamalı uyarlama | taslak (needs_native_review) |
 | İngilizce → Farsça | 1–3 | yazılmayan kısa ünlüler, pajamas; چ ژ گ, شاه/checkmate, bazaar; aynı sesi yazan harfler | **32/32** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | خوب-م ↔ 'I am'; noun-first greetings; haft ~ hepta, dah ~ decem; ۱–۱۰ | |
 | | Unit 2 · 3. Introductions | اسم شما چیست؟ — اسم من ... است; ezafe esm-e man; verb last; شما/تو | |
@@ -247,6 +251,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1–B1 resimli hikâyeler (`*.sbc.s<no>`) | Storybooks Canada (African Storybook): 40 hikâye, sayfa sayfa metin + karşılığı; Arapça hedefte gönüllü anadili kaydı, diğerlerinde yapay ses (Soranîde ses yok) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma: می‌توانم / باید; -تر از, -ترین (İngilizce açıklamalı) | taslak (needs_native_review) |
+| | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — Türkçe kaynaklı kurstan İngilizce açıklamalı uyarlama | taslak (needs_native_review) |
 | Arapça → Türkçe | Ünite 1 · 1. Sekiz ünlü ve özel harfler | ünlüler yazılır (Arapçada 3 kısa hareke yazılmaz); **p ≠ b, v ≠ f**; ç = تش, c = ج, ş = ش, g = Mısır cimi, ğ; çay = شاي | |
 | | Ünite 1 · 2. Tanıdık harfler ve Arapça kökenli kelimeler | ح/خ → h, ق → k, ص → s, ط → t, ع düşer (حساب → hesap, ساعة → saat); -lar/-ler | **29/29** |
 | | Ünite 2 · 1. Selamlaşma | Merhaba, Selamünaleyküm, teşekkür (تشكّر); **nasılsın cinsiyetsiz**; Hoş geldin — Hoş bulduk; Hoşça kal (giden) / Güle güle (kalan) | |
