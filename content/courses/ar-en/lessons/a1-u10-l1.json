@@ -1,0 +1,581 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a1.u10.l1",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "I'm wearing a red shirt: مَاذَا تَلْبَسُ؟"
+ },
+ "objective": {
+  "ar": "قل ماذا تلبس: What are you wearing? (ماذا تلبس؟)، I'm wearing a red shirt (ألبس قميصًا أحمر)."
+ },
+ "outcomes": [
+  {
+   "ar": "أسمّي الملابس: shirt، trousers، coat، shoes، hat."
+  },
+  {
+   "ar": "أقول «لبس» بـ wear: I'm wearing …"
+  },
+  {
+   "ar": "يأتي اللون قبل الاسم: a red shirt."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "ar-en.a1.u9.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.a1.shirt",
+  "en.a1.trousers",
+  "en.a1.coat",
+  "en.a1.shoes"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 ünite 10 (giysiler) tr-en'den ar açıklamalarla uyarlandı; açıklamalar (ar) anadili öğretmenince, hedef dil içeriği bir en öğretmenince gözden geçirilmeli. Renk–isim sırası ve ezafe, Arapçada renk cinsiyet uyumu, Farsça پوشیده‌ام, emir/iyelik (xwe / ـەکەت / ـت را / ـكَ / your) karşılaştırmaları özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "الألوان: red (أحمر)، blue (أزرق)، black (أسود)، white (أبيض)، green (أخضر)، yellow (أصفر)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "ماذا تلبس؟"
+   },
+   "paragraphs": [
+    {
+     "ar": "الملابس: shirt (قميص)، trousers (بنطال؛ جمع دائمًا!)، coat (معطف)، shoes (حذاء)، hat (قبّعة)."
+    },
+    {
+     "ar": "في الإنجليزية يأتي اللون قبل الاسم — بخلاف العربية (قميص أحمر): a red shirt، black shoes. واللون لا يتغيّر بحسب الجنس أو العدد: a red shirt، red shoes — بخلاف أحمر / حمراء."
+    },
+    {
+     "ar": "«ماذا تلبس الآن؟»: What are you wearing? الجواب: I'm wearing a red shirt. وللعادة المضارع البسيط: I wear a uniform at work (ألبس زيًّا رسميًّا في العمل). Trousers جمع: My trousers are blue (بنطالي أزرق)."
+    }
+   ],
+   "callout": {
+    "ar": "What are you wearing? — I'm wearing a red shirt."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات"
+   },
+   "words": [
+    {
+     "entryId": "en.a1.shirt"
+    },
+    {
+     "entryId": "en.a1.trousers"
+    },
+    {
+     "entryId": "en.a1.coat"
+    },
+    {
+     "entryId": "en.a1.shoes"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "أمثلة"
+   },
+   "sentences": [
+    {
+     "id": "tren.a1u10l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "What"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "are"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "you"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "wearing?"
+      }
+     ],
+     "translations": {
+      "ar": "ماذا تلبس؟"
+     }
+    },
+    {
+     "id": "tren.a1u10l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I'm"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "wearing"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "a"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "red"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "shirt."
+      }
+     ],
+     "translations": {
+      "ar": "ألبس قميصًا أحمر."
+     },
+     "note": {
+      "ar": "am + wearing."
+     }
+    },
+    {
+     "id": "tren.a1u10l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "trousers"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "are"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "blue."
+      }
+     ],
+     "translations": {
+      "ar": "بنطالي أزرق."
+     },
+     "note": {
+      "ar": "trousers جمع → are."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u10l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ جملة؟"
+     },
+     "audio": {
+      "text": "I'm wearing a red shirt.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I'm wearing a red shirt.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I'm wearing a blue shirt.",
+       "lang": "en",
+       "why": {
+        "ar": "blue = أزرق."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I'm wearing a black coat.",
+       "lang": "en",
+       "why": {
+        "ar": "coat = معطف."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "red = أحمر."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u10l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«ألبس معطفًا أسود.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I'm wearing a black coat.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I'm wearing a coat black.",
+       "lang": "en",
+       "why": {
+        "ar": "يأتي اللون قبل الاسم."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I wearing a black coat.",
+       "lang": "en",
+       "why": {
+        "ar": "am ناقصة: I'm wearing."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "a + black + coat."
+     }
+    },
+    {
+     "id": "tren.a1u10l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة: «ألبس قميصًا أحمر.»"
+     },
+     "tiles": [
+      "I'm",
+      "wearing",
+      "a",
+      "red",
+      "shirt",
+      "blue"
+     ],
+     "answers": [
+      [
+       "I'm",
+       "wearing",
+       "a",
+       "red",
+       "shirt"
+      ]
+     ],
+     "explanation": {
+      "ar": "I'm wearing + a red shirt."
+     },
+     "stimulus": {
+      "text": "أَلْبَسُ قَمِيصًا أَحْمَرَ.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "قل ماذا تلبس اليوم."
+   },
+   "prompts": [
+    {
+     "text": "Today I'm wearing a white shirt and blue trousers.",
+     "lang": "en",
+     "translation": {
+      "ar": "اليوم ألبس قميصًا أبيض وبنطالًا أزرق."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u10l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ar": "اكتب بالإنجليزية: «قميص أحمر»"
+     },
+     "answers": [
+      "red shirt",
+      "a red shirt",
+      "Red shirt"
+     ],
+     "nearMisses": [
+      {
+       "answer": "shirt red",
+       "why": {
+        "ar": "اللون قبل الاسم: red shirt."
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "red + shirt."
+     },
+     "stimulus": {
+      "text": "قَمِيصٌ أَحْمَرُ",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u10l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "طابِق."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "shirt",
+        "lang": "en"
+       },
+       "right": {
+        "text": "قَمِيص",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "trousers",
+        "lang": "en"
+       },
+       "right": {
+        "text": "بِنْطَال",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "coat",
+        "lang": "en"
+       },
+       "right": {
+        "text": "مِعْطَف",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "shoes",
+        "lang": "en"
+       },
+       "right": {
+        "text": "حِذَاء",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "الملابس."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.a1u10l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«ماذا تلبس؟»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "What are you wearing?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "What are you eating?",
+       "lang": "en",
+       "why": {
+        "ar": "eat = أكل."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Where are you?",
+       "lang": "en",
+       "why": {
+        "ar": "where = أين."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "wear = لبس."
+     }
+    },
+    {
+     "id": "tren.a1u10l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "ما معنى «hat»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "قُبَّعَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "حِذَاء",
+       "lang": "ar",
+       "why": {
+        "ar": "هذه shoes."
+       }
+      },
+      {
+       "id": "c",
+       "text": "قَمِيص",
+       "lang": "ar",
+       "why": {
+        "ar": "هذه shirt."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "hat = قبّعة."
+     }
+    },
+    {
+     "id": "tren.a1u10l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صح أم خطأ؟"
+     },
+     "statement": {
+      "ar": "في الإنجليزية كلمة trousers (بنطال) اسم جمع: My trousers are blue."
+     },
+     "answer": true,
+     "explanation": {
+      "ar": "صح: مع are."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة"
+   },
+   "points": [
+    {
+     "ar": "shirt · trousers · coat · shoes · hat"
+    },
+    {
+     "ar": "What are you wearing? — I'm wearing a red shirt"
+    }
+   ]
+  }
+ ]
+}
