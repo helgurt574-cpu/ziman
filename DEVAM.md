@@ -278,6 +278,7 @@
 - Yeni A1 ünitesi **a1.u7 Ulaşım** (neyle gidiyorsun?; durak ve bilet, 2 ders) Türkçe kaynaklı 5 kursa ve en-tr'ye sıfırdan yazıldı (12 ders); mevcut otobûs/trên/bilet/durak kayıtları yeniden kullanıldı.
 - a1.u7 8 kursa uyarlandı: en-kmr, en-ar, en-fa, en-ckb (tr-X'ten) ve kmr-tr, ckb-tr, ar-tr, fa-tr (en-tr'den): 16 ders; toplam 14 kurs.
 - a1.u7 kalan 16 kursa uyarlandı (tr-X'ten; açıklamalar kaynak dilde): 32 ders. **30 kursun hepsinde artık A1 'Ulaşım' ünitesi var.**
+- Yeni A1 ünitesi **a1.u8 Boş zaman** (ne yapmayı seversin?; hafta sonu ve sıklık zarfları, 2 ders) Türkçe kaynaklı 5 kursa ve en-tr'ye sıfırdan yazıldı (12 ders). Dile özgü noktalar: İngilizce never + olumlu fiil, Türkçe hiç + olumsuz fiil, Kurmancî ji … hez kirin, Farsça را, Arapça masdar (أُحِبُّ القِرَاءَةَ). Sıradaki: a1.u8'i diğer 24 kursa uyarlamak.
 - Soranî hedefli 5 kursa (tr/en/kmr/ar/fa-ckb) A0 'Latin harflerle Soranî' dersi eklendi (a0.lat, alfabe ünitesinin ardından): ř ł ḧ ẍ ʿ, ê î û, و = w/u, ی = y/î, yazılmayan kısa i; yazıyı soran alıştırmalarda seçenekler Arap harfli kalır (ckb-Arab). Tek başına yazılmış harfler artık harf değeriyle çevriliyor.
 - Sıradaki: yeni Soranî metinler için Aran sesiyle ek ses üretimi; Kurmancî/Soranî için B2+ kaynak arayışı.
 - Kullanıcı kararı (2026-10-28): masaüstü (Tauri) ve APK derlemesi içerik bitene kadar yapılmayacak; öncelik müfredat.

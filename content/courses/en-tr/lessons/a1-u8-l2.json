@@ -1,0 +1,558 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.u8.l2",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Hafta sonu: at the weekend"
+ },
+ "objective": {
+  "en": "Talk about your weekend and habits: Hafta sonu ne yaparsın?, her zaman (always), bazen (sometimes), hiç (never)."
+ },
+ "outcomes": [
+  {
+   "en": "I can ask Hafta sonu ne yaparsın?"
+  },
+  {
+   "en": "I can say how often with her zaman and bazen."
+  },
+  {
+   "en": "I can say \"never\" with hiç + a negative verb."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.a1.u8.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.a1.hafta-sonu",
+  "tr.kz.her-zaman",
+  "tr.kz.bazen",
+  "tr.kz.hic"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 thematic unit (free time) written from scratch; examples should be reviewed by a Turkish teacher."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "… severim (I like …)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "What do you do at the weekend?"
+   },
+   "paragraphs": [
+    {
+     "en": "\"What do you do at the weekend?\": Hafta sonu ne yaparsın? Habits use the aorist: futbol oynarım (I play football), sinemaya giderim (I go to the cinema)."
+    },
+    {
+     "en": "How often: her zaman (always), bazen (sometimes). Her zaman kitap okurum (I always read books), Bazen sinemaya giderim (I sometimes go to the cinema)."
+    },
+    {
+     "en": "Careful: \"never\" is hiç + a NEGATIVE verb: Hiç televizyon izlemem (I never watch TV) — unlike English, where the verb stays positive."
+    }
+   ],
+   "callout": {
+    "en": "Hafta sonu ne yaparsın? · her zaman · bazen · hiç + negative verb"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.a1.hafta-sonu"
+    },
+    {
+     "entryId": "tr.kz.her-zaman"
+    },
+    {
+     "entryId": "tr.kz.bazen"
+    },
+    {
+     "entryId": "tr.kz.hic"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "entr.a1u8l2.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hafta"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "sonu"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ne"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yaparsın?"
+      }
+     ],
+     "translations": {
+      "en": "What do you do at the weekend?"
+     }
+    },
+    {
+     "id": "entr.a1u8l2.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bazen"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "sinemaya"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "giderim."
+      }
+     ],
+     "translations": {
+      "en": "I sometimes go to the cinema."
+     },
+     "note": {
+      "en": "bazen = sometimes."
+     }
+    },
+    {
+     "id": "entr.a1u8l2.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hiç"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "televizyon"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "izlemem."
+      }
+     ],
+     "translations": {
+      "en": "I never watch TV."
+     },
+     "note": {
+      "en": "hiç + negative verb."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u8l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Bazen sinemaya giderim.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bazen sinemaya giderim.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Her zaman sinemaya giderim.",
+       "lang": "tr",
+       "why": {
+        "en": "her zaman = always."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hiç sinemaya gitmem.",
+       "lang": "tr",
+       "why": {
+        "en": "hiç … gitmem = never go."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "bazen = sometimes."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u8l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"I always read books.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Her zaman kitap okurum.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bazen kitap okurum.",
+       "lang": "tr",
+       "why": {
+        "en": "bazen = sometimes."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hiç kitap okumam.",
+       "lang": "tr",
+       "why": {
+        "en": "That is \"I never read books\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "her zaman = always."
+     }
+    },
+    {
+     "id": "entr.a1u8l2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build: \"I never watch TV.\""
+     },
+     "tiles": [
+      "Hiç",
+      "televizyon",
+      "izlemem",
+      "izlerim"
+     ],
+     "answers": [
+      [
+       "Hiç",
+       "televizyon",
+       "izlemem"
+      ]
+     ],
+     "explanation": {
+      "en": "hiç + negative verb: izlemem."
+     },
+     "stimulus": {
+      "text": "I never watch TV.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Describe your weekends."
+   },
+   "prompts": [
+    {
+     "text": "Hafta sonu futbol oynarım ve bazen sinemaya giderim.",
+     "lang": "tr",
+     "translation": {
+      "en": "At the weekend I play football and I sometimes go to the cinema."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u8l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: \"sometimes\""
+     },
+     "answers": [
+      "bazen",
+      "Bazen"
+     ],
+     "nearMisses": [
+      {
+       "answer": "hiç",
+       "why": {
+        "en": "hiç = never (with a negative verb)."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "bazen = sometimes."
+     },
+     "stimulus": {
+      "text": "sometimes",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u8l2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "her zaman",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "always",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "bazen",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "sometimes",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "hiç",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "never (+ negative)",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "hafta sonu",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "weekend",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Frequency and time."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.a1u8l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"I never go to the cinema.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hiç sinemaya gitmem.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Hiç sinemaya giderim.",
+       "lang": "tr",
+       "why": {
+        "en": "hiç needs a negative verb: gitmem."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bazen sinemaya gitmem.",
+       "lang": "tr",
+       "why": {
+        "en": "bazen = sometimes."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "hiç + gitmem."
+     }
+    },
+    {
+     "id": "entr.a1u8l2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "What does \"her zaman\" mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "always",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "sometimes",
+       "lang": "en",
+       "why": {
+        "en": "That is bazen."
+       }
+      },
+      {
+       "id": "c",
+       "text": "never",
+       "lang": "en",
+       "why": {
+        "en": "That is hiç."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "her zaman = always."
+     }
+    },
+    {
+     "id": "entr.a1u8l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In Turkish, \"never\" is hiç with a negative verb: Hiç gitmem."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: unlike English \"I never go\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "Hafta sonu ne yaparsın?"
+    },
+    {
+     "en": "her zaman · bazen · hiç + negative verb"
+    }
+   ]
+  }
+ ]
+}
