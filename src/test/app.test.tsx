@@ -84,7 +84,8 @@ describe('ders akışı', () => {
     const h = await screen.findByRole('heading', { level: 1 });
     expect(h).toHaveAttribute('lang', 'ar');
     expect(h).toHaveAttribute('dir', 'rtl');
-    expect(document.documentElement.dir).toBe('rtl');
+    // Belge yönü bir effect içinde ayarlanır; yük altında başlıktan sonra gelebilir
+    await waitFor(() => expect(document.documentElement.dir).toBe('rtl'), { timeout: 5_000 });
     expect(view.container.textContent).toContain('فهم اتجاه الكتابة الإنجليزية');
     expect(await a11y(view.container)).toEqual([]);
   }, 30_000);
