@@ -1,0 +1,547 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-tr.a1.u4.l1",
+ "courseId": "kmr-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "kmr": "Başım ağrıyor: êş"
+ },
+ "objective": {
+  "kmr": "Gotina êşê: Başım ağrıyor (serê min diêşe), Karnım ağrıyor, Hastayım (ez nexweş im)."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez dibêjim: Başım ağrıyor."
+  },
+  {
+   "kmr": "Ez dibêjim: Hastayım."
+  },
+  {
+   "kmr": "Ez peyvên laş dizanim: baş, karın, el, diş."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "kmr-tr.a1.u3.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.a1.bas",
+  "tr.a1.karin",
+  "tr.a1.agrimak",
+  "tr.a1.hasta"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 ünite 4 (Sağlık) en-tr'den kmr açıklamalarla uyarlandı; açıklamalar anadili öğretmenince, hedef dil içeriği bir tr öğretmenince gözden geçirilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "Paşgira xwedîtiyê -(ı)m = min: adım (navê min), annem (diya min)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Li ku diêşe?"
+   },
+   "paragraphs": [
+    {
+     "kmr": "'Serê min diêşe': Başım ağrıyor. baş (ser) + -ım (min) + ağrıyor (diêşe). Tirkî 'min' wek paşgir li peyvê zêde dike — kurmancî bi ezafeyê dibêje (serê min). Dengdêr li gor ahengê: başım, elim, dişim."
+    },
+    {
+     "kmr": "Cihên din: Karnım ağrıyor (zikê min diêşe), Elim ağrıyor (destê min diêşe), Dişim ağrıyor (diranê min diêşe). Lêkera ağrıyor naguhere."
+    },
+    {
+     "kmr": "Nexweşî: Hastayım (ez nexweş im) — hasta + -yım (ez … im). Ta: Ateşim var (taya min heye; ateş her wiha 'agir' e)."
+    }
+   ],
+   "callout": {
+    "kmr": "Başım ağrıyor = Serê min diêşe · Hastayım = Ez nexweş im"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyv"
+   },
+   "words": [
+    {
+     "entryId": "tr.a1.bas"
+    },
+    {
+     "entryId": "tr.a1.karin"
+    },
+    {
+     "entryId": "tr.a1.agrimak"
+    },
+    {
+     "entryId": "tr.a1.hasta"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Mînak"
+   },
+   "sentences": [
+    {
+     "id": "entr.a1u4l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Başım"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ağrıyor."
+      }
+     ],
+     "translations": {
+      "kmr": "Serê min diêşe."
+     }
+    },
+    {
+     "id": "entr.a1u4l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hastayım,"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ateşim"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "var."
+      }
+     ],
+     "translations": {
+      "kmr": "Ez nexweş im, taya min heye."
+     },
+     "note": {
+      "kmr": "var = heye."
+     }
+    },
+    {
+     "id": "entr.a1u4l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Karnın"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ağrıyor"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "mu?"
+      }
+     ],
+     "translations": {
+      "kmr": "Zikê te diêşe?"
+     },
+     "note": {
+      "kmr": "-ın = te; mu = pirs."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u4l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan hevok?"
+     },
+     "audio": {
+      "text": "Başım ağrıyor.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Başım ağrıyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Karnım ağrıyor.",
+       "lang": "tr",
+       "why": {
+        "kmr": "karın = zik."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Elim ağrıyor.",
+       "lang": "tr",
+       "why": {
+        "kmr": "el = dest."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "baş = ser."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u4l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "'Ez nexweş im.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hastayım.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "İyiyim.",
+       "lang": "tr",
+       "why": {
+        "kmr": "iyi = baş."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Açım.",
+       "lang": "tr",
+       "why": {
+        "kmr": "aç = birçî."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "hasta + -yım."
+     }
+    },
+    {
+     "id": "entr.a1u4l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Hevokê ava bike: 'Zikê min diêşe.'"
+     },
+     "tiles": [
+      "ağrıyor",
+      "Karnım",
+      "Başım"
+     ],
+     "answers": [
+      [
+       "Karnım",
+       "ağrıyor"
+      ]
+     ],
+     "explanation": {
+      "kmr": "karn-ım + ağrıyor."
+     },
+     "stimulus": {
+      "text": "Zikê min diêşe.",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Ji doktor re bêje li ku diêşe."
+   },
+   "prompts": [
+    {
+     "text": "Hastayım. Başım ağrıyor ve ateşim var.",
+     "lang": "tr",
+     "translation": {
+      "kmr": "Ez nexweş im. Serê min diêşe û taya min heye."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Ji kurmancî bo tirkî"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u4l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Bi tirkî binivîse: 'Ez nexweş im.'"
+     },
+     "answers": [
+      "Hastayım.",
+      "Hastayım"
+     ],
+     "nearMisses": [
+      {
+       "answer": "Hasta.",
+       "why": {
+        "kmr": "-yım (ez … im) zêde bike: Hastayım."
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "hasta + -yım."
+     },
+     "stimulus": {
+      "text": "Ez nexweş im.",
+      "lang": "kmr"
+     },
+     "keyboard": [
+      "ı"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "Ji tirkî bo kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u4l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "baş",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ser",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "karın",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "zik",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "el",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "dest",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "diş",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "diran",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "Peyvên laş."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.a1u4l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "'Serê min diêşe.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Başım ağrıyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Başın ağrıyor.",
+       "lang": "tr",
+       "why": {
+        "kmr": "-ın = te."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Baş ağrıyor.",
+       "lang": "tr",
+       "why": {
+        "kmr": "-ım (min) kêm e."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "baş + -ım + ağrıyor."
+     }
+    },
+    {
+     "id": "entr.a1u4l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "'ateş' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ta; agir",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "êş",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ew ağrı (êş) e."
+       }
+      },
+      {
+       "id": "c",
+       "text": "derman",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ew ilaç (derman) e."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "ateş = ta, agir."
+     }
+    },
+    {
+     "id": "entr.a1u4l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "Rast e an şaş e?"
+     },
+     "statement": {
+      "kmr": "Di tirkî de 'min' paşgireke li ser navdêrê ye: başım = serê min."
+     },
+     "answer": true,
+     "explanation": {
+      "kmr": "Rast e: baş + -ım."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "…-(ı)m ağrıyor = … -ê min diêşe"
+    },
+    {
+     "kmr": "Hastayım · Ateşim var"
+    }
+   ]
+  }
+ ]
+}

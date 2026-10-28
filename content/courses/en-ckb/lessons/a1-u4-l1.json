@@ -1,0 +1,538 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ckb.a1.u4.l1",
+ "courseId": "en-ckb",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "سەرم دێشێت: aches"
+ },
+ "objective": {
+  "en": "Saying where it hurts: سەرم دێشێت (my head hurts), سکم دێشێت (my stomach hurts), نەخۆشم (I'm ill)."
+ },
+ "outcomes": [
+  {
+   "en": "I can say سەرم دێشێت."
+  },
+  {
+   "en": "I can say نەخۆشم."
+  },
+  {
+   "en": "I know body words: سەر، سک، دەست، ددان."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-ckb.a1.u3.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.a1.ser",
+  "ckb.a1.sik",
+  "ckb.a1.esan",
+  "ckb.a1.nexos"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 ünite 4 (Sağlık) tr-ckb'den en açıklamalarla uyarlandı; açıklamalar anadili öğretmenince, hedef dil içeriği bir ckb öğretmenince gözden geçirilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "ـم = my: ناوم، باوکم — سەرم works the same way."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Where does it hurt?"
+   },
+   "paragraphs": [
+    {
+     "en": "'My head hurts' is short in Sorani: سەرم دێشێت (serim dêşêt). سەر (head) + ـم (my) + دێشێت (hurts)."
+    },
+    {
+     "en": "Other places: سکم دێشێت (my stomach hurts), دەستم دێشێت (my hand hurts), ددانم دێشێت (my tooth hurts). Some dialects say دەیەشێت."
+    },
+    {
+     "en": "Being ill: نەخۆشم (nexoşim, I'm ill) — نەخۆش = 'not well'. Fever: تام هەیە (I have a fever)."
+    }
+   ],
+   "callout": {
+    "en": "سەرم دێشێت = My head hurts · نەخۆشم = I'm ill"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ckb.a1.ser"
+    },
+    {
+     "entryId": "ckb.a1.sik"
+    },
+    {
+     "entryId": "ckb.a1.esan"
+    },
+    {
+     "entryId": "ckb.a1.nexos"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "trckb.a1u4l1.s1",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "سەرم"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "دێشێت."
+      }
+     ],
+     "translations": {
+      "en": "My head hurts."
+     }
+    },
+    {
+     "id": "trckb.a1u4l1.s2",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "نەخۆشم،"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "تام"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "هەیە."
+      }
+     ],
+     "translations": {
+      "en": "I'm ill, I have a fever."
+     },
+     "note": {
+      "en": "تا = fever."
+     }
+    },
+    {
+     "id": "trckb.a1u4l1.s3",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "سکت"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "دێشێت؟"
+      }
+     ],
+     "translations": {
+      "en": "Does your stomach hurt?"
+     },
+     "note": {
+      "en": "ـت = your."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "trckb.a1u4l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "سەرم دێشێت.",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سەرم دێشێت.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سکم دێشێت.",
+       "lang": "ckb",
+       "why": {
+        "en": "سک = stomach."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دەستم دێشێت.",
+       "lang": "ckb",
+       "why": {
+        "en": "دەست = hand."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سەر = head."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "trckb.a1u4l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'I'm ill.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نەخۆشم.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "باشم.",
+       "lang": "ckb",
+       "why": {
+        "en": "باش = good, fine."
+       }
+      },
+      {
+       "id": "c",
+       "text": "برسیمە.",
+       "lang": "ckb",
+       "why": {
+        "en": "برسی = hungry."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نەخۆش + ـم."
+     }
+    },
+    {
+     "id": "trckb.a1u4l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "ckb",
+     "prompt": {
+      "en": "Build 'My stomach hurts.'"
+     },
+     "tiles": [
+      "دێشێت",
+      "سکم",
+      "سەرم"
+     ],
+     "answers": [
+      [
+       "سکم",
+       "دێشێت"
+      ]
+     ],
+     "explanation": {
+      "en": "سک + ـم + دێشێت."
+     },
+     "stimulus": {
+      "text": "My stomach hurts.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Tell the doctor where it hurts."
+   },
+   "prompts": [
+    {
+     "text": "نەخۆشم. سەرم دێشێت و تام هەیە.",
+     "lang": "ckb",
+     "translation": {
+      "en": "I'm ill. My head hurts and I have a fever."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "trckb.a1u4l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "ckb",
+     "prompt": {
+      "en": "Write in Sorani: 'I'm ill.'"
+     },
+     "answers": [
+      "نەخۆشم.",
+      "نەخۆشم"
+     ],
+     "nearMisses": [
+      {
+       "answer": "نەخۆش",
+       "why": {
+        "en": "The ending ـم (I am) is missing: نەخۆشم."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "نەخۆش + ـم."
+     },
+     "stimulus": {
+      "text": "I'm ill.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Sorani → English"
+   },
+   "exercises": [
+    {
+     "id": "trckb.a1u4l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "سەر",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "head",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "سک",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "stomach",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دەست",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "hand",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "ددان",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "tooth",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Body words."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "trckb.a1u4l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "'My head hurts.'"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سەرم دێشێت.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سەرت دێشێت.",
+       "lang": "ckb",
+       "why": {
+        "en": "ـت = your."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سەر دێشێت.",
+       "lang": "ckb",
+       "why": {
+        "en": "ـم (my) is missing."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سەر + ـم + دێشێت."
+     }
+    },
+    {
+     "id": "trckb.a1u4l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "What does 'نەخۆش' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ill",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "fine",
+       "lang": "en",
+       "why": {
+        "en": "That is باش."
+       }
+      },
+      {
+       "id": "c",
+       "text": "hungry",
+       "lang": "en",
+       "why": {
+        "en": "That is برسی."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نە + خۆش = not well → ill."
+     }
+    },
+    {
+     "id": "trckb.a1u4l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Sorani نەخۆش literally means 'not well/pleasant'."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: نە (not) + خۆش (pleasant)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "… ـم دێشێت = my … hurts"
+    },
+    {
+     "en": "نەخۆشم · تام هەیە"
+    }
+   ]
+  }
+ ]
+}
