@@ -115,6 +115,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 10 · Giysiler (2 ders) | Ne giyiyorsun? Kırmızı bir gömlek (renk + bir); Montunu giy!, çıkar! (uyarlama) | taslak (needs_native_review) |
 | | A1 ünite 11 · Aylar ve kutlamalar (2 ders) | Doğum günün ne zaman? 5 Mart'ta, martta; Doğum günün kutlu olsun! / İyi ki doğdun!, Partime gelir misin? (uyarlama) | taslak (needs_native_review) |
 | | A1 ünite 12 · Tatil (2 ders) | Tatilde nereye gittin? gittim (-DI); Nasıldı? Çok güzeldi!, yüzdük (uyarlama) | taslak (needs_native_review) |
+| | A2 ünite 1 · Ev kiralamak (2 ders) | Kiralık ev arıyorum, iki yatak odası var; ötekinden daha büyük ama daha pahalı (uyarlama) | taslak (needs_native_review) |
 | Türkçe → Soranî | 1. Sağdan sola: ilk harfler | yön, bitişme, konum biçimleri, ئ, ڕ | |
 | | 2. Ünlüler | ە ێ ی و وو ۆ; yazılmayan kısa i (bizroke); شێر ≠ شیر | |
 | | 3. Boğaz sesleri ve ڵ | ح ع غ خ ق; ince ل / kalın ڵ | |
@@ -264,6 +265,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 10 · Giysiler (2 ders) | Tu çi li xwe dikî? kirasekî sor; Qapûtê xwe li xwe bike! (uyarlama) | taslak (needs_native_review) |
 | | A1 ünite 11 · Aylar ve kutlamalar (2 ders) | Rojbûna te kengî ye? 5ê Adarê; Rojbûna te pîroz be! (uyarlama) | taslak (needs_native_review) |
 | | A1 ünite 12 · Tatil (2 ders) | Tu çûyî ku derê? ez çûm; Çawa bû? me avjenî kir (ergatif) (uyarlama) | taslak (needs_native_review) |
+| | A2 ünite 1 · Ev kiralamak (2 ders) | Ez li xaniyekî digerim; ji yê din mezintir, lê bihatir (uyarlama) | taslak (needs_native_review) |
 | İngilizce → Türkçe | Unit 2 · 2. Family and home | iyelik -(ı)m, dörtlü ünlü uyumu (evim, okulum, gözüm, oğlum) | |
 | | Unit 2 · 3. Colours | colour before noun (as in English); kırmızı ~ crimson, mavi, beyaz, siyah borrowed; kara (Karadeniz); no plural on colours | |
 | | Unit 3 · 1. Food | istiyorum / istemiyorum (-me- inside the verb); verb last; Acıktım = I'm hungry | |
@@ -319,6 +321,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 10 · Giysiler (2 ders) | چی لەبەر دەکەیت؟ کراسێکی سوور؛ پاڵتۆکەت لەبەر بکە! (uyarlama) | taslak (needs_native_review) |
 | | A1 ünite 11 · Aylar ve kutlamalar (2 ders) | ڕۆژی لەدایکبوونت کەیە؟ ٥ی ئازار؛ پیرۆز بێت! (uyarlama) | taslak (needs_native_review) |
 | | A1 ünite 12 · Tatil (2 ders) | چوویت بۆ کوێ؟ چووم؛ چۆن بوو؟ مەلەمان کرد (uyarlama) | taslak (needs_native_review) |
+| | A2 ünite 1 · Ev kiralamak (2 ders) | بەدوای خانوویەکدا دەگەڕێم؛ لەوی تر گەورەترە (uyarlama) | taslak (needs_native_review) |
 | İngilizce → Arapça | 1–4 | harekeler; ج ح خ / د ذ ر ز (ذ = 'this'); kalın sesler; hemze, ة, güneş/ay harfleri (algebra, as-salāmu ʿalaykum) | **33/33** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | ḥāluka/ḥāluki; call-and-reply greetings; ٠–٩ and 'Arabic numerals'; plural after 3–10, dual -āni | |
 | | Unit 2 · 3. Introductions | mā smuka/smuki? — ismī ...; no 'am/is' in the present (anā ṭālibun); m/f nouns | |
@@ -345,6 +348,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 10 · Giysiler (2 ders) | مَاذَا تَلْبَسُ؟ قَمِيصًا أَحْمَرَ (حَمْرَاء)؛ اِلْبَسْ مِعْطَفَكَ! (uyarlama) | taslak (needs_native_review) |
 | | A1 ünite 11 · Aylar ve kutlamalar (2 ders) | مَتَى عِيدُ مِيلَادِكَ؟ (آذَار / مَارِس)؛ عِيدُ مِيلَادٍ سَعِيدٌ! (uyarlama) | taslak (needs_native_review) |
 | | A1 ünite 12 · Tatil (2 ders) | إِلَى أَيْنَ ذَهَبْتَ؟؛ كَيْفَ كَانَتْ؟ كَانَ الْجَوُّ حَارًّا (uyarlama) | taslak (needs_native_review) |
+| | A2 ünite 1 · Ev kiralamak (2 ders) | أَبْحَثُ عَنْ شَقَّةٍ؛ أَكْبَرُ مِنْ تِلْكَ (uyarlama) | taslak (needs_native_review) |
 | İngilizce → Farsça | 1–3 | yazılmayan kısa ünlüler, pajamas; چ ژ گ, شاه/checkmate, bazaar; aynı sesi yazan harfler | **32/32** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | خوب-م ↔ 'I am'; noun-first greetings; haft ~ hepta, dah ~ decem; ۱–۱۰ | |
 | | Unit 2 · 3. Introductions | اسم شما چیست؟ — اسم من ... است; ezafe esm-e man; verb last; شما/تو | |
@@ -371,6 +375,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 10 · Giysiler (2 ders) | چه پوشیده‌ای؟ یک پیراهن قرمز؛ پالتویت را بپوش! (uyarlama) | taslak (needs_native_review) |
 | | A1 ünite 11 · Aylar ve kutlamalar (2 ders) | تولدت کی است؟ پانزدهم فروردین؛ تولدت مبارک! (uyarlama) | taslak (needs_native_review) |
 | | A1 ünite 12 · Tatil (2 ders) | کجا رفتی؟ رفتم کنار دریا؛ چطور بود؟ شنا کردیم (uyarlama) | taslak (needs_native_review) |
+| | A2 ünite 1 · Ev kiralamak (2 ders) | دنبال آپارتمان می‌گردم؛ از آن یکی بزرگ‌تر (uyarlama) | taslak (needs_native_review) |
 | Arapça → Türkçe | Ünite 1 · 1. Sekiz ünlü ve özel harfler | ünlüler yazılır (Arapçada 3 kısa hareke yazılmaz); **p ≠ b, v ≠ f**; ç = تش, c = ج, ş = ش, g = Mısır cimi, ğ; çay = شاي | |
 | | Ünite 1 · 2. Tanıdık harfler ve Arapça kökenli kelimeler | ح/خ → h, ق → k, ص → s, ط → t, ع düşer (حساب → hesap, ساعة → saat); -lar/-ler | **29/29** |
 | | Ünite 2 · 1. Selamlaşma | Merhaba, Selamünaleyküm, teşekkür (تشكّر); **nasılsın cinsiyetsiz**; Hoş geldin — Hoş bulduk; Hoşça kal (giden) / Güle güle (kalan) | |
@@ -396,6 +401,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 10 · Giysiler (2 ders) | Ne giyiyorsun? Kırmızı bir gömlek (renk + bir); Montunu giy!, çıkar! (uyarlama) | taslak (needs_native_review) |
 | | A1 ünite 11 · Aylar ve kutlamalar (2 ders) | Doğum günün ne zaman? 5 Mart'ta, martta; Doğum günün kutlu olsun! / İyi ki doğdun!, Partime gelir misin? (uyarlama) | taslak (needs_native_review) |
 | | A1 ünite 12 · Tatil (2 ders) | Tatilde nereye gittin? gittim (-DI); Nasıldı? Çok güzeldi!, yüzdük (uyarlama) | taslak (needs_native_review) |
+| | A2 ünite 1 · Ev kiralamak (2 ders) | Kiralık ev arıyorum, iki yatak odası var; ötekinden daha büyük ama daha pahalı (uyarlama) | taslak (needs_native_review) |
 | Farsça → Türkçe | Ünite 1 · 1. Sekiz ünlü ve tanıdık harfler | Farsçada kısa ünlüler yazılmaz, Türkçede hepsi yazılır; a kısa (â değil); **p ç j g Farsçada da var**; çay, pencere, peynir | |
 | | Ünite 1 · 2. Diğer harfler ve ünlü uyumu | bir ses bir harf (s = س ث ص, z = ز ذ ض ظ, h = ه ح); oda ↔ اتاق (Türkçeden Farsçaya); -lar/-ler | **29/29** |
 | | Ünite 2 · 1. Selamlaşma | iyi-yim ↔ خوب-م; hoş geldin ↔ خوش آمدی (hoş = خوش); Hoş bulduk; Hoşça kal / Güle güle | |
@@ -421,6 +427,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 10 · Giysiler (2 ders) | Ne giyiyorsun? Kırmızı bir gömlek (renk + bir); Montunu giy!, çıkar! (uyarlama) | taslak (needs_native_review) |
 | | A1 ünite 11 · Aylar ve kutlamalar (2 ders) | Doğum günün ne zaman? 5 Mart'ta, martta; Doğum günün kutlu olsun! / İyi ki doğdun!, Partime gelir misin? (uyarlama) | taslak (needs_native_review) |
 | | A1 ünite 12 · Tatil (2 ders) | Tatilde nereye gittin? gittim (-DI); Nasıldı? Çok güzeldi!, yüzdük (uyarlama) | taslak (needs_native_review) |
+| | A2 ünite 1 · Ev kiralamak (2 ders) | Kiralık ev arıyorum, iki yatak odası var; ötekinden daha büyük ama daha pahalı (uyarlama) | taslak (needs_native_review) |
 | Kurmancî → Soranî | Ünite 1 · 1. Yekem tîp | sağdan sola, bitişmeyen harfler; tüm ünlüler yazılır (kısa i hariç); **Kurmancî v ↔ Soranî w** (şev ↔ شەو, av ↔ ئاو); ڕ | |
 | | Ünite 1 · 2. Tîpên mayî | **l ↔ ڵ** (mal ↔ ماڵ, gul ↔ گوڵ, qelem ↔ قەڵەم); ح ع غ خ ق; sahte eş زۆر (pir) | **33/33** |
 | | Ünite 2 · 1–2. Silav; Hejmar | سڵاو ↔ silav (l → ڵ); باشم = ez baş im (zamir ek olur); بەخێربێیت, خوات لەگەڵ; 1–10 neredeyse aynı (heft ↔ حەوت, neh ↔ نۆ, deh ↔ دە); سێ ≠ سێو | |
@@ -555,6 +562,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 10 · Giysiler (2 ders) | Ne giyiyorsun? Kırmızı bir gömlek (renk + bir); Montunu giy!, çıkar! (uyarlama) | taslak (needs_native_review) |
 | | A1 ünite 11 · Aylar ve kutlamalar (2 ders) | Doğum günün ne zaman? 5 Mart'ta, martta; Doğum günün kutlu olsun! / İyi ki doğdun!, Partime gelir misin? (uyarlama) | taslak (needs_native_review) |
 | | A1 ünite 12 · Tatil (2 ders) | Tatilde nereye gittin? gittim (-DI); Nasıldı? Çok güzeldi!, yüzdük (uyarlama) | taslak (needs_native_review) |
+| | A2 ünite 1 · Ev kiralamak (2 ders) | Kiralık ev arıyorum, iki yatak odası var; ötekinden daha büyük ama daha pahalı (uyarlama) | taslak (needs_native_review) |
 | Kurmancî → Arapça | A0–A1 (18 ders; Türkçe→Arapça kursunun yapısından Kurmancî öğrenciye uyarlandı) | q/x/ẍ Kurmancîde zaten var (ق خ غ kolay); w = و; ث/ذ Kurmancî alıntılarda s/z; zayend Kurmancîde izafede, Arapçada sıfat ve «bu»da; gelo ↔ هَلْ; Kurmancî gün adları da sayılardan (yek-şem ↔ الْأَحَد); ergatif geçmiş ↔ Arapça mazi | **33/33** |
 | | A1–B2 hikâyeler | LIDA Stories (30) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Kurmancî açıklamalı uyarlama (karîn/divê, دەتوانم/دەبێت, می‌توانم/باید, أستطيع/يجب karşılıklarıyla) | taslak (needs_native_review) |
