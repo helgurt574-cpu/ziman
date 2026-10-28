@@ -10,7 +10,8 @@ import type { Lesson } from './schema';
 
 const { bundle, issues } = await loadAllBuiltinLessons();
 
-describe('yerleşik içerik', () => {
+// Bu testler 4.000+ dersin tamamını tarar; yük altında 5 sn varsayılanı yetmez.
+describe('yerleşik içerik', { timeout: 60_000 }, () => {
   it('şema hatası yok', () => {
     expect(issues).toEqual([]);
   });
@@ -121,7 +122,7 @@ describe('yerleşik içerik', () => {
   });
 });
 
-describe('doğrulayıcı hataları yakalar', () => {
+describe('doğrulayıcı hataları yakalar', { timeout: 60_000 }, () => {
   const broken = (mutate: (l: Lesson) => void) => {
     const b = cloneBundle(bundle);
     const lesson = structuredClone(b.lessons.get('tr-kmr.a0.u1.l1')!);
@@ -157,7 +158,7 @@ describe('doğrulayıcı hataları yakalar', () => {
   });
 });
 
-describe('içerik paketleri', () => {
+describe('içerik paketleri', { timeout: 60_000 }, () => {
   it('kurs paketi dışa aktarılıp boş demete geri yüklenebilir', () => {
     const pkg = bundleToPackage(bundle, { id: 'pack.tr-kmr', version: '0.1.0', title: { tr: 'x' }, courseIds: ['tr-kmr'] });
     const copy = JSON.parse(JSON.stringify(pkg));

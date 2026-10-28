@@ -148,6 +148,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-en kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | My head hurts / I have a headache; I'm ill; I need a doctor; pharmacy; Get well soon! | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | What's the weather like?, It's snowing (boş it); spring, summer, autumn, winter; in winter (uyarlama) | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | What do you do?, I'm a teacher (a/an); Where do you work?, at a school, she works (uyarlama) | taslak (needs_native_review) |
 | Türkçe → Arapça | 1. İlk harfler ve harekeler | üstün/esre/ötre/cezm; noktalar (ب ت ث ن ي); ث = th; Türkçedeki Arapça kelimeler | |
 | | 2. ج ح خ / د ذ ر ز | iki harf ailesi; ذ = /ð/; şedde; الْ ve وَ; dar, rical, zeytin bağlantıları | |
 | | 3. Kalın sesler | ص ض ط ظ (ince/kalın eşler), ع غ ق; sabır, tabip, ilim, kalem | |
@@ -351,6 +352,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-ckb kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | سەرم دێشێت؛ نەخۆشم؛ دەبێت بچم بۆ لای دکتۆر؛ دەرمانخانە؛ خوا شیفات بدات | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | هەوا چۆنە؟، بەفر دەبارێت؛ بەهار، هاوین، پاییز، زستان؛ لە زستاندا (uyarlama) | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | کارت چییە؟، من مامۆستام; لە کوێ کار دەکەیت؟، لە قوتابخانە (uyarlama) | taslak (needs_native_review) |
 | Soranî → Kurmancî | Ünite 1 · 1. Ünlüler ve farklı harfler | soldan sağa; kısa i dahil bütün ünlüler yazılır; ê = ێ, î = ی, û = وو; c ç ş j x q; **Soranî w ↔ Kurmancî v** (شەو ↔ şev) | |
 | | Ünite 1 · 2. Kalan harfler | **Hawar'da ڵ ve ڕ ayrı yazılmaz** (mal ↔ ماڵ, roj ↔ ڕۆژ); ح/ع → h, غ → x; zarok ↔ منداڵ, pirtûk ↔ کتێب | **31/31** |
 | | Ünite 2 · 1–2. Silav; Hejmar | Tu çawa yî? ↔ چۆنی؟; **Ez baş im ↔ باشم (Kurmancîde zamir ayrı kelime)**; Bi xêr hatî, Oxir be; çar ↔ چوار, neh ↔ نۆ, deh ↔ دە | |
@@ -367,6 +369,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-kmr kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | Serê min diêşe (ezafe); Ez nexweş im; Divê ez herim cem bijîşk; dermanxane; Derbas be! | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | Hewa çawa ye?, Berf dibare; bihar, havîn, payîz, zivistan; di zivistanê de (uyarlama) | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | Karê te çi ye?, Ez mamoste me / xwendekar im; Tu li ku dixebitî?, li dibistanê (uyarlama) | taslak (needs_native_review) |
 
 | Türkçe → İngilizce | Unit 1 · 1. Tanıdık harfler, farklı adlar | harf adı ≠ ses (A "ey", E "i"); b d f k l m n p s t z; a /æ/; sondaki d sertleşmez (bed ≠ bet) | a b d e f k l m n p s t z |
 | | Unit 1 · 2. Q, W, X ve tuzaklı J, C, Y | q, w, x Türkçede yok; j = Türkçe c, c = k/s; w ≠ v | c g h j q w x y |
@@ -394,6 +397,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-en kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | My head hurts / I have a headache; I'm ill; I need a doctor; pharmacy; Get well soon! | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | What's the weather like?, It's snowing (boş it); spring, summer, autumn, winter; in winter (uyarlama) | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | What do you do?, I'm a teacher (a/an); Where do you work?, at a school, she works (uyarlama) | taslak (needs_native_review) |
 | Farsça → İngilizce | Unit 1 · حروف و صداها (4 ders) | soldan sağa yazı, büyük/küçük harf; a = fetha /æ/; w ≠ v (water «vâter» hatası); th = Arapça ث/ذ; st-/sk- başında «e» eklememe (student); ship ≠ sheep | **26/26** |
 | | Unit 2–5 · selam, tanışma, sayılar, aile, renkler, yiyecek, kafe, günler, saat | ezafe tersine (esm-e man → my name, kolâh-e qermez → a red hat); **he/she ayrımı** (Farsçada tek «u»); sayıdan sonra çoğul; hafta Farsçada cumartesi başlar | |
 | | A1 · geniş zaman, geçmiş, gelecek, emir, sorular | mi- + şahıs eki → -s/don't; «fardâ miram» → will; boro/beravid → tek emir biçimi; âyâ/tonlama → do-support | |
@@ -403,6 +407,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-en kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | My head hurts / I have a headache; I'm ill; I need a doctor; pharmacy; Get well soon! | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | What's the weather like?, It's snowing (boş it); spring, summer, autumn, winter; in winter (uyarlama) | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | What do you do?, I'm a teacher (a/an); Where do you work?, at a school, she works (uyarlama) | taslak (needs_native_review) |
 | Soranî → İngilizce | Unit 1 · پیت و دەنگەکان (4 ders) | soldan sağa; w = و (kolay), v = ڤ; q/x/c yeni; th = ث/ذ; i ≈ bizroke, ee ≈ ی, oo ≈ وو | **26/26** |
 | | Unit 2–5 · selam, tanışma, sayılar, aile, renkler, yiyecek, kafe, günler, saat | **ـێک → a/an, ـەکە → the** (ikisi de isimden önce); ezafe tersine (ناوم → my name, کڵاوی سوور → a red hat); he/she ayrımı | |
 | | A1 · geniş zaman, geçmiş, gelecek, emir, sorular | دە- → -s/don't; geçmişte iyelik ekli özne yok (نانم خوارد → I ate bread); «سبەینێ دەچم» → will; tek emir biçimi; do-support | |
@@ -412,6 +417,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-en kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | My head hurts / I have a headache; I'm ill; I need a doctor; pharmacy; Get well soon! | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | What's the weather like?, It's snowing (boş it); spring, summer, autumn, winter; in winter (uyarlama) | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | What do you do?, I'm a teacher (a/an); Where do you work?, at a school, she works (uyarlama) | taslak (needs_native_review) |
 | Soranî → Türkçe | A0–A1 (16 ders; Türkçe→Farsça kursunun yapısından Soranî öğrenciye uyarlandı) | ح/ع/ق/غ Türkçede yok (hesap, saat, kitap); bizroke ≈ ı; -m iyelik ve şahıs ekleri Soranîyle aynı mantık (annem = دایکم, iyiyim = باشم); renk/sıfat önde (گوڵی سوور → kırmızı gül); çarşamba/perşembe ≈ چوارشەممە/پێنجشەممە; olumsuzluk fiilin içinde (-me-) | **29/29** |
 | | A1–B1 hikâyeler | LIDA Stories (30), Storybooks Canada (40) — Tatoeba'da Soranî–Türkçe çift yok | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma (-ebil/-eme/-meli, daha/en); öğrencinin dilindeki karşılıklarla | taslak (needs_native_review) |
@@ -427,6 +433,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-ar kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | رَأْسِي يُؤْلِمُنِي؛ أَنَا مَرِيضٌ/مَرِيضَةٌ؛ أَحْتَاجُ إِلَى طَبِيبٍ؛ صَيْدَلِيَّة؛ سَلَامَتُكَ | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | كَيْفَ الطَّقْسُ؟، تُثْلِجُ؛ الرَّبِيع، الصَّيْف، الْخَرِيف، الشِّتَاء؛ فِي الشِّتَاءِ (uyarlama) | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | مَا عَمَلُكَ؟، أَنَا مُعَلِّمٌ / مُعَلِّمَةٌ; أَيْنَ تَعْمَلُ؟، فِي مَدْرَسَةٍ (uyarlama) | taslak (needs_native_review) |
 | Arapça → Kurmancî | A0–A1 (16 ders; Soranî→Kurmancî kursunun yapısından Arapça konuşan öğrenciye uyarlandı) | Arapçada olmayan p/g/v/ç/ê; Hawar'da ح → h, ع yazılmaz; navê min ↔ Arapça izafe; cinsiyet izafede (bavê / xwişka) — sıfat ve «ev» değişmez; fiil sonda (Ez nan dixwazim ↔ أريد خبزًا); ma ≈ هل; ergatif geçmiş (Min nan xwar) | **31/31** |
 | | A1–B2 hikâyeler | LIDA Stories (30) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma (karîn/divê, -tir/herî); öğrencinin dilindeki karşılıklarla | taslak (needs_native_review) |
@@ -434,6 +441,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-kmr kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | Serê min diêşe (ezafe); Ez nexweş im; Divê ez herim cem bijîşk; dermanxane; Derbas be! | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | Hewa çawa ye?, Berf dibare; bihar, havîn, payîz, zivistan; di zivistanê de (uyarlama) | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | Karê te çi ye?, Ez mamoste me / xwendekar im; Tu li ku dixebitî?, li dibistanê (uyarlama) | taslak (needs_native_review) |
 | Soranî → Arapça | A0–A1 (18 ders; Türkçe→Arapça kursunun yapısından Soranî öğrenciye uyarlandı) | aynı yazı yönü ve bağlanma kuralları; ح/ع/ق/غ Soranîde zaten var; ي/ك biçimleri; ـِي ↔ ـم (اِسْمِي = ناوم); ئایا ↔ هَلْ; Soranî gün adları da sayılardan (یەکشەممە ↔ الْأَحَد) | **33/33** |
 | | A1–B2 hikâyeler | LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Soranî açıklamalı uyarlama (karîn/divê, دەتوانم/دەبێت, می‌توانم/باید, أستطيع/يجب karşılıklarıyla) | taslak (needs_native_review) |
@@ -441,6 +449,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-ar kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | رَأْسِي يُؤْلِمُنِي؛ أَنَا مَرِيضٌ/مَرِيضَةٌ؛ أَحْتَاجُ إِلَى طَبِيبٍ؛ صَيْدَلِيَّة؛ سَلَامَتُكَ | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | كَيْفَ الطَّقْسُ؟، تُثْلِجُ؛ الرَّبِيع، الصَّيْف، الْخَرِيف، الشِّتَاء؛ فِي الشِّتَاءِ (uyarlama) | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | مَا عَمَلُكَ؟، أَنَا مُعَلِّمٌ / مُعَلِّمَةٌ; أَيْنَ تَعْمَلُ؟، فِي مَدْرَسَةٍ (uyarlama) | taslak (needs_native_review) |
 | Farsça → Kurmancî | A0–A1 (16 ders; Soranî→Kurmancî kursunun yapısından Farsça konuşan öğrenciye uyarlandı) | iki İran dili: ortak kelimeler (nan, şev, roj, av); izafe ↔ kesre-i izafe ama cinsiyetli (-ê/-a); di- ≈ mî-, bi- ≈ be-, me- ≈ eski Farsça ma-; w ≠ v; ergatif geçmiş (Min nan xwar) | **31/31** |
 | | A1–B2 hikâyeler | LIDA Stories (30) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma (karîn/divê, -tir/herî); öğrencinin dilindeki karşılıklarla | taslak (needs_native_review) |
@@ -448,6 +457,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-kmr kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | Serê min diêşe (ezafe); Ez nexweş im; Divê ez herim cem bijîşk; dermanxane; Derbas be! | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | Hewa çawa ye?, Berf dibare; bihar, havîn, payîz, zivistan; di zivistanê de (uyarlama) | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | Karê te çi ye?, Ez mamoste me / xwendekar im; Tu li ku dixebitî?, li dibistanê (uyarlama) | taslak (needs_native_review) |
 | Kurmancî → Farsça | A0–A1 (17 ders; Türkçe→Farsça kursunun yapısından Kurmancî öğrenciye uyarlandı) | iki İran dili: ortak kelimeler (nan, av, dest, roj); di-xwîn-im ↔ می‌خوانم, bi- ↔ بـ; izafe Farsçada cinsiyetsiz; Farsça geçmiş ergatif değil (Min nan xwar ↔ نان خوردم); Latin → Arap-Fars yazısı, yazılmayan kısa ünlüler | **32/32** |
 | | A1–B2 hikâyeler | LIDA Stories (30) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Kurmancî açıklamalı uyarlama (karîn/divê, دەتوانم/دەبێت, می‌توانم/باید, أستطيع/يجب karşılıklarıyla) | taslak (needs_native_review) |
@@ -455,6 +465,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-fa kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | سرم درد می‌کند؛ مریضم؛ باید پیش دکتر بروم؛ داروخانه؛ خدا بد نده | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | هوا چطور است؟، برف می‌بارد؛ بهار، تابستان، پاییز، زمستان؛ در زمستان (uyarlama) | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | شغلت چیست؟، من معلم هستم; کجا کار می‌کنی؟، در مدرسه (uyarlama) | taslak (needs_native_review) |
 | Arapça → Soranî | A0–A1 (18 ders; Türkçe→Soranî kursunun yapısından Arapça konuşan öğrenciye uyarlandı) | aynı yazı ve bağlanma kuralları; ح/ع/غ/خ/ق zaten tanıdık; yeni harfler پ چ ژ گ ڤ ڕ ڵ ێ ۆ ە; ünlüler yazılır; sayıdan sonra tekil isim (سێ کچ ↔ ثلاث بنات); haftanın günleri sayıyla (یەکشەممە ↔ الأحد); gelecek eki yok (سـ/سوف yok); ergatif geçmiş (نانم خوارد) | **33/33** |
 | | A1–B2 hikâyeler | LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Arapça açıklamalı uyarlama | taslak (needs_native_review) |
@@ -462,6 +473,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-ckb kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | سەرم دێشێت؛ نەخۆشم؛ دەبێت بچم بۆ لای دکتۆر؛ دەرمانخانە؛ خوا شیفات بدات | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | هەوا چۆنە؟، بەفر دەبارێت؛ بەهار، هاوین، پاییز، زستان؛ لە زستاندا (uyarlama) | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | کارت چییە؟، من مامۆستام; لە کوێ کار دەکەیت؟، لە قوتابخانە (uyarlama) | taslak (needs_native_review) |
 | Farsça → Arapça | A0–A1 (18 ders; Türkçe→Arapça kursunun yapısından Farsça konuşan öğrenciye uyarlandı) | aynı yazı, ama Farsçada birleşen sesler ayrılır (ث/س/ص, ذ/ز/ض/ظ, ت/ط, ح/ه, غ/ق); ي/ك ↔ ی/ک, ٤٥٦ ↔ ۴۵۶; binlerce ortak kelime (کتاب، قلم، صبر، طبیب); fiil başta (أُرِيدُ خُبْزًا ↔ نان می‌خواهم); cinsiyet; sayıdan sonra çoğul; saat sıra sayısıyla; هَلْ ↔ آیا | **33/33** |
 | | A1–B2 hikâyeler | LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Farsça açıklamalı uyarlama (karîn/divê, دەتوانم/دەبێت, می‌توانم/باید, أستطيع/يجب karşılıklarıyla) | taslak (needs_native_review) |
@@ -469,6 +481,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-ar kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | رَأْسِي يُؤْلِمُنِي؛ أَنَا مَرِيضٌ/مَرِيضَةٌ؛ أَحْتَاجُ إِلَى طَبِيبٍ؛ صَيْدَلِيَّة؛ سَلَامَتُكَ | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | كَيْفَ الطَّقْسُ؟، تُثْلِجُ؛ الرَّبِيع، الصَّيْف، الْخَرِيف، الشِّتَاء؛ فِي الشِّتَاءِ (uyarlama) | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | مَا عَمَلُكَ؟، أَنَا مُعَلِّمٌ / مُعَلِّمَةٌ; أَيْنَ تَعْمَلُ؟، فِي مَدْرَسَةٍ (uyarlama) | taslak (needs_native_review) |
 | Arapça → Farsça | A0–A1 (17 ders; Türkçe→Farsça kursunun yapısından Arapça konuşan öğrenciye uyarlandı) | aynı yazı + پ چ ژ گ; ک/ی ↔ ك/ي; Arapça alıntılar Farsçada gırtlak sesi ve kalınlık olmadan (ث/س/ص = s, ض = z, ح = h, ع ≈ duraklama); Arapçadaki Farsça alıntılar (دستور، شيش بيش، خوش، سبزي، قرمزي); fiil sonda; cinsiyet yok; sayıdan sonra tekil; gün adları Arapçadaki gibi sayıyla (یکشنبه ↔ الأحد) | **32/32** |
 | | A1–B2 hikâyeler | LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Arapça açıklamalı uyarlama (karîn/divê, دەتوانم/دەبێت, می‌توانم/باید, أستطيع/يجب karşılıklarıyla) | taslak (needs_native_review) |
@@ -476,6 +489,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-fa kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | سرم درد می‌کند؛ مریضم؛ باید پیش دکتر بروم؛ داروخانه؛ خدا بد نده | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | هوا چطور است؟، برف می‌بارد؛ بهار، تابستان، پاییز، زمستان؛ در زمستان (uyarlama) | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | شغلت چیست؟، من معلم هستم; کجا کار می‌کنی؟، در مدرسه (uyarlama) | taslak (needs_native_review) |
 | Soranî → Farsça | A0–A1 (17 ders; Türkçe→Farsça kursunun yapısından Soranî konuşan öğrenciye uyarlandı) | iki İran dili: ortak kelimeler (nan, dest/dast, dost/dust, roj/ruz) ve aynı پ چ ژ گ; Farsçada kısa ünlüler yazılmaz, ڵ ڕ ێ ۆ ە yok, و = v; izafe -e ↔ Soranî -î; دە- ↔ می‌; gün adları ikisinde de sayıyla; Farsça geçmiş ergatif değil (نانم خوارد ↔ نان خوردم) | **32/32** |
 | | A1–B2 hikâyeler | LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Soranî açıklamalı uyarlama (karîn/divê, دەتوانم/دەبێت, می‌توانم/باید, أستطيع/يجب karşılıklarıyla) | taslak (needs_native_review) |
@@ -483,6 +497,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-fa kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | سرم درد می‌کند؛ مریضم؛ باید پیش دکتر بروم؛ داروخانه؛ خدا بد نده | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | هوا چطور است؟، برف می‌بارد؛ بهار، تابستان، پاییز، زمستان؛ در زمستان (uyarlama) | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | شغلت چیست؟، من معلم هستم; کجا کار می‌کنی؟، در مدرسه (uyarlama) | taslak (needs_native_review) |
 | Farsça → Soranî | A0–A1 (18 ders; Türkçe→Soranî kursunun yapısından Farsça konuşan öğrenciye uyarlandı) | aynı yazı ama Soranîde ünlüler yazılır; yeni harfler ڕ ڵ ێ ۆ ە ڤ, و = w; Farsçada birleşen ح/ه, ع, غ/ق Soranîde ayrı; ortak kelimeler ve aynı gün adları; izafe -î ↔ -e; دە- ↔ می‌; gelecek eki yok (سبەینێ دەچم ↔ فردا خواهم رفت); ergatif geçmiş (نانم خوارد ↔ نان خوردم) | **33/33** |
 | | A1–B2 hikâyeler | LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Farsça açıklamalı uyarlama | taslak (needs_native_review) |
@@ -490,6 +505,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — tr-ckb kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | سەرم دێشێت؛ نەخۆشم؛ دەبێت بچم بۆ لای دکتۆر؛ دەرمانخانە؛ خوا شیفات بدات | taslak (needs_native_review) |
 | | A1 ünite 5 · Hava ve mevsimler (2 ders) | هەوا چۆنە؟، بەفر دەبارێت؛ بەهار، هاوین، پاییز، زستان؛ لە زستاندا (uyarlama) | taslak (needs_native_review) |
+| | A1 ünite 6 · Meslekler ve iş (2 ders) | کارت چییە؟، من مامۆستام; لە کوێ کار دەکەیت؟، لە قوتابخانە (uyarlama) | taslak (needs_native_review) |
 İngilizce kaynaklı kurslar İngilizce konuşan öğrencinin bakış açısıyla yazıldı (İngilizce yazım alışkanlıklarının yarattığı tuzaklar, İngilizcedeki Farsça/Arapça alıntılar); Türkçe kaynaklı kursların çevirisi değildir.
 
 Arapça alfabe verisine ة (tâ merbûta) ve آ / أ / إ eklendi; Türkçe→Arapça 4. derste öğretiliyor.
