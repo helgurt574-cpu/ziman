@@ -1,0 +1,580 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.u7.l2",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Bus stop and ticket: durak ve bilet"
+ },
+ "objective": {
+  "tr": "Durak sormak ve bilet almak: Where is the bus stop? (otobüs durağı nerede?), A ticket to London, please."
+ },
+ "outcomes": [
+  {
+   "tr": "Where is the bus stop? diye sorarım."
+  },
+  {
+   "tr": "Bilet isterim: A ticket to …, please."
+  },
+  {
+   "tr": "to ile \"-e\" (yön) derim."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-en.a1.u7.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.a1.stop",
+  "en.a1.ticket",
+  "en.please",
+  "en.bus"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 tematik ünite (ulaşım) sıfırdan yazıldı; örnekler bir İngilizce öğretmenince gözden geçirilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Where is …? (… nerede?); please (lütfen)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Durak ve bilet"
+   },
+   "paragraphs": [
+    {
+     "tr": "\"Otobüs durağı\": the bus stop. \"Nerede?\": Where is the bus stop? Tren istasyonu: the train station."
+    },
+    {
+     "tr": "Bilet istemek: A ticket to London, please (Londra'ya bir bilet, lütfen). a = bir; to = -e (yön). İki bilet: two tickets."
+    },
+    {
+     "tr": "Fiyat sormak: How much is it? (ne kadar?). Gidiş-dönüş: a return ticket (ABD: round-trip)."
+    }
+   ],
+   "callout": {
+    "tr": "Where is the bus stop? · A ticket to London, please."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.a1.stop"
+    },
+    {
+     "entryId": "en.a1.ticket"
+    },
+    {
+     "entryId": "en.please"
+    },
+    {
+     "entryId": "en.bus"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "tren.a1u7l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Where"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bus"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "stop?"
+      }
+     ],
+     "translations": {
+      "tr": "Otobüs durağı nerede?"
+     }
+    },
+    {
+     "id": "tren.a1u7l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "A"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ticket"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "to"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "London,"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "please."
+      }
+     ],
+     "translations": {
+      "tr": "Londra'ya bir bilet, lütfen."
+     },
+     "note": {
+      "tr": "to = -e."
+     }
+    },
+    {
+     "id": "tren.a1u7l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "How"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "much"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "it?"
+      }
+     ],
+     "translations": {
+      "tr": "Ne kadar?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u7l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi cümle?"
+     },
+     "audio": {
+      "text": "A ticket to London.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "A ticket to London.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "A ticket to Leeds.",
+       "lang": "en",
+       "why": {
+        "tr": "Leeds bir şehir."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Two tickets to London.",
+       "lang": "en",
+       "why": {
+        "tr": "two = iki."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "London = Londra."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u7l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Otobüs durağı nerede?\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Where is the bus stop?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Where is the bus?",
+       "lang": "en",
+       "why": {
+        "tr": "Bu \"otobüs nerede?\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "How much is the bus stop?",
+       "lang": "en",
+       "why": {
+        "tr": "Bu \"durak ne kadar?\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Where is + the bus stop?"
+     }
+    },
+    {
+     "id": "tren.a1u7l2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "\"Bir bilet, lütfen.\" cümlesini kur."
+     },
+     "tiles": [
+      "A",
+      "ticket,",
+      "please",
+      "to"
+     ],
+     "answers": [
+      [
+       "A",
+       "ticket,",
+       "please"
+      ]
+     ],
+     "explanation": {
+      "tr": "A ticket + please."
+     },
+     "stimulus": {
+      "text": "Bir bilet, lütfen.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Gişede Leeds'e bir bilet iste ve fiyatını sor."
+   },
+   "prompts": [
+    {
+     "text": "A ticket to Leeds, please. How much is it?",
+     "lang": "en",
+     "translation": {
+      "tr": "Leeds'e bir bilet, lütfen. Ne kadar?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden İngilizceye"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u7l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: \"bilet\""
+     },
+     "answers": [
+      "ticket",
+      "Ticket",
+      "a ticket"
+     ],
+     "nearMisses": [
+      {
+       "answer": "tiket",
+       "why": {
+        "tr": "Yazımı: ticket."
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "ticket = bilet."
+     },
+     "stimulus": {
+      "text": "bilet",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizceden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u7l2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "bus stop",
+        "lang": "en"
+       },
+       "right": {
+        "text": "otobüs durağı",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "ticket",
+        "lang": "en"
+       },
+       "right": {
+        "text": "bilet",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "please",
+        "lang": "en"
+       },
+       "right": {
+        "text": "lütfen",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "How much?",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Ne kadar?",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "Yolculuk ifadeleri."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.a1u7l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Londra'ya bir bilet\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "a ticket to London",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "a ticket in London",
+       "lang": "en",
+       "why": {
+        "tr": "in = -de; yön için to."
+       }
+      },
+      {
+       "id": "c",
+       "text": "a ticket London",
+       "lang": "en",
+       "why": {
+        "tr": "to eksik."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "a ticket + to + London."
+     }
+    },
+    {
+     "id": "tren.a1u7l2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"bus stop\" ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "otobüs durağı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "bilet",
+       "lang": "tr",
+       "why": {
+        "tr": "O ticket."
+       }
+      },
+      {
+       "id": "c",
+       "text": "tren istasyonu",
+       "lang": "tr",
+       "why": {
+        "tr": "O train station."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "stop = durmak; bus stop = otobüs durağı."
+     }
+    },
+    {
+     "id": "tren.a1u7l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "İngilizcede yön bildirmek için to kullanılır: a ticket to London."
+     },
+     "answer": true,
+     "explanation": {
+      "tr": "Doğru: to = -e."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Where is the bus stop? · the train station"
+    },
+    {
+     "tr": "A ticket to London, please · How much is it?"
+    }
+   ]
+  }
+ ]
+}

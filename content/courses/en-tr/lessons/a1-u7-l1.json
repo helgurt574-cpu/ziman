@@ -1,0 +1,550 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.u7.l1",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Otobüsle: by bus"
+ },
+ "objective": {
+  "en": "Say how you travel: İşe neyle gidiyorsun? (how do you get to work?), Otobüsle gidiyorum (I go by bus)."
+ },
+ "outcomes": [
+  {
+   "en": "I can ask İşe neyle gidiyorsun?"
+  },
+  {
+   "en": "I can say \"by …\" with -(y)lA: otobüsle, trenle."
+  },
+  {
+   "en": "I can say yürüyerek (on foot)."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.a1.u6.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.otobus",
+  "tr.kz.tren",
+  "tr.a1.taksi",
+  "tr.kz.araba"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 thematic unit (transport) written from scratch; examples should be reviewed by a Turkish teacher."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "gidiyorum (I go / am going), gidiyorsun (you go); nerede? (where?)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "How do you get there?"
+   },
+   "paragraphs": [
+    {
+     "en": "\"How do you get to work?\": İşe neyle gidiyorsun? (iş + e = to work, ne + yle = with what, gidiyorsun = you go)."
+    },
+    {
+     "en": "\"By bus\" is a suffix: otobüs + le = otobüsle. It follows vowel harmony (-la/-le) and adds y after a vowel: tren + le = trenle, araba + y + la = arabayla, taksi + y + le = taksiyle."
+    },
+    {
+     "en": "\"On foot\": yürüyerek (walking). Okula yürüyerek gidiyorum = I go to school on foot."
+    }
+   ],
+   "callout": {
+    "en": "İşe neyle gidiyorsun? — Otobüsle gidiyorum."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.otobus"
+    },
+    {
+     "entryId": "tr.kz.tren"
+    },
+    {
+     "entryId": "tr.a1.taksi"
+    },
+    {
+     "entryId": "tr.kz.araba"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "entr.a1u7l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "İşe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "neyle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "gidiyorsun?"
+      }
+     ],
+     "translations": {
+      "en": "How do you get to work?"
+     }
+    },
+    {
+     "id": "entr.a1u7l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Otobüsle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "gidiyorum."
+      }
+     ],
+     "translations": {
+      "en": "I go by bus."
+     },
+     "note": {
+      "en": "otobüs + le."
+     }
+    },
+    {
+     "id": "entr.a1u7l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Babam"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "işe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "arabayla"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "gidiyor."
+      }
+     ],
+     "translations": {
+      "en": "My father goes to work by car."
+     },
+     "note": {
+      "en": "araba + y + la."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u7l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "trenle",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "trenle",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "otobüsle",
+       "lang": "tr",
+       "why": {
+        "en": "otobüs = bus."
+       }
+      },
+      {
+       "id": "c",
+       "text": "taksiyle",
+       "lang": "tr",
+       "why": {
+        "en": "taksi = taxi."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "tren = train."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u7l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"I go by bus.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Otobüsle gidiyorum.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Otobüse gidiyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "-e = to (direction): \"I go to the bus\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Otobüsle geliyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "geliyorum = I come."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "otobüs + le + gidiyorum."
+     }
+    },
+    {
+     "id": "entr.a1u7l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build: \"I go by train.\""
+     },
+     "tiles": [
+      "Trenle",
+      "gidiyorum",
+      "Trene"
+     ],
+     "answers": [
+      [
+       "Trenle",
+       "gidiyorum"
+      ]
+     ],
+     "explanation": {
+      "en": "trenle + gidiyorum."
+     },
+     "stimulus": {
+      "text": "I go by train.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say how you get to work or school."
+   },
+   "prompts": [
+    {
+     "text": "Ben işe otobüsle gidiyorum, ama kardeşim okula yürüyerek gidiyor.",
+     "lang": "tr",
+     "translation": {
+      "en": "I go to work by bus, but my brother goes to school on foot."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u7l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: \"by car\""
+     },
+     "answers": [
+      "arabayla",
+      "Arabayla"
+     ],
+     "nearMisses": [
+      {
+       "answer": "arabala",
+       "why": {
+        "en": "After a vowel add y: araba-y-la."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "araba + y + la."
+     },
+     "stimulus": {
+      "text": "by car",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u7l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "otobüs",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "bus",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "tren",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "train",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "taksi",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "taxi",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "araba",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "car",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Transport."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.a1u7l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"by taxi\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "taksiyle",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "taksile",
+       "lang": "tr",
+       "why": {
+        "en": "After a vowel add y: taksi-y-le."
+       }
+      },
+      {
+       "id": "c",
+       "text": "taksiyla",
+       "lang": "tr",
+       "why": {
+        "en": "Vowel harmony: i → -le."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "taksi + y + le."
+     }
+    },
+    {
+     "id": "entr.a1u7l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "What does \"yürüyerek\" mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "on foot",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "by car",
+       "lang": "en",
+       "why": {
+        "en": "That is arabayla."
+       }
+      },
+      {
+       "id": "c",
+       "text": "by bus",
+       "lang": "en",
+       "why": {
+        "en": "That is otobüsle."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "yürü- (walk) + -yerek = walking, on foot."
+     }
+    },
+    {
+     "id": "entr.a1u7l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In Turkish \"by bus\" is a suffix on the noun: otobüsle."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: otobüs + le."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "İşe neyle gidiyorsun? — Otobüsle / Trenle gidiyorum"
+    },
+    {
+     "en": "-(y)lA = by: arabayla, taksiyle · yürüyerek = on foot"
+    }
+   ]
+  }
+ ]
+}

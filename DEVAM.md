@@ -275,7 +275,9 @@
 - Yeni A1 ünitesi **a1.u6 Meslekler ve iş** (meslek sorma; iş yeri, 2 ders) Türkçe kaynaklı 5 kursa ve en-tr'ye sıfırdan yazıldı (12 ders); mevcut sözlük kayıtları (mamoste, xwendekar, okul …) yeniden kullanıldı.
 - a1.u6 8 kursa uyarlandı: en-kmr, en-ar, en-fa, en-ckb (tr-X'ten) ve kmr-tr, ckb-tr, ar-tr, fa-tr (en-tr'den): 16 ders; toplam 14 kurs.
 - a1.u6 kalan 16 kursa uyarlandı (tr-X'ten; açıklamalar kaynak dilde): 32 ders. **30 kursun hepsinde artık A1 'Meslekler ve iş' ünitesi var.**
-- Sıradaki: yeni Soranî metinler için Aran sesiyle ek ses üretimi; Kurmancî/Soranî için B2+ kaynak arayışı; masaüstü sürüm derlemesi.
+- Yeni A1 ünitesi **a1.u7 Ulaşım** (neyle gidiyorsun?; durak ve bilet, 2 ders) Türkçe kaynaklı 5 kursa ve en-tr'ye sıfırdan yazıldı (12 ders); mevcut otobûs/trên/bilet/durak kayıtları yeniden kullanıldı.
+- Sıradaki: a1.u7'yi diğer 24 kursa uyarlamak; yeni Soranî metinler için Aran sesiyle ek ses üretimi; Kurmancî/Soranî için B2+ kaynak arayışı.
+- Kullanıcı kararı (2026-10-28): masaüstü (Tauri) ve APK derlemesi içerik bitene kadar yapılmayacak; öncelik müfredat.
 
 
 ## Sıradaki adaylar

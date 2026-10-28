@@ -1,0 +1,555 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.u7.l2",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Durak ve bilet: stop and ticket"
+ },
+ "objective": {
+  "en": "Ask for the stop and buy a ticket: Otobüs durağı nerede? (where is the bus stop?), Ankara'ya bir bilet, lütfen."
+ },
+ "outcomes": [
+  {
+   "en": "I can ask Otobüs durağı nerede?"
+  },
+  {
+   "en": "I can buy a ticket: …'ya bir bilet, lütfen."
+  },
+  {
+   "en": "I can say \"to\" with -(y)A."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.a1.u7.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.durak",
+  "tr.kz.bilet",
+  "tr.lutfen",
+  "tr.kz.otobus"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 thematic unit (transport) written from scratch; examples should be reviewed by a Turkish teacher."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "… nerede? (where is …?); lütfen (please)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Stop and ticket"
+   },
+   "paragraphs": [
+    {
+     "en": "\"Bus stop\": otobüs durağı (otobüs + durak + ı; k → ğ before a vowel). \"Where is it?\": Otobüs durağı nerede? Train station: tren istasyonu."
+    },
+    {
+     "en": "Buying a ticket: Ankara'ya bir bilet, lütfen (a ticket to Ankara, please). \"To\" is the suffix -(y)A: Ankara + ya, İzmir + e. Proper names take an apostrophe before the suffix."
+    },
+    {
+     "en": "Asking the price: Ne kadar? (how much?). Return ticket: gidiş-dönüş bilet."
+    }
+   ],
+   "callout": {
+    "en": "Otobüs durağı nerede? · Ankara'ya bir bilet, lütfen."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.durak"
+    },
+    {
+     "entryId": "tr.kz.bilet"
+    },
+    {
+     "entryId": "tr.lutfen"
+    },
+    {
+     "entryId": "tr.kz.otobus"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "entr.a1u7l2.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Otobüs"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "durağı"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "nerede?"
+      }
+     ],
+     "translations": {
+      "en": "Where is the bus stop?"
+     }
+    },
+    {
+     "id": "entr.a1u7l2.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ankara'ya"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bir"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bilet,"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "lütfen."
+      }
+     ],
+     "translations": {
+      "en": "A ticket to Ankara, please."
+     },
+     "note": {
+      "en": "-ya = to."
+     }
+    },
+    {
+     "id": "entr.a1u7l2.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bilet"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ne"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kadar?"
+      }
+     ],
+     "translations": {
+      "en": "How much is the ticket?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u7l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Ankara'ya bir bilet.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ankara'ya bir bilet.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "İzmir'e bir bilet.",
+       "lang": "tr",
+       "why": {
+        "en": "İzmir = a city."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Ankara'ya iki bilet.",
+       "lang": "tr",
+       "why": {
+        "en": "iki = two."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Ankara'ya = to Ankara."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u7l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"Where is the bus stop?\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Otobüs durağı nerede?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Otobüs nerede?",
+       "lang": "tr",
+       "why": {
+        "en": "That is \"where is the bus?\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Otobüs durağı ne kadar?",
+       "lang": "tr",
+       "why": {
+        "en": "That is \"how much is the bus stop?\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "otobüs durağı + nerede?"
+     }
+    },
+    {
+     "id": "entr.a1u7l2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build: \"A ticket, please.\""
+     },
+     "tiles": [
+      "Bir",
+      "bilet,",
+      "lütfen",
+      "iki"
+     ],
+     "answers": [
+      [
+       "Bir",
+       "bilet,",
+       "lütfen"
+      ]
+     ],
+     "explanation": {
+      "en": "bir bilet + lütfen."
+     },
+     "stimulus": {
+      "text": "A ticket, please.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "At the counter, ask for a ticket to İzmir and the price."
+   },
+   "prompts": [
+    {
+     "text": "İzmir'e bir bilet, lütfen. Ne kadar?",
+     "lang": "tr",
+     "translation": {
+      "en": "A ticket to İzmir, please. How much is it?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u7l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: \"to Ankara\""
+     },
+     "answers": [
+      "Ankara'ya",
+      "Ankaraya"
+     ],
+     "nearMisses": [
+      {
+       "answer": "Ankara'a",
+       "why": {
+        "en": "After a vowel add y: Ankara'ya."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Ankara + ya."
+     },
+     "stimulus": {
+      "text": "to Ankara",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u7l2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "durak",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "stop",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "bilet",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ticket",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "lütfen",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "please",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "Ne kadar?",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "How much?",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Travel phrases."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.a1u7l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"to İzmir\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "İzmir'e",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "İzmir'a",
+       "lang": "tr",
+       "why": {
+        "en": "Vowel harmony: i → -e."
+       }
+      },
+      {
+       "id": "c",
+       "text": "İzmir'de",
+       "lang": "tr",
+       "why": {
+        "en": "-de = in/at."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "İzmir + e."
+     }
+    },
+    {
+     "id": "entr.a1u7l2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "What does \"durak\" mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "stop",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "ticket",
+       "lang": "en",
+       "why": {
+        "en": "That is bilet."
+       }
+      },
+      {
+       "id": "c",
+       "text": "train",
+       "lang": "en",
+       "why": {
+        "en": "That is tren."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "dur- (stop) + -ak = a stop."
+     }
+    },
+    {
+     "id": "entr.a1u7l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In Turkish, \"to Ankara\" is a suffix: Ankara'ya."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: -(y)A = to."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "Otobüs durağı nerede? · tren istasyonu"
+    },
+    {
+     "en": "Ankara'ya bir bilet, lütfen · Ne kadar?"
+    }
+   ]
+  }
+ ]
+}
