@@ -271,7 +271,8 @@
 - a2.g2 kalan 16 kursa uyarlandı (tr-X'ten; açıklamalar kaynak dilde, karşılaştırmalar kaynak dile göre: di- ↔ دە ↔ می ↔ كَانَ + muzari): 32 ders. **30 kursun hepsinde artık A2 'Geçmişte süren olaylar' birimi var.**
 - Yeni A1 ünitesi **a1.u5 Hava ve mevsimler** (hava durumu; mevsimler, 2 ders) Türkçe kaynaklı 5 kursa ve en-tr'ye sıfırdan yazıldı (12 ders); her hedef dile 8 sözlük kaydı.
 - a1.u5 8 kursa uyarlandı: en-kmr, en-ar, en-fa, en-ckb (tr-X'ten) ve kmr-tr, ckb-tr, ar-tr, fa-tr (en-tr'den): 16 ders; toplam 14 kurs.
-- Sıradaki: a1.u5'i kalan 16 kursa uyarlamak (X-en, X-kmr, X-ar, X-fa, X-ckb); yeni Soranî metinler için Aran sesiyle ek ses üretimi; Kurmancî/Soranî için B2+ kaynak arayışı; masaüstü sürüm derlemesi.
+- a1.u5 kalan 16 kursa uyarlandı (tr-X'ten; açıklamalar kaynak dilde): 32 ders. **30 kursun hepsinde artık A1 'Hava ve mevsimler' ünitesi var.**
+- Sıradaki: yeni Soranî metinler için Aran sesiyle ek ses üretimi; Kurmancî/Soranî için B2+ kaynak arayışı; masaüstü sürüm derlemesi.
 
 
 ## Sıradaki adaylar
