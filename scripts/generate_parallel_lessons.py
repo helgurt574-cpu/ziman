@@ -5,8 +5,9 @@ Derlemler (Moses biçimi, https://opus.nlpl.eu, 2026-10-27 indirildi):
   - Infopankki v1 (CC BY 4.0): Finlandiya'daki göçmenler için gündelik hayat metinleri — ar, en, fa, tr
   (Bianet Türkçe–Kurmancî haber derlemi denendi ve kullanılmadı: cümle eşleşmeleri çoğu zaman çeviri değil,
    içerik büyük ölçüde gözaltı/darbe haberleri.)
-  - InterdialectCorpus (KurdishBLARK, CC BY-NC-SA 4.0, 2026-10-28 indirildi): Soranî–Kurmancî 12.326, İngilizce–Kurmancî 1.796,
-    İngilizce–Soranî 649 haber cümlesi; siyaset/şiddet içerikli cümleler Kürtçe sözcük listesiyle elenir (KU_BLOCK).
+  (InterdialectCorpus, KurdishBLARK, CC BY-NC-SA 4.0 — 2026-10-28 denendi ve kullanılmadı: uzunluk ve sözcük süzgecinden
+   sonra da cümle çiftlerinin bir kısmı tam çeviri değil (bir tarafta fazladan yan cümle), içerik ağırlıkla siyasi haber.
+   KU_BLOCK süzgeci ileride başka Kürtçe derlemler için duruyor.)
   - TICO-19 v2020-10-28 (CC0): COVID-19 sağlık metinleri — ar, en, fa, ckb, kmr (Türkçe yok).
     Kurmancî çevirilerde yazım hataları sık olduğundan Kurmancî yalnız açıklama (kaynak) dili olarak kullanılır.
 Her ders 8 cümle çifti: okuma, anlam seçme, (kısa cümlelerde) cümle kurma, eşleştirme, dinleme ve değerlendirme.
@@ -29,10 +30,6 @@ CORPORA = {
                    'tico-19_en-ku/tico-19.en-ku', 'tico-19_ckb-ku/tico-19.ckb-ku'],
             levels=[('C1', 10, 24)], no_target={'kmr'},
             topic={'tr': 'Sağlık', 'en': 'Health', 'ar': 'الصحة', 'fa': 'سلامت', 'kmr': 'Tendurustî', 'ckb': 'تەندروستی'}),
- 'ic': dict(name='InterdialectCorpus (KurdishBLARK)', url='https://github.com/KurdishBLARK/InterdialectCorpus', license='cc-by-nc-sa-4.0', icon='📰',
-            files=['interdialect_ckb-ku/interdialect.ckb-ku', 'interdialect_en-ku/interdialect.en-ku', 'interdialect_ckb-en/interdialect.ckb-en'],
-            levels=[('B1', 6, 11), ('B2', 12, 20)],
-            topic={'tr': 'Haber dili', 'en': 'News language', 'ar': 'لغة الأخبار', 'fa': 'زبان خبر', 'kmr': 'Zimanê nûçeyan', 'ckb': 'زمانی هەواڵ'}),
 }
 PER_LESSON, MAX_LESSONS = 8, 15
 HAS_AUDIO = {'kmr', 'tr', 'en', 'fa', 'ar'}
@@ -261,7 +258,7 @@ def make_lesson(cid, src, tgt, cfg, key, lid, code, n, group, pool, prev):
     return {'kind': 'lesson', 'formatVersion': 1, 'id': lid, 'courseId': cid, 'version': 1, 'level': code,
             'title': L(fmt('title', lv=code, n=n)), 'objective': L(fmt('objective', count=len(g))),
             'outcomes': [L(fmt('out1')), L(fmt('out2'))],
-            'estimatedMinutes': 15, 'difficulty': {'B2': 4, 'C1': 5}[code], 'prerequisites': [prev] if prev else [],
+            'estimatedMinutes': 15, 'difficulty': {'B1': 3, 'B2': 4, 'C1': 5}[code], 'prerequisites': [prev] if prev else [],
             'targetLetters': [], 'targetWords': [], 'grammarTopics': [], 'sections': sections,
             'provenance': {'authors': [f"{cfg['name']} çevirmenleri", 'OPUS (opus.nlpl.eu)', 'Ziman (otomatik)'], 'source': cfg['url'],
                            'license': cfg['license'], 'reviewStatus': 'needs_native_review', 'reviewers': [],
