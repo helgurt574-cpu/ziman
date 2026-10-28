@@ -268,7 +268,8 @@
 - a1.u4 Sağlık kalan 16 kursa uyarlandı (X-en, X-kmr, X-ar, X-fa, X-ckb; tr-X'ten, açıklamalar kaynak dilde, akraba kelimeler: derd/درد, dermanxane/داروخانه, نەخۆش/nexweş): 32 ders. **30 kursun hepsinde artık A1 Sağlık ünitesi var.**
 - Yeni A2 dilbilgisi birimi **a2.g2 Geçmişte süren olaylar** (-iyordu; -dığında/-ken, 2 ders) Türkçe kaynaklı 5 kursa ve en-tr'ye sıfırdan yazıldı (12 ders); sözlüğe her dilde 2–5 kayıt.
 - a2.g2 8 kursa uyarlandı: en-kmr, en-ar, en-fa, en-ckb (tr-X'ten) ve kmr-tr, ckb-tr, ar-tr, fa-tr (en-tr'den): 16 ders; toplam 14 kurs.
-- Sıradaki: a2.g2'yi kalan 16 kursa uyarlamak (X-en, X-kmr, X-ar, X-fa, X-ckb; tr-X'ten); yeni Soranî metinler için Aran sesiyle ek ses üretimi; Kurmancî/Soranî için B2+ kaynak arayışı; masaüstü sürüm derlemesi.
+- a2.g2 kalan 16 kursa uyarlandı (tr-X'ten; açıklamalar kaynak dilde, karşılaştırmalar kaynak dile göre: di- ↔ دە ↔ می ↔ كَانَ + muzari): 32 ders. **30 kursun hepsinde artık A2 'Geçmişte süren olaylar' birimi var.**
+- Sıradaki: yeni Soranî metinler için Aran sesiyle ek ses üretimi; Kurmancî/Soranî için B2+ kaynak arayışı; masaüstü sürüm derlemesi.
 
 
 ## Sıradaki adaylar
