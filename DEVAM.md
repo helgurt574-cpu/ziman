@@ -266,7 +266,9 @@
 - Soranî ses: yeni Soranî metinlerin (≈2.000) Aran sesiyle üretimi arka planda (`/tmp/zb/ckb_tts2/run3.py`, sonuçlar `/tmp/zb/ckb_tts2/results.json`; bitince `/tmp/zb/ckb_tts/results.json` ile birleştirilip `REGA_AUDIO` ile `generate:audio`).
 - a1.u4 Sağlık 8 kursa daha uyarlandı: İngilizce açıklamalı en-kmr, en-ar, en-fa, en-ckb (tr-X'ten) ve Türkçe hedefli kmr-tr, ckb-tr, ar-tr, fa-tr (en-tr'den): 16 ders; toplam 14 kurs.
 - a1.u4 Sağlık kalan 16 kursa uyarlandı (X-en, X-kmr, X-ar, X-fa, X-ckb; tr-X'ten, açıklamalar kaynak dilde, akraba kelimeler: derd/درد, dermanxane/داروخانه, نەخۆش/nexweş): 32 ders. **30 kursun hepsinde artık A1 Sağlık ünitesi var.**
-- Sıradaki: A2'ye ikinci dilbilgisi birimi (geçmişin sürekli/hikâye biçimleri); yeni Soranî metinler için Aran sesiyle ek ses üretimi; Kurmancî/Soranî için B2+ kaynak arayışı; masaüstü sürüm derlemesi.
+- Yeni A2 dilbilgisi birimi **a2.g2 Geçmişte süren olaylar** (-iyordu; -dığında/-ken, 2 ders) Türkçe kaynaklı 5 kursa ve en-tr'ye sıfırdan yazıldı (12 ders); sözlüğe her dilde 2–5 kayıt.
+- a2.g2 8 kursa uyarlandı: en-kmr, en-ar, en-fa, en-ckb (tr-X'ten) ve kmr-tr, ckb-tr, ar-tr, fa-tr (en-tr'den): 16 ders; toplam 14 kurs.
+- Sıradaki: a2.g2'yi kalan 16 kursa uyarlamak (X-en, X-kmr, X-ar, X-fa, X-ckb; tr-X'ten); yeni Soranî metinler için Aran sesiyle ek ses üretimi; Kurmancî/Soranî için B2+ kaynak arayışı; masaüstü sürüm derlemesi.
 
 
 ## Sıradaki adaylar

@@ -1,0 +1,538 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-fa.a2.g2.l1",
+ "courseId": "tr-fa",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "tr": "می‌خواندم: geçmişte süren iş"
+ },
+ "objective": {
+  "tr": "Geçmişte süren işleri söylemek: می + geçmiş kök + şahıs eki (می‌رفتم = gidiyordum; کتاب می‌خواندم = kitap okuyordum)."
+ },
+ "outcomes": [
+  {
+   "tr": "می‌رفتم، باران می‌بارید gibi cümleler kurarım."
+  },
+  {
+   "tr": "Konuşmadaki داشتم … می‌خواندم yapısını tanırım."
+  },
+  {
+   "tr": "چه کار می‌کردی؟ diye sorarım."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-fa.a2.g1.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.ketab",
+  "fa.ls.rain",
+  "fa.ls.read"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A2 dilbilgisi (geçmişte süren olaylar) sıfırdan yazıldı; می + geçmiş kök ile داشتن + می yapısının ayrımı, وقتی kullanımı ve örnek cümleler bir Farsça öğretmenince doğrulanmalı."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Basit geçmiş: رفتم (gittim), خواندم (okudum); şimdiki: می‌روم (gidiyorum)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "-iyordu: می + geçmiş kök"
+   },
+   "paragraphs": [
+    {
+     "tr": "Türkçedeki -iyordu Farsçada geçmiş köke می eklenerek yapılır: رفت (gitti) → می‌رفتم (gidiyordum), خواند (okudu) → می‌خواندم (okuyordum), بارید (yağdı) → باران می‌بارید (yağmur yağıyordu)."
+    },
+    {
+     "tr": "Şahıs ekleri basit geçmiştekiyle aynıdır: می‌رفتم، می‌رفتی، می‌رفت، می‌رفتیم، می‌رفتید، می‌رفتند. \"Ne yapıyordun?\": چه کار می‌کردی؟"
+    },
+    {
+     "tr": "Aynı biçim alışkanlık da bildirir: هر روز کتاب می‌خواندم = her gün kitap okurdum. Konuşmada \"tam o sırada\" vurgusu için داشتن çekimi eklenir: داشتم کتاب می‌خواندم."
+    }
+   ],
+   "callout": {
+    "tr": "می + geçmiş kök = -iyordu · می‌رفتم = gidiyordum"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "fa.ketab"
+    },
+    {
+     "entryId": "fa.ls.rain"
+    },
+    {
+     "entryId": "fa.ls.read"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "trfa.a2g2l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "کتاب"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "می‌خواندم."
+      }
+     ],
+     "translations": {
+      "tr": "Kitap okuyordum."
+     },
+     "note": {
+      "tr": "می + خواند + ـم."
+     }
+    },
+    {
+     "id": "trfa.a2g2l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "باران"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "می‌بارید."
+      }
+     ],
+     "translations": {
+      "tr": "Yağmur yağıyordu."
+     },
+     "note": {
+      "tr": "بارید = yağdı; می‌بارید = yağıyordu."
+     }
+    },
+    {
+     "id": "trfa.a2g2l1.s3",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "چه"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "کار"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "می‌کردی؟"
+      }
+     ],
+     "translations": {
+      "tr": "Ne yapıyordun?"
+     },
+     "note": {
+      "tr": "می‌کردی = yapıyordun."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "trfa.a2g2l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi cümle?"
+     },
+     "audio": {
+      "text": "باران می‌بارید.",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "باران می‌بارید.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "باران می‌بارد.",
+       "lang": "fa",
+       "why": {
+        "tr": "Şimdiki zaman: yağıyor."
+       }
+      },
+      {
+       "id": "c",
+       "text": "باران بارید.",
+       "lang": "fa",
+       "why": {
+        "tr": "می yok: yağdı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "می + بارید = yağıyordu."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "trfa.a2g2l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Gidiyordum.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "می‌رفتم.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "رفتم.",
+       "lang": "fa",
+       "why": {
+        "tr": "Bu \"gittim\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "می‌روم.",
+       "lang": "fa",
+       "why": {
+        "tr": "Bu \"gidiyorum\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "می + رفت + ـم."
+     }
+    },
+    {
+     "id": "trfa.a2g2l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "fa",
+     "prompt": {
+      "tr": "\"Kitap okuyordum.\" cümlesini kur."
+     },
+     "tiles": [
+      "کتاب",
+      "می‌خواندم",
+      "خواندم"
+     ],
+     "answers": [
+      [
+       "کتاب",
+       "می‌خواندم"
+      ]
+     ],
+     "explanation": {
+      "tr": "Nesne + می + geçmiş kök + ek."
+     },
+     "stimulus": {
+      "text": "Kitap okuyordum.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Dün gece ne yaptığını anlat."
+   },
+   "prompts": [
+    {
+     "text": "دیشب کتاب می‌خواندم و باران می‌بارید.",
+     "lang": "fa",
+     "translation": {
+      "tr": "Dün gece kitap okuyordum ve yağmur yağıyordu."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden Farsçaya"
+   },
+   "exercises": [
+    {
+     "id": "trfa.a2g2l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "fa",
+     "prompt": {
+      "tr": "Farsça yaz: \"Gidiyordum.\""
+     },
+     "answers": [
+      "می‌رفتم",
+      "میرفتم",
+      "می رفتم"
+     ],
+     "nearMisses": [
+      {
+       "answer": "رفتم",
+       "why": {
+        "tr": "می eksik: bu \"gittim\"."
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "می + رفتم = gidiyordum."
+     },
+     "stimulus": {
+      "text": "Gidiyordum.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Farsçadan Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "trfa.a2g2l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "می‌خواندم",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "okuyordum",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "می‌بارید",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "yağıyordu",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "می‌رفتم",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "gidiyordum",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "می‌کردی",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "yapıyordun",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "می + geçmiş kök."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "trfa.a2g2l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Kitap okuyordum.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کتاب می‌خواندم.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "کتاب خواندم.",
+       "lang": "fa",
+       "why": {
+        "tr": "Bu \"kitap okudum\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "کتاب می‌خوانم.",
+       "lang": "fa",
+       "why": {
+        "tr": "Bu \"kitap okuyorum\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "می + خواند + ـم."
+     }
+    },
+    {
+     "id": "trfa.a2g2l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"داشتم می‌رفتم\" ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Tam o sırada gidiyordum",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Gitmiştim",
+       "lang": "tr",
+       "why": {
+        "tr": "O: رفته بودم."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Gideceğim",
+       "lang": "tr",
+       "why": {
+        "tr": "O: خواهم رفت."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "داشتم + می‌رفتم: konuşmada süreklilik vurgusu."
+     }
+    },
+    {
+     "id": "trfa.a2g2l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "Farsçada می‌خواندم hem \"okuyordum\" hem \"okurdum\" anlamına gelebilir."
+     },
+     "answer": true,
+     "explanation": {
+      "tr": "Doğru: می + geçmiş kök hem süren hem alışkanlık bildiren geçmiştir."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "می + geçmiş kök = -iyordu: می‌رفتم، باران می‌بارید"
+    },
+    {
+     "tr": "Konuşmada: داشتم کتاب می‌خواندم (tam o sırada)"
+    }
+   ]
+  }
+ ]
+}

@@ -75,6 +75,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | **A1** · Ünite 2 · 1. Duh | geçmiş zaman: geçişsiz **Ez çûm / hatim / rabûm** ↔ geçişli **ergatif Min nan xwar** (özne eğik hâl, fiil nesneye uyar: Min sêv xwarin); olumsuz ne- | |
 | | A1 Dilbilgisi · Gelecek, emir, soru | Ez ê biçim (ê + bi-), Ez ê neyêm; Bixwîne!/Bixwînin!, Biçe!/Here!, Meke!/Neke!; kî, çi, li ku, kengî, çima, çawa, çend, ma | |
 | | A2 Dilbilgisi · Karîn, divê, berawird | Ez dikarim biçim / nikarim; Divê ez biçim; mezintir, ji … -tir, herî mezin | |
+| | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | di- + geçmiş kök: ez diçûm, Min pirtûk dixwend (ergatif); dema (ku) … = -dığında/-ken | taslak (needs_native_review) |
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş: … li ku ye?, li aliyê çepê/rastê, rasterast; Ev bi çiqasî ye?, biha/erzan | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | Serê min diêşe; Ez nexweş im; Divê ez herim cem bijîşk; dermanxane; Derbas be! | taslak (needs_native_review) |
@@ -93,6 +94,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | **A1** · Ünite 2 · 1. Dün | -di/-ti + kişi eki; **Türkçe ergatif değil**: Min nan xwar = BEN ekmek yedim (yaygın hata: "Bana ekmek yedi"); olumsuz -me- | |
 | | A1 Rêziman · Dema bê, ferman, pirs | gideceğim (k→ğ, git→gid-), gelmeyeceğim; Gel!/Gelin!/Gelme!; mi/mı/mu/mü + kes, kim/ne/nerede… | |
 | | A2 Rêziman · Karîn, divê, berawird | -(y)abil, -(y)eme, -malı; daha, -den daha, en | |
+| | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | -(I)yor + -du: okuyordum (= min dixwend, ergatîv tune); geldiğimde, okurken | taslak (needs_native_review) |
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — en-tr kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | Başım ağrıyor (= Serê min diêşe, -ım = min); Hastayım; Doktora gitmem lazım; eczane; Geçmiş olsun! | taslak (needs_native_review) |
@@ -115,6 +117,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1–B1 resimli hikâyeler (`*.sbc.s<no>`) | Storybooks Canada (African Storybook): 40 hikâye, sayfa sayfa metin + karşılığı; Arapça hedefte gönüllü anadili kaydı, diğerlerinde yapay ses (Soranîde ses yok) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma: دەتوانم / دەبێت + istek kipi; لە … -تر, -ترین | taslak (needs_native_review) |
+| | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | دە + geçmiş kök: دەچووم، کتێبم دەخوێندەوە; کاتێک = -dığında/-ken | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş: … لە کوێیە؟، لای ڕاست/چەپ؛ ئەمە بە چەندە؟، گران/هەرزان | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | سەرم دێشێت؛ نەخۆشم؛ دەبێت بچم بۆ لای دکتۆر؛ دەرمانخانە؛ خوا شیفات بدات | taslak (needs_native_review) |
 | Arapça → İngilizce | 1. P, B, F, V | yazı yönü, büyük/küçük harf, p≠b, v≠f | |
@@ -156,6 +159,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1–B1 resimli hikâyeler (`*.sbc.s<no>`) | Storybooks Canada (African Storybook): 40 hikâye, sayfa sayfa metin + karşılığı; Arapça hedefte gönüllü anadili kaydı, diğerlerinde yapay ses (Soranîde ses yok) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma: أَسْتَطِيعُ أَنْ / يَجِبُ أَنْ (+ mansub muzari); أَفْعَلُ مِنْ, الْأَفْعَلُ | taslak (needs_native_review) |
+| | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | كَانَ + muzari: كُنْتُ أَقْرَأُ; عِنْدَمَا + mazi = -dığında, بَيْنَمَا = -ken | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş: أَيْنَ …؟، عَلَى الْيَمِينِ/الْيَسَارِ؛ بِكَمْ هَذَا؟، غَالٍ/رَخِيص (dükkân ← دُكَّان) | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | رَأْسِي يُؤْلِمُنِي؛ أَنَا مَرِيضٌ؛ أَحْتَاجُ إِلَى طَبِيبٍ؛ صَيْدَلِيَّة؛ سَلَامَتُكَ (tabip, deva, maraz) | taslak (needs_native_review) |
 | Türkçe → Farsça | 1. Tanıdık kelimeler | yazılmayan kısa ünlüler; پ; â niteliği; **abdest = âb + dast** | |
@@ -176,6 +180,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1–B1 resimli hikâyeler (`*.sbc.s<no>`) | Storybooks Canada (African Storybook): 40 hikâye, sayfa sayfa metin + karşılığı; Arapça hedefte gönüllü anadili kaydı, diğerlerinde yapay ses (Soranîde ses yok) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma: می‌توانم / باید + istek kipi; -تر از, -ترین (isimden önce); خوب → بهتر | taslak (needs_native_review) |
+| | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | می + geçmiş kök: می‌رفتم، داشتم … می‌خواندم; وقتی (که) = -dığında/-ken | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş: … کجاست؟، سمت راست/چپ؛ این چقدر است؟، گران/ارزان (pazar ← بازار) | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | سرم درد می‌کند؛ مریضم؛ باید پیش دکتر بروم؛ داروخانه؛ خدا بد نده (dert ← درد) | taslak (needs_native_review) |
 
@@ -193,6 +198,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | **A1** · Unit 2 · 1. Yesterday | intransitive Ez çûm ↔ **ergative Min nan xwar** (oblique subject, verb agrees with object); "min ≈ me" mnemonic; negative ne- | |
 | | A1 Grammar · Future, commands, questions | Ez ê biçim; Bixwîne!, Biçe!/Here!, Meke!/Neke!; question words stay before the verb | |
 | | A2 Grammar · Can, must, comparison | Ez dikarim biçim, Divê ez biçim; mezintir, ji … -tir, herî | |
+| | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | di- + past stem: ez diçûm, Min pirtûk dixwend (ergative); dema (ku) = when/while | taslak (needs_native_review) |
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — Türkçe kaynaklı kurstan İngilizce açıklamalı uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | Serê min diêşe (my head hurts); Ez nexweş im; Divê ez herim cem bijîşk; dermanxane; Derbas be! | taslak (needs_native_review) |
@@ -214,6 +220,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1–B1 resimli hikâyeler (`*.sbc.s<no>`) | Storybooks Canada (African Storybook): 40 hikâye, sayfa sayfa metin + karşılığı; Arapça hedefte gönüllü anadili kaydı, diğerlerinde yapay ses (Soranîde ses yok) | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — sıfırdan (… nerede?, sağda/solda; Bu ne kadar?, pahalı/ucuz) | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | Başım ağrıyor; Hastayım; Doktora gitmem lazım; eczane; Geçmiş olsun! (sıfırdan) | taslak (needs_native_review) |
+| | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | -(I)yor + -du: okuyordum; -DIğImdA (geldiğimde), -ken (okurken) (sıfırdan) | taslak (needs_native_review) |
 | İngilizce → Soranî | 1–4 | yön ve bitişme; ünlüler; boğaz sesleri ve ڵ ('full'daki kalın l); son harfler ve ilk cümle | **33/33** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | باش-م = fine-I.am; noun-first greetings; goodbye ↔ 'God be with ye'; Hint-Avrupa akrabalığı (dû ~ two, de ~ decem); ١–١٠ rakamları; sayı + tekil isim | |
 | | Unit 2 · 3. Introductions | ناوت چییە؟ — ناوم ...ە/...یە; ـم = my / I am (English order mirrored) | |
@@ -229,6 +236,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1–B1 resimli hikâyeler (`*.sbc.s<no>`) | Storybooks Canada (African Storybook): 40 hikâye, sayfa sayfa metin + karşılığı; Arapça hedefte gönüllü anadili kaydı, diğerlerinde yapay ses (Soranîde ses yok) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma: دەتوانم / دەبێت; لە … -تر, -ترین (İngilizce açıklamalı) | taslak (needs_native_review) |
+| | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | دە + past stem: دەچووم، کتێبم دەخوێندەوە; کاتێک = when/while | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — Türkçe kaynaklı kurstan İngilizce açıklamalı uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | سەرم دێشێت؛ نەخۆشم؛ دەبێت بچم بۆ لای دکتۆر؛ دەرمانخانە؛ خوا شیفات بدات | taslak (needs_native_review) |
 | İngilizce → Arapça | 1–4 | harekeler; ج ح خ / د ذ ر ز (ذ = 'this'); kalın sesler; hemze, ة, güneş/ay harfleri (algebra, as-salāmu ʿalaykum) | **33/33** |
@@ -246,6 +254,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1–B1 resimli hikâyeler (`*.sbc.s<no>`) | Storybooks Canada (African Storybook): 40 hikâye, sayfa sayfa metin + karşılığı; Arapça hedefte gönüllü anadili kaydı, diğerlerinde yapay ses (Soranîde ses yok) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma: أَسْتَطِيعُ أَنْ / يَجِبُ أَنْ; أَفْعَلُ مِنْ, الْأَفْعَلُ (İngilizce açıklamalı) | taslak (needs_native_review) |
+| | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | كَانَ + present: كُنْتُ أَقْرَأُ; عِنْدَمَا = when, بَيْنَمَا = while | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — Türkçe kaynaklı kurstan İngilizce açıklamalı uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | رَأْسِي يُؤْلِمُنِي؛ أَنَا مَرِيضٌ؛ أَحْتَاجُ إِلَى طَبِيبٍ؛ صَيْدَلِيَّة؛ سَلَامَتُكَ | taslak (needs_native_review) |
 | İngilizce → Farsça | 1–3 | yazılmayan kısa ünlüler, pajamas; چ ژ گ, شاه/checkmate, bazaar; aynı sesi yazan harfler | **32/32** |
@@ -263,6 +272,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1–B1 resimli hikâyeler (`*.sbc.s<no>`) | Storybooks Canada (African Storybook): 40 hikâye, sayfa sayfa metin + karşılığı; Arapça hedefte gönüllü anadili kaydı, diğerlerinde yapay ses (Soranîde ses yok) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma: می‌توانم / باید; -تر از, -ترین (İngilizce açıklamalı) | taslak (needs_native_review) |
+| | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | می + past stem: می‌رفتم، داشتم … می‌خواندم; وقتی (که) = when/while | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — Türkçe kaynaklı kurstan İngilizce açıklamalı uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | سرم درد می‌کند؛ مریضم؛ باید پیش دکتر بروم؛ داروخانه؛ خدا بد نده | taslak (needs_native_review) |
 | Arapça → Türkçe | Ünite 1 · 1. Sekiz ünlü ve özel harfler | ünlüler yazılır (Arapçada 3 kısa hareke yazılmaz); **p ≠ b, v ≠ f**; ç = تش, c = ج, ş = ش, g = Mısır cimi, ğ; çay = شاي | |
@@ -279,6 +289,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1–B1 resimli hikâyeler (`*.sbc.s<no>`) | Storybooks Canada (African Storybook): 40 hikâye, sayfa sayfa metin + karşılığı; Arapça hedefte gönüllü anadili kaydı, diğerlerinde yapay ses (Soranîde ses yok) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma (-ebil/-eme/-meli, daha/en); öğrencinin dilindeki karşılıklarla | taslak (needs_native_review) |
+| | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | -(I)yor + -du: okuyordum (= كُنْتُ أَقْرَأُ, tek kelime); geldiğimde, okurken | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — en-tr kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | Başım ağrıyor (-ım = ياء المتكلم); Hastayım; Doktora gitmem lazım (lazım ← لازم); eczane ← أجزاء; Geçmiş olsun! | taslak (needs_native_review) |
 | Farsça → Türkçe | Ünite 1 · 1. Sekiz ünlü ve tanıdık harfler | Farsçada kısa ünlüler yazılmaz, Türkçede hepsi yazılır; a kısa (â değil); **p ç j g Farsçada da var**; çay, pencere, peynir | |
@@ -295,6 +306,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1–B2 hikâyeler (`*.lida.s0001`–`s0030`) | LIDA Stories: 30 hikâye, sayfa sayfa metin + karşılığı + anadili konuşuru kaydı; dinleme, okuma, eşleştirme, cümle kurma | taslak (needs_native_review) |
 | | A1–B1 resimli hikâyeler (`*.sbc.s<no>`) | Storybooks Canada (African Storybook): 40 hikâye, sayfa sayfa metin + karşılığı; Arapça hedefte gönüllü anadili kaydı, diğerlerinde yapay ses (Soranîde ses yok) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma (-ebil/-eme/-meli, daha/en); öğrencinin dilindeki karşılıklarla | taslak (needs_native_review) |
+| | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | -(I)yor + -du: okuyordum (= می‌خواندم); geldiğimde, okurken | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — en-tr kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | Başım ağrıyor (-ım = ـَم); Hastayım (hasta ← خسته); ateş ← آتش; Doktora gitmem lazım; eczane; Geçmiş olsun! | taslak (needs_native_review) |
 | Kurmancî → Soranî | Ünite 1 · 1. Yekem tîp | sağdan sola, bitişmeyen harfler; tüm ünlüler yazılır (kısa i hariç); **Kurmancî v ↔ Soranî w** (şev ↔ شەو, av ↔ ئاو); ڕ | |
@@ -338,6 +350,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A1 · gelecek, emir, sorular | will / going to, won't; Sit down! Don't …! Let's …; Do/Does/Did …?, Where do you …? | |
 | | A1–B1 cümle pratiği, A1–B2 hikâyeler | Tatoeba (60 ders), LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma: can / must + yalın fiil; -er / more … than, the -est; good → better → best | taslak (needs_native_review) |
+| | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | was/were + -ing; when + basit geçmiş, while + past continuous | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş: Where is …?, on the left/right; How much is this?, expensive/cheap | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | My head hurts / I have a headache; I'm ill; I need a doctor; pharmacy; Get well soon! | taslak (needs_native_review) |
 | Kurmancî → İngilizce | Unit 1 · Tîp û deng (4 ders) | navê tîpê ≠ deng; j = c ya kurmancî, c = k/s, x = "ks", qu = "kw"; w/y wek kurmancî; sh = ş, ch = ç, th nû; i ≈ i ya kurmancî, ee ≈ î, oo ≈ û | **26/26** |
@@ -364,6 +377,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | Soranî → Türkçe | A0–A1 (16 ders; Türkçe→Farsça kursunun yapısından Soranî öğrenciye uyarlandı) | ح/ع/ق/غ Türkçede yok (hesap, saat, kitap); bizroke ≈ ı; -m iyelik ve şahıs ekleri Soranîyle aynı mantık (annem = دایکم, iyiyim = باشم); renk/sıfat önde (گوڵی سوور → kırmızı gül); çarşamba/perşembe ≈ چوارشەممە/پێنجشەممە; olumsuzluk fiilin içinde (-me-) | **29/29** |
 | | A1–B1 hikâyeler | LIDA Stories (30), Storybooks Canada (40) — Tatoeba'da Soranî–Türkçe çift yok | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma (-ebil/-eme/-meli, daha/en); öğrencinin dilindeki karşılıklarla | taslak (needs_native_review) |
+| | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | -(I)yor + -du: okuyordum (= دەمخوێندەوە); geldiğimde, okurken | taslak (needs_native_review) |
 | | A1 ünite 3 · Şehirde (2 ders) | yol sorma ve alışveriş — en-tr kursundan uyarlama | taslak (needs_native_review) |
 | | A1 ünite 4 · Sağlık (2 ders) | Başım ağrıyor (-ım = ـم); Hastayım; Doktora gitmem lazım; eczane; Geçmiş olsun! | taslak (needs_native_review) |
 | Kurmancî → Arapça | A0–A1 (18 ders; Türkçe→Arapça kursunun yapısından Kurmancî öğrenciye uyarlandı) | q/x/ẍ Kurmancîde zaten var (ق خ غ kolay); w = و; ث/ذ Kurmancî alıntılarda s/z; zayend Kurmancîde izafede, Arapçada sıfat ve «bu»da; gelo ↔ هَلْ; Kurmancî gün adları da sayılardan (yek-şem ↔ الْأَحَد); ergatif geçmiş ↔ Arapça mazi | **33/33** |

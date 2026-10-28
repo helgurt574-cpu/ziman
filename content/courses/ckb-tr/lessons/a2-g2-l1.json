@@ -1,0 +1,532 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-tr.a2.g2.l1",
+ "courseId": "ckb-tr",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "ckb": "Okuyordum: ڕابردووی بەردەوام"
+ },
+ "objective": {
+  "ckb": "گوتنی کارێک کە لە ڕابردوودا بەردەوام بوو: -(I)yor + -du + کەس (okuyordum = دەمخوێندەوە)."
+ },
+ "outcomes": [
+  {
+   "ckb": "دەتوانم بڵێم: Okuyordum، Yağmur yağıyordu."
+  },
+  {
+   "ckb": "-yordu بۆ هەموو کەسەکان دەگۆڕم."
+  },
+  {
+   "ckb": "دەپرسم: Ne yapıyordun?"
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "ckb-tr.a2.g1.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kitap",
+  "tr.kz.yagmur",
+  "tr.kz.okumak"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A2 dilbilgisi 2 (geçmişte süren olaylar) en-tr'den ckb açıklamalarla uyarlandı; açıklamalar (ckb) anadili öğretmenince, hedef dil içeriği bir tr öğretmenince gözden geçirilmeli. Dilbilgisi terimleri (ör. aorist/geniş zaman karşılıkları) uyarlamada serbestçe çevrildi."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "ڕانەبردووی بەردەوام: okuyorum (دەخوێنمەوە)؛ ڕابردوو: okudum (خوێندمەوە)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "دە + ڕابردوو: -yor + -du"
+   },
+   "paragraphs": [
+    {
+     "ckb": "ڕابردووی بەردەوامی تورکی بە سادەیی -(I)yor ی ئێستا + -du ی ڕابردووە: oku-yor-um (دەخوێنمەوە) → oku-yor-du-m (دەمخوێندەوە). Yağmur yağıyordu = باران دەباری. کەسی بکەر لەسەر کردارە، نەک لەسەر بەرکار."
+    },
+    {
+     "ckb": "چونکە -yor هەرگیز ناگۆڕێت، -du ی دوای ئەو هەمیشە -du یە: okuyordum، okuyordun، okuyordu، okuyorduk، okuyordunuz، okuyorlardı. پرسیار: Ne yapıyordun? (چیت دەکرد؟)"
+    },
+    {
+     "ckb": "بۆ خوو («هەموو ڕۆژێک دەمخوێندەوە») تورکی زۆرتر ئایۆریست + -dı بەکاردێنێت: Her gün okurdum."
+    }
+   ],
+   "callout": {
+    "ckb": "-(I)yor + -du = دە + ڕابردوو · okuyordum = دەمخوێندەوە"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان"
+   },
+   "words": [
+    {
+     "entryId": "tr.kitap"
+    },
+    {
+     "entryId": "tr.kz.yagmur"
+    },
+    {
+     "entryId": "tr.kz.okumak"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "نموونەکان"
+   },
+   "sentences": [
+    {
+     "id": "entr.a2g2l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kitap"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "okuyordum."
+      }
+     ],
+     "translations": {
+      "ckb": "کتێبم دەخوێندەوە."
+     },
+     "note": {
+      "ckb": "oku + yor + du + m."
+     }
+    },
+    {
+     "id": "entr.a2g2l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Yağmur"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yağıyordu."
+      }
+     ],
+     "translations": {
+      "ckb": "باران دەباری."
+     },
+     "note": {
+      "ckb": "yağ + ıyor + du."
+     }
+    },
+    {
+     "id": "entr.a2g2l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ne"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yapıyordun?"
+      }
+     ],
+     "translations": {
+      "ckb": "چیت دەکرد؟"
+     },
+     "note": {
+      "ckb": "yap + ıyor + du + n."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "entr.a2g2l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام ڕستە؟"
+     },
+     "audio": {
+      "text": "Yağmur yağıyordu.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Yağmur yağıyordu.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Yağmur yağıyor.",
+       "lang": "tr",
+       "why": {
+        "ckb": "ئێستا: باران دەبارێت."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Yağmur yağdı.",
+       "lang": "tr",
+       "why": {
+        "ckb": "ئەمە «باران باری»یە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "yağıyor + du = دەباری."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "entr.a2g2l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«دەچووین.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Gidiyorduk.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Gittik.",
+       "lang": "tr",
+       "why": {
+        "ckb": "ئەمە «چووین»ە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Gidiyoruz.",
+       "lang": "tr",
+       "why": {
+        "ckb": "ئەمە «دەچین»ە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "gid + iyor + du + k."
+     }
+    },
+    {
+     "id": "entr.a2g2l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ckb": "ڕستەی «کتێبم دەخوێندەوە.» دروست بکە."
+     },
+     "tiles": [
+      "Kitap",
+      "okuyordum",
+      "okudum"
+     ],
+     "answers": [
+      [
+       "Kitap",
+       "okuyordum"
+      ]
+     ],
+     "explanation": {
+      "ckb": "بەرکار + کردار بە -yordu-m."
+     },
+     "stimulus": {
+      "text": "کتێبم دەخوێندەوە.",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "بڵێ دوێنێ ئێوارە چیت دەکرد."
+   },
+   "prompts": [
+    {
+     "text": "Dün akşam kitap okuyordum ve yağmur yağıyordu.",
+     "lang": "tr",
+     "translation": {
+      "ckb": "دوێنێ ئێوارە کتێبم دەخوێندەوە و باران دەباری."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە کوردییەوە بۆ تورکی"
+   },
+   "exercises": [
+    {
+     "id": "entr.a2g2l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ckb": "بە تورکی بنووسە: «دەچووم.»"
+     },
+     "answers": [
+      "Gidiyordum",
+      "gidiyordum",
+      "Gidiyordum."
+     ],
+     "nearMisses": [
+      {
+       "answer": "Gittim",
+       "why": {
+        "ckb": "ئەمە «چووم»ە؛ -iyor + -du بەکاربێنە."
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "gid + iyor + du + m."
+     },
+     "stimulus": {
+      "text": "دەچووم.",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە تورکییەوە بۆ کوردی"
+   },
+   "exercises": [
+    {
+     "id": "entr.a2g2l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "okuyordu",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "دەیخوێندەوە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "yağıyordu",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "دەباری",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "gidiyordu",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "دەچوو",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "yapıyordu",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "دەیکرد",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "شێوەکانی -yor + -du."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.a2g2l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«کتێبم دەخوێندەوە.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Kitap okuyordum.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Kitap okudum.",
+       "lang": "tr",
+       "why": {
+        "ckb": "ئەمە «کتێبم خوێندەوە»یە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Kitap okuyorum.",
+       "lang": "tr",
+       "why": {
+        "ckb": "ئەمە «کتێب دەخوێنمەوە»یە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "okuyor + du + m."
+     }
+    },
+    {
+     "id": "entr.a2g2l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«geliyordum» واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دەهاتم",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "هاتم",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەوە geldim ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دێم",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەوە geleceğim ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "gel + iyor + du + m."
+     }
+    },
+    {
+     "id": "entr.a2g2l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "ڕاست یان هەڵە؟"
+     },
+     "statement": {
+      "ckb": "لە «okuyordum»دا، -yor- هەمان پاشگری ئێستای «okuyorum»ە."
+     },
+     "answer": true,
+     "explanation": {
+      "ckb": "ڕاستە: oku-yor-um → oku-yor-du-m."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "پوختە"
+   },
+   "points": [
+    {
+     "ckb": "-(I)yor + -du + کەس = دە + ڕابردوو: okuyordum"
+    },
+    {
+     "ckb": "Ne yapıyordun? = چیت دەکرد؟"
+    }
+   ]
+  }
+ ]
+}

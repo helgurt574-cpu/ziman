@@ -1,0 +1,546 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-kmr.a2.g2.l1",
+ "courseId": "en-kmr",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "en": "Min pirtûk dixwend: was doing"
+ },
+ "objective": {
+  "en": "Talk about ongoing past actions: di- + past stem (ez diçûm = I was going; Min pirtûk dixwend = I was reading a book)."
+ },
+ "outcomes": [
+  {
+   "en": "I can say sentences like Ez diçûm, Baran dibariya."
+  },
+  {
+   "en": "I can use the ergative subject with transitive verbs: Min … dixwend."
+  },
+  {
+   "en": "I can ask Te çi dikir?"
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-kmr.a2.g1.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.pirtuk",
+  "kmr.kz.baran",
+  "kmr.kz.xwendin"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A2 dilbilgisi 2 (geçmişte süren olaylar) tr-kmr'den en açıklamalarla uyarlandı; açıklamalar (en) anadili öğretmenince, hedef dil içeriği bir kmr öğretmenince gözden geçirilmeli. Dilbilgisi terimleri (ör. aorist/geniş zaman karşılıkları) uyarlamada serbestçe çevrildi."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Simple past: ez çûm (I went), min xwar (I ate) — with transitive verbs the subject is ergative."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "was …-ing: di- + past stem"
+   },
+   "paragraphs": [
+    {
+     "en": "English \"was …-ing\" is made in Kurmanji by adding di- to the past stem: çû (went) → ez diçûm (I was going), hat (came) → ez dihatim (I was coming), bariya (rained) → baran dibariya (it was raining)."
+    },
+    {
+     "en": "With transitive verbs the ergative rule of the simple past still applies: the subject is oblique and the verb agrees with the object. Min pirtûk dixwend (I was reading a book), Te çi dikir? (what were you doing?)."
+    },
+    {
+     "en": "The same form also expresses habits: Min her roj pirtûk dixwend = I used to read a book every day. Context tells which one is meant."
+    }
+   ],
+   "callout": {
+    "en": "di- + past stem = was …-ing · Ez diçûm · Min pirtûk dixwend"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "kmr.pirtuk"
+    },
+    {
+     "entryId": "kmr.kz.baran"
+    },
+    {
+     "entryId": "kmr.kz.xwendin"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "trkmr.a2g2l1.s1",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Min"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "pirtûk"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "dixwend."
+      }
+     ],
+     "translations": {
+      "en": "I was reading a book."
+     },
+     "note": {
+      "en": "min = I (ergative); dixwend = di- + xwend."
+     }
+    },
+    {
+     "id": "trkmr.a2g2l1.s2",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Baran"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "dibariya."
+      }
+     ],
+     "translations": {
+      "en": "It was raining."
+     },
+     "note": {
+      "en": "bariya = rained; dibariya = was raining."
+     }
+    },
+    {
+     "id": "trkmr.a2g2l1.s3",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Te"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çi"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "dikir?"
+      }
+     ],
+     "translations": {
+      "en": "What were you doing?"
+     },
+     "note": {
+      "en": "te = you (ergative); dikir = di- + kir."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "trkmr.a2g2l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Baran dibariya.",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Baran dibariya.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Baran dibare.",
+       "lang": "kmr",
+       "why": {
+        "en": "Present: it is raining."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Baran bariya.",
+       "lang": "kmr",
+       "why": {
+        "en": "No di-: it rained."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "di- + bariya = was raining."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "trkmr.a2g2l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"I was going.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ez diçûm.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Ez çûm.",
+       "lang": "kmr",
+       "why": {
+        "en": "That is \"I went\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Ez diçim.",
+       "lang": "kmr",
+       "why": {
+        "en": "That is \"I am going\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "di- + çû + -m."
+     }
+    },
+    {
+     "id": "trkmr.a2g2l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Build: \"I was reading a book.\""
+     },
+     "tiles": [
+      "dixwend",
+      "Min",
+      "pirtûk",
+      "Ez"
+     ],
+     "answers": [
+      [
+       "Min",
+       "pirtûk",
+       "dixwend"
+      ]
+     ],
+     "explanation": {
+      "en": "Transitive verb: ergative subject min, object, verb."
+     },
+     "stimulus": {
+      "text": "I was reading a book.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say what you were doing last night."
+   },
+   "prompts": [
+    {
+     "text": "Duh êvarê min pirtûk dixwend û baran dibariya.",
+     "lang": "kmr",
+     "translation": {
+      "en": "Last night I was reading a book and it was raining."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "trkmr.a2g2l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Write in Kurmanji: \"I was going.\""
+     },
+     "answers": [
+      "Ez diçûm",
+      "ez diçûm",
+      "Ez diçûm."
+     ],
+     "nearMisses": [
+      {
+       "answer": "Ez çûm",
+       "why": {
+        "en": "di- is missing: that is \"I went\"."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "di- + çûm = I was going."
+     },
+     "stimulus": {
+      "text": "I was going.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Kurmanji → English"
+   },
+   "exercises": [
+    {
+     "id": "trkmr.a2g2l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "dixwend",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "was reading",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "dibariya",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "was raining",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "diçû",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "was going",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "dikir",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "was doing",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "di- + past stem."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "trkmr.a2g2l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"I was reading a book.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Min pirtûk dixwend.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Ez pirtûk dixwend.",
+       "lang": "kmr",
+       "why": {
+        "en": "With a transitive verb the subject is ergative: min."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Min pirtûk xwend.",
+       "lang": "kmr",
+       "why": {
+        "en": "No di-: \"I read (it)\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "Ergative min + di- + xwend."
+     }
+    },
+    {
+     "id": "trkmr.a2g2l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "What does \"Ez dihatim\" mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I was coming",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I came",
+       "lang": "en",
+       "why": {
+        "en": "That is ez hatim."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I will come",
+       "lang": "en",
+       "why": {
+        "en": "That is ez ê bêm."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "di- + hat + -im = I was coming."
+     }
+    },
+    {
+     "id": "trkmr.a2g2l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "\"Min pirtûk dixwend\" can mean both \"I was reading a book\" and \"I used to read books\"."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: di- + past stem covers both ongoing and habitual past."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "di- + past stem = was …-ing: ez diçûm, baran dibariya"
+    },
+    {
+     "en": "Transitive: Min pirtûk dixwend (ergative subject)"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a2.g2.l1",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "en": "Okuyordum: was doing"
+ },
+ "objective": {
+  "en": "Talk about ongoing past actions: -(I)yor + -du + person (okuyordum = I was reading)."
+ },
+ "outcomes": [
+  {
+   "en": "I can say Okuyordum, Yağmur yağıyordu."
+  },
+  {
+   "en": "I can conjugate -yordu for all persons."
+  },
+  {
+   "en": "I can ask Ne yapıyordun?"
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.a2.g1.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kitap",
+  "tr.kz.yagmur",
+  "tr.kz.okumak"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A2 grammar (past continuous; -DIğIndA / -ken) written from scratch; examples and notes should be reviewed by a Turkish teacher."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Present continuous: okuyorum (I am reading); simple past: okudum (I read)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "was …-ing: -yor + -du"
+   },
+   "paragraphs": [
+    {
+     "en": "Turkish past continuous is simply the present continuous -(I)yor plus the past -du: oku-yor-um (I am reading) → oku-yor-du-m (I was reading). Yağmur yağıyordu = it was raining."
+    },
+    {
+     "en": "Because -yor never changes, -du after it is always -du: okuyordum, okuyordun, okuyordu, okuyorduk, okuyordunuz, okuyorlardı. Question: Ne yapıyordun? (What were you doing?)"
+    },
+    {
+     "en": "For a past habit (\"used to\") Turkish usually uses the aorist + -dı: Her gün okurdum = I used to read every day."
+    }
+   ],
+   "callout": {
+    "en": "-(I)yor + -du = was …-ing · okuyordum = I was reading"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.kitap"
+    },
+    {
+     "entryId": "tr.kz.yagmur"
+    },
+    {
+     "entryId": "tr.kz.okumak"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "entr.a2g2l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kitap"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "okuyordum."
+      }
+     ],
+     "translations": {
+      "en": "I was reading a book."
+     },
+     "note": {
+      "en": "oku + yor + du + m."
+     }
+    },
+    {
+     "id": "entr.a2g2l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Yağmur"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yağıyordu."
+      }
+     ],
+     "translations": {
+      "en": "It was raining."
+     },
+     "note": {
+      "en": "yağ + ıyor + du."
+     }
+    },
+    {
+     "id": "entr.a2g2l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ne"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yapıyordun?"
+      }
+     ],
+     "translations": {
+      "en": "What were you doing?"
+     },
+     "note": {
+      "en": "yap + ıyor + du + n."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "entr.a2g2l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Yağmur yağıyordu.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Yağmur yağıyordu.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Yağmur yağıyor.",
+       "lang": "tr",
+       "why": {
+        "en": "Present: it is raining."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Yağmur yağdı.",
+       "lang": "tr",
+       "why": {
+        "en": "That is \"it rained\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "yağıyor + du = was raining."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "entr.a2g2l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"We were going.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Gidiyorduk.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Gittik.",
+       "lang": "tr",
+       "why": {
+        "en": "That is \"we went\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Gidiyoruz.",
+       "lang": "tr",
+       "why": {
+        "en": "That is \"we are going\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "gid + iyor + du + k."
+     }
+    },
+    {
+     "id": "entr.a2g2l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build: \"I was reading a book.\""
+     },
+     "tiles": [
+      "Kitap",
+      "okuyordum",
+      "okudum"
+     ],
+     "answers": [
+      [
+       "Kitap",
+       "okuyordum"
+      ]
+     ],
+     "explanation": {
+      "en": "Object + verb with -yordu-m."
+     },
+     "stimulus": {
+      "text": "I was reading a book.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say what you were doing last night."
+   },
+   "prompts": [
+    {
+     "text": "Dün akşam kitap okuyordum ve yağmur yağıyordu.",
+     "lang": "tr",
+     "translation": {
+      "en": "Last night I was reading a book and it was raining."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "entr.a2g2l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: \"I was going.\""
+     },
+     "answers": [
+      "Gidiyordum",
+      "gidiyordum",
+      "Gidiyordum."
+     ],
+     "nearMisses": [
+      {
+       "answer": "Gittim",
+       "why": {
+        "en": "That is \"I went\"; use -iyor + -du."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "gid + iyor + du + m."
+     },
+     "stimulus": {
+      "text": "I was going.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "entr.a2g2l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "okuyordu",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "was reading",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "yağıyordu",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "was raining",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "gidiyordu",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "was going",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "yapıyordu",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "was doing",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "-yor + -du forms."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.a2g2l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"I was reading a book.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Kitap okuyordum.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Kitap okudum.",
+       "lang": "tr",
+       "why": {
+        "en": "That is \"I read (it)\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Kitap okuyorum.",
+       "lang": "tr",
+       "why": {
+        "en": "That is \"I am reading\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "okuyor + du + m."
+     }
+    },
+    {
+     "id": "entr.a2g2l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "What does \"geliyordum\" mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I was coming",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I came",
+       "lang": "en",
+       "why": {
+        "en": "That is geldim."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I will come",
+       "lang": "en",
+       "why": {
+        "en": "That is geleceğim."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "gel + iyor + du + m."
+     }
+    },
+    {
+     "id": "entr.a2g2l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In \"okuyordum\", the -yor- part is the same suffix as in the present \"okuyorum\"."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: oku-yor-um → oku-yor-du-m."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "-(I)yor + -du + person = was …-ing: okuyordum"
+    },
+    {
+     "en": "Ne yapıyordun? = What were you doing?"
+    }
+   ]
+  }
+ ]
+}
