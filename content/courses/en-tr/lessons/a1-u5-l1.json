@@ -1,0 +1,553 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.u5.l1",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Hava nasıl? The weather"
+ },
+ "objective": {
+  "en": "Ask about and describe the weather: Hava nasıl?, Hava sıcak / soğuk, Yağmur yağıyor, Kar yağıyor."
+ },
+ "outcomes": [
+  {
+   "en": "I can ask Hava nasıl?"
+  },
+  {
+   "en": "I can say Hava sıcak / soğuk / güzel."
+  },
+  {
+   "en": "I can say Yağmur yağıyor, Kar yağıyor."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.a1.u4.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.a1.hava",
+  "tr.a1.sicak",
+  "tr.a1.soguk",
+  "tr.a1.kar"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 thematic unit (weather and seasons) written from scratch; examples should be reviewed by a Turkish teacher."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "No \"is\" needed: Ev büyük (the house is big)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "What's the weather like?"
+   },
+   "paragraphs": [
+    {
+     "en": "\"What's the weather like?\" is Hava nasıl? (hava = weather, nasıl = how). Turkish needs no dummy \"it\": the subject is simply hava."
+    },
+    {
+     "en": "Answers: Hava sıcak (it's hot), Hava soğuk (it's cold), Hava güzel (it's nice), Hava güneşli (it's sunny). No word for \"is\" is needed."
+    },
+    {
+     "en": "Rain and snow \"rain down\": Yağmur yağıyor (it's raining — literally \"rain is raining\"), Kar yağıyor (it's snowing). yağmak = to fall (of rain/snow)."
+    }
+   ],
+   "callout": {
+    "en": "Hava nasıl? — Hava sıcak. · Yağmur yağıyor."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.a1.hava"
+    },
+    {
+     "entryId": "tr.a1.sicak"
+    },
+    {
+     "entryId": "tr.a1.soguk"
+    },
+    {
+     "entryId": "tr.a1.kar"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "entr.a1u5l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hava"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "nasıl?"
+      }
+     ],
+     "translations": {
+      "en": "What's the weather like?"
+     }
+    },
+    {
+     "id": "entr.a1u5l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bugün"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "hava"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "soğuk"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ve"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kar"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yağıyor."
+      }
+     ],
+     "translations": {
+      "en": "It's cold today and it's snowing."
+     },
+     "note": {
+      "en": "bugün = today."
+     }
+    },
+    {
+     "id": "entr.a1u5l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Hava"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "sıcak."
+      }
+     ],
+     "translations": {
+      "en": "It's hot."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u5l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Kar yağıyor.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Kar yağıyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Yağmur yağıyor.",
+       "lang": "tr",
+       "why": {
+        "en": "yağmur = rain."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hava sıcak.",
+       "lang": "tr",
+       "why": {
+        "en": "sıcak = hot."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kar = snow."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u5l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"It's cold.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hava soğuk.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Hava sıcak.",
+       "lang": "tr",
+       "why": {
+        "en": "sıcak = hot."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hava güzel.",
+       "lang": "tr",
+       "why": {
+        "en": "güzel = nice."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "soğuk = cold."
+     }
+    },
+    {
+     "id": "entr.a1u5l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build: \"It's raining.\""
+     },
+     "tiles": [
+      "Yağmur",
+      "yağıyor",
+      "Kar"
+     ],
+     "answers": [
+      [
+       "Yağmur",
+       "yağıyor"
+      ]
+     ],
+     "explanation": {
+      "en": "yağmur + yağıyor."
+     },
+     "stimulus": {
+      "text": "It's raining.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say what today's weather is like."
+   },
+   "prompts": [
+    {
+     "text": "Bugün hava güzel; ne sıcak ne soğuk.",
+     "lang": "tr",
+     "translation": {
+      "en": "The weather is nice today; it's neither hot nor cold."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u5l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: \"snow\""
+     },
+     "answers": [
+      "kar",
+      "Kar"
+     ],
+     "nearMisses": [
+      {
+       "answer": "yağmur",
+       "why": {
+        "en": "yağmur = rain."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "kar = snow."
+     },
+     "stimulus": {
+      "text": "snow",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u5l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "hava",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "weather",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "sıcak",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "hot",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "soğuk",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "cold",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "kar",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "snow",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Weather words."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.a1u5l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"It's raining.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Yağmur yağıyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Kar yağıyor.",
+       "lang": "tr",
+       "why": {
+        "en": "That is \"it's snowing\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hava soğuk.",
+       "lang": "tr",
+       "why": {
+        "en": "That is \"it's cold\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "yağmur + yağıyor."
+     }
+    },
+    {
+     "id": "entr.a1u5l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "What does \"sıcak\" mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hot",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "cold",
+       "lang": "en",
+       "why": {
+        "en": "That is soğuk."
+       }
+      },
+      {
+       "id": "c",
+       "text": "nice",
+       "lang": "en",
+       "why": {
+        "en": "That is güzel."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "sıcak = hot."
+     }
+    },
+    {
+     "id": "entr.a1u5l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "Turkish says \"Hava sıcak\" without any word for \"it\" or \"is\"."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: hava (weather) + sıcak (hot)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "Hava nasıl? — Hava sıcak / soğuk / güzel"
+    },
+    {
+     "en": "Yağmur yağıyor · Kar yağıyor"
+    }
+   ]
+  }
+ ]
+}
