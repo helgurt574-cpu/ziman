@@ -1,0 +1,588 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-ar.a1.u3.l2",
+ "courseId": "tr-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "بِكَمْ؟ Alışveriş"
+ },
+ "objective": {
+  "tr": "Dükkânda alışveriş: أُرِيدُ أَنْ أَشْتَرِيَ هَذَا (bunu almak istiyorum), بِكَمْ هَذَا؟, غَالٍ (pahalı), رَخِيص (ucuz)."
+ },
+ "outcomes": [
+  {
+   "tr": "أُرِيدُ أَنْ أَشْتَرِيَ هَذَا derim."
+  },
+  {
+   "tr": "بِكَمْ هَذَا؟ diye fiyat sorarım."
+  },
+  {
+   "tr": "غَالٍ جِدًّا! derim."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-ar.a1.u3.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.a1.ishtara",
+  "ar.a1.ghali",
+  "ar.a1.rakhis",
+  "ar.a1.dukkan"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 tematik ünite (yol sorma, alışveriş) sıfırdan yazıldı; yön ifadeleri (اِتَّجِهْ، مُبَاشَرَةً), غَالٍ çekimi ve harekeler bir Arapça öğretmenince doğrulanmalı."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "أُرِيدُ … (istiyorum); بِكَمْ هَذَا؟ (bu kaça?)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Dükkânda"
+   },
+   "paragraphs": [
+    {
+     "tr": "Satın almak: اِشْتَرَى. \"Bunu almak istiyorum\": أُرِيدُ أَنْ أَشْتَرِيَ هَذَا — أُرِيدُ + أَنْ + muzari (sonu -a)."
+    },
+    {
+     "tr": "Fiyat: بِكَمْ هَذَا؟ (Bu kaça?) Cevap: بِعِشْرِينَ رِيَالًا (yirmi riyal). Pahalıysa: غَالٍ جِدًّا! (çok pahalı!). Ucuzunu sormak: هَلْ عِنْدَكَ شَيْءٌ رَخِيصٌ؟ (Ucuz bir şeyin var mı?)"
+    },
+    {
+     "tr": "دُكَّان Türkçedeki \"dükkân\" kelimesinin aslıdır. Çarşı: سُوق (Türkçe \"suk\"), para: نُقُود."
+    }
+   ],
+   "callout": {
+    "tr": "بِكَمْ هَذَا؟ = Bu kaça? · غَالٍ = pahalı · رَخِيص = ucuz"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "ar.a1.ishtara"
+    },
+    {
+     "entryId": "ar.a1.ghali"
+    },
+    {
+     "entryId": "ar.a1.rakhis"
+    },
+    {
+     "entryId": "ar.a1.dukkan"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "trar.a1u3l2.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أُرِيدُ"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "أَنْ"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "أَشْتَرِيَ"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "هَذَا."
+      }
+     ],
+     "translations": {
+      "tr": "Bunu almak istiyorum."
+     },
+     "note": {
+      "tr": "أَنْ'den sonra: أَشْتَرِيَ."
+     }
+    },
+    {
+     "id": "trar.a1u3l2.s2",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "بِكَمْ"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "هَذَا؟"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "—"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بِعِشْرِينَ"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "رِيَالًا."
+      }
+     ],
+     "translations": {
+      "tr": "Bu kaça? — Yirmi riyal."
+     }
+    },
+    {
+     "id": "trar.a1u3l2.s3",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "غَالٍ"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "جِدًّا!"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "هَلْ"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "عِنْدَكَ"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "شَيْءٌ"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "رَخِيصٌ؟"
+      }
+     ],
+     "translations": {
+      "tr": "Çok pahalı! Ucuz bir şeyin var mı?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "trar.a1u3l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi cümle?"
+     },
+     "audio": {
+      "text": "غَالٍ جِدًّا!",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "غَالٍ جِدًّا!",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "رَخِيصٌ جِدًّا!",
+       "lang": "ar",
+       "why": {
+        "tr": "رَخِيص = ucuz."
+       }
+      },
+      {
+       "id": "c",
+       "text": "جَيِّدٌ جِدًّا!",
+       "lang": "ar",
+       "why": {
+        "tr": "جَيِّد = iyi."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "غَالٍ = pahalı."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "trar.a1u3l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Bu kaça?\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بِكَمْ هَذَا؟",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مَا هَذَا؟",
+       "lang": "ar",
+       "why": {
+        "tr": "Bu \"bu ne?\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَيْنَ هَذَا؟",
+       "lang": "ar",
+       "why": {
+        "tr": "Bu \"bu nerede?\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "بِكَمْ = kaça."
+     }
+    },
+    {
+     "id": "trar.a1u3l2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "ar",
+     "prompt": {
+      "tr": "\"Bunu almak istiyorum.\" cümlesini kur."
+     },
+     "tiles": [
+      "أَشْتَرِيَ",
+      "أُرِيدُ",
+      "هَذَا",
+      "أَنْ",
+      "اِشْتَرَيْتُ"
+     ],
+     "answers": [
+      [
+       "أُرِيدُ",
+       "أَنْ",
+       "أَشْتَرِيَ",
+       "هَذَا"
+      ]
+     ],
+     "explanation": {
+      "tr": "أُرِيدُ + أَنْ + muzari."
+     },
+     "stimulus": {
+      "text": "Bunu almak istiyorum.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Dükkânda bir şeyin fiyatını sor ve pazarlık et."
+   },
+   "prompts": [
+    {
+     "text": "بِكَمْ هَذَا؟ غَالٍ جِدًّا! هَلْ عِنْدَكَ شَيْءٌ رَخِيصٌ؟",
+     "lang": "ar",
+     "translation": {
+      "tr": "Bu kaça? Çok pahalı! Ucuz bir şeyin var mı?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden Arapçaya"
+   },
+   "exercises": [
+    {
+     "id": "trar.a1u3l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "ar",
+     "prompt": {
+      "tr": "Arapça yaz: \"ucuz\""
+     },
+     "answers": [
+      "رَخِيصٌ",
+      "رخيص",
+      "رَخِيص"
+     ],
+     "nearMisses": [
+      {
+       "answer": "رخيسة",
+       "why": {
+        "tr": "Ucuz: رَخِيص (ص ile)."
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "رَخِيصٌ = ucuz."
+     },
+     "stimulus": {
+      "text": "ucuz",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Arapçadan Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "trar.a1u3l2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "غَالٍ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "pahalı",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "رَخِيص",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "ucuz",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "دُكَّان",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "dükkân",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "اِشْتَرَى",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "satın aldı",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "Alışveriş kelimeleri."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "trar.a1u3l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Çok pahalı!\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "غَالٍ جِدًّا!",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "رَخِيصٌ جِدًّا!",
+       "lang": "ar",
+       "why": {
+        "tr": "رَخِيص = ucuz."
+       }
+      },
+      {
+       "id": "c",
+       "text": "بِكَمْ جِدًّا!",
+       "lang": "ar",
+       "why": {
+        "tr": "بِكَمْ = kaça."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "غَالٍ + جِدًّا."
+     }
+    },
+    {
+     "id": "trar.a1u3l2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"بِكَمْ هَذَا؟\" ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu kaça?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bu ne?",
+       "lang": "tr",
+       "why": {
+        "tr": "O مَا هَذَا؟"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bu nerede?",
+       "lang": "tr",
+       "why": {
+        "tr": "O أَيْنَ هَذَا؟"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "بِـ + كَمْ = kaça."
+     }
+    },
+    {
+     "id": "trar.a1u3l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "Türkçedeki \"dükkân\" Arapça دُكَّان kelimesinden gelir."
+     },
+     "answer": true,
+     "explanation": {
+      "tr": "Doğru: دُكَّان → dükkân."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "أُرِيدُ أَنْ أَشْتَرِيَ هَذَا · بِكَمْ هَذَا؟"
+    },
+    {
+     "tr": "غَالٍ ↔ رَخِيص"
+    }
+   ]
+  }
+ ]
+}

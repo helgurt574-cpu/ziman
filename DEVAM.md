@@ -257,7 +257,8 @@
 - A2 dilbilgisi (yapabilmek/gerekmek/karşılaştırma) Arapça, Farsça, Soranî ve İngilizce hedef için **sıfırdan** yazıldı (tr-ar, tr-fa, tr-ckb, tr-en) ve İngilizce açıklamalı kurslara uyarlandı (en-ar, en-fa, en-ckb): 14 ders. Üretici: `/tmp/zb/a2new/gen.py` (tek spec'ten 13 bölümlü ders; `add_entries`, `add_unit`). Sözlüklere 22 yeni kayıt (`*.a2.*`).
 - A2 birimi Arapça ve Farsça hedefli 6 kursa daha uyarlandı: kmr-ar, ckb-ar, fa-ar, kmr-fa, ckb-fa, ar-fa (12 ders).
 - A2 birimi (yapabilmek/gerekmek/karşılaştırma) Soranî ve İngilizce hedefli 7 kursa daha uyarlandı (kmr-ckb, ar-ckb, fa-ckb, kmr-en, ckb-en, ar-en, fa-en): **30 kursun hepsinde artık A2 dilbilgisi birimi var.**
-- Sıradaki: A2'ye ikinci dilbilgisi birimi (geçmişin sürekli/hikâye biçimleri) ve tematik A1 üniteleri (yön sorma, alışveriş, sağlık) ve kelime dersleriyle derinleştirmek; Kurmancî/Soranî için B2+ kaynak arayışı; Kurmancî/Soranî için B2+ kaynak arayışı.
+- Yeni tematik A1 ünitesi **a1.u3 Şehirde** (yol sorma + alışveriş, 2 ders) Türkçe kaynaklı 5 kursa sıfırdan yazıldı (tr-kmr, tr-ar, tr-fa, tr-ckb, tr-en); her hedef dile 8 yeni sözlük kaydı (`*.a1.*`). Not: yeni Soranî metinlerin sesi yok (RegaLabs sesleri yalnız önceden üretilmiş metinler için; yeni metinler için Aran sesiyle ek üretim gerekir). Üretici artık birim/seviye alıyor (`build(..., unit='a1.u3', level='A1')`, `add_unit(..., after='a1.g1')`).
+- Sıradaki: a1.u3'ü diğer 25 kursa uyarlamak (`extract_adapt.py tr-X DST tr a1-u3` + `build_adapt.py … a1-u3`; course.json'a `add_unit`); sonra A2'ye ikinci dilbilgisi birimi (geçmişin sürekli/hikâye biçimleri) ve A1 sağlık ünitesi ve kelime dersleriyle derinleştirmek; Kurmancî/Soranî için B2+ kaynak arayışı; Kurmancî/Soranî için B2+ kaynak arayışı.
 
 
 ## Sıradaki adaylar
