@@ -1,0 +1,576 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a1.u11.l1",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "When's your birthday?: الشهور والتواريخ"
+ },
+ "objective": {
+  "ar": "قل الشهور والتواريخ: When's your birthday? (متى عيد ميلادك؟)، It's on the 5th of March (في الخامس من آذار)."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف الشهور الاثني عشر: January، February، March …"
+  },
+  {
+   "ar": "أسأل: When's your birthday?"
+  },
+  {
+   "ar": "أقول التاريخ: on the 5th of March؛ in March."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "ar-en.a1.u10.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.a1.birthday",
+  "en.a1.month",
+  "en.a1.march",
+  "en.a1.party"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 ünite 11 (aylar ve kutlamalar) tr-en'den ar açıklamalarla uyarlandı; açıklamalar (ar) anadili öğretmenince, hedef dil içeriği bir en öğretmenince gözden geçirilmeli. Ay adları ve takvimler (İran güneş takvimi ve Soranî karşılıkları, Arapça iki dizi, Kurmancî/Irak adları), tarih söyleyişi ve tebrik/davet kalıpları ile alıntı/akraba kelime notları özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "الأيّام: Monday (الاثنين)، Tuesday (الثلاثاء) …؛ when? (متى؟)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "متى عيد ميلادك؟"
+   },
+   "paragraphs": [
+    {
+     "ar": "تُكتب أسماء الشهور بحرف كبير: January، February، March، April، May، June، July، August، September، October، November، December — وهي قريبة من أسماء مصر والخليج (يناير، فبراير، مارس …)."
+    },
+    {
+     "ar": "يُقال التاريخ بالعدد الترتيبي، كما في العربية: the 5th of March (بريطانيا) أو March 5th (أمريكا)؛ ويُقرأ «the fifth of March» (الخامس من آذار). مع التاريخ on، ومع الشهر وحده in: on the 5th of March، in March (في آذار)."
+    },
+    {
+     "ar": "«متى عيد ميلادك؟»: When's your birthday? (when is = when's) — للمذكّر والمؤنّث. الجواب: It's on the 5th of March. / My birthday is in March (عيد ميلادي في آذار)."
+    }
+   ],
+   "callout": {
+    "ar": "When's your birthday? — It's on the 5th of March."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات"
+   },
+   "words": [
+    {
+     "entryId": "en.a1.birthday"
+    },
+    {
+     "entryId": "en.a1.month"
+    },
+    {
+     "entryId": "en.a1.march"
+    },
+    {
+     "entryId": "en.a1.party"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "أمثلة"
+   },
+   "sentences": [
+    {
+     "id": "tren.a1u11l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "When's"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "your"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "birthday?"
+      }
+     ],
+     "translations": {
+      "ar": "متى عيد ميلادك؟"
+     }
+    },
+    {
+     "id": "tren.a1u11l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "It's"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "on"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "5th"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "of"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "March."
+      }
+     ],
+     "translations": {
+      "ar": "في الخامس من آذار."
+     },
+     "note": {
+      "ar": "التاريخ → on."
+     }
+    },
+    {
+     "id": "tren.a1u11l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "It's"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "hot"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "in"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "July."
+      }
+     ],
+     "translations": {
+      "ar": "الجوّ حارّ في تمّوز."
+     },
+     "note": {
+      "ar": "الشهر → in."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u11l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ جملة؟"
+     },
+     "audio": {
+      "text": "It's on the 5th of March.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "It's on the 5th of March.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "It's on the 5th of April.",
+       "lang": "en",
+       "why": {
+        "ar": "April = نيسان."
+       }
+      },
+      {
+       "id": "c",
+       "text": "It's on the 15th of March.",
+       "lang": "en",
+       "why": {
+        "ar": "15th = الخامس عشر."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "the 5th of March = في الخامس من آذار."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u11l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«عيد ميلادي في أيّار.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "My birthday is in May.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "My birthday is on May.",
+       "lang": "en",
+       "why": {
+        "ar": "مع الشهر وحده in: in May."
+       }
+      },
+      {
+       "id": "c",
+       "text": "My birthday is in June.",
+       "lang": "en",
+       "why": {
+        "ar": "June = حزيران."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "الشهر → in."
+     }
+    },
+    {
+     "id": "tren.a1u11l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة: «متى عيد ميلادك؟»"
+     },
+     "tiles": [
+      "When's",
+      "your",
+      "birthday?",
+      "Where's"
+     ],
+     "answers": [
+      [
+       "When's",
+       "your",
+       "birthday?"
+      ]
+     ],
+     "explanation": {
+      "ar": "When's + your birthday?"
+     },
+     "stimulus": {
+      "text": "متى عيد ميلادك؟",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "قل متى عيد ميلادك وعيد ميلاد أحد أقاربك."
+   },
+   "prompts": [
+    {
+     "text": "My birthday is on the 5th of March and my mum's birthday is in August.",
+     "lang": "en",
+     "translation": {
+      "ar": "عيد ميلادي في الخامس من آذار، وعيد ميلاد أمّي في آب."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u11l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ar": "اكتب بالإنجليزية: «في آذار»"
+     },
+     "answers": [
+      "in March",
+      "In March"
+     ],
+     "nearMisses": [
+      {
+       "answer": "in march",
+       "why": {
+        "ar": "أسماء الشهور بحرف كبير: March."
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "in + March."
+     },
+     "stimulus": {
+      "text": "في آذار",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1u11l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "طابِق."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "March",
+        "lang": "en"
+       },
+       "right": {
+        "text": "آذار",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "May",
+        "lang": "en"
+       },
+       "right": {
+        "text": "أيّار",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "August",
+        "lang": "en"
+       },
+       "right": {
+        "text": "آب",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "December",
+        "lang": "en"
+       },
+       "right": {
+        "text": "كانون الأوّل",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "الشهور."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.a1u11l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«أيّ شهر؟»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Which month?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Which day?",
+       "lang": "en",
+       "why": {
+        "ar": "day = يوم."
+       }
+      },
+      {
+       "id": "c",
+       "text": "What time is it?",
+       "lang": "en",
+       "why": {
+        "ar": "هذه «كم الساعة؟»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "month = شهر."
+     }
+    },
+    {
+     "id": "tren.a1u11l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "أيّ شهر هو «February»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شباط",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "آذار",
+       "lang": "ar",
+       "why": {
+        "ar": "هذه March."
+       }
+      },
+      {
+       "id": "c",
+       "text": "كانون الثاني",
+       "lang": "ar",
+       "why": {
+        "ar": "هذه January."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "February = شباط."
+     }
+    },
+    {
+     "id": "tren.a1u11l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صح أم خطأ؟"
+     },
+     "statement": {
+      "ar": "في الإنجليزية تُكتب أسماء الشهور بحرف كبير: March، May."
+     },
+     "answer": true,
+     "explanation": {
+      "ar": "صح: لا توجد حروف كبيرة في العربية."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة"
+   },
+   "points": [
+    {
+     "ar": "January · February · March · April · May · June …"
+    },
+    {
+     "ar": "When's your birthday? — It's on the 5th of March · in March"
+    }
+   ]
+  }
+ ]
+}

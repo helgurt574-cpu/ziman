@@ -19,7 +19,7 @@ Playwright, sistemde `chromium` ya da `google-chrome` varsa onu kullanır (`PW_C
 | `src/db/db.test.ts` | İki kurs ayrı ilerleme; en iyi puan korunur; yeniden açılışta kalıcılık; tekrar kartı planlama; beceri istatistikleri ve hata geçmişi; yedek dışa/içe aktarma; geçersiz yedek reddi |
 | `src/ui/pages/io.test.ts` | CSV (RFC 4180) ve Unicode; SRT/VTT ayrıştırma |
 | `src/i18n/i18n.test.ts` | Arayüz çevirilerinde eksik/fazla anahtar, yer tutucuların korunması, Arapçanın 6 çoğul kategorisi, ckb/fa harf denetimi |
-| `src/test/app.test.tsx` | **Bütün 4667 ders botla baştan sona çözülür (içerik regresyonu)**; uygulamanın tamamı: dersleri baştan sona çözen bot (`lessonBot.ts`), yanlış cevap gerekçesi, kayıt, Arapça RTL ders, Soranî'de ses olmadan atlama, 9 ekranda axe erişilebilirlik denetimi, 30 hücreli kurs kataloğu, içeriksiz seviyeler |
+| `src/test/app.test.tsx` | **Bütün 4727 ders botla baştan sona çözülür (içerik regresyonu)**; uygulamanın tamamı: dersleri baştan sona çözen bot (`lessonBot.ts`), yanlış cevap gerekçesi, kayıt, Arapça RTL ders, Soranî'de ses olmadan atlama, 9 ekranda axe erişilebilirlik denetimi, 30 hücreli kurs kataloğu, içeriksiz seviyeler |
 | `tests/e2e/smoke.spec.ts` | İlk açılış akışı, **hiçbir dış adrese istek olmaması**, 6 dilin her biri ana dil → 5 hedef (masaüstü + mobil) |
 | `tests/e2e/flow.spec.ts` | Kurmancî dersi tamamlanır, harf sesi yerel mp3'ten çalar, yeniden açılışta korunur, ikinci kurs ayrı; Kurmancî/Soranî yazı ve yazı tipi; Arapça arayüz RTL düzeni |
 | `tests/e2e/offline.spec.ts` | SW kurulduktan sonra **ağ kapalıyken** sayfa açılır, ders baştan sona çözülür, ses ve yazı tipi ön bellekten gelir, ilerleme kaydedilir |

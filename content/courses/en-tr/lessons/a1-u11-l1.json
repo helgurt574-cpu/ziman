@@ -1,0 +1,568 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.u11.l1",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Doğum günün ne zaman?: months and dates"
+ },
+ "objective": {
+  "en": "Say months and dates: Doğum günün ne zaman? (when's your birthday?), 5 Mart'ta (on the 5th of March)."
+ },
+ "outcomes": [
+  {
+   "en": "I know the twelve months: ocak, şubat, mart …"
+  },
+  {
+   "en": "I can ask Doğum günün ne zaman?"
+  },
+  {
+   "en": "I can say a date: 5 Mart'ta; martta."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.a1.u10.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.a1.dogum-gunu",
+  "tr.a1.ay",
+  "tr.a1.mart",
+  "tr.a1.parti"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A1 thematic unit (months and celebrations) written from scratch; examples should be reviewed by a Turkish teacher."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Days: pazartesi, salı …; ne zaman? (when?)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "When's your birthday?"
+   },
+   "paragraphs": [
+    {
+     "en": "Months (written with a small letter): ocak, şubat, mart, nisan, mayıs, haziran, temmuz, ağustos, eylül, ekim, kasım, aralık. Mart, mayıs and ağustos look like the English names."
+    },
+    {
+     "en": "Dates use a plain number + month, and -DA for \"on/in\": 5 Mart'ta (on the 5th of March; read \"beş mart\"), martta (in March), mayısta (in May). After a proper noun the ending is separated by an apostrophe: Mart'ta."
+    },
+    {
+     "en": "\"When's your birthday?\": Doğum günün ne zaman? (doğum = birth, gün = day, -ün = your). Answer: 5 Mart'ta. / Doğum günüm martta (my birthday is in March)."
+    }
+   ],
+   "callout": {
+    "en": "Doğum günün ne zaman? — 5 Mart'ta."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.a1.dogum-gunu"
+    },
+    {
+     "entryId": "tr.a1.ay"
+    },
+    {
+     "entryId": "tr.a1.mart"
+    },
+    {
+     "entryId": "tr.a1.parti"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "entr.a1u11l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Doğum"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "günün"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ne"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "zaman?"
+      }
+     ],
+     "translations": {
+      "en": "When's your birthday?"
+     }
+    },
+    {
+     "id": "entr.a1u11l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Doğum"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "günüm"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "5"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "Mart'ta."
+      }
+     ],
+     "translations": {
+      "en": "My birthday is on the 5th of March."
+     },
+     "note": {
+      "en": "5 Mart + ta."
+     }
+    },
+    {
+     "id": "entr.a1u11l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Temmuzda"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "hava"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "sıcak."
+      }
+     ],
+     "translations": {
+      "en": "It's hot in July."
+     },
+     "note": {
+      "en": "temmuz + da."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u11l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Doğum günüm 5 Mart'ta.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Doğum günüm 5 Mart'ta.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Doğum günüm 5 Nisan'da.",
+       "lang": "tr",
+       "why": {
+        "en": "nisan = April."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Doğum günüm 15 Mart'ta.",
+       "lang": "tr",
+       "why": {
+        "en": "15 = on beş."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "5 Mart = the 5th of March."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u11l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"My birthday is in May.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Doğum günüm mayısta.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Doğum günüm mayıs.",
+       "lang": "tr",
+       "why": {
+        "en": "The ending -ta is needed: mayısta."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Doğum günüm haziranda.",
+       "lang": "tr",
+       "why": {
+        "en": "haziran = June."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "mayıs + ta."
+     }
+    },
+    {
+     "id": "entr.a1u11l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build: \"When's your birthday?\""
+     },
+     "tiles": [
+      "Doğum",
+      "günün",
+      "ne",
+      "zaman?",
+      "nerede?"
+     ],
+     "answers": [
+      [
+       "Doğum",
+       "günün",
+       "ne",
+       "zaman?"
+      ]
+     ],
+     "explanation": {
+      "en": "Doğum günün + ne zaman?"
+     },
+     "stimulus": {
+      "text": "When's your birthday?",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say your birthday and a relative's birthday."
+   },
+   "prompts": [
+    {
+     "text": "Doğum günüm 5 Mart'ta, annemin doğum günü ağustosta.",
+     "lang": "tr",
+     "translation": {
+      "en": "My birthday is on the 5th of March, my mum's birthday is in August."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u11l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: \"in March\""
+     },
+     "answers": [
+      "martta",
+      "Martta",
+      "mart'ta",
+      "Mart'ta"
+     ],
+     "nearMisses": [
+      {
+       "answer": "martda",
+       "why": {
+        "en": "After t the ending is -ta: martta."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "mart + ta."
+     },
+     "stimulus": {
+      "text": "in March",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "entr.a1u11l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "mart",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "March",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "mayıs",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "May",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "ağustos",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "August",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "aralık",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "December",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Months."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.a1u11l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"Which month?\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Hangi ay?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Hangi gün?",
+       "lang": "tr",
+       "why": {
+        "en": "gün = day."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Saat kaç?",
+       "lang": "tr",
+       "why": {
+        "en": "That is \"What time is it?\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ay = month."
+     }
+    },
+    {
+     "id": "entr.a1u11l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "Which month is \"şubat\"?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "February",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "March",
+       "lang": "en",
+       "why": {
+        "en": "That is mart."
+       }
+      },
+      {
+       "id": "c",
+       "text": "January",
+       "lang": "en",
+       "why": {
+        "en": "That is ocak."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "şubat = February."
+     }
+    },
+    {
+     "id": "entr.a1u11l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In Turkish, \"ay\" means both \"month\" and \"moon\"."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: like many languages."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "ocak · şubat · mart · nisan · mayıs · haziran …"
+    },
+    {
+     "en": "Doğum günün ne zaman? — 5 Mart'ta · martta"
+    }
+   ]
+  }
+ ]
+}
