@@ -1,0 +1,652 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.b1.u23.l2",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "tr": "Traffic: trafik"
+ },
+ "objective": {
+  "tr": "Bir gecikmeyi anlatmak: This morning I was stuck in traffic for an hour (bu sabah trafikte bir saat kaldım), There had been an accident on the road (yolda bir kaza olmuş), I was late for the meeting (toplantıya geç kaldım)."
+ },
+ "outcomes": [
+  {
+   "tr": "Ne olduğunu söylerim: I was stuck in traffic …"
+  },
+  {
+   "tr": "Nedenini söylerim: There had been an accident …"
+  },
+  {
+   "tr": "Sonucu söylerim: I was late for …"
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-en.b1.u23.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.b1.traffic",
+  "en.b1.accident",
+  "en.b1.meeting",
+  "en.a2.late"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 tematik ünite (şehirde ulaşım) sıfırdan yazıldı; \"I go to work by metro\", \"In the mornings the metro gets very crowded\", \"Sometimes taking the bus is faster\", \"This morning I was stuck in traffic for an hour\", \"There had been an accident on the road\" (past perfect), \"I was late for the meeting\" bir İngilizce öğretmenince doğrulanmalı."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "was/were (a1); past perfect (b1.u21)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Trafik"
+   },
+   "paragraphs": [
+    {
+     "tr": "Olay: This morning I was stuck in traffic for an hour (bu sabah trafikte bir saat kaldım; be stuck = sıkışıp kalmak; for an hour = bir saat boyunca)."
+    },
+    {
+     "tr": "Neden: There had been an accident on the road (yolda bir kaza olmuş; there had been = olmuştu, past perfect; accident = kaza)."
+    },
+    {
+     "tr": "Sonuç: I was late for the meeting (toplantıya geç kaldım; be late for = …-e geç kalmak)."
+    }
+   ],
+   "callout": {
+    "tr": "This morning I was stuck in traffic for an hour."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.b1.traffic"
+    },
+    {
+     "entryId": "en.b1.accident"
+    },
+    {
+     "entryId": "en.b1.meeting"
+    },
+    {
+     "entryId": "en.a2.late"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "tren.b1u23l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "This"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "morning"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "I"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "was"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "stuck"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "in"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "traffic"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "for"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "an"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "hour."
+      }
+     ],
+     "translations": {
+      "tr": "Bu sabah trafikte bir saat kaldım."
+     },
+     "note": {
+      "tr": "stuck in traffic = trafikte sıkışmış."
+     }
+    },
+    {
+     "id": "tren.b1u23l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "There"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "had"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "been"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "an"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "accident"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "on"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "road."
+      }
+     ],
+     "translations": {
+      "tr": "Yolda bir kaza olmuş."
+     },
+     "note": {
+      "tr": "there had been = olmuştu."
+     }
+    },
+    {
+     "id": "tren.b1u23l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "was"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "late"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "for"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "meeting."
+      }
+     ],
+     "translations": {
+      "tr": "Toplantıya geç kaldım."
+     },
+     "note": {
+      "tr": "late for = …-e geç."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u23l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi cümle?"
+     },
+     "audio": {
+      "text": "There had been an accident on the road.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "There had been an accident on the road.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I had an accident.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu \"kaza geçirdim\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "There hadn't been any accident.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu \"hiç kaza olmamış\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "there had been = olmuştu."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u23l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Bu sabah trafikte bir saat kaldım.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "This morning I was stuck in traffic for an hour.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "This morning I waited at the stop for an hour.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu \"durakta bir saat bekledim\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "This morning there was no traffic at all.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu \"hiç trafik yoktu\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "stuck in traffic = trafikte kalmış."
+     }
+    },
+    {
+     "id": "tren.b1u23l2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "\"Toplantıya geç kaldım.\" cümlesini kur."
+     },
+     "tiles": [
+      "I",
+      "was",
+      "late",
+      "for",
+      "the",
+      "meeting",
+      "early"
+     ],
+     "answers": [
+      [
+       "I",
+       "was",
+       "late",
+       "for",
+       "the",
+       "meeting"
+      ]
+     ],
+     "explanation": {
+      "tr": "I was late + for the meeting."
+     },
+     "stimulus": {
+      "text": "Toplantıya geç kaldım.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Arkadaşına neden geç kaldığını anlat."
+   },
+   "prompts": [
+    {
+     "text": "This morning I was stuck in traffic for an hour. There had been an accident on the road. I was late for the meeting.",
+     "lang": "en",
+     "translation": {
+      "tr": "Bu sabah trafikte bir saat kaldım. Yolda bir kaza olmuş. Toplantıya geç kaldım."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden İngilizceye"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u23l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: \"kaza\""
+     },
+     "answers": [
+      "accident",
+      "an accident",
+      "Accident"
+     ],
+     "nearMisses": [
+      {
+       "answer": "accidant",
+       "why": {
+        "tr": "-ent ile: accident."
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "accident = kaza."
+     },
+     "stimulus": {
+      "text": "kaza",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizceden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u23l2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "traffic",
+        "lang": "en"
+       },
+       "right": {
+        "text": "trafik",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "accident",
+        "lang": "en"
+       },
+       "right": {
+        "text": "kaza",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "meeting",
+        "lang": "en"
+       },
+       "right": {
+        "text": "toplantı",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "to be late",
+        "lang": "en"
+       },
+       "right": {
+        "text": "geç kalmak",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "Trafik."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.b1u23l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Yolda bir kaza olmuş.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "There had been an accident on the road.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I saw an accident.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu \"bir kaza gördüm\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "The road was closed.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu \"yol kapalıydı\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "there had been = olmuştu."
+     }
+    },
+    {
+     "id": "tren.b1u23l2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"I was late for the meeting\" ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Toplantıya geç kaldım.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Toplantıya erken geldim.",
+       "lang": "tr",
+       "why": {
+        "tr": "O I arrived early for the meeting."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Toplantı iptal oldu.",
+       "lang": "tr",
+       "why": {
+        "tr": "O The meeting was cancelled."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "late = geç."
+     }
+    },
+    {
+     "id": "tren.b1u23l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "İngilizcede \"…-e geç kalmak\" be late for ile söylenir: late for the meeting."
+     },
+     "answer": true,
+     "explanation": {
+      "tr": "Doğru: for ile."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "This morning I was stuck in traffic for an hour"
+    },
+    {
+     "tr": "There had been an accident · I was late for the meeting"
+    }
+   ]
+  }
+ ]
+}
