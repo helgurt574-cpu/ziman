@@ -1,0 +1,593 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-tr.a2.u6.l1",
+ "courseId": "fa-tr",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "fa": "Üç gündür başım ağrıyor: پیش دکتر"
+ },
+ "objective": {
+  "fa": "شکایتت را با جزئیات به دکتر بگو"
+ },
+ "outcomes": [
+  {
+   "fa": "می‌گویم چند وقت است درد دارم: Üç gündür başım ağrıyor."
+  },
+  {
+   "fa": "علائم را می‌گویم: Ateşim var ve çok yorgunum."
+  },
+  {
+   "fa": "به «از کی؟» جواب می‌دهم: Pazartesiden beri."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "fa-tr.a2.u5.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.a2.bas-agrisi",
+  "tr.a1.ates",
+  "tr.kz.yorgun",
+  "tr.pazartesi"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A2 ünite 6 (doktorda) en-tr'den fa açıklamalarla uyarlandı; açıklamalar (fa) anadili öğretmenince, hedef dil içeriği bir tr öğretmenince gözden geçirilmeli. Süre yapıları (… roj in ku / … ڕۆژە / … روز است که / مُنْذُ / for … / … gündür), öğüt (divê / دەبێت / باید / يَجِبُ أَنْ / should / -meli), 'ilaç yemek / almak' ve akraba kelime notları (derman، خسته ~ hasta، حُمَّى، اِرْتَاحَ) özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های پیش"
+   },
+   "points": [
+    {
+     "fa": "Başım ağrıyor، ateşim var (a1.u4)؛ … yıldır (a2.u2)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "پیش دکتر"
+   },
+   "paragraphs": [
+    {
+     "fa": "مدت: مثل a2.u2 با روز: Üç gündür başım ağrıyor (سه روز است که سرم درد می‌کند؛ gün + dür). ترکی هم مثل فارسی زمان حال به کار می‌برد."
+    },
+    {
+     "fa": "علائم: Ateşim var (تب دارم؛ ateş = آتش!)، Çok yorgunum (خیلی خسته‌ام)، Öksürüğüm var (سرفه دارم)."
+    },
+    {
+     "fa": "«از کی؟»: Ne zamandan beri? جواب: Pazartesiden beri (از دوشنبه؛ pazartesi + den + beri)."
+    }
+   ],
+   "callout": {
+    "fa": "Üç gündür başım ağrıyor. — Ne zamandan beri? — Pazartesiden beri."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌ها"
+   },
+   "words": [
+    {
+     "entryId": "tr.a2.bas-agrisi"
+    },
+    {
+     "entryId": "tr.a1.ates"
+    },
+    {
+     "entryId": "tr.kz.yorgun"
+    },
+    {
+     "entryId": "tr.pazartesi"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه‌ها"
+   },
+   "sentences": [
+    {
+     "id": "entr.a2u6l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Üç"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "gündür"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "başım"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ağrıyor."
+      }
+     ],
+     "translations": {
+      "fa": "سه روز است که سرم درد می‌کند."
+     },
+     "note": {
+      "fa": "gün + dür = … روز است که."
+     }
+    },
+    {
+     "id": "entr.a2u6l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ateşim"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "var"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ve"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çok"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yorgunum."
+      }
+     ],
+     "translations": {
+      "fa": "تب دارم و خیلی خسته‌ام."
+     },
+     "note": {
+      "fa": "yorgun = خسته."
+     }
+    },
+    {
+     "id": "entr.a2u6l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ne"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "zamandan"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "beri?"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "—"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "Pazartesiden"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "beri."
+      }
+     ],
+     "translations": {
+      "fa": "از کی؟ — از دوشنبه."
+     },
+     "note": {
+      "fa": "-den beri = از."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "entr.a2u6l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام جمله؟"
+     },
+     "audio": {
+      "text": "Üç gündür başım ağrıyor.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Üç gündür başım ağrıyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "İki gündür başım ağrıyor.",
+       "lang": "tr",
+       "why": {
+        "fa": "iki = دو."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Beş gündür başım ağrıyor.",
+       "lang": "tr",
+       "why": {
+        "fa": "beş = پنج."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "üç gün = سه روز."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "entr.a2u6l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«تب دارم و خیلی خسته‌ام.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ateşim var ve çok yorgunum.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Ateşim yok ve çok yorgunum.",
+       "lang": "tr",
+       "why": {
+        "fa": "yok = ندارم، نیست."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Ateşim var ama yorgun değilim.",
+       "lang": "tr",
+       "why": {
+        "fa": "yorgun değilim = خسته نیستم."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "var = دارم، هست."
+     }
+    },
+    {
+     "id": "entr.a2u6l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "fa": "جمله را بساز: «سه روز است که سرم درد می‌کند.»"
+     },
+     "tiles": [
+      "Üç",
+      "gündür",
+      "başım",
+      "ağrıyor",
+      "ağrıdı"
+     ],
+     "answers": [
+      [
+       "Üç",
+       "gündür",
+       "başım",
+       "ağrıyor"
+      ]
+     ],
+     "explanation": {
+      "fa": "Üç gündür + başım ağrıyor (زمان حال)."
+     },
+     "stimulus": {
+      "text": "سه روز است که سرم درد می‌کند.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار"
+   },
+   "intro": {
+    "fa": "شکایتت را به دکتر بگو."
+   },
+   "prompts": [
+    {
+     "text": "Merhaba doktor bey. Üç gündür başım ağrıyor. Ateşim var ve çok yorgunum. Pazartesiden beri.",
+     "lang": "tr",
+     "translation": {
+      "fa": "سلام آقای دکتر. سه روز است که سرم درد می‌کند. تب دارم و خیلی خسته‌ام. از دوشنبه."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به ترکی"
+   },
+   "exercises": [
+    {
+     "id": "entr.a2u6l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "fa": "به ترکی بنویس: «خسته»"
+     },
+     "answers": [
+      "yorgun",
+      "Yorgun"
+     ],
+     "nearMisses": [
+      {
+       "answer": "yorgın",
+       "why": {
+        "fa": "اینجا u ترکی: yorgun."
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "yorgun = خسته."
+     },
+     "stimulus": {
+      "text": "خسته",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از ترکی به فارسی"
+   },
+   "exercises": [
+    {
+     "id": "entr.a2u6l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جور کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "ateş",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "تب",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "yorgun",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "خسته",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "ne zamandan beri",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "از کی",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "üç gündür",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "سه روز است",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "پیش دکتر."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.a2u6l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«سه روز است که سرم درد می‌کند.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Üç gündür başım ağrıyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Üç gün önce başım ağrıdı.",
+       "lang": "tr",
+       "why": {
+        "fa": "این «سه روز پیش سرم درد کرد» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Üç saattir başım ağrıyor.",
+       "lang": "tr",
+       "why": {
+        "fa": "این «سه ساعت است» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "… gündür + زمان حال."
+     }
+    },
+    {
+     "id": "entr.a2u6l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«Ne zamandan beri?» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "از کی؟",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "کی؟",
+       "lang": "fa",
+       "why": {
+        "fa": "این «Ne zaman?» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "چند روز؟",
+       "lang": "fa",
+       "why": {
+        "fa": "این «Kaç gün?» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "-den beri = از."
+     }
+    },
+    {
+     "id": "entr.a2u6l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست یا نادرست؟"
+     },
+     "statement": {
+      "fa": "ترکی برای «سه روز است که سرم درد می‌کند» زمان حال به کار می‌برد: Üç gündür başım ağrıyor."
+     },
+     "answer": true,
+     "explanation": {
+      "fa": "درست: … gündür + زمان حال."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "Üç gündür başım ağrıyor · Ateşim var"
+    },
+    {
+     "fa": "Ne zamandan beri? — Pazartesiden beri"
+    }
+   ]
+  }
+ ]
+}
