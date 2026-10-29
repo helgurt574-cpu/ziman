@@ -1,0 +1,647 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.b1.u1.l2",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "ar": "I am writing to you: بريد إلكترونيّ رسميّ"
+ },
+ "objective": {
+  "ar": "اكتب بريدًا إلكترونيًّا رسميًّا"
+ },
+ "outcomes": [
+  {
+   "ar": "أخاطب بشكل رسميّ: Dear Mr …"
+  },
+  {
+   "ar": "أذكر الموضوع: I am writing to you about …"
+  },
+  {
+   "ar": "أختم بشكل رسميّ: I look forward to your reply. Kind regards."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "ar-en.b1.u1.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.b1.email",
+  "en.b1.cv",
+  "en.b1.reply",
+  "en.b1.meeting"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 ünite 1 (iş yerinde) tr-en'den ar açıklamalarla uyarlandı; açıklamalar (ar) anadili öğretmenince, hedef dil içeriği bir en öğretmenince gözden geçirilmeli. 'Çünkü' ve zorunluluk yapıları, resmî mektup kalıpları (hitap, konu, ek, kapanış) ve akraba kelime notları (celse, muhterem, muntazır, cevap) özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "لغة مهذّبة: Could you …? (a2.u4)؛ a2.u2 مقابلة العمل."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "بريد إلكترونيّ رسميّ"
+   },
+   "paragraphs": [
+    {
+     "ar": "المخاطبة: Dear Mr Ahmed (السيّد أحمد المحترم؛ للمرأة: Dear Ms …؛ إن لم يُعرف الاسم: Dear Sir or Madam). الموضوع: I am writing to you about my job application (أكتب إليكم بخصوص طلب العمل)."
+    },
+    {
+     "ar": "المرفق: Please find my CV attached (تجدون سيرتي الذاتيّة مرفقة؛ attached = مرفق)."
+    },
+    {
+     "ar": "الختام: I look forward to your reply (أنتظر ردّكم). Kind regards (مع التحيّة)، ثمّ اسمك."
+    }
+   ],
+   "callout": {
+    "ar": "Dear Mr Ahmed, … I look forward to your reply. Kind regards,"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات"
+   },
+   "words": [
+    {
+     "entryId": "en.b1.email"
+    },
+    {
+     "entryId": "en.b1.cv"
+    },
+    {
+     "entryId": "en.b1.reply"
+    },
+    {
+     "entryId": "en.b1.meeting"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "أمثلة"
+   },
+   "sentences": [
+    {
+     "id": "tren.b1u1l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "am"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "writing"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "to"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "you"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "about"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "my"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "job"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "application."
+      }
+     ],
+     "translations": {
+      "ar": "أكتب إليكم بخصوص طلب العمل."
+     },
+     "note": {
+      "ar": "about = بخصوص، عن."
+     }
+    },
+    {
+     "id": "tren.b1u1l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Please"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "find"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "my"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "CV"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "attached."
+      }
+     ],
+     "translations": {
+      "ar": "أرسل إليكم سيرتي الذاتيّة مرفقة."
+     },
+     "note": {
+      "ar": "attached = مرفق."
+     }
+    },
+    {
+     "id": "tren.b1u1l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "look"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "forward"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "to"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "your"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "reply."
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "Kind"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "regards."
+      }
+     ],
+     "translations": {
+      "ar": "أنتظر ردّكم. مع فائق الاحترام."
+     },
+     "note": {
+      "ar": "look forward to = انتظر."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u1l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ جملة؟"
+     },
+     "audio": {
+      "text": "Please find my CV attached.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Please find my CV attached.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Please find my photo attached.",
+       "lang": "en",
+       "why": {
+        "ar": "photo = صورة."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Please find my passport attached.",
+       "lang": "en",
+       "why": {
+        "ar": "passport = جواز سفر."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "CV = سيرة ذاتيّة."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u1l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«أنتظر ردّكم.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I look forward to your reply.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I received your reply.",
+       "lang": "en",
+       "why": {
+        "ar": "هذه «استلمت ردّكم»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I don't know your reply.",
+       "lang": "en",
+       "why": {
+        "ar": "هذه «لا أعرف ردّكم»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "look forward to = انتظر."
+     }
+    },
+    {
+     "id": "tren.b1u1l2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة: «أكتب إليكم بخصوص طلب العمل.»"
+     },
+     "tiles": [
+      "I",
+      "am",
+      "writing",
+      "to",
+      "you",
+      "about",
+      "my",
+      "job",
+      "application",
+      "wrote"
+     ],
+     "answers": [
+      [
+       "I",
+       "am",
+       "writing",
+       "to",
+       "you",
+       "about",
+       "my",
+       "job",
+       "application"
+      ]
+     ],
+     "explanation": {
+      "ar": "I am writing to you + about my job application."
+     },
+     "stimulus": {
+      "text": "أكتب إليكم بخصوص طلب العمل.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "اقرأ بريدًا قصيرًا ورسميًّا لطلب عمل."
+   },
+   "prompts": [
+    {
+     "text": "Dear Mr Ahmed, I am writing to you about my job application. Please find my CV attached. I look forward to your reply. Kind regards, Rojda.",
+     "lang": "en",
+     "translation": {
+      "ar": "السيّد المحترم، أكتب إليكم بخصوص طلب العمل. أرسل إليكم سيرتي الذاتيّة مرفقة. أنتظر ردّكم. مع فائق الاحترام."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربيّة إلى الإنجليزيّة"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u1l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ar": "اكتب بالإنجليزيّة: «ردّ»"
+     },
+     "answers": [
+      "reply",
+      "Reply",
+      "answer",
+      "a reply"
+     ],
+     "nearMisses": [
+      {
+       "answer": "replay",
+       "why": {
+        "ar": "replay = إعادة التشغيل"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "reply = ردّ."
+     },
+     "stimulus": {
+      "text": "ردّ",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزيّة إلى العربيّة"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u1l2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "طابِق."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "email",
+        "lang": "en"
+       },
+       "right": {
+        "text": "بريد إلكترونيّ",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "CV",
+        "lang": "en"
+       },
+       "right": {
+        "text": "سيرة ذاتيّة",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "attached",
+        "lang": "en"
+       },
+       "right": {
+        "text": "مرفق",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "kind regards",
+        "lang": "en"
+       },
+       "right": {
+        "text": "مع الاحترام",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "بريد إلكترونيّ رسميّ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.b1u1l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«أرسل إليكم سيرتي الذاتيّة مرفقة.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Please find my CV attached.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I sent my CV.",
+       "lang": "en",
+       "why": {
+        "ar": "ماضٍ: أرسلت سيرتي الذاتيّة."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Please send your CV.",
+       "lang": "en",
+       "why": {
+        "ar": "هذه «أرسلوا سيرتكم الذاتيّة»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Please find … attached."
+     }
+    },
+    {
+     "id": "tren.b1u1l2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "ما معنى «I look forward to your reply»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أنتظر ردّكم.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "استلمت ردّكم.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذه «I received your reply.»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "أرجو الردّ سريعًا.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذه «Please reply quickly.»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "look forward to = انتظر."
+     }
+    },
+    {
+     "id": "tren.b1u1l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صح أم خطأ؟"
+     },
+     "statement": {
+      "ar": "في الإنجليزيّة يأتي بعد look forward to فعل بـ -ing أو اسم: I look forward to hearing from you."
+     },
+     "answer": true,
+     "explanation": {
+      "ar": "صحيح: to هنا حرف جرّ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة"
+   },
+   "points": [
+    {
+     "ar": "Dear Mr … · I am writing to you about …"
+    },
+    {
+     "ar": "Please find … attached · I look forward to your reply. Kind regards"
+    }
+   ]
+  }
+ ]
+}

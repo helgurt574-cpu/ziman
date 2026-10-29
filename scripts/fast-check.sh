@@ -7,5 +7,5 @@ PATTERN="${1:?ders deseni gerekli, ör. a2.u5}"
 npm run -s validate:content
 npm run -s typecheck
 npm run -s lint
-npx vitest run --exclude src/test/app.test.tsx
-npx vitest run src/test/app.test.tsx -t "ders akışı|ekranlar|$PATTERN"
+npx vitest run --exclude src/test/app.test.tsx ${FAST_WORKERS:+--maxWorkers=$FAST_WORKERS}
+npx vitest run src/test/app.test.tsx ${FAST_WORKERS:+--maxWorkers=$FAST_WORKERS} -t "ders akışı|ekranlar|$PATTERN"

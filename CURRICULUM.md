@@ -95,6 +95,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | Sê roj in ku serê min diêşe, ta min heye, ji kengê ve?; divê hûn bêhna xwe vedin, rojê du caran, gelek av vexwin (sıfırdan) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | Ez dixwazim vê pakêtê bişînim, Bihayê wê çiqas e?, digihîje; Pakêta min nehat, Min … berê şand (ergatif) (sıfırdan) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | Ez dereng mam civînê, ji ber ku …, Divê ez … heta sibê biqedînim; resmî e-name: Rêzdar birêz …, ji we re dinivîsim, di pêvekê de, bi rêz û silav (sıfırdan) | taslak (needs_native_review) |
 | Kurmancî → Türkçe | 1. ı, ö, ü, ğ | Kurmancî açıklamalarla; Türkçe ı = Kurmancî i; ğ sessiz | |
 | | 2. Ortak harfler ve ünlü uyumu | 24 ortak harf; kalın/ince ünlüler; -lar/-ler | **29/29** |
 | Kurmancî → Türkçe | Ünite 2 · 1. Silav bi tirkî | Kurmancî açıklamalı selamlaşma; Hoşça kal ↔ Güle güle | |
@@ -130,6 +131,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | Üç gündür başım ağrıyor, -den beri; dinlenmelisiniz (-meli), günde iki kez, bol su için (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | Bu paketi Erbil'e göndermek istiyorum, Ne kadar tutar?, varır; Paketim gelmedi, iki hafta önce (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | Toplantıya geç kaldım çünkü …, bitirmem gerekiyor; resmî e-posta: Sayın … Bey, … hakkında yazıyorum, Ekte …, Saygılarımla (uyarlama) | taslak (needs_native_review) |
 | Türkçe → Soranî | 1. Sağdan sola: ilk harfler | yön, bitişme, konum biçimleri, ئ, ڕ | |
 | | 2. Ünlüler | ە ێ ی و وو ۆ; yazılmayan kısa i (bizroke); شێر ≠ شیر | |
 | | 3. Boğaz sesleri ve ڵ | ح ع غ خ ق; ince ل / kalın ڵ | |
@@ -169,6 +171,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | سێ ڕۆژە سەرم دێشێت، تام هەیە، لە کەیەوە؟؛ دەبێت پشوو بدەن، ڕۆژی دوو جار، ئاوی زۆر بخۆنەوە (sıfırdan) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | دەمەوێت ئەم پاکێتە بنێرم، نرخەکەی چەندە؟، دەگات؛ پاکێتەکەم نەگەیشت، … لەمەوبەر ناردم (sıfırdan) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | درەنگ گەیشتمە کۆبوونەوەکە، چونکە …، دەبێت … تا سبەینێ تەواو بکەم؛ نامەی فەرمی: بەڕێز …، بۆتان دەنووسم، لەگەڵ ڕێزدا (sıfırdan) | taslak (needs_native_review) |
 | Arapça → İngilizce | 1. P, B, F, V | yazı yönü, büyük/küçük harf, p≠b, v≠f | |
 | | 2. Kısa ünlüler | pen/pin, bed/bad; u = /ʌ/; c = k | |
 | | 3. th, sh, ch | th = ث/ذ, sh = ش, ch; h r l w y k; sıfat isimden önce | |
@@ -206,6 +209,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | I've had a headache for three days, for / since; You should rest, twice a day, plenty of water (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | I'd like to send this package, How much does it cost?, When will it arrive?; didn't arrive, two weeks ago (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | I was late for the meeting because …, need to … by tomorrow; formal email: Dear Mr …, I am writing to you about, attached, Kind regards (uyarlama) | taslak (needs_native_review) |
 | Türkçe → Arapça | 1. İlk harfler ve harekeler | üstün/esre/ötre/cezm; noktalar (ب ت ث ن ي); ث = th; Türkçedeki Arapça kelimeler | |
 | | 2. ج ح خ / د ذ ر ز | iki harf ailesi; ذ = /ð/; şedde; الْ ve وَ; dar, rical, zeytin bağlantıları | |
 | | 3. Kalın sesler | ص ض ط ظ (ince/kalın eşler), ع غ ق; sabır, tabip, ilim, kalem | |
@@ -244,6 +248,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | عِنْدِي صُدَاعٌ مُنْذُ ثَلَاثَةِ أَيَّامٍ، مُنْذُ مَتَى؟؛ يَجِبُ أَنْ تَرْتَاحَ، مَرَّتَيْنِ (ikil)، اِشْرَبْ (sıfırdan) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | أُرِيدُ أَنْ أُرْسِلَ هٰذَا الطَّرْدَ، كَمْ تَكْلِفَتُهُ؟، يَصِلُ؛ لَمْ يَصِلْ طَرْدِي، قَبْلَ أُسْبُوعَيْنِ (sıfırdan) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | تَأَخَّرْتُ عَنِ الِاجْتِمَاعِ لِأَنَّ …، بِحُلُولِ الْغَدِ؛ رِسَالَة رَسْمِيَّة: السَّيِّدُ … الْمُحْتَرَمُ، بِخُصُوصِ، مُرْفَقَة، مَعَ فَائِقِ الِاحْتِرَامِ (sıfırdan) | taslak (needs_native_review) |
 | Türkçe → Farsça | 1. Tanıdık kelimeler | yazılmayan kısa ünlüler; پ; â niteliği; **abdest = âb + dast** | |
 | | 2. چ ژ گ ve ilk cümle | Farsça ک/ی; sondaki ه = e; این ... است; Nevruz, mert, gül | |
 | | 3. Aynı sesi yazan harfler | s: ث س ص, z: ذ ز ض ظ, t: ت ط, h: ح ه, ğ: غ ق; ج خ ع ف; can, aşk, hamam | **32/32** |
@@ -281,6 +286,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | سه روز است که سرم درد می‌کند، تب دارم، از کی؟؛ باید استراحت کنید، روزی دو بار، زیاد آب بنوشید (sıfırdan) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | می‌خواهم این بسته را بفرستم، هزینه‌اش چقدر است؟، می‌رسد؛ بسته‌ام نرسید، دو هفته پیش فرستادمش (sıfırdan) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | به جلسه دیر رسیدم، چون …، باید … تا فردا تمام کنم؛ نامهٔ رسمی: جناب آقای …، پیوست، منتظر پاسخ شما هستم، با احترام (sıfırdan) | taslak (needs_native_review) |
 
 | İngilizce → Kurmancî | 3. The ezafe | roja baş, bavê min, diya min | |
 | | Unit 3 · 1. Family and colours | diya min, xwişka min; sêva sor / Sêv sor e | |
@@ -316,6 +322,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | Sê roj in ku serê min diêşe, ta min heye, ji kengê ve?; divê hûn bêhna xwe vedin, rojê du caran, gelek av vexwin (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | Ez dixwazim vê pakêtê bişînim, Bihayê wê çiqas e?, digihîje; Pakêta min nehat, Min … berê şand (ergatif) (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | Ez dereng mam civînê, ji ber ku …, Divê ez … heta sibê biqedînim; resmî e-name: Rêzdar birêz …, ji we re dinivîsim, di pêvekê de, bi rêz û silav (uyarlama) | taslak (needs_native_review) |
 | İngilizce → Türkçe | Unit 2 · 2. Family and home | iyelik -(ı)m, dörtlü ünlü uyumu (evim, okulum, gözüm, oğlum) | |
 | | Unit 2 · 3. Colours | colour before noun (as in English); kırmızı ~ crimson, mavi, beyaz, siyah borrowed; kara (Karadeniz); no plural on colours | |
 | | Unit 3 · 1. Food | istiyorum / istemiyorum (-me- inside the verb); verb last; Acıktım = I'm hungry | |
@@ -350,6 +357,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | Üç gündür başım ağrıyor, -den beri; dinlenmelisiniz (-meli), günde iki kez, bol su için (sıfırdan) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | Bu paketi Erbil'e göndermek istiyorum, Ne kadar tutar?, varır; Paketim gelmedi, iki hafta önce (sıfırdan) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | Toplantıya geç kaldım çünkü …, bitirmem gerekiyor; resmî e-posta: Sayın … Bey, … hakkında yazıyorum, Ekte …, Saygılarımla (sıfırdan) | taslak (needs_native_review) |
 | | A2 dilbilgisi 2 · Geçmişte süren olaylar (2 ders) | -(I)yor + -du: okuyordum; -DIğImdA (geldiğimde), -ken (okurken) (sıfırdan) | taslak (needs_native_review) |
 | İngilizce → Soranî | 1–4 | yön ve bitişme; ünlüler; boğaz sesleri ve ڵ ('full'daki kalın l); son harfler ve ilk cümle | **33/33** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | باش-م = fine-I.am; noun-first greetings; goodbye ↔ 'God be with ye'; Hint-Avrupa akrabalığı (dû ~ two, de ~ decem); ١–١٠ rakamları; sayı + tekil isim | |
@@ -386,6 +394,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | سێ ڕۆژە سەرم دێشێت، تام هەیە، لە کەیەوە؟؛ دەبێت پشوو بدەن، ڕۆژی دوو جار، ئاوی زۆر بخۆنەوە (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | دەمەوێت ئەم پاکێتە بنێرم، نرخەکەی چەندە؟، دەگات؛ پاکێتەکەم نەگەیشت، … لەمەوبەر ناردم (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | درەنگ گەیشتمە کۆبوونەوەکە، چونکە …، دەبێت … تا سبەینێ تەواو بکەم؛ نامەی فەرمی: بەڕێز …، بۆتان دەنووسم، لەگەڵ ڕێزدا (uyarlama) | taslak (needs_native_review) |
 | İngilizce → Arapça | 1–4 | harekeler; ج ح خ / د ذ ر ز (ذ = 'this'); kalın sesler; hemze, ة, güneş/ay harfleri (algebra, as-salāmu ʿalaykum) | **33/33** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | ḥāluka/ḥāluki; call-and-reply greetings; ٠–٩ and 'Arabic numerals'; plural after 3–10, dual -āni | |
 | | Unit 2 · 3. Introductions | mā smuka/smuki? — ismī ...; no 'am/is' in the present (anā ṭālibun); m/f nouns | |
@@ -420,6 +429,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | عِنْدِي صُدَاعٌ مُنْذُ ثَلَاثَةِ أَيَّامٍ، مُنْذُ مَتَى؟؛ يَجِبُ أَنْ تَرْتَاحَ، مَرَّتَيْنِ (ikil)، اِشْرَبْ (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | أُرِيدُ أَنْ أُرْسِلَ هٰذَا الطَّرْدَ، كَمْ تَكْلِفَتُهُ؟، يَصِلُ؛ لَمْ يَصِلْ طَرْدِي، قَبْلَ أُسْبُوعَيْنِ (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | تَأَخَّرْتُ عَنِ الِاجْتِمَاعِ لِأَنَّ …، بِحُلُولِ الْغَدِ؛ رِسَالَة رَسْمِيَّة: السَّيِّدُ … الْمُحْتَرَمُ، بِخُصُوصِ، مُرْفَقَة، مَعَ فَائِقِ الِاحْتِرَامِ (uyarlama) | taslak (needs_native_review) |
 | İngilizce → Farsça | 1–3 | yazılmayan kısa ünlüler, pajamas; چ ژ گ, شاه/checkmate, bazaar; aynı sesi yazan harfler | **32/32** |
 | | Unit 2 · 1–2. Greetings; Numbers 1–10 | خوب-م ↔ 'I am'; noun-first greetings; haft ~ hepta, dah ~ decem; ۱–۱۰ | |
 | | Unit 2 · 3. Introductions | اسم شما چیست؟ — اسم من ... است; ezafe esm-e man; verb last; شما/تو | |
@@ -454,6 +464,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | سه روز است که سرم درد می‌کند، تب دارم، از کی؟؛ باید استراحت کنید، روزی دو بار، زیاد آب بنوشید (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | می‌خواهم این بسته را بفرستم، هزینه‌اش چقدر است؟، می‌رسد؛ بسته‌ام نرسید، دو هفته پیش فرستادمش (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | به جلسه دیر رسیدم، چون …، باید … تا فردا تمام کنم؛ نامهٔ رسمی: جناب آقای …، پیوست، منتظر پاسخ شما هستم، با احترام (uyarlama) | taslak (needs_native_review) |
 | Arapça → Türkçe | Ünite 1 · 1. Sekiz ünlü ve özel harfler | ünlüler yazılır (Arapçada 3 kısa hareke yazılmaz); **p ≠ b, v ≠ f**; ç = تش, c = ج, ş = ش, g = Mısır cimi, ğ; çay = شاي | |
 | | Ünite 1 · 2. Tanıdık harfler ve Arapça kökenli kelimeler | ح/خ → h, ق → k, ص → s, ط → t, ع düşer (حساب → hesap, ساعة → saat); -lar/-ler | **29/29** |
 | | Ünite 2 · 1. Selamlaşma | Merhaba, Selamünaleyküm, teşekkür (تشكّر); **nasılsın cinsiyetsiz**; Hoş geldin — Hoş bulduk; Hoşça kal (giden) / Güle güle (kalan) | |
@@ -487,6 +498,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | Üç gündür başım ağrıyor, -den beri; dinlenmelisiniz (-meli), günde iki kez, bol su için (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | Bu paketi Erbil'e göndermek istiyorum, Ne kadar tutar?, varır; Paketim gelmedi, iki hafta önce (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | Toplantıya geç kaldım çünkü …, bitirmem gerekiyor; resmî e-posta: Sayın … Bey, … hakkında yazıyorum, Ekte …, Saygılarımla (uyarlama) | taslak (needs_native_review) |
 | Farsça → Türkçe | Ünite 1 · 1. Sekiz ünlü ve tanıdık harfler | Farsçada kısa ünlüler yazılmaz, Türkçede hepsi yazılır; a kısa (â değil); **p ç j g Farsçada da var**; çay, pencere, peynir | |
 | | Ünite 1 · 2. Diğer harfler ve ünlü uyumu | bir ses bir harf (s = س ث ص, z = ز ذ ض ظ, h = ه ح); oda ↔ اتاق (Türkçeden Farsçaya); -lar/-ler | **29/29** |
 | | Ünite 2 · 1. Selamlaşma | iyi-yim ↔ خوب-م; hoş geldin ↔ خوش آمدی (hoş = خوش); Hoş bulduk; Hoşça kal / Güle güle | |
@@ -520,6 +532,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | Üç gündür başım ağrıyor, -den beri; dinlenmelisiniz (-meli), günde iki kez, bol su için (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | Bu paketi Erbil'e göndermek istiyorum, Ne kadar tutar?, varır; Paketim gelmedi, iki hafta önce (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | Toplantıya geç kaldım çünkü …, bitirmem gerekiyor; resmî e-posta: Sayın … Bey, … hakkında yazıyorum, Ekte …, Saygılarımla (uyarlama) | taslak (needs_native_review) |
 | Kurmancî → Soranî | Ünite 1 · 1. Yekem tîp | sağdan sola, bitişmeyen harfler; tüm ünlüler yazılır (kısa i hariç); **Kurmancî v ↔ Soranî w** (şev ↔ شەو, av ↔ ئاو); ڕ | |
 | | Ünite 1 · 2. Tîpên mayî | **l ↔ ڵ** (mal ↔ ماڵ, gul ↔ گوڵ, qelem ↔ قەڵەم); ح ع غ خ ق; sahte eş زۆر (pir) | **33/33** |
 | | Ünite 2 · 1–2. Silav; Hejmar | سڵاو ↔ silav (l → ڵ); باشم = ez baş im (zamir ek olur); بەخێربێیت, خوات لەگەڵ; 1–10 neredeyse aynı (heft ↔ حەوت, neh ↔ نۆ, deh ↔ دە); سێ ≠ سێو | |
@@ -552,6 +565,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | سێ ڕۆژە سەرم دێشێت، تام هەیە، لە کەیەوە؟؛ دەبێت پشوو بدەن، ڕۆژی دوو جار، ئاوی زۆر بخۆنەوە (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | دەمەوێت ئەم پاکێتە بنێرم، نرخەکەی چەندە؟، دەگات؛ پاکێتەکەم نەگەیشت، … لەمەوبەر ناردم (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | درەنگ گەیشتمە کۆبوونەوەکە، چونکە …، دەبێت … تا سبەینێ تەواو بکەم؛ نامەی فەرمی: بەڕێز …، بۆتان دەنووسم، لەگەڵ ڕێزدا (uyarlama) | taslak (needs_native_review) |
 | Soranî → Kurmancî | Ünite 1 · 1. Ünlüler ve farklı harfler | soldan sağa; kısa i dahil bütün ünlüler yazılır; ê = ێ, î = ی, û = وو; c ç ş j x q; **Soranî w ↔ Kurmancî v** (شەو ↔ şev) | |
 | | Ünite 1 · 2. Kalan harfler | **Hawar'da ڵ ve ڕ ayrı yazılmaz** (mal ↔ ماڵ, roj ↔ ڕۆژ); ح/ع → h, غ → x; zarok ↔ منداڵ, pirtûk ↔ کتێب | **31/31** |
 | | Ünite 2 · 1–2. Silav; Hejmar | Tu çawa yî? ↔ چۆنی؟; **Ez baş im ↔ باشم (Kurmancîde zamir ayrı kelime)**; Bi xêr hatî, Oxir be; çar ↔ چوار, neh ↔ نۆ, deh ↔ دە | |
@@ -583,6 +597,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | Sê roj in ku serê min diêşe, ta min heye, ji kengê ve?; divê hûn bêhna xwe vedin, rojê du caran, gelek av vexwin (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | Ez dixwazim vê pakêtê bişînim, Bihayê wê çiqas e?, digihîje; Pakêta min nehat, Min … berê şand (ergatif) (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | Ez dereng mam civînê, ji ber ku …, Divê ez … heta sibê biqedînim; resmî e-name: Rêzdar birêz …, ji we re dinivîsim, di pêvekê de, bi rêz û silav (uyarlama) | taslak (needs_native_review) |
 
 | Türkçe → İngilizce | Unit 1 · 1. Tanıdık harfler, farklı adlar | harf adı ≠ ses (A "ey", E "i"); b d f k l m n p s t z; a /æ/; sondaki d sertleşmez (bed ≠ bet) | a b d e f k l m n p s t z |
 | | Unit 1 · 2. Q, W, X ve tuzaklı J, C, Y | q, w, x Türkçede yok; j = Türkçe c, c = k/s; w ≠ v | c g h j q w x y |
@@ -615,6 +630,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | I've had a headache for three days, for / since; You should rest, twice a day, plenty of water (sıfırdan) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | I'd like to send this package, How much does it cost?, When will it arrive?; didn't arrive, two weeks ago (sıfırdan) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | I was late for the meeting because …, need to … by tomorrow; formal email: Dear Mr …, I am writing to you about, attached, Kind regards (sıfırdan) | taslak (needs_native_review) |
 | Kurmancî → İngilizce | Unit 1 · Tîp û deng (4 ders) | navê tîpê ≠ deng; j = c ya kurmancî, c = k/s, x = "ks", qu = "kw"; w/y wek kurmancî; sh = ş, ch = ç, th nû; i ≈ i ya kurmancî, ee ≈ î, oo ≈ û | **26/26** |
 | | Unit 2–5 · Silav, nasîn, hejmar, malbat, reng, xwarin, kafe, roj, saet | navê min → my name (îzafe berevajî); kumê sor → a red hat; -ek → a/an (berî navdêrê); Ez birçî me = I'm hungry; sê û nîv → half past three | |
 | | A1 · dema niha, borî, bê, fermanî, pirs | di- → -s/don't; ergatîv tune (Min nan xwar → I ate bread); Ez ê biçim ≈ I will go; Rûne!/Rûnin! → Sit down!; do-support | |
@@ -639,6 +655,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | I've had a headache for three days, for / since; You should rest, twice a day, plenty of water (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | I'd like to send this package, How much does it cost?, When will it arrive?; didn't arrive, two weeks ago (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | I was late for the meeting because …, need to … by tomorrow; formal email: Dear Mr …, I am writing to you about, attached, Kind regards (uyarlama) | taslak (needs_native_review) |
 | Farsça → İngilizce | Unit 1 · حروف و صداها (4 ders) | soldan sağa yazı, büyük/küçük harf; a = fetha /æ/; w ≠ v (water «vâter» hatası); th = Arapça ث/ذ; st-/sk- başında «e» eklememe (student); ship ≠ sheep | **26/26** |
 | | Unit 2–5 · selam, tanışma, sayılar, aile, renkler, yiyecek, kafe, günler, saat | ezafe tersine (esm-e man → my name, kolâh-e qermez → a red hat); **he/she ayrımı** (Farsçada tek «u»); sayıdan sonra çoğul; hafta Farsçada cumartesi başlar | |
 | | A1 · geniş zaman, geçmiş, gelecek, emir, sorular | mi- + şahıs eki → -s/don't; «fardâ miram» → will; boro/beravid → tek emir biçimi; âyâ/tonlama → do-support | |
@@ -663,6 +680,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | I've had a headache for three days, for / since; You should rest, twice a day, plenty of water (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | I'd like to send this package, How much does it cost?, When will it arrive?; didn't arrive, two weeks ago (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | I was late for the meeting because …, need to … by tomorrow; formal email: Dear Mr …, I am writing to you about, attached, Kind regards (uyarlama) | taslak (needs_native_review) |
 | Soranî → İngilizce | Unit 1 · پیت و دەنگەکان (4 ders) | soldan sağa; w = و (kolay), v = ڤ; q/x/c yeni; th = ث/ذ; i ≈ bizroke, ee ≈ ی, oo ≈ وو | **26/26** |
 | | Unit 2–5 · selam, tanışma, sayılar, aile, renkler, yiyecek, kafe, günler, saat | **ـێک → a/an, ـەکە → the** (ikisi de isimden önce); ezafe tersine (ناوم → my name, کڵاوی سوور → a red hat); he/she ayrımı | |
 | | A1 · geniş zaman, geçmiş, gelecek, emir, sorular | دە- → -s/don't; geçmişte iyelik ekli özne yok (نانم خوارد → I ate bread); «سبەینێ دەچم» → will; tek emir biçimi; do-support | |
@@ -687,6 +705,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | I've had a headache for three days, for / since; You should rest, twice a day, plenty of water (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | I'd like to send this package, How much does it cost?, When will it arrive?; didn't arrive, two weeks ago (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | I was late for the meeting because …, need to … by tomorrow; formal email: Dear Mr …, I am writing to you about, attached, Kind regards (uyarlama) | taslak (needs_native_review) |
 | Soranî → Türkçe | A0–A1 (16 ders; Türkçe→Farsça kursunun yapısından Soranî öğrenciye uyarlandı) | ح/ع/ق/غ Türkçede yok (hesap, saat, kitap); bizroke ≈ ı; -m iyelik ve şahıs ekleri Soranîyle aynı mantık (annem = دایکم, iyiyim = باشم); renk/sıfat önde (گوڵی سوور → kırmızı gül); çarşamba/perşembe ≈ چوارشەممە/پێنجشەممە; olumsuzluk fiilin içinde (-me-) | **29/29** |
 | | A1–B1 hikâyeler | LIDA Stories (30), Storybooks Canada (40) — Tatoeba'da Soranî–Türkçe çift yok | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma (-ebil/-eme/-meli, daha/en); öğrencinin dilindeki karşılıklarla | taslak (needs_native_review) |
@@ -709,6 +728,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | Üç gündür başım ağrıyor, -den beri; dinlenmelisiniz (-meli), günde iki kez, bol su için (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | Bu paketi Erbil'e göndermek istiyorum, Ne kadar tutar?, varır; Paketim gelmedi, iki hafta önce (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | Toplantıya geç kaldım çünkü …, bitirmem gerekiyor; resmî e-posta: Sayın … Bey, … hakkında yazıyorum, Ekte …, Saygılarımla (uyarlama) | taslak (needs_native_review) |
 | Kurmancî → Arapça | A0–A1 (18 ders; Türkçe→Arapça kursunun yapısından Kurmancî öğrenciye uyarlandı) | q/x/ẍ Kurmancîde zaten var (ق خ غ kolay); w = و; ث/ذ Kurmancî alıntılarda s/z; zayend Kurmancîde izafede, Arapçada sıfat ve «bu»da; gelo ↔ هَلْ; Kurmancî gün adları da sayılardan (yek-şem ↔ الْأَحَد); ergatif geçmiş ↔ Arapça mazi | **33/33** |
 | | A1–B2 hikâyeler | LIDA Stories (30) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Kurmancî açıklamalı uyarlama (karîn/divê, دەتوانم/دەبێت, می‌توانم/باید, أستطيع/يجب karşılıklarıyla) | taslak (needs_native_review) |
@@ -731,6 +751,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | عِنْدِي صُدَاعٌ مُنْذُ ثَلَاثَةِ أَيَّامٍ، مُنْذُ مَتَى؟؛ يَجِبُ أَنْ تَرْتَاحَ، مَرَّتَيْنِ (ikil)، اِشْرَبْ (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | أُرِيدُ أَنْ أُرْسِلَ هٰذَا الطَّرْدَ، كَمْ تَكْلِفَتُهُ؟، يَصِلُ؛ لَمْ يَصِلْ طَرْدِي، قَبْلَ أُسْبُوعَيْنِ (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | تَأَخَّرْتُ عَنِ الِاجْتِمَاعِ لِأَنَّ …، بِحُلُولِ الْغَدِ؛ رِسَالَة رَسْمِيَّة: السَّيِّدُ … الْمُحْتَرَمُ، بِخُصُوصِ، مُرْفَقَة، مَعَ فَائِقِ الِاحْتِرَامِ (uyarlama) | taslak (needs_native_review) |
 | Arapça → Kurmancî | A0–A1 (16 ders; Soranî→Kurmancî kursunun yapısından Arapça konuşan öğrenciye uyarlandı) | Arapçada olmayan p/g/v/ç/ê; Hawar'da ح → h, ع yazılmaz; navê min ↔ Arapça izafe; cinsiyet izafede (bavê / xwişka) — sıfat ve «ev» değişmez; fiil sonda (Ez nan dixwazim ↔ أريد خبزًا); ma ≈ هل; ergatif geçmiş (Min nan xwar) | **31/31** |
 | | A1–B2 hikâyeler | LIDA Stories (30) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma (karîn/divê, -tir/herî); öğrencinin dilindeki karşılıklarla | taslak (needs_native_review) |
@@ -753,6 +774,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | Sê roj in ku serê min diêşe, ta min heye, ji kengê ve?; divê hûn bêhna xwe vedin, rojê du caran, gelek av vexwin (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | Ez dixwazim vê pakêtê bişînim, Bihayê wê çiqas e?, digihîje; Pakêta min nehat, Min … berê şand (ergatif) (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | Ez dereng mam civînê, ji ber ku …, Divê ez … heta sibê biqedînim; resmî e-name: Rêzdar birêz …, ji we re dinivîsim, di pêvekê de, bi rêz û silav (uyarlama) | taslak (needs_native_review) |
 | Soranî → Arapça | A0–A1 (18 ders; Türkçe→Arapça kursunun yapısından Soranî öğrenciye uyarlandı) | aynı yazı yönü ve bağlanma kuralları; ح/ع/ق/غ Soranîde zaten var; ي/ك biçimleri; ـِي ↔ ـم (اِسْمِي = ناوم); ئایا ↔ هَلْ; Soranî gün adları da sayılardan (یەکشەممە ↔ الْأَحَد) | **33/33** |
 | | A1–B2 hikâyeler | LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Soranî açıklamalı uyarlama (karîn/divê, دەتوانم/دەبێت, می‌توانم/باید, أستطيع/يجب karşılıklarıyla) | taslak (needs_native_review) |
@@ -775,6 +797,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | عِنْدِي صُدَاعٌ مُنْذُ ثَلَاثَةِ أَيَّامٍ، مُنْذُ مَتَى؟؛ يَجِبُ أَنْ تَرْتَاحَ، مَرَّتَيْنِ (ikil)، اِشْرَبْ (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | أُرِيدُ أَنْ أُرْسِلَ هٰذَا الطَّرْدَ، كَمْ تَكْلِفَتُهُ؟، يَصِلُ؛ لَمْ يَصِلْ طَرْدِي، قَبْلَ أُسْبُوعَيْنِ (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | تَأَخَّرْتُ عَنِ الِاجْتِمَاعِ لِأَنَّ …، بِحُلُولِ الْغَدِ؛ رِسَالَة رَسْمِيَّة: السَّيِّدُ … الْمُحْتَرَمُ، بِخُصُوصِ، مُرْفَقَة، مَعَ فَائِقِ الِاحْتِرَامِ (uyarlama) | taslak (needs_native_review) |
 | Farsça → Kurmancî | A0–A1 (16 ders; Soranî→Kurmancî kursunun yapısından Farsça konuşan öğrenciye uyarlandı) | iki İran dili: ortak kelimeler (nan, şev, roj, av); izafe ↔ kesre-i izafe ama cinsiyetli (-ê/-a); di- ≈ mî-, bi- ≈ be-, me- ≈ eski Farsça ma-; w ≠ v; ergatif geçmiş (Min nan xwar) | **31/31** |
 | | A1–B2 hikâyeler | LIDA Stories (30) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma (karîn/divê, -tir/herî); öğrencinin dilindeki karşılıklarla | taslak (needs_native_review) |
@@ -797,6 +820,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | Sê roj in ku serê min diêşe, ta min heye, ji kengê ve?; divê hûn bêhna xwe vedin, rojê du caran, gelek av vexwin (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | Ez dixwazim vê pakêtê bişînim, Bihayê wê çiqas e?, digihîje; Pakêta min nehat, Min … berê şand (ergatif) (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | Ez dereng mam civînê, ji ber ku …, Divê ez … heta sibê biqedînim; resmî e-name: Rêzdar birêz …, ji we re dinivîsim, di pêvekê de, bi rêz û silav (uyarlama) | taslak (needs_native_review) |
 | Kurmancî → Farsça | A0–A1 (17 ders; Türkçe→Farsça kursunun yapısından Kurmancî öğrenciye uyarlandı) | iki İran dili: ortak kelimeler (nan, av, dest, roj); di-xwîn-im ↔ می‌خوانم, bi- ↔ بـ; izafe Farsçada cinsiyetsiz; Farsça geçmiş ergatif değil (Min nan xwar ↔ نان خوردم); Latin → Arap-Fars yazısı, yazılmayan kısa ünlüler | **32/32** |
 | | A1–B2 hikâyeler | LIDA Stories (30) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Kurmancî açıklamalı uyarlama (karîn/divê, دەتوانم/دەبێت, می‌توانم/باید, أستطيع/يجب karşılıklarıyla) | taslak (needs_native_review) |
@@ -819,6 +843,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | سه روز است که سرم درد می‌کند، تب دارم، از کی؟؛ باید استراحت کنید، روزی دو بار، زیاد آب بنوشید (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | می‌خواهم این بسته را بفرستم، هزینه‌اش چقدر است؟، می‌رسد؛ بسته‌ام نرسید، دو هفته پیش فرستادمش (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | به جلسه دیر رسیدم، چون …، باید … تا فردا تمام کنم؛ نامهٔ رسمی: جناب آقای …، پیوست، منتظر پاسخ شما هستم، با احترام (uyarlama) | taslak (needs_native_review) |
 | Arapça → Soranî | A0–A1 (18 ders; Türkçe→Soranî kursunun yapısından Arapça konuşan öğrenciye uyarlandı) | aynı yazı ve bağlanma kuralları; ح/ع/غ/خ/ق zaten tanıdık; yeni harfler پ چ ژ گ ڤ ڕ ڵ ێ ۆ ە; ünlüler yazılır; sayıdan sonra tekil isim (سێ کچ ↔ ثلاث بنات); haftanın günleri sayıyla (یەکشەممە ↔ الأحد); gelecek eki yok (سـ/سوف yok); ergatif geçmiş (نانم خوارد) | **33/33** |
 | | A1–B2 hikâyeler | LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Arapça açıklamalı uyarlama | taslak (needs_native_review) |
@@ -842,6 +867,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | سێ ڕۆژە سەرم دێشێت، تام هەیە، لە کەیەوە؟؛ دەبێت پشوو بدەن، ڕۆژی دوو جار، ئاوی زۆر بخۆنەوە (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | دەمەوێت ئەم پاکێتە بنێرم، نرخەکەی چەندە؟، دەگات؛ پاکێتەکەم نەگەیشت، … لەمەوبەر ناردم (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | درەنگ گەیشتمە کۆبوونەوەکە، چونکە …، دەبێت … تا سبەینێ تەواو بکەم؛ نامەی فەرمی: بەڕێز …، بۆتان دەنووسم، لەگەڵ ڕێزدا (uyarlama) | taslak (needs_native_review) |
 | Farsça → Arapça | A0–A1 (18 ders; Türkçe→Arapça kursunun yapısından Farsça konuşan öğrenciye uyarlandı) | aynı yazı, ama Farsçada birleşen sesler ayrılır (ث/س/ص, ذ/ز/ض/ظ, ت/ط, ح/ه, غ/ق); ي/ك ↔ ی/ک, ٤٥٦ ↔ ۴۵۶; binlerce ortak kelime (کتاب، قلم، صبر، طبیب); fiil başta (أُرِيدُ خُبْزًا ↔ نان می‌خواهم); cinsiyet; sayıdan sonra çoğul; saat sıra sayısıyla; هَلْ ↔ آیا | **33/33** |
 | | A1–B2 hikâyeler | LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Farsça açıklamalı uyarlama (karîn/divê, دەتوانم/دەبێت, می‌توانم/باید, أستطيع/يجب karşılıklarıyla) | taslak (needs_native_review) |
@@ -864,6 +890,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | عِنْدِي صُدَاعٌ مُنْذُ ثَلَاثَةِ أَيَّامٍ، مُنْذُ مَتَى؟؛ يَجِبُ أَنْ تَرْتَاحَ، مَرَّتَيْنِ (ikil)، اِشْرَبْ (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | أُرِيدُ أَنْ أُرْسِلَ هٰذَا الطَّرْدَ، كَمْ تَكْلِفَتُهُ؟، يَصِلُ؛ لَمْ يَصِلْ طَرْدِي، قَبْلَ أُسْبُوعَيْنِ (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | تَأَخَّرْتُ عَنِ الِاجْتِمَاعِ لِأَنَّ …، بِحُلُولِ الْغَدِ؛ رِسَالَة رَسْمِيَّة: السَّيِّدُ … الْمُحْتَرَمُ، بِخُصُوصِ، مُرْفَقَة، مَعَ فَائِقِ الِاحْتِرَامِ (uyarlama) | taslak (needs_native_review) |
 | Arapça → Farsça | A0–A1 (17 ders; Türkçe→Farsça kursunun yapısından Arapça konuşan öğrenciye uyarlandı) | aynı yazı + پ چ ژ گ; ک/ی ↔ ك/ي; Arapça alıntılar Farsçada gırtlak sesi ve kalınlık olmadan (ث/س/ص = s, ض = z, ح = h, ع ≈ duraklama); Arapçadaki Farsça alıntılar (دستور، شيش بيش، خوش، سبزي، قرمزي); fiil sonda; cinsiyet yok; sayıdan sonra tekil; gün adları Arapçadaki gibi sayıyla (یکشنبه ↔ الأحد) | **32/32** |
 | | A1–B2 hikâyeler | LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Arapça açıklamalı uyarlama (karîn/divê, دەتوانم/دەبێت, می‌توانم/باید, أستطيع/يجب karşılıklarıyla) | taslak (needs_native_review) |
@@ -886,6 +913,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | سه روز است که سرم درد می‌کند، تب دارم، از کی؟؛ باید استراحت کنید، روزی دو بار، زیاد آب بنوشید (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | می‌خواهم این بسته را بفرستم، هزینه‌اش چقدر است؟، می‌رسد؛ بسته‌ام نرسید، دو هفته پیش فرستادمش (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | به جلسه دیر رسیدم، چون …، باید … تا فردا تمام کنم؛ نامهٔ رسمی: جناب آقای …، پیوست، منتظر پاسخ شما هستم، با احترام (uyarlama) | taslak (needs_native_review) |
 | Soranî → Farsça | A0–A1 (17 ders; Türkçe→Farsça kursunun yapısından Soranî konuşan öğrenciye uyarlandı) | iki İran dili: ortak kelimeler (nan, dest/dast, dost/dust, roj/ruz) ve aynı پ چ ژ گ; Farsçada kısa ünlüler yazılmaz, ڵ ڕ ێ ۆ ە yok, و = v; izafe -e ↔ Soranî -î; دە- ↔ می‌; gün adları ikisinde de sayıyla; Farsça geçmiş ergatif değil (نانم خوارد ↔ نان خوردم) | **32/32** |
 | | A1–B2 hikâyeler | LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Soranî açıklamalı uyarlama (karîn/divê, دەتوانم/دەبێت, می‌توانم/باید, أستطيع/يجب karşılıklarıyla) | taslak (needs_native_review) |
@@ -908,6 +936,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | سه روز است که سرم درد می‌کند، تب دارم، از کی؟؛ باید استراحت کنید، روزی دو بار، زیاد آب بنوشید (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | می‌خواهم این بسته را بفرستم، هزینه‌اش چقدر است؟، می‌رسد؛ بسته‌ام نرسید، دو هفته پیش فرستادمش (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | به جلسه دیر رسیدم، چون …، باید … تا فردا تمام کنم؛ نامهٔ رسمی: جناب آقای …، پیوست، منتظر پاسخ شما هستم، با احترام (uyarlama) | taslak (needs_native_review) |
 | Farsça → Soranî | A0–A1 (18 ders; Türkçe→Soranî kursunun yapısından Farsça konuşan öğrenciye uyarlandı) | aynı yazı ama Soranîde ünlüler yazılır; yeni harfler ڕ ڵ ێ ۆ ە ڤ, و = w; Farsçada birleşen ح/ه, ع, غ/ق Soranîde ayrı; ortak kelimeler ve aynı gün adları; izafe -î ↔ -e; دە- ↔ می‌; gelecek eki yok (سبەینێ دەچم ↔ فردا خواهم رفت); ergatif geçmiş (نانم خوارد ↔ نان خوردم) | **33/33** |
 | | A1–B2 hikâyeler | LIDA Stories (30), Storybooks Canada (40) | taslak (needs_native_review) |
 | | A2 dilbilgisi (2 ders) | yapabilmek, gerekmek, karşılaştırma — Farsça açıklamalı uyarlama | taslak (needs_native_review) |
@@ -931,6 +960,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | A2 ünite 6 · Doktorda (2 ders) | سێ ڕۆژە سەرم دێشێت، تام هەیە، لە کەیەوە؟؛ دەبێت پشوو بدەن، ڕۆژی دوو جار، ئاوی زۆر بخۆنەوە (uyarlama) | taslak (needs_native_review) |
 | | A2 ünite 7 · Postanede (2 ders) | دەمەوێت ئەم پاکێتە بنێرم، نرخەکەی چەندە؟، دەگات؛ پاکێتەکەم نەگەیشت، … لەمەوبەر ناردم (uyarlama) | taslak (needs_native_review) |
 | | B1 dilbilgisi · b1.g1 koşul cümleleri (gerçek / gerçek dışı), b1.g2 ilgi cümleleri (özne / nesne-yer), b1.g3 dolaylı anlatım (bildirme / soru-rica) (6 ders) | yan oturumda yazıldı, A2 üretici + fdrv uyarlama | taslak (needs_native_review) |
+| | B1 ünite 1 · İş yerinde (2 ders) | درەنگ گەیشتمە کۆبوونەوەکە، چونکە …، دەبێت … تا سبەینێ تەواو بکەم؛ نامەی فەرمی: بەڕێز …، بۆتان دەنووسم، لەگەڵ ڕێزدا (uyarlama) | taslak (needs_native_review) |
 İngilizce kaynaklı kurslar İngilizce konuşan öğrencinin bakış açısıyla yazıldı (İngilizce yazım alışkanlıklarının yarattığı tuzaklar, İngilizcedeki Farsça/Arapça alıntılar); Türkçe kaynaklı kursların çevirisi değildir.
 
 Arapça alfabe verisine ة (tâ merbûta) ve آ / أ / إ eklendi; Türkçe→Arapça 4. derste öğretiliyor.
