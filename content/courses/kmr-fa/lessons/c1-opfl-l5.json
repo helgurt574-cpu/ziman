@@ -1,0 +1,621 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-fa.c1.opfl.l5",
+ "courseId": "kmr-fa",
+ "version": 1,
+ "level": "C1",
+ "title": {
+  "kmr": "Cîhan û çand C1 · 5"
+ },
+ "objective": {
+  "kmr": "8 hevokên dirêj ên farisî bixwîne û fêm bike."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez hevokên dirêj ên ji nivîsên rastîn fêm dikim."
+  },
+  {
+   "kmr": "Ez wateya hevokê ji vebijarkan dibînim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 5,
+ "prerequisites": [
+  "kmr-fa.c1.opfl.l4"
+ ],
+ "targetLetters": [],
+ "targetWords": [],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "Di hevokan de li peyv û qalibên ku tu dizanî bigere."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Derbarê nivîsê de"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Ev hevok ji korpusa FLORES-200 ne (https://github.com/facebookresearch/flores); wergêrên mirov amade kirine. Pêşî bixwîne û guhdarî bike, paşê here ser hînkirinan."
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Hevok"
+   },
+   "sentences": [
+    {
+     "id": "c1-opfl-l5.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "یکی از یونانی‌های مشهور دیگر ریاضی‌دانی به نام فیثاغورس است که او را عمدتاً به‌خاطر قضیه معروفش در مورد روابط اضلاع مثلث قائم‌الزاویه می‌شناسند."
+      }
+     ],
+     "translations": {
+      "kmr": "Navdarekî din ê yûnanî jî Pîsagorê matematîkzan e, ku ew bi taybetî bi teorema xwe ya derbarê têkiliya goşeyên sêgoşeyan ve tê zanîn."
+     }
+    },
+    {
+     "id": "c1-opfl-l5.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "ارسطوی فیلسوف فرضیه‌ای بنیان نهاد مبنی بر اینکه همه چیز از ترکیب یک یا تعداد بیشتری از چهار عنصر ساخته شده است. این عناصر، خاک، آب، هوا و آتش بودند."
+      }
+     ],
+     "translations": {
+      "kmr": "Arîsto, yê fîlozof, teorîze kir ku her tişt ji yek yan jî zêdetir ji çar hêmanan pêk tê. Ew jî ax, av, ba û agir bûn."
+     }
+    },
+    {
+     "id": "c1-opfl-l5.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "اگرچه مجمع‌الجزایر ساحلی و دریاچه‌های بزرگتر برای قایق‌های بادبانی بقدر کافی بزرگ است ولی قایق‌های کوچک و حتی قایق‌های پارویی تجربه متفاوتی را رقم می‌زند."
+      }
+     ],
+     "translations": {
+      "kmr": "Rêzegiravên li seranserê beravê cîh digirin û golên herî mezin, a rastî ji bo her yatî têr mezin e, lê kelekên hê piçûktir, hetta qeyîkek jî tecrîbeyeke cuda pêşkêş dike."
+     }
+    },
+    {
+     "id": "c1-opfl-l5.s3",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "بسیاری از مسافران تغییر ناپذیر و توانا با چیزهای جدید در مسافرت در کشورهای در حال توسعه شوکه شدند جایی که تغییرات فرهنگی خیلی کوچک خیلی سریع افزایش می‌یابد."
+      }
+     ],
+     "translations": {
+      "kmr": "Gelek gerokên bi îstîqrar, bihuner, bi geşta dinyayê nûbûnên bi pêş ve diçin nas kirin ku ew cîhekî kombûnê yê bilez ê çendîn bihevxistinên kulturî ye."
+     }
+    },
+    {
+     "id": "c1-opfl-l5.s4",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "رودخانه آمازون دومین رودخانه از نظر طول و بزرگترین رودخانه کره زمین است. مقدار آبی که این رودخانه با خود می‌برد 8 برابر بیشتر از دومین رودخانه بزرگ جهان است."
+      }
+     ],
+     "translations": {
+      "kmr": "Çemê Amazonê di cîhanê de duyemîn dirêjtirîn û mezintirîn çem e. Tê de 8 caran bi qasî çemê duyemîn mezin av diherike."
+     }
+    },
+    {
+     "id": "c1-opfl-l5.s5",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "کازینوها معمولاً تلاش فراوان می‌کنند تا زمان و پولی که مهمان‌ها صرف می‌کنند به حداکثر برسد. پنجره‌ و ساعت معمولاً وجود ندارد و راه خروجی‌ها به سختی یافت می‌شود."
+      }
+     ],
+     "translations": {
+      "kmr": "Qumarxane, gelekê caran ji bo zeman û pereyê ku mêvan xerc bikin derbixin asta herî bilind gelek têdikoşin. Bi piranî pencere û saet tune ne û dîtina cihên derketinê dibe zehmet be."
+     }
+    },
+    {
+     "id": "c1-opfl-l5.s6",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "چرا سیستم‌های حمل و نقل سبب چنین شکایت‌هایی شده است، چرا هر روز شاهد ناکامی آنها می‌باشیم؟ آیا این بخاطر ناکارامدی مهندس‌های وسایل نقلیه است؟ یا دلیل اساسی‌تری وجود دارد؟"
+      }
+     ],
+     "translations": {
+      "kmr": "Çima sîstemên guhastinê dinin egera giliyên wisa, çima ew her gav têk diçin? Ma endezyarên guhastinê nekêrhatî ne? Yan na, tiştek hê bingehîn heye di bin de?"
+     }
+    },
+    {
+     "id": "c1-opfl-l5.s7",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "در مرتفع‌ترین نقطه می‌توان نماهای نفس‌گیری از قله‌ها داشت. کوهنوردان از تمام نقاط جهان به طور مداوم در میان مسیر‌های متعدد و بالقوه دیواره‌ها، مسیرهای جدیدی را ایحاد می‌کنند."
+      }
+     ],
+     "translations": {
+      "kmr": "Di kombûna bilind de dîmenên bîhnçikîner ên kombûna bilind hene. Ji her cihê dinyayê çîyahilkêş di nava potansîyela dîwarên ebedî de her tim rêyên nû saz dikin."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "c1-opfl-l5.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan hevok?"
+     },
+     "audio": {
+      "text": "یکی از یونانی‌های مشهور دیگر ریاضی‌دانی به نام فیثاغورس است که او را عمدتاً به‌خاطر قضیه معروفش در مورد روابط اضلاع مثلث قائم‌الزاویه می‌شناسند.",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "یکی از یونانی‌های مشهور دیگر ریاضی‌دانی به نام فیثاغورس است که او را عمدتاً به‌خاطر قضیه معروفش در مورد روابط اضلاع مثلث قائم‌الزاویه می‌شناسند.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "یک دوره آموزشی معمولاً تمام مسائل مطروحه در اینجا را با جزئیات خیلی بیشتری تحت پوشش قرار می‌دهد و معمولاً‌ شامل تجربه عملی نیز می‌شود.",
+       "lang": "fa",
+       "why": {
+        "kmr": "Wateya vê hevokê: 'Carê dê kursek, li ser hemû mijarên li vê derê tên nîqaşkirin, bi pirranî xwedîya tecrîbeya pratîk, gelek bêtir hûrgilîtir raweste.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دانشمندان اشکالی را بروی سطح ماه کشف کردند به نام دره‌های لوبات، که ظاهراً ناشی از کوچک شدن آرام آرام ماه است.",
+       "lang": "fa",
+       "why": {
+        "kmr": "Wateya vê hevokê: 'Zanistan awayên erdê li ser heyvê keşif kirine û wekî lobate scrap bi nav kirine û xuya ye ji ber vê yekê ye, ku heyv gelek hêdî biçûk dibe.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "یکی از یونانی‌های مشهور دیگر ریاضی‌دانی به نام فیثاغورس است که او را عمدتاً به‌خاطر قضیه معروفش در مورد روابط اضلاع مثلث قائم‌الزاویه می‌شناسند. = Navdarekî din ê yûnanî jî Pîsagorê matematîkzan e, ku ew bi taybetî bi teorema xwe ya derbarê têkiliya goşeyên sêgoşeyan ve tê zanîn."
+     }
+    },
+    {
+     "id": "c1-opfl-l5.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan hevok?"
+     },
+     "audio": {
+      "text": "ارسطوی فیلسوف فرضیه‌ای بنیان نهاد مبنی بر اینکه همه چیز از ترکیب یک یا تعداد بیشتری از چهار عنصر ساخته شده است. این عناصر، خاک، آب، هوا و آتش بودند.",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ارسطوی فیلسوف فرضیه‌ای بنیان نهاد مبنی بر اینکه همه چیز از ترکیب یک یا تعداد بیشتری از چهار عنصر ساخته شده است. این عناصر، خاک، آب، هوا و آتش بودند.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "اختلال در خواب فرآیند بیداری آگاهانه در طول خواب معمولی و بعد از مدتی مجددا به خواب رفتن (10-60 دقیقه) است.",
+       "lang": "fa",
+       "why": {
+        "kmr": "Wateya vê hevokê: 'Vebirana xewê pêvajoya ku mirov bi awayekî bi qest ji xewa normal were rakirin û piştî demeke kurt dîsa bikeve xewê ye (10-60 deqe).'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "برای ورود به معبد نیاز به «گذرنامه انکور» دارید، پس زمانی که به سمت «تونله ساپ» می‌روید فراموش نکنید گذرنامه‌تان را ‌همراه خود داشته باشید.",
+       "lang": "fa",
+       "why": {
+        "kmr": "Wateya vê hevokê: 'Ji bo têketina perestgehê Destûrnameya Angkorê lazim e, lewra dema hûn biçin Tongle Sap jibîr nekin ku pasaporta xwe li gel xwe bînin.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "ارسطوی فیلسوف فرضیه‌ای بنیان نهاد مبنی بر اینکه همه چیز از ترکیب یک یا تعداد بیشتری از چهار عنصر ساخته شده است. این عناصر، خاک، آب، هوا و آتش بودند. = Arîsto, yê fîlozof, teorîze kir ku her tişt ji yek yan jî zêdetir ji çar hêmanan pêk tê. Ew jî ax, av, ba û agir bûn."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin"
+   },
+   "exercises": [
+    {
+     "id": "c1-opfl-l5.read.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "اگرچه مجمع‌الجزایر ساحلی و دریاچه‌های بزرگتر برای قایق‌های بادبانی بقدر کافی بزرگ است ولی قایق‌های کوچک و حتی قایق‌های پارویی تجربه متفاوتی را رقم می‌زند.",
+      "lang": "fa"
+     },
+     "prompt": {
+      "kmr": "Ev hevok çi tê wateyê?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Di nîvfînala giring a ku Noosa ji biserketîyan bi 11 pûanan buhurî de dê her du alî hev bibînin.",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya hevokeke din e: 'دو طرف در مسابقه نیمه نهایی اصلی با یکدیگر روبرو شدند که در آنجا «نوسا» با اختلاف 11 امتیاز از برندگان پیشی گرفت.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Her ku hûn li vê herêmê dimînin, bi pirranî hûn dikarin bêyî buhurîna ji cihên nuqteyên kontrolê ji sînoran bibuhurin.",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya hevokeke din e: 'تا زمانی که در این منطقه اقامت دارید، عموماً می‌توانید بدون گذشتن مجدد از محل بازرسی گذرنامه، از مرزها عبور کنید.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Rêzegiravên li seranserê beravê cîh digirin û golên herî mezin, a rastî ji bo her yatî têr mezin e, lê kelekên hê piçûktir, hetta qeyîkek jî tecrîbeyeke cuda pêşkêş dike.",
+       "lang": "kmr"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "kmr": "اگرچه مجمع‌الجزایر ساحلی و دریاچه‌های بزرگتر برای قایق‌های بادبانی بقدر کافی بزرگ است ولی قایق‌های کوچک و حتی قایق‌های پارویی تجربه متفاوتی را رقم می‌زند. = Rêzegiravên li seranserê beravê cîh digirin û golên herî mezin, a rastî ji bo her yatî têr mezin e, lê kelekên hê piçûktir, hetta qeyîkek jî tecrîbeyeke cuda pêşkêş dike."
+     }
+    },
+    {
+     "id": "c1-opfl-l5.read.1",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "بسیاری از مسافران تغییر ناپذیر و توانا با چیزهای جدید در مسافرت در کشورهای در حال توسعه شوکه شدند جایی که تغییرات فرهنگی خیلی کوچک خیلی سریع افزایش می‌یابد.",
+      "lang": "fa"
+     },
+     "prompt": {
+      "kmr": "Ev hevok çi tê wateyê?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Teorîyên têrbûnê li ser dîtina motîvasyonên wan ên hîmî yan ka çi ji mirovan re balkêş e ye.",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya hevokeke din e: 'تئوری‌های محتوا بر این اساس استوار است که چه چیزهایی وجود دارد که مردم آنها را تکرار می‌کنند یا از آنها خوششان می‌آید.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Gelek gerokên bi îstîqrar, bihuner, bi geşta dinyayê nûbûnên bi pêş ve diçin nas kirin ku ew cîhekî kombûnê yê bilez ê çendîn bihevxistinên kulturî ye.",
+       "lang": "kmr"
+      },
+      {
+       "id": "c",
+       "text": "Ev, ji bo pêkanîna modêlên sîmulasyonê ku em pê bikarin fêma proseyên hişê xwe bikin, gelek zanîn an materyalan peyda dike.",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya hevokeke din e: 'این برای ما اطلاعات و مطالب زیادی فراهم می‌کند تا مدل‌های شبیه‌سازی بوجود آوریم که در فهم پردازش‌های ذهن ما کمک کننده است.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "kmr": "بسیاری از مسافران تغییر ناپذیر و توانا با چیزهای جدید در مسافرت در کشورهای در حال توسعه شوکه شدند جایی که تغییرات فرهنگی خیلی کوچک خیلی سریع افزایش می‌یابد. = Gelek gerokên bi îstîqrar, bihuner, bi geşta dinyayê nûbûnên bi pêş ve diçin nas kirin ku ew cîhekî kombûnê yê bilez ê çendîn bihevxistinên kulturî ye."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Hevokan bi dengekî bilind bixwîne û xwe tomar bike."
+   },
+   "prompts": [
+    {
+     "text": "یکی از یونانی‌های مشهور دیگر ریاضی‌دانی به نام فیثاغورس است که او را عمدتاً به‌خاطر قضیه معروفش در مورد روابط اضلاع مثلث قائم‌الزاویه می‌شناسند.",
+     "lang": "fa",
+     "translation": {
+      "kmr": "Navdarekî din ê yûnanî jî Pîsagorê matematîkzan e, ku ew bi taybetî bi teorema xwe ya derbarê têkiliya goşeyên sêgoşeyan ve tê zanîn."
+     }
+    },
+    {
+     "text": "اگرچه مجمع‌الجزایر ساحلی و دریاچه‌های بزرگتر برای قایق‌های بادبانی بقدر کافی بزرگ است ولی قایق‌های کوچک و حتی قایق‌های پارویی تجربه متفاوتی را رقم می‌زند.",
+     "lang": "fa",
+     "translation": {
+      "kmr": "Rêzegiravên li seranserê beravê cîh digirin û golên herî mezin, a rastî ji bo her yatî têr mezin e, lê kelekên hê piçûktir, hetta qeyîkek jî tecrîbeyeke cuda pêşkêş dike."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Ji kurmancî bo farisî"
+   },
+   "exercises": [
+    {
+     "id": "c1-opfl-l5.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "Çemê Amazonê di cîhanê de duyemîn dirêjtirîn û mezintirîn çem e. Tê de 8 caran bi qasî çemê duyemîn mezin av diherike.",
+      "lang": "kmr"
+     },
+     "prompt": {
+      "kmr": "Bi farisî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خرید از فروشگاه‌های معاف از تعرفه گمرکی فرصتی است برای خرید کالا بدون پرداخت مالیات و عوارض مالیاتی در بعضی مکان‌ها.",
+       "lang": "fa",
+       "why": {
+        "kmr": "Wateya vê hevokê: 'Bazarkirina bê bac derfet e ji bo kirrîna tiştan ya ji bac û xercan bexşandî li hin cihan.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "رودخانه آمازون دومین رودخانه از نظر طول و بزرگترین رودخانه کره زمین است. مقدار آبی که این رودخانه با خود می‌برد 8 برابر بیشتر از دومین رودخانه بزرگ جهان است.",
+       "lang": "fa"
+      },
+      {
+       "id": "c",
+       "text": "یکی از یونانی‌های مشهور دیگر ریاضی‌دانی به نام فیثاغورس است که او را عمدتاً به‌خاطر قضیه معروفش در مورد روابط اضلاع مثلث قائم‌الزاویه می‌شناسند.",
+       "lang": "fa",
+       "why": {
+        "kmr": "Wateya vê hevokê: 'Navdarekî din ê yûnanî jî Pîsagorê matematîkzan e, ku ew bi taybetî bi teorema xwe ya derbarê têkiliya goşeyên sêgoşeyan ve tê zanîn.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "kmr": "Çemê Amazonê di cîhanê de duyemîn dirêjtirîn û mezintirîn çem e. Tê de 8 caran bi qasî çemê duyemîn mezin av diherike. = رودخانه آمازون دومین رودخانه از نظر طول و بزرگترین رودخانه کره زمین است. مقدار آبی که این رودخانه با خود می‌برد 8 برابر بیشتر از دومین رودخانه بزرگ جهان است."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "Ji farisî bo kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "c1-opfl-l5.ts.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "کازینوها معمولاً تلاش فراوان می‌کنند تا زمان و پولی که مهمان‌ها صرف می‌کنند به حداکثر برسد. پنجره‌ و ساعت معمولاً وجود ندارد و راه خروجی‌ها به سختی یافت می‌شود.",
+      "lang": "fa"
+     },
+     "prompt": {
+      "kmr": "Ev hevok çi tê wateyê?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Vebirana xewê pêvajoya ku mirov bi awayekî bi qest ji xewa normal were rakirin û piştî demeke kurt dîsa bikeve xewê ye (10-60 deqe).",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya hevokeke din e: 'اختلال در خواب فرآیند بیداری آگاهانه در طول خواب معمولی و بعد از مدتی مجددا به خواب رفتن (10-60 دقیقه) است.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Ku yek Wild Card-eke ku pê karibe bikeve her çi parkeke Başûrê Efrîqayê yan hemûyê Parkên Neteweyî yên Başûrê Efrîqayê bikire jî dibe bifeyde be.",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya hevokeke din e: 'خرید کارت بازی که امکان ورود به منتخبی از پارکهای آفریقای جنوبی یا همه پارکهای ملی آفریقای جنوبی را فراهم می کند، می‌تواند مفید باشد.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Qumarxane, gelekê caran ji bo zeman û pereyê ku mêvan xerc bikin derbixin asta herî bilind gelek têdikoşin. Bi piranî pencere û saet tune ne û dîtina cihên derketinê dibe zehmet be.",
+       "lang": "kmr"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "kmr": "کازینوها معمولاً تلاش فراوان می‌کنند تا زمان و پولی که مهمان‌ها صرف می‌کنند به حداکثر برسد. پنجره‌ و ساعت معمولاً وجود ندارد و راه خروجی‌ها به سختی یافت می‌شود. = Qumarxane, gelekê caran ji bo zeman û pereyê ku mêvan xerc bikin derbixin asta herî bilind gelek têdikoşin. Bi piranî pencere û saet tune ne û dîtina cihên derketinê dibe zehmet be."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "exercises": [
+    {
+     "id": "c1-opfl-l5.a.0",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "چرا سیستم‌های حمل و نقل سبب چنین شکایت‌هایی شده است، چرا هر روز شاهد ناکامی آنها می‌باشیم؟ آیا این بخاطر ناکارامدی مهندس‌های وسایل نقلیه است؟ یا دلیل اساسی‌تری وجود دارد؟",
+      "lang": "fa"
+     },
+     "prompt": {
+      "kmr": "Ev hevok çi tê wateyê?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Çima sîstemên guhastinê dinin egera giliyên wisa, çima ew her gav têk diçin? Ma endezyarên guhastinê nekêrhatî ne? Yan na, tiştek hê bingehîn heye di bin de?",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Pîramîdê bêhempa ji bo rêzgirtina Xûfû-ya Firewn hatibû avakirin û herwisa gelek pîramîdên din yên biçûktir, tirb û îbadetxane ji bo rêzgirtina jinên Xûfû û malbata wî hatibûn çêkirin.",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya hevokeke din e: 'هرم بزرگ به احترام فرعون خوفو ساخته شد، و بسیاری از اهرام کوچک‌تر، مقبره‌ها و معابد به احترام همسران و اعضای خانواده خوفو ساخته شدند.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "Ji bo têketina perestgehê Destûrnameya Angkorê lazim e, lewra dema hûn biçin Tongle Sap jibîr nekin ku pasaporta xwe li gel xwe bînin.",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya hevokeke din e: 'برای ورود به معبد نیاز به «گذرنامه انکور» دارید، پس زمانی که به سمت «تونله ساپ» می‌روید فراموش نکنید گذرنامه‌تان را ‌همراه خود داشته باشید.'"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "چرا سیستم‌های حمل و نقل سبب چنین شکایت‌هایی شده است، چرا هر روز شاهد ناکامی آنها می‌باشیم؟ آیا این بخاطر ناکارامدی مهندس‌های وسایل نقلیه است؟ یا دلیل اساسی‌تری وجود دارد؟ = Çima sîstemên guhastinê dinin egera giliyên wisa, çima ew her gav têk diçin? Ma endezyarên guhastinê nekêrhatî ne? Yan na, tiştek hê bingehîn heye di bin de?"
+     }
+    },
+    {
+     "id": "c1-opfl-l5.a.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "stimulus": {
+      "text": "Di kombûna bilind de dîmenên bîhnçikîner ên kombûna bilind hene. Ji her cihê dinyayê çîyahilkêş di nava potansîyela dîwarên ebedî de her tim rêyên nû saz dikin.",
+      "lang": "kmr"
+     },
+     "prompt": {
+      "kmr": "Bi farisî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "راز موفقیت آنها مفهوم کنام است، کار خاصی که هر گربه‌سان انجام می‌دهد تا آن را از رقابت با دیگران دور نگه دارد.",
+       "lang": "fa",
+       "why": {
+        "kmr": "Wateya vê hevokê: 'Sira serkeftina wan konsepta wan ya şûnê ye, ango karekî taybet, ku her kes dikare bike û nahêle yên din pê re bikevin reqabetê.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "دانشمندان اشکالی را بروی سطح ماه کشف کردند به نام دره‌های لوبات، که ظاهراً ناشی از کوچک شدن آرام آرام ماه است.",
+       "lang": "fa",
+       "why": {
+        "kmr": "Wateya vê hevokê: 'Zanistan awayên erdê li ser heyvê keşif kirine û wekî lobate scrap bi nav kirine û xuya ye ji ber vê yekê ye, ku heyv gelek hêdî biçûk dibe.'"
+       }
+      },
+      {
+       "id": "c",
+       "text": "در مرتفع‌ترین نقطه می‌توان نماهای نفس‌گیری از قله‌ها داشت. کوهنوردان از تمام نقاط جهان به طور مداوم در میان مسیر‌های متعدد و بالقوه دیواره‌ها، مسیرهای جدیدی را ایحاد می‌کنند.",
+       "lang": "fa"
+      }
+     ],
+     "correct": "c",
+     "explanation": {
+      "kmr": "Di kombûna bilind de dîmenên bîhnçikîner ên kombûna bilind hene. Ji her cihê dinyayê çîyahilkêş di nava potansîyela dîwarên ebedî de her tim rêyên nû saz dikin. = در مرتفع‌ترین نقطه می‌توان نماهای نفس‌گیری از قله‌ها داشت. کوهنوردان از تمام نقاط جهان به طور مداوم در میان مسیر‌های متعدد و بالقوه دیواره‌ها، مسیرهای جدیدی را ایحاد می‌کنند."
+     }
+    },
+    {
+     "id": "c1-opfl-l5.a.2",
+     "type": "multiple_choice",
+     "skill": "reading",
+     "stimulus": {
+      "text": "ارسطوی فیلسوف فرضیه‌ای بنیان نهاد مبنی بر اینکه همه چیز از ترکیب یک یا تعداد بیشتری از چهار عنصر ساخته شده است. این عناصر، خاک، آب، هوا و آتش بودند.",
+      "lang": "fa"
+     },
+     "prompt": {
+      "kmr": "Ev hevok çi tê wateyê?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Qumarxane, gelekê caran ji bo zeman û pereyê ku mêvan xerc bikin derbixin asta herî bilind gelek têdikoşin. Bi piranî pencere û saet tune ne û dîtina cihên derketinê dibe zehmet be.",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya hevokeke din e: 'کازینوها معمولاً تلاش فراوان می‌کنند تا زمان و پولی که مهمان‌ها صرف می‌کنند به حداکثر برسد. پنجره‌ و ساعت معمولاً وجود ندارد و راه خروجی‌ها به سختی یافت می‌شود.'"
+       }
+      },
+      {
+       "id": "b",
+       "text": "Arîsto, yê fîlozof, teorîze kir ku her tişt ji yek yan jî zêdetir ji çar hêmanan pêk tê. Ew jî ax, av, ba û agir bûn.",
+       "lang": "kmr"
+      },
+      {
+       "id": "c",
+       "text": "Teorîyên têrbûnê li ser dîtina motîvasyonên wan ên hîmî yan ka çi ji mirovan re balkêş e ye.",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya hevokeke din e: 'تئوری‌های محتوا بر این اساس استوار است که چه چیزهایی وجود دارد که مردم آنها را تکرار می‌کنند یا از آنها خوششان می‌آید.'"
+       }
+      }
+     ],
+     "correct": "b",
+     "explanation": {
+      "kmr": "ارسطوی فیلسوف فرضیه‌ای بنیان نهاد مبنی بر اینکه همه چیز از ترکیب یک یا تعداد بیشتری از چهار عنصر ساخته شده است. این عناصر، خاک، آب، هوا و آتش بودند. = Arîsto, yê fîlozof, teorîze kir ku her tişt ji yek yan jî zêdetir ji çar hêmanan pêk tê. Ew jî ax, av, ba û agir bûn."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "Te di vê dersê de 8 hevokên dirêj xwendin."
+    },
+    {
+     "kmr": "Hevokên zehmet dîsa bixwîne û guhdarî bike."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "FLORES-200 çevirmenleri (NLLB Team, Meta AI)",
+   "Wikinews, Wikivoyage ve Wikibooks yazarları",
+   "Ziman (otomatik)"
+  ],
+  "source": "https://github.com/facebookresearch/flores",
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "FLORES-200 derleminden otomatik üretildi; iki dildeki cümleler aynı İngilizce cümlenin profesyonel çevirileridir (kaynak: Wikinews/Wikivoyage/Wikibooks, CC BY-SA 4.0). Arayüz metinleri Ziman taslağıdır ve Kurmancî için gözden geçirilmeli. FLORES-200 Kurmancî/Soranî çevirilerinde anlam ve yazım hataları görüldü; Kurmancî karşılıklar anadili konuşurunca mutlaka denetlenmeli."
+ }
+}
