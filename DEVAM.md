@@ -337,7 +337,8 @@
 - **Tam denetim + ses turu 68:** `npm run check` 7.205 test, Playwright 9 test geçti; 61 Soranî Aran sesi daha (toplam 4.787) ve diğer dillerin yeni Piper sesleri.
 - **Ek B1 ünitesi b1.u22 'Evcil hayvanlar' 30 kursun hepsinde** (60 ders; 7163 ders): köpeğimiz (barınaktan sahiplenmek, parka götürmek) ve veterinerde (iki gündür yemiyor, ilaç, daha iyi görünüyor).
 - **Ek B1 ünitesi b1.u23 'Şehirde ulaşım' 30 kursun hepsinde** (60 ders; 7223 ders): toplu taşıma (işe metroyla, sabahları kalabalık, otobüs daha hızlı) ve trafik (trafikte kaldım, kaza olmuş, toplantıya geç kaldım).
-- Sıradaki: tam test + Soranî ses turu (b1.u22–u23). Kalan: uzman incelemesi (needs_native_review); isteğe bağlı yeni B1 ünitesi.
+- Ses turu 69: b1.u22–u23 sesleri (56 Soranî; toplam 4.843); tam test geçti (7.325 vitest + 9 Playwright).
+- Sıradaki: A0–B1 tamam (B1 tematik u1–u23, hepsi seslendirildi). Kalan: uzman incelemesi (needs_native_review); isteğe bağlı yeni B1 ünitesi.
 - Soranî Aran sesleri tamamlandı (1.996 metin); eski sonuçlar ve hazır seslerle birleşik eşleme: /tmp/zb/ckb_tts/merged.json (2.525 metin), REGA_AUDIO bununla çalıştırılıyor.
 - Soranî hedefli 5 kursa (tr/en/kmr/ar/fa-ckb) A0 'Latin harflerle Soranî' dersi eklendi (a0.lat, alfabe ünitesinin ardından): ř ł ḧ ẍ ʿ, ê î û, و = w/u, ی = y/î, yazılmayan kısa i; yazıyı soran alıştırmalarda seçenekler Arap harfli kalır (ckb-Arab). Tek başına yazılmış harfler artık harf değeriyle çevriliyor.
 - Sıradaki: yeni Soranî metinler için Aran sesiyle ek ses üretimi; Kurmancî/Soranî için B2+ kaynak arayışı.
