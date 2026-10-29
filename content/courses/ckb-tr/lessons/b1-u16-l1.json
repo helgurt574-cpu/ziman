@@ -1,0 +1,581 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-tr.b1.u16.l1",
+ "courseId": "ckb-tr",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "ckb": "Spor: وەرزش"
+ },
+ "objective": {
+  "ckb": "باسی وەرزش بکە"
+ },
+ "outcomes": [
+  {
+   "ckb": "باسی کاتی بەتاڵم دەکەم: Boş zamanlarımda …"
+  },
+  {
+   "ckb": "دەڵێم کەی یاری دەکەین: Pazar günleri …"
+  },
+  {
+   "ckb": "ئەنجامەکە دەڵێم: Takımımız … kazandı."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "ckb-tr.b1.u15.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.b1.bos-zaman",
+  "tr.a1.futbol",
+  "tr.b1.mac",
+  "tr.b1.takim"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 ünite 16 (spor ve boş zaman) en-tr'den ckb açıklamalarla uyarlandı; açıklamalar (ckb) anadili öğretmenince, hedef dil içeriği bir tr öğretmenince gözden geçirilmeli. kazanmak/kaybetmek karşılıkları, '-mAyA başlamak' karşılıkları ve akraba kelime notları (betal/باطل, rehet/راحة, resim/رسم, hiwaya) özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "-Ir (a2)؛ -lA (a1)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "وەرزش"
+   },
+   "paragraphs": [
+    {
+     "ckb": "کاتی بەتاڵ: Boş zamanlarımda futbol oynarım (لە کاتی بەتاڵیمدا تۆپی پێ دەکەم؛ boş zaman = کاتی بەتاڵ)."
+    },
+    {
+     "ckb": "یاری: Pazar günleri arkadaşlarımla maç yaparız (ڕۆژانی یەکشەممە لەگەڵ هاوڕێکانم یاری دەکەین؛ -la = لەگەڵ)."
+    },
+    {
+     "ckb": "ئەنجام: Takımımız geçen hafta kazandı (تیمەکەمان هەفتەی ڕابردوو بردییەوە؛ kazanmak = بردنەوە)."
+    }
+   ],
+   "callout": {
+    "ckb": "Boş zamanlarımda futbol oynarım."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان"
+   },
+   "words": [
+    {
+     "entryId": "tr.b1.bos-zaman"
+    },
+    {
+     "entryId": "tr.a1.futbol"
+    },
+    {
+     "entryId": "tr.b1.mac"
+    },
+    {
+     "entryId": "tr.b1.takim"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "نموونەکان"
+   },
+   "sentences": [
+    {
+     "id": "entr.b1u16l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Boş"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "zamanlarımda"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "futbol"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "oynarım."
+      }
+     ],
+     "translations": {
+      "ckb": "لە کاتی بەتاڵیمدا تۆپی پێ دەکەم."
+     },
+     "note": {
+      "ckb": "boş zaman = کاتی بەتاڵ."
+     }
+    },
+    {
+     "id": "entr.b1u16l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Pazar"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "günleri"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "arkadaşlarımla"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "maç"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yaparız."
+      }
+     ],
+     "translations": {
+      "ckb": "ڕۆژانی یەکشەممە لەگەڵ هاوڕێکانم یاری دەکەین."
+     },
+     "note": {
+      "ckb": "pazar günleri = ڕۆژانی یەکشەممە."
+     }
+    },
+    {
+     "id": "entr.b1u16l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Takımımız"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "geçen"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "hafta"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kazandı."
+      }
+     ],
+     "translations": {
+      "ckb": "تیمەکەمان هەفتەی ڕابردوو بردییەوە."
+     },
+     "note": {
+      "ckb": "kazandı = بردییەوە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u16l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام ڕستە؟"
+     },
+     "audio": {
+      "text": "Boş zamanlarımda futbol oynarım.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Boş zamanlarımda futbol oynarım.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Boş zamanlarımda basketbol oynarım.",
+       "lang": "tr",
+       "why": {
+        "ckb": "basketbol = تۆپی سەبەتە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Boş zamanlarımda futbol izlerim.",
+       "lang": "tr",
+       "why": {
+        "ckb": "ئەمە «سەیری تۆپی پێ دەکەم»ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "oynarım = یاری دەکەم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u16l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«ڕۆژانی یەکشەممە لەگەڵ هاوڕێکانم یاری دەکەین.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Pazar günleri arkadaşlarımla maç yaparız.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Cumartesi günleri arkadaşlarımla maç yaparız.",
+       "lang": "tr",
+       "why": {
+        "ckb": "cumartesi = شەممە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Pazar günleri televizyonda maç izleriz.",
+       "lang": "tr",
+       "why": {
+        "ckb": "ئەمە «لە تەلەفزیۆن سەیری یاری دەکەین»ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "pazar = یەکشەممە."
+     }
+    },
+    {
+     "id": "entr.b1u16l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ckb": "ڕستەی «تیمەکەمان هەفتەی ڕابردوو بردییەوە.» دروست بکە."
+     },
+     "tiles": [
+      "Takımımız",
+      "geçen",
+      "hafta",
+      "kazandı",
+      "kazanır"
+     ],
+     "answers": [
+      [
+       "Takımımız",
+       "geçen",
+       "hafta",
+       "kazandı"
+      ]
+     ],
+     "explanation": {
+      "ckb": "Takımımız + geçen hafta + kazandı."
+     },
+     "stimulus": {
+      "text": "تیمەکەمان هەفتەی ڕابردوو بردییەوە.",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "بە هاوڕێکەت باسی وەرزش بکە."
+   },
+   "prompts": [
+    {
+     "text": "Boş zamanlarımda futbol oynarım. Pazar günleri arkadaşlarımla maç yaparız. Takımımız geçen hafta kazandı.",
+     "lang": "tr",
+     "translation": {
+      "ckb": "لە کاتی بەتاڵیمدا تۆپی پێ دەکەم. ڕۆژانی یەکشەممە لەگەڵ هاوڕێکانم یاری دەکەین. تیمەکەمان هەفتەی ڕابردوو بردییەوە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە سۆرانیـەوە بۆ تورکی"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u16l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ckb": "بە تورکی بنووسە: «تیم»"
+     },
+     "answers": [
+      "takım",
+      "Takım"
+     ],
+     "nearMisses": [
+      {
+       "answer": "takim",
+       "why": {
+        "ckb": "بە ı ی بێ خاڵ: takım."
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "takım = تیم."
+     },
+     "stimulus": {
+      "text": "تیم",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە تورکیـەوە بۆ سۆرانی"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u16l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "boş zaman",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "کاتی بەتاڵ",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "futbol",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "تۆپی پێ",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "maç",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "یاری",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "takım",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "تیم",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "وەرزش."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.b1u16l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«لە کاتی بەتاڵیمدا تۆپی پێ دەکەم.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Boş zamanlarımda futbol oynarım.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Futbolu sevmem.",
+       "lang": "tr",
+       "why": {
+        "ckb": "ئەمە «حەزم لە تۆپی پێ نییە»ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Boş zamanım yok.",
+       "lang": "tr",
+       "why": {
+        "ckb": "ئەمە «کاتی بەتاڵم نییە»ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "boş zaman = کاتی بەتاڵ."
+     }
+    },
+    {
+     "id": "entr.b1u16l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«Takımımız geçen hafta kazandı» واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تیمەکەمان هەفتەی ڕابردوو بردییەوە.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "تیمەکەمان هەفتەی ڕابردوو دۆڕا.",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە «Takımımız geçen hafta kaybetti»یە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "تیمەکەمان هەفتەی داهاتوو یاری دەکات.",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە «Takımımız gelecek hafta oynayacak»یە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "geçen hafta = هەفتەی ڕابردوو."
+     }
+    },
+    {
+     "id": "entr.b1u16l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "ڕاست یان هەڵە؟"
+     },
+     "statement": {
+      "ckb": "لە تورکیدا «بردنەوە» kazanmak ـە و «دۆڕان» kaybetmek ـە."
+     },
+     "answer": true,
+     "explanation": {
+      "ckb": "ڕاستە: kazandı / kaybetti."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "پوختە"
+   },
+   "points": [
+    {
+     "ckb": "Boş zamanlarımda futbol oynarım"
+    },
+    {
+     "ckb": "Pazar günleri maç yaparız · Takımımız kazandı"
+    }
+   ]
+  }
+ ]
+}
