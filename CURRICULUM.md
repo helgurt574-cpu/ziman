@@ -100,7 +100,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | em difikirin ku biçin …, ji trênê erzantir e, lê hêdîtir e, em ê … bimînin; Hûn dikarin … bişînin?, heke nebe (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | bi ya min, ez wisa nafikirim, dibe ku tu rast bibêjî, lê …; em çi bikin?, em biçin …, tu çi dibêjî?, pêşî em … binêrin (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | ez xemgîn im, ji ber ku …, ez ê bêriya … bikim, em ê … biaxivin; min ezmûn derbas kir, çi xweş e, pîroz be, tu heqdar î (sıfırdan) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | ez li xaniyekî … digerim, divê … ne … be, heke … be, dê çêtir be; kengî dikarim … bibînim?, depozîto çiqas e?, ma … di nav kirêyê de ne? (sıfırdan) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | ez li xaniyekî … digerim, divê … ne … be, heke … be, dê çêtir be; kengî dikarim … bibînim?, depozîto çiqas e?, ma … di nav kirêyê de ne? (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | ez dixwazim … bişînim, çiqas dem digire?, nêzîkî …; min … winda kir, divê ez çi bikim?, pêşî divê hûn biçin … (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | ji min re biçûk in, ez dikarim … biguherînim?, fîşa we heye?; xwarina min sar e, hûn dikarin yeke din bînin?, em lêborînê dixwazin (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | rojê çend caran bixwim?, piştî xwarinê, dibe ku xewê bîne; tenduristtir bijîm, min dest pê kir ku …, divê ez … kêm bikim (sıfırdan) | taslak (needs_native_review) |
@@ -154,7 +154,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | … gitmeyi düşünüyoruz, trenden daha ucuz ama daha yavaş, kalacağız; gönderebilir misiniz?, olmazsa (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | bence, öyle düşünmüyorum, belki haklısın ama …; ne yapalım?, … gitsek nasıl olur?, önce … bakalım (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | üzgünüm çünkü …, -I özleyeceğim, konuşacağız; sınavı geçtim, ne güzel, sevindim, tebrikler, hak ettin (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | … arıyorum, olmamalı, -sa daha iyi olur; ne zaman görebilirim?, depozito ne kadar?, kiraya dahil mi? (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | … arıyorum, olmamalı, -sa daha iyi olur; ne zaman görebilirim?, depozito ne kadar?, kiraya dahil mi? (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | … göndermek istiyorum, ne kadar sürer?, yaklaşık; … kaybettim, ne yapmam gerekiyor?, önce … gitmeniz gerekiyor (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | bana küçük geldi, değiştirebilir miyim?, fişiniz var mı?; yemeğim soğuk, getirebilir misiniz?, özür dileriz (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | günde kaç kez almalıyım?, yemekten sonra, uyku yapabilir; daha sağlıklı yaşamak, yürümeye başladım, azaltmam gerekiyor (uyarlama) | taslak (needs_native_review) |
@@ -212,7 +212,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | بیر لەوە دەکەینەوە بچین …، لە شەمەندەفەر هەرزانترە، دەمێنینەوە؛ دەتوانن … بنێرن؟، ئەگەر نەبێت (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | بە بڕوای من، من وا بیر ناکەمەوە، لەوانەیە ڕاست بکەیت؛ چی بکەین؟، بچین بۆ …، چی دەڵێیت؟، با سەرەتا … (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | خەمبارم، چونکە …، بیری … دەکەم، قسە دەکەین؛ دەرچووم، چەند خۆشە، دڵخۆش بووم، پیرۆزە (sıfırdan) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | بەدوای شوقەیەکدا دەگەڕێم، نابێت … بێت، ئەگەر … بێت باشترە؛ کەی دەتوانم … ببینم؟، بارمتەکە چەندە؟، ئایا … لەناو کرێکەدایە؟ (sıfırdan) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | بەدوای شوقەیەکدا دەگەڕێم، نابێت … بێت، ئەگەر … بێت باشترە؛ کەی دەتوانم … ببینم؟، بارمتەکە چەندە؟، ئایا … لەناو کرێکەدایە؟ (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | دەمەوێت … بنێرم، چەند دەخایەنێت؟، نزیکەی …؛ …م ون کرد، دەبێت چی بکەم؟، سەرەتا دەبێت بچن … (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | بۆم بچووکن، دەتوانم بیانگۆڕم؟، پسوولەکەتان پێیە؟؛ خواردنەکەم ساردە، دەتوانن یەکێکی تر بهێنن؟، ببورن (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | ڕۆژی چەند جار بخۆم؟، دوای نان خواردن، خەوت بهێنێت؛ تەندروستتر بژیم، دەستم کرد بە …، کەم بکەمەوە (sıfırdan) | taslak (needs_native_review) |
@@ -268,7 +268,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | we are thinking of going …, cheaper than the train, but slower, we will stay; Could you send someone?, If not, I would like … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | I think …, I don't think so, maybe you're right, but …; What shall we do?, How about going …?, let's … first (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | I'm a bit sad, because …, I'll miss …, we will talk; I passed the exam, How wonderful!, Congratulations, you deserved it (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | I'm looking for a flat, shouldn't be too high, it would be better if …; When can I see …?, How much is the deposit?, Are … included? (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | I'm looking for a flat, shouldn't be too high, it would be better if …; When can I see …?, How much is the deposit?, Are … included? (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | I'd like to send …, How long does it take?, about …; I've lost my …, What do I need to do?, First you need to … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | they're too small for me, Can I exchange them?, Do you have the receipt?; My food is cold, Could you bring another one?, We're sorry (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | How many times a day should I take …?, after meals, may make you sleepy; live more healthily, I've started walking, cut down on sugar (uyarlama) | taslak (needs_native_review) |
@@ -325,7 +325,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | نُفَكِّرُ فِي الذَّهَابِ …، أَرْخَصُ مِنَ الْقِطَارِ، أَبْطَأُ، سَنَبْقَى؛ هَلْ يُمْكِنُكُمْ أَنْ …؟، وَإِلَّا (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | فِي رَأْيِي، لَا أَظُنُّ ذٰلِكَ، رُبَّمَا أَنْتَ عَلَى حَقٍّ؛ مَاذَا نَفْعَلُ؟، مَا رَأْيُكَ أَنْ …؟، لِنَنْظُرْ أَوَّلًا (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | أَنَا حَزِينٌ لِأَنَّ …، سَأَشْتَاقُ إِلَى …، سَنَتَحَدَّثُ؛ نَجَحْتُ، مَا أَجْمَلَ هٰذَا!، فَرِحْتُ، مَبْرُوكٌ (sıfırdan) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | أَبْحَثُ عَنْ شَقَّةٍ، يَجِبُ أَلَّا يَكُونَ …، سَيَكُونُ أَفْضَلَ إِذَا …؛ مَتَى يُمْكِنُنِي …؟، كَمِ التَّأْمِينُ؟، هَلْ … مَشْمُولَانِ؟ (sıfırdan) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | أَبْحَثُ عَنْ شَقَّةٍ، يَجِبُ أَلَّا يَكُونَ …، سَيَكُونُ أَفْضَلَ إِذَا …؛ مَتَى يُمْكِنُنِي …؟، كَمِ التَّأْمِينُ؟، هَلْ … مَشْمُولَانِ؟ (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | أُرِيدُ أَنْ أُرْسِلَ …، كَمْ يَسْتَغْرِقُ؟، حَوَالَيْ …؛ أَضَعْتُ …، مَاذَا يَجِبُ أَنْ أَفْعَلَ؟، أَوَّلًا يَجِبُ أَنْ … (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | صَغِيرٌ عَلَيَّ، هَلْ يُمْكِنُنِي أَنْ أُبَدِّلَهُ؟، هَلْ مَعَكَ الْإِيصَالُ؟؛ طَعَامِي بَارِدٌ، تُحْضِرُوا وَاحِدًا آخَرَ، نَعْتَذِرُ (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | كَمْ مَرَّةً فِي الْيَوْمِ؟، بَعْدَ الْأَكْلِ، قَدْ يُسَبِّبُ النُّعَاسَ؛ بِشَكْلٍ صِحِّيٍّ أَكْثَرَ، بَدَأْتُ أَمْشِي، أُقَلِّلَ مِنْ (sıfırdan) | taslak (needs_native_review) |
@@ -381,7 +381,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | به فکر رفتن به … هستیم، از قطار ارزان‌تر، کندتر، می‌مانیم؛ می‌توانید … بفرستید؟، اگر نشد (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | به نظر من، این‌طور فکر نمی‌کنم، شاید حق با تو باشد؛ چه کار کنیم؟، به … برویم، نظرت چیست؟، اول … ببینیم (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | ناراحتم، چون …، دلم برای … تنگ می‌شود، حرف می‌زنیم؛ قبول شدم، چه خوب، خوشحال شدم، تبریک می‌گویم (sıfırdan) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | دنبال آپارتمان می‌گردم، نباید … باشد، اگر … باشد بهتر است؛ کی می‌توانم … ببینم؟، ودیعه چقدر است؟، آیا … حساب شده است؟ (sıfırdan) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | دنبال آپارتمان می‌گردم، نباید … باشد، اگر … باشد بهتر است؛ کی می‌توانم … ببینم؟، ودیعه چقدر است؟، آیا … حساب شده است؟ (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | می‌خواهم … بفرستم، چقدر طول می‌کشد؟، حدود …؛ … را گم کردم، باید چه کار کنم؟، اول باید … بروید (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | برایم کوچک است، می‌توانم عوضشان کنم؟، رسیدش را دارید؟؛ غذایم سرد است، یکی دیگر بیاورید، عذر می‌خواهیم (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | روزی چند بار باید بخورم؟، بعد از غذا، خواب‌آلود؛ سالم‌تر زندگی کنم، شروع کرده‌ام …، کم کنم (sıfırdan) | taslak (needs_native_review) |
@@ -435,7 +435,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | em difikirin ku biçin …, ji trênê erzantir e, lê hêdîtir e, em ê … bimînin; Hûn dikarin … bişînin?, heke nebe (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | bi ya min, ez wisa nafikirim, dibe ku tu rast bibêjî, lê …; em çi bikin?, em biçin …, tu çi dibêjî?, pêşî em … binêrin (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | ez xemgîn im, ji ber ku …, ez ê bêriya … bikim, em ê … biaxivin; min ezmûn derbas kir, çi xweş e, pîroz be, tu heqdar î (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | ez li xaniyekî … digerim, divê … ne … be, heke … be, dê çêtir be; kengî dikarim … bibînim?, depozîto çiqas e?, ma … di nav kirêyê de ne? (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | ez li xaniyekî … digerim, divê … ne … be, heke … be, dê çêtir be; kengî dikarim … bibînim?, depozîto çiqas e?, ma … di nav kirêyê de ne? (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | ez dixwazim … bişînim, çiqas dem digire?, nêzîkî …; min … winda kir, divê ez çi bikim?, pêşî divê hûn biçin … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | ji min re biçûk in, ez dikarim … biguherînim?, fîşa we heye?; xwarina min sar e, hûn dikarin yeke din bînin?, em lêborînê dixwazin (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | rojê çend caran bixwim?, piştî xwarinê, dibe ku xewê bîne; tenduristtir bijîm, min dest pê kir ku …, divê ez … kêm bikim (uyarlama) | taslak (needs_native_review) |
@@ -488,7 +488,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | … gitmeyi düşünüyoruz, trenden daha ucuz ama daha yavaş, kalacağız; gönderebilir misiniz?, olmazsa (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | bence, öyle düşünmüyorum, belki haklısın ama …; ne yapalım?, … gitsek nasıl olur?, önce … bakalım (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | üzgünüm çünkü …, -I özleyeceğim, konuşacağız; sınavı geçtim, ne güzel, sevindim, tebrikler, hak ettin (sıfırdan) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | … arıyorum, olmamalı, -sa daha iyi olur; ne zaman görebilirim?, depozito ne kadar?, kiraya dahil mi? (sıfırdan) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | … arıyorum, olmamalı, -sa daha iyi olur; ne zaman görebilirim?, depozito ne kadar?, kiraya dahil mi? (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | … göndermek istiyorum, ne kadar sürer?, yaklaşık; … kaybettim, ne yapmam gerekiyor?, önce … gitmeniz gerekiyor (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | bana küçük geldi, değiştirebilir miyim?, fişiniz var mı?; yemeğim soğuk, getirebilir misiniz?, özür dileriz (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | günde kaç kez almalıyım?, yemekten sonra, uyku yapabilir; daha sağlıklı yaşamak, yürümeye başladım, azaltmam gerekiyor (sıfırdan) | taslak (needs_native_review) |
@@ -543,7 +543,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | بیر لەوە دەکەینەوە بچین …، لە شەمەندەفەر هەرزانترە، دەمێنینەوە؛ دەتوانن … بنێرن؟، ئەگەر نەبێت (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | بە بڕوای من، من وا بیر ناکەمەوە، لەوانەیە ڕاست بکەیت؛ چی بکەین؟، بچین بۆ …، چی دەڵێیت؟، با سەرەتا … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | خەمبارم، چونکە …، بیری … دەکەم، قسە دەکەین؛ دەرچووم، چەند خۆشە، دڵخۆش بووم، پیرۆزە (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | بەدوای شوقەیەکدا دەگەڕێم، نابێت … بێت، ئەگەر … بێت باشترە؛ کەی دەتوانم … ببینم؟، بارمتەکە چەندە؟، ئایا … لەناو کرێکەدایە؟ (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | بەدوای شوقەیەکدا دەگەڕێم، نابێت … بێت، ئەگەر … بێت باشترە؛ کەی دەتوانم … ببینم؟، بارمتەکە چەندە؟، ئایا … لەناو کرێکەدایە؟ (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | دەمەوێت … بنێرم، چەند دەخایەنێت؟، نزیکەی …؛ …م ون کرد، دەبێت چی بکەم؟، سەرەتا دەبێت بچن … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | بۆم بچووکن، دەتوانم بیانگۆڕم؟، پسوولەکەتان پێیە؟؛ خواردنەکەم ساردە، دەتوانن یەکێکی تر بهێنن؟، ببورن (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | ڕۆژی چەند جار بخۆم؟، دوای نان خواردن، خەوت بهێنێت؛ تەندروستتر بژیم، دەستم کرد بە …، کەم بکەمەوە (uyarlama) | taslak (needs_native_review) |
@@ -596,7 +596,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | نُفَكِّرُ فِي الذَّهَابِ …، أَرْخَصُ مِنَ الْقِطَارِ، أَبْطَأُ، سَنَبْقَى؛ هَلْ يُمْكِنُكُمْ أَنْ …؟، وَإِلَّا (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | فِي رَأْيِي، لَا أَظُنُّ ذٰلِكَ، رُبَّمَا أَنْتَ عَلَى حَقٍّ؛ مَاذَا نَفْعَلُ؟، مَا رَأْيُكَ أَنْ …؟، لِنَنْظُرْ أَوَّلًا (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | أَنَا حَزِينٌ لِأَنَّ …، سَأَشْتَاقُ إِلَى …، سَنَتَحَدَّثُ؛ نَجَحْتُ، مَا أَجْمَلَ هٰذَا!، فَرِحْتُ، مَبْرُوكٌ (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | أَبْحَثُ عَنْ شَقَّةٍ، يَجِبُ أَلَّا يَكُونَ …، سَيَكُونُ أَفْضَلَ إِذَا …؛ مَتَى يُمْكِنُنِي …؟، كَمِ التَّأْمِينُ؟، هَلْ … مَشْمُولَانِ؟ (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | أَبْحَثُ عَنْ شَقَّةٍ، يَجِبُ أَلَّا يَكُونَ …، سَيَكُونُ أَفْضَلَ إِذَا …؛ مَتَى يُمْكِنُنِي …؟، كَمِ التَّأْمِينُ؟، هَلْ … مَشْمُولَانِ؟ (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | أُرِيدُ أَنْ أُرْسِلَ …، كَمْ يَسْتَغْرِقُ؟، حَوَالَيْ …؛ أَضَعْتُ …، مَاذَا يَجِبُ أَنْ أَفْعَلَ؟، أَوَّلًا يَجِبُ أَنْ … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | صَغِيرٌ عَلَيَّ، هَلْ يُمْكِنُنِي أَنْ أُبَدِّلَهُ؟، هَلْ مَعَكَ الْإِيصَالُ؟؛ طَعَامِي بَارِدٌ، تُحْضِرُوا وَاحِدًا آخَرَ، نَعْتَذِرُ (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | كَمْ مَرَّةً فِي الْيَوْمِ؟، بَعْدَ الْأَكْلِ، قَدْ يُسَبِّبُ النُّعَاسَ؛ بِشَكْلٍ صِحِّيٍّ أَكْثَرَ، بَدَأْتُ أَمْشِي، أُقَلِّلَ مِنْ (uyarlama) | taslak (needs_native_review) |
@@ -649,7 +649,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | به فکر رفتن به … هستیم، از قطار ارزان‌تر، کندتر، می‌مانیم؛ می‌توانید … بفرستید؟، اگر نشد (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | به نظر من، این‌طور فکر نمی‌کنم، شاید حق با تو باشد؛ چه کار کنیم؟، به … برویم، نظرت چیست؟، اول … ببینیم (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | ناراحتم، چون …، دلم برای … تنگ می‌شود، حرف می‌زنیم؛ قبول شدم، چه خوب، خوشحال شدم، تبریک می‌گویم (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | دنبال آپارتمان می‌گردم، نباید … باشد، اگر … باشد بهتر است؛ کی می‌توانم … ببینم؟، ودیعه چقدر است؟، آیا … حساب شده است؟ (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | دنبال آپارتمان می‌گردم، نباید … باشد، اگر … باشد بهتر است؛ کی می‌توانم … ببینم؟، ودیعه چقدر است؟، آیا … حساب شده است؟ (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | می‌خواهم … بفرستم، چقدر طول می‌کشد؟، حدود …؛ … را گم کردم، باید چه کار کنم؟، اول باید … بروید (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | برایم کوچک است، می‌توانم عوضشان کنم؟، رسیدش را دارید؟؛ غذایم سرد است، یکی دیگر بیاورید، عذر می‌خواهیم (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | روزی چند بار باید بخورم؟، بعد از غذا، خواب‌آلود؛ سالم‌تر زندگی کنم، شروع کرده‌ام …، کم کنم (uyarlama) | taslak (needs_native_review) |
@@ -701,7 +701,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | … gitmeyi düşünüyoruz, trenden daha ucuz ama daha yavaş, kalacağız; gönderebilir misiniz?, olmazsa (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | bence, öyle düşünmüyorum, belki haklısın ama …; ne yapalım?, … gitsek nasıl olur?, önce … bakalım (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | üzgünüm çünkü …, -I özleyeceğim, konuşacağız; sınavı geçtim, ne güzel, sevindim, tebrikler, hak ettin (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | … arıyorum, olmamalı, -sa daha iyi olur; ne zaman görebilirim?, depozito ne kadar?, kiraya dahil mi? (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | … arıyorum, olmamalı, -sa daha iyi olur; ne zaman görebilirim?, depozito ne kadar?, kiraya dahil mi? (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | … göndermek istiyorum, ne kadar sürer?, yaklaşık; … kaybettim, ne yapmam gerekiyor?, önce … gitmeniz gerekiyor (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | bana küçük geldi, değiştirebilir miyim?, fişiniz var mı?; yemeğim soğuk, getirebilir misiniz?, özür dileriz (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | günde kaç kez almalıyım?, yemekten sonra, uyku yapabilir; daha sağlıklı yaşamak, yürümeye başladım, azaltmam gerekiyor (uyarlama) | taslak (needs_native_review) |
@@ -753,7 +753,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | … gitmeyi düşünüyoruz, trenden daha ucuz ama daha yavaş, kalacağız; gönderebilir misiniz?, olmazsa (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | bence, öyle düşünmüyorum, belki haklısın ama …; ne yapalım?, … gitsek nasıl olur?, önce … bakalım (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | üzgünüm çünkü …, -I özleyeceğim, konuşacağız; sınavı geçtim, ne güzel, sevindim, tebrikler, hak ettin (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | … arıyorum, olmamalı, -sa daha iyi olur; ne zaman görebilirim?, depozito ne kadar?, kiraya dahil mi? (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | … arıyorum, olmamalı, -sa daha iyi olur; ne zaman görebilirim?, depozito ne kadar?, kiraya dahil mi? (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | … göndermek istiyorum, ne kadar sürer?, yaklaşık; … kaybettim, ne yapmam gerekiyor?, önce … gitmeniz gerekiyor (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | bana küçük geldi, değiştirebilir miyim?, fişiniz var mı?; yemeğim soğuk, getirebilir misiniz?, özür dileriz (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | günde kaç kez almalıyım?, yemekten sonra, uyku yapabilir; daha sağlıklı yaşamak, yürümeye başladım, azaltmam gerekiyor (uyarlama) | taslak (needs_native_review) |
@@ -804,7 +804,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | بیر لەوە دەکەینەوە بچین …، لە شەمەندەفەر هەرزانترە، دەمێنینەوە؛ دەتوانن … بنێرن؟، ئەگەر نەبێت (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | بە بڕوای من، من وا بیر ناکەمەوە، لەوانەیە ڕاست بکەیت؛ چی بکەین؟، بچین بۆ …، چی دەڵێیت؟، با سەرەتا … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | خەمبارم، چونکە …، بیری … دەکەم، قسە دەکەین؛ دەرچووم، چەند خۆشە، دڵخۆش بووم، پیرۆزە (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | بەدوای شوقەیەکدا دەگەڕێم، نابێت … بێت، ئەگەر … بێت باشترە؛ کەی دەتوانم … ببینم؟، بارمتەکە چەندە؟، ئایا … لەناو کرێکەدایە؟ (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | بەدوای شوقەیەکدا دەگەڕێم، نابێت … بێت، ئەگەر … بێت باشترە؛ کەی دەتوانم … ببینم؟، بارمتەکە چەندە؟، ئایا … لەناو کرێکەدایە؟ (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | دەمەوێت … بنێرم، چەند دەخایەنێت؟، نزیکەی …؛ …م ون کرد، دەبێت چی بکەم؟، سەرەتا دەبێت بچن … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | بۆم بچووکن، دەتوانم بیانگۆڕم؟، پسوولەکەتان پێیە؟؛ خواردنەکەم ساردە، دەتوانن یەکێکی تر بهێنن؟، ببورن (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | ڕۆژی چەند جار بخۆم؟، دوای نان خواردن، خەوت بهێنێت؛ تەندروستتر بژیم، دەستم کرد بە …، کەم بکەمەوە (uyarlama) | taslak (needs_native_review) |
@@ -854,7 +854,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | em difikirin ku biçin …, ji trênê erzantir e, lê hêdîtir e, em ê … bimînin; Hûn dikarin … bişînin?, heke nebe (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | bi ya min, ez wisa nafikirim, dibe ku tu rast bibêjî, lê …; em çi bikin?, em biçin …, tu çi dibêjî?, pêşî em … binêrin (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | ez xemgîn im, ji ber ku …, ez ê bêriya … bikim, em ê … biaxivin; min ezmûn derbas kir, çi xweş e, pîroz be, tu heqdar î (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | ez li xaniyekî … digerim, divê … ne … be, heke … be, dê çêtir be; kengî dikarim … bibînim?, depozîto çiqas e?, ma … di nav kirêyê de ne? (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | ez li xaniyekî … digerim, divê … ne … be, heke … be, dê çêtir be; kengî dikarim … bibînim?, depozîto çiqas e?, ma … di nav kirêyê de ne? (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | ez dixwazim … bişînim, çiqas dem digire?, nêzîkî …; min … winda kir, divê ez çi bikim?, pêşî divê hûn biçin … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | ji min re biçûk in, ez dikarim … biguherînim?, fîşa we heye?; xwarina min sar e, hûn dikarin yeke din bînin?, em lêborînê dixwazin (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | rojê çend caran bixwim?, piştî xwarinê, dibe ku xewê bîne; tenduristtir bijîm, min dest pê kir ku …, divê ez … kêm bikim (uyarlama) | taslak (needs_native_review) |
@@ -905,7 +905,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | we are thinking of going …, cheaper than the train, but slower, we will stay; Could you send someone?, If not, I would like … (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | I think …, I don't think so, maybe you're right, but …; What shall we do?, How about going …?, let's … first (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | I'm a bit sad, because …, I'll miss …, we will talk; I passed the exam, How wonderful!, Congratulations, you deserved it (sıfırdan) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | I'm looking for a flat, shouldn't be too high, it would be better if …; When can I see …?, How much is the deposit?, Are … included? (sıfırdan) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | I'm looking for a flat, shouldn't be too high, it would be better if …; When can I see …?, How much is the deposit?, Are … included? (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | I'd like to send …, How long does it take?, about …; I've lost my …, What do I need to do?, First you need to … (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | they're too small for me, Can I exchange them?, Do you have the receipt?; My food is cold, Could you bring another one?, We're sorry (sıfırdan) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | How many times a day should I take …?, after meals, may make you sleepy; live more healthily, I've started walking, cut down on sugar (sıfırdan) | taslak (needs_native_review) |
@@ -948,7 +948,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | we are thinking of going …, cheaper than the train, but slower, we will stay; Could you send someone?, If not, I would like … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | I think …, I don't think so, maybe you're right, but …; What shall we do?, How about going …?, let's … first (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | I'm a bit sad, because …, I'll miss …, we will talk; I passed the exam, How wonderful!, Congratulations, you deserved it (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | I'm looking for a flat, shouldn't be too high, it would be better if …; When can I see …?, How much is the deposit?, Are … included? (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | I'm looking for a flat, shouldn't be too high, it would be better if …; When can I see …?, How much is the deposit?, Are … included? (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | I'd like to send …, How long does it take?, about …; I've lost my …, What do I need to do?, First you need to … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | they're too small for me, Can I exchange them?, Do you have the receipt?; My food is cold, Could you bring another one?, We're sorry (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | How many times a day should I take …?, after meals, may make you sleepy; live more healthily, I've started walking, cut down on sugar (uyarlama) | taslak (needs_native_review) |
@@ -991,7 +991,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | we are thinking of going …, cheaper than the train, but slower, we will stay; Could you send someone?, If not, I would like … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | I think …, I don't think so, maybe you're right, but …; What shall we do?, How about going …?, let's … first (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | I'm a bit sad, because …, I'll miss …, we will talk; I passed the exam, How wonderful!, Congratulations, you deserved it (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | I'm looking for a flat, shouldn't be too high, it would be better if …; When can I see …?, How much is the deposit?, Are … included? (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | I'm looking for a flat, shouldn't be too high, it would be better if …; When can I see …?, How much is the deposit?, Are … included? (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | I'd like to send …, How long does it take?, about …; I've lost my …, What do I need to do?, First you need to … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | they're too small for me, Can I exchange them?, Do you have the receipt?; My food is cold, Could you bring another one?, We're sorry (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | How many times a day should I take …?, after meals, may make you sleepy; live more healthily, I've started walking, cut down on sugar (uyarlama) | taslak (needs_native_review) |
@@ -1034,7 +1034,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | we are thinking of going …, cheaper than the train, but slower, we will stay; Could you send someone?, If not, I would like … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | I think …, I don't think so, maybe you're right, but …; What shall we do?, How about going …?, let's … first (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | I'm a bit sad, because …, I'll miss …, we will talk; I passed the exam, How wonderful!, Congratulations, you deserved it (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | I'm looking for a flat, shouldn't be too high, it would be better if …; When can I see …?, How much is the deposit?, Are … included? (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | I'm looking for a flat, shouldn't be too high, it would be better if …; When can I see …?, How much is the deposit?, Are … included? (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | I'd like to send …, How long does it take?, about …; I've lost my …, What do I need to do?, First you need to … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | they're too small for me, Can I exchange them?, Do you have the receipt?; My food is cold, Could you bring another one?, We're sorry (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | How many times a day should I take …?, after meals, may make you sleepy; live more healthily, I've started walking, cut down on sugar (uyarlama) | taslak (needs_native_review) |
@@ -1075,7 +1075,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | … gitmeyi düşünüyoruz, trenden daha ucuz ama daha yavaş, kalacağız; gönderebilir misiniz?, olmazsa (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | bence, öyle düşünmüyorum, belki haklısın ama …; ne yapalım?, … gitsek nasıl olur?, önce … bakalım (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | üzgünüm çünkü …, -I özleyeceğim, konuşacağız; sınavı geçtim, ne güzel, sevindim, tebrikler, hak ettin (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | … arıyorum, olmamalı, -sa daha iyi olur; ne zaman görebilirim?, depozito ne kadar?, kiraya dahil mi? (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | … arıyorum, olmamalı, -sa daha iyi olur; ne zaman görebilirim?, depozito ne kadar?, kiraya dahil mi? (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | … göndermek istiyorum, ne kadar sürer?, yaklaşık; … kaybettim, ne yapmam gerekiyor?, önce … gitmeniz gerekiyor (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | bana küçük geldi, değiştirebilir miyim?, fişiniz var mı?; yemeğim soğuk, getirebilir misiniz?, özür dileriz (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | günde kaç kez almalıyım?, yemekten sonra, uyku yapabilir; daha sağlıklı yaşamak, yürümeye başladım, azaltmam gerekiyor (uyarlama) | taslak (needs_native_review) |
@@ -1116,7 +1116,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | نُفَكِّرُ فِي الذَّهَابِ …، أَرْخَصُ مِنَ الْقِطَارِ، أَبْطَأُ، سَنَبْقَى؛ هَلْ يُمْكِنُكُمْ أَنْ …؟، وَإِلَّا (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | فِي رَأْيِي، لَا أَظُنُّ ذٰلِكَ، رُبَّمَا أَنْتَ عَلَى حَقٍّ؛ مَاذَا نَفْعَلُ؟، مَا رَأْيُكَ أَنْ …؟، لِنَنْظُرْ أَوَّلًا (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | أَنَا حَزِينٌ لِأَنَّ …، سَأَشْتَاقُ إِلَى …، سَنَتَحَدَّثُ؛ نَجَحْتُ، مَا أَجْمَلَ هٰذَا!، فَرِحْتُ، مَبْرُوكٌ (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | أَبْحَثُ عَنْ شَقَّةٍ، يَجِبُ أَلَّا يَكُونَ …، سَيَكُونُ أَفْضَلَ إِذَا …؛ مَتَى يُمْكِنُنِي …؟، كَمِ التَّأْمِينُ؟، هَلْ … مَشْمُولَانِ؟ (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | أَبْحَثُ عَنْ شَقَّةٍ، يَجِبُ أَلَّا يَكُونَ …، سَيَكُونُ أَفْضَلَ إِذَا …؛ مَتَى يُمْكِنُنِي …؟، كَمِ التَّأْمِينُ؟، هَلْ … مَشْمُولَانِ؟ (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | أُرِيدُ أَنْ أُرْسِلَ …، كَمْ يَسْتَغْرِقُ؟، حَوَالَيْ …؛ أَضَعْتُ …، مَاذَا يَجِبُ أَنْ أَفْعَلَ؟، أَوَّلًا يَجِبُ أَنْ … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | صَغِيرٌ عَلَيَّ، هَلْ يُمْكِنُنِي أَنْ أُبَدِّلَهُ؟، هَلْ مَعَكَ الْإِيصَالُ؟؛ طَعَامِي بَارِدٌ، تُحْضِرُوا وَاحِدًا آخَرَ، نَعْتَذِرُ (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | كَمْ مَرَّةً فِي الْيَوْمِ؟، بَعْدَ الْأَكْلِ، قَدْ يُسَبِّبُ النُّعَاسَ؛ بِشَكْلٍ صِحِّيٍّ أَكْثَرَ، بَدَأْتُ أَمْشِي، أُقَلِّلَ مِنْ (uyarlama) | taslak (needs_native_review) |
@@ -1157,7 +1157,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | em difikirin ku biçin …, ji trênê erzantir e, lê hêdîtir e, em ê … bimînin; Hûn dikarin … bişînin?, heke nebe (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | bi ya min, ez wisa nafikirim, dibe ku tu rast bibêjî, lê …; em çi bikin?, em biçin …, tu çi dibêjî?, pêşî em … binêrin (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | ez xemgîn im, ji ber ku …, ez ê bêriya … bikim, em ê … biaxivin; min ezmûn derbas kir, çi xweş e, pîroz be, tu heqdar î (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | ez li xaniyekî … digerim, divê … ne … be, heke … be, dê çêtir be; kengî dikarim … bibînim?, depozîto çiqas e?, ma … di nav kirêyê de ne? (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | ez li xaniyekî … digerim, divê … ne … be, heke … be, dê çêtir be; kengî dikarim … bibînim?, depozîto çiqas e?, ma … di nav kirêyê de ne? (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | ez dixwazim … bişînim, çiqas dem digire?, nêzîkî …; min … winda kir, divê ez çi bikim?, pêşî divê hûn biçin … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | ji min re biçûk in, ez dikarim … biguherînim?, fîşa we heye?; xwarina min sar e, hûn dikarin yeke din bînin?, em lêborînê dixwazin (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | rojê çend caran bixwim?, piştî xwarinê, dibe ku xewê bîne; tenduristtir bijîm, min dest pê kir ku …, divê ez … kêm bikim (uyarlama) | taslak (needs_native_review) |
@@ -1198,7 +1198,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | نُفَكِّرُ فِي الذَّهَابِ …، أَرْخَصُ مِنَ الْقِطَارِ، أَبْطَأُ، سَنَبْقَى؛ هَلْ يُمْكِنُكُمْ أَنْ …؟، وَإِلَّا (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | فِي رَأْيِي، لَا أَظُنُّ ذٰلِكَ، رُبَّمَا أَنْتَ عَلَى حَقٍّ؛ مَاذَا نَفْعَلُ؟، مَا رَأْيُكَ أَنْ …؟، لِنَنْظُرْ أَوَّلًا (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | أَنَا حَزِينٌ لِأَنَّ …، سَأَشْتَاقُ إِلَى …، سَنَتَحَدَّثُ؛ نَجَحْتُ، مَا أَجْمَلَ هٰذَا!، فَرِحْتُ، مَبْرُوكٌ (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | أَبْحَثُ عَنْ شَقَّةٍ، يَجِبُ أَلَّا يَكُونَ …، سَيَكُونُ أَفْضَلَ إِذَا …؛ مَتَى يُمْكِنُنِي …؟، كَمِ التَّأْمِينُ؟، هَلْ … مَشْمُولَانِ؟ (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | أَبْحَثُ عَنْ شَقَّةٍ، يَجِبُ أَلَّا يَكُونَ …، سَيَكُونُ أَفْضَلَ إِذَا …؛ مَتَى يُمْكِنُنِي …؟، كَمِ التَّأْمِينُ؟، هَلْ … مَشْمُولَانِ؟ (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | أُرِيدُ أَنْ أُرْسِلَ …، كَمْ يَسْتَغْرِقُ؟، حَوَالَيْ …؛ أَضَعْتُ …، مَاذَا يَجِبُ أَنْ أَفْعَلَ؟، أَوَّلًا يَجِبُ أَنْ … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | صَغِيرٌ عَلَيَّ، هَلْ يُمْكِنُنِي أَنْ أُبَدِّلَهُ؟، هَلْ مَعَكَ الْإِيصَالُ؟؛ طَعَامِي بَارِدٌ، تُحْضِرُوا وَاحِدًا آخَرَ، نَعْتَذِرُ (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | كَمْ مَرَّةً فِي الْيَوْمِ؟، بَعْدَ الْأَكْلِ، قَدْ يُسَبِّبُ النُّعَاسَ؛ بِشَكْلٍ صِحِّيٍّ أَكْثَرَ، بَدَأْتُ أَمْشِي، أُقَلِّلَ مِنْ (uyarlama) | taslak (needs_native_review) |
@@ -1239,7 +1239,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | em difikirin ku biçin …, ji trênê erzantir e, lê hêdîtir e, em ê … bimînin; Hûn dikarin … bişînin?, heke nebe (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | bi ya min, ez wisa nafikirim, dibe ku tu rast bibêjî, lê …; em çi bikin?, em biçin …, tu çi dibêjî?, pêşî em … binêrin (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | ez xemgîn im, ji ber ku …, ez ê bêriya … bikim, em ê … biaxivin; min ezmûn derbas kir, çi xweş e, pîroz be, tu heqdar î (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | ez li xaniyekî … digerim, divê … ne … be, heke … be, dê çêtir be; kengî dikarim … bibînim?, depozîto çiqas e?, ma … di nav kirêyê de ne? (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | ez li xaniyekî … digerim, divê … ne … be, heke … be, dê çêtir be; kengî dikarim … bibînim?, depozîto çiqas e?, ma … di nav kirêyê de ne? (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | ez dixwazim … bişînim, çiqas dem digire?, nêzîkî …; min … winda kir, divê ez çi bikim?, pêşî divê hûn biçin … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | ji min re biçûk in, ez dikarim … biguherînim?, fîşa we heye?; xwarina min sar e, hûn dikarin yeke din bînin?, em lêborînê dixwazin (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | rojê çend caran bixwim?, piştî xwarinê, dibe ku xewê bîne; tenduristtir bijîm, min dest pê kir ku …, divê ez … kêm bikim (uyarlama) | taslak (needs_native_review) |
@@ -1280,7 +1280,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | به فکر رفتن به … هستیم، از قطار ارزان‌تر، کندتر، می‌مانیم؛ می‌توانید … بفرستید؟، اگر نشد (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | به نظر من، این‌طور فکر نمی‌کنم، شاید حق با تو باشد؛ چه کار کنیم؟، به … برویم، نظرت چیست؟، اول … ببینیم (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | ناراحتم، چون …، دلم برای … تنگ می‌شود، حرف می‌زنیم؛ قبول شدم، چه خوب، خوشحال شدم، تبریک می‌گویم (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | دنبال آپارتمان می‌گردم، نباید … باشد، اگر … باشد بهتر است؛ کی می‌توانم … ببینم؟، ودیعه چقدر است؟، آیا … حساب شده است؟ (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | دنبال آپارتمان می‌گردم، نباید … باشد، اگر … باشد بهتر است؛ کی می‌توانم … ببینم؟، ودیعه چقدر است؟، آیا … حساب شده است؟ (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | می‌خواهم … بفرستم، چقدر طول می‌کشد؟، حدود …؛ … را گم کردم، باید چه کار کنم؟، اول باید … بروید (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | برایم کوچک است، می‌توانم عوضشان کنم؟، رسیدش را دارید؟؛ غذایم سرد است، یکی دیگر بیاورید، عذر می‌خواهیم (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | روزی چند بار باید بخورم؟، بعد از غذا، خواب‌آلود؛ سالم‌تر زندگی کنم، شروع کرده‌ام …، کم کنم (uyarlama) | taslak (needs_native_review) |
@@ -1322,7 +1322,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | بیر لەوە دەکەینەوە بچین …، لە شەمەندەفەر هەرزانترە، دەمێنینەوە؛ دەتوانن … بنێرن؟، ئەگەر نەبێت (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | بە بڕوای من، من وا بیر ناکەمەوە، لەوانەیە ڕاست بکەیت؛ چی بکەین؟، بچین بۆ …، چی دەڵێیت؟، با سەرەتا … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | خەمبارم، چونکە …، بیری … دەکەم، قسە دەکەین؛ دەرچووم، چەند خۆشە، دڵخۆش بووم، پیرۆزە (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | بەدوای شوقەیەکدا دەگەڕێم، نابێت … بێت، ئەگەر … بێت باشترە؛ کەی دەتوانم … ببینم؟، بارمتەکە چەندە؟، ئایا … لەناو کرێکەدایە؟ (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | بەدوای شوقەیەکدا دەگەڕێم، نابێت … بێت، ئەگەر … بێت باشترە؛ کەی دەتوانم … ببینم؟، بارمتەکە چەندە؟، ئایا … لەناو کرێکەدایە؟ (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | دەمەوێت … بنێرم، چەند دەخایەنێت؟، نزیکەی …؛ …م ون کرد، دەبێت چی بکەم؟، سەرەتا دەبێت بچن … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | بۆم بچووکن، دەتوانم بیانگۆڕم؟، پسوولەکەتان پێیە؟؛ خواردنەکەم ساردە، دەتوانن یەکێکی تر بهێنن؟، ببورن (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | ڕۆژی چەند جار بخۆم؟، دوای نان خواردن، خەوت بهێنێت؛ تەندروستتر بژیم، دەستم کرد بە …، کەم بکەمەوە (uyarlama) | taslak (needs_native_review) |
@@ -1363,7 +1363,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | نُفَكِّرُ فِي الذَّهَابِ …، أَرْخَصُ مِنَ الْقِطَارِ، أَبْطَأُ، سَنَبْقَى؛ هَلْ يُمْكِنُكُمْ أَنْ …؟، وَإِلَّا (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | فِي رَأْيِي، لَا أَظُنُّ ذٰلِكَ، رُبَّمَا أَنْتَ عَلَى حَقٍّ؛ مَاذَا نَفْعَلُ؟، مَا رَأْيُكَ أَنْ …؟، لِنَنْظُرْ أَوَّلًا (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | أَنَا حَزِينٌ لِأَنَّ …، سَأَشْتَاقُ إِلَى …، سَنَتَحَدَّثُ؛ نَجَحْتُ، مَا أَجْمَلَ هٰذَا!، فَرِحْتُ، مَبْرُوكٌ (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | أَبْحَثُ عَنْ شَقَّةٍ، يَجِبُ أَلَّا يَكُونَ …، سَيَكُونُ أَفْضَلَ إِذَا …؛ مَتَى يُمْكِنُنِي …؟، كَمِ التَّأْمِينُ؟، هَلْ … مَشْمُولَانِ؟ (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | أَبْحَثُ عَنْ شَقَّةٍ، يَجِبُ أَلَّا يَكُونَ …، سَيَكُونُ أَفْضَلَ إِذَا …؛ مَتَى يُمْكِنُنِي …؟، كَمِ التَّأْمِينُ؟، هَلْ … مَشْمُولَانِ؟ (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | أُرِيدُ أَنْ أُرْسِلَ …، كَمْ يَسْتَغْرِقُ؟، حَوَالَيْ …؛ أَضَعْتُ …، مَاذَا يَجِبُ أَنْ أَفْعَلَ؟، أَوَّلًا يَجِبُ أَنْ … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | صَغِيرٌ عَلَيَّ، هَلْ يُمْكِنُنِي أَنْ أُبَدِّلَهُ؟، هَلْ مَعَكَ الْإِيصَالُ؟؛ طَعَامِي بَارِدٌ، تُحْضِرُوا وَاحِدًا آخَرَ، نَعْتَذِرُ (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | كَمْ مَرَّةً فِي الْيَوْمِ؟، بَعْدَ الْأَكْلِ، قَدْ يُسَبِّبُ النُّعَاسَ؛ بِشَكْلٍ صِحِّيٍّ أَكْثَرَ، بَدَأْتُ أَمْشِي، أُقَلِّلَ مِنْ (uyarlama) | taslak (needs_native_review) |
@@ -1404,7 +1404,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | به فکر رفتن به … هستیم، از قطار ارزان‌تر، کندتر، می‌مانیم؛ می‌توانید … بفرستید؟، اگر نشد (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | به نظر من، این‌طور فکر نمی‌کنم، شاید حق با تو باشد؛ چه کار کنیم؟، به … برویم، نظرت چیست؟، اول … ببینیم (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | ناراحتم، چون …، دلم برای … تنگ می‌شود، حرف می‌زنیم؛ قبول شدم، چه خوب، خوشحال شدم، تبریک می‌گویم (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | دنبال آپارتمان می‌گردم، نباید … باشد، اگر … باشد بهتر است؛ کی می‌توانم … ببینم؟، ودیعه چقدر است؟، آیا … حساب شده است؟ (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | دنبال آپارتمان می‌گردم، نباید … باشد، اگر … باشد بهتر است؛ کی می‌توانم … ببینم؟، ودیعه چقدر است؟، آیا … حساب شده است؟ (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | می‌خواهم … بفرستم، چقدر طول می‌کشد؟، حدود …؛ … را گم کردم، باید چه کار کنم؟، اول باید … بروید (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | برایم کوچک است، می‌توانم عوضشان کنم؟، رسیدش را دارید؟؛ غذایم سرد است، یکی دیگر بیاورید، عذر می‌خواهیم (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | روزی چند بار باید بخورم؟، بعد از غذا، خواب‌آلود؛ سالم‌تر زندگی کنم، شروع کرده‌ام …، کم کنم (uyarlama) | taslak (needs_native_review) |
@@ -1445,7 +1445,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | به فکر رفتن به … هستیم، از قطار ارزان‌تر، کندتر، می‌مانیم؛ می‌توانید … بفرستید؟، اگر نشد (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | به نظر من، این‌طور فکر نمی‌کنم، شاید حق با تو باشد؛ چه کار کنیم؟، به … برویم، نظرت چیست؟، اول … ببینیم (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | ناراحتم، چون …، دلم برای … تنگ می‌شود، حرف می‌زنیم؛ قبول شدم، چه خوب، خوشحال شدم، تبریک می‌گویم (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | دنبال آپارتمان می‌گردم، نباید … باشد، اگر … باشد بهتر است؛ کی می‌توانم … ببینم؟، ودیعه چقدر است؟، آیا … حساب شده است؟ (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | دنبال آپارتمان می‌گردم، نباید … باشد، اگر … باشد بهتر است؛ کی می‌توانم … ببینم؟، ودیعه چقدر است؟، آیا … حساب شده است؟ (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | می‌خواهم … بفرستم، چقدر طول می‌کشد؟، حدود …؛ … را گم کردم، باید چه کار کنم؟، اول باید … بروید (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | برایم کوچک است، می‌توانم عوضشان کنم؟، رسیدش را دارید؟؛ غذایم سرد است، یکی دیگر بیاورید، عذر می‌خواهیم (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | روزی چند بار باید بخورم؟، بعد از غذا، خواب‌آلود؛ سالم‌تر زندگی کنم، شروع کرده‌ام …، کم کنم (uyarlama) | taslak (needs_native_review) |
@@ -1487,7 +1487,7 @@ Dilbilgisi konuları ayrıca şu düzeni izler: ana dilde açıklama → kural �
 | | B1 ünite 3 · Seyahat (2 ders) | بیر لەوە دەکەینەوە بچین …، لە شەمەندەفەر هەرزانترە، دەمێنینەوە؛ دەتوانن … بنێرن؟، ئەگەر نەبێت (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 4 · Fikirler (2 ders) | بە بڕوای من، من وا بیر ناکەمەوە، لەوانەیە ڕاست بکەیت؛ چی بکەین؟، بچین بۆ …، چی دەڵێیت؟، با سەرەتا … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 5 · Duygular (2 ders) | خەمبارم، چونکە …، بیری … دەکەم، قسە دەکەین؛ دەرچووم، چەند خۆشە، دڵخۆش بووم، پیرۆزە (uyarlama) | taslak (needs_native_review) |
-| | B1 ünite 6 · Ev kiralamak (2 ders) | بەدوای شوقەیەکدا دەگەڕێم، نابێت … بێت، ئەگەر … بێت باشترە؛ کەی دەتوانم … ببینم؟، بارمتەکە چەندە؟، ئایا … لەناو کرێکەدایە؟ (uyarlama) | taslak (needs_native_review) |
+| | B1 ünite 6 · Ev arama ve ev sahibi (2 ders) | بەدوای شوقەیەکدا دەگەڕێم، نابێت … بێت، ئەگەر … بێت باشترە؛ کەی دەتوانم … ببینم؟، بارمتەکە چەندە؟، ئایا … لەناو کرێکەدایە؟ (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 7 · Resmî işler (2 ders) | دەمەوێت … بنێرم، چەند دەخایەنێت؟، نزیکەی …؛ …م ون کرد، دەبێت چی بکەم؟، سەرەتا دەبێت بچن … (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 8 · Şikâyet ve iade (2 ders) | بۆم بچووکن، دەتوانم بیانگۆڕم؟، پسوولەکەتان پێیە؟؛ خواردنەکەم ساردە، دەتوانن یەکێکی تر بهێنن؟، ببورن (uyarlama) | taslak (needs_native_review) |
 | | B1 ünite 9 · Sağlıklı yaşam (2 ders) | ڕۆژی چەند جار بخۆم؟، دوای نان خواردن، خەوت بهێنێت؛ تەندروستتر بژیم، دەستم کرد بە …، کەم بکەمەوە (uyarlama) | taslak (needs_native_review) |

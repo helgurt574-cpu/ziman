@@ -25,22 +25,31 @@ const SONORITY: Record<string, number> = {
   m: 3, n: 3, l: 4, 'ł': 4, r: 4, 'ř': 4, w: 5, y: 5,
 };
 const son = (c: string) => SONORITY[c] ?? 1;
-const GLIDE_ONSET = new Set(['r', 'w', 'y']);
+// y ile başlayan ikili başlangıç (ژیان) i alır: jiyan, piyaw
+const GLIDE_ONSET = new Set(['r', 'w']);
 
 type Ph = { t: 'C' | 'V'; v: string };
 
 function phonemes(word: string): Ph[] {
   const w = word.replace(/[‌ـ]/g, '').replace(/[ً-ْ]/g, '');
   const raw: Array<{ t: 'C' | 'V' | 'W' | 'Y'; v: string }> = [];
+  let carrier = false;
   for (let i = 0; i < w.length; i++) {
     const ch = w[i];
     if (ch === 'و') {
       if (w[i + 1] === 'و') { raw.push({ t: 'V', v: 'û' }); i++; continue; }
       raw.push({ t: 'W', v: '' }); continue;
     }
-    if (ch === 'ی' || ch === 'ي' || ch === 'ى') { raw.push({ t: 'Y', v: '' }); continue; }
+    if (ch === 'ی' || ch === 'ي' || ch === 'ى') {
+      // ئی + ünsüz: taşıyıcıdan sonraki ی ünlüdür (ئینتەرنێت = înternêt)
+      const nx = w[i + 1];
+      const vowelNext = nx !== undefined && (VOWELS[nx] !== undefined || nx === 'و' || nx === 'ی');
+      if (w[i - 1] === 'ئ' && carrier && !vowelNext) { raw.push({ t: 'V', v: 'î' }); continue; }
+      raw.push({ t: 'Y', v: '' }); continue;
+    }
     // ئ: ünlüden önceki sessiz taşıyıcı (kelime başında ya da ünlüden sonra)
-    if (ch === 'ئ' && (raw.length === 0 || raw[raw.length - 1].t === 'V')) continue;
+    carrier = false;
+    if (ch === 'ئ' && (raw.length === 0 || raw[raw.length - 1].t === 'V')) { carrier = true; continue; }
     if (VOWELS[ch]) { raw.push({ t: 'V', v: VOWELS[ch] }); continue; }
     raw.push({ t: 'C', v: CONS[ch] ?? ch });
   }
