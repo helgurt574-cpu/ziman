@@ -1,0 +1,618 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-en.b1.u21.l1",
+ "courseId": "kmr-en",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "kmr": "A recipe: reçete"
+ },
+ "objective": {
+  "kmr": "Reçeteyekê gav bi gav bide"
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez talîmatekê didim: First, chop …"
+  },
+  {
+   "kmr": "Ez gavan li pey hev dibêjim: Then add … and cook …"
+  },
+  {
+   "kmr": "Ez diqedînim: Finally, add …"
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "kmr-en.b1.u20.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.b1.onion",
+  "en.b1.tomato",
+  "en.a2.cook",
+  "en.b1.salt"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 ünite 21 (yemek pişirmek) tr-en'den kmr açıklamalarla uyarlandı; açıklamalar (kmr) anadili öğretmenince, hedef dil içeriği bir en öğretmenince gözden geçirilmeli. emir kipi ve geçmişin geçmişi (-mIş, -ibû, ماضی بعید, كُنْتُ قَدْ, past perfect) karşılıkları ve akraba kelime notları (ocak/اجاق, ihrak, izafe, bext/بخت) özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "fermanî (a1); first / then (b1.u14)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Reçete"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Gav 1: First, chop the onions finely (pêşî pîvazan hûr hûr bibire; chop = hûr kirin; finely = hûr hûr)."
+    },
+    {
+     "kmr": "Gav 2: Then add the tomatoes and cook for ten minutes (paşê bacanên sor lê zêde bike û deh deqeyan bipêje; add = zêde kirin; cook = pijandin)."
+    },
+    {
+     "kmr": "Gav 3: Finally, add salt and pepper (di dawiyê de xwê û bîber lê bike; salt = xwê; pepper = bîber)."
+    }
+   ],
+   "callout": {
+    "kmr": "First, chop the onions finely."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyv"
+   },
+   "words": [
+    {
+     "entryId": "en.b1.onion"
+    },
+    {
+     "entryId": "en.b1.tomato"
+    },
+    {
+     "entryId": "en.a2.cook"
+    },
+    {
+     "entryId": "en.b1.salt"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Mînak"
+   },
+   "sentences": [
+    {
+     "id": "tren.b1u21l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "First,"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "chop"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "onions"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "finely."
+      }
+     ],
+     "translations": {
+      "kmr": "Pêşî pîvazan hûr hûr bibire."
+     },
+     "note": {
+      "kmr": "chop = birîn, hûr kirin."
+     }
+    },
+    {
+     "id": "tren.b1u21l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Then"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "add"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tomatoes"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "and"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "cook"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "for"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ten"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "minutes."
+      }
+     ],
+     "translations": {
+      "kmr": "Paşê bacanên sor lê zêde bike û deh deqeyan bipêje."
+     },
+     "note": {
+      "kmr": "cook = bipêje!."
+     }
+    },
+    {
+     "id": "tren.b1u21l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Finally,"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "add"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "salt"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "and"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "pepper."
+      }
+     ],
+     "translations": {
+      "kmr": "Di dawiyê de xwê û bîber lê bike."
+     },
+     "note": {
+      "kmr": "salt = xwê."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u21l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan hevok?"
+     },
+     "audio": {
+      "text": "First, chop the onions finely.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "First, chop the onions finely.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "First, peel the potatoes.",
+       "lang": "en",
+       "why": {
+        "kmr": "Ev \"pêşî kartolan biqeşêre\" e."
+       }
+      },
+      {
+       "id": "c",
+       "text": "First, fry the onions.",
+       "lang": "en",
+       "why": {
+        "kmr": "Ev \"pêşî pîvazan bibrêje\" e."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "chop = bibire!."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsîn"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u21l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "\"Paşê bacanên sor lê zêde bike û deh deqeyan bipêje.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Then add the tomatoes and cook for ten minutes.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Then add the tomatoes and cook for twenty minutes.",
+       "lang": "en",
+       "why": {
+        "kmr": "twenty = bîst."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Then wash the tomatoes.",
+       "lang": "en",
+       "why": {
+        "kmr": "Ev \"paşê bacanên sor bişo\" e."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "ten minutes = deh deqe."
+     }
+    },
+    {
+     "id": "tren.b1u21l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "kmr": "Hevoka \"Di dawiyê de xwê û bîber lê bike.\" ava bike."
+     },
+     "tiles": [
+      "Finally,",
+      "add",
+      "salt",
+      "and",
+      "pepper",
+      "added"
+     ],
+     "answers": [
+      [
+       "Finally,",
+       "add",
+       "salt",
+       "and",
+       "pepper"
+      ]
+     ],
+     "explanation": {
+      "kmr": "Finally, + add + salt and pepper."
+     },
+     "stimulus": {
+      "text": "Di dawiyê de xwê û bîber lê bike.",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Ji hevalê xwe re reçeteyekê bide."
+   },
+   "prompts": [
+    {
+     "text": "First, chop the onions finely. Then add the tomatoes and cook for ten minutes. Finally, add salt and pepper.",
+     "lang": "en",
+     "translation": {
+      "kmr": "Pêşî pîvazan hûr hûr bibire. Paşê bacanên sor lê zêde bike û deh deqeyan bipêje. Di dawiyê de xwê û bîber lê bike."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Ji kurmancî bo îngilîzî"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u21l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "kmr": "Bi îngilîzî binivîse: \"xwê\""
+     },
+     "answers": [
+      "salt"
+     ],
+     "nearMisses": [
+      {
+       "answer": "solt",
+       "why": {
+        "kmr": "Bi a: salt."
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "salt = xwê."
+     },
+     "stimulus": {
+      "text": "xwê",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "Ji îngilîzî bo kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u21l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "onion",
+        "lang": "en"
+       },
+       "right": {
+        "text": "pîvaz",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "tomato",
+        "lang": "en"
+       },
+       "right": {
+        "text": "bacanê sor",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "to cook",
+        "lang": "en"
+       },
+       "right": {
+        "text": "pijandin",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "salt",
+        "lang": "en"
+       },
+       "right": {
+        "text": "xwê",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "Reçete."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.b1u21l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "\"Pêşî pîvazan hûr hûr bibire.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "First, chop the onions finely.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Did you chop the onions?",
+       "lang": "en",
+       "why": {
+        "kmr": "Ev \"te pîvaz birîn?\" e."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I don't like onions.",
+       "lang": "en",
+       "why": {
+        "kmr": "Ev \"ez ji pîvazan hez nakim\" e."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "chop = bibire!."
+     }
+    },
+    {
+     "id": "tren.b1u21l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "\"Finally, add salt and pepper\" tê çi wateyê?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Di dawiyê de xwê û bîber lê bike.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Xwê lê neke.",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev \"Don't add salt\" e."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Di dawiyê de şekir lê bike.",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev \"Finally, add sugar\" e."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "add = lê bike!."
+     }
+    },
+    {
+     "id": "tren.b1u21l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "Rast e an şaş e?"
+     },
+     "statement": {
+      "kmr": "Di îngilîzî de fermanî forma rût a lêkerê ye: chop, add, cook."
+     },
+     "answer": true,
+     "explanation": {
+      "kmr": "Rast e: bê kirde."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "First, chop the onions finely"
+    },
+    {
+     "kmr": "Then add the tomatoes and cook · Finally, add salt and pepper"
+    }
+   ]
+  }
+ ]
+}

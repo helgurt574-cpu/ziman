@@ -1,0 +1,632 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.b1.u21.l1",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "en": "دستور پخت: a recipe"
+ },
+ "objective": {
+  "en": "Give a recipe step by step"
+ },
+ "outcomes": [
+  {
+   "en": "I can give an instruction: اول … خرد کن."
+  },
+  {
+   "en": "I can sequence steps: بعد … اضافه کن و … بپز."
+  },
+  {
+   "en": "I can finish: در آخر … بریز."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-fa.b1.u20.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.b1.piyaz",
+  "fa.b1.goje",
+  "fa.b1.poxtan",
+  "fa.ls.salt"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 ünite 21 (yemek pişirmek) tr-fa'den en açıklamalarla uyarlandı; açıklamalar (en) anadili öğretmenince, hedef dil içeriği bir fa öğretmenince gözden geçirilmeli. emir kipi ve geçmişin geçmişi (-mIş, -ibû, ماضی بعید, كُنْتُ قَدْ, past perfect) karşılıkları ve akraba kelime notları (ocak/اجاق, ihrak, izafe, bext/بخت) özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "imperative (a1); اول / بعد (b1.u14)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "A recipe"
+   },
+   "paragraphs": [
+    {
+     "en": "Step 1: اول پیازها را ریز خرد کن (first, chop the onions finely; ریز = small; خرد کردن = to chop; کن = do!)."
+    },
+    {
+     "en": "Step 2: بعد گوجه‌ها را اضافه کن و ده دقیقه بپز (then add the tomatoes and cook for ten minutes; گوجه‌فرنگی = tomato, lit. \"European plum\"; پختن → بپز = cook!)."
+    },
+    {
+     "en": "Step 3: در آخر نمک و فلفل بریز (finally, add salt and pepper; نمک = salt; ریختن → بریز = pour, put in!)."
+    }
+   ],
+   "callout": {
+    "en": "اول پیازها را ریز خرد کن."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.b1.piyaz"
+    },
+    {
+     "entryId": "fa.b1.goje"
+    },
+    {
+     "entryId": "fa.b1.poxtan"
+    },
+    {
+     "entryId": "fa.ls.salt"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "trfa.b1u21l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "اول"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "پیازها"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "را"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ریز"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "خرد"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "کن."
+      }
+     ],
+     "translations": {
+      "en": "First, chop the onions finely."
+     },
+     "note": {
+      "en": "خرد کردن = to chop."
+     }
+    },
+    {
+     "id": "trfa.b1u21l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "بعد"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "گوجه‌ها"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "را"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "اضافه"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "کن"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "و"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ده"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "دقیقه"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بپز."
+      }
+     ],
+     "translations": {
+      "en": "Then add the tomatoes and cook for ten minutes."
+     },
+     "note": {
+      "en": "بپز = cook!."
+     }
+    },
+    {
+     "id": "trfa.b1u21l1.s3",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "در"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "آخر"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "نمک"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "و"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "فلفل"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بریز."
+      }
+     ],
+     "translations": {
+      "en": "Finally, add salt and pepper."
+     },
+     "note": {
+      "en": "نمک = salt."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "trfa.b1u21l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "اول پیازها را ریز خرد کن.",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اول پیازها را ریز خرد کن.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "اول سیب‌زمینی‌ها را پوست بکن.",
+       "lang": "fa",
+       "why": {
+        "en": "That is \"first, peel the potatoes\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "اول پیازها را سرخ کن.",
+       "lang": "fa",
+       "why": {
+        "en": "That is \"first, fry the onions\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خرد کن = chop!."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "trfa.b1u21l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"Then add the tomatoes and cook for ten minutes.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بعد گوجه‌ها را اضافه کن و ده دقیقه بپز.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "بعد گوجه‌ها را اضافه کن و بیست دقیقه بپز.",
+       "lang": "fa",
+       "why": {
+        "en": "بیست = twenty."
+       }
+      },
+      {
+       "id": "c",
+       "text": "بعد گوجه‌ها را بشوی.",
+       "lang": "fa",
+       "why": {
+        "en": "That is \"then wash the tomatoes\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ده دقیقه = ten minutes."
+     }
+    },
+    {
+     "id": "trfa.b1u21l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "fa",
+     "prompt": {
+      "en": "Build: \"Finally, add salt and pepper.\""
+     },
+     "tiles": [
+      "در",
+      "آخر",
+      "نمک",
+      "و",
+      "فلفل",
+      "بریز",
+      "ریختم"
+     ],
+     "answers": [
+      [
+       "در",
+       "آخر",
+       "نمک",
+       "و",
+       "فلفل",
+       "بریز"
+      ]
+     ],
+     "explanation": {
+      "en": "در آخر + نمک و فلفل + بریز."
+     },
+     "stimulus": {
+      "text": "Finally, add salt and pepper.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Give a friend a recipe."
+   },
+   "prompts": [
+    {
+     "text": "اول پیازها را ریز خرد کن. بعد گوجه‌ها را اضافه کن و ده دقیقه بپز. در آخر نمک و فلفل بریز.",
+     "lang": "fa",
+     "translation": {
+      "en": "First, chop the onions finely. Then add the tomatoes and cook for ten minutes. Finally, add salt and pepper."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "trfa.b1u21l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "fa",
+     "prompt": {
+      "en": "Write in Persian: \"salt\""
+     },
+     "answers": [
+      "نمک"
+     ],
+     "nearMisses": [
+      {
+       "answer": "نمگ",
+       "why": {
+        "en": "With ک: نمک."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "نمک = salt."
+     },
+     "stimulus": {
+      "text": "salt",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "trfa.b1u21l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "پیاز",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "onion",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "گوجه‌فرنگی",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "tomato",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "پختن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "to cook",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "نمک",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "salt",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "A recipe."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "trfa.b1u21l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"First, chop the onions finely.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اول پیازها را ریز خرد کن.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پیازها را خرد کردی؟",
+       "lang": "fa",
+       "why": {
+        "en": "That is \"did you chop the onions?\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "پیاز دوست ندارم.",
+       "lang": "fa",
+       "why": {
+        "en": "That is \"I don't like onions\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خرد کن = chop!."
+     }
+    },
+    {
+     "id": "trfa.b1u21l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "What does \"در آخر نمک و فلفل بریز\" mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Finally, add salt and pepper.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Don't add salt.",
+       "lang": "en",
+       "why": {
+        "en": "That is \"نمک نریز\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Finally, add sugar.",
+       "lang": "en",
+       "why": {
+        "en": "That is \"در آخر شکر بریز\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بریز = put, add!."
+     }
+    },
+    {
+     "id": "trfa.b1u21l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In Persian the imperative takes بـ: بپز (cook!), بریز (pour!); with کردن verbs کن is enough."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: خرد کن, اضافه کن."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "اول پیازها را ریز خرد کن"
+    },
+    {
+     "en": "بعد … ده دقیقه بپز · در آخر نمک و فلفل بریز"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,607 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-tr.b1.u21.l1",
+ "courseId": "kmr-tr",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "kmr": "Yemek tarifi: reçete"
+ },
+ "objective": {
+  "kmr": "Reçeteyekê gav bi gav bide"
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez talîmatekê didim: Önce … doğra."
+  },
+  {
+   "kmr": "Ez gavan li pey hev dibêjim: Sonra … ekle ve … pişir."
+  },
+  {
+   "kmr": "Ez diqedînim: Sonunda … koy."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "kmr-tr.b1.u20.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.sogan",
+  "tr.b1.domates",
+  "tr.b1.pisirmek",
+  "tr.kz.tuz"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 ünite 21 (yemek pişirmek) en-tr'den kmr açıklamalarla uyarlandı; açıklamalar (kmr) anadili öğretmenince, hedef dil içeriği bir tr öğretmenince gözden geçirilmeli. emir kipi ve geçmişin geçmişi (-mIş, -ibû, ماضی بعید, كُنْتُ قَدْ, past perfect) karşılıkları ve akraba kelime notları (ocak/اجاق, ihrak, izafe, bext/بخت) özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "fermanî (a1); önce / sonra (b1.u14)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Reçete"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Gav 1: Önce soğanları ince ince doğra (pêşî pîvazan hûr hûr bibire; soğan = pîvaz; doğramak = hûr kirin)."
+    },
+    {
+     "kmr": "Gav 2: Sonra domatesleri ekle ve on dakika pişir (paşê bacanên sor lê zêde bike û deh deqeyan bipêje; pişirmek = pijandin)."
+    },
+    {
+     "kmr": "Gav 3: Sonunda tuz ve biber koy (di dawiyê de xwê û bîber lê bike; tuz = xwê)."
+    }
+   ],
+   "callout": {
+    "kmr": "Önce soğanları ince ince doğra."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyv"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.sogan"
+    },
+    {
+     "entryId": "tr.b1.domates"
+    },
+    {
+     "entryId": "tr.b1.pisirmek"
+    },
+    {
+     "entryId": "tr.kz.tuz"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Mînak"
+   },
+   "sentences": [
+    {
+     "id": "entr.b1u21l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Önce"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "soğanları"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ince"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ince"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "doğra."
+      }
+     ],
+     "translations": {
+      "kmr": "Pêşî pîvazan hûr hûr bibire."
+     },
+     "note": {
+      "kmr": "doğramak = birîn, hûr kirin."
+     }
+    },
+    {
+     "id": "entr.b1u21l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Sonra"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "domatesleri"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ekle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ve"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "on"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "dakika"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "pişir."
+      }
+     ],
+     "translations": {
+      "kmr": "Paşê bacanên sor lê zêde bike û deh deqeyan bipêje."
+     },
+     "note": {
+      "kmr": "pişir = bipêje!."
+     }
+    },
+    {
+     "id": "entr.b1u21l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Sonunda"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tuz"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ve"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "biber"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "koy."
+      }
+     ],
+     "translations": {
+      "kmr": "Di dawiyê de xwê û bîber lê bike."
+     },
+     "note": {
+      "kmr": "tuz = xwê."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u21l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan hevok?"
+     },
+     "audio": {
+      "text": "Önce soğanları ince ince doğra.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Önce soğanları ince ince doğra.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Önce patatesleri soy.",
+       "lang": "tr",
+       "why": {
+        "kmr": "Ev \"pêşî kartolan biqeşêre\" e."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Önce soğanları kızart.",
+       "lang": "tr",
+       "why": {
+        "kmr": "Ev \"pêşî pîvazan bibrêje\" e."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "doğra = bibire!."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsîn"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u21l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "\"Paşê bacanên sor lê zêde bike û deh deqeyan bipêje.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Sonra domatesleri ekle ve on dakika pişir.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Sonra domatesleri ekle ve yirmi dakika pişir.",
+       "lang": "tr",
+       "why": {
+        "kmr": "yirmi = bîst."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Sonra domatesleri yıka.",
+       "lang": "tr",
+       "why": {
+        "kmr": "Ev \"paşê bacanên sor bişo\" e."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "on dakika = deh deqe."
+     }
+    },
+    {
+     "id": "entr.b1u21l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Hevoka \"Di dawiyê de xwê û bîber lê bike.\" ava bike."
+     },
+     "tiles": [
+      "Sonunda",
+      "tuz",
+      "ve",
+      "biber",
+      "koy",
+      "koydum"
+     ],
+     "answers": [
+      [
+       "Sonunda",
+       "tuz",
+       "ve",
+       "biber",
+       "koy"
+      ]
+     ],
+     "explanation": {
+      "kmr": "Sonunda + tuz ve biber + koy."
+     },
+     "stimulus": {
+      "text": "Di dawiyê de xwê û bîber lê bike.",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Ji hevalê xwe re reçeteyekê bide."
+   },
+   "prompts": [
+    {
+     "text": "Önce soğanları ince ince doğra. Sonra domatesleri ekle ve on dakika pişir. Sonunda tuz ve biber koy.",
+     "lang": "tr",
+     "translation": {
+      "kmr": "Pêşî pîvazan hûr hûr bibire. Paşê bacanên sor lê zêde bike û deh deqeyan bipêje. Di dawiyê de xwê û bîber lê bike."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Ji kurmancî bo tirkî"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u21l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Bi tirkî binivîse: \"xwê\""
+     },
+     "answers": [
+      "tuz",
+      "Tuz"
+     ],
+     "nearMisses": [
+      {
+       "answer": "tus",
+       "why": {
+        "kmr": "Di dawiyê de z: tuz."
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "tuz = xwê."
+     },
+     "stimulus": {
+      "text": "xwê",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "Ji tirkî bo kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u21l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "soğan",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "pîvaz",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "domates",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "bacanê sor",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "pişirmek",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "pijandin",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "tuz",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "xwê",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "Reçete."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.b1u21l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "\"Pêşî pîvazan hûr hûr bibire.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Önce soğanları ince ince doğra.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Soğanları doğradın mı?",
+       "lang": "tr",
+       "why": {
+        "kmr": "Ev \"te pîvaz birîn?\" e."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Soğanı sevmem.",
+       "lang": "tr",
+       "why": {
+        "kmr": "Ev \"ez ji pîvazan hez nakim\" e."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "doğra = bibire!."
+     }
+    },
+    {
+     "id": "entr.b1u21l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "\"Sonunda tuz ve biber koy\" tê çi wateyê?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Di dawiyê de xwê û bîber lê bike.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Xwê lê neke.",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev \"Tuz koyma\" e."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Di dawiyê de şekir lê bike.",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev \"Sonunda şeker koy\" e."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "koy = lê bike!."
+     }
+    },
+    {
+     "id": "entr.b1u21l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "Rast e an şaş e?"
+     },
+     "statement": {
+      "kmr": "Di tirkî de fermaniya nefermî tenê koka lêkerê ye: doğra, ekle, pişir."
+     },
+     "answer": true,
+     "explanation": {
+      "kmr": "Rast e: doğramak → doğra."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "Önce soğanları ince ince doğra"
+    },
+    {
+     "kmr": "Sonra … on dakika pişir · Sonunda tuz ve biber koy"
+    }
+   ]
+  }
+ ]
+}

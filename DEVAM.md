@@ -333,7 +333,8 @@
 - **Ses turu 66 + tam denetim (2026-10-29):** 754 Soranî Aran sesi (toplam 4.319); `npm run check` 7.085 test ve Playwright 9 test geçti. Düzeltmeler: B1.u6 başlığı A2.u1 ile aynıydı (tr/fa) → 'Ev arama ve ev sahibi'; Soranî Latin kuralları (ئی = î, Cy- → Ciy-); Vitest işçi yığını 6 GB (vite.config.ts `execArgv`).
 - **Ses turu 67:** 407 Soranî Aran sesi daha (toplam 4.726; b1.u6–u19 metinleri). Hızlı denetim geçti.
 - **Ek B1 ünitesi b1.u20 'Komşular' 30 kursun hepsinde** (60 ders; 7043 ders): yeni komşular (yan daireye taşınan aile, hoş geldin keki, sıcakkanlı) ve gürültü sorunu (üst kat komşusu, kibarca konuşmak, artık daha sessiz).
-- Sıradaki: ek B1 ünitesi b1.u21 'Yemek pişirmek'; sonra tam test + Soranî ses turu (b1.u20–u21). Kalan: uzman incelemesi (needs_native_review).
+- **Ek B1 ünitesi b1.u21 'Yemek pişirmek' 30 kursun hepsinde** (60 ders; 7103 ders): yemek tarifi (emir kipi: doğra, ekle, pişir, koy) ve mutfakta kaza (yemeği yaktım, ocağı kapatmayı unutmuşum, neyse ki).
+- Sıradaki: tam test + Soranî ses turu (b1.u20–u21). Kalan: uzman incelemesi (needs_native_review).
 - Soranî Aran sesleri tamamlandı (1.996 metin); eski sonuçlar ve hazır seslerle birleşik eşleme: /tmp/zb/ckb_tts/merged.json (2.525 metin), REGA_AUDIO bununla çalıştırılıyor.
 - Soranî hedefli 5 kursa (tr/en/kmr/ar/fa-ckb) A0 'Latin harflerle Soranî' dersi eklendi (a0.lat, alfabe ünitesinin ardından): ř ł ḧ ẍ ʿ, ê î û, و = w/u, ی = y/î, yazılmayan kısa i; yazıyı soran alıştırmalarda seçenekler Arap harfli kalır (ckb-Arab). Tek başına yazılmış harfler artık harf değeriyle çevriliyor.
 - Sıradaki: yeni Soranî metinler için Aran sesiyle ek ses üretimi; Kurmancî/Soranî için B2+ kaynak arayışı.

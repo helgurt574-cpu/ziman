@@ -1,0 +1,607 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-tr.b1.u21.l1",
+ "courseId": "fa-tr",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "fa": "Yemek tarifi: دستور پخت"
+ },
+ "objective": {
+  "fa": "یک دستور پخت را قدم‌به‌قدم بگو"
+ },
+ "outcomes": [
+  {
+   "fa": "دستور می‌دهم: Önce … doğra."
+  },
+  {
+   "fa": "مراحل را به ترتیب می‌گویم: Sonra … ekle ve … pişir."
+  },
+  {
+   "fa": "تمام می‌کنم: Sonunda … koy."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "fa-tr.b1.u20.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.sogan",
+  "tr.b1.domates",
+  "tr.b1.pisirmek",
+  "tr.kz.tuz"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 ünite 21 (yemek pişirmek) en-tr'den fa açıklamalarla uyarlandı; açıklamalar (fa) anadili öğretmenince, hedef dil içeriği bir tr öğretmenince gözden geçirilmeli. emir kipi ve geçmişin geçmişi (-mIş, -ibû, ماضی بعید, كُنْتُ قَدْ, past perfect) karşılıkları ve akraba kelime notları (ocak/اجاق, ihrak, izafe, bext/بخت) özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های پیش"
+   },
+   "points": [
+    {
+     "fa": "امر (a1)؛ önce / sonra (b1.u14)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "دستور پخت"
+   },
+   "paragraphs": [
+    {
+     "fa": "گام ۱: Önce soğanları ince ince doğra (اول پیازها را ریز خرد کن؛ soğan = پیاز)."
+    },
+    {
+     "fa": "گام ۲: Sonra domatesleri ekle ve on dakika pişir (بعد گوجه‌ها را اضافه کن و ده دقیقه بپز؛ pişirmek = پختن)."
+    },
+    {
+     "fa": "گام ۳: Sonunda tuz ve biber koy (در آخر نمک و فلفل بریز؛ tuz = نمک)."
+    }
+   ],
+   "callout": {
+    "fa": "Önce soğanları ince ince doğra."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌ها"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.sogan"
+    },
+    {
+     "entryId": "tr.b1.domates"
+    },
+    {
+     "entryId": "tr.b1.pisirmek"
+    },
+    {
+     "entryId": "tr.kz.tuz"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه‌ها"
+   },
+   "sentences": [
+    {
+     "id": "entr.b1u21l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Önce"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "soğanları"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ince"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ince"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "doğra."
+      }
+     ],
+     "translations": {
+      "fa": "اول پیازها را ریز خرد کن."
+     },
+     "note": {
+      "fa": "doğramak = خرد کردن."
+     }
+    },
+    {
+     "id": "entr.b1u21l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Sonra"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "domatesleri"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ekle"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ve"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "on"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "dakika"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "pişir."
+      }
+     ],
+     "translations": {
+      "fa": "بعد گوجه‌ها را اضافه کن و ده دقیقه بپز."
+     },
+     "note": {
+      "fa": "pişir = بپز!."
+     }
+    },
+    {
+     "id": "entr.b1u21l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Sonunda"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tuz"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ve"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "biber"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "koy."
+      }
+     ],
+     "translations": {
+      "fa": "در آخر نمک و فلفل بریز."
+     },
+     "note": {
+      "fa": "tuz = نمک."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u21l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام جمله؟"
+     },
+     "audio": {
+      "text": "Önce soğanları ince ince doğra.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Önce soğanları ince ince doğra.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Önce patatesleri soy.",
+       "lang": "tr",
+       "why": {
+        "fa": "این «اول سیب‌زمینی‌ها را پوست بکن» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Önce soğanları kızart.",
+       "lang": "tr",
+       "why": {
+        "fa": "این «اول پیازها را سرخ کن» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "doğra = خرد کن!."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u21l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«بعد گوجه‌ها را اضافه کن و ده دقیقه بپز.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Sonra domatesleri ekle ve on dakika pişir.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Sonra domatesleri ekle ve yirmi dakika pişir.",
+       "lang": "tr",
+       "why": {
+        "fa": "yirmi = بیست."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Sonra domatesleri yıka.",
+       "lang": "tr",
+       "why": {
+        "fa": "این «بعد گوجه‌ها را بشوی» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "on dakika = ده دقیقه."
+     }
+    },
+    {
+     "id": "entr.b1u21l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "fa": "جمله را بساز: «در آخر نمک و فلفل بریز.»"
+     },
+     "tiles": [
+      "Sonunda",
+      "tuz",
+      "ve",
+      "biber",
+      "koy",
+      "koydum"
+     ],
+     "answers": [
+      [
+       "Sonunda",
+       "tuz",
+       "ve",
+       "biber",
+       "koy"
+      ]
+     ],
+     "explanation": {
+      "fa": "Sonunda + tuz ve biber + koy."
+     },
+     "stimulus": {
+      "text": "در آخر نمک و فلفل بریز.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار"
+   },
+   "intro": {
+    "fa": "به دوستت یک دستور پخت بده."
+   },
+   "prompts": [
+    {
+     "text": "Önce soğanları ince ince doğra. Sonra domatesleri ekle ve on dakika pişir. Sonunda tuz ve biber koy.",
+     "lang": "tr",
+     "translation": {
+      "fa": "اول پیازها را ریز خرد کن. بعد گوجه‌ها را اضافه کن و ده دقیقه بپز. در آخر نمک و فلفل بریز."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به ترکی"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u21l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "fa": "به ترکی بنویس: «نمک»"
+     },
+     "answers": [
+      "tuz",
+      "Tuz"
+     ],
+     "nearMisses": [
+      {
+       "answer": "tus",
+       "why": {
+        "fa": "با z در آخر: tuz."
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "tuz = نمک."
+     },
+     "stimulus": {
+      "text": "نمک",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از ترکی به فارسی"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u21l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جور کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "soğan",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "پیاز",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "domates",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "گوجه‌فرنگی",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "pişirmek",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "پختن",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "tuz",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "نمک",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "دستور پخت."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.b1u21l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«اول پیازها را ریز خرد کن.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Önce soğanları ince ince doğra.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Soğanları doğradın mı?",
+       "lang": "tr",
+       "why": {
+        "fa": "این «پیازها را خرد کردی؟» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Soğanı sevmem.",
+       "lang": "tr",
+       "why": {
+        "fa": "این «پیاز دوست ندارم» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "doğra = خرد کن!."
+     }
+    },
+    {
+     "id": "entr.b1u21l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«Sonunda tuz ve biber koy» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "در آخر نمک و فلفل بریز.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نمک نریز.",
+       "lang": "fa",
+       "why": {
+        "fa": "این «Tuz koyma» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "در آخر شکر بریز.",
+       "lang": "fa",
+       "why": {
+        "fa": "این «Sonunda şeker koy» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "koy = بریز!."
+     }
+    },
+    {
+     "id": "entr.b1u21l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست یا نادرست؟"
+     },
+     "statement": {
+      "fa": "در ترکی امر غیررسمی فقط ریشهٔ فعل است: doğra، ekle."
+     },
+     "answer": true,
+     "explanation": {
+      "fa": "درست: doğramak → doğra."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "Önce soğanları ince ince doğra"
+    },
+    {
+     "fa": "Sonra … on dakika pişir · Sonunda tuz ve biber koy"
+    }
+   ]
+  }
+ ]
+}

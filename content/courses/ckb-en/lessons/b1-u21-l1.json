@@ -1,0 +1,618 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-en.b1.u21.l1",
+ "courseId": "ckb-en",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "ckb": "A recipe: ڕەچەتە"
+ },
+ "objective": {
+  "ckb": "ڕەچەتەیەک هەنگاو بە هەنگاو بدە"
+ },
+ "outcomes": [
+  {
+   "ckb": "ڕێنمایی دەدەم: First, chop …"
+  },
+  {
+   "ckb": "هەنگاوەکان بە ڕیز دەڵێم: Then add … and cook …"
+  },
+  {
+   "ckb": "تەواوی دەکەم: Finally, add …"
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "ckb-en.b1.u20.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.b1.onion",
+  "en.b1.tomato",
+  "en.a2.cook",
+  "en.b1.salt"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 ünite 21 (yemek pişirmek) tr-en'den ckb açıklamalarla uyarlandı; açıklamalar (ckb) anadili öğretmenince, hedef dil içeriği bir en öğretmenince gözden geçirilmeli. emir kipi ve geçmişin geçmişi (-mIş, -ibû, ماضی بعید, كُنْتُ قَدْ, past perfect) karşılıkları ve akraba kelime notları (ocak/اجاق, ihrak, izafe, bext/بخت) özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "فەرمان (a1)؛ first / then (b1.u14)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "ڕەچەتە"
+   },
+   "paragraphs": [
+    {
+     "ckb": "هەنگاوی ١: First, chop the onions finely (سەرەتا پیازەکان ورد ورد بکە؛ chop = ورد کردن)."
+    },
+    {
+     "ckb": "هەنگاوی ٢: Then add the tomatoes and cook for ten minutes (پاشان تەماتەکان زیاد بکە و دە خولەک لێی بنێ؛ cook = لێنان)."
+    },
+    {
+     "ckb": "هەنگاوی ٣: Finally, add salt and pepper (لە کۆتاییدا خوێ و بیبەر تێ بکە؛ salt = خوێ)."
+    }
+   ],
+   "callout": {
+    "ckb": "First, chop the onions finely."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان"
+   },
+   "words": [
+    {
+     "entryId": "en.b1.onion"
+    },
+    {
+     "entryId": "en.b1.tomato"
+    },
+    {
+     "entryId": "en.a2.cook"
+    },
+    {
+     "entryId": "en.b1.salt"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "نموونەکان"
+   },
+   "sentences": [
+    {
+     "id": "tren.b1u21l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "First,"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "chop"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "onions"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "finely."
+      }
+     ],
+     "translations": {
+      "ckb": "سەرەتا پیازەکان ورد ورد بکە."
+     },
+     "note": {
+      "ckb": "chop = ورد کردن."
+     }
+    },
+    {
+     "id": "tren.b1u21l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Then"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "add"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tomatoes"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "and"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "cook"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "for"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ten"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "minutes."
+      }
+     ],
+     "translations": {
+      "ckb": "پاشان تەماتەکان زیاد بکە و دە خولەک لێی بنێ."
+     },
+     "note": {
+      "ckb": "cook = لێی بنێ!."
+     }
+    },
+    {
+     "id": "tren.b1u21l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Finally,"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "add"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "salt"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "and"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "pepper."
+      }
+     ],
+     "translations": {
+      "ckb": "لە کۆتاییدا خوێ و بیبەر تێ بکە."
+     },
+     "note": {
+      "ckb": "salt = خوێ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u21l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام ڕستە؟"
+     },
+     "audio": {
+      "text": "First, chop the onions finely.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "First, chop the onions finely.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "First, peel the potatoes.",
+       "lang": "en",
+       "why": {
+        "ckb": "ئەمە «سەرەتا پەتاتەکان پاک بکە»ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "First, fry the onions.",
+       "lang": "en",
+       "why": {
+        "ckb": "ئەمە «سەرەتا پیازەکان سوور بکەرەوە»ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "chop = ورد بکە!."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u21l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«پاشان تەماتەکان زیاد بکە و دە خولەک لێی بنێ.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Then add the tomatoes and cook for ten minutes.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Then add the tomatoes and cook for twenty minutes.",
+       "lang": "en",
+       "why": {
+        "ckb": "twenty = بیست."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Then wash the tomatoes.",
+       "lang": "en",
+       "why": {
+        "ckb": "ئەمە «پاشان تەماتەکان بشۆ»ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "ten minutes = دە خولەک."
+     }
+    },
+    {
+     "id": "tren.b1u21l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ckb": "ڕستەی «لە کۆتاییدا خوێ و بیبەر تێ بکە.» دروست بکە."
+     },
+     "tiles": [
+      "Finally,",
+      "add",
+      "salt",
+      "and",
+      "pepper",
+      "added"
+     ],
+     "answers": [
+      [
+       "Finally,",
+       "add",
+       "salt",
+       "and",
+       "pepper"
+      ]
+     ],
+     "explanation": {
+      "ckb": "Finally, + add + salt and pepper."
+     },
+     "stimulus": {
+      "text": "لە کۆتاییدا خوێ و بیبەر تێ بکە.",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "ڕەچەتەیەک بە هاوڕێکەت بدە."
+   },
+   "prompts": [
+    {
+     "text": "First, chop the onions finely. Then add the tomatoes and cook for ten minutes. Finally, add salt and pepper.",
+     "lang": "en",
+     "translation": {
+      "ckb": "سەرەتا پیازەکان ورد ورد بکە. پاشان تەماتەکان زیاد بکە و دە خولەک لێی بنێ. لە کۆتاییدا خوێ و بیبەر تێ بکە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە سۆرانیـەوە بۆ ئینگلیزی"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u21l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ckb": "بە ئینگلیزی بنووسە: «خوێ»"
+     },
+     "answers": [
+      "salt"
+     ],
+     "nearMisses": [
+      {
+       "answer": "solt",
+       "why": {
+        "ckb": "بە a: salt."
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "salt = خوێ."
+     },
+     "stimulus": {
+      "text": "خوێ",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە ئینگلیزیـەوە بۆ سۆرانی"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u21l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "onion",
+        "lang": "en"
+       },
+       "right": {
+        "text": "پیاز",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "tomato",
+        "lang": "en"
+       },
+       "right": {
+        "text": "تەماتە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "to cook",
+        "lang": "en"
+       },
+       "right": {
+        "text": "لێنان",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "salt",
+        "lang": "en"
+       },
+       "right": {
+        "text": "خوێ",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "ڕەچەتە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.b1u21l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«سەرەتا پیازەکان ورد ورد بکە.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "First, chop the onions finely.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Did you chop the onions?",
+       "lang": "en",
+       "why": {
+        "ckb": "ئەمە «پیازەکانت ورد کرد؟»ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I don't like onions.",
+       "lang": "en",
+       "why": {
+        "ckb": "ئەمە «حەزم لە پیاز نییە»ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "chop = ورد بکە!."
+     }
+    },
+    {
+     "id": "tren.b1u21l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«Finally, add salt and pepper» واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "لە کۆتاییدا خوێ و بیبەر تێ بکە.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "خوێ تێ مەکە.",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە «Don't add salt»یە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "لە کۆتاییدا شەکر تێ بکە.",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە «Finally, add sugar»یە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "add = تێ بکە!."
+     }
+    },
+    {
+     "id": "tren.b1u21l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "ڕاست یان هەڵە؟"
+     },
+     "statement": {
+      "ckb": "لە ئینگلیزیدا فەرمان شێوەی سادەی کارە: chop، add."
+     },
+     "answer": true,
+     "explanation": {
+      "ckb": "ڕاستە: بێ بکەر."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "پوختە"
+   },
+   "points": [
+    {
+     "ckb": "First, chop the onions finely"
+    },
+    {
+     "ckb": "Then add the tomatoes and cook · Finally, add salt and pepper"
+    }
+   ]
+  }
+ ]
+}
