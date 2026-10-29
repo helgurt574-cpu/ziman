@@ -1,0 +1,645 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.b1.g3.l1",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "tr": "He said that he was tired: aktarılan sözler"
+ },
+ "objective": {
+  "tr": "Birinin söylediğini aktarmak: Ali said that he was tired (Ali yorgun olduğunu söyledi), Sara says that she will come tomorrow (Sara yarın geleceğini söylüyor), The teacher told us that the exam is on Monday (Öğretmen bize sınavın pazartesi olduğunu söyledi)."
+ },
+ "outcomes": [
+  {
+   "tr": "Birinin söylediğini aktarırım: Ali said that he was tired."
+  },
+  {
+   "tr": "Bir mesajı iletirim: Sara says that she will come tomorrow."
+  },
+  {
+   "tr": "Öğretmenden bir bilgiyi aktarırım: The teacher told us that the exam is on Monday."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-en.b1.g2.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.b1.tired",
+  "en.b1.exam",
+  "en.b1.teacher",
+  "en.b1.monday"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 dilbilgisi (dolaylı anlatım) sıfırdan yazıldı. Zaman kayması (was / lived) ile hâlâ doğru olan bilgide şimdiki zamanın kalması (the exam is on Monday), 'He asked me when I came' ve say/tell açıklaması bir İngilizce öğretmenince gözden geçirilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "İlgi yapıları (b1.g2): The book that I bought yesterday is very interesting."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "… dedi ki / … olduğunu söyledi"
+   },
+   "paragraphs": [
+    {
+     "tr": "Söz aktarma: said (that) + cümle. Aktarma fiili geçmişteyse zaman genellikle bir adım geriye kayar: \"I am tired.\" → Ali said (that) he was tired (Ali yorgun olduğunu söyledi)."
+    },
+    {
+     "tr": "Aktarma fiili şimdiki zamandaysa değişmez: Sara says (that) she will come tomorrow. tell'den sonra kişi gelir, say'den sonra gelmez: The teacher told us (that) …, Ali said (that) …. Hâlâ doğru olan bilgi şimdiki zamanda kalabilir: the exam is on Monday."
+    },
+    {
+     "tr": "Türkçede yan cümle ada dönüşür (olduğunu); İngilizcede that + normal cümle gelir — konuşmadaki \"dedi ki\" gibi. that düşebilir."
+    }
+   ],
+   "callout": {
+    "tr": "\"I am tired.\" → Ali said (that) he was tired."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.b1.tired"
+    },
+    {
+     "entryId": "en.b1.exam"
+    },
+    {
+     "entryId": "en.b1.teacher"
+    },
+    {
+     "entryId": "en.b1.monday"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "tren.b1g3l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Ali"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "said"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "that"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "he"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "was"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tired."
+      }
+     ],
+     "translations": {
+      "tr": "Ali yorgun olduğunu söyledi."
+     },
+     "note": {
+      "tr": "is → was (zaman geriye kayar)."
+     }
+    },
+    {
+     "id": "tren.b1g3l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Sara"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "says"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "that"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "she"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "will"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "come"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tomorrow."
+      }
+     ],
+     "translations": {
+      "tr": "Sara yarın geleceğini söylüyor."
+     },
+     "note": {
+      "tr": "says (şimdiki zaman): zaman değişmez."
+     }
+    },
+    {
+     "id": "tren.b1g3l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "teacher"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "told"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "us"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "that"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "exam"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "on"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "Monday."
+      }
+     ],
+     "translations": {
+      "tr": "Öğretmen bize sınavın pazartesi olduğunu söyledi."
+     },
+     "note": {
+      "tr": "told us = bize söyledi (tell + kişi; say + that)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1g3l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi cümle?"
+     },
+     "audio": {
+      "text": "The teacher told us that the exam is on Monday.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "The teacher told us that the exam is on Monday.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "The teacher told us that the exam is on Friday.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu \"öğretmen bize sınavın cuma olduğunu söyledi\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "We told the teacher that the exam is on Monday.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu \"biz öğretmene sınavın pazartesi olduğunu söyledik\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Monday = pazartesi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1g3l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Sara yarın geleceğini söylüyor.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Sara says that she will come tomorrow.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Sara says that she came yesterday.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu \"Sara dün geldiğini söylüyor\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I say that Sara will come tomorrow.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu \"ben Sara'nın yarın geleceğini söylüyorum\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "she will come = gelecek."
+     }
+    },
+    {
+     "id": "tren.b1g3l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "\"Ali yorgun olduğunu söyledi.\" cümlesini kur."
+     },
+     "tiles": [
+      "Ali",
+      "said",
+      "that",
+      "he",
+      "was",
+      "tired",
+      "is"
+     ],
+     "answers": [
+      [
+       "Ali",
+       "said",
+       "that",
+       "he",
+       "was",
+       "tired"
+      ]
+     ],
+     "explanation": {
+      "tr": "Ali said (that) + he was (zaman geriye kayar) + tired."
+     },
+     "stimulus": {
+      "text": "Ali yorgun olduğunu söyledi.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Üç kişinin söylediğini aktar."
+   },
+   "prompts": [
+    {
+     "text": "Ali said that he was tired. Sara says that she will come tomorrow. The teacher told us that the exam is on Monday.",
+     "lang": "en",
+     "translation": {
+      "tr": "Ali yorgun olduğunu söyledi. Sara yarın geleceğini söylüyor. Öğretmen bize sınavın pazartesi olduğunu söyledi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden İngilizceye"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1g3l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: \"yorgun\""
+     },
+     "answers": [
+      "tired",
+      "Tired"
+     ],
+     "nearMisses": [
+      {
+       "answer": "tierd",
+       "why": {
+        "tr": "Yazılışı: tired."
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "tired = yorgun."
+     },
+     "stimulus": {
+      "text": "yorgun",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizceden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1g3l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "tired",
+        "lang": "en"
+       },
+       "right": {
+        "text": "yorgun",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "exam",
+        "lang": "en"
+       },
+       "right": {
+        "text": "sınav",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "teacher",
+        "lang": "en"
+       },
+       "right": {
+        "text": "öğretmen",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "Monday",
+        "lang": "en"
+       },
+       "right": {
+        "text": "pazartesi",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "Okul ve duygu kelimeleri."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.b1g3l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Ali yorgun olduğunu söyledi.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ali said that he was tired.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Ali said that he was hungry.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu \"Ali aç olduğunu söyledi\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I said that Ali was tired.",
+       "lang": "en",
+       "why": {
+        "tr": "Bu \"ben Ali'nin yorgun olduğunu söyledim\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "that he was tired = yorgun olduğunu."
+     }
+    },
+    {
+     "id": "tren.b1g3l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"The teacher told us that the exam is on Monday\" ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Öğretmen bize sınavın pazartesi olduğunu söyledi.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Öğretmen pazartesi sınav olmadığını söyledi.",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu \"The teacher said that there is no exam on Monday\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Öğretmen sınavın pazartesi olup olmadığını sordu.",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu \"The teacher asked if the exam is on Monday\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "told us = bize söyledi."
+     }
+    },
+    {
+     "id": "tren.b1g3l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "tell'den sonra kişi gelir: The teacher told us that …"
+     },
+     "answer": true,
+     "explanation": {
+      "tr": "Doğru: told us that …; ama said that … (kişisiz)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Ali said that he was tired."
+    },
+    {
+     "tr": "The teacher told us that the exam is on Monday."
+    }
+   ]
+  }
+ ]
+}

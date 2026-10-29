@@ -1,0 +1,645 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.b1.g3.l1",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "ar": "He said that he was tired: الكلام المنقول"
+ },
+ "objective": {
+  "ar": "انقل ما قاله شخص"
+ },
+ "outcomes": [
+  {
+   "ar": "أنقل ما قاله شخص: Ali said that he was tired."
+  },
+  {
+   "ar": "أبلّغ رسالة: Sara says that she will come tomorrow."
+  },
+  {
+   "ar": "أنقل خبرًا من المعلّم: The teacher told us that the exam is on Monday."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "ar-en.b1.g2.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.b1.tired",
+  "en.b1.exam",
+  "en.b1.teacher",
+  "en.b1.monday"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 dilbilgisi ünitesi (dolaylı anlatım) tr-en'den ar açıklamalarla uyarlandı; açıklamalar (ar) anadili öğretmenince, hedef dil içeriği bir en öğretmenince gözden geçirilmeli. İngilizce: zaman kayması, say/tell ve dolaylı soruda düz cümle sırası özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "الجمل الموصولة (b1.g2): The book that I bought yesterday is very interesting."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "قال إنّ … / أخبر أنّ …"
+   },
+   "paragraphs": [
+    {
+     "ar": "نقل الكلام: said (that) + جملة. إذا كان فعل النقل ماضيًا يرجع الزمن عادةً خطوة إلى الوراء: \"I am tired.\" ← Ali said (that) he was tired (قال عليّ إنّه متعب)."
+    },
+    {
+     "ar": "إذا كان فعل النقل مضارعًا فلا يتغيّر الزمن: Sara says (that) she will come tomorrow. بعد tell يأتي شخص، وبعد say لا: The teacher told us (that) … (أخبرنا)، Ali said (that) … (قال). والخبر الذي ما زال صحيحًا قد يبقى في المضارع: the exam is on Monday."
+    },
+    {
+     "ar": "في العربيّة لا يتغيّر الزمن (قال إنّه متعب)؛ في الإنجليزيّة يتغيّر (he was tired). وthat واحدة مكان إنّ وأنّ، ويمكن حذفها."
+    }
+   ],
+   "callout": {
+    "ar": "\"I am tired.\" → Ali said (that) he was tired."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات"
+   },
+   "words": [
+    {
+     "entryId": "en.b1.tired"
+    },
+    {
+     "entryId": "en.b1.exam"
+    },
+    {
+     "entryId": "en.b1.teacher"
+    },
+    {
+     "entryId": "en.b1.monday"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "أمثلة"
+   },
+   "sentences": [
+    {
+     "id": "tren.b1g3l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Ali"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "said"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "that"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "he"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "was"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tired."
+      }
+     ],
+     "translations": {
+      "ar": "قال عليّ إنّه متعب."
+     },
+     "note": {
+      "ar": "is → was (يرجع الزمن إلى الوراء)."
+     }
+    },
+    {
+     "id": "tren.b1g3l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Sara"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "says"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "that"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "she"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "will"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "come"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tomorrow."
+      }
+     ],
+     "translations": {
+      "ar": "تقول سارة إنّها ستأتي غدًا."
+     },
+     "note": {
+      "ar": "says (المضارع): لا يتغيّر الزمن."
+     }
+    },
+    {
+     "id": "tren.b1g3l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "teacher"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "told"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "us"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "that"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "exam"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "on"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "Monday."
+      }
+     ],
+     "translations": {
+      "ar": "أخبرنا المعلّم أنّ الامتحان يوم الاثنين."
+     },
+     "note": {
+      "ar": "told us = أخبرنا (tell + شخص؛ say + that)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1g3l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ جملة؟"
+     },
+     "audio": {
+      "text": "The teacher told us that the exam is on Monday.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "The teacher told us that the exam is on Monday.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "The teacher told us that the exam is on Friday.",
+       "lang": "en",
+       "why": {
+        "ar": "هذه «أخبرنا المعلّم أنّ الامتحان يوم الجمعة»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "We told the teacher that the exam is on Monday.",
+       "lang": "en",
+       "why": {
+        "ar": "هذه «أخبرنا المعلّمَ أنّ الامتحان يوم الاثنين»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Monday = الاثنين."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1g3l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«تقول سارة إنّها ستأتي غدًا.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Sara says that she will come tomorrow.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Sara says that she came yesterday.",
+       "lang": "en",
+       "why": {
+        "ar": "هذه «تقول سارة إنّها جاءت أمس»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I say that Sara will come tomorrow.",
+       "lang": "en",
+       "why": {
+        "ar": "هذه «أقول إنّ سارة ستأتي غدًا»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "she will come = ستأتي."
+     }
+    },
+    {
+     "id": "tren.b1g3l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة: «قال عليّ إنّه متعب.»"
+     },
+     "tiles": [
+      "Ali",
+      "said",
+      "that",
+      "he",
+      "was",
+      "tired",
+      "is"
+     ],
+     "answers": [
+      [
+       "Ali",
+       "said",
+       "that",
+       "he",
+       "was",
+       "tired"
+      ]
+     ],
+     "explanation": {
+      "ar": "Ali said (that) + he was (يرجع الزمن إلى الوراء) + tired."
+     },
+     "stimulus": {
+      "text": "قال عليّ إنّه متعب.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "انقل ما قاله ثلاثة أشخاص."
+   },
+   "prompts": [
+    {
+     "text": "Ali said that he was tired. Sara says that she will come tomorrow. The teacher told us that the exam is on Monday.",
+     "lang": "en",
+     "translation": {
+      "ar": "قال عليّ إنّه متعب. تقول سارة إنّها ستأتي غدًا. أخبرنا المعلّم أنّ الامتحان يوم الاثنين."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربيّة إلى الإنجليزيّة"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1g3l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ar": "اكتب بالإنجليزيّة: «متعب»"
+     },
+     "answers": [
+      "tired",
+      "Tired"
+     ],
+     "nearMisses": [
+      {
+       "answer": "tierd",
+       "why": {
+        "ar": "الإملاء: tired."
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "tired = متعب."
+     },
+     "stimulus": {
+      "text": "متعب",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزيّة إلى العربيّة"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1g3l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "طابِق."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "tired",
+        "lang": "en"
+       },
+       "right": {
+        "text": "متعب",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "exam",
+        "lang": "en"
+       },
+       "right": {
+        "text": "امتحان",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "teacher",
+        "lang": "en"
+       },
+       "right": {
+        "text": "معلّم",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "Monday",
+        "lang": "en"
+       },
+       "right": {
+        "text": "الاثنين",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "كلمات المدرسة والمشاعر."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.b1g3l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«قال عليّ إنّه متعب.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ali said that he was tired.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Ali said that he was hungry.",
+       "lang": "en",
+       "why": {
+        "ar": "هذه «قال عليّ إنّه جائع»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I said that Ali was tired.",
+       "lang": "en",
+       "why": {
+        "ar": "هذه «قلت إنّ عليًّا متعب»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "that he was tired = أنّه متعب."
+     }
+    },
+    {
+     "id": "tren.b1g3l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "ما معنى «The teacher told us that the exam is on Monday»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أخبرنا المعلّم أنّ الامتحان يوم الاثنين.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "قال المعلّم إنّه لا امتحان يوم الاثنين.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذه «The teacher said that there is no exam on Monday»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سأل المعلّم هل الامتحان يوم الاثنين.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذه «The teacher asked if the exam is on Monday»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "told us = أخبرنا."
+     }
+    },
+    {
+     "id": "tren.b1g3l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صح أم خطأ؟"
+     },
+     "statement": {
+      "ar": "بعد tell يأتي شخص: The teacher told us that …"
+     },
+     "answer": true,
+     "explanation": {
+      "ar": "صحيح: told us that …؛ لكن said that … (بلا شخص)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة"
+   },
+   "points": [
+    {
+     "ar": "Ali said that he was tired."
+    },
+    {
+     "ar": "The teacher told us that the exam is on Monday."
+    }
+   ]
+  }
+ ]
+}

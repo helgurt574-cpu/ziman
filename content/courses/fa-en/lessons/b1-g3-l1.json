@@ -1,0 +1,645 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-en.b1.g3.l1",
+ "courseId": "fa-en",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "fa": "He said that he was tired: نقل قول غیرمستقیم"
+ },
+ "objective": {
+  "fa": "حرف کسی را نقل کن"
+ },
+ "outcomes": [
+  {
+   "fa": "می‌گویم کسی چه گفت: Ali said that he was tired."
+  },
+  {
+   "fa": "یک پیام را می‌رسانم: Sara says that she will come tomorrow."
+  },
+  {
+   "fa": "خبری از معلم را نقل می‌کنم: The teacher told us that the exam is on Monday."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "fa-en.b1.g2.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.b1.tired",
+  "en.b1.exam",
+  "en.b1.teacher",
+  "en.b1.monday"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 dilbilgisi ünitesi (dolaylı anlatım) tr-en'den fa açıklamalarla uyarlandı; açıklamalar (fa) anadili öğretmenince, hedef dil içeriği bir en öğretmenince gözden geçirilmeli. İngilizce: zaman kayması, say/tell ve dolaylı soruda düz cümle sırası özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های پیش"
+   },
+   "points": [
+    {
+     "fa": "جمله‌های موصولی (b1.g2): The book that I bought yesterday is very interesting."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "گفت که …"
+   },
+   "paragraphs": [
+    {
+     "fa": "نقل قول: said (that) + جمله. اگر فعل نقل در گذشته باشد، زمان معمولاً یک قدم به عقب می‌رود: \"I am tired.\" ← Ali said (that) he was tired (علی گفت که خسته است)."
+    },
+    {
+     "fa": "اگر فعل نقل حال باشد، زمان عوض نمی‌شود: Sara says (that) she will come tomorrow. بعد از tell شخص می‌آید، بعد از say نه: The teacher told us (that) …، Ali said (that) …. خبری که هنوز درست است می‌تواند حال بماند: the exam is on Monday."
+    },
+    {
+     "fa": "در فارسی زمان عوض نمی‌شود (گفت که خسته است)؛ در انگلیسی عوض می‌شود (he was tired). that = که، و هر دو می‌توانند حذف شوند."
+    }
+   ],
+   "callout": {
+    "fa": "\"I am tired.\" → Ali said (that) he was tired."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌ها"
+   },
+   "words": [
+    {
+     "entryId": "en.b1.tired"
+    },
+    {
+     "entryId": "en.b1.exam"
+    },
+    {
+     "entryId": "en.b1.teacher"
+    },
+    {
+     "entryId": "en.b1.monday"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه‌ها"
+   },
+   "sentences": [
+    {
+     "id": "tren.b1g3l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Ali"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "said"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "that"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "he"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "was"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tired."
+      }
+     ],
+     "translations": {
+      "fa": "علی گفت که خسته است."
+     },
+     "note": {
+      "fa": "is → was (زمان به عقب می‌رود)."
+     }
+    },
+    {
+     "id": "tren.b1g3l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Sara"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "says"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "that"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "she"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "will"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "come"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tomorrow."
+      }
+     ],
+     "translations": {
+      "fa": "سارا می‌گوید که فردا می‌آید."
+     },
+     "note": {
+      "fa": "says (حال): زمان عوض نمی‌شود."
+     }
+    },
+    {
+     "id": "tren.b1g3l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "teacher"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "told"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "us"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "that"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "exam"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "on"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "Monday."
+      }
+     ],
+     "translations": {
+      "fa": "معلم به ما گفت که امتحان دوشنبه است."
+     },
+     "note": {
+      "fa": "told us = به ما گفت (tell + شخص؛ say + that)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1g3l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام جمله؟"
+     },
+     "audio": {
+      "text": "The teacher told us that the exam is on Monday.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "The teacher told us that the exam is on Monday.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "The teacher told us that the exam is on Friday.",
+       "lang": "en",
+       "why": {
+        "fa": "این «معلم به ما گفت که امتحان جمعه است» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "We told the teacher that the exam is on Monday.",
+       "lang": "en",
+       "why": {
+        "fa": "این «ما به معلم گفتیم که امتحان دوشنبه است» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "Monday = دوشنبه."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1g3l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«سارا می‌گوید که فردا می‌آید.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Sara says that she will come tomorrow.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Sara says that she came yesterday.",
+       "lang": "en",
+       "why": {
+        "fa": "این «سارا می‌گوید که دیروز آمد» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I say that Sara will come tomorrow.",
+       "lang": "en",
+       "why": {
+        "fa": "این «من می‌گویم که سارا فردا می‌آید» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "she will come = می‌آید."
+     }
+    },
+    {
+     "id": "tren.b1g3l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "fa": "جمله را بساز: «علی گفت که خسته است.»"
+     },
+     "tiles": [
+      "Ali",
+      "said",
+      "that",
+      "he",
+      "was",
+      "tired",
+      "is"
+     ],
+     "answers": [
+      [
+       "Ali",
+       "said",
+       "that",
+       "he",
+       "was",
+       "tired"
+      ]
+     ],
+     "explanation": {
+      "fa": "Ali said (that) + he was (زمان به عقب می‌رود) + tired."
+     },
+     "stimulus": {
+      "text": "علی گفت که خسته است.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار"
+   },
+   "intro": {
+    "fa": "بگو سه نفر چه گفتند."
+   },
+   "prompts": [
+    {
+     "text": "Ali said that he was tired. Sara says that she will come tomorrow. The teacher told us that the exam is on Monday.",
+     "lang": "en",
+     "translation": {
+      "fa": "علی گفت که خسته است. سارا می‌گوید که فردا می‌آید. معلم به ما گفت که امتحان دوشنبه است."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به انگلیسی"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1g3l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "fa": "به انگلیسی بنویس: «خسته»"
+     },
+     "answers": [
+      "tired",
+      "Tired"
+     ],
+     "nearMisses": [
+      {
+       "answer": "tierd",
+       "why": {
+        "fa": "املا: tired."
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "tired = خسته."
+     },
+     "stimulus": {
+      "text": "خسته",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از انگلیسی به فارسی"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1g3l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جور کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "tired",
+        "lang": "en"
+       },
+       "right": {
+        "text": "خسته",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "exam",
+        "lang": "en"
+       },
+       "right": {
+        "text": "امتحان",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "teacher",
+        "lang": "en"
+       },
+       "right": {
+        "text": "معلم",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "Monday",
+        "lang": "en"
+       },
+       "right": {
+        "text": "دوشنبه",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "واژه‌های مدرسه و احساس."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.b1g3l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«علی گفت که خسته است.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Ali said that he was tired.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Ali said that he was hungry.",
+       "lang": "en",
+       "why": {
+        "fa": "این «علی گفت که گرسنه است» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I said that Ali was tired.",
+       "lang": "en",
+       "why": {
+        "fa": "این «من گفتم که علی خسته است» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "that he was tired = که خسته است."
+     }
+    },
+    {
+     "id": "tren.b1g3l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«The teacher told us that the exam is on Monday» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "معلم به ما گفت که امتحان دوشنبه است.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "معلم گفت که دوشنبه امتحان نیست.",
+       "lang": "fa",
+       "why": {
+        "fa": "این «The teacher said that there is no exam on Monday» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "معلم پرسید که آیا امتحان دوشنبه است.",
+       "lang": "fa",
+       "why": {
+        "fa": "این «The teacher asked if the exam is on Monday» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "told us = به ما گفت."
+     }
+    },
+    {
+     "id": "tren.b1g3l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست یا نادرست؟"
+     },
+     "statement": {
+      "fa": "بعد از tell شخص می‌آید: The teacher told us that …"
+     },
+     "answer": true,
+     "explanation": {
+      "fa": "درست: told us that …؛ ولی said that … (بدون شخص)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "Ali said that he was tired."
+    },
+    {
+     "fa": "The teacher told us that the exam is on Monday."
+    }
+   ]
+  }
+ ]
+}
