@@ -1,0 +1,602 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-tr.b1.u18.l2",
+ "courseId": "ckb-tr",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "ckb": "Kibarca reddetmek: ڕەتکردنەوەی بە ڕێز"
+ },
+ "objective": {
+  "ckb": "بانگهێشتێک بە ڕێزەوە ڕەت بکەرەوە"
+ },
+ "outcomes": [
+  {
+   "ckb": "بانگهێشت دەکەم: Bu akşam bize gelir misin?"
+  },
+  {
+   "ckb": "بە ڕێزەوە ڕەتی دەکەمەوە: Çok isterdim ama maalesef …"
+  },
+  {
+   "ckb": "کاتێکی تر پێشنیار دەکەم: Başka bir gün olur mu?"
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "ckb-tr.b1.u18.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.aksam",
+  "tr.b1.maalesef",
+  "tr.kz.is",
+  "tr.gun"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 ünite 18 (rica ve kibarlık) en-tr'den ckb açıklamalarla uyarlandı; açıklamalar (ckb) anadili öğretmenince, hedef dil içeriği bir tr öğretmenince gözden geçirilmeli. kibar rica ve ret kalıpları, 'sana borçluyum' deyiminin karşılıkları ve akraba kelime notları (deyn/دَين, قەرز/قرض, müsaade, maalesef) özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "-Ir (a2)؛ ama (a1)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "ڕەتکردنەوەی بە ڕێز"
+   },
+   "paragraphs": [
+    {
+     "ckb": "بانگهێشت: Bu akşam bize gelir misin? (ئەمشەو دێیتە ماڵمان؟)."
+    },
+    {
+     "ckb": "ڕەتکردنەوە: Çok isterdim ama maalesef işim var (زۆرم حەز دەکرد، بەڵام بەداخەوە کارم هەیە؛ maalesef = بەداخەوە)."
+    },
+    {
+     "ckb": "پێشنیار: Başka bir gün olur mu? (ڕۆژێکی تر دەبێت؟)."
+    }
+   ],
+   "callout": {
+    "ckb": "Çok isterdim ama maalesef işim var."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان"
+   },
+   "words": [
+    {
+     "entryId": "tr.aksam"
+    },
+    {
+     "entryId": "tr.b1.maalesef"
+    },
+    {
+     "entryId": "tr.kz.is"
+    },
+    {
+     "entryId": "tr.gun"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "نموونەکان"
+   },
+   "sentences": [
+    {
+     "id": "entr.b1u18l2.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "akşam"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bize"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "gelir"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "misin?"
+      }
+     ],
+     "translations": {
+      "ckb": "ئەمشەو دێیتە ماڵمان؟"
+     },
+     "note": {
+      "ckb": "bu akşam = ئەمشەو."
+     }
+    },
+    {
+     "id": "entr.b1u18l2.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Çok"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "isterdim"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ama"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "maalesef"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "işim"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "var."
+      }
+     ],
+     "translations": {
+      "ckb": "زۆرم حەز دەکرد، بەڵام بەداخەوە کارم هەیە."
+     },
+     "note": {
+      "ckb": "maalesef = بەداخەوە."
+     }
+    },
+    {
+     "id": "entr.b1u18l2.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Başka"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bir"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "gün"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "olur"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "mu?"
+      }
+     ],
+     "translations": {
+      "ckb": "ڕۆژێکی تر دەبێت؟"
+     },
+     "note": {
+      "ckb": "başka bir gün = ڕۆژێکی تر."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u18l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام ڕستە؟"
+     },
+     "audio": {
+      "text": "Çok isterdim ama maalesef işim var.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Çok isterdim ama maalesef işim var.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Çok isterim, gelirim.",
+       "lang": "tr",
+       "why": {
+        "ckb": "ئەمە «بە خۆشحاڵییەوە، دێم»ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hayır, gelmek istemiyorum.",
+       "lang": "tr",
+       "why": {
+        "ckb": "ئەمە «نەخێر، نامەوێت بێم»ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "ama maalesef = بەڵام بەداخەوە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u18l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«ئەمشەو دێیتە ماڵمان؟»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu akşam bize gelir misin?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bu akşam bize geldin mi?",
+       "lang": "tr",
+       "why": {
+        "ckb": "ئەمە «ئەمشەو هاتیتە ماڵمان؟»ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bu akşam size gelebilir miyiz?",
+       "lang": "tr",
+       "why": {
+        "ckb": "ئەمە «دەتوانین ئەمشەو بێینە ماڵتان؟»ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "gelir misin = دێیتە."
+     }
+    },
+    {
+     "id": "entr.b1u18l2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "ckb": "ڕستەی «ڕۆژێکی تر دەبێت؟» دروست بکە."
+     },
+     "tiles": [
+      "Başka",
+      "bir",
+      "gün",
+      "olur",
+      "mu",
+      "oldu"
+     ],
+     "answers": [
+      [
+       "Başka",
+       "bir",
+       "gün",
+       "olur",
+       "mu"
+      ]
+     ],
+     "explanation": {
+      "ckb": "Başka bir gün + olur mu?"
+     },
+     "stimulus": {
+      "text": "ڕۆژێکی تر دەبێت؟",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "بانگهێشتێک بە ڕێزەوە ڕەت بکەرەوە."
+   },
+   "prompts": [
+    {
+     "text": "Bu akşam bize gelir misin? Çok isterdim ama maalesef işim var. Başka bir gün olur mu?",
+     "lang": "tr",
+     "translation": {
+      "ckb": "ئەمشەو دێیتە ماڵمان؟ زۆرم حەز دەکرد، بەڵام بەداخەوە کارم هەیە. ڕۆژێکی تر دەبێت؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە سۆرانیـەوە بۆ تورکی"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u18l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ckb": "بە تورکی بنووسە: «بەداخەوە»"
+     },
+     "answers": [
+      "maalesef",
+      "Maalesef",
+      "ne yazık ki"
+     ],
+     "nearMisses": [
+      {
+       "answer": "malesef",
+       "why": {
+        "ckb": "دوو a: maalesef."
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "maalesef = بەداخەوە."
+     },
+     "stimulus": {
+      "text": "بەداخەوە",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە تورکیـەوە بۆ سۆرانی"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u18l2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "akşam",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ئێوارە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "maalesef",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "بەداخەوە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "iş",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "کار",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "gün",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ڕۆژ",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "ڕەتکردنەوەی بە ڕێز."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.b1u18l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«زۆرم حەز دەکرد، بەڵام بەداخەوە کارم هەیە.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Çok isterdim ama maalesef işim var.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Maalesef istemiyorum.",
+       "lang": "tr",
+       "why": {
+        "ckb": "ئەمە «بەداخەوە، نامەوێت»ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Yarın işim var.",
+       "lang": "tr",
+       "why": {
+        "ckb": "ئەمە «سبەی کارم هەیە»ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "çok isterdim = زۆرم حەز دەکرد."
+     }
+    },
+    {
+     "id": "entr.b1u18l2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«Başka bir gün olur mu?» واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ڕۆژێکی تر دەبێت؟",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ئەمڕۆ دەبێت؟",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە «Bugün olur mu?»یە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "کام ڕۆژ؟",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە «Hangi gün?»یە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "başka bir gün = ڕۆژێکی تر."
+     }
+    },
+    {
+     "id": "entr.b1u18l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "ڕاست یان هەڵە؟"
+     },
+     "statement": {
+      "ckb": "لە تورکیدا «بەداخەوە» maalesef ـە."
+     },
+     "answer": true,
+     "explanation": {
+      "ckb": "ڕاستە: maalesef = بەداخەوە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "پوختە"
+   },
+   "points": [
+    {
+     "ckb": "Bu akşam bize gelir misin?"
+    },
+    {
+     "ckb": "Çok isterdim ama maalesef işim var · Başka bir gün olur mu?"
+    }
+   ]
+  }
+ ]
+}

@@ -328,7 +328,8 @@
 - **B1 tematik ünite b1.u15 'Eğitim' 30 kursun hepsinde** (60 ders; 6743 ders): üniversitede (mühendislik okumak, zor ama ilginç dersler, sınavlar) ve dil kursu (haftada iki kez, sabırlı öğretmen).
 - **B1 tematik ünite b1.u16 'Spor ve boş zaman' 30 kursun hepsinde** (60 ders; 6803 ders): spor (boş zamanda futbol, pazar maçı, takım kazandı) ve hobiler (resme başlamak, rahatlatan hobi, boş zamanda ne yaparsın).
 - **B1 tematik ünite b1.u17 'Medya ve internet' 30 kursun hepsinde** (60 ders; 6863 ders): haberler (internetten okumak, her haber doğru değil, kaynağı kontrol etmek) ve ekran süresi (günde üç saat, azaltmalıyım, telefonu kapatmak).
-- Sıradaki: A2–B1'deki kalan temalar (ör. iş arama ve özgeçmiş, yardım istemek ve rica); TTS turu 66 bitince toplu hızlı denetim (b1.u1–u17) + commit; sonra yeni Soranî TTS turu (b1.u6–u17 metinleri).
+- **B1 tematik ünite b1.u18 'Rica ve kibarlık' 30 kursun hepsinde** (60 ders; 6923 ders): yardım istemek (bir konuda yardım, mektup çevirmek, sana borçluyum) ve kibarca reddetmek (çok isterdim ama maalesef, başka bir gün olur mu).
+- Sıradaki: B1 tematik üniteler u1–u18 tamam; TTS turu 66 bitince toplu hızlı denetim (b1.u1–u18) + tam test + commit; sonra yeni Soranî TTS turu (b1.u6–u18 metinleri). İsteğe bağlı ek: iş arama ve özgeçmiş.
 - Soranî Aran sesleri tamamlandı (1.996 metin); eski sonuçlar ve hazır seslerle birleşik eşleme: /tmp/zb/ckb_tts/merged.json (2.525 metin), REGA_AUDIO bununla çalıştırılıyor.
 - Soranî hedefli 5 kursa (tr/en/kmr/ar/fa-ckb) A0 'Latin harflerle Soranî' dersi eklendi (a0.lat, alfabe ünitesinin ardından): ř ł ḧ ẍ ʿ, ê î û, و = w/u, ی = y/î, yazılmayan kısa i; yazıyı soran alıştırmalarda seçenekler Arap harfli kalır (ckb-Arab). Tek başına yazılmış harfler artık harf değeriyle çevriliyor.
 - Sıradaki: yeni Soranî metinler için Aran sesiyle ek ses üretimi; Kurmancî/Soranî için B2+ kaynak arayışı.
