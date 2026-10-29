@@ -1,0 +1,604 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-kmr.a2.u7.l2",
+ "courseId": "ar-kmr",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "ar": "Pakêta min nehat: طرد لم يصل"
+ },
+ "objective": {
+  "ar": "أبلغ عن طرد لم يصل"
+ },
+ "outcomes": [
+  {
+   "ar": "أذكر المشكلة: Pakêta min nehat."
+  },
+  {
+   "ar": "أقول متى أرسلته: Min du hefte berê ew şand."
+  },
+  {
+   "ar": "أطلب: Hûn dikarin lê binêrin?"
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "ar-kmr.a2.u7.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.kz.hefte",
+  "kmr.a2.paket",
+  "kmr.kz.postexane",
+  "kmr.a2.gihistin"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A2 ünite 7 (postanede) tr-kmr'den ar açıklamalarla uyarlandı; açıklamalar (ar) anadili öğretmenince, hedef dil içeriği bir kmr öğretmenince gözden geçirilmeli. Olumsuz geçmiş (nehat / نەگەیشت / نرسید / لَمْ يَصِلْ / didn't / gelmedi), 'önce' kuruluşu (berê / لەمەوبەر / پیش / قَبْلَ / ago / önce), ergatif ve akraba kelime notları (pakêt, بسته، وَصَلَ) özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "الماضي والحالة الإرجاعيّة (a1.u2)؛ dikarin + bi- (a2.g1)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "طرد لم يصل"
+   },
+   "paragraphs": [
+    {
+     "ar": "الماضي المنفيّ: ne- + الماضي: hat (جاء) → nehat (لم يأتِ). Pakêta min nehat (لم يصل طردي)."
+    },
+    {
+     "ar": "«قبل»: … berê بعد المدّة. Min du hefte berê ew şand (أرسلته قبل أسبوعين). الفعل متعدٍّ فالفاعل Min (a1.u2)."
+    },
+    {
+     "ar": "الطلب: Hûn dikarin lê binêrin, ji kerema xwe? (هل يمكنكم أن تتحقّقوا من فضلكم؟؛ lê nêrîn = نظر إلى)."
+    }
+   ],
+   "callout": {
+    "ar": "Pakêta min nehat. Min du hefte berê ew şand."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات"
+   },
+   "words": [
+    {
+     "entryId": "kmr.kz.hefte"
+    },
+    {
+     "entryId": "kmr.a2.paket"
+    },
+    {
+     "entryId": "kmr.kz.postexane"
+    },
+    {
+     "entryId": "kmr.a2.gihistin"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "أمثلة"
+   },
+   "sentences": [
+    {
+     "id": "trkmr.a2u7l2.s1",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Pakêta"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "min"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "nehat."
+      }
+     ],
+     "translations": {
+      "ar": "لم يصل طردي."
+     },
+     "note": {
+      "ar": "ne- + hat = لم يصل."
+     }
+    },
+    {
+     "id": "trkmr.a2u7l2.s2",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Min"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "du"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "hefte"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "berê"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ew"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "şand."
+      }
+     ],
+     "translations": {
+      "ar": "أرسلته قبل أسبوعين."
+     },
+     "note": {
+      "ar": "… berê = قبل."
+     }
+    },
+    {
+     "id": "trkmr.a2u7l2.s3",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Hûn"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "dikarin"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "lê"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "binêrin,"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ji"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kerema"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "xwe?"
+      }
+     ],
+     "translations": {
+      "ar": "هل يمكنكم أن تتحقّقوا من فضلكم؟"
+     },
+     "note": {
+      "ar": "lê nêrîn = نظر، تحقّق."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "trkmr.a2u7l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ جملة؟"
+     },
+     "audio": {
+      "text": "Min du hefte berê ew şand.",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Min du hefte berê ew şand.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Min sê hefte berê ew şand.",
+       "lang": "kmr",
+       "why": {
+        "ar": "sê = ثلاثة."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Min du roj berê ew şand.",
+       "lang": "kmr",
+       "why": {
+        "ar": "roj = يوم."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "du hefte = أسبوعان."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "trkmr.a2u7l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«لم يصل طردي.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Pakêta min nehat.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Pakêta min hat.",
+       "lang": "kmr",
+       "why": {
+        "ar": "هذه «وصل طردي»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Pakêta min nayê.",
+       "lang": "kmr",
+       "why": {
+        "ar": "هذه «لا يصل طردي»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "nehat = لم يصل."
+     }
+    },
+    {
+     "id": "trkmr.a2u7l2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "kmr",
+     "prompt": {
+      "ar": "رتّب الجملة: «أرسلته قبل أسبوعين.»"
+     },
+     "tiles": [
+      "Min",
+      "du",
+      "hefte",
+      "berê",
+      "ew",
+      "şand",
+      "Ez"
+     ],
+     "answers": [
+      [
+       "Min",
+       "du",
+       "hefte",
+       "berê",
+       "ew",
+       "şand"
+      ]
+     ],
+     "explanation": {
+      "ar": "Min (الحالة الإرجاعيّة) + du hefte berê + ew şand."
+     },
+     "stimulus": {
+      "text": "أرسلته قبل أسبوعين.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "أبلغ عن طردك الذي لم يصل."
+   },
+   "prompts": [
+    {
+     "text": "Silav. Pakêta min nehat. Min du hefte berê ew şand. Hûn dikarin lê binêrin, ji kerema xwe?",
+     "lang": "kmr",
+     "translation": {
+      "ar": "مرحبًا. لم يصل طردي. أرسلته قبل أسبوعين. هل يمكنكم أن تتحقّقوا من فضلكم؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربيّة إلى الكرمانجيّة"
+   },
+   "exercises": [
+    {
+     "id": "trkmr.a2u7l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "ar": "اكتب بالكرمانجيّة: «أسبوع»"
+     },
+     "answers": [
+      "hefte",
+      "Hefte",
+      "heftê"
+     ],
+     "nearMisses": [
+      {
+       "answer": "hafta",
+       "why": {
+        "ar": "في الكرمانجيّة e: hefte."
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "hefte = أسبوع."
+     },
+     "stimulus": {
+      "text": "أسبوع",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الكرمانجيّة إلى العربيّة"
+   },
+   "exercises": [
+    {
+     "id": "trkmr.a2u7l2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "طابِق."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "nehat",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "لم يصل",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "berê",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "قبل",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "hefte",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "أسبوع",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "lê binêrin",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "تحقّقوا (أمر)",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "طرد لم يصل."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "trkmr.a2u7l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«أرسلته قبل أسبوعين.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Min du hefte berê ew şand.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Ez du hefte berê ew şand.",
+       "lang": "kmr",
+       "why": {
+        "ar": "يجب أن يكون الفاعل Min (الحالة الإرجاعيّة)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Min du hefte şûnde ew şand.",
+       "lang": "kmr",
+       "why": {
+        "ar": "şûnde = بعد."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "Min + … berê + şand."
+     }
+    },
+    {
+     "id": "trkmr.a2u7l2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "ما معنى «Hûn dikarin lê binêrin?»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هل يمكنكم أن تتحقّقوا؟",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "هل تحقّقتم؟",
+       "lang": "ar",
+       "why": {
+        "ar": "هذه «We lê nêrî?»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "هل تريدون أن تتحقّقوا؟",
+       "lang": "ar",
+       "why": {
+        "ar": "هذه «Hûn dixwazin lê binêrin?»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "dikarin + binêrin."
+     }
+    },
+    {
+     "id": "trkmr.a2u7l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صح أم خطأ؟"
+     },
+     "statement": {
+      "ar": "في الكرمانجيّة يُنفى الماضي بـ ne-: hat → nehat."
+     },
+     "answer": true,
+     "explanation": {
+      "ar": "صحيح: nehat = لم يأتِ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة"
+   },
+   "points": [
+    {
+     "ar": "Pakêta min nehat · Min du hefte berê ew şand"
+    },
+    {
+     "ar": "Hûn dikarin lê binêrin, ji kerema xwe?"
+    }
+   ]
+  }
+ ]
+}
