@@ -1,0 +1,575 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-tr.a2.u4.l2",
+ "courseId": "fa-tr",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "fa": "Gelemem: عوض کردن وقت"
+ },
+ "objective": {
+  "fa": "وقت را عوض کن و بگو دیر می‌رسی"
+ },
+ "outcomes": [
+  {
+   "fa": "می‌گویم نمی‌توانم بیایم: Perşembe gelemem."
+  },
+  {
+   "fa": "تغییر می‌خواهم: Randevuyu pazartesiye alabilir miyiz?"
+  },
+  {
+   "fa": "می‌گویم دیر می‌رسم: On dakika geç kalacağım."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "fa-tr.a2.u4.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.gec",
+  "tr.kz.dakika",
+  "tr.pazartesi",
+  "tr.a2.randevu"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A2 ünite 4 (randevu) en-tr'den fa açıklamalarla uyarlandı; açıklamalar (fa) anadili öğretmenince, hedef dil içeriği bir tr öğretmenince gözden geçirilmeli. İstek + dilek kipi (dixwazim bigirim / دەمەوێت وەربگرم / می‌خواهم بگیرم / أُرِيدُ أَنْ آخُذَ / I'd like to), olumsuz yetenek (nikarim / ناتوانم / نمی‌توانم / لَا أَسْتَطِيعُ / can't / -(y)AmA), gelecek ve randevu kelimesi notları (randevû, مەوعید، وقت، مَوْعِد) özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های پیش"
+   },
+   "points": [
+    {
+     "fa": "-(y)Abil- = توانستن (a2.g1)؛ -(y)AcAk = آینده (a1.g1)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "عوض کردن وقت"
+   },
+   "paragraphs": [
+    {
+     "fa": "«نمی‌توانم بیایم»: gelemem (gel + eme + m). منفیِ -(y)Abil می‌شود -(y)AmA: gelebilirim (می‌توانم بیایم) → gelemem (نمی‌توانم بیایم)."
+    },
+    {
+     "fa": "تغییر: Randevuyu pazartesiye alabilir miyiz? (می‌شود وقت را به دوشنبه منتقل کنیم؟؛ pazartesi + ye = به دوشنبه). جواب: Evet, pazartesi saat dört olur."
+    },
+    {
+     "fa": "دیر کردن: Özür dilerim, on dakika geç kalacağım (ببخشید، ده دقیقه دیر می‌رسم). geç kalmak = دیر کردن؛ kal + acak + ım = خواهم ماند (آینده)."
+    }
+   ],
+   "callout": {
+    "fa": "Perşembe gelemem. Randevuyu pazartesiye alabilir miyiz?"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌ها"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.gec"
+    },
+    {
+     "entryId": "tr.kz.dakika"
+    },
+    {
+     "entryId": "tr.pazartesi"
+    },
+    {
+     "entryId": "tr.a2.randevu"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه‌ها"
+   },
+   "sentences": [
+    {
+     "id": "entr.a2u4l2.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Perşembe"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "gelemem."
+      }
+     ],
+     "translations": {
+      "fa": "پنجشنبه نمی‌توانم بیایم."
+     },
+     "note": {
+      "fa": "gel + eme + m."
+     }
+    },
+    {
+     "id": "entr.a2u4l2.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Randevuyu"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "pazartesiye"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "alabilir"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "miyiz?"
+      }
+     ],
+     "translations": {
+      "fa": "می‌شود وقتم را به دوشنبه عوض کنید؟"
+     },
+     "note": {
+      "fa": "pazartesi + ye = به دوشنبه."
+     }
+    },
+    {
+     "id": "entr.a2u4l2.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Özür"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "dilerim,"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "on"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "dakika"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "geç"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kalacağım."
+      }
+     ],
+     "translations": {
+      "fa": "ببخشید، ده دقیقه دیر می‌رسم."
+     },
+     "note": {
+      "fa": "geç kalacağım = دیر می‌رسم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "entr.a2u4l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام جمله؟"
+     },
+     "audio": {
+      "text": "On dakika geç kalacağım.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "On dakika geç kalacağım.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Beş dakika geç kalacağım.",
+       "lang": "tr",
+       "why": {
+        "fa": "beş = پنج."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Yirmi dakika geç kalacağım.",
+       "lang": "tr",
+       "why": {
+        "fa": "yirmi = بیست."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "on dakika = ده دقیقه."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "entr.a2u4l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«پنجشنبه نمی‌توانم بیایم.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Perşembe gelemem.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Perşembe gelebilirim.",
+       "lang": "tr",
+       "why": {
+        "fa": "gelebilirim = می‌توانم بیایم."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Perşembe gelmem.",
+       "lang": "tr",
+       "why": {
+        "fa": "این «نمی‌آیم» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "gelemem = نمی‌توانم بیایم."
+     }
+    },
+    {
+     "id": "entr.a2u4l2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "fa": "جمله را بساز: «می‌شود وقتم را به دوشنبه عوض کنید؟»"
+     },
+     "tiles": [
+      "Randevuyu",
+      "pazartesiye",
+      "alabilir",
+      "miyiz",
+      "pazartesi"
+     ],
+     "answers": [
+      [
+       "Randevuyu",
+       "pazartesiye",
+       "alabilir",
+       "miyiz"
+      ]
+     ],
+     "explanation": {
+      "fa": "Randevuyu + pazartesiye + alabilir miyiz?"
+     },
+     "stimulus": {
+      "text": "می‌شود وقتم را به دوشنبه عوض کنید؟",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار"
+   },
+   "intro": {
+    "fa": "وقت را عوض کن و بگو دیر می‌رسی."
+   },
+   "prompts": [
+    {
+     "text": "Merhaba. Perşembe gelemem. Randevuyu pazartesiye alabilir miyiz? Teşekkürler. Özür dilerim, on dakika geç kalacağım.",
+     "lang": "tr",
+     "translation": {
+      "fa": "سلام. پنجشنبه نمی‌توانم بیایم. می‌شود وقتم را به دوشنبه عوض کنید؟ ممنون. ببخشید، ده دقیقه دیر می‌رسم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به ترکی"
+   },
+   "exercises": [
+    {
+     "id": "entr.a2u4l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "fa": "به ترکی بنویس: «دیر»"
+     },
+     "answers": [
+      "geç",
+      "Geç"
+     ],
+     "nearMisses": [
+      {
+       "answer": "gec",
+       "why": {
+        "fa": "با ç: geç."
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "geç = دیر."
+     },
+     "stimulus": {
+      "text": "دیر",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از ترکی به فارسی"
+   },
+   "exercises": [
+    {
+     "id": "entr.a2u4l2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جور کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "gelemem",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "نمی‌توانم بیایم",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "geç",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "دیر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "dakika",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "دقیقه",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "özür dilerim",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ببخشید",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "عوض کردن وقت."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.a2u4l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«ببخشید، ده دقیقه دیر می‌رسم.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "On dakika geç kalacağım.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "On dakika geç kaldım.",
+       "lang": "tr",
+       "why": {
+        "fa": "گذشته: دیر رسیدم."
+       }
+      },
+      {
+       "id": "c",
+       "text": "On dakika erken geleceğim.",
+       "lang": "tr",
+       "why": {
+        "fa": "erken = زود."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "geç kal + acağım = دیر می‌رسم."
+     }
+    },
+    {
+     "id": "entr.a2u4l2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«Randevuyu pazartesiye alabilir miyiz?» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "می‌شود وقتم را به دوشنبه عوض کنید؟",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دوشنبه وقت دارم؟",
+       "lang": "fa",
+       "why": {
+        "fa": "این «Pazartesi randevum var mı?» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دوشنبه نمی‌توانم بیایم.",
+       "lang": "fa",
+       "why": {
+        "fa": "این «Pazartesi gelemem.» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "-ye = به; alabilir miyiz = می‌شود …؟"
+     }
+    },
+    {
+     "id": "entr.a2u4l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست یا نادرست؟"
+     },
+     "statement": {
+      "fa": "در ترکی «نمی‌توانم» با -(y)AmA ساخته می‌شود: gelemem."
+     },
+     "answer": true,
+     "explanation": {
+      "fa": "درست: gel + eme + m."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "Perşembe gelemem · Randevuyu pazartesiye alabilir miyiz?"
+    },
+    {
+     "fa": "Özür dilerim, on dakika geç kalacağım"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,646 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-en.a2.u4.l1",
+ "courseId": "ckb-en",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "ckb": "I'd like to make an appointment: مەوعید وەرگرتن"
+ },
+ "objective": {
+  "ckb": "بە تەلەفۆن مەوعید وەربگرە"
+ },
+ "outcomes": [
+  {
+   "ckb": "داوای مەوعید دەکەم: I'd like to make an appointment."
+  },
+  {
+   "ckb": "ڕۆژ و کاتژمێر دەپرسم: Is tomorrow at ten OK?"
+  },
+  {
+   "ckb": "قبووڵ دەکەم: OK, Thursday at three."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "ckb-en.a2.u3.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.a2.appointment",
+  "en.a2.full",
+  "en.tomorrow",
+  "en.thursday"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "A2 ünite 4 (randevu) tr-en'den ckb açıklamalarla uyarlandı; açıklamalar (ckb) anadili öğretmenince, hedef dil içeriği bir en öğretmenince gözden geçirilmeli. İstek + dilek kipi (dixwazim bigirim / دەمەوێت وەربگرم / می‌خواهم بگیرم / أُرِيدُ أَنْ آخُذَ / I'd like to), olumsuz yetenek (nikarim / ناتوانم / نمی‌توانم / لَا أَسْتَطِيعُ / can't / -(y)AmA), gelecek ve randevu kelimesi notları (randevû, مەوعید، وقت، مَوْعِد) özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "I'd like to (a2.u2)؛ ڕۆژ و کاتژمێر (a0.u5)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "مەوعید وەرگرتن"
+   },
+   "paragraphs": [
+    {
+     "ckb": "داواکاری: I'd like to make an appointment with the doctor (دەمەوێت مەوعیدێک لای دکتۆر وەربگرم). مەوعید «دروست دەکرێت»: make an appointment. بۆ کاتژمێر at، بۆ ڕۆژ on."
+    },
+    {
+     "ckb": "ڕۆژ و کاتژمێر: Is tomorrow at ten OK? (سبەینێ کاتژمێر دە گونجاوە؟). سکرتێر: No, tomorrow is full (نەخێر، سبەینێ پڕە). Thursday at three is possible (پێنجشەممە کاتژمێر سێ دەبێت)."
+    },
+    {
+     "ckb": "قبووڵکردن: OK, Thursday at three (باشە، پێنجشەممە کاتژمێر سێ). سوپاس: Thank you very much."
+    }
+   ],
+   "callout": {
+    "ckb": "Is tomorrow at ten OK? — No, tomorrow is full. Thursday at three is possible."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان"
+   },
+   "words": [
+    {
+     "entryId": "en.a2.appointment"
+    },
+    {
+     "entryId": "en.a2.full"
+    },
+    {
+     "entryId": "en.tomorrow"
+    },
+    {
+     "entryId": "en.thursday"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "نموونەکان"
+   },
+   "sentences": [
+    {
+     "id": "tren.a2u4l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I'd"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "like"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "to"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "make"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "an"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "appointment"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "with"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "doctor."
+      }
+     ],
+     "translations": {
+      "ckb": "دەمەوێت مەوعیدێک لای دکتۆر وەربگرم."
+     },
+     "note": {
+      "ckb": "make an appointment = مەوعید وەرگرتن."
+     }
+    },
+    {
+     "id": "tren.a2u4l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Is"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tomorrow"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "at"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ten"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "OK?"
+      }
+     ],
+     "translations": {
+      "ckb": "سبەینێ کاتژمێر دە گونجاوە؟"
+     },
+     "note": {
+      "ckb": "at ten = کاتژمێر دە."
+     }
+    },
+    {
+     "id": "tren.a2u4l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "No,"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tomorrow"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "full."
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "Thursday"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "at"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "three"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "possible."
+      }
+     ],
+     "translations": {
+      "ckb": "نەخێر، سبەینێ پڕە. پێنجشەممە کاتژمێر سێ دەبێت."
+     },
+     "note": {
+      "ckb": "full = پڕ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "tren.a2u4l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام ڕستە؟"
+     },
+     "audio": {
+      "text": "Is tomorrow at ten OK?",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Is tomorrow at ten OK?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Is tomorrow at two OK?",
+       "lang": "en",
+       "why": {
+        "ckb": "two = دوو."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Is today at ten OK?",
+       "lang": "en",
+       "why": {
+        "ckb": "today = ئەمڕۆ."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "tomorrow = سبەینێ, ten = دە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "tren.a2u4l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«نەخێر، سبەینێ پڕە.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "No, tomorrow is full.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Yes, tomorrow is free.",
+       "lang": "en",
+       "why": {
+        "ckb": "ئەمە «بەڵێ، سبەینێ بەتاڵە»یە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "No, today is full.",
+       "lang": "en",
+       "why": {
+        "ckb": "today = ئەمڕۆ."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "full = پڕ."
+     }
+    },
+    {
+     "id": "tren.a2u4l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ckb": "ڕستەی «دەمەوێت مەوعیدێک وەربگرم.» دروست بکە."
+     },
+     "tiles": [
+      "I'd",
+      "like",
+      "to",
+      "make",
+      "an",
+      "appointment",
+      "take"
+     ],
+     "answers": [
+      [
+       "I'd",
+       "like",
+       "to",
+       "make",
+       "an",
+       "appointment"
+      ]
+     ],
+     "explanation": {
+      "ckb": "I'd like to + make an appointment."
+     },
+     "stimulus": {
+      "text": "دەمەوێت مەوعیدێک وەربگرم.",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "بە تەلەفۆن مەوعید وەربگرە."
+   },
+   "prompts": [
+    {
+     "text": "Hello. I'd like to make an appointment with the doctor. Is tomorrow at ten OK? OK, Thursday at three. Thank you very much.",
+     "lang": "en",
+     "translation": {
+      "ckb": "سڵاو. دەمەوێت مەوعیدێک لای دکتۆر وەربگرم. سبەینێ کاتژمێر دە گونجاوە؟ باشە، با پێنجشەممە کاتژمێر سێ بێت. زۆر سوپاس."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە سۆرانیـەوە بۆ ئینگلیزی"
+   },
+   "exercises": [
+    {
+     "id": "tren.a2u4l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ckb": "بە ئینگلیزی بنووسە: «مەوعید»"
+     },
+     "answers": [
+      "appointment",
+      "Appointment",
+      "an appointment"
+     ],
+     "nearMisses": [
+      {
+       "answer": "apointment",
+       "why": {
+        "ckb": "دوو p: appointment."
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "appointment = مەوعید."
+     },
+     "stimulus": {
+      "text": "مەوعید",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە ئینگلیزیـەوە بۆ سۆرانی"
+   },
+   "exercises": [
+    {
+     "id": "tren.a2u4l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "appointment",
+        "lang": "en"
+       },
+       "right": {
+        "text": "مەوعید",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "OK",
+        "lang": "en"
+       },
+       "right": {
+        "text": "گونجاو",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "full",
+        "lang": "en"
+       },
+       "right": {
+        "text": "پڕ",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "tomorrow",
+        "lang": "en"
+       },
+       "right": {
+        "text": "سبەینێ",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "مەوعید وەرگرتن."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.a2u4l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«سبەینێ کاتژمێر دە گونجاوە؟»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Is tomorrow at ten OK?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Is tomorrow on ten OK?",
+       "lang": "en",
+       "why": {
+        "ckb": "پێش کاتژمێر at: at ten."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Was yesterday at ten OK?",
+       "lang": "en",
+       "why": {
+        "ckb": "yesterday = دوێنێ."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "at + کاتژمێر."
+     }
+    },
+    {
+     "id": "tren.a2u4l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«Thursday at three is possible» واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پێنجشەممە کاتژمێر سێ دەبێت.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "پێنجشەممە کاتژمێر سێ پڕە.",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە «Thursday at three is full.»یە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "پێنجشەممە ناتوانم بێم.",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە «I can't come on Thursday.»یە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "possible = دەبێت."
+     }
+    },
+    {
+     "id": "tren.a2u4l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "ڕاست یان هەڵە؟"
+     },
+     "statement": {
+      "ckb": "لە ئینگلیزیدا «مەوعید وەرگرتن» take an appointment ـە."
+     },
+     "answer": false,
+     "explanation": {
+      "ckb": "هەڵەیە: make an appointment."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "پوختە"
+   },
+   "points": [
+    {
+     "ckb": "I'd like to make an appointment · Is tomorrow at ten OK?"
+    },
+    {
+     "ckb": "No, tomorrow is full · Thursday at three is possible"
+    }
+   ]
+  }
+ ]
+}
