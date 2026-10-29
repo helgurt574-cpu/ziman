@@ -1,0 +1,585 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-tr.b1.u9.l1",
+ "courseId": "fa-tr",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "fa": "Eczanede: در داروخانه"
+ },
+ "objective": {
+  "fa": "بپرس دارو را چطور باید خورد"
+ },
+ "outcomes": [
+  {
+   "fa": "می‌پرسم دارو را چطور بخورم: … günde kaç kez almalıyım?"
+  },
+  {
+   "fa": "دستور را می‌فهمم: Günde üç kez, yemekten sonra."
+  },
+  {
+   "fa": "عوارض جانبی را می‌فهمم: Biraz uyku yapabilir."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "fa-tr.b1.u8.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.ilac",
+  "tr.kz.kez",
+  "tr.kz.sonra",
+  "tr.kz.uyku"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 ünite 9 (sağlıklı yaşam) en-tr'den fa açıklamalarla uyarlandı; açıklamalar (fa) anadili öğretmenince, hedef dil içeriği bir tr öğretmenince gözden geçirilmeli. 'günde kaç kez' (sıklık), ilaç kullanımı ve yan etki kalıpları, '-meye başladım', '-i azaltmak' ve akraba kelime notları (deva, merre, sıhhi, nısıf, kalil, şeker, ilaç < ilâc) özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های پیش"
+   },
+   "points": [
+    {
+     "fa": "-mAlI (a2.g1)؛ -(y)Abilir (b1.u2)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "در داروخانه"
+   },
+   "paragraphs": [
+    {
+     "fa": "سؤال: Bu ilacı günde kaç kez almalıyım? (این دارو را روزی چند بار باید بخورم؟؛ gün + de = روزی؛ ilaç از عربی «علاج»)."
+    },
+    {
+     "fa": "دستور: Günde üç kez, yemekten sonra (روزی سه بار، بعد از غذا؛ sonra با -DAn می‌آید: yemekten)."
+    },
+    {
+     "fa": "عارضه: Biraz uyku yapabilir (ممکن است کمی خواب بیاورد؛ uyku = خواب)."
+    }
+   ],
+   "callout": {
+    "fa": "Günde üç kez, yemekten sonra. Biraz uyku yapabilir."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌ها"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.ilac"
+    },
+    {
+     "entryId": "tr.kz.kez"
+    },
+    {
+     "entryId": "tr.kz.sonra"
+    },
+    {
+     "entryId": "tr.kz.uyku"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه‌ها"
+   },
+   "sentences": [
+    {
+     "id": "entr.b1u9l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ilacı"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "günde"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kaç"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kez"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "almalıyım?"
+      }
+     ],
+     "translations": {
+      "fa": "این دارو را روزی چند بار باید بخورم؟"
+     },
+     "note": {
+      "fa": "günde kaç kez = روزی چند بار."
+     }
+    },
+    {
+     "id": "entr.b1u9l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Günde"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "üç"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kez,"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yemekten"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "sonra."
+      }
+     ],
+     "translations": {
+      "fa": "روزی سه بار، بعد از غذا."
+     },
+     "note": {
+      "fa": "yemekten sonra = بعد از غذا."
+     }
+    },
+    {
+     "id": "entr.b1u9l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Biraz"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "uyku"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yapabilir."
+      }
+     ],
+     "translations": {
+      "fa": "ممکن است کمی خواب‌آلودتان کند."
+     },
+     "note": {
+      "fa": "uyku = خواب، خواب‌آلودگی."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u9l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام جمله؟"
+     },
+     "audio": {
+      "text": "Günde üç kez, yemekten sonra.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Günde üç kez, yemekten sonra.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Günde üç kez, yemekten önce.",
+       "lang": "tr",
+       "why": {
+        "fa": "önce = قبل از."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Haftada üç kez, yemekten sonra.",
+       "lang": "tr",
+       "why": {
+        "fa": "haftada = هفته‌ای."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "günde = روزی."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u9l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«این دارو را روزی چند بار باید بخورم؟»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu ilacı günde kaç kez almalıyım?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bu ilacı nereden alabilirim?",
+       "lang": "tr",
+       "why": {
+        "fa": "این «این دارو را از کجا می‌توانم بگیرم؟» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bu ilaç ne kadar?",
+       "lang": "tr",
+       "why": {
+        "fa": "این «این دارو چند است؟» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "kaç kez = چند بار."
+     }
+    },
+    {
+     "id": "entr.b1u9l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "fa": "جمله را بساز: «ممکن است کمی خواب‌آلودتان کند.»"
+     },
+     "tiles": [
+      "Biraz",
+      "uyku",
+      "yapabilir",
+      "yaptı"
+     ],
+     "answers": [
+      [
+       "Biraz",
+       "uyku",
+       "yapabilir"
+      ]
+     ],
+     "explanation": {
+      "fa": "Biraz + uyku + yapabilir."
+     },
+     "stimulus": {
+      "text": "ممکن است کمی خواب‌آلودتان کند.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار"
+   },
+   "intro": {
+    "fa": "از داروساز دربارهٔ داروی خودت بپرس."
+   },
+   "prompts": [
+    {
+     "text": "Bu ilacı günde kaç kez almalıyım? Günde üç kez, yemekten sonra. Biraz uyku yapabilir.",
+     "lang": "tr",
+     "translation": {
+      "fa": "این دارو را روزی چند بار باید بخورم؟ روزی سه بار، بعد از غذا. ممکن است کمی خواب‌آلودتان کند."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به ترکی"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u9l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "fa": "به ترکی بنویس: «دارو»"
+     },
+     "answers": [
+      "ilaç",
+      "İlaç"
+     ],
+     "nearMisses": [
+      {
+       "answer": "ilac",
+       "why": {
+        "fa": "با ç: ilaç."
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "ilaç = دارو."
+     },
+     "stimulus": {
+      "text": "دارو",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از ترکی به فارسی"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u9l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جور کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "ilaç",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "دارو",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "kez",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "بار",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "sonra",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "بعد از",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "uyku",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "خواب",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "در داروخانه."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.b1u9l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«این دارو را روزی چند بار باید بخورم؟»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu ilacı günde kaç kez almalıyım?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bu ilacı dün aldım.",
+       "lang": "tr",
+       "why": {
+        "fa": "این «دیروز این دارو را خوردم» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bu ilaç kimin?",
+       "lang": "tr",
+       "why": {
+        "fa": "این «این داروی کیست؟» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "günde kaç kez + almalıyım."
+     }
+    },
+    {
+     "id": "entr.b1u9l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«Günde üç kez, yemekten sonra» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "روزی سه بار، بعد از غذا.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "هفته‌ای سه بار، قبل از غذا.",
+       "lang": "fa",
+       "why": {
+        "fa": "این «Haftada üç kez, yemekten önce.» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "روزی یک بار، صبح.",
+       "lang": "fa",
+       "why": {
+        "fa": "این «Günde bir kez, sabah.» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "günde = روزی."
+     }
+    },
+    {
+     "id": "entr.b1u9l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست یا نادرست؟"
+     },
+     "statement": {
+      "fa": "در ترکی «روزی سه بار» günde üç kez است."
+     },
+     "answer": true,
+     "explanation": {
+      "fa": "درست: gün + de = روزی."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "Bu ilacı günde kaç kez almalıyım?"
+    },
+    {
+     "fa": "Günde üç kez, yemekten sonra · Biraz uyku yapabilir"
+    }
+   ]
+  }
+ ]
+}

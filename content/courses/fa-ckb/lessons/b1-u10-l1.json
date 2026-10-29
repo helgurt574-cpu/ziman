@@ -1,0 +1,562 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-ckb.b1.u10.l1",
+ "courseId": "fa-ckb",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "fa": "شاشەی مۆبایلەکەم شکا: تعمیر گوشی"
+ },
+ "objective": {
+  "fa": "دستگاه خراب را برای تعمیر بده"
+ },
+ "outcomes": [
+  {
+   "fa": "خرابی را می‌گویم: شاشەی مۆبایلەکەم شکا."
+  },
+  {
+   "fa": "قیمت را می‌پرسم: چاککردنەوەکەی بە چەندە؟"
+  },
+  {
+   "fa": "مدت را می‌فهمم: تا سبەینێ ئامادە دەبێت."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "fa-ckb.b1.u9.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.b1.mobayl",
+  "ckb.b1.shashe",
+  "ckb.b1.chakkirdinewe",
+  "ckb.b1.amade"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 ünite 10 (teknoloji sorunları) tr-ckb'den fa açıklamalarla uyarlandı; açıklamalar (fa) anadili öğretmenince, hedef dil içeriği bir ckb öğretmenince gözden geçirilmeli. arıza ve tamir kalıpları ('ekranı kırıldı', 'kaça olur', 'yarına kadar'), cihaz açıp kapatma fiilleri, 'hiçbir şey' + olumsuz fiil (İngilizcede olumlu) ve akraba kelime notları (tamir, hazır, ittisal, siyanet, tağyir) özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های پیش"
+   },
+   "points": [
+    {
+     "fa": "اضافه ـی (a1)؛ تا سبەینێ (b1.u1)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "تعمیر گوشی"
+   },
+   "paragraphs": [
+    {
+     "fa": "خرابی: شاشەی مۆبایلەکەم شکا (صفحه‌ی گوشی‌ام شکست؛ شکان = شکستن)."
+    },
+    {
+     "fa": "قیمت: چاککردنەوەکەی بە چەندە؟ (تعمیرش چقدر می‌شود؟؛ چاک = خوب؛ بە چەندە = به چند)."
+    },
+    {
+     "fa": "مدت: تا سبەینێ ئامادە دەبێت (تا فردا آماده می‌شود؛ تا = تا؛ ئامادە = آماده)."
+    }
+   ],
+   "callout": {
+    "fa": "شاشەی مۆبایلەکەم شکا. چاککردنەوەکەی بە چەندە؟"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌ها"
+   },
+   "words": [
+    {
+     "entryId": "ckb.b1.mobayl"
+    },
+    {
+     "entryId": "ckb.b1.shashe"
+    },
+    {
+     "entryId": "ckb.b1.chakkirdinewe"
+    },
+    {
+     "entryId": "ckb.b1.amade"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "نمونه‌ها"
+   },
+   "sentences": [
+    {
+     "id": "trckb.b1u10l1.s1",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "شاشەی"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "مۆبایلەکەم"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "شکا."
+      }
+     ],
+     "translations": {
+      "fa": "صفحه‌ی گوشی‌ام شکست."
+     },
+     "note": {
+      "fa": "شکان = شکستن."
+     }
+    },
+    {
+     "id": "trckb.b1u10l1.s2",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "چاککردنەوەکەی"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بە"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "چەندە؟"
+      }
+     ],
+     "translations": {
+      "fa": "تعمیرش چقدر می‌شود؟"
+     },
+     "note": {
+      "fa": "بە چەندە = چقدر می‌شود."
+     }
+    },
+    {
+     "id": "trckb.b1u10l1.s3",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "تا"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "سبەینێ"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ئامادە"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "دەبێت."
+      }
+     ],
+     "translations": {
+      "fa": "تا فردا آماده می‌شود."
+     },
+     "note": {
+      "fa": "تا سبەینێ = تا فردا."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "trckb.b1u10l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام جمله؟"
+     },
+     "audio": {
+      "text": "شاشەی مۆبایلەکەم شکا.",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شاشەی مۆبایلەکەم شکا.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "مۆبایلەکەم ون بوو.",
+       "lang": "ckb",
+       "why": {
+        "fa": "این «گوشی‌ام گم شد» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "پاتریی مۆبایلەکەم تەواو بوو.",
+       "lang": "ckb",
+       "why": {
+        "fa": "این «باتری گوشی‌ام تمام شد» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "شاشە = صفحه."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "trckb.b1u10l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«تعمیرش چقدر می‌شود؟»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "چاککردنەوەکەی بە چەندە؟",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "چاککردنەوەکە کەی تەواو دەبێت؟",
+       "lang": "ckb",
+       "why": {
+        "fa": "این «تعمیرش کی تمام می‌شود؟» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ئێوە لێرە چاکی دەکەنەوە؟",
+       "lang": "ckb",
+       "why": {
+        "fa": "این «اینجا تعمیر می‌کنید؟» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "بە چەندە = چقدر می‌شود."
+     }
+    },
+    {
+     "id": "trckb.b1u10l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "ckb",
+     "prompt": {
+      "fa": "جمله را بساز: «تا فردا آماده می‌شود.»"
+     },
+     "tiles": [
+      "تا",
+      "سبەینێ",
+      "ئامادە",
+      "دەبێت",
+      "بوو"
+     ],
+     "answers": [
+      [
+       "تا",
+       "سبەینێ",
+       "ئامادە",
+       "دەبێت"
+      ]
+     ],
+     "explanation": {
+      "fa": "تا سبەینێ + ئامادە دەبێت."
+     },
+     "stimulus": {
+      "text": "تا فردا آماده می‌شود.",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "گفتار"
+   },
+   "intro": {
+    "fa": "گوشی‌ات را به تعمیرگاه ببر."
+   },
+   "prompts": [
+    {
+     "text": "شاشەی مۆبایلەکەم شکا. چاککردنەوەکەی بە چەندە؟ تا سبەینێ ئامادە دەبێت.",
+     "lang": "ckb",
+     "translation": {
+      "fa": "صفحه‌ی گوشی‌ام شکست. تعمیرش چقدر می‌شود؟ تا فردا آماده می‌شود."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "از فارسی به سورانی"
+   },
+   "exercises": [
+    {
+     "id": "trckb.b1u10l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "ckb",
+     "prompt": {
+      "fa": "به سورانی بنویس: «صفحه»"
+     },
+     "answers": [
+      "شاشە"
+     ],
+     "nearMisses": [
+      {
+       "answer": "شاشه",
+       "why": {
+        "fa": "با ە در آخر: شاشە."
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "شاشە = صفحه."
+     },
+     "stimulus": {
+      "text": "صفحه",
+      "lang": "fa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "از سورانی به فارسی"
+   },
+   "exercises": [
+    {
+     "id": "trckb.b1u10l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جور کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "مۆبایل",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "گوشی",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "شاشە",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "صفحه",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "چاککردنەوە",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "تعمیر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "ئامادە",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "آماده",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "تعمیر گوشی."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "trckb.b1u10l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«صفحه‌ی گوشی‌ام شکست.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شاشەی مۆبایلەکەم شکا.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "شاشەی مۆبایلەکەم زۆر گەورەیە.",
+       "lang": "ckb",
+       "why": {
+        "fa": "این «صفحه‌ی گوشی‌ام خیلی بزرگ است» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "مۆبایلێکی نوێم کڕی.",
+       "lang": "ckb",
+       "why": {
+        "fa": "این «یک گوشی نو خریدم» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "شکا = شکست."
+     }
+    },
+    {
+     "id": "trckb.b1u10l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "«تا سبەینێ ئامادە دەبێت» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تا فردا آماده می‌شود.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دیروز آماده بود.",
+       "lang": "fa",
+       "why": {
+        "fa": "این «دوێنێ ئامادە بوو.» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "قابل تعمیر نیست.",
+       "lang": "fa",
+       "why": {
+        "fa": "این «چاک ناکرێتەوە.» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "تا سبەینێ = تا فردا."
+     }
+    },
+    {
+     "id": "trckb.b1u10l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "fa": "درست یا نادرست؟"
+     },
+     "statement": {
+      "fa": "در سورانی «تا فردا» تا سبەینێ است."
+     },
+     "answer": true,
+     "explanation": {
+      "fa": "درست: تا مثل فارسی."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "شاشەی مۆبایلەکەم شکا"
+    },
+    {
+     "fa": "چاککردنەوەکەی بە چەندە؟ · تا سبەینێ ئامادە دەبێت"
+    }
+   ]
+  }
+ ]
+}

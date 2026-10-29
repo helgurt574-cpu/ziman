@@ -1,0 +1,585 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-tr.b1.u9.l1",
+ "courseId": "kmr-tr",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "kmr": "Eczanede: li dermanxaneyê"
+ },
+ "objective": {
+  "kmr": "Bipirse ka derman çawa tê xwarin"
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez dipirsim derman çawa tê xwarin: … günde kaç kez almalıyım?"
+  },
+  {
+   "kmr": "Ez rêwerzê fêm dikim: Günde üç kez, yemekten sonra."
+  },
+  {
+   "kmr": "Ez bandora alî fêm dikim: Biraz uyku yapabilir."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "kmr-tr.b1.u8.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.ilac",
+  "tr.kz.kez",
+  "tr.kz.sonra",
+  "tr.kz.uyku"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 ünite 9 (sağlıklı yaşam) en-tr'den kmr açıklamalarla uyarlandı; açıklamalar (kmr) anadili öğretmenince, hedef dil içeriği bir tr öğretmenince gözden geçirilmeli. 'günde kaç kez' (sıklık), ilaç kullanımı ve yan etki kalıpları, '-meye başladım', '-i azaltmak' ve akraba kelime notları (deva, merre, sıhhi, nısıf, kalil, şeker, ilaç < ilâc) özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "-mAlI (a2.g1); -(y)Abilir (b1.u2)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Li dermanxaneyê"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Pirs: Bu ilacı günde kaç kez almalıyım? (divê ez vî dermanî rojê çend caran bixwim?; gün + de = rojê; kaç kez = çend caran; al + malı + yım = divê ez bigirim)."
+    },
+    {
+     "kmr": "Rêwerz: Günde üç kez, yemekten sonra (rojê sê caran, piştî xwarinê; sonra -DAn digire: yemekten)."
+    },
+    {
+     "kmr": "Bandor: Biraz uyku yapabilir (dibe ku hinekî xewê bîne; uyku yapmak = xew anîn)."
+    }
+   ],
+   "callout": {
+    "kmr": "Günde üç kez, yemekten sonra. Biraz uyku yapabilir."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyv"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.ilac"
+    },
+    {
+     "entryId": "tr.kz.kez"
+    },
+    {
+     "entryId": "tr.kz.sonra"
+    },
+    {
+     "entryId": "tr.kz.uyku"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Mînak"
+   },
+   "sentences": [
+    {
+     "id": "entr.b1u9l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ilacı"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "günde"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kaç"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kez"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "almalıyım?"
+      }
+     ],
+     "translations": {
+      "kmr": "Divê ez vî dermanî rojê çend caran bixwim?"
+     },
+     "note": {
+      "kmr": "günde kaç kez = rojê çend caran."
+     }
+    },
+    {
+     "id": "entr.b1u9l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Günde"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "üç"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kez,"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yemekten"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "sonra."
+      }
+     ],
+     "translations": {
+      "kmr": "Rojê sê caran, piştî xwarinê."
+     },
+     "note": {
+      "kmr": "yemekten sonra = piştî xwarinê."
+     }
+    },
+    {
+     "id": "entr.b1u9l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Biraz"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "uyku"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yapabilir."
+      }
+     ],
+     "translations": {
+      "kmr": "Dibe ku hinekî xewê bîne."
+     },
+     "note": {
+      "kmr": "uyku = xew."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u9l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan hevok?"
+     },
+     "audio": {
+      "text": "Günde üç kez, yemekten sonra.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Günde üç kez, yemekten sonra.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Günde üç kez, yemekten önce.",
+       "lang": "tr",
+       "why": {
+        "kmr": "önce = berî."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Haftada üç kez, yemekten sonra.",
+       "lang": "tr",
+       "why": {
+        "kmr": "haftada = hefteyê."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "günde = rojê."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsîn"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u9l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "\"Divê ez vî dermanî rojê çend caran bixwim?\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu ilacı günde kaç kez almalıyım?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bu ilacı nereden alabilirim?",
+       "lang": "tr",
+       "why": {
+        "kmr": "Ev \"ez dikarim vî dermanî ji ku bistînim?\" e."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bu ilaç ne kadar?",
+       "lang": "tr",
+       "why": {
+        "kmr": "Ev \"ev derman bi çiqasî ye?\" e."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "kaç kez = çend caran."
+     }
+    },
+    {
+     "id": "entr.b1u9l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Hevoka \"Dibe ku hinekî xewê bîne.\" ava bike."
+     },
+     "tiles": [
+      "Biraz",
+      "uyku",
+      "yapabilir",
+      "yaptı"
+     ],
+     "answers": [
+      [
+       "Biraz",
+       "uyku",
+       "yapabilir"
+      ]
+     ],
+     "explanation": {
+      "kmr": "Biraz + uyku + yapabilir."
+     },
+     "stimulus": {
+      "text": "Dibe ku hinekî xewê bîne.",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Li ser dermanê xwe ji dermanfiroş bipirse."
+   },
+   "prompts": [
+    {
+     "text": "Bu ilacı günde kaç kez almalıyım? Günde üç kez, yemekten sonra. Biraz uyku yapabilir.",
+     "lang": "tr",
+     "translation": {
+      "kmr": "Divê ez vî dermanî rojê çend caran bixwim? Rojê sê caran, piştî xwarinê. Dibe ku hinekî xewê bîne."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Ji kurmancî bo tirkî"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u9l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Bi tirkî binivîse: \"derman\""
+     },
+     "answers": [
+      "ilaç",
+      "İlaç"
+     ],
+     "nearMisses": [
+      {
+       "answer": "ilac",
+       "why": {
+        "kmr": "Bi ç: ilaç."
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "ilaç = derman."
+     },
+     "stimulus": {
+      "text": "derman",
+      "lang": "kmr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "Ji tirkî bo kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u9l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "ilaç",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "derman",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "kez",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "car",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "sonra",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "piştî",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "uyku",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "xew",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "Li dermanxaneyê."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.b1u9l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "\"Divê ez vî dermanî rojê çend caran bixwim?\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bu ilacı günde kaç kez almalıyım?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bu ilacı dün aldım.",
+       "lang": "tr",
+       "why": {
+        "kmr": "Ev \"min duh ev derman xwar\" e."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bu ilaç kimin?",
+       "lang": "tr",
+       "why": {
+        "kmr": "Ev \"ev derman yê kê ye?\" e."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "günde kaç kez + almalıyım."
+     }
+    },
+    {
+     "id": "entr.b1u9l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "\"Günde üç kez, yemekten sonra\" tê çi wateyê?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Rojê sê caran, piştî xwarinê.",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "Hefteyê sê caran, berî xwarinê.",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev \"Haftada üç kez, yemekten önce.\" e."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Rojê carekê, sibehê.",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev \"Günde bir kez, sabah.\" e."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "günde = rojê."
+     }
+    },
+    {
+     "id": "entr.b1u9l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "kmr": "Rast e an şaş e?"
+     },
+     "statement": {
+      "kmr": "Di tirkî de \"rojê sê caran\" günde üç kez e."
+     },
+     "answer": true,
+     "explanation": {
+      "kmr": "Rast e: gün + de = rojê."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "Bu ilacı günde kaç kez almalıyım?"
+    },
+    {
+     "kmr": "Günde üç kez, yemekten sonra · Biraz uyku yapabilir"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,609 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-en.b1.u10.l1",
+ "courseId": "ckb-en",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "ckb": "My phone's screen is broken: چاککردنەوەی مۆبایل"
+ },
+ "objective": {
+  "ckb": "ئامێرێکی تێکچوو بدە بۆ چاککردنەوە"
+ },
+ "outcomes": [
+  {
+   "ckb": "تێکچوونەکە دەڵێم: My phone's screen is broken."
+  },
+  {
+   "ckb": "نرخەکە دەپرسم: How much does the repair cost?"
+  },
+  {
+   "ckb": "کاتەکە تێدەگەم: It will be ready by tomorrow."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "ckb-en.b1.u9.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.b1.phone",
+  "en.b1.screen",
+  "en.b1.repair",
+  "en.b1.ready"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 ünite 10 (teknoloji sorunları) tr-en'den ckb açıklamalarla uyarlandı; açıklamalar (ckb) anadili öğretmenince, hedef dil içeriği bir en öğretmenince gözden geçirilmeli. arıza ve tamir kalıpları ('ekranı kırıldı', 'kaça olur', 'yarına kadar'), cihaz açıp kapatma fiilleri, 'hiçbir şey' + olumsuz fiil (İngilizcede olumlu) ve akraba kelime notları (tamir, hazır, ittisal, siyanet, tağyir) özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "'s (a1)؛ by tomorrow (b1.u1)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "چاککردنەوەی مۆبایل"
+   },
+   "paragraphs": [
+    {
+     "ckb": "تێکچوون: My phone's screen is broken (شاشەی مۆبایلەکەم شکاوە؛ phone's = ی مۆبایل؛ broken = شکاو)."
+    },
+    {
+     "ckb": "نرخ: How much does the repair cost? (چاککردنەوەکەی بە چەندە؟)."
+    },
+    {
+     "ckb": "کات: It will be ready by tomorrow (تا سبەینێ ئامادە دەبێت؛ by tomorrow = هەرە درەنگ سبەینێ)."
+    }
+   ],
+   "callout": {
+    "ckb": "My phone's screen is broken. How much does the repair cost?"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان"
+   },
+   "words": [
+    {
+     "entryId": "en.b1.phone"
+    },
+    {
+     "entryId": "en.b1.screen"
+    },
+    {
+     "entryId": "en.b1.repair"
+    },
+    {
+     "entryId": "en.b1.ready"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "نموونەکان"
+   },
+   "sentences": [
+    {
+     "id": "tren.b1u10l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "phone's"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "screen"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "broken."
+      }
+     ],
+     "translations": {
+      "ckb": "شاشەی مۆبایلەکەم شکا."
+     },
+     "note": {
+      "ckb": "broken = شکان."
+     }
+    },
+    {
+     "id": "tren.b1u10l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "How"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "much"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "does"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "repair"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "cost?"
+      }
+     ],
+     "translations": {
+      "ckb": "چاککردنەوەکەی بە چەندە؟"
+     },
+     "note": {
+      "ckb": "how much does … cost = بە چەندە."
+     }
+    },
+    {
+     "id": "tren.b1u10l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "It"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "will"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "be"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ready"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "by"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tomorrow."
+      }
+     ],
+     "translations": {
+      "ckb": "تا سبەینێ ئامادە دەبێت."
+     },
+     "note": {
+      "ckb": "by tomorrow = تا سبەینێ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u10l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام ڕستە؟"
+     },
+     "audio": {
+      "text": "My phone's screen is broken.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "My phone's screen is broken.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "My phone is lost.",
+       "lang": "en",
+       "why": {
+        "ckb": "ئەمە «مۆبایلەکەم ون بوو»ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "My phone's battery is dead.",
+       "lang": "en",
+       "why": {
+        "ckb": "ئەمە «پاتریی مۆبایلەکەم تەواو بوو»ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "screen = شاشە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u10l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«چاککردنەوەکەی بە چەندە؟»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "How much does the repair cost?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "When will the repair be finished?",
+       "lang": "en",
+       "why": {
+        "ckb": "ئەمە «چاککردنەوەکە کەی تەواو دەبێت؟»ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Do you do repairs here?",
+       "lang": "en",
+       "why": {
+        "ckb": "ئەمە «ئێوە لێرە چاکی دەکەنەوە؟»ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "how much does … cost = بە چەندە."
+     }
+    },
+    {
+     "id": "tren.b1u10l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ckb": "ڕستەی «تا سبەینێ ئامادە دەبێت.» دروست بکە."
+     },
+     "tiles": [
+      "It",
+      "will",
+      "be",
+      "ready",
+      "by",
+      "tomorrow",
+      "was"
+     ],
+     "answers": [
+      [
+       "It",
+       "will",
+       "be",
+       "ready",
+       "by",
+       "tomorrow"
+      ]
+     ],
+     "explanation": {
+      "ckb": "It will be ready + by tomorrow."
+     },
+     "stimulus": {
+      "text": "تا سبەینێ ئامادە دەبێت.",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "مۆبایلەکەت ببە بۆ چاککەرەوە."
+   },
+   "prompts": [
+    {
+     "text": "My phone's screen is broken. How much does the repair cost? It will be ready by tomorrow.",
+     "lang": "en",
+     "translation": {
+      "ckb": "شاشەی مۆبایلەکەم شکا. چاککردنەوەکەی بە چەندە؟ تا سبەینێ ئامادە دەبێت."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە سۆرانیـەوە بۆ ئینگلیزی"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u10l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ckb": "بە ئینگلیزی بنووسە: «شاشە»"
+     },
+     "answers": [
+      "screen",
+      "the screen"
+     ],
+     "nearMisses": [
+      {
+       "answer": "skreen",
+       "why": {
+        "ckb": "بە c: screen."
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "screen = شاشە."
+     },
+     "stimulus": {
+      "text": "شاشە",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە ئینگلیزیـەوە بۆ سۆرانی"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u10l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "phone",
+        "lang": "en"
+       },
+       "right": {
+        "text": "مۆبایل",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "screen",
+        "lang": "en"
+       },
+       "right": {
+        "text": "شاشە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "repair",
+        "lang": "en"
+       },
+       "right": {
+        "text": "چاککردنەوە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "ready",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ئامادە",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "چاککردنەوەی مۆبایل."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.b1u10l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«شاشەی مۆبایلەکەم شکا.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "My phone's screen is broken.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "My phone's screen is very big.",
+       "lang": "en",
+       "why": {
+        "ckb": "ئەمە «شاشەی مۆبایلەکەم زۆر گەورەیە»ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I bought a new phone.",
+       "lang": "en",
+       "why": {
+        "ckb": "ئەمە «مۆبایلێکی نوێم کڕی»ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "broken = شکان."
+     }
+    },
+    {
+     "id": "tren.b1u10l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«It will be ready by tomorrow» واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تا سبەینێ ئامادە دەبێت.",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "دوێنێ ئامادە بوو.",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە «It was ready yesterday.»یە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "چاک ناکرێتەوە.",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە «It can't be repaired.»یە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "by tomorrow = تا سبەینێ."
+     }
+    },
+    {
+     "id": "tren.b1u10l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "ڕاست یان هەڵە؟"
+     },
+     "statement": {
+      "ckb": "لە ئینگلیزیدا بۆ دوا کات «تا سبەینێ» by tomorrow ـە."
+     },
+     "answer": true,
+     "explanation": {
+      "ckb": "ڕاستە: by = هەرە درەنگ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "پوختە"
+   },
+   "points": [
+    {
+     "ckb": "My phone's screen is broken"
+    },
+    {
+     "ckb": "How much does the repair cost? · It will be ready by tomorrow"
+    }
+   ]
+  }
+ ]
+}

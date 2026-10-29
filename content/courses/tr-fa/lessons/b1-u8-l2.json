@@ -1,0 +1,584 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-fa.b1.u8.l2",
+ "courseId": "tr-fa",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "tr": "غذایم سرد است: lokantada şikâyet"
+ },
+ "objective": {
+  "tr": "Kibarca şikâyet etmek: غذایم سرد است (yemeğim soğuk), می‌توانید یکی دیگر بیاورید؟ (başka bir tane getirebilir misiniz?), عذر می‌خواهیم، الان یکی تازه می‌آوریم (özür dileriz, hemen yenisini getiriyoruz)."
+ },
+ "outcomes": [
+  {
+   "tr": "Sorunu söylerim: غذایم سرد است."
+  },
+  {
+   "tr": "Kibarca isterim: می‌توانید یکی دیگر بیاورید؟"
+  },
+  {
+   "tr": "Özrü anlarım: عذر می‌خواهیم …"
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-fa.b1.u8.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.ghaza",
+  "fa.ls.cold",
+  "fa.b1.avardan",
+  "fa.b1.ozr"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 tematik ünite (şikâyet ve iade) sıfırdan yazıldı; این کفش‌ها را دیروز خریدم، ولی برایم کوچک است, می‌توانم عوضشان کنم؟, رسیدش را دارید؟, غذایم سرد است, می‌توانید یکی دیگر بیاورید؟, عذر می‌خواهیم، الان یکی تازه می‌آوریم kullanımı ile Türkçe akrabalık notları (ivaz, özür) bir Farsça öğretmenince doğrulanmalı."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "می‌توانید (b1.u3)؛ می‌ + şimdiki = yakın gelecek."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Lokantada şikâyet"
+   },
+   "paragraphs": [
+    {
+     "tr": "Sorun: غذایم سرد است (yemeğim soğuk; غذا + یم = yemeğim; سرد = soğuk)."
+    },
+    {
+     "tr": "İstek: می‌توانید یکی دیگر بیاورید؟ (başka bir tane getirebilir misiniz?; آوردن = getirmek → بیاورید; یکی دیگر = bir başkası)."
+    },
+    {
+     "tr": "Özür: عذر می‌خواهیم، الان یکی تازه می‌آوریم (özür dileriz, hemen yenisini getiriyoruz; عذر خواستن = özür dilemek, \"özür\" ile aynı kelime; الان = şimdi; تازه = taze, yeni)."
+    }
+   ],
+   "callout": {
+    "tr": "غذایم سرد است. می‌توانید یکی دیگر بیاورید؟"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "fa.ghaza"
+    },
+    {
+     "entryId": "fa.ls.cold"
+    },
+    {
+     "entryId": "fa.b1.avardan"
+    },
+    {
+     "entryId": "fa.b1.ozr"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "trfa.b1u8l2.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "غذایم"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "سرد"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است."
+      }
+     ],
+     "translations": {
+      "tr": "Yemeğim soğuk."
+     },
+     "note": {
+      "tr": "سرد = soğuk."
+     }
+    },
+    {
+     "id": "trfa.b1u8l2.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "می‌توانید"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "یکی"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "دیگر"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بیاورید؟"
+      }
+     ],
+     "translations": {
+      "tr": "Başka bir tane getirebilir misiniz?"
+     },
+     "note": {
+      "tr": "بیاورید = getiresiniz."
+     }
+    },
+    {
+     "id": "trfa.b1u8l2.s3",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "عذر"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "می‌خواهیم،"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "الان"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "یکی"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "تازه"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "می‌آوریم."
+      }
+     ],
+     "translations": {
+      "tr": "Özür dileriz, hemen yenisini getiriyoruz."
+     },
+     "note": {
+      "tr": "عذر می‌خواهیم = özür dileriz."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "trfa.b1u8l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi cümle?"
+     },
+     "audio": {
+      "text": "غذایم سرد است.",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "غذایم سرد است.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سوپم سرد است.",
+       "lang": "fa",
+       "why": {
+        "tr": "سوپ = çorba."
+       }
+      },
+      {
+       "id": "c",
+       "text": "غذایم خیلی داغ است.",
+       "lang": "fa",
+       "why": {
+        "tr": "داغ = sıcak."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "غذا = yemek؛ سرد = soğuk."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "trfa.b1u8l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Başka bir tane getirebilir misiniz?\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "می‌توانید یکی دیگر بیاورید؟",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "می‌توانید صورت‌حساب را بیاورید؟",
+       "lang": "fa",
+       "why": {
+        "tr": "Bu \"hesabı getirebilir misiniz?\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "میز دیگری هست؟",
+       "lang": "fa",
+       "why": {
+        "tr": "Bu \"başka bir masa var mı?\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "یکی دیگر = başka bir tane."
+     }
+    },
+    {
+     "id": "trfa.b1u8l2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "fa",
+     "prompt": {
+      "tr": "\"Özür dileriz, hemen yenisini getiriyoruz.\" cümlesini kur."
+     },
+     "tiles": [
+      "عذر",
+      "می‌خواهیم،",
+      "الان",
+      "یکی",
+      "تازه",
+      "می‌آوریم",
+      "آوردیم"
+     ],
+     "answers": [
+      [
+       "عذر",
+       "می‌خواهیم،",
+       "الان",
+       "یکی",
+       "تازه",
+       "می‌آوریم"
+      ]
+     ],
+     "explanation": {
+      "tr": "عذر می‌خواهیم، + الان + یکی تازه + می‌آوریم."
+     },
+     "stimulus": {
+      "text": "Özür dileriz, hemen yenisini getiriyoruz.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Garsona kibarca şikâyet et."
+   },
+   "prompts": [
+    {
+     "text": "غذایم سرد است. می‌توانید یکی دیگر بیاورید؟ عذر می‌خواهیم، الان یکی تازه می‌آوریم.",
+     "lang": "fa",
+     "translation": {
+      "tr": "Yemeğim soğuk. Başka bir tane getirebilir misiniz? Özür dileriz, hemen yenisini getiriyoruz."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden Farsçaya"
+   },
+   "exercises": [
+    {
+     "id": "trfa.b1u8l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "fa",
+     "prompt": {
+      "tr": "Farsça yaz: \"soğuk\""
+     },
+     "answers": [
+      "سرد"
+     ],
+     "nearMisses": [
+      {
+       "answer": "صرد",
+       "why": {
+        "tr": "س ile: سرد."
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "سرد = soğuk."
+     },
+     "stimulus": {
+      "text": "soğuk",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Farsçadan Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "trfa.b1u8l2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "غذا",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "yemek",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "سرد",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "soğuk",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "آوردن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "getirmek",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "عذر خواستن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "özür dilemek",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "Lokantada şikâyet."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "trfa.b1u8l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Yemeğim soğuk.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "غذایم سرد است.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "غذایم خیلی خوشمزه است.",
+       "lang": "fa",
+       "why": {
+        "tr": "Bu \"yemeğim çok lezzetli\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "غذایم کجاست؟",
+       "lang": "fa",
+       "why": {
+        "tr": "Bu \"yemeğim nerede?\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "سرد است = soğuk."
+     }
+    },
+    {
+     "id": "trfa.b1u8l2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"عذر می‌خواهیم، الان یکی تازه می‌آوریم\" ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Özür dileriz, hemen yenisini getiriyoruz.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Teşekkürler, afiyet olsun.",
+       "lang": "tr",
+       "why": {
+        "tr": "O ممنون، نوش جان."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Kusura bakmayın, mutfak kapalı.",
+       "lang": "tr",
+       "why": {
+        "tr": "O ببخشید، آشپزخانه بسته است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "عذر می‌خواهیم = özür dileriz؛ تازه = yeni."
+     }
+    },
+    {
+     "id": "trfa.b1u8l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "Farsçada \"özür dileriz\" عذر می‌خواهیم ile söylenir."
+     },
+     "answer": true,
+     "explanation": {
+      "tr": "Doğru: عذر = özür."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "غذایم سرد است"
+    },
+    {
+     "tr": "می‌توانید یکی دیگر بیاورید؟ · عذر می‌خواهیم، الان یکی تازه می‌آوریم"
+    }
+   ]
+  }
+ ]
+}

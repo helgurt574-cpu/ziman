@@ -1,0 +1,618 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.b1.u9.l1",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "en": "در داروخانه: at the pharmacy"
+ },
+ "objective": {
+  "en": "Ask how to take a medicine"
+ },
+ "outcomes": [
+  {
+   "en": "I can ask how to take it: … روزی چند بار باید بخورم؟"
+  },
+  {
+   "en": "I can understand instructions: روزی سه بار، بعد از غذا."
+  },
+  {
+   "en": "I can understand side effects: ممکن است کمی خواب‌آلودتان کند."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-fa.b1.u8.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.a1.daru",
+  "fa.a2.bar",
+  "fa.b1.bad-az",
+  "fa.b1.khab"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 ünite 9 (sağlıklı yaşam) tr-fa'den en açıklamalarla uyarlandı; açıklamalar (en) anadili öğretmenince, hedef dil içeriği bir fa öğretmenince gözden geçirilmeli. 'günde kaç kez' (sıklık), ilaç kullanımı ve yan etki kalıpları, '-meye başladım', '-i azaltmak' ve akraba kelime notları (deva, merre, sıhhi, nısıf, kalil, şeker, ilaç < ilâc) özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "باید + subjunctive (a2.g1); ممکن است (b1.u2)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "At the pharmacy"
+   },
+   "paragraphs": [
+    {
+     "en": "Question: این دارو را روزی چند بار باید بخورم؟ (how many times a day should I take this medicine?; medicine is \"eaten\": خوردن → بخورم; روزی = a day; چند بار = how many times)."
+    },
+    {
+     "en": "Instruction: روزی سه بار، بعد از غذا (three times a day, after meals; بار = time; بعد از = after)."
+    },
+    {
+     "en": "Side effect: ممکن است کمی خواب‌آلودتان کند (it may make you a little sleepy; خواب‌آلود = sleepy; ـتان = you, formal)."
+    }
+   ],
+   "callout": {
+    "en": "روزی سه بار، بعد از غذا. ممکن است کمی خواب‌آلودتان کند."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.a1.daru"
+    },
+    {
+     "entryId": "fa.a2.bar"
+    },
+    {
+     "entryId": "fa.b1.bad-az"
+    },
+    {
+     "entryId": "fa.b1.khab"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "trfa.b1u9l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "دارو"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "را"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "روزی"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "چند"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بار"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "باید"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بخورم؟"
+      }
+     ],
+     "translations": {
+      "en": "How many times a day should I take this medicine?"
+     },
+     "note": {
+      "en": "روزی چند بار = how many times a day."
+     }
+    },
+    {
+     "id": "trfa.b1u9l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "روزی"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "سه"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بار،"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بعد"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "از"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "غذا."
+      }
+     ],
+     "translations": {
+      "en": "Three times a day, after meals."
+     },
+     "note": {
+      "en": "بعد از غذا = after meals."
+     }
+    },
+    {
+     "id": "trfa.b1u9l1.s3",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "ممکن"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "کمی"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "خواب‌آلودتان"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "کند."
+      }
+     ],
+     "translations": {
+      "en": "It may make you a little sleepy."
+     },
+     "note": {
+      "en": "خواب‌آلود = sleep, sleepiness."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "trfa.b1u9l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "روزی سه بار، بعد از غذا.",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "روزی سه بار، بعد از غذا.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "روزی سه بار، قبل از غذا.",
+       "lang": "fa",
+       "why": {
+        "en": "قبل از = before."
+       }
+      },
+      {
+       "id": "c",
+       "text": "هفته‌ای سه بار، بعد از غذا.",
+       "lang": "fa",
+       "why": {
+        "en": "هفته‌ای = a week, per week."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "روزی = a day, per day."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "trfa.b1u9l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"How many times a day should I take this medicine?\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "این دارو را روزی چند بار باید بخورم؟",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "این دارو را از کجا می‌توانم بگیرم؟",
+       "lang": "fa",
+       "why": {
+        "en": "That is \"where can I get this medicine?\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "این دارو چند است؟",
+       "lang": "fa",
+       "why": {
+        "en": "That is \"how much is this medicine?\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "چند بار = how many times."
+     }
+    },
+    {
+     "id": "trfa.b1u9l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "fa",
+     "prompt": {
+      "en": "Build: \"It may make you a little sleepy.\""
+     },
+     "tiles": [
+      "ممکن",
+      "است",
+      "کمی",
+      "خواب‌آلودتان",
+      "کند",
+      "کرد"
+     ],
+     "answers": [
+      [
+       "ممکن",
+       "است",
+       "کمی",
+       "خواب‌آلودتان",
+       "کند"
+      ]
+     ],
+     "explanation": {
+      "en": "ممکن است + کمی خواب‌آلودتان + کند."
+     },
+     "stimulus": {
+      "text": "It may make you a little sleepy.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Ask the pharmacist about your medicine."
+   },
+   "prompts": [
+    {
+     "text": "این دارو را روزی چند بار باید بخورم؟ روزی سه بار، بعد از غذا. ممکن است کمی خواب‌آلودتان کند.",
+     "lang": "fa",
+     "translation": {
+      "en": "How many times a day should I take this medicine? Three times a day, after meals. It may make you a little sleepy."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "trfa.b1u9l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "fa",
+     "prompt": {
+      "en": "Write in Persian: \"medicine\""
+     },
+     "answers": [
+      "دارو"
+     ],
+     "nearMisses": [
+      {
+       "answer": "داور",
+       "why": {
+        "en": "و at the end: دارو."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "دارو = medicine."
+     },
+     "stimulus": {
+      "text": "medicine",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "trfa.b1u9l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "دارو",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "medicine",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "بار",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "time (once, twice …)",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "بعد از",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "after",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "خواب",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "sleep, sleepiness",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "At the pharmacy."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "trfa.b1u9l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"How many times a day should I take this medicine?\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "این دارو را روزی چند بار باید بخورم؟",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دیروز این دارو را خوردم.",
+       "lang": "fa",
+       "why": {
+        "en": "That is \"I took this medicine yesterday\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "این داروی کیست؟",
+       "lang": "fa",
+       "why": {
+        "en": "That is \"whose medicine is this?\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "باید + بخورم + چند بار."
+     }
+    },
+    {
+     "id": "trfa.b1u9l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "What does \"روزی سه بار، بعد از غذا\" mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Three times a day, after meals.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Three times a week, before meals.",
+       "lang": "en",
+       "why": {
+        "en": "That is \"هفته‌ای سه بار، قبل از غذا.\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Once a day, in the morning.",
+       "lang": "en",
+       "why": {
+        "en": "That is \"روزی یک بار، صبح.\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "روزی = a day, per day."
+     }
+    },
+    {
+     "id": "trfa.b1u9l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In Persian \"three times a day\" is روزی سه بار."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: بار = time."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "این دارو را روزی چند بار باید بخورم؟"
+    },
+    {
+     "en": "روزی سه بار، بعد از غذا · ممکن است کمی خواب‌آلودتان کند"
+    }
+   ]
+  }
+ ]
+}

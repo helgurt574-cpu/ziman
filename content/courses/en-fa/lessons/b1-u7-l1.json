@@ -1,0 +1,606 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.b1.u7.l1",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "en": "در اداره‌ی پست: at the post office"
+ },
+ "objective": {
+  "en": "Send a parcel at the post office"
+ },
+ "outcomes": [
+  {
+   "en": "I can say what I want: می‌خواهم … بفرستم."
+  },
+  {
+   "en": "I can ask how long: چقدر طول می‌کشد؟"
+  },
+  {
+   "en": "I can understand the time: حدود یک هفته طول می‌کشد."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-fa.b1.u6.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.b1.baste-posti",
+  "fa.b1.kharej",
+  "fa.b1.tul-keshidan",
+  "fa.b1.hodud"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 ünite 7 (resmî işler) tr-fa'den en açıklamalarla uyarlandı; açıklamalar (en) anadili öğretmenince, hedef dil içeriği bir fa öğretmenince gözden geçirilmeli. 'ne kadar sürer?' (süre fiilleri), 'yaklaşık', kayıp bildirme (-i kaybettim), '-meniz gerekiyor' (kibar zorunluluk) ve akraba kelime notları (hariç, hudut, irsal, zayi, cevaz, vacip, evvela) özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "می‌خواهم + subjunctive (a2.g1); چقدر (a1)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "At the post office"
+   },
+   "paragraphs": [
+    {
+     "en": "Request: می‌خواهم این بسته را به خارج از کشور بفرستم (I'd like to send this parcel abroad; فرستادن = to send → بفرستم; خارج از کشور = outside the country)."
+    },
+    {
+     "en": "Asking about time: چقدر طول می‌کشد؟ (how long does it take?; طول کشیدن = to take time, literally \"to pull length\")."
+    },
+    {
+     "en": "Answer: حدود یک هفته طول می‌کشد (it takes about a week; حدود = about)."
+    }
+   ],
+   "callout": {
+    "en": "می‌خواهم این بسته را بفرستم. چقدر طول می‌کشد؟"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.b1.baste-posti"
+    },
+    {
+     "entryId": "fa.b1.kharej"
+    },
+    {
+     "entryId": "fa.b1.tul-keshidan"
+    },
+    {
+     "entryId": "fa.b1.hodud"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "trfa.b1u7l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "می‌خواهم"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "این"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بسته"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "را"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "به"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "خارج"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "از"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "کشور"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بفرستم."
+      }
+     ],
+     "translations": {
+      "en": "I'd like to send this parcel abroad."
+     },
+     "note": {
+      "en": "بفرستم = (that) I send."
+     }
+    },
+    {
+     "id": "trfa.b1u7l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "چقدر"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "طول"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "می‌کشد؟"
+      }
+     ],
+     "translations": {
+      "en": "How long does it take?"
+     },
+     "note": {
+      "en": "طول کشیدن = to take (time)."
+     }
+    },
+    {
+     "id": "trfa.b1u7l1.s3",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "حدود"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "یک"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "هفته"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "طول"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "می‌کشد."
+      }
+     ],
+     "translations": {
+      "en": "It takes about a week."
+     },
+     "note": {
+      "en": "حدود = about, approximately."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "trfa.b1u7l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "می‌خواهم این بسته را به خارج از کشور بفرستم.",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "می‌خواهم این بسته را به خارج از کشور بفرستم.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "می‌خواهم این نامه را به خارج از کشور بفرستم.",
+       "lang": "fa",
+       "why": {
+        "en": "نامه = letter."
+       }
+      },
+      {
+       "id": "c",
+       "text": "این بسته را از خارج از کشور گرفتم.",
+       "lang": "fa",
+       "why": {
+        "en": "That is \"I received this parcel from abroad\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بسته = parcel."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "trfa.b1u7l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"How long does it take?\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "چقدر طول می‌کشد؟",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "چند است؟",
+       "lang": "fa",
+       "why": {
+        "en": "That is \"how much is it?\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "کی باز می‌شود؟",
+       "lang": "fa",
+       "why": {
+        "en": "That is \"when does it open?\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "طول می‌کشد = how long does it take."
+     }
+    },
+    {
+     "id": "trfa.b1u7l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "fa",
+     "prompt": {
+      "en": "Build: \"It takes about a week.\""
+     },
+     "tiles": [
+      "حدود",
+      "یک",
+      "هفته",
+      "طول",
+      "می‌کشد",
+      "کشید"
+     ],
+     "answers": [
+      [
+       "حدود",
+       "یک",
+       "هفته",
+       "طول",
+       "می‌کشد"
+      ]
+     ],
+     "explanation": {
+      "en": "حدود + یک هفته + طول می‌کشد."
+     },
+     "stimulus": {
+      "text": "It takes about a week.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Talk to the post office clerk."
+   },
+   "prompts": [
+    {
+     "text": "می‌خواهم این بسته را به خارج از کشور بفرستم. چقدر طول می‌کشد؟ حدود یک هفته طول می‌کشد.",
+     "lang": "fa",
+     "translation": {
+      "en": "I'd like to send this parcel abroad. How long does it take? It takes about a week."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "trfa.b1u7l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "fa",
+     "prompt": {
+      "en": "Write in Persian: \"parcel\""
+     },
+     "answers": [
+      "بسته"
+     ],
+     "nearMisses": [
+      {
+       "answer": "بصته",
+       "why": {
+        "en": "With س: بسته."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "بسته = parcel."
+     },
+     "stimulus": {
+      "text": "parcel",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "trfa.b1u7l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "بسته",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "parcel",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "خارج از کشور",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "abroad",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "طول کشیدن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "to take (time)",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "حدود",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "about",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "At the post office."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "trfa.b1u7l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"I'd like to send this parcel abroad.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "می‌خواهم این بسته را به خارج از کشور بفرستم.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "می‌خواهم این بسته را تحویل بگیرم.",
+       "lang": "fa",
+       "why": {
+        "en": "That is \"I'd like to pick up this parcel\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "می‌خواهم این بسته را باز کنم.",
+       "lang": "fa",
+       "why": {
+        "en": "That is \"I'd like to open this parcel\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "می‌خواهم + بفرستم."
+     }
+    },
+    {
+     "id": "trfa.b1u7l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "What does \"حدود یک هفته طول می‌کشد\" mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "It takes about a week.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "It took exactly a week.",
+       "lang": "en",
+       "why": {
+        "en": "That is \"دقیقاً یک هفته طول کشید.\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "It arrives tomorrow.",
+       "lang": "en",
+       "why": {
+        "en": "That is \"فردا می‌رسد.\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "حدود = about, approximately."
+     }
+    },
+    {
+     "id": "trfa.b1u7l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In Persian \"how long does it take\" uses طول کشیدن: چقدر طول می‌کشد؟"
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: طول = length."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "می‌خواهم این بسته را به خارج از کشور بفرستم"
+    },
+    {
+     "en": "چقدر طول می‌کشد؟ · حدود یک هفته طول می‌کشد"
+    }
+   ]
+  }
+ ]
+}
