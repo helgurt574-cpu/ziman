@@ -1,0 +1,628 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.b1.u19.l1",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "ar": "A job ad: إعلان الوظيفة"
+ },
+ "objective": {
+  "ar": "تحدّث عن التقدّم لوظيفة"
+ },
+ "outcomes": [
+  {
+   "ar": "أقول أين رأيته: I saw this ad on …"
+  },
+  {
+   "ar": "أقول من يبحثون عنه: They are looking for …"
+  },
+  {
+   "ar": "أقول ماذا فعلت: I sent my CV."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "ar-en.b1.u18.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.b1.job-ad",
+  "en.b1.experienced",
+  "en.b1.accountant",
+  "en.b1.cv"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 ünite 19 (iş arama) tr-en'den ar açıklamalarla uyarlandı; açıklamalar (ar) anadili öğretmenince, hedef dil içeriği bir en öğretmenince gözden geçirilmeli. özgeçmiş/CV karşılıkları, dönüşlü zamir (kendimi, xwe, خۆم, خودم, نَفْسِي) ve akraba kelime notları (tecrûbe, ezmûn/آزمون, sakin/ساكن, rüşt) özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "الماضي (a1)؛ look for (a2)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "إعلان الوظيفة"
+   },
+   "paragraphs": [
+    {
+     "ar": "الإعلان: I saw this job ad on the internet (رأيت إعلان الوظيفة هذا على الإنترنت؛ ad = إعلان)."
+    },
+    {
+     "ar": "المطلوب: They are looking for an experienced accountant (يبحثون عن محاسب ذي خبرة؛ look for = بحث عن)."
+    },
+    {
+     "ar": "التقديم: I sent my CV today (أرسلت سيرتي الذاتيّة اليوم؛ CV = سيرة ذاتيّة)."
+    }
+   ],
+   "callout": {
+    "ar": "They are looking for an experienced accountant."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات"
+   },
+   "words": [
+    {
+     "entryId": "en.b1.job-ad"
+    },
+    {
+     "entryId": "en.b1.experienced"
+    },
+    {
+     "entryId": "en.b1.accountant"
+    },
+    {
+     "entryId": "en.b1.cv"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "أمثلة"
+   },
+   "sentences": [
+    {
+     "id": "tren.b1u19l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "saw"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "this"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "job"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ad"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "on"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "internet."
+      }
+     ],
+     "translations": {
+      "ar": "رأيت هذا الإعلان على الإنترنت."
+     },
+     "note": {
+      "ar": "job ad = إعلان وظيفة."
+     }
+    },
+    {
+     "id": "tren.b1u19l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "They"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "are"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "looking"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "for"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "an"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "experienced"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "accountant."
+      }
+     ],
+     "translations": {
+      "ar": "يبحثون عن محاسب ذي خبرة."
+     },
+     "note": {
+      "ar": "experienced = ذو خبرة."
+     }
+    },
+    {
+     "id": "tren.b1u19l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "sent"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "my"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "CV"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "today."
+      }
+     ],
+     "translations": {
+      "ar": "أرسلت سيرتي الذاتيّة اليوم."
+     },
+     "note": {
+      "ar": "CV = سيرة ذاتيّة."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u19l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ جملة؟"
+     },
+     "audio": {
+      "text": "I saw this job ad on the internet.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I saw this job ad on the internet.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I saw this job ad in the newspaper.",
+       "lang": "en",
+       "why": {
+        "ar": "newspaper = جريدة."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I put this job ad on the internet.",
+       "lang": "en",
+       "why": {
+        "ar": "هذه «نشرت هذا الإعلان على الإنترنت»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I saw = رأيت."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u19l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«يبحثون عن محاسب ذي خبرة.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "They are looking for an experienced accountant.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "They are looking for an inexperienced accountant.",
+       "lang": "en",
+       "why": {
+        "ar": "inexperienced = بلا خبرة."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I am looking for an experienced accountant.",
+       "lang": "en",
+       "why": {
+        "ar": "هذه «أبحث عن»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "they are looking for = يبحثون عن."
+     }
+    },
+    {
+     "id": "tren.b1u19l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "رتّب الجملة: «أرسلت سيرتي الذاتيّة اليوم.»"
+     },
+     "tiles": [
+      "I",
+      "sent",
+      "my",
+      "CV",
+      "today",
+      "send"
+     ],
+     "answers": [
+      [
+       "I",
+       "sent",
+       "my",
+       "CV",
+       "today"
+      ]
+     ],
+     "explanation": {
+      "ar": "I sent + my CV + today."
+     },
+     "stimulus": {
+      "text": "أرسلت سيرتي الذاتيّة اليوم.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "أخبر صديقك عن تقدّمك للوظيفة."
+   },
+   "prompts": [
+    {
+     "text": "I saw this job ad on the internet. They are looking for an experienced accountant. I sent my CV today.",
+     "lang": "en",
+     "translation": {
+      "ar": "رأيت هذا الإعلان على الإنترنت. يبحثون عن محاسب ذي خبرة. أرسلت سيرتي الذاتيّة اليوم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربيّة إلى الإنجليزيّة"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u19l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ar": "اكتب بالإنجليزيّة: «سيرة ذاتيّة»"
+     },
+     "answers": [
+      "CV",
+      "cv",
+      "a CV",
+      "résumé",
+      "resume"
+     ],
+     "nearMisses": [
+      {
+       "answer": "C.V",
+       "why": {
+        "ar": "بلا نقاط: CV."
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "CV = سيرة ذاتيّة."
+     },
+     "stimulus": {
+      "text": "سيرة ذاتيّة",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزيّة إلى العربيّة"
+   },
+   "exercises": [
+    {
+     "id": "tren.b1u19l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "طابِق."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "job ad",
+        "lang": "en"
+       },
+       "right": {
+        "text": "إعلان وظيفة",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "experienced",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ذو خبرة",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "accountant",
+        "lang": "en"
+       },
+       "right": {
+        "text": "محاسب",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "CV",
+        "lang": "en"
+       },
+       "right": {
+        "text": "سيرة ذاتيّة",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "إعلان الوظيفة."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.b1u19l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«رأيت هذا الإعلان على الإنترنت.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I saw this job ad on the internet.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I didn't see this job ad.",
+       "lang": "en",
+       "why": {
+        "ar": "هذه «لم أر هذا الإعلان»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Where is this job ad?",
+       "lang": "en",
+       "why": {
+        "ar": "هذه «أين هذا الإعلان؟»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I saw = رأيت."
+     }
+    },
+    {
+     "id": "tren.b1u19l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "ما معنى «I sent my CV today»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أرسلت سيرتي الذاتيّة اليوم.",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "سأرسل سيرتي الذاتيّة غدًا.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذه «I will send my CV tomorrow»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "لم أكتب سيرتي الذاتيّة بعد.",
+       "lang": "ar",
+       "why": {
+        "ar": "هذه «I haven't written my CV yet»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "I sent = أرسلت."
+     }
+    },
+    {
+     "id": "tren.b1u19l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صح أم خطأ؟"
+     },
+     "statement": {
+      "ar": "في الإنجليزيّة البريطانيّة CV وفي الأمريكيّة résumé."
+     },
+     "answer": true,
+     "explanation": {
+      "ar": "صحيح: CV = curriculum vitae."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة"
+   },
+   "points": [
+    {
+     "ar": "I saw this job ad on the internet"
+    },
+    {
+     "ar": "They are looking for an experienced accountant · I sent my CV today"
+    }
+   ]
+  }
+ ]
+}
