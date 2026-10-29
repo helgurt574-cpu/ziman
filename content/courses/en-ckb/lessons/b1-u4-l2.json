@@ -1,0 +1,612 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ckb.b1.u4.l2",
+ "courseId": "en-ckb",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "en": "چی بکەین؟: making suggestions"
+ },
+ "objective": {
+  "en": "Make a suggestion and answer one"
+ },
+ "outcomes": [
+  {
+   "en": "I can ask what to do: چی بکەین؟"
+  },
+  {
+   "en": "I can suggest: بچین بۆ …، چی دەڵێیت؟"
+  },
+  {
+   "en": "I can answer a suggestion: بیرۆکەیەکی باشە، بەڵام با سەرەتا …"
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-ckb.b1.u4.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.a1.kotayi-hefte",
+  "ckb.b1.sinema",
+  "ckb.b1.biroke",
+  "ckb.b1.keshuhewa"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 ünite 4 (fikirler) tr-ckb'den en açıklamalarla uyarlandı; açıklamalar (en) anadili öğretmenince, hedef dil içeriği bir ckb öğretmenince gözden geçirilmeli. görüş bildirme ('bence', 'öyle düşünmüyorum'), 'belki haklısın' (dilek kipi), öneri yapıları ('-alım', '-sek nasıl olur') ve akraba kelime notları (rey, nazar, zan, nihayet, fikir) özellikle kontrol edilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "subjunctive بـ (a2.g1); کۆتایی هەفتە (a1)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "Making suggestions"
+   },
+   "paragraphs": [
+    {
+     "en": "Question: کۆتایی هەفتە چی بکەین؟ (what shall we do at the weekend?; بکەین = let's do, subjunctive)."
+    },
+    {
+     "en": "Suggestion: بچین بۆ سینەما، چی دەڵێیت؟ (let's go to the cinema, what do you say?; a soft suggestion)."
+    },
+    {
+     "en": "Answer: بیرۆکەیەکی باشە، بەڵام با سەرەتا سەیری کەشوهەوا بکەین (good idea, but let's check the weather first; با = let's; سەرەتا = first; سەیر کردن = to look at)."
+    }
+   ],
+   "callout": {
+    "en": "بچین بۆ سینەما، چی دەڵێیت؟ بیرۆکەیەکی باشە!"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ckb.a1.kotayi-hefte"
+    },
+    {
+     "entryId": "ckb.b1.sinema"
+    },
+    {
+     "entryId": "ckb.b1.biroke"
+    },
+    {
+     "entryId": "ckb.b1.keshuhewa"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "trckb.b1u4l2.s1",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "کۆتایی"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "هەفتە"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "چی"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بکەین؟"
+      }
+     ],
+     "translations": {
+      "en": "What shall we do at the weekend?"
+     },
+     "note": {
+      "en": "چی بکەین = let's do; what shall we do."
+     }
+    },
+    {
+     "id": "trckb.b1u4l2.s2",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "بچین"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بۆ"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "سینەما،"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "چی"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "دەڵێیت؟"
+      }
+     ],
+     "translations": {
+      "en": "How about going to the cinema?"
+     },
+     "note": {
+      "en": "چی دەڵێیت = how about …? (a suggestion)."
+     }
+    },
+    {
+     "id": "trckb.b1u4l2.s3",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "بیرۆکەیەکی"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "باشە،"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بەڵام"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "با"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "سەرەتا"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "سەیری"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "کەشوهەوا"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "بکەین."
+      }
+     ],
+     "translations": {
+      "en": "Good idea, but let's check the weather first."
+     },
+     "note": {
+      "en": "با … بکەین = let's look."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "trckb.b1u4l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "کۆتایی هەفتە چی بکەین؟",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کۆتایی هەفتە چی بکەین؟",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ئەمشەو چی بکەین؟",
+       "lang": "ckb",
+       "why": {
+        "en": "ئەمشەو = tonight."
+       }
+      },
+      {
+       "id": "c",
+       "text": "کۆتایی هەفتە چیت کرد؟",
+       "lang": "ckb",
+       "why": {
+        "en": "چیت کرد = what did you do."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "کۆتایی هەفتە = weekend."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "trckb.b1u4l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"How about going to the cinema?\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بچین بۆ سینەما، چی دەڵێیت؟",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "چووین بۆ سینەما.",
+       "lang": "ckb",
+       "why": {
+        "en": "That is \"we went to the cinema\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سینەما لە کوێیە؟",
+       "lang": "ckb",
+       "why": {
+        "en": "That is \"where is the cinema?\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "چی دەڵێیت = how about …? (a suggestion)."
+     }
+    },
+    {
+     "id": "trckb.b1u4l2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "ckb",
+     "prompt": {
+      "en": "Build: \"Good idea, but let's check the weather first.\""
+     },
+     "tiles": [
+      "بیرۆکەیەکی",
+      "باشە،",
+      "بەڵام",
+      "با",
+      "سەرەتا",
+      "سەیری",
+      "کەشوهەوا",
+      "بکەین",
+      "کرد"
+     ],
+     "answers": [
+      [
+       "بیرۆکەیەکی",
+       "باشە،",
+       "بەڵام",
+       "با",
+       "سەرەتا",
+       "سەیری",
+       "کەشوهەوا",
+       "بکەین"
+      ]
+     ],
+     "explanation": {
+      "en": "بیرۆکەیەکی باشە، + بەڵام با سەرەتا + سەیری کەشوهەوا بکەین."
+     },
+     "stimulus": {
+      "text": "Good idea, but let's check the weather first.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Plan the weekend with a friend."
+   },
+   "prompts": [
+    {
+     "text": "کۆتایی هەفتە چی بکەین؟ بچین بۆ سینەما، چی دەڵێیت؟ بیرۆکەیەکی باشە، بەڵام با سەرەتا سەیری کەشوهەوا بکەین.",
+     "lang": "ckb",
+     "translation": {
+      "en": "What shall we do at the weekend? How about going to the cinema? Good idea, but let's check the weather first."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "trckb.b1u4l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "ckb",
+     "prompt": {
+      "en": "Write in Sorani: \"idea\""
+     },
+     "answers": [
+      "بیرۆکە"
+     ],
+     "nearMisses": [
+      {
+       "answer": "بیروکە",
+       "why": {
+        "en": "With ۆ: بیرۆکە."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "بیرۆکە = idea."
+     },
+     "stimulus": {
+      "text": "idea",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Sorani → English"
+   },
+   "exercises": [
+    {
+     "id": "trckb.b1u4l2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "کۆتایی هەفتە",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "weekend",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "سینەما",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "cinema",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "بیرۆکە",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "idea",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "کەشوهەوا",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "weather",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "Making suggestions."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "trckb.b1u4l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"What shall we do at the weekend?\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کۆتایی هەفتە چی بکەین؟",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "کۆتایی هەفتە چیمان کرد؟",
+       "lang": "ckb",
+       "why": {
+        "en": "That is \"what did we do at the weekend?\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "کۆتایی هەفتە چی دەکەیت؟",
+       "lang": "ckb",
+       "why": {
+        "en": "That is \"what will you do at the weekend?\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بکەین = let's do; what shall we do."
+     }
+    },
+    {
+     "id": "trckb.b1u4l2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "What does \"با سەرەتا سەیری کەشوهەوا بکەین\" mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Let's check the weather first.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "We checked the weather.",
+       "lang": "en",
+       "why": {
+        "en": "That is \"سەیری کەشوهەوامان کرد.\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "The weather is bad.",
+       "lang": "en",
+       "why": {
+        "en": "That is \"کەشوهەوا خراپە.\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "با … بکەین = let's look."
+     }
+    },
+    {
+     "id": "trckb.b1u4l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In Sorani \"let's …\" can be با + subjunctive: با بکەین."
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: با + بـ…ین = let's."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "کۆتایی هەفتە چی بکەین؟"
+    },
+    {
+     "en": "بچین بۆ سینەما، چی دەڵێیت؟ · بیرۆکەیەکی باشە، بەڵام با سەرەتا …"
+    }
+   ]
+  }
+ ]
+}
