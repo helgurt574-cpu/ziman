@@ -1,0 +1,644 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-fa.b1.u3.l1",
+ "courseId": "tr-fa",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "tr": "برنامهٔ سفر: seyahat planı"
+ },
+ "objective": {
+  "tr": "Bir seyahat planını anlatmak: این تابستان به فکر رفتن به کنار دریا هستیم (bu yaz deniz kenarına gitmeyi düşünüyoruz), اتوبوس از قطار ارزان‌تر است، ولی کندتر است (otobüs trenden daha ucuz ama daha yavaş), سه شب در یک هتل می‌مانیم (bir otelde üç gece kalacağız)."
+ },
+ "outcomes": [
+  {
+   "tr": "Niyetimi söylerim: به فکر رفتن به … هستیم."
+  },
+  {
+   "tr": "Karşılaştırırım: اتوبوس از قطار ارزان‌تر است."
+  },
+  {
+   "tr": "Planımı söylerim: سه شب در یک هتل می‌مانیم."
+  }
+ ],
+ "estimatedMinutes": 25,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-fa.b1.u2.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.a1.otobus",
+  "fa.a1.qatar",
+  "fa.ls.cheap",
+  "fa.ls.summer"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 tematik ünite (seyahat) sıfırdan yazıldı; به فکر رفتن … هستیم (niyet), از … -تر (karşılaştırma), کندتر, سه شب … می‌مانیم, می‌توانید … بفرستید (kibar istek), اگر نشد kullanımı bir Farsça öğretmenince doğrulanmalı."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "می‌ + şimdiki = yakın gelecek؛ ارزان، کند (sıfatlar)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Seyahat planı"
+   },
+   "paragraphs": [
+    {
+     "tr": "Niyet: این تابستان به فکر رفتن به کنار دریا هستیم (bu yaz deniz kenarına gitmeyi düşünüyoruz; به فکر … بودن = -meyi düşünmek; رفتن = gitmek, mastar)."
+    },
+    {
+     "tr": "Karşılaştırma: از … + sıfat + -تر: اتوبوس از قطار ارزان‌تر است (otobüs trenden daha ucuz; ارزان → ارزان‌تر). ولی کندتر است = ama daha yavaş (کند = yavaş)."
+    },
+    {
+     "tr": "Plan: سه شب در یک هتل می‌مانیم (bir otelde üç gece kalacağız; ماندن = kalmak; می‌مانیم burada gelecek anlamında)."
+    }
+   ],
+   "callout": {
+    "tr": "اتوبوس از قطار ارزان‌تر است، ولی کندتر است. سه شب در یک هتل می‌مانیم."
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "fa.a1.otobus"
+    },
+    {
+     "entryId": "fa.a1.qatar"
+    },
+    {
+     "entryId": "fa.ls.cheap"
+    },
+    {
+     "entryId": "fa.ls.summer"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "trfa.b1u3l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "تابستان"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "به"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "فکر"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "رفتن"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "به"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "کنار"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "دریا"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "هستیم."
+      }
+     ],
+     "translations": {
+      "tr": "Bu yaz deniz kenarına gitmeyi düşünüyoruz."
+     },
+     "note": {
+      "tr": "به فکر … هستیم = düşünüyoruz."
+     }
+    },
+    {
+     "id": "trfa.b1u3l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "اتوبوس"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "از"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "قطار"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ارزان‌تر"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است،"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ولی"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "کندتر"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "است."
+      }
+     ],
+     "translations": {
+      "tr": "Otobüs trenden daha ucuz ama daha yavaş."
+     },
+     "note": {
+      "tr": "از … -تر = -den daha."
+     }
+    },
+    {
+     "id": "trfa.b1u3l1.s3",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "سه"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "شب"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "در"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "یک"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "هتل"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "می‌مانیم."
+      }
+     ],
+     "translations": {
+      "tr": "Bir otelde üç gece kalacağız."
+     },
+     "note": {
+      "tr": "می‌مانیم = kalacağız."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "trfa.b1u3l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi cümle?"
+     },
+     "audio": {
+      "text": "این تابستان به فکر رفتن به کنار دریا هستیم.",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "این تابستان به فکر رفتن به کنار دریا هستیم.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "این تابستان به فکر رفتن به کوه هستیم.",
+       "lang": "fa",
+       "why": {
+        "tr": "کوه = dağ."
+       }
+      },
+      {
+       "id": "c",
+       "text": "این زمستان به فکر رفتن به کنار دریا هستیم.",
+       "lang": "fa",
+       "why": {
+        "tr": "زمستان = kış."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "تابستان = yaz؛ دریا = deniz."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "trfa.b1u3l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Otobüs trenden daha ucuz.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اتوبوس از قطار ارزان‌تر است.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "قطار از اتوبوس ارزان‌تر است.",
+       "lang": "fa",
+       "why": {
+        "tr": "Bu \"tren otobüsten ucuz\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "اتوبوس از قطار گران‌تر است.",
+       "lang": "fa",
+       "why": {
+        "tr": "گران‌تر = daha pahalı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "از قطار + ارزان‌تر = trenden daha ucuz."
+     }
+    },
+    {
+     "id": "trfa.b1u3l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "fa",
+     "prompt": {
+      "tr": "\"Bir otelde üç gece kalacağız.\" cümlesini kur."
+     },
+     "tiles": [
+      "سه",
+      "شب",
+      "در",
+      "یک",
+      "هتل",
+      "می‌مانیم",
+      "ماندیم"
+     ],
+     "answers": [
+      [
+       "سه",
+       "شب",
+       "در",
+       "یک",
+       "هتل",
+       "می‌مانیم"
+      ]
+     ],
+     "explanation": {
+      "tr": "سه شب + در یک هتل + می‌مانیم."
+     },
+     "stimulus": {
+      "text": "Bir otelde üç gece kalacağız.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Arkadaşına seyahat planını anlat."
+   },
+   "prompts": [
+    {
+     "text": "این تابستان به فکر رفتن به کنار دریا هستیم. اتوبوس از قطار ارزان‌تر است، ولی کندتر است. سه شب در یک هتل می‌مانیم.",
+     "lang": "fa",
+     "translation": {
+      "tr": "Bu yaz deniz kenarına gitmeyi düşünüyoruz. Otobüs trenden daha ucuz ama daha yavaş. Bir otelde üç gece kalacağız."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden Farsçaya"
+   },
+   "exercises": [
+    {
+     "id": "trfa.b1u3l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "fa",
+     "prompt": {
+      "tr": "Farsça yaz: \"otel\""
+     },
+     "answers": [
+      "هتل"
+     ],
+     "nearMisses": [
+      {
+       "answer": "حتل",
+       "why": {
+        "tr": "ه ile: هتل."
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "هتل = otel."
+     },
+     "stimulus": {
+      "text": "otel",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Farsçadan Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "trfa.b1u3l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "اتوبوس",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "otobüs",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "قطار",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "tren",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "ارزان",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "ucuz",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "کند",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "yavaş",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "Seyahat planı."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "trfa.b1u3l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Otobüs trenden daha ucuz ama daha yavaş.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اتوبوس از قطار ارزان‌تر است، ولی کندتر است.",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "اتوبوس از قطار ارزان‌تر و سریع‌تر است.",
+       "lang": "fa",
+       "why": {
+        "tr": "Bu \"daha ucuz ve daha hızlı\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "اتوبوس به اندازهٔ قطار ارزان است.",
+       "lang": "fa",
+       "why": {
+        "tr": "Bu \"tren kadar ucuz\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "از … -تر + ولی … -تر."
+     }
+    },
+    {
+     "id": "trfa.b1u3l1.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"سه شب در یک هتل می‌مانیم\" ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Bir otelde üç gece kalacağız.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Bir otelde üç gece kaldık.",
+       "lang": "tr",
+       "why": {
+        "tr": "O سه شب در یک هتل ماندیم."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Bir otelde üç hafta kalacağız.",
+       "lang": "tr",
+       "why": {
+        "tr": "O سه هفته در یک هتل می‌مانیم."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "می‌مانیم = kalacağız؛ شب = gece."
+     }
+    },
+    {
+     "id": "trfa.b1u3l1.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "Farsçada \"-den daha …\" için از … + sıfat + -تر kullanılır: از قطار ارزان‌تر."
+     },
+     "answer": true,
+     "explanation": {
+      "tr": "Doğru: ارزان → ارزان‌تر."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "به فکر رفتن به کنار دریا هستیم"
+    },
+    {
+     "tr": "اتوبوس از قطار ارزان‌تر است، ولی کندتر است · سه شب در یک هتل می‌مانیم"
+    }
+   ]
+  }
+ ]
+}

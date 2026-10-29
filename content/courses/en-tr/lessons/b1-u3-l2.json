@@ -1,0 +1,571 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.b1.u3.l2",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "en": "Otelde bir sorun: a problem at the hotel"
+ },
+ "objective": {
+  "en": "Report a problem at a hotel and ask politely: Odamdaki duş çalışmıyor (the shower in my room isn't working), Birini gönderebilir misiniz? (could you send someone?), Olmazsa başka bir oda istiyorum (if not, I would like another room)."
+ },
+ "outcomes": [
+  {
+   "en": "I can report a problem: Odamdaki duş çalışmıyor."
+  },
+  {
+   "en": "I can ask politely: Birini gönderebilir misiniz?"
+  },
+  {
+   "en": "I can ask for an alternative: Olmazsa başka bir oda istiyorum."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.b1.u3.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.b1.otel",
+  "tr.oda",
+  "tr.b1.dus",
+  "tr.kz.gondermek"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "B1 thematic unit (travel) written from scratch; -mAyI düşünüyoruz, -DAn daha, ama daha yavaş, üç gece kalacağız, -(y)Abilir misiniz, olmazsa should be reviewed by a Turkish teacher."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "siz (formal you, b1.u1); -(y)Abil- (a2.g1)."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "A problem at the hotel"
+   },
+   "paragraphs": [
+    {
+     "en": "Problem: Odamdaki duş çalışmıyor (the shower in my room isn't working; oda + m + da + ki = in my room; çalış + mı + yor = isn't working)."
+    },
+    {
+     "en": "Polite request: Birini gönderebilir misiniz? (could you send someone?; gönder + ebil + ir misiniz = could you send; at a hotel use siz)."
+    },
+    {
+     "en": "Condition: Olmazsa başka bir oda istiyorum (if not, I would like another room; ol + maz + sa = if it doesn't work out)."
+    }
+   ],
+   "callout": {
+    "en": "Odamdaki duş çalışmıyor. Birini gönderebilir misiniz?"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.b1.otel"
+    },
+    {
+     "entryId": "tr.oda"
+    },
+    {
+     "entryId": "tr.b1.dus"
+    },
+    {
+     "entryId": "tr.kz.gondermek"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Examples"
+   },
+   "sentences": [
+    {
+     "id": "entr.b1u3l2.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Odamdaki"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "duş"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "çalışmıyor."
+      }
+     ],
+     "translations": {
+      "en": "The shower in my room isn't working."
+     },
+     "note": {
+      "en": "çalışmıyor = isn't working."
+     }
+    },
+    {
+     "id": "entr.b1u3l2.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Birini"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "gönderebilir"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "misiniz?"
+      }
+     ],
+     "translations": {
+      "en": "Could you send someone?"
+     },
+     "note": {
+      "en": "-ebilir misiniz = could you."
+     }
+    },
+    {
+     "id": "entr.b1u3l2.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Olmazsa"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "başka"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bir"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "oda"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "istiyorum."
+      }
+     ],
+     "translations": {
+      "en": "If not, I would like another room."
+     },
+     "note": {
+      "en": "olmazsa = if not."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u3l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which sentence?"
+     },
+     "audio": {
+      "text": "Duş çalışmıyor.",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Duş çalışmıyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Telefon çalışmıyor.",
+       "lang": "tr",
+       "why": {
+        "en": "telefon = phone."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Duş çalışıyor.",
+       "lang": "tr",
+       "why": {
+        "en": "çalışıyor = is working."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "duş = shower; çalışmıyor = isn't working."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u3l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"Could you send someone?\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Birini gönderebilir misiniz?",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Birini gönderdiniz mi?",
+       "lang": "tr",
+       "why": {
+        "en": "This is \"did you send someone?\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Birini gönderebilir misin?",
+       "lang": "tr",
+       "why": {
+        "en": "sen = informal you; at a hotel siz is better."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "-ebilir misiniz = could you (formal)."
+     }
+    },
+    {
+     "id": "entr.b1u3l2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "tr",
+     "prompt": {
+      "en": "Build: \"If not, I would like another room.\""
+     },
+     "tiles": [
+      "Olmazsa",
+      "başka",
+      "bir",
+      "oda",
+      "istiyorum",
+      "istemiyorum"
+     ],
+     "answers": [
+      [
+       "Olmazsa",
+       "başka",
+       "bir",
+       "oda",
+       "istiyorum"
+      ]
+     ],
+     "explanation": {
+      "en": "Olmazsa + başka bir oda + istiyorum."
+     },
+     "stimulus": {
+      "text": "If not, I would like another room.",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Report the problem at reception."
+   },
+   "prompts": [
+    {
+     "text": "Odamdaki duş çalışmıyor. Birini gönderebilir misiniz? Olmazsa başka bir oda istiyorum.",
+     "lang": "tr",
+     "translation": {
+      "en": "The shower in my room isn't working. Could you send someone? If not, I would like another room."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u3l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Type in Turkish: \"room\""
+     },
+     "answers": [
+      "oda",
+      "Oda"
+     ],
+     "nearMisses": [
+      {
+       "answer": "ota",
+       "why": {
+        "en": "With d: oda."
+       }
+      }
+     ],
+     "explanation": {
+      "en": "oda = room."
+     },
+     "stimulus": {
+      "text": "room",
+      "lang": "en"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "entr.b1u3l2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "oda",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "room",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "duş",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "shower",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "göndermek",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "to send",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "olmazsa",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "if not",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "A problem at the hotel."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "en": "Assessment"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "entr.b1u3l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "\"The shower in my room isn't working.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Odamdaki duş çalışmıyor.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Odamda duş yok.",
+       "lang": "tr",
+       "why": {
+        "en": "This is \"there is no shower in my room\"."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Odamdaki duş çalışıyor.",
+       "lang": "tr",
+       "why": {
+        "en": "çalışıyor = is working."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "çalışmıyor = isn't working."
+     }
+    },
+    {
+     "id": "entr.b1u3l2.a2",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "en": "What does \"Olmazsa başka bir oda istiyorum\" mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "If not, I would like another room.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I would like the same room.",
+       "lang": "en",
+       "why": {
+        "en": "That is Aynı odayı istiyorum."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I don't want another room.",
+       "lang": "en",
+       "why": {
+        "en": "That is Başka bir oda istemiyorum."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "olmazsa = if not."
+     }
+    },
+    {
+     "id": "entr.b1u3l2.a3",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "en": "True or false?"
+     },
+     "statement": {
+      "en": "In Turkish, at a hotel you ask politely with siz: gönderebilir misiniz?"
+     },
+     "answer": true,
+     "explanation": {
+      "en": "True: -ebilir misiniz = could you (formal)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "Odamdaki duş çalışmıyor"
+    },
+    {
+     "en": "Birini gönderebilir misiniz? · Olmazsa başka bir oda istiyorum"
+    }
+   ]
+  }
+ ]
+}
