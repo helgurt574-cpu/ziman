@@ -136,7 +136,7 @@ const ckb: PartialMessages = {
     copula: 'کرداری بەستن', question: 'پرسیار', negation: 'نەرێ', particle: 'ئامراز', preposition: 'ئامرازی پەیوەندی', time: 'کات', place: 'شوێن', other: 'هی تر',
   },
   sentence: { literal: 'وشە بە وشە', legend: 'واتای ڕەنگەکان' },
-  grammar: { rule: 'ڕێسا', examples: 'نموونەکان', comparison: 'بەراورد لەگەڵ زمانەکەی خۆت', mistakes: 'هەڵە باوەکان', exceptions: 'نائاساییەکان', none: 'هێشتا بۆ ئەم خولە بابەتی ڕێزمان نەنووسراوە.' },
+  grammar: { rule: 'ڕێسا', examples: 'نموونەکان', comparison: 'بەراورد لەگەڵ زمانەکەی خۆت', mistakes: 'هەڵە باوەکان', exceptions: 'نائاساییەکان', none: 'هێشتا بۆ ئەم خولە بابەتی ڕێزمان نەنووسراوە.', fromLessons: 'ئەو ڕێزمانەی لە وانەکاندا فێر دەکرێت، بەپێی ئاست و یەکە. کرتە لە بابەتێک بکە؛ ڕوونکردنەوەکە ببینە یان بڕۆ بۆ وانەکە.', grammarUnit: 'یەکەی ڕێزمان', openLesson: 'بڕۆ بۆ وانەکە' },
   skills: {
     letter_recognition: 'ناسینەوەی پیت', pronunciation: 'دەربڕین', vocabulary: 'وشەزانی', grammar: 'ڕێزمان', reading: 'تێگەیشتن لە خوێندنەوە',
     listening: 'تێگەیشتن لە گوێگرتن', writing: 'نووسین', speaking: 'قسەکردن', translation: 'وەرگێڕان', retention: 'بیرهاتنەوەی درێژخایەن',

@@ -117,7 +117,7 @@ const en: Messages = {
   relation: { synonym: 'synonym', antonym: 'antonym', family: 'word family', compound_part: 'component', see_also: 'compare', false_friend: 'false friend' },
   roles: { subject: 'subject', verb: 'verb/predicate', object: 'object', noun: 'noun', adjective: 'adjective', izafe: 'ezafe', suffix: 'suffix', root: 'root', copula: 'copula', question: 'question', negation: 'negation', particle: 'particle', preposition: 'preposition', time: 'time', place: 'place', other: 'other' },
   sentence: { literal: 'Literally', legend: 'Colour key' },
-  grammar: { rule: 'Rule', examples: 'Examples', comparison: 'Compared with your language', mistakes: 'Common mistakes', exceptions: 'Exceptions', none: 'No grammar topics have been written for this course yet.' },
+  grammar: { rule: 'Rule', examples: 'Examples', comparison: 'Compared with your language', mistakes: 'Common mistakes', exceptions: 'Exceptions', none: 'No grammar topics have been written for this course yet.', fromLessons: 'The grammar taught in the lessons, by level and unit. Tap a topic to read the explanation or open the lesson.', grammarUnit: 'Grammar unit', openLesson: 'Open lesson' },
   skills: {
     letter_recognition: 'Letter recognition', pronunciation: 'Pronunciation', vocabulary: 'Vocabulary', grammar: 'Grammar', reading: 'Reading comprehension',
     listening: 'Listening comprehension', writing: 'Writing', speaking: 'Speaking', translation: 'Translation', retention: 'Long-term retention',

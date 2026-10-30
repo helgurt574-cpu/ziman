@@ -135,7 +135,7 @@ const kmr: PartialMessages = {
     copula: 'lêkera girêdanê', question: 'pirs', negation: 'neyînî', particle: 'qertaf', preposition: 'daçek', time: 'dem', place: 'cih', other: 'yên din',
   },
   sentence: { literal: 'Peyv bi peyv', legend: 'Wateya rengan' },
-  grammar: { rule: 'Rêgez', examples: 'Mînak', comparison: 'Berhevkirin bi zimanê te re', mistakes: 'Şaşiyên berbelav', exceptions: 'Awarte', none: 'Ji bo vê kursê hîn mijareke rêzimanê nehatiye nivîsandin.' },
+  grammar: { rule: 'Rêgez', examples: 'Mînak', comparison: 'Berhevkirin bi zimanê te re', mistakes: 'Şaşiyên berbelav', exceptions: 'Awarte', none: 'Ji bo vê kursê hîn mijareke rêzimanê nehatiye nivîsandin.', fromLessons: 'Rêzimana ku di dersan de tê hînkirin, li gorî ast û yekîneyê. Li ser mijarekê bitikîne; şiroveyê bibîne an here dersê.', grammarUnit: 'Yekîneya rêzimanê', openLesson: 'Here dersê' },
   skills: {
     letter_recognition: 'Naskirina tîpan', pronunciation: 'Bilêvkirin', vocabulary: 'Peyvzanî', grammar: 'Rêziman', reading: 'Têgihîştina xwendinê',
     listening: 'Têgihîştina guhdariyê', writing: 'Nivîsandin', speaking: 'Axaftin', translation: 'Werger', retention: 'Bîranîna demdirêj',

@@ -17,6 +17,13 @@ export function Onboarding({ mode = 'new' }: { mode?: 'new' | 'add-course' }) {
   const { t } = useTranslation();
   const navigate = useNavigate();
   const { bundle, profile, enrollments } = useApp();
+  // Dil düğmelerinde kısa öz ad (ör. Soranî: «کوردیی ناوەندی (سۆرانی)» yerine «سۆرانی»), kartlar eşit boyda kalsın
+  const shortEndonym = (code: string) => {
+    const l = bundle.languages.get(code);
+    if (!l) return code;
+    const own = l.names?.[code];
+    return own && own.length < l.endonym.length ? own : l.endonym;
+  };
   const langName = useLanguageName();
   const [step, setStep] = useState(mode === 'new' ? 0 : 2);
   const [uiLang, setUiLang] = useState(() => profile?.uiLang ?? pickInitialUiLanguage());
@@ -54,14 +61,11 @@ export function Onboarding({ mode = 'new' }: { mode?: 'new' | 'add-course' }) {
         <section aria-labelledby="ob-ui">
           <h2 id="ob-ui">{t('onboarding.uiLanguage')}</h2>
           <div className="lang-grid">
-            {UI_LANGUAGES.map((code) => {
-              const l = bundle.languages.get(code);
-              return (
-                <button key={code} type="button" className={`lang-btn ${uiLang === code ? 'selected' : ''}`} aria-pressed={uiLang === code} onClick={() => chooseUi(code)}>
-                  <Txt text={l?.endonym ?? code} lang={code} className="lang-endonym" />
-                </button>
-              );
-            })}
+            {UI_LANGUAGES.map((code) => (
+              <button key={code} type="button" className={`lang-btn ${uiLang === code ? 'selected' : ''}`} aria-pressed={uiLang === code} onClick={() => chooseUi(code)}>
+                <Txt as="div" text={shortEndonym(code)} lang={code} className="lang-endonym" />
+              </button>
+            ))}
           </div>
           <button type="button" className="btn btn-primary" onClick={() => setStep(1)}>{t('common.continue')} <span className="arrow" aria-hidden="true">→</span></button>
         </section>
@@ -78,7 +82,7 @@ export function Onboarding({ mode = 'new' }: { mode?: 'new' | 'add-course' }) {
           <div className="lang-grid">
             {codes.map((code) => (
               <button key={code} type="button" className={`lang-btn ${native === code ? 'selected' : ''}`} aria-pressed={native === code} onClick={() => setNative(code)}>
-                <Txt text={bundle.languages.get(code)!.endonym} lang={code} className="lang-endonym" />
+                <Txt as="div" text={shortEndonym(code)} lang={code} className="lang-endonym" />
                 <span className="small muted">{langName(code)}</span>
               </button>
             ))}
@@ -106,7 +110,7 @@ export function Onboarding({ mode = 'new' }: { mode?: 'new' | 'add-course' }) {
               return (
                 <li key={p.courseId}>
                   <button type="button" className="pair-btn card" onClick={() => finish(p.target)}>
-                    <Txt text={bundle.languages.get(p.target)!.endonym} lang={p.target} className="lang-endonym" />
+                    <Txt as="div" text={shortEndonym(p.target)} lang={p.target} className="lang-endonym" />
                     <span>{langName(p.target)}</span>
                     {p.status === 'available'
                       ? <span className="tag tag-ok">{t('courses.lessonsReady', { count: p.availableLessons })}</span>

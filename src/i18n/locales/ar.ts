@@ -142,7 +142,7 @@ const ar: PartialMessages = {
     copula: 'رابطة', question: 'سؤال', negation: 'نفي', particle: 'أداة', preposition: 'حرف جر', time: 'زمان', place: 'مكان', other: 'غير ذلك',
   },
   sentence: { literal: 'كلمة بكلمة', legend: 'معاني الألوان' },
-  grammar: { rule: 'القاعدة', examples: 'أمثلة', comparison: 'مقارنة بلغتك', mistakes: 'أخطاء شائعة', exceptions: 'استثناءات', none: 'لم يُكتب لهذه الدورة موضوع قواعد بعد.' },
+  grammar: { rule: 'القاعدة', examples: 'أمثلة', comparison: 'مقارنة بلغتك', mistakes: 'أخطاء شائعة', exceptions: 'استثناءات', none: 'لم يُكتب لهذه الدورة موضوع قواعد بعد.', fromLessons: 'القواعد التي تُشرح في الدروس، حسب المستوى والوحدة. اضغط على موضوع لقراءة الشرح أو لفتح الدرس.', grammarUnit: 'وحدة قواعد', openLesson: 'افتح الدرس' },
   skills: {
     letter_recognition: 'التعرّف على الحروف', pronunciation: 'النطق', vocabulary: 'المفردات', grammar: 'القواعد', reading: 'فهم المقروء',
     listening: 'فهم المسموع', writing: 'الكتابة', speaking: 'المحادثة', translation: 'الترجمة', retention: 'التذكّر طويل المدى',

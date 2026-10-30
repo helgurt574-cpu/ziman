@@ -169,6 +169,9 @@ a { color: var(--primary); }
 .lang-btn { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; padding: 0.9rem; border-radius: var(--radius); border: 2px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; font: inherit; }
 .lang-btn.selected { border-color: var(--primary); background: var(--primary-soft); }
 .lang-endonym { font-size: 1.15rem; font-weight: 700; }
+.lang-btn .ckb-dual-block, .pair-btn .ckb-dual-block { text-align: center; }
+.lang-btn .ckb-dual-block .ckb-arab, .pair-btn .ckb-dual-block .ckb-arab { text-align: center; }
+.lang-endonym .ckb-latin::first-letter { text-transform: uppercase; }
 .pair-list { list-style: none; padding: 0; display: grid; gap: 0.5rem; }
 .pair-btn { inline-size: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; cursor: pointer; font: inherit; color: var(--text); text-align: start; margin: 0; }
 

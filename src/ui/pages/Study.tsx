@@ -6,7 +6,7 @@ import { foldMarks } from '../../lib/text';
 import { GrammarTopicView, LetterCard, WordCard } from '../components/content';
 import { LBlock, Notice, Recorder, AudioButton, Txt } from '../components/common';
 import { useLanguageName, useLText } from '../hooks';
-import type { LText } from '../../content/schema';
+import type { LText, Lesson } from '../../content/schema';
 
 /** Etkileşimli alfabe panosu. Kursa özgü karşılaştırma notları varsa onları da gösterir. */
 export function AlphabetPage() {
@@ -52,20 +52,69 @@ export function AlphabetPage() {
   );
 }
 
+type ExplanationSection = Extract<Lesson['sections'][number], { type: 'explanation' }>;
+/** Dilbilgisi sayfasında gösterilmeyen üniteler: alfabe, Latin harf tanıtımı ve hikâyeler */
+const NON_GRAMMAR_UNIT = /\.(sbc|lida|lat)$|\.a0\.u1$/;
+
+/** Dilbilgisi: kursun ayrı konu listesi (varsa) + derslerdeki dilbilgisi anlatımları, seviye ve üniteye göre. */
 export function GrammarPage() {
   const { t } = useTranslation();
+  const { bundle } = useApp();
   const { course } = useActiveCourse();
+  const ready = useCourseLessons(course?.id);
   const { l } = useLText();
   const [open, setOpen] = useState<string>();
+  const levels = useMemo(() => {
+    if (!course || !ready) return [];
+    return course.levels.map((lv) => ({
+      code: lv.code,
+      units: lv.units.filter((u) => !NON_GRAMMAR_UNIT.test(u.id)).map((u) => ({
+        unit: u,
+        isGrammar: /\.g\d+$/.test(u.id),
+        lessons: u.lessons.flatMap((ref) => {
+          const lesson = bundle.lessons.get(ref.id);
+          const expl = lesson?.sections.find((x): x is ExplanationSection => x.type === 'explanation');
+          return lesson && expl ? [{ lesson, expl }] : [];
+        }),
+      })).filter((u) => u.lessons.length > 0),
+    })).filter((lv) => lv.units.length > 0);
+  }, [bundle, course, ready]);
   if (!course) return <Notice kind="info">{t('common.chooseCourse')}</Notice>;
+  const empty = course.grammarTopics.length === 0 && levels.length === 0;
   return (
     <div>
       <h1>{t('areas.grammar')}</h1>
-      {course.grammarTopics.length === 0 && <Notice kind="info">{t('grammar.none')}</Notice>}
+      {empty && ready && <Notice kind="info">{t('grammar.none')}</Notice>}
       {course.grammarTopics.map((g) => (
         <section key={g.id} className="card">
           <h2><button type="button" className="link-btn" aria-expanded={open === g.id} onClick={() => setOpen(open === g.id ? undefined : g.id)}>{l(g.title)}</button></h2>
           {open === g.id && <GrammarTopicView topic={g} targetLang={course.target} />}
+        </section>
+      ))}
+      {levels.length > 0 && <p className="lead">{t('grammar.fromLessons')}</p>}
+      {levels.map((lv) => (
+        <section key={lv.code} aria-labelledby={`gr-${lv.code}`}>
+          <h2 id={`gr-${lv.code}`}>{lv.code}</h2>
+          {lv.units.map(({ unit, isGrammar, lessons }) => (
+            <section key={unit.id} className="card">
+              <h3>
+                <button type="button" className="link-btn" aria-expanded={open === unit.id} onClick={() => setOpen(open === unit.id ? undefined : unit.id)}>
+                  {unit.icon && <span aria-hidden="true">{unit.icon} </span>}{l(unit.title)}
+                </button>
+                {isGrammar && <> <span className="tag tag-info">{t('grammar.grammarUnit')}</span></>}
+              </h3>
+              {open === unit.id && lessons.map(({ lesson, expl }) => (
+                <div key={lesson.id} className="grammar-lesson">
+                  <h4>{l(lesson.title)}</h4>
+                  <div className="prose">
+                    {expl.paragraphs.map((p, i) => <LBlock key={i} value={p} />)}
+                    {expl.callout && <aside className="callout"><LBlock value={expl.callout} as="span" /></aside>}
+                  </div>
+                  <Link className="btn btn-small btn-ghost" to={`/lesson/${lesson.id}`}>{t('grammar.openLesson')} <span className="arrow" aria-hidden="true">→</span></Link>
+                </div>
+              ))}
+            </section>
+          ))}
         </section>
       ))}
     </div>

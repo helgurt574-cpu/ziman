@@ -115,7 +115,7 @@ const tr = {
   relation: { synonym: 'eş anlamlı', antonym: 'zıt anlamlı', family: 'aynı aileden', compound_part: 'bileşen', see_also: 'karşılaştır', false_friend: 'sahte eş' },
   roles: { subject: 'özne', verb: 'yüklem/fiil', object: 'nesne', noun: 'isim', adjective: 'sıfat', izafe: 'izafe eki', suffix: 'ek', root: 'kök', copula: 'ek-fiil / koşaç', question: 'soru', negation: 'olumsuzluk', particle: 'parçacık', preposition: 'edat', time: 'zaman', place: 'yer', other: 'diğer' },
   sentence: { literal: 'Kelime kelime', legend: 'Renklerin anlamı' },
-  grammar: { rule: 'Kural', examples: 'Örnekler', comparison: 'Ana dille karşılaştırma', mistakes: 'Sık yapılan hatalar', exceptions: 'İstisnalar', none: 'Bu kurs için henüz dilbilgisi konusu yazılmadı.' },
+  grammar: { rule: 'Kural', examples: 'Örnekler', comparison: 'Ana dille karşılaştırma', mistakes: 'Sık yapılan hatalar', exceptions: 'İstisnalar', none: 'Bu kurs için henüz dilbilgisi konusu yazılmadı.', fromLessons: 'Derslerde anlatılan dilbilgisi, seviye ve üniteye göre. Bir konuya tıkla; anlatımı gör ya da derse git.', grammarUnit: 'Dilbilgisi ünitesi', openLesson: 'Derse git' },
   skills: {
     letter_recognition: 'Harf tanıma', pronunciation: 'Telaffuz', vocabulary: 'Kelime bilgisi', grammar: 'Dilbilgisi', reading: 'Okuduğunu anlama',
     listening: 'Dinlediğini anlama', writing: 'Yazılı anlatım', speaking: 'Konuşma', translation: 'Çeviri', retention: 'Uzun süreli hatırlama',

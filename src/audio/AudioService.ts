@@ -8,6 +8,7 @@
  */
 import { audioKey, type ContentBundle, type ResolvedAudio } from '../content/bundle';
 import { db } from '../db/db';
+import { detectPlatform } from '../platform/platform';
 
 export type AudioSource =
   | { kind: 'asset'; asset: ResolvedAudio }
@@ -120,10 +121,24 @@ export class AudioService {
   }
 
   private async urlFor(a: ResolvedAudio): Promise<string | undefined> {
-    if (a.origin_package === 'builtin') return `${import.meta.env.BASE_URL}audio/${a.file}`;
     const key = `${a.origin_package}/${a.file}`;
     const cached = this.blobUrls.get(key);
     if (cached) return cached;
+    if (a.origin_package === 'builtin') {
+      const url = `${import.meta.env.BASE_URL}audio/${a.file}`;
+      // Linux masaüstünde (Tauri/WebKitGTK) <audio> uygulamanın kendi adresinden okuyamıyor;
+      // dosya fetch ile alınıp blob adresiyle çalınır
+      if (detectPlatform() !== 'tauri') return url;
+      try {
+        const res = await fetch(url);
+        if (!res.ok) return undefined;
+        const blobUrl = URL.createObjectURL(await res.blob());
+        this.blobUrls.set(key, blobUrl);
+        return blobUrl;
+      } catch {
+        return undefined;
+      }
+    }
     const stored = await db.assets.get(key);
     if (!stored) return undefined;
     const url = URL.createObjectURL(stored.blob);

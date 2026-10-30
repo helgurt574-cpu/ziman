@@ -136,7 +136,7 @@ const fa: PartialMessages = {
     copula: 'فعل ربطی', question: 'پرسش', negation: 'نفی', particle: 'ادات', preposition: 'حرف اضافه', time: 'زمان', place: 'مکان', other: 'دیگر',
   },
   sentence: { literal: 'واژه به واژه', legend: 'معنای رنگ‌ها' },
-  grammar: { rule: 'قاعده', examples: 'نمونه‌ها', comparison: 'مقایسه با زبان شما', mistakes: 'اشتباه‌های رایج', exceptions: 'استثناها', none: 'هنوز برای این دوره مبحث دستوری نوشته نشده است.' },
+  grammar: { rule: 'قاعده', examples: 'نمونه‌ها', comparison: 'مقایسه با زبان شما', mistakes: 'اشتباه‌های رایج', exceptions: 'استثناها', none: 'هنوز برای این دوره مبحث دستوری نوشته نشده است.', fromLessons: 'دستور زبانی که در درس‌ها آموزش داده می‌شود، به ترتیب سطح و واحد. روی یک مبحث بزن تا توضیح را ببینی یا به درس بروی.', grammarUnit: 'واحد دستور زبان', openLesson: 'رفتن به درس' },
   skills: {
     letter_recognition: 'شناخت حروف', pronunciation: 'تلفظ', vocabulary: 'واژگان', grammar: 'دستور زبان', reading: 'درک مطلب خواندنی',
     listening: 'درک شنیداری', writing: 'نوشتن', speaking: 'گفتار', translation: 'ترجمه', retention: 'یادسپاری بلندمدت',

@@ -144,6 +144,7 @@ describe('ekranlar ve erişilebilirlik', () => {
     ['#/courses', 'Bütün kurslar'],
     ['#/alphabet', 'Kurmancî alfabesi'],
     ['#/words', 'Sözlük ve kelimeler'],
+    ['#/grammar', 'Dilbilgisi'],
     ['#/review', 'Tekrarlar'],
     ['#/progress', 'İlerlemem'],
     ['#/settings', 'Ayarlar'],
@@ -154,6 +155,17 @@ describe('ekranlar ve erişilebilirlik', () => {
     await screen.findByRole('heading', { level: 1, name: heading }, { timeout: 15_000 });
     expect(await a11y(view.container)).toEqual([]);
   }, 90_000);
+
+  it('ayrı dilbilgisi konusu olmayan kursta da dilbilgisi sayfası derslerdeki anlatımları listeler', async () => {
+    const { view } = await startWith('tr', 'tr', 'tr-ckb', '#/grammar');
+    await screen.findByRole('heading', { level: 1, name: 'Dilbilgisi' });
+    expect(view.container.textContent).not.toContain('henüz dilbilgisi konusu yazılmadı');
+    const unit = await screen.findByRole('button', { name: /Dilbilgisi: gelecek, emir, soru/ }, { timeout: 15_000 });
+    expect(screen.getAllByText('Dilbilgisi ünitesi').length).toBeGreaterThan(0);
+    fireEvent.click(unit);
+    const links = await screen.findAllByRole('link', { name: /Derse git/ });
+    expect(links[0].getAttribute('href')).toMatch(/#\/lesson\/tr-ckb\.a1\.g1\./);
+  }, 30_000);
 
   it('kurs kataloğu 30 yönü gösterir; hepsinde içerik var, "hazırlanıyor" kartı kalmadı', async () => {
     const { view } = await startWith('tr', 'tr', 'tr-kmr', '#/courses');
