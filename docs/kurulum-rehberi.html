@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Ziman — Kurulum Rehberi</title>
+<style>
+  @page { size: A4; margin: 18mm 16mm 18mm 16mm; }
+  :root { --ink:#1d1b2e; --muted:#5d5a72; --brand:#5b47c7; --soft:#efecfb; --warn:#fff4dc; --warnb:#e0a200; --ok:#e5f6ec; --okb:#1f8a4c; }
+  * { box-sizing: border-box; }
+  body { font-family: "Noto Sans", "DejaVu Sans", sans-serif; color: var(--ink); font-size: 10.5pt; line-height: 1.5; margin: 0; }
+  h1 { color: var(--brand); font-size: 26pt; margin: 0 0 2mm; }
+  h2 { color: var(--brand); font-size: 15pt; margin: 0 0 3mm; padding-bottom: 1.5mm; border-bottom: 2px solid var(--soft); }
+  h3 { font-size: 11.5pt; margin: 4mm 0 1.5mm; }
+  p { margin: 0 0 2.5mm; }
+  .lead { font-size: 12pt; color: var(--muted); margin-bottom: 6mm; }
+  section { page-break-before: always; }
+  section.first { page-break-before: auto; }
+  ol, ul { margin: 0 0 3mm; padding-left: 6mm; }
+  li { margin-bottom: 1.5mm; }
+  code, .cmd { font-family: "DejaVu Sans Mono", monospace; font-size: 9.5pt; }
+  .cmd { display: block; background: #1d1b2e; color: #f3f1ff; padding: 2.5mm 3.5mm; border-radius: 2mm; margin: 1.5mm 0 3mm; white-space: pre-wrap; word-break: break-all; }
+  code { background: var(--soft); padding: 0.3mm 1.2mm; border-radius: 1mm; }
+  .box { border-radius: 2.5mm; padding: 3mm 4mm; margin: 3mm 0; }
+  .note { background: var(--soft); }
+  .warn { background: var(--warn); border-left: 4px solid var(--warnb); }
+  .ok { background: var(--ok); border-left: 4px solid var(--okb); }
+  table { width: 100%; border-collapse: collapse; margin: 2mm 0 4mm; font-size: 10pt; }
+  th, td { text-align: left; padding: 2mm 2.5mm; border-bottom: 1px solid #ddd9ef; vertical-align: top; }
+  th { background: var(--soft); }
+  .file { font-weight: 700; }
+  .small { font-size: 9pt; color: var(--muted); }
+  .toc li { margin-bottom: 1mm; }
+</style>
+</head>
+<body>
+
+<section class="first">
+  <h1>Ziman</h1>
+  <p class="lead">Dijital dil okulu — kurulum rehberi<br>Sürüm 0.1.0 · 30 Ekim 2026</p>
+
+  <h2>Başlamadan önce</h2>
+  <p>Ziman internetsiz çalışan bir dil okuludur. Bütün dersler, sözlük ve sesler kurulum dosyasının içindedir; kurduktan sonra internete gerek yoktur. Bu yüzden dosyalar büyüktür (her biri yaklaşık 1,2 GB).</p>
+
+  <h3>Hangi dosya hangi cihaz için?</h3>
+  <table>
+    <tr><th>Cihaz</th><th>Dosya</th><th>Boyut</th></tr>
+    <tr><td>Linux bilgisayar (Intel / AMD)</td><td class="file">Ziman_0.1.0_linux_amd64.deb</td><td>1,2 GB</td></tr>
+    <tr><td>Linux bilgisayar (ARM, ör. Raspberry Pi 4/5)</td><td class="file">Ziman_0.1.0_linux_arm64.deb</td><td>1,2 GB</td></tr>
+    <tr><td>Windows 10 / 11 bilgisayar</td><td class="file">Ziman_0.1.0_windows_x64-setup.exe</td><td>1,3 GB</td></tr>
+    <tr><td>Android telefon / tablet</td><td class="file">Ziman_0.1.0_android.apk</td><td>1,25 GB</td></tr>
+    <tr><td>Mac (M serisi)</td><td colspan="2">Henüz yok — bkz. «Mac» bölümü</td></tr>
+  </table>
+
+  <h3>Bilmen gerekenler</h3>
+  <ul>
+    <li><b>Boş yer:</b> kurulum için cihazda en az <b>3 GB</b> boş yer olsun (dosya + kurulmuş uygulama).</li>
+    <li><b>Uyarılar normal:</b> uygulama henüz bir mağazadan (Google Play, Microsoft Store) gelmediği ve dijital imzası olmadığı için Windows ve Android «tanınmayan uygulama» uyarısı gösterir. Her bölümde bu uyarının nasıl geçileceği yazıyor.</li>
+    <li><b>Sesler:</b> derslerdeki sesler bilgisayarla üretilmiş yapay seslerdir; telaffuz yaklaşıktır. Bu bilgi uygulamada <i>Ayarlar → Hakkında</i> bölümünde de yazar.</li>
+    <li><b>İçerik:</b> derslerin çoğu yapay zekâ destekli taslaktır; anadili konuşurlarının incelemesini bekler.</li>
+  </ul>
+
+  <h3>İçindekiler</h3>
+  <ol class="toc">
+    <li>Linux (Intel / AMD)</li>
+    <li>Linux (ARM)</li>
+    <li>Windows</li>
+    <li>Android</li>
+    <li>Mac (M serisi)</li>
+    <li>Sorun giderme</li>
+  </ol>
+</section>
+
+<section>
+  <h2>1. Linux (Intel / AMD bilgisayarlar)</h2>
+  <p>Debian, Ubuntu, Kali, Linux Mint, Pardus gibi <code>.deb</code> paketi kullanan sistemler içindir.</p>
+
+  <h3>Kurulum</h3>
+  <ol>
+    <li><span class="file">Ziman_0.1.0_linux_amd64.deb</span> dosyasını bilgisayarına kopyala (ör. <i>İndirilenler</i> klasörüne).</li>
+    <li>Dosyanın bulunduğu klasörde bir terminal aç.</li>
+    <li>Şu komutu yaz ve şifreni gir:
+      <span class="cmd">sudo apt install ./Ziman_0.1.0_linux_amd64.deb</span></li>
+    <li>Kurulum birkaç dakika sürebilir (dosya büyük). Bitince menüde <b>Ziman</b> görünür.</li>
+  </ol>
+
+  <div class="box warn"><b>Daha önce Ziman kurduysan:</b> yeni sürüm eskisinin üzerine kurulur. Sürüm numarası aynıysa komut «zaten kurulu» diyebilir; o zaman şunu kullan:
+    <span class="cmd">sudo apt install --reinstall ./Ziman_0.1.0_linux_amd64.deb</span>
+    Ziman açıksa kapatıp yeniden aç.</div>
+
+  <h3>Açmak</h3>
+  <p>Uygulama menüsünde «Ziman»ı ara ya da terminale <code>ziman</code> yaz.</p>
+
+  <h3>Kaldırmak</h3>
+  <span class="cmd">sudo apt remove ziman</span>
+  <p class="small">İlerleme bilgilerin kendi kullanıcı klasöründe kalır; uygulamayı kaldırınca silinmez.</p>
+</section>
+
+<section>
+  <h2>2. Linux (ARM bilgisayarlar)</h2>
+  <p>64 bit ARM işlemcili Linux sistemleri içindir: <b>Raspberry Pi 4 / 5</b> (64 bit Raspberry Pi OS), ARM'lı dizüstü ve mini bilgisayarlar. Sistemin 64 bit olması gerekir; 32 bit Raspberry Pi OS'ta çalışmaz.</p>
+
+  <h3>Sistemin uygun mu?</h3>
+  <p>Terminale şunu yaz:</p>
+  <span class="cmd">dpkg --print-architecture</span>
+  <p>Cevap <code>arm64</code> ise bu paket uygundur. <code>amd64</code> çıkarsa 1. bölümdeki paketi kullan; <code>armhf</code> çıkarsa sistem 32 bittir.</p>
+
+  <h3>Kurulum</h3>
+  <ol>
+    <li><span class="file">Ziman_0.1.0_linux_arm64.deb</span> dosyasını cihaza kopyala.</li>
+    <li>Dosyanın bulunduğu klasörde terminal aç ve şunu yaz:
+      <span class="cmd">sudo apt install ./Ziman_0.1.0_linux_arm64.deb</span></li>
+    <li>Gerekli kütüphaneler (WebKitGTK) eksikse apt bunları kendisi kurar; bunun için bir kerelik internet gerekebilir.</li>
+    <li>Bitince menüde <b>Ziman</b> görünür; terminalden <code>ziman</code> ile de açılır.</li>
+  </ol>
+
+  <h3>Kaldırmak</h3>
+  <span class="cmd">sudo apt remove ziman</span>
+
+  <div class="box warn">ARM paketi bir Intel/AMD bilgisayarda hazırlandı; paketin ARM için doğru derlendiği kontrol edildi ancak henüz gerçek bir ARM cihazda (ör. Raspberry Pi) denenmedi. Raspberry Pi'de ilk açılış birkaç saniye sürebilir.</div>
+</section>
+
+<section>
+  <h2>3. Windows 10 / 11</h2>
+
+  <h3>Kurulum</h3>
+  <ol>
+    <li><span class="file">Ziman_0.1.0_windows_x64-setup.exe</span> dosyasını bilgisayara kopyala ve çift tıkla.</li>
+    <li>Mavi bir <b>«Windows kişisel bilgisayarınızı korudu»</b> penceresi çıkarsa:
+      <b>Ek bilgi</b> yazısına tıkla → <b>Yine de çalıştır</b> düğmesine bas. (Uygulama imzasız olduğu için çıkar; zararlı olduğu anlamına gelmez.)</li>
+    <li>Kurulum dilini seç (Türkçe, English, العربية, فارسی).</li>
+    <li><b>İleri</b> → <b>Kur</b>. Yönetici şifresi istemez; uygulama yalnızca o kullanıcı için kurulur.</li>
+    <li>Kurulum birkaç dakika sürebilir. Bitince masaüstünde ve Başlat menüsünde <b>Ziman</b> görünür.</li>
+  </ol>
+
+  <div class="box note"><b>WebView2 hakkında:</b> Ziman, Windows'ta Microsoft'un «WebView2» bileşenini kullanır. Windows 11'de ve güncel Windows 10'larda zaten vardır. Yoksa kurulum programı onu indirmek ister — bu tek seferlik iş için internet gerekir.</div>
+
+  <h3>Kaldırmak</h3>
+  <p><i>Ayarlar → Uygulamalar → Yüklü uygulamalar</i> → Ziman → <b>Kaldır</b>.</p>
+
+  <div class="box warn">Windows sürümü bir Linux bilgisayarda hazırlandı ve kurulum dosyasının içeriği kontrol edildi; ancak henüz gerçek bir Windows bilgisayarda denenmedi. İlk denemede bir sorun görürsen not al.</div>
+</section>
+
+<section>
+  <h2>4. Android telefon / tablet</h2>
+  <p>Android 7.0 ve üstü. Telefonda en az <b>3 GB</b> boş yer olmalı.</p>
+
+  <h3>Dosyayı telefona aktarmak</h3>
+  <ul>
+    <li><b>Kabloyla:</b> telefonu USB ile bilgisayara bağla, telefonda «Dosya aktarımı»nı seç, <span class="file">Ziman_0.1.0_android.apk</span> dosyasını telefonun <i>Download</i> (İndirilenler) klasörüne kopyala.</li>
+    <li>Ya da USB bellek / hafıza kartıyla.</li>
+  </ul>
+
+  <h3>Kurulum</h3>
+  <ol>
+    <li>Telefonda <b>Dosyalar</b> (ya da Dosya Yöneticisi) uygulamasını aç → <i>İndirilenler</i> → <span class="file">Ziman_0.1.0_android.apk</span> dosyasına dokun.</li>
+    <li>«Bu kaynaktan uygulama yüklemeye izin verilmiyor» gibi bir uyarı çıkarsa: <b>Ayarlar</b>'a dokun → <b>Bu kaynaktan izin ver</b>'i aç → geri dön.</li>
+    <li><b>Yükle</b>'ye dokun. Dosya büyük olduğu için bir-iki dakika sürebilir.</li>
+    <li>«Play Protect» bir uyarı gösterirse <b>Yine de yükle</b>'yi seç (uygulama mağazadan gelmediği için çıkar).</li>
+    <li>Bitince <b>Aç</b>'a dokun. Ana ekranda <b>Ziman</b> simgesi görünür.</li>
+  </ol>
+  <p class="small">Kurulumdan sonra <span class="file">.apk</span> dosyasını silebilirsin; 1,25 GB yer açılır.</p>
+
+  <div class="box note">Bu sürüm bir <b>deneme paketidir</b>. Google Play'e konacak sürüm ayrıca imzalanacak ve sesler dil başına ayrı paketlere bölünerek küçültülecek.</div>
+
+  <div class="box ok">Android sürümü bir Android 16 emülatöründe denendi: uygulama açıldı, dersler çalıştı ve sesler çaldı.</div>
+</section>
+
+<section>
+  <h2>5. Mac (M serisi: M1, M2, M3, M4…)</h2>
+  <p>Mac sürümü <b>henüz hazır değil</b>.</p>
+
+  <h3>Neden?</h3>
+  <p>Apple, Mac uygulamalarının yalnızca bir Mac bilgisayarda (Apple'ın araçlarıyla) derlenmesine izin verir. Diğer paketleri hazırladığımız bilgisayar Linux olduğu için Mac sürümü orada yapılamıyor.</p>
+
+  <h3>Mac sürümü için iki yol</h3>
+  <ol>
+    <li><b>Bir Mac ile:</b> herhangi bir M serisi Mac'te proje klasörü açılıp birkaç komutla derlenebilir (Node.js ve Rust kurulumu gerekir). Yaklaşık yarım saatlik iş.</li>
+    <li><b>GitHub ile:</b> proje GitHub'a yüklenirse GitHub'ın ücretsiz Mac sunucuları paketi otomatik hazırlayabilir. Bu, projenin internete (GitHub'a) gönderilmesi demektir; senin onayın olmadan yapılmaz.</li>
+  </ol>
+  <div class="box note">Hazır olduğunda Mac sürümü bir <code>.dmg</code> dosyası olacak: çift tıklanır, Ziman simgesi <i>Uygulamalar</i> klasörüne sürüklenir. İmzasız olduğu için ilk açılışta simgeye <b>sağ tıklayıp «Aç»</b> demek gerekecek.</div>
+</section>
+
+<section>
+  <h2>6. Sorun giderme</h2>
+  <table>
+    <tr><th>Sorun</th><th>Ne yapmalı</th></tr>
+    <tr><td>Ses çıkmıyor</td><td>Cihazın sesi açık mı bak. Ziman'da <i>Ayarlar → Ses</i> bölümünde «Yapay sesleri kullan» işaretli olmalı. Yalnızca Latin harfli kısaltmalar içeren birkaç Soranî cümlenin sesi yoktur; bu normaldir.</td></tr>
+    <tr><td>Kurulum «yer yok» diyor</td><td>En az 3 GB boş yer aç ve tekrar dene.</td></tr>
+    <tr><td>Linux: «zaten en yeni sürüm» diyor</td><td><code>--reinstall</code> ile kur (1. bölüm).</td></tr>
+    <tr><td>Windows: kurulum dosyası açılmıyor</td><td>«Ek bilgi» → «Yine de çalıştır» (3. bölüm). Antivirüs engelliyorsa dosyaya izin ver.</td></tr>
+    <tr><td>Android: «Uygulama yüklenmedi»</td><td>Boş yeri kontrol et; eski bir Ziman varsa önce kaldırıp yeniden dene.</td></tr>
+    <tr><td>İlerlemem kayboldu mu?</td><td>Kaydedilen ilerleme cihazda kalır. Başka cihaza taşımak için <i>Ayarlar → Yedekleme ve geri yükleme</i> bölümünden yedek alıp diğer cihazda geri yükleyebilirsin.</td></tr>
+  </table>
+
+  <h3>Lisanslar ve sesler</h3>
+  <p class="small">Kod GPL-3.0-or-later, ders içerikleri CC BY-SA 4.0 lisanslıdır. Soranî sesler RegaLabs-TTS «Aran» ile üretildi (Powered by RegaLabs); Arapça sesler Nabra, diğer diller Piper ile üretildi. Kurmancî ve Türkçe ses modelleri ticari olmayan lisanslıdır: uygulama ücretsiz dağıtıldığı sürece kullanılabilir. Ayrıntılar uygulamada <i>Ayarlar → Hakkında</i> bölümündedir.</p>
+</section>
+
+</body>
+</html>

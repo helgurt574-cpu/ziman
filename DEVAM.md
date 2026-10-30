@@ -347,7 +347,10 @@
 - **Ek B1 ünitesi b1.u27 'Müzik ve hobiler' 30 kursun hepsinde** (60 ders; 7463 ders): gitar öğrenmek ve konser.
 - **Ek B1 ünitesi b1.u28 'Para ve tasarruf' 30 kursun hepsinde** (60 ders; 7523 ders): para biriktirmek ve borç vermek.
 - Ses turu 71: b1.u26–u28 sesleri (93 Soranî; toplam 4.993); tam test geçti (7.629 vitest + 9 Playwright).
-- Sıradaki: Linux .deb yeniden derleme; kullanıcı deniyor, sonra Windows/Mac/APK (birer birer). Kalan: uzman incelemesi (needs_native_review).
+- **Paketler (2026-10-30), `release/` klasöründe (git dışı):** Linux x64 .deb, Linux ARM64 .deb (Docker'da Debian 13 ile çapraz derleme; `/tmp/zb/arm/Dockerfile`), Windows NSIS kurulum .exe (x86_64-pc-windows-gnu, rustup araç zinciriyle: `PATH=$HOME/.cargo/bin:$PATH`), Android .apk (JDK 21, `./gradlew assembleDebug`, debug imzalı, tüm sesler içinde), kurulum rehberi PDF (`docs/kurulum-rehberi.html` → `node scripts/print-guide.cjs`).
+- Masaüstünde sesler artık ikiliye gömülmüyor (6 GB ara dosya Windows derlemesini kırıyordu): `dist-desktop` (seslersiz) + `bundle.resources` audio/ + Rust'ta `zaudio` adresi. Linux'ta sanal ekranda doğrulandı; Windows ve ARM gerçek cihazda henüz denenmedi. Android emülatörde denendi (ses çalıyor).
+- Mac (M serisi) bu bilgisayarda derlenemez: bir Mac ya da GitHub macOS sunucusu gerekir (projeyi GitHub'a göndermek kullanıcı onayı ister).
+- Sıradaki: kullanıcı paketleri deniyor; Mac için yol kararı; Play için imzalı sürüm + dil başına ses paketleri. Kalan: uzman incelemesi (needs_native_review).
 - Soranî Aran sesleri tamamlandı (1.996 metin); eski sonuçlar ve hazır seslerle birleşik eşleme: /tmp/zb/ckb_tts/merged.json (2.525 metin), REGA_AUDIO bununla çalıştırılıyor.
 - Soranî hedefli 5 kursa (tr/en/kmr/ar/fa-ckb) A0 'Latin harflerle Soranî' dersi eklendi (a0.lat, alfabe ünitesinin ardından): ř ł ḧ ẍ ʿ, ê î û, و = w/u, ی = y/î, yazılmayan kısa i; yazıyı soran alıştırmalarda seçenekler Arap harfli kalır (ckb-Arab). Tek başına yazılmış harfler artık harf değeriyle çevriliyor.
 - Sıradaki: yeni Soranî metinler için Aran sesiyle ek ses üretimi; Kurmancî/Soranî için B2+ kaynak arayışı.
