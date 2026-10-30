@@ -231,6 +231,7 @@ export function SettingsPage() {
       <section className="card" aria-labelledby="s-about">
         <h2 id="s-about">{t('settings.about')}</h2>
         <p className="small">{t('settings.aboutText')}</p>
+        <p className="small">{t('settings.audioNote')}</p>
         <ul className="plain-list small">
           {[...bundle.licenses.values()].map((l) => <li key={l.id}>{l.spdx} — {l.name}</li>)}
         </ul>

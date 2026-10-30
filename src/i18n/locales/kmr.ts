@@ -199,6 +199,7 @@ const kmr: PartialMessages = {
     },
     about: 'Derbarê û lîsans',
     aboutText: 'Ziman dibistaneke ziman a azad û çavkaniya vekirî ye. Kod bi GPL-3.0-or-later, naverok bi CC BY-SA 4.0 lîsanskirî ye. Piraniya naverokê pêşnûmeyên bi alîkariya yapay zekayê ne û li benda venêrîna pisporan in.',
+    audioNote: 'Dengên di dersan de dengên çêkirî ne (bi komputerê hatine çêkirin, ne tomarên axêverên zikmakî ne): Soranî RegaLabs-TTS «Aran», Erebî Nabra, zimanên din Piper. Bilêvkirin nêzîkî ye; dema tomarên zikmakî werin, dê werin guhertin. Hin dengên çîrokan tomarên zikmakî ne (LIDA, Global ASP).',
   },
 };
 

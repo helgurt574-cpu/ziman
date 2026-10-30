@@ -243,7 +243,6 @@ function LessonIntro({ lesson }: { lesson: Lesson }) {
         <Notice kind="warn">{t('lesson.unverified')}{lesson.provenance.reviewNotes ? ` — ${lesson.provenance.reviewNotes}` : ''}</Notice>
       )}
       {support === 'none' && <Notice kind="warn">{t('audio.noneForLanguage', { lang: targetName })}</Notice>}
-      {support === 'synthetic' && <Notice kind="info">{t('audio.syntheticForLanguage', { lang: targetName })}</Notice>}
       <details className="template">
         <summary>{t('lesson.templateCoverage', { count: present.size, total: TEMPLATE_SLOTS.length })}</summary>
         <ol className="slot-list">

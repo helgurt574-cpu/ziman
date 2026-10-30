@@ -72,10 +72,8 @@ export function LBlock({ value, as: As = 'p', className = '' }: { value: LText |
   );
 }
 
-export function AudioButton({ text, lang, label, slowToggle = false, autoPlay = false, showOrigin = false }: {
+export function AudioButton({ text, lang, label, slowToggle = false, autoPlay = false }: {
   text: string; lang: string; label?: string; slowToggle?: boolean; autoPlay?: boolean;
-  /** "yapay ses" etiketini göster (kalabalık listelerde kapalı tutulur; bilgi title'da her zaman var) */
-  showOrigin?: boolean;
 }) {
   const { t } = useTranslation();
   const { audio } = useApp();
@@ -98,11 +96,10 @@ export function AudioButton({ text, lang, label, slowToggle = false, autoPlay = 
   if (!src) {
     return <span className="audio-none" title={t('audio.unavailableHint')}>🔇 <span className="sr-only">{t('audio.unavailable')}</span></span>;
   }
-  const synthetic = src.kind === 'tts' || src.asset.origin === 'synthetic';
   return (
     <span className="audio-group">
       <button type="button" className={`icon-btn audio-btn ${playing ? 'playing' : ''}`} onClick={() => play()}
-        aria-label={label ?? t('audio.play', { text })} title={synthetic ? t('audio.syntheticHint') : t('audio.recorded')}>
+        aria-label={label ?? t('audio.play', { text })} title={label ?? t('audio.play', { text })}>
         🔊
       </button>
       {slowToggle && (
@@ -110,7 +107,6 @@ export function AudioButton({ text, lang, label, slowToggle = false, autoPlay = 
           🐢
         </button>
       )}
- {synthetic && showOrigin && <span className="tag tag-synthetic" title={t('audio.syntheticHint')}>{t('audio.synthetic')}</span>}
     </span>
   );
 }

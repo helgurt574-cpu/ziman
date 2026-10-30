@@ -24,7 +24,7 @@ export function LetterCard({ letter, language, relation, note, wordIds = [] }: {
     <article className="letter-card card" aria-label={t('alphabet.letter', { letter: letter.glyph })}>
       <div className="letter-head">
         <Txt className="letter-glyph" lang={glyphLang} text={language.hasCase && letter.upper ? `${letter.upper} ${letter.glyph}` : letter.glyph} />
-        <AudioButton text={letter.spoken ?? letter.name} lang={language.code} label={t('alphabet.playLetter', { letter: letter.glyph })} showOrigin />
+        <AudioButton text={letter.spoken ?? letter.name} lang={language.code} label={t('alphabet.playLetter', { letter: letter.glyph })} />
       </div>
       <dl className="letter-meta">
         <div><dt>{t('alphabet.name')}</dt><dd><Txt text={letter.name} lang={/[\u0600-\u06FF]/.test(letter.name) ? language.code : 'und'} /></dd></div>
@@ -93,7 +93,7 @@ export function WordCard({ entry, lang, note, courseId, expanded: initiallyExpan
             {entry.gender && entry.gender !== 'none' && <span> · {t(`gender.${entry.gender}`)}</span>}
           </div>
         </div>
-        <AudioButton text={entry.lemma} lang={lang} slowToggle showOrigin />
+        <AudioButton text={entry.lemma} lang={lang} slowToggle />
       </div>
       <ol className="senses">
         {entry.senses.map((s) => {
@@ -183,7 +183,7 @@ export function SentenceView({ sentence, showLegend = false }: { sentence: Sente
           </p>
           {latin && ckbScript === 'both' && <p className="sentence-arab script-arab small muted" lang="ckb" dir="rtl">{text}</p>}
         </div>
-        <AudioButton text={text} lang={sentence.lang} slowToggle showOrigin />
+        <AudioButton text={text} lang={sentence.lang} slowToggle />
       </div>
       <figcaption>
         <Txt text={tr.text} lang={tr.lang} />

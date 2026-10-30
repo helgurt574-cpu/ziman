@@ -2,6 +2,8 @@
 
 ## Önerilen lisanslar (proje sahibi ilk sürümden önce onaylamalı)
 
+**Sesler hakkında:** Derslerdeki sesler yapay sestir (bilgisayarla üretildi; anadili konuşuru kaydı değildir); hikâyelerdeki bazı sesler anadili kaydıdır (LIDA, Global ASP). Arayüzde ses düğmelerinin yanında ayrıca belirtilmez; bu bilgi Ayarlar → Hakkında bölümünde ve burada yer alır. Telaffuz yaklaşıktır.
+
 | Bölüm | Lisans | Gerekçe |
 |---|---|---|
 | Uygulama kodu (`src/`, `scripts/`, `tests/`) | **GPL-3.0-or-later** ([LICENSE](LICENSE)) | Uygulamanın ve türevlerinin özgür kalmasını sağlar. Kullanılan bütün bağımlılıklar (MIT, Apache-2.0, MPL-2.0, OFL-1.1) GPL-3.0 ile uyumludur |
