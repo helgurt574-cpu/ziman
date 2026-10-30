@@ -26,6 +26,12 @@ export function matchesTtsTag(voiceLang: string, tags: string[]): boolean {
   });
 }
 
+/** Tauri'deki "zaudio" adresi: Windows'ta http://zaudio.localhost/…, diğerlerinde zaudio://localhost/… */
+export function desktopAudioUrl(file: string): string {
+  const windows = typeof navigator !== 'undefined' && /Windows/i.test(navigator.userAgent);
+  return windows ? `http://zaudio.localhost/${file}` : `zaudio://localhost/${file}`;
+}
+
 export class AudioService {
   private voices: SpeechSynthesisVoice[] = [];
   private current?: HTMLAudioElement;
@@ -126,18 +132,22 @@ export class AudioService {
     if (cached) return cached;
     if (a.origin_package === 'builtin') {
       const url = `${import.meta.env.BASE_URL}audio/${a.file}`;
-      // Linux masaüstünde (Tauri/WebKitGTK) <audio> uygulamanın kendi adresinden okuyamıyor;
-      // dosya fetch ile alınıp blob adresiyle çalınır
       if (detectPlatform() !== 'tauri') return url;
-      try {
-        const res = await fetch(url);
-        if (!res.ok) return undefined;
-        const blobUrl = URL.createObjectURL(await res.blob());
-        this.blobUrls.set(key, blobUrl);
-        return blobUrl;
-      } catch {
-        return undefined;
+      // Masaüstünde sesler paketin kaynak klasöründedir ve "zaudio" adresinden okunur
+      // (geliştirme modunda ise Vite'ın sunduğu adresten). Linux'ta (WebKitGTK) <audio>
+      // özel adresten okuyamadığı için dosya fetch ile alınıp blob adresiyle çalınır.
+      for (const candidate of [desktopAudioUrl(a.file), url]) {
+        try {
+          const res = await fetch(candidate);
+          if (!res.ok) continue;
+          const blobUrl = URL.createObjectURL(await res.blob());
+          this.blobUrls.set(key, blobUrl);
+          return blobUrl;
+        } catch {
+          // sıradaki adresi dene
+        }
       }
+      return undefined;
     }
     const stored = await db.assets.get(key);
     if (!stored) return undefined;

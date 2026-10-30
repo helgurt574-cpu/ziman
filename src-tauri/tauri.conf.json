@@ -4,10 +4,10 @@
   "version": "0.1.0",
   "identifier": "org.ziman.dilokulu",
   "build": {
-    "frontendDist": "../dist",
+    "frontendDist": "../dist-desktop",
     "devUrl": "http://localhost:5173",
     "beforeDevCommand": "npm run dev",
-    "beforeBuildCommand": "npm run build"
+    "beforeBuildCommand": "npm run build && node scripts/desktop-dist.mjs"
   },
   "app": {
     "windows": [
@@ -21,7 +21,7 @@
       }
     ],
     "security": {
-      "csp": "default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' ipc: http://ipc.localhost"
+      "csp": "default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' ipc: http://ipc.localhost zaudio: http://zaudio.localhost"
     }
   },
   "bundle": {
@@ -36,6 +36,22 @@
       "icons/128x128@2x.png",
       "icons/icon.icns",
       "icons/icon.ico"
-    ]
+    ],
+    "windows": {
+      "nsis": {
+        "compression": "none",
+        "installMode": "currentUser",
+        "languages": [
+          "Turkish",
+          "English",
+          "Arabic",
+          "Farsi"
+        ],
+        "displayLanguageSelector": true
+      }
+    },
+    "resources": {
+      "../dist/audio/": "audio/"
+    }
   }
 }
