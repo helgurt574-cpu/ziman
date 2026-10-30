@@ -9,7 +9,7 @@ import { lessonStates } from './progressModel';
 import { alphabetCoverage } from '../../lib/coverage';
 import { CkbEmbedContext } from '../ckbScript';
 import { ExplanationLang, useLanguageName, useLText } from '../hooks';
-import { LBlock, Notice, ProgressBar, ReviewBadge, Txt } from '../components/common';
+import { LBlock, Notice, ProgressBar, Txt } from '../components/common';
 
 /** Bütün yönlü dil eşleşmeleri: n·(n−1) kurs, hazır olan ve olmayan açıkça ayrılır. */
 export function CoursesPage() {
@@ -120,7 +120,7 @@ function CourseMapInner() {
     <div>
       {header}
       <LBlock value={course.description} className="lead" />
-      <p><ReviewBadge status={course.provenance.reviewStatus} /> <span className="small muted">v{course.version}</span></p>
+      <p className="small muted">v{course.version}</p>
       {coverage && (
         <div className="coverage card">
           <div className="row gap wrap">

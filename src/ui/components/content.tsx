@@ -5,7 +5,7 @@ import { useApp } from '../../state/AppContext';
 import { directionOf, positionalForms } from '../../lib/text';
 import { addWordToReview } from '../../db/repo';
 import { db } from '../../db/db';
-import { AudioButton, LBlock, ReviewBadge, Txt } from './common';
+import { AudioButton, LBlock, Txt } from './common';
 import { ckbToLatin, isSentence, upperFirst } from '../../lib/ckbLatin';
 import { isCkb, useCkbScript } from '../ckbScript';
 import { useLText } from '../hooks';
@@ -117,7 +117,6 @@ export function WordCard({ entry, lang, note, courseId, expanded: initiallyExpan
         <button type="button" className="btn btn-small btn-ghost" aria-expanded={expanded} onClick={() => setExpanded((e) => !e)}>
           {expanded ? t('common.less') : t('common.more')}
         </button>
-        {entry.provenance && <ReviewBadge status={entry.provenance.reviewStatus} />}
       </div>
       {expanded && (
         <div className="word-details">

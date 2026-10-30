@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { useApp } from '../../state/AppContext';
 import { directionOf } from '../../lib/text';
 import { useAudioVersion, useLText } from '../hooks';
-import type { LText, ReviewStatus } from '../../content/schema';
+import type { LText } from '../../content/schema';
 import { arabicLetterCount, ckbSentenceCase, ckbToLatin, hasArabicScript } from '../../lib/ckbLatin';
 import { isCkb, useCkbEmbed, useCkbScript } from '../ckbScript';
 
@@ -109,15 +109,6 @@ export function AudioButton({ text, lang, label, slowToggle = false, autoPlay = 
       )}
     </span>
   );
-}
-
-const STATUS_CLASS: Record<ReviewStatus, string> = {
-  draft: 'tag-warn', needs_native_review: 'tag-warn', native_reviewed: 'tag-info', expert_verified: 'tag-ok',
-};
-
-export function ReviewBadge({ status }: { status: ReviewStatus }) {
-  const { t } = useTranslation();
-  return <span className={`tag ${STATUS_CLASS[status]}`} title={t(`review.${status}.hint`)}>{t(`review.${status}.label`)}</span>;
 }
 
 export function ProgressBar({ value, label }: { value: number; label: string }) {

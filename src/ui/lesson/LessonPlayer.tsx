@@ -5,7 +5,7 @@ import { CkbEmbedContext, isCkb, useCkbEmbed, useCkbScript } from '../ckbScript'
 import { ckbToLatin } from '../../lib/ckbLatin';
 import { useApp, useCourseLessons } from '../../state/AppContext';
 import { completeLesson, enroll, recordAttempt } from '../../db/repo';
-import { LBlock, Notice, ProgressBar, ReviewBadge, Txt } from '../components/common';
+import { LBlock, Notice, ProgressBar, Txt } from '../components/common';
 import { ExerciseView, Feedback, type Verdict } from './exercises';
 import { SectionView } from './sections';
 import { ExplanationLang, useAudioVersion, useLanguageName, useLText } from '../hooks';
@@ -237,11 +237,7 @@ function LessonIntro({ lesson }: { lesson: Lesson }) {
         <div><dt>{t('lesson.level')}</dt><dd>{lesson.level}</dd></div>
         <div><dt>{t('lesson.duration')}</dt><dd>{t('lesson.minutes', { count: lesson.estimatedMinutes })}</dd></div>
         <div><dt>{t('lesson.difficulty')}</dt><dd aria-label={`${lesson.difficulty}/5`}>{'●'.repeat(lesson.difficulty)}{'○'.repeat(5 - lesson.difficulty)}</dd></div>
-        <div><dt>{t('lesson.contentStatus')}</dt><dd><ReviewBadge status={lesson.provenance.reviewStatus} /></dd></div>
       </dl>
-      {lesson.provenance.reviewStatus !== 'expert_verified' && (
-        <Notice kind="warn">{t('lesson.unverified')}{lesson.provenance.reviewNotes ? ` — ${lesson.provenance.reviewNotes}` : ''}</Notice>
-      )}
       {support === 'none' && <Notice kind="warn">{t('audio.noneForLanguage', { lang: targetName })}</Notice>}
       <details className="template">
         <summary>{t('lesson.templateCoverage', { count: present.size, total: TEMPLATE_SLOTS.length })}</summary>
