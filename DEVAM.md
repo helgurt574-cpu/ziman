@@ -341,7 +341,8 @@
 - **Ek B1 ünitesi b1.u24 'Arkadaşlık' 30 kursun hepsinde** (60 ders; 7283 ders): eski bir arkadaşa rastlamak ve tartışıp barışmak.
 - **Ek B1 ünitesi b1.u25 'Kutlamalar' 30 kursun hepsinde** (60 ders; 7343 ders): kuzenin düğün daveti ve anneye sürpriz parti.
 - Ses turu 70: b1.u24–u25 sesleri (57 Soranî; toplam 4.900); tam test geçti (7.445 vitest + 9 Playwright).
-- Sıradaki: yalnız Linux masaüstü derlemesi (.deb; kullanıcı deneyecek; Windows/Mac/APK onun ardından). Kalan: uzman incelemesi (needs_native_review).
+- **İlk Linux derlemesi (2026-10-30):** `CARGO_BUILD_JOBS=4 npx tauri build --bundles deb` → `src-tauri/target/release/bundle/deb/Ziman_0.1.0_amd64.deb` (1,1 GB; içerik ve sesler ikilinin içinde; bağımlılık: libwebkit2gtk-4.1-0, libgtk-3-0). Kısa açılış denemesi hatasız.
+- Sıradaki: kullanıcı Linux paketini deniyor; geri bildirime göre düzeltme, sonra Windows/Mac/APK (birer birer). Kalan: uzman incelemesi (needs_native_review).
 - Soranî Aran sesleri tamamlandı (1.996 metin); eski sonuçlar ve hazır seslerle birleşik eşleme: /tmp/zb/ckb_tts/merged.json (2.525 metin), REGA_AUDIO bununla çalıştırılıyor.
 - Soranî hedefli 5 kursa (tr/en/kmr/ar/fa-ckb) A0 'Latin harflerle Soranî' dersi eklendi (a0.lat, alfabe ünitesinin ardından): ř ł ḧ ẍ ʿ, ê î û, و = w/u, ی = y/î, yazılmayan kısa i; yazıyı soran alıştırmalarda seçenekler Arap harfli kalır (ckb-Arab). Tek başına yazılmış harfler artık harf değeriyle çevriliyor.
 - Sıradaki: yeni Soranî metinler için Aran sesiyle ek ses üretimi; Kurmancî/Soranî için B2+ kaynak arayışı.
