@@ -1,0 +1,827 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-fa.a2.vt-health.l2",
+ "courseId": "tr-fa",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "tr": "Doktorda 2"
+ },
+ "objective": {
+  "tr": "Doktorda konusunda 12 Farsça kelimeyi tanımak, dinlemek ve yazmak: آنفولانزا, دل‌درد, حالت تهوع, سرگیجه, بیمه, شکسته, باردار, استراحت کردن, خوب شدن, زخمی شدن, استفراغ کردن, درد کردن."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri Farsça yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-fa.a2.vt-health.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.flu",
+  "fa.v.stomach-ache",
+  "fa.v.nausea",
+  "fa.v.dizziness",
+  "fa.v.insurance",
+  "fa.v.broken",
+  "fa.v.pregnant",
+  "fa.a2.esterahat",
+  "fa.v.to-get-better-to-recover",
+  "fa.v.to-get-injured",
+  "fa.v.to-vomit",
+  "fa.v.to-hurt-to-ache"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Doktorda» konusundan 12 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.flu"
+    },
+    {
+     "entryId": "fa.v.stomach-ache"
+    },
+    {
+     "entryId": "fa.v.nausea"
+    },
+    {
+     "entryId": "fa.v.dizziness"
+    },
+    {
+     "entryId": "fa.v.insurance"
+    },
+    {
+     "entryId": "fa.v.broken"
+    },
+    {
+     "entryId": "fa.v.pregnant"
+    },
+    {
+     "entryId": "fa.a2.esterahat"
+    },
+    {
+     "entryId": "fa.v.to-get-better-to-recover"
+    },
+    {
+     "entryId": "fa.v.to-get-injured"
+    },
+    {
+     "entryId": "fa.v.to-vomit"
+    },
+    {
+     "entryId": "fa.v.to-hurt-to-ache"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a2-vt-health-l2.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "برادرم افتاد؛ بازویش شکسته است."
+      }
+     ],
+     "translations": {
+      "tr": "Kardeşim düştü, kolu kırık."
+     }
+    },
+    {
+     "id": "a2-vt-health-l2.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "فوراً آمبولانس خبر کنید!"
+      }
+     ],
+     "translations": {
+      "tr": "Hemen ambulans çağırın!"
+     }
+    },
+    {
+     "id": "a2-vt-health-l2.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "به گربه حساسیت دارم."
+      }
+     ],
+     "translations": {
+      "tr": "Kedilere alerjim var."
+     }
+    },
+    {
+     "id": "a2-vt-health-l2.s3",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "کمی استراحت کن؛ به‌زودی خوب می‌شوی."
+      }
+     ],
+     "translations": {
+      "tr": "Biraz dinlen, yakında iyileşirsin."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "سرگیجه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سرگیجه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "آمبولانس",
+       "lang": "fa",
+       "why": {
+        "tr": "'آمبولانس' = ambulans"
+       }
+      },
+      {
+       "id": "c",
+       "text": "اورژانس",
+       "lang": "fa",
+       "why": {
+        "tr": "'اورژانس' = acil servis"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "سرگیجه = baş dönmesi"
+     }
+    },
+    {
+     "id": "a2-vt-health-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "استفراغ کردن",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "استفراغ کردن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "استراحت کردن",
+       "lang": "fa",
+       "why": {
+        "tr": "'استراحت کردن' = dinlenmek"
+       }
+      },
+      {
+       "id": "c",
+       "text": "زخمی شدن",
+       "lang": "fa",
+       "why": {
+        "tr": "'زخمی شدن' = yaralanmak"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "استفراغ کردن = kusmak"
+     }
+    },
+    {
+     "id": "a2-vt-health-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "درد کردن",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "درد کردن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "استراحت کردن",
+       "lang": "fa",
+       "why": {
+        "tr": "'استراحت کردن' = dinlenmek"
+       }
+      },
+      {
+       "id": "c",
+       "text": "استفراغ کردن",
+       "lang": "fa",
+       "why": {
+        "tr": "'استفراغ کردن' = kusmak"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "درد کردن = ağrımak"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "حالت تهوع",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'حالت تهوع' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bulantı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "reçete",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'نسخه' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şurup",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'شربت' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "حالت تهوع = bulantı"
+     }
+    },
+    {
+     "id": "a2-vt-health-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "استراحت کردن",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'استراحت کردن' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dinlenmek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kusmak",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'استفراغ کردن' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "iyileşmek",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'خوب شدن' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "استراحت کردن = dinlenmek"
+     }
+    },
+    {
+     "id": "a2-vt-health-l2.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "tr": "'dinlenmek' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "استراحت کردن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "خوب شدن",
+       "lang": "fa",
+       "why": {
+        "tr": "'خوب شدن' = iyileşmek"
+       }
+      },
+      {
+       "id": "c",
+       "text": "استفراغ کردن",
+       "lang": "fa",
+       "why": {
+        "tr": "'استفراغ کردن' = kusmak"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "استراحت کردن = dinlenmek"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "آنفولانزا, دل‌درد, حالت تهوع, سرگیجه, بیمه, شکسته",
+     "lang": "fa",
+     "translation": {
+      "tr": "grip, mide ağrısı, bulantı, baş dönmesi, sigorta, kırık"
+     }
+    },
+    {
+     "text": "باردار, استراحت کردن, خوب شدن, زخمی شدن, استفراغ کردن, درد کردن",
+     "lang": "fa",
+     "translation": {
+      "tr": "hamile, dinlenmek, iyileşmek, yaralanmak, kusmak, ağrımak"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → Farsça"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'mide ağrısı' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دل‌درد",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نسخه",
+       "lang": "fa",
+       "why": {
+        "tr": "'نسخه' = reçete"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سلامت",
+       "lang": "fa",
+       "why": {
+        "tr": "'سلامت' = sağlık"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "دل‌درد = mide ağrısı"
+     }
+    },
+    {
+     "id": "a2-vt-health-l2.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'sigorta' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بیمه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "آمبولانس",
+       "lang": "fa",
+       "why": {
+        "tr": "'آمبولانس' = ambulans"
+       }
+      },
+      {
+       "id": "c",
+       "text": "قرص",
+       "lang": "fa",
+       "why": {
+        "tr": "'قرص' = hap"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "بیمه = sigorta"
+     }
+    },
+    {
+     "id": "a2-vt-health-l2.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'kırık' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شکسته",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "زخمی شدن",
+       "lang": "fa",
+       "why": {
+        "tr": "'زخمی شدن' = yaralanmak"
+       }
+      },
+      {
+       "id": "c",
+       "text": "آنفولانزا",
+       "lang": "fa",
+       "why": {
+        "tr": "'آنفولانزا' = grip"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "شکسته = kırık"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Farsça → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "سرگیجه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "baş dönmesi",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "استفراغ کردن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "kusmak",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "درد کردن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "ağrımak",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "حالت تهوع",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "bulantı",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "استراحت کردن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "dinlenmek",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "سرگیجه = baş dönmesi; استفراغ کردن = kusmak; درد کردن = ağrımak; حالت تهوع = bulantı; استراحت کردن = dinlenmek"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l2.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "زخمی شدن",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'زخمی شدن' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yaralanmak",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kusmak",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'استفراغ کردن' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ağrımak",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'درد کردن' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "زخمی شدن = yaralanmak"
+     }
+    },
+    {
+     "id": "a2-vt-health-l2.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "آنفولانزا",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'آنفولانزا' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "grip",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "muayene",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'معاینه' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "sigorta",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'بیمه' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "آنفولانزا = grip"
+     }
+    },
+    {
+     "id": "a2-vt-health-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'hamile' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "باردار",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "آلرژی",
+       "lang": "fa",
+       "why": {
+        "tr": "'آلرژی' = alerji"
+       }
+      },
+      {
+       "id": "c",
+       "text": "معاینه",
+       "lang": "fa",
+       "why": {
+        "tr": "'معاینه' = muayene"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "باردار = hamile"
+     }
+    },
+    {
+     "id": "a2-vt-health-l2.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'iyileşmek' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خوب شدن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "استراحت کردن",
+       "lang": "fa",
+       "why": {
+        "tr": "'استراحت کردن' = dinlenmek"
+       }
+      },
+      {
+       "id": "c",
+       "text": "زخمی شدن",
+       "lang": "fa",
+       "why": {
+        "tr": "'زخمی شدن' = yaralanmak"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "خوب شدن = iyileşmek"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: آنفولانزا, دل‌درد, حالت تهوع, سرگیجه, بیمه, شکسته, باردار, استراحت کردن, خوب شدن, زخمی شدن, استفراغ کردن, درد کردن"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

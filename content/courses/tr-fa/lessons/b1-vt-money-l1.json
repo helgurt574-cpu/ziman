@@ -1,0 +1,827 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-fa.b1.vt-money.l1",
+ "courseId": "tr-fa",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "tr": "Para ve banka 1"
+ },
+ "objective": {
+  "tr": "Para ve banka konusunda 12 Farsça kelimeyi tanımak, dinlemek ve yazmak: حساب, بدهی, وام, سود, قبض, بودجه, پس‌انداز, درآمد, هزینه, خودپرداز, کیف پول, سرمایه‌گذاری."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri Farsça yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-fa.b1.vt-education.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.account",
+  "fa.v.debt",
+  "fa.v.loan",
+  "fa.v.interest-on-money",
+  "fa.ls.bill",
+  "fa.v.budget",
+  "fa.v.savings",
+  "fa.v.income",
+  "fa.v.expense",
+  "fa.v.cash-machine",
+  "fa.a2.kif-pul",
+  "fa.v.investment"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Para ve banka» konusundan 12 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.account"
+    },
+    {
+     "entryId": "fa.v.debt"
+    },
+    {
+     "entryId": "fa.v.loan"
+    },
+    {
+     "entryId": "fa.v.interest-on-money"
+    },
+    {
+     "entryId": "fa.ls.bill"
+    },
+    {
+     "entryId": "fa.v.budget"
+    },
+    {
+     "entryId": "fa.v.savings"
+    },
+    {
+     "entryId": "fa.v.income"
+    },
+    {
+     "entryId": "fa.v.expense"
+    },
+    {
+     "entryId": "fa.v.cash-machine"
+    },
+    {
+     "entryId": "fa.a2.kif-pul"
+    },
+    {
+     "entryId": "fa.v.investment"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "b1-vt-money-l1.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "می‌خواهم در بانک یک حساب باز کنم."
+      }
+     ],
+     "translations": {
+      "tr": "Bankada bir hesap açmak istiyorum."
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "هر ماه بخشی از حقوقم را پس‌انداز می‌کنم."
+      }
+     ],
+     "translations": {
+      "tr": "Her ay maaşımın bir kısmını biriktiriyorum."
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "قبض برق این ماه خیلی زیاد آمد."
+      }
+     ],
+     "translations": {
+      "tr": "Elektrik faturası bu ay çok yüksek geldi."
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.s3",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "از دوستم کمی پول قرض گرفتم؛ هفتهٔ آینده پس می‌دهم."
+      }
+     ],
+     "translations": {
+      "tr": "Arkadaşımdan biraz borç aldım, gelecek hafta geri vereceğim."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-money-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "بدهی",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بدهی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "کیف پول",
+       "lang": "fa",
+       "why": {
+        "tr": "'کیف پول' = cüzdan"
+       }
+      },
+      {
+       "id": "c",
+       "text": "قبض",
+       "lang": "fa",
+       "why": {
+        "tr": "'قبض' = fatura"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "بدهی = borç"
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "هزینه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هزینه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "درآمد",
+       "lang": "fa",
+       "why": {
+        "tr": "'درآمد' = gelir"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کیف پول",
+       "lang": "fa",
+       "why": {
+        "tr": "'کیف پول' = cüzdan"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "هزینه = gider"
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "وام",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "وام",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "درآمد",
+       "lang": "fa",
+       "why": {
+        "tr": "'درآمد' = gelir"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بدهی",
+       "lang": "fa",
+       "why": {
+        "tr": "'بدهی' = borç"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "وام = kredi"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-money-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "سود",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'سود' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "faiz",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "gelir",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'درآمد' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kredi",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'وام' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "سود = faiz"
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "کیف پول",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'کیف پول' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cüzdan",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "gelir",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'درآمد' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "birikim",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'پس‌انداز' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "کیف پول = cüzdan"
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "tr": "'cüzdan' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کیف پول",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "بدهی",
+       "lang": "fa",
+       "why": {
+        "tr": "'بدهی' = borç"
+       }
+      },
+      {
+       "id": "c",
+       "text": "هزینه",
+       "lang": "fa",
+       "why": {
+        "tr": "'هزینه' = gider"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "کیف پول = cüzdan"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "حساب, بدهی, وام, سود, قبض, بودجه",
+     "lang": "fa",
+     "translation": {
+      "tr": "hesap (banka), borç, kredi, faiz, fatura, bütçe"
+     }
+    },
+    {
+     "text": "پس‌انداز, درآمد, هزینه, خودپرداز, کیف پول, سرمایه‌گذاری",
+     "lang": "fa",
+     "translation": {
+      "tr": "birikim, gelir, gider, bankamatik, cüzdan, yatırım"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → Farsça"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-money-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'bütçe' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بودجه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "درآمد",
+       "lang": "fa",
+       "why": {
+        "tr": "'درآمد' = gelir"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خودپرداز",
+       "lang": "fa",
+       "why": {
+        "tr": "'خودپرداز' = bankamatik"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "بودجه = bütçe"
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'fatura' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "قبض",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "خودپرداز",
+       "lang": "fa",
+       "why": {
+        "tr": "'خودپرداز' = bankamatik"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سود",
+       "lang": "fa",
+       "why": {
+        "tr": "'سود' = faiz"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "قبض = fatura"
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'hesap (banka)' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "حساب",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "بدهی",
+       "lang": "fa",
+       "why": {
+        "tr": "'بدهی' = borç"
+       }
+      },
+      {
+       "id": "c",
+       "text": "هزینه",
+       "lang": "fa",
+       "why": {
+        "tr": "'هزینه' = gider"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "حساب = hesap (banka)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Farsça → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-money-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "بدهی",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "borç",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "هزینه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "gider",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "وام",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "kredi",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "سود",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "faiz",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "کیف پول",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "cüzdan",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "بدهی = borç; هزینه = gider; وام = kredi; سود = faiz; کیف پول = cüzdan"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-money-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "سرمایه‌گذاری",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'سرمایه‌گذاری' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yatırım",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "gider",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'هزینه' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "fatura",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'قبض' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "سرمایه‌گذاری = yatırım"
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "خودپرداز",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'خودپرداز' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bankamatik",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "bütçe",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'بودجه' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "gider",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'هزینه' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "خودپرداز = bankamatik"
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'gelir' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "درآمد",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "خودپرداز",
+       "lang": "fa",
+       "why": {
+        "tr": "'خودپرداز' = bankamatik"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بدهی",
+       "lang": "fa",
+       "why": {
+        "tr": "'بدهی' = borç"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "درآمد = gelir"
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'birikim' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پس‌انداز",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "کیف پول",
+       "lang": "fa",
+       "why": {
+        "tr": "'کیف پول' = cüzdan"
+       }
+      },
+      {
+       "id": "c",
+       "text": "هزینه",
+       "lang": "fa",
+       "why": {
+        "tr": "'هزینه' = gider"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "پس‌انداز = birikim"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: حساب, بدهی, وام, سود, قبض, بودجه, پس‌انداز, درآمد, هزینه, خودپرداز, کیف پول, سرمایه‌گذاری"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

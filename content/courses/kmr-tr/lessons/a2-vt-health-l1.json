@@ -1,0 +1,814 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-tr.a2.vt-health.l1",
+ "courseId": "kmr-tr",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "kmr": "Li cem bijîşk 1"
+ },
+ "objective": {
+  "kmr": "Li ser li cem bijîşk 12 peyvên tirkî nas bike, guhdarî bike û binivîse: sağlık, muayene, randevu, reçete, hap, şurup, iğne, ambulans, acil servis, yara, kan, alerji."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez wateya van peyvan dizanim."
+  },
+  {
+   "kmr": "Dema ez dibihîzim, ez peyvan nas dikim."
+  },
+  {
+   "kmr": "Ez dikarim peyvan bi tirkî binivîsim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "kmr-tr.a2.vt-travel.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.saglik",
+  "tr.v.examination-check-up",
+  "tr.a2.randevu",
+  "tr.v.prescription",
+  "tr.v.pill-tablet",
+  "tr.v.syrup",
+  "tr.v.injection",
+  "tr.v.ambulance",
+  "tr.v.emergency-department",
+  "tr.kz.yara",
+  "tr.kz.kan",
+  "tr.v.allergy"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû bi dengekî bilind dubare bike û li kartên dubarekirinê zêde bike."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Peyvên nû"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Di vê dersê de li ser li cem bijîşk 12 peyv hene. Guh bide her peyvê û bi dengekî bilind dubare bike."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyv"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.saglik"
+    },
+    {
+     "entryId": "tr.v.examination-check-up"
+    },
+    {
+     "entryId": "tr.a2.randevu"
+    },
+    {
+     "entryId": "tr.v.prescription"
+    },
+    {
+     "entryId": "tr.v.pill-tablet"
+    },
+    {
+     "entryId": "tr.v.syrup"
+    },
+    {
+     "entryId": "tr.v.injection"
+    },
+    {
+     "entryId": "tr.v.ambulance"
+    },
+    {
+     "entryId": "tr.v.emergency-department"
+    },
+    {
+     "entryId": "tr.kz.yara"
+    },
+    {
+     "entryId": "tr.kz.kan"
+    },
+    {
+     "entryId": "tr.v.allergy"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Hevokên mînak"
+   },
+   "sentences": [
+    {
+     "id": "a2-vt-health-l1.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Doktordan yarın için randevu aldım."
+      }
+     ],
+     "translations": {
+      "kmr": "Min ji bo sibê ji bijîşk randevû girt."
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Doktor beni muayene etti ve bir reçete yazdı."
+      }
+     ],
+     "translations": {
+      "kmr": "Bijîşk li min nêrî û reçeteyek nivîsî."
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu hapları yemekten sonra al."
+      }
+     ],
+     "translations": {
+      "kmr": "Van heban piştî xwarinê bixwe."
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Midem bulanıyor ve başım dönüyor."
+      }
+     ],
+     "translations": {
+      "kmr": "Dilê min dixele û serê min gêj dibe."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "sağlık",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sağlık",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "acil servis",
+       "lang": "tr",
+       "why": {
+        "kmr": "'acil servis' = acîl"
+       }
+      },
+      {
+       "id": "c",
+       "text": "yara",
+       "lang": "tr",
+       "why": {
+        "kmr": "'yara' = birîn"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "sağlık = tenduristî"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "acil servis",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "acil servis",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "hap",
+       "lang": "tr",
+       "why": {
+        "kmr": "'hap' = heb"
+       }
+      },
+      {
+       "id": "c",
+       "text": "bulantı",
+       "lang": "tr",
+       "why": {
+        "kmr": "'bulantı' = dilxelîn"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "acil servis = acîl"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "muayene",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "muayene",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "şurup",
+       "lang": "tr",
+       "why": {
+        "kmr": "'şurup' = şurûb"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kan",
+       "lang": "tr",
+       "why": {
+        "kmr": "'kan' = xwîn"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "muayene = lênêrîn"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "reçete",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'reçete' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "reçete",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "şurûb",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'şurup' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "gêjbûn",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'baş dönmesi' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "reçete = reçete"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "ambulans",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'ambulans' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ambulans",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "derzî",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'iğne' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "acîl",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'acil servis' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "ambulans = ambulans"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Bi tirkî binivîse: 'ambulans'"
+     },
+     "stimulus": {
+      "text": "ambulans",
+      "lang": "kmr"
+     },
+     "answers": [
+      "ambulans"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "kmr": "ambulans = ambulans"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Peyvan yek bi yek bi dengekî bilind bêje û xwe tomar bike."
+   },
+   "prompts": [
+    {
+     "text": "sağlık, muayene, randevu, reçete, hap, şurup",
+     "lang": "tr",
+     "translation": {
+      "kmr": "tenduristî, lênêrîn, randevû, reçete, heb, şurûb"
+     }
+    },
+    {
+     "text": "iğne, ambulans, acil servis, yara, kan, alerji",
+     "lang": "tr",
+     "translation": {
+      "kmr": "derzî, ambulans, acîl, birîn, xwîn, alerjî"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Kurmancî → tirkî"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'alerjî' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "alerji",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "sigorta",
+       "lang": "tr",
+       "why": {
+        "kmr": "'sigorta' = sîgorte"
+       }
+      },
+      {
+       "id": "c",
+       "text": "grip",
+       "lang": "tr",
+       "why": {
+        "kmr": "'grip' = grîp"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "alerji = alerjî"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'derzî' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "iğne",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "grip",
+       "lang": "tr",
+       "why": {
+        "kmr": "'grip' = grîp"
+       }
+      },
+      {
+       "id": "c",
+       "text": "baş dönmesi",
+       "lang": "tr",
+       "why": {
+        "kmr": "'baş dönmesi' = gêjbûn"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "iğne = derzî"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'randevû' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "randevu",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "grip",
+       "lang": "tr",
+       "why": {
+        "kmr": "'grip' = grîp"
+       }
+      },
+      {
+       "id": "c",
+       "text": "hap",
+       "lang": "tr",
+       "why": {
+        "kmr": "'hap' = heb"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "randevu = randevû"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "tirkî → kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "sağlık",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "tenduristî",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "acil servis",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "acîl",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "muayene",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "lênêrîn",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "reçete",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "reçete",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "ambulans",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ambulans",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "sağlık = tenduristî; acil servis = acîl; muayene = lênêrîn; reçete = reçete; ambulans = ambulans"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "yara",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'yara' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "birîn",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "grîp",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'grip' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "zikêş",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'mide ağrısı' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "yara = birîn"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "şurup",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'şurup' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "şurûb",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "zikêş",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'mide ağrısı' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "tenduristî",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'sağlık' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "şurup = şurûb"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'xwîn' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kan",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "sağlık",
+       "lang": "tr",
+       "why": {
+        "kmr": "'sağlık' = tenduristî"
+       }
+      },
+      {
+       "id": "c",
+       "text": "grip",
+       "lang": "tr",
+       "why": {
+        "kmr": "'grip' = grîp"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "kan = xwîn"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'heb' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hap",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "ambulans",
+       "lang": "tr",
+       "why": {
+        "kmr": "'ambulans' = ambulans"
+       }
+      },
+      {
+       "id": "c",
+       "text": "sigorta",
+       "lang": "tr",
+       "why": {
+        "kmr": "'sigorta' = sîgorte"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "hap = heb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû: sağlık, muayene, randevu, reçete, hap, şurup, iğne, ambulans, acil servis, yara, kan, alerji"
+    },
+    {
+     "kmr": "Bi kartên dubarekirinê re berdewam bike."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Dersa peyvan ji lîsteyên mijaran (scripts/vocab) hatiye çêkirin; wate û hevok divê ji aliyê axêverekî zimanê dayikê ve werin kontrolkirin."
+ }
+}

@@ -1,0 +1,827 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.b1.vt-education.l1",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "en": "Education 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Persian words about education: آموزش, دانشکده, رشته, استاد, مدرک, بورسیه, پژوهش, موضوع, ارائه, خوابگاه, دبستان, دبیرستان."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Persian."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-fa.b1.vt-society.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.education",
+  "fa.v.faculty",
+  "fa.v.department-subject-of-study",
+  "fa.v.professor",
+  "fa.v.diploma-degree",
+  "fa.v.scholarship",
+  "fa.v.research",
+  "fa.v.subject-topic",
+  "fa.v.presentation",
+  "fa.v.dormitory",
+  "fa.v.primary-school",
+  "fa.v.secondary-school"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about education. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.education"
+    },
+    {
+     "entryId": "fa.v.faculty"
+    },
+    {
+     "entryId": "fa.v.department-subject-of-study"
+    },
+    {
+     "entryId": "fa.v.professor"
+    },
+    {
+     "entryId": "fa.v.diploma-degree"
+    },
+    {
+     "entryId": "fa.v.scholarship"
+    },
+    {
+     "entryId": "fa.v.research"
+    },
+    {
+     "entryId": "fa.v.subject-topic"
+    },
+    {
+     "entryId": "fa.v.presentation"
+    },
+    {
+     "entryId": "fa.v.dormitory"
+    },
+    {
+     "entryId": "fa.v.primary-school"
+    },
+    {
+     "entryId": "fa.v.secondary-school"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "b1-vt-education-l1.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "برادرم در دانشکدهٔ پزشکی درس می‌خواند."
+      }
+     ],
+     "translations": {
+      "en": "My brother studies at the faculty of medicine."
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "برای امتحان خیلی درس خواندم و قبول شدم."
+      }
+     ],
+     "translations": {
+      "en": "I studied hard for the exam and passed."
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "برای ثبت‌نام در دانشگاه مدرکت را بیاور."
+      }
+     ],
+     "translations": {
+      "en": "Bring your diploma to register at the university."
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.s3",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "بورسیه گرفتم؛ در خوابگاه می‌مانم."
+      }
+     ],
+     "translations": {
+      "en": "I won a scholarship; I'll stay in the dormitory."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-education-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "آموزش",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "آموزش",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "مدرک",
+       "lang": "fa",
+       "why": {
+        "en": "'مدرک' = diploma, degree"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مهدکودک",
+       "lang": "fa",
+       "why": {
+        "en": "'مهدکودک' = kindergarten"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "آموزش = education"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "دبستان",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دبستان",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ارائه",
+       "lang": "fa",
+       "why": {
+        "en": "'ارائه' = presentation"
+       }
+      },
+      {
+       "id": "c",
+       "text": "استاد",
+       "lang": "fa",
+       "why": {
+        "en": "'استاد' = professor"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دبستان = primary school"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "ارائه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ارائه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "مهدکودک",
+       "lang": "fa",
+       "why": {
+        "en": "'مهدکودک' = kindergarten"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بورسیه",
+       "lang": "fa",
+       "why": {
+        "en": "'بورسیه' = scholarship"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ارائه = presentation"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-education-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "دانشکده",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'دانشکده' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "faculty",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "secondary school",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'دبیرستان'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "department, subject of study",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'رشته'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دانشکده = faculty"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "دبیرستان",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'دبیرستان' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "secondary school",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "primary school",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'دبستان'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "department, subject of study",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'رشته'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دبیرستان = secondary school"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'secondary school' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دبیرستان",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "بورسیه",
+       "lang": "fa",
+       "why": {
+        "en": "'بورسیه' = scholarship"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دانشکده",
+       "lang": "fa",
+       "why": {
+        "en": "'دانشکده' = faculty"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دبیرستان = secondary school"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "آموزش, دانشکده, رشته, استاد, مدرک, بورسیه",
+     "lang": "fa",
+     "translation": {
+      "en": "education, faculty, department, subject of study, professor, diploma, degree, scholarship"
+     }
+    },
+    {
+     "text": "پژوهش, موضوع, ارائه, خوابگاه, دبستان, دبیرستان",
+     "lang": "fa",
+     "translation": {
+      "en": "research, subject, topic, presentation, dormitory, primary school, secondary school"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-education-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'department, subject of study' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "رشته",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "آموزش",
+       "lang": "fa",
+       "why": {
+        "en": "'آموزش' = education"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دبیرستان",
+       "lang": "fa",
+       "why": {
+        "en": "'دبیرستان' = secondary school"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "رشته = department, subject of study"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'subject, topic' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "موضوع",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "بورسیه",
+       "lang": "fa",
+       "why": {
+        "en": "'بورسیه' = scholarship"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مدرک",
+       "lang": "fa",
+       "why": {
+        "en": "'مدرک' = diploma, degree"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "موضوع = subject, topic"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'diploma, degree' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مدرک",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "استاد",
+       "lang": "fa",
+       "why": {
+        "en": "'استاد' = professor"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بورسیه",
+       "lang": "fa",
+       "why": {
+        "en": "'بورسیه' = scholarship"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مدرک = diploma, degree"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-education-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "آموزش",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "education",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دبستان",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "primary school",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "ارائه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "presentation",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دانشکده",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "faculty",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دبیرستان",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "secondary school",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "آموزش = education; دبستان = primary school; ارائه = presentation; دانشکده = faculty; دبیرستان = secondary school"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-education-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "بورسیه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'بورسیه' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "scholarship",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "kindergarten",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مهدکودک'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "diploma, degree",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مدرک'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بورسیه = scholarship"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "استاد",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'استاد' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "professor",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "kindergarten",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مهدکودک'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "scholarship",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'بورسیه'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "استاد = professor"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'dormitory' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خوابگاه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "خصوصی",
+       "lang": "fa",
+       "why": {
+        "en": "'خصوصی' = private"
+       }
+      },
+      {
+       "id": "c",
+       "text": "آموزش",
+       "lang": "fa",
+       "why": {
+        "en": "'آموزش' = education"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خوابگاه = dormitory"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'research' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پژوهش",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دبیرستان",
+       "lang": "fa",
+       "why": {
+        "en": "'دبیرستان' = secondary school"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دانشکده",
+       "lang": "fa",
+       "why": {
+        "en": "'دانشکده' = faculty"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پژوهش = research"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: آموزش, دانشکده, رشته, استاد, مدرک, بورسیه, پژوهش, موضوع, ارائه, خوابگاه, دبستان, دبیرستان"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

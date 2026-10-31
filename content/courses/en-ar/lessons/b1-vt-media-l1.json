@@ -1,0 +1,827 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.b1.vt-media.l1",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "en": "Media and news 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Arabic words about media and news: خَبَر, جَرِيدَة, مَجَلَّة, صَحَفِيّ, رَادِيُو, قَنَاة, بَرْنَامَج, مُسَلْسَل, إِعْلَان, عُنْوَانٌ رَئِيسِيّ, مُقَابَلَة, مَقَالَة."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Arabic."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-ar.b1.vt-environment.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.v.news",
+  "ar.v.newspaper",
+  "ar.v.magazine",
+  "ar.v.journalist",
+  "ar.v.radio",
+  "ar.v.channel",
+  "ar.v.programme",
+  "ar.v.series",
+  "ar.b1.ilan",
+  "ar.v.headline",
+  "ar.v.interview",
+  "ar.v.article"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about media and news. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.v.news"
+    },
+    {
+     "entryId": "ar.v.newspaper"
+    },
+    {
+     "entryId": "ar.v.magazine"
+    },
+    {
+     "entryId": "ar.v.journalist"
+    },
+    {
+     "entryId": "ar.v.radio"
+    },
+    {
+     "entryId": "ar.v.channel"
+    },
+    {
+     "entryId": "ar.v.programme"
+    },
+    {
+     "entryId": "ar.v.series"
+    },
+    {
+     "entryId": "ar.b1.ilan"
+    },
+    {
+     "entryId": "ar.v.headline"
+    },
+    {
+     "entryId": "ar.v.interview"
+    },
+    {
+     "entryId": "ar.v.article"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "b1-vt-media-l1.s0",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَقْرَأُ الْأَخْبَارَ فِي الْجَرِيدَةِ كُلَّ صَبَاحٍ."
+      }
+     ],
+     "translations": {
+      "en": "Every morning I read the news in the newspaper."
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "هَذَا الْخَبَرُ غَيْرُ صَحِيحٍ، قَدْ يَكُونُ خَبَرًا كَاذِبًا."
+      }
+     ],
+     "translations": {
+      "en": "This news isn't true; it may be fake news."
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.s2",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "تَحَقَّقْ دَائِمًا مِنَ الْمَعْلُومَاتِ مِنْ مَصْدَرٍ مَوْثُوقٍ."
+      }
+     ],
+     "translations": {
+      "en": "Always check information against a reliable source."
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.s3",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَجْرَى الصَّحَفِيُّ مُقَابَلَةً مَعَ الْوَزِيرِ."
+      }
+     ],
+     "translations": {
+      "en": "The journalist did an interview with the minister."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-media-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "صَحَفِيّ",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صَحَفِيّ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مَجَلَّة",
+       "lang": "ar",
+       "why": {
+        "en": "'مَجَلَّة' = magazine"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مُسَلْسَل",
+       "lang": "ar",
+       "why": {
+        "en": "'مُسَلْسَل' = series"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "صَحَفِيّ = journalist"
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "جَرِيدَة",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "جَرِيدَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "حَدَث",
+       "lang": "ar",
+       "why": {
+        "en": "'حَدَث' = event"
+       }
+      },
+      {
+       "id": "c",
+       "text": "إِعْلَان",
+       "lang": "ar",
+       "why": {
+        "en": "'إِعْلَان' = advertisement"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "جَرِيدَة = newspaper"
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "إِعْلَان",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "إِعْلَان",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مَجَلَّة",
+       "lang": "ar",
+       "why": {
+        "en": "'مَجَلَّة' = magazine"
+       }
+      },
+      {
+       "id": "c",
+       "text": "حَدَث",
+       "lang": "ar",
+       "why": {
+        "en": "'حَدَث' = event"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "إِعْلَان = advertisement"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-media-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "بَرْنَامَج",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'بَرْنَامَج' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "programme",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "event",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'حَدَث'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "series",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مُسَلْسَل'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بَرْنَامَج = programme"
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "رَادِيُو",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'رَادِيُو' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "radio",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "newspaper",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'جَرِيدَة'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "reader",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'قَارِئ'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "رَادِيُو = radio"
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'radio' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "رَادِيُو",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "عُنْوَانٌ رَئِيسِيّ",
+       "lang": "ar",
+       "why": {
+        "en": "'عُنْوَانٌ رَئِيسِيّ' = headline"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مُسَلْسَل",
+       "lang": "ar",
+       "why": {
+        "en": "'مُسَلْسَل' = series"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "رَادِيُو = radio"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "خَبَر, جَرِيدَة, مَجَلَّة, صَحَفِيّ, رَادِيُو, قَنَاة",
+     "lang": "ar",
+     "translation": {
+      "en": "news, newspaper, magazine, journalist, radio, channel"
+     }
+    },
+    {
+     "text": "بَرْنَامَج, مُسَلْسَل, إِعْلَان, عُنْوَانٌ رَئِيسِيّ, مُقَابَلَة, مَقَالَة",
+     "lang": "ar",
+     "translation": {
+      "en": "programme, series, advertisement, headline, interview, article"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-media-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'channel' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "قَنَاة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مُسَلْسَل",
+       "lang": "ar",
+       "why": {
+        "en": "'مُسَلْسَل' = series"
+       }
+      },
+      {
+       "id": "c",
+       "text": "حَدَث",
+       "lang": "ar",
+       "why": {
+        "en": "'حَدَث' = event"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "قَنَاة = channel"
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'series' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مُسَلْسَل",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بَرْنَامَج",
+       "lang": "ar",
+       "why": {
+        "en": "'بَرْنَامَج' = programme"
+       }
+      },
+      {
+       "id": "c",
+       "text": "حَدَث",
+       "lang": "ar",
+       "why": {
+        "en": "'حَدَث' = event"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مُسَلْسَل = series"
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'news' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خَبَر",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بَثٌّ مُبَاشِر",
+       "lang": "ar",
+       "why": {
+        "en": "'بَثٌّ مُبَاشِر' = live broadcast"
+       }
+      },
+      {
+       "id": "c",
+       "text": "عُنْوَانٌ رَئِيسِيّ",
+       "lang": "ar",
+       "why": {
+        "en": "'عُنْوَانٌ رَئِيسِيّ' = headline"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خَبَر = news"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-media-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "صَحَفِيّ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "journalist",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "جَرِيدَة",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "newspaper",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "إِعْلَان",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "advertisement",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "بَرْنَامَج",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "programme",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "رَادِيُو",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "radio",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "صَحَفِيّ = journalist; جَرِيدَة = newspaper; إِعْلَان = advertisement; بَرْنَامَج = programme; رَادِيُو = radio"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-media-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "مَقَالَة",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'مَقَالَة' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "article",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "newspaper",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'جَرِيدَة'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "journalist",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'صَحَفِيّ'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مَقَالَة = article"
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "مُقَابَلَة",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'مُقَابَلَة' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "interview",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "programme",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'بَرْنَامَج'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "newspaper",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'جَرِيدَة'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مُقَابَلَة = interview"
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'magazine' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مَجَلَّة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مَصْدَر",
+       "lang": "ar",
+       "why": {
+        "en": "'مَصْدَر' = source"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مَقَالَة",
+       "lang": "ar",
+       "why": {
+        "en": "'مَقَالَة' = article"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مَجَلَّة = magazine"
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'headline' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عُنْوَانٌ رَئِيسِيّ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مَصْدَر",
+       "lang": "ar",
+       "why": {
+        "en": "'مَصْدَر' = source"
+       }
+      },
+      {
+       "id": "c",
+       "text": "جَرِيدَة",
+       "lang": "ar",
+       "why": {
+        "en": "'جَرِيدَة' = newspaper"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "عُنْوَانٌ رَئِيسِيّ = headline"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: خَبَر, جَرِيدَة, مَجَلَّة, صَحَفِيّ, رَادِيُو, قَنَاة, بَرْنَامَج, مُسَلْسَل, إِعْلَان, عُنْوَانٌ رَئِيسِيّ, مُقَابَلَة, مَقَالَة"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

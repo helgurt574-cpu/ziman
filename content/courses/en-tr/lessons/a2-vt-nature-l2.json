@@ -1,0 +1,802 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a2.vt-nature.l2",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "en": "Nature 2"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Turkish words about nature: çimen, taş, toprak, kum, çöl, ada, vadi, mağara, şelale, kaynak, deprem, sel."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Turkish."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.a2.vt-nature.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.v.grass",
+  "tr.kz.tas",
+  "tr.kz.toprak",
+  "tr.kz.kum",
+  "tr.kz.col",
+  "tr.v.island",
+  "tr.v.valley",
+  "tr.v.cave",
+  "tr.kz.selale",
+  "tr.v.spring-of-water",
+  "tr.kz.deprem",
+  "tr.kz.sel"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about nature. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.v.grass"
+    },
+    {
+     "entryId": "tr.kz.tas"
+    },
+    {
+     "entryId": "tr.kz.toprak"
+    },
+    {
+     "entryId": "tr.kz.kum"
+    },
+    {
+     "entryId": "tr.kz.col"
+    },
+    {
+     "entryId": "tr.v.island"
+    },
+    {
+     "entryId": "tr.v.valley"
+    },
+    {
+     "entryId": "tr.v.cave"
+    },
+    {
+     "entryId": "tr.kz.selale"
+    },
+    {
+     "entryId": "tr.v.spring-of-water"
+    },
+    {
+     "entryId": "tr.kz.deprem"
+    },
+    {
+     "entryId": "tr.kz.sel"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a2-vt-nature-l2.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Çölde su çok az."
+      }
+     ],
+     "translations": {
+      "en": "There is very little water in the desert."
+     }
+    },
+    {
+     "id": "a2-vt-nature-l2.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Gün batımında deniz kıyısında yürüdük."
+      }
+     ],
+     "translations": {
+      "en": "We walked by the sea at sunset."
+     }
+    },
+    {
+     "id": "a2-vt-nature-l2.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Dedem bahçeye üç elma ağacı dikti."
+      }
+     ],
+     "translations": {
+      "en": "My grandfather planted three apple trees in the garden."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-nature-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "taş",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "taş",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "şelale",
+       "lang": "tr",
+       "why": {
+        "en": "'şelale' = waterfall"
+       }
+      },
+      {
+       "id": "c",
+       "text": "sel",
+       "lang": "tr",
+       "why": {
+        "en": "'sel' = flood"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "taş = stone"
+     }
+    },
+    {
+     "id": "a2-vt-nature-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "vadi",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "vadi",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "taş",
+       "lang": "tr",
+       "why": {
+        "en": "'taş' = stone"
+       }
+      },
+      {
+       "id": "c",
+       "text": "dünya",
+       "lang": "tr",
+       "why": {
+        "en": "'dünya' = world"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "vadi = valley"
+     }
+    },
+    {
+     "id": "a2-vt-nature-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "ada",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ada",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kaynak",
+       "lang": "tr",
+       "why": {
+        "en": "'kaynak' = spring (of water)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "dağ",
+       "lang": "tr",
+       "why": {
+        "en": "'dağ' = mountain"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ada = island"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-nature-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "çimen",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'çimen' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "grass",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "waterfall",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'şelale'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "earthquake",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'deprem'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "çimen = grass"
+     }
+    },
+    {
+     "id": "a2-vt-nature-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "toprak",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'toprak' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "soil, earth",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "sunset",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'gün batımı'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ocean",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'okyanus'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "toprak = soil, earth"
+     }
+    },
+    {
+     "id": "a2-vt-nature-l2.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: 'soil, earth'"
+     },
+     "stimulus": {
+      "text": "soil, earth",
+      "lang": "en"
+     },
+     "answers": [
+      "toprak"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "toprak = soil, earth"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "çimen, taş, toprak, kum, çöl, ada",
+     "lang": "tr",
+     "translation": {
+      "en": "grass, stone, soil, earth, sand, desert, island"
+     }
+    },
+    {
+     "text": "vadi, mağara, şelale, kaynak, deprem, sel",
+     "lang": "tr",
+     "translation": {
+      "en": "valley, cave, waterfall, spring (of water), earthquake, flood"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-nature-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'sand' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kum",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "bitki",
+       "lang": "tr",
+       "why": {
+        "en": "'bitki' = plant"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ada",
+       "lang": "tr",
+       "why": {
+        "en": "'ada' = island"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kum = sand"
+     }
+    },
+    {
+     "id": "a2-vt-nature-l2.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'earthquake' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "deprem",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "çöl",
+       "lang": "tr",
+       "why": {
+        "en": "'çöl' = desert"
+       }
+      },
+      {
+       "id": "c",
+       "text": "dünya",
+       "lang": "tr",
+       "why": {
+        "en": "'dünya' = world"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "deprem = earthquake"
+     }
+    },
+    {
+     "id": "a2-vt-nature-l2.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'spring (of water)' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kaynak",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "dağ",
+       "lang": "tr",
+       "why": {
+        "en": "'dağ' = mountain"
+       }
+      },
+      {
+       "id": "c",
+       "text": "çöl",
+       "lang": "tr",
+       "why": {
+        "en": "'çöl' = desert"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kaynak = spring (of water)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-nature-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "taş",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "stone",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "vadi",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "valley",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "ada",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "island",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "çimen",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "grass",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "toprak",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "soil, earth",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "taş = stone; vadi = valley; ada = island; çimen = grass; toprak = soil, earth"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-nature-l2.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "çöl",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'çöl' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "desert",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "mountain",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'dağ'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "tree",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ağaç'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "çöl = desert"
+     }
+    },
+    {
+     "id": "a2-vt-nature-l2.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "şelale",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'şelale' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "waterfall",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "spring (of water)",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'kaynak'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "hill",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'tepe'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "şelale = waterfall"
+     }
+    },
+    {
+     "id": "a2-vt-nature-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'flood' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sel",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "ada",
+       "lang": "tr",
+       "why": {
+        "en": "'ada' = island"
+       }
+      },
+      {
+       "id": "c",
+       "text": "yaprak",
+       "lang": "tr",
+       "why": {
+        "en": "'yaprak' = leaf"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "sel = flood"
+     }
+    },
+    {
+     "id": "a2-vt-nature-l2.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'cave' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "mağara",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "dünya",
+       "lang": "tr",
+       "why": {
+        "en": "'dünya' = world"
+       }
+      },
+      {
+       "id": "c",
+       "text": "doğa",
+       "lang": "tr",
+       "why": {
+        "en": "'doğa' = nature"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "mağara = cave"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: çimen, taş, toprak, kum, çöl, ada, vadi, mağara, şelale, kaynak, deprem, sel"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

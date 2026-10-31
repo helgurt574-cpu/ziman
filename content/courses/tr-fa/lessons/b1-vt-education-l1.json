@@ -1,0 +1,827 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-fa.b1.vt-education.l1",
+ "courseId": "tr-fa",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "tr": "Eğitim 1"
+ },
+ "objective": {
+  "tr": "Eğitim konusunda 12 Farsça kelimeyi tanımak, dinlemek ve yazmak: آموزش, دانشکده, رشته, استاد, مدرک, بورسیه, پژوهش, موضوع, ارائه, خوابگاه, دبستان, دبیرستان."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri Farsça yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-fa.b1.vt-society.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.education",
+  "fa.v.faculty",
+  "fa.v.department-subject-of-study",
+  "fa.v.professor",
+  "fa.v.diploma-degree",
+  "fa.v.scholarship",
+  "fa.v.research",
+  "fa.v.subject-topic",
+  "fa.v.presentation",
+  "fa.v.dormitory",
+  "fa.v.primary-school",
+  "fa.v.secondary-school"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Eğitim» konusundan 12 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.education"
+    },
+    {
+     "entryId": "fa.v.faculty"
+    },
+    {
+     "entryId": "fa.v.department-subject-of-study"
+    },
+    {
+     "entryId": "fa.v.professor"
+    },
+    {
+     "entryId": "fa.v.diploma-degree"
+    },
+    {
+     "entryId": "fa.v.scholarship"
+    },
+    {
+     "entryId": "fa.v.research"
+    },
+    {
+     "entryId": "fa.v.subject-topic"
+    },
+    {
+     "entryId": "fa.v.presentation"
+    },
+    {
+     "entryId": "fa.v.dormitory"
+    },
+    {
+     "entryId": "fa.v.primary-school"
+    },
+    {
+     "entryId": "fa.v.secondary-school"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "b1-vt-education-l1.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "برادرم در دانشکدهٔ پزشکی درس می‌خواند."
+      }
+     ],
+     "translations": {
+      "tr": "Kardeşim tıp fakültesinde okuyor."
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "برای امتحان خیلی درس خواندم و قبول شدم."
+      }
+     ],
+     "translations": {
+      "tr": "Sınava çok çalıştım ve geçtim."
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "برای ثبت‌نام در دانشگاه مدرکت را بیاور."
+      }
+     ],
+     "translations": {
+      "tr": "Üniversiteye kayıt olmak için diplomanı getir."
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.s3",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "بورسیه گرفتم؛ در خوابگاه می‌مانم."
+      }
+     ],
+     "translations": {
+      "tr": "Burs kazandım, yurtta kalacağım."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-education-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "دبستان",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دبستان",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "استعداد",
+       "lang": "fa",
+       "why": {
+        "tr": "'استعداد' = yetenek"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بورسیه",
+       "lang": "fa",
+       "why": {
+        "tr": "'بورسیه' = burs"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "دبستان = ilkokul"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "دبیرستان",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دبیرستان",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "استعداد",
+       "lang": "fa",
+       "why": {
+        "tr": "'استعداد' = yetenek"
+       }
+      },
+      {
+       "id": "c",
+       "text": "موضوع",
+       "lang": "fa",
+       "why": {
+        "tr": "'موضوع' = konu"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "دبیرستان = lise"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "دانشکده",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دانشکده",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دبستان",
+       "lang": "fa",
+       "why": {
+        "tr": "'دبستان' = ilkokul"
+       }
+      },
+      {
+       "id": "c",
+       "text": "استعداد",
+       "lang": "fa",
+       "why": {
+        "tr": "'استعداد' = yetenek"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "دانشکده = fakülte"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-education-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "رشته",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'رشته' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bölüm",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "ilkokul",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'دبستان' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "yetenek",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'استعداد' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "رشته = bölüm"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "بورسیه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'بورسیه' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "burs",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "araştırma",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'پژوهش' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "fakülte",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'دانشکده' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "بورسیه = burs"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "tr": "'burs' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بورسیه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "موضوع",
+       "lang": "fa",
+       "why": {
+        "tr": "'موضوع' = konu"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دبیرستان",
+       "lang": "fa",
+       "why": {
+        "tr": "'دبیرستان' = lise"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "بورسیه = burs"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "آموزش, دانشکده, رشته, استاد, مدرک, بورسیه",
+     "lang": "fa",
+     "translation": {
+      "tr": "eğitim, fakülte, bölüm, profesör, diploma, burs"
+     }
+    },
+    {
+     "text": "پژوهش, موضوع, ارائه, خوابگاه, دبستان, دبیرستان",
+     "lang": "fa",
+     "translation": {
+      "tr": "araştırma, konu, sunum, yurt, ilkokul, lise"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → Farsça"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-education-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'sunum' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ارائه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "موضوع",
+       "lang": "fa",
+       "why": {
+        "tr": "'موضوع' = konu"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مهدکودک",
+       "lang": "fa",
+       "why": {
+        "tr": "'مهدکودک' = anaokulu"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "ارائه = sunum"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'diploma' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مدرک",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "خصوصی",
+       "lang": "fa",
+       "why": {
+        "tr": "'خصوصی' = özel"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خوابگاه",
+       "lang": "fa",
+       "why": {
+        "tr": "'خوابگاه' = yurt"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "مدرک = diploma"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'eğitim' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "آموزش",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "خصوصی",
+       "lang": "fa",
+       "why": {
+        "tr": "'خصوصی' = özel"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ارائه",
+       "lang": "fa",
+       "why": {
+        "tr": "'ارائه' = sunum"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "آموزش = eğitim"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Farsça → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-education-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "دبستان",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "ilkokul",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "دبیرستان",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "lise",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "دانشکده",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "fakülte",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "رشته",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "bölüm",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "بورسیه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "burs",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "دبستان = ilkokul; دبیرستان = lise; دانشکده = fakülte; رشته = bölüm; بورسیه = burs"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-education-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "خوابگاه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'خوابگاه' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yurt",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "anaokulu",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'مهدکودک' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ilkokul",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'دبستان' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "خوابگاه = yurt"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "پژوهش",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'پژوهش' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "araştırma",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yetenek",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'استعداد' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "yurt",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'خوابگاه' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "پژوهش = araştırma"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'profesör' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "استاد",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "موضوع",
+       "lang": "fa",
+       "why": {
+        "tr": "'موضوع' = konu"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ارائه",
+       "lang": "fa",
+       "why": {
+        "tr": "'ارائه' = sunum"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "استاد = profesör"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'konu' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "موضوع",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دبستان",
+       "lang": "fa",
+       "why": {
+        "tr": "'دبستان' = ilkokul"
+       }
+      },
+      {
+       "id": "c",
+       "text": "آموزش",
+       "lang": "fa",
+       "why": {
+        "tr": "'آموزش' = eğitim"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "موضوع = konu"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: آموزش, دانشکده, رشته, استاد, مدرک, بورسیه, پژوهش, موضوع, ارائه, خوابگاه, دبستان, دبیرستان"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

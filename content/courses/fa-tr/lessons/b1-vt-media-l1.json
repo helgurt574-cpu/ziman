@@ -1,0 +1,814 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-tr.b1.vt-media.l1",
+ "courseId": "fa-tr",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "fa": "رسانه و خبر 1"
+ },
+ "objective": {
+  "fa": "شناختن، شنیدن و نوشتن 12 واژهٔ ترکی دربارهٔ رسانه و خبر: haber, gazete, dergi, gazeteci, radyo, kanal, program, dizi, reklam, manşet, röportaj, makale."
+ },
+ "outcomes": [
+  {
+   "fa": "معنی این واژه‌ها را می‌دانم."
+  },
+  {
+   "fa": "وقتی واژه‌ها را می‌شنوم آن‌ها را می‌شناسم."
+  },
+  {
+   "fa": "می‌توانم واژه‌ها را به ترکی بنویسم."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "fa-tr.b1.vt-environment.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.haber",
+  "tr.kz.gazete",
+  "tr.kz.dergi",
+  "tr.kz.gazeteci",
+  "tr.kz.radyo",
+  "tr.v.channel",
+  "tr.kz.program",
+  "tr.kz.dizi",
+  "tr.v.advertisement",
+  "tr.v.headline",
+  "tr.v.interview",
+  "tr.v.article"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های قبل"
+   },
+   "points": [
+    {
+     "fa": "واژه‌های تازه را بلند تکرار کن و به کارت‌های مرور اضافه کن."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "واژه‌های تازه"
+   },
+   "paragraphs": [
+    {
+     "fa": "در این درس 12 واژه دربارهٔ رسانه و خبر هست. به هر واژه گوش کن و بلند تکرارش کن."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌ها"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.haber"
+    },
+    {
+     "entryId": "tr.kz.gazete"
+    },
+    {
+     "entryId": "tr.kz.dergi"
+    },
+    {
+     "entryId": "tr.kz.gazeteci"
+    },
+    {
+     "entryId": "tr.kz.radyo"
+    },
+    {
+     "entryId": "tr.v.channel"
+    },
+    {
+     "entryId": "tr.kz.program"
+    },
+    {
+     "entryId": "tr.kz.dizi"
+    },
+    {
+     "entryId": "tr.v.advertisement"
+    },
+    {
+     "entryId": "tr.v.headline"
+    },
+    {
+     "entryId": "tr.v.interview"
+    },
+    {
+     "entryId": "tr.v.article"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "جمله‌های نمونه"
+   },
+   "sentences": [
+    {
+     "id": "b1-vt-media-l1.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Her sabah gazetede haberleri okurum."
+      }
+     ],
+     "translations": {
+      "fa": "هر صبح خبرها را در روزنامه می‌خوانم."
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu haber doğru değil, yalan haber olabilir."
+      }
+     ],
+     "translations": {
+      "fa": "این خبر درست نیست؛ ممکن است خبر جعلی باشد."
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bilgiyi her zaman güvenilir bir kaynaktan kontrol et."
+      }
+     ],
+     "translations": {
+      "fa": "همیشه اطلاعات را از یک منبع قابل اعتماد بررسی کن."
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Gazeteci bakanla bir röportaj yaptı."
+      }
+     ],
+     "translations": {
+      "fa": "روزنامه‌نگار با وزیر مصاحبه کرد."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-media-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام واژه؟"
+     },
+     "audio": {
+      "text": "röportaj",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "röportaj",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "haber",
+       "lang": "tr",
+       "why": {
+        "fa": "«haber» = خبر"
+       }
+      },
+      {
+       "id": "c",
+       "text": "bilgi",
+       "lang": "tr",
+       "why": {
+        "fa": "«bilgi» = اطلاعات"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "röportaj = مصاحبه"
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام واژه؟"
+     },
+     "audio": {
+      "text": "program",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "program",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "gazeteci",
+       "lang": "tr",
+       "why": {
+        "fa": "«gazeteci» = روزنامه‌نگار"
+       }
+      },
+      {
+       "id": "c",
+       "text": "gazete",
+       "lang": "tr",
+       "why": {
+        "fa": "«gazete» = روزنامه"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "program = برنامه"
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام واژه؟"
+     },
+     "audio": {
+      "text": "kanal",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kanal",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "okuyucu",
+       "lang": "tr",
+       "why": {
+        "fa": "«okuyucu» = خواننده"
+       }
+      },
+      {
+       "id": "c",
+       "text": "program",
+       "lang": "tr",
+       "why": {
+        "fa": "«program» = برنامه"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "kanal = شبکه"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-media-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "haber",
+      "lang": "tr"
+     },
+     "prompt": {
+      "fa": "«haber» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خبر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "خواننده",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «okuyucu» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "رادیو",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «radyo» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "haber = خبر"
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "makale",
+      "lang": "tr"
+     },
+     "prompt": {
+      "fa": "«makale» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مقاله",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "رادیو",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «radyo» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "روزنامه‌نگار",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «gazeteci» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "makale = مقاله"
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "fa": "به ترکی بنویس: «مقاله»"
+     },
+     "stimulus": {
+      "text": "مقاله",
+      "lang": "fa"
+     },
+     "answers": [
+      "makale"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "fa": "makale = مقاله"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "صحبت کردن"
+   },
+   "intro": {
+    "fa": "واژه‌ها را یکی‌یکی بلند بگو و صدایت را ضبط کن."
+   },
+   "prompts": [
+    {
+     "text": "haber, gazete, dergi, gazeteci, radyo, kanal",
+     "lang": "tr",
+     "translation": {
+      "fa": "خبر, روزنامه, مجله, روزنامه‌نگار, رادیو, شبکه"
+     }
+    },
+    {
+     "text": "program, dizi, reklam, manşet, röportaj, makale",
+     "lang": "tr",
+     "translation": {
+      "fa": "برنامه, سریال, تبلیغ, تیتر, مصاحبه, مقاله"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "فارسی ← ترکی"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-media-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«تبلیغ» به ترکی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "reklam",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "program",
+       "lang": "tr",
+       "why": {
+        "fa": "«program» = برنامه"
+       }
+      },
+      {
+       "id": "c",
+       "text": "radyo",
+       "lang": "tr",
+       "why": {
+        "fa": "«radyo» = رادیو"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "reklam = تبلیغ"
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«تیتر» به ترکی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "manşet",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "makale",
+       "lang": "tr",
+       "why": {
+        "fa": "«makale» = مقاله"
+       }
+      },
+      {
+       "id": "c",
+       "text": "program",
+       "lang": "tr",
+       "why": {
+        "fa": "«program» = برنامه"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "manşet = تیتر"
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«روزنامه» به ترکی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "gazete",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "manşet",
+       "lang": "tr",
+       "why": {
+        "fa": "«manşet» = تیتر"
+       }
+      },
+      {
+       "id": "c",
+       "text": "olay",
+       "lang": "tr",
+       "why": {
+        "fa": "«olay» = رویداد"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "gazete = روزنامه"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "ترکی ← فارسی"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-media-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جفت کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "röportaj",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "مصاحبه",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "program",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "برنامه",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "kanal",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "شبکه",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "haber",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "خبر",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "makale",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "مقاله",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "röportaj = مصاحبه; program = برنامه; kanal = شبکه; haber = خبر; makale = مقاله"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-media-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "radyo",
+      "lang": "tr"
+     },
+     "prompt": {
+      "fa": "«radyo» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "رادیو",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "اطلاعات",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «bilgi» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "تبلیغ",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «reklam» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "radyo = رادیو"
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "dergi",
+      "lang": "tr"
+     },
+     "prompt": {
+      "fa": "«dergi» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مجله",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "رویداد",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «olay» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "خواننده",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «okuyucu» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "dergi = مجله"
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "«روزنامه‌نگار» به ترکی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "gazeteci",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yalan haber",
+       "lang": "tr",
+       "why": {
+        "fa": "«yalan haber» = خبر جعلی"
+       }
+      },
+      {
+       "id": "c",
+       "text": "dizi",
+       "lang": "tr",
+       "why": {
+        "fa": "«dizi» = سریال"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "gazeteci = روزنامه‌نگار"
+     }
+    },
+    {
+     "id": "b1-vt-media-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "«سریال» به ترکی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dizi",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "reklam",
+       "lang": "tr",
+       "why": {
+        "fa": "«reklam» = تبلیغ"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kaynak",
+       "lang": "tr",
+       "why": {
+        "fa": "«kaynak» = منبع"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "dizi = سریال"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "واژه‌های تازه: haber, gazete, dergi, gazeteci, radyo, kanal, program, dizi, reklam, manşet, röportaj, makale"
+    },
+    {
+     "fa": "تمرین را با کارت‌های مرور ادامه بده."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "درس واژه از فهرست‌های موضوعی (scripts/vocab) ساخته شده است؛ معنی‌ها و جمله‌ها باید به‌دست گویشور بومی بازبینی شوند."
+ }
+}

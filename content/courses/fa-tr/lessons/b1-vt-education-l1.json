@@ -1,0 +1,814 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-tr.b1.vt-education.l1",
+ "courseId": "fa-tr",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "fa": "آموزش 1"
+ },
+ "objective": {
+  "fa": "شناختن، شنیدن و نوشتن 12 واژهٔ ترکی دربارهٔ آموزش: eğitim, fakülte, bölüm, profesör, diploma, burs, araştırma, konu, sunum, yurt, ilkokul, lise."
+ },
+ "outcomes": [
+  {
+   "fa": "معنی این واژه‌ها را می‌دانم."
+  },
+  {
+   "fa": "وقتی واژه‌ها را می‌شنوم آن‌ها را می‌شناسم."
+  },
+  {
+   "fa": "می‌توانم واژه‌ها را به ترکی بنویسم."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "fa-tr.b1.vt-society.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.egitim",
+  "tr.v.faculty",
+  "tr.v.department-subject-of-study",
+  "tr.v.professor",
+  "tr.kz.diploma",
+  "tr.v.scholarship",
+  "tr.kz.arastirma",
+  "tr.kz.konu",
+  "tr.v.presentation",
+  "tr.v.dormitory",
+  "tr.v.primary-school",
+  "tr.v.secondary-school"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های قبل"
+   },
+   "points": [
+    {
+     "fa": "واژه‌های تازه را بلند تکرار کن و به کارت‌های مرور اضافه کن."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "واژه‌های تازه"
+   },
+   "paragraphs": [
+    {
+     "fa": "در این درس 12 واژه دربارهٔ آموزش هست. به هر واژه گوش کن و بلند تکرارش کن."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌ها"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.egitim"
+    },
+    {
+     "entryId": "tr.v.faculty"
+    },
+    {
+     "entryId": "tr.v.department-subject-of-study"
+    },
+    {
+     "entryId": "tr.v.professor"
+    },
+    {
+     "entryId": "tr.kz.diploma"
+    },
+    {
+     "entryId": "tr.v.scholarship"
+    },
+    {
+     "entryId": "tr.kz.arastirma"
+    },
+    {
+     "entryId": "tr.kz.konu"
+    },
+    {
+     "entryId": "tr.v.presentation"
+    },
+    {
+     "entryId": "tr.v.dormitory"
+    },
+    {
+     "entryId": "tr.v.primary-school"
+    },
+    {
+     "entryId": "tr.v.secondary-school"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "جمله‌های نمونه"
+   },
+   "sentences": [
+    {
+     "id": "b1-vt-education-l1.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kardeşim tıp fakültesinde okuyor."
+      }
+     ],
+     "translations": {
+      "fa": "برادرم در دانشکدهٔ پزشکی درس می‌خواند."
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Sınava çok çalıştım ve geçtim."
+      }
+     ],
+     "translations": {
+      "fa": "برای امتحان خیلی درس خواندم و قبول شدم."
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Üniversiteye kayıt olmak için diplomanı getir."
+      }
+     ],
+     "translations": {
+      "fa": "برای ثبت‌نام در دانشگاه مدرکت را بیاور."
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Burs kazandım, yurtta kalacağım."
+      }
+     ],
+     "translations": {
+      "fa": "بورسیه گرفتم؛ در خوابگاه می‌مانم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-education-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام واژه؟"
+     },
+     "audio": {
+      "text": "lise",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "lise",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "fakülte",
+       "lang": "tr",
+       "why": {
+        "fa": "«fakülte» = دانشکده"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ilkokul",
+       "lang": "tr",
+       "why": {
+        "fa": "«ilkokul» = دبستان"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "lise = دبیرستان"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام واژه؟"
+     },
+     "audio": {
+      "text": "profesör",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "profesör",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "lise",
+       "lang": "tr",
+       "why": {
+        "fa": "«lise» = دبیرستان"
+       }
+      },
+      {
+       "id": "c",
+       "text": "burs",
+       "lang": "tr",
+       "why": {
+        "fa": "«burs» = بورسیه"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "profesör = استاد"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام واژه؟"
+     },
+     "audio": {
+      "text": "ilkokul",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ilkokul",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "anaokulu",
+       "lang": "tr",
+       "why": {
+        "fa": "«anaokulu» = مهدکودک"
+       }
+      },
+      {
+       "id": "c",
+       "text": "yurt",
+       "lang": "tr",
+       "why": {
+        "fa": "«yurt» = خوابگاه"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "ilkokul = دبستان"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-education-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "araştırma",
+      "lang": "tr"
+     },
+     "prompt": {
+      "fa": "«araştırma» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پژوهش",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "استاد",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «profesör» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "استعداد",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «yetenek» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "araştırma = پژوهش"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "konu",
+      "lang": "tr"
+     },
+     "prompt": {
+      "fa": "«konu» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "موضوع",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "بورسیه",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «burs» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ارائه",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «sunum» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "konu = موضوع"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "fa": "به ترکی بنویس: «موضوع»"
+     },
+     "stimulus": {
+      "text": "موضوع",
+      "lang": "fa"
+     },
+     "answers": [
+      "konu"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "fa": "konu = موضوع"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "صحبت کردن"
+   },
+   "intro": {
+    "fa": "واژه‌ها را یکی‌یکی بلند بگو و صدایت را ضبط کن."
+   },
+   "prompts": [
+    {
+     "text": "eğitim, fakülte, bölüm, profesör, diploma, burs",
+     "lang": "tr",
+     "translation": {
+      "fa": "آموزش, دانشکده, رشته, استاد, مدرک, بورسیه"
+     }
+    },
+    {
+     "text": "araştırma, konu, sunum, yurt, ilkokul, lise",
+     "lang": "tr",
+     "translation": {
+      "fa": "پژوهش, موضوع, ارائه, خوابگاه, دبستان, دبیرستان"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "فارسی ← ترکی"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-education-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«رشته» به ترکی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bölüm",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "lise",
+       "lang": "tr",
+       "why": {
+        "fa": "«lise» = دبیرستان"
+       }
+      },
+      {
+       "id": "c",
+       "text": "profesör",
+       "lang": "tr",
+       "why": {
+        "fa": "«profesör» = استاد"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "bölüm = رشته"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«دانشکده» به ترکی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "fakülte",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "anaokulu",
+       "lang": "tr",
+       "why": {
+        "fa": "«anaokulu» = مهدکودک"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ilkokul",
+       "lang": "tr",
+       "why": {
+        "fa": "«ilkokul» = دبستان"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "fakülte = دانشکده"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«مدرک» به ترکی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "diploma",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "araştırma",
+       "lang": "tr",
+       "why": {
+        "fa": "«araştırma» = پژوهش"
+       }
+      },
+      {
+       "id": "c",
+       "text": "devlet",
+       "lang": "tr",
+       "why": {
+        "fa": "«devlet» = دولتی"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "diploma = مدرک"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "ترکی ← فارسی"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-education-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جفت کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "lise",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "دبیرستان",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "profesör",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "استاد",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "ilkokul",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "دبستان",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "araştırma",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "پژوهش",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "konu",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "موضوع",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "lise = دبیرستان; profesör = استاد; ilkokul = دبستان; araştırma = پژوهش; konu = موضوع"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-education-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "yurt",
+      "lang": "tr"
+     },
+     "prompt": {
+      "fa": "«yurt» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خوابگاه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پژوهش",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «araştırma» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "رشته",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «bölüm» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "yurt = خوابگاه"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "burs",
+      "lang": "tr"
+     },
+     "prompt": {
+      "fa": "«burs» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بورسیه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دولتی",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «devlet» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "موضوع",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «konu» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "burs = بورسیه"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "«آموزش» به ترکی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "eğitim",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "anaokulu",
+       "lang": "tr",
+       "why": {
+        "fa": "«anaokulu» = مهدکودک"
+       }
+      },
+      {
+       "id": "c",
+       "text": "araştırma",
+       "lang": "tr",
+       "why": {
+        "fa": "«araştırma» = پژوهش"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "eğitim = آموزش"
+     }
+    },
+    {
+     "id": "b1-vt-education-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "«ارائه» به ترکی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sunum",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "araştırma",
+       "lang": "tr",
+       "why": {
+        "fa": "«araştırma» = پژوهش"
+       }
+      },
+      {
+       "id": "c",
+       "text": "profesör",
+       "lang": "tr",
+       "why": {
+        "fa": "«profesör» = استاد"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "sunum = ارائه"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "واژه‌های تازه: eğitim, fakülte, bölüm, profesör, diploma, burs, araştırma, konu, sunum, yurt, ilkokul, lise"
+    },
+    {
+     "fa": "تمرین را با کارت‌های مرور ادامه بده."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "درس واژه از فهرست‌های موضوعی (scripts/vocab) ساخته شده است؛ معنی‌ها و جمله‌ها باید به‌دست گویشور بومی بازبینی شوند."
+ }
+}

@@ -1,0 +1,838 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a2.vt-work.l2",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "en": "Working life 2"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 13 Persian words about working life: قرارداد, وظیفه, پروژه, کارخانه, مزرعه, بازنشسته, بیکار, مشغول, درخواست دادن, پول درآوردن, بازنشسته شدن, مدیریت کردن, استعفا دادن."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Persian."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-fa.a2.vt-work.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.contract",
+  "fa.v.task-duty",
+  "fa.v.project",
+  "fa.v.factory",
+  "fa.v.field-farm",
+  "fa.v.retired",
+  "fa.v.unemployed",
+  "fa.ls.busy",
+  "fa.v.to-apply",
+  "fa.v.to-earn-money",
+  "fa.v.to-retire",
+  "fa.v.to-manage",
+  "fa.v.to-resign"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 13 words about working life. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.contract"
+    },
+    {
+     "entryId": "fa.v.task-duty"
+    },
+    {
+     "entryId": "fa.v.project"
+    },
+    {
+     "entryId": "fa.v.factory"
+    },
+    {
+     "entryId": "fa.v.field-farm"
+    },
+    {
+     "entryId": "fa.v.retired"
+    },
+    {
+     "entryId": "fa.v.unemployed"
+    },
+    {
+     "entryId": "fa.ls.busy"
+    },
+    {
+     "entryId": "fa.v.to-apply"
+    },
+    {
+     "entryId": "fa.v.to-earn-money"
+    },
+    {
+     "entryId": "fa.v.to-retire"
+    },
+    {
+     "entryId": "fa.v.to-manage"
+    },
+    {
+     "entryId": "fa.v.to-resign"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a2-vt-work-l2.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "پدرم سال گذشته بازنشسته شد."
+      }
+     ],
+     "translations": {
+      "en": "My father retired last year."
+     }
+    },
+    {
+     "id": "a2-vt-work-l2.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "امروز خیلی مشغولم؛ فردا صحبت کنیم."
+      }
+     ],
+     "translations": {
+      "en": "I'm very busy today; let's talk tomorrow."
+     }
+    },
+    {
+     "id": "a2-vt-work-l2.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "برادر بزرگم در یک کارخانه و خواهر بزرگم در یک شرکت کار می‌کنند."
+      }
+     ],
+     "translations": {
+      "en": "My older brother works in a factory and my older sister in a company."
+     }
+    },
+    {
+     "id": "a2-vt-work-l2.s3",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "در ماه‌های تابستان دو هفته مرخصی دارم."
+      }
+     ],
+     "translations": {
+      "en": "In the summer months I have two weeks off."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-work-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "کارخانه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کارخانه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "وظیفه",
+       "lang": "fa",
+       "why": {
+        "en": "'وظیفه' = task, duty"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مزرعه",
+       "lang": "fa",
+       "why": {
+        "en": "'مزرعه' = field, farm"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "کارخانه = factory"
+     }
+    },
+    {
+     "id": "a2-vt-work-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "بازنشسته شدن",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بازنشسته شدن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "درخواست دادن",
+       "lang": "fa",
+       "why": {
+        "en": "'درخواست دادن' = to apply"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پول درآوردن",
+       "lang": "fa",
+       "why": {
+        "en": "'پول درآوردن' = to earn money"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بازنشسته شدن = to retire"
+     }
+    },
+    {
+     "id": "a2-vt-work-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "پول درآوردن",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پول درآوردن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "درخواست دادن",
+       "lang": "fa",
+       "why": {
+        "en": "'درخواست دادن' = to apply"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مشغول",
+       "lang": "fa",
+       "why": {
+        "en": "'مشغول' = busy"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پول درآوردن = to earn money"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-work-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "درخواست دادن",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'درخواست دادن' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to apply",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to earn money",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'پول درآوردن'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "to retire",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'بازنشسته شدن'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "درخواست دادن = to apply"
+     }
+    },
+    {
+     "id": "a2-vt-work-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "قرارداد",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'قرارداد' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "contract",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "experience",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'تجربه'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "company",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'شرکت'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "قرارداد = contract"
+     }
+    },
+    {
+     "id": "a2-vt-work-l2.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'contract' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "قرارداد",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "وظیفه",
+       "lang": "fa",
+       "why": {
+        "en": "'وظیفه' = task, duty"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دفتر کار",
+       "lang": "fa",
+       "why": {
+        "en": "'دفتر کار' = office"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "قرارداد = contract"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "قرارداد, وظیفه, پروژه, کارخانه, مزرعه, بازنشسته",
+     "lang": "fa",
+     "translation": {
+      "en": "contract, task, duty, project, factory, field, farm, retired"
+     }
+    },
+    {
+     "text": "بیکار, مشغول, درخواست دادن, پول درآوردن, بازنشسته شدن, مدیریت کردن",
+     "lang": "fa",
+     "translation": {
+      "en": "unemployed, busy, to apply, to earn money, to retire, to manage"
+     }
+    },
+    {
+     "text": "استعفا دادن",
+     "lang": "fa",
+     "translation": {
+      "en": "to resign"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-work-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'retired' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بازنشسته",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "حقوق",
+       "lang": "fa",
+       "why": {
+        "en": "'حقوق' = salary"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بازنشسته شدن",
+       "lang": "fa",
+       "why": {
+        "en": "'بازنشسته شدن' = to retire"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بازنشسته = retired"
+     }
+    },
+    {
+     "id": "a2-vt-work-l2.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'project' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پروژه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "جلسه",
+       "lang": "fa",
+       "why": {
+        "en": "'جلسه' = meeting"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مصاحبهٔ کاری",
+       "lang": "fa",
+       "why": {
+        "en": "'مصاحبهٔ کاری' = job interview"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پروژه = project"
+     }
+    },
+    {
+     "id": "a2-vt-work-l2.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'busy' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مشغول",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "بازنشسته شدن",
+       "lang": "fa",
+       "why": {
+        "en": "'بازنشسته شدن' = to retire"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مدیریت کردن",
+       "lang": "fa",
+       "why": {
+        "en": "'مدیریت کردن' = to manage"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مشغول = busy"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-work-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "کارخانه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "factory",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "بازنشسته شدن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "to retire",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "پول درآوردن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "to earn money",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "درخواست دادن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "to apply",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "قرارداد",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "contract",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "کارخانه = factory; بازنشسته شدن = to retire; پول درآوردن = to earn money; درخواست دادن = to apply; قرارداد = contract"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-work-l2.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "بیکار",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'بیکار' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "unemployed",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to resign",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'استعفا دادن'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "meeting",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'جلسه'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بیکار = unemployed"
+     }
+    },
+    {
+     "id": "a2-vt-work-l2.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "مدیریت کردن",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'مدیریت کردن' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to manage",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to earn money",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'پول درآوردن'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "busy",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مشغول'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مدیریت کردن = to manage"
+     }
+    },
+    {
+     "id": "a2-vt-work-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'task, duty' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "وظیفه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "مدیر",
+       "lang": "fa",
+       "why": {
+        "en": "'مدیر' = manager"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کارخانه",
+       "lang": "fa",
+       "why": {
+        "en": "'کارخانه' = factory"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "وظیفه = task, duty"
+     }
+    },
+    {
+     "id": "a2-vt-work-l2.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'field, farm' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مزرعه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "مصاحبهٔ کاری",
+       "lang": "fa",
+       "why": {
+        "en": "'مصاحبهٔ کاری' = job interview"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کارخانه",
+       "lang": "fa",
+       "why": {
+        "en": "'کارخانه' = factory"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مزرعه = field, farm"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: قرارداد, وظیفه, پروژه, کارخانه, مزرعه, بازنشسته, بیکار, مشغول, درخواست دادن, پول درآوردن, بازنشسته شدن, مدیریت کردن, استعفا دادن"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

@@ -123,8 +123,7 @@ const fa: PartialMessages = {
   topics: {
     things: 'چیزها', colours: 'رنگ‌ها', numbers: 'عددها', people: 'مردم', technology: 'فناوری', grammar: 'دستور زبان', time: 'زمان',
     nature: 'طبیعت', quality: 'ویژگی', greeting: 'احوال‌پرسی', food: 'غذا', family: 'خانواده', school: 'مدرسه', body: 'بدن',
-    place: 'مکان', home: 'خانه', transport: 'حمل‌ونقل', animals: 'جانوران', daily: 'زندگی روزمره',
-  },
+    place: 'مکان', home: 'خانه', transport: 'حمل‌ونقل', animals: 'جانوران', daily: 'زندگی روزمره', fruitveg: 'میوه و سبزی', house: 'خانه و وسایل', clothes: 'لباس', weather: 'هوا', calendar: 'روزها و ماه‌ها', jobs: 'شغل‌ها', city: 'شهر', hobbies: 'سرگرمی و ورزش', adjectives: 'صفت‌ها', verbs: 'فعل‌ها', feelings: 'احساسات', shopping: 'خرید', travel: 'سفر', health: 'سلامت', kitchen: 'آشپزخانه', work: 'زندگی کاری', chores: 'کارهای خانه', environment: 'محیط زیست', media: 'رسانه', society: 'جامعه', education: 'آموزش', money: 'پول', life: 'زندگی و رابطه‌ها', culture: 'فرهنگ', a1: 'A1', a2: 'A2', b1: 'B1' },
   pos: {
     noun: 'اسم', verb: 'فعل', adjective: 'صفت', adverb: 'قید', pronoun: 'ضمیر', preposition: 'حرف اضافهٔ پیشین', postposition: 'حرف اضافهٔ پسین',
     conjunction: 'حرف ربط', interjection: 'صوت / عبارت قالبی', numeral: 'عدد', particle: 'ادات', phrase: 'گروه واژگانی', suffix: 'پسوند',

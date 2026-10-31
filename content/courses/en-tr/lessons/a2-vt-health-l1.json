@@ -1,0 +1,814 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a2.vt-health.l1",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "en": "At the doctor's 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Turkish words about at the doctor's: sağlık, muayene, randevu, reçete, hap, şurup, iğne, ambulans, acil servis, yara, kan, alerji."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Turkish."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.a2.vt-travel.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.saglik",
+  "tr.v.examination-check-up",
+  "tr.a2.randevu",
+  "tr.v.prescription",
+  "tr.v.pill-tablet",
+  "tr.v.syrup",
+  "tr.v.injection",
+  "tr.v.ambulance",
+  "tr.v.emergency-department",
+  "tr.kz.yara",
+  "tr.kz.kan",
+  "tr.v.allergy"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about at the doctor's. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.saglik"
+    },
+    {
+     "entryId": "tr.v.examination-check-up"
+    },
+    {
+     "entryId": "tr.a2.randevu"
+    },
+    {
+     "entryId": "tr.v.prescription"
+    },
+    {
+     "entryId": "tr.v.pill-tablet"
+    },
+    {
+     "entryId": "tr.v.syrup"
+    },
+    {
+     "entryId": "tr.v.injection"
+    },
+    {
+     "entryId": "tr.v.ambulance"
+    },
+    {
+     "entryId": "tr.v.emergency-department"
+    },
+    {
+     "entryId": "tr.kz.yara"
+    },
+    {
+     "entryId": "tr.kz.kan"
+    },
+    {
+     "entryId": "tr.v.allergy"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a2-vt-health-l1.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Doktordan yarın için randevu aldım."
+      }
+     ],
+     "translations": {
+      "en": "I made an appointment with the doctor for tomorrow."
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Doktor beni muayene etti ve bir reçete yazdı."
+      }
+     ],
+     "translations": {
+      "en": "The doctor examined me and wrote a prescription."
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu hapları yemekten sonra al."
+      }
+     ],
+     "translations": {
+      "en": "Take these pills after meals."
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Midem bulanıyor ve başım dönüyor."
+      }
+     ],
+     "translations": {
+      "en": "I feel sick and dizzy."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "sağlık",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sağlık",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "hap",
+       "lang": "tr",
+       "why": {
+        "en": "'hap' = pill, tablet"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kan",
+       "lang": "tr",
+       "why": {
+        "en": "'kan' = blood"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "sağlık = health"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "ambulans",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ambulans",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yara",
+       "lang": "tr",
+       "why": {
+        "en": "'yara' = wound"
+       }
+      },
+      {
+       "id": "c",
+       "text": "hap",
+       "lang": "tr",
+       "why": {
+        "en": "'hap' = pill, tablet"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ambulans = ambulance"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "alerji",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "alerji",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "şurup",
+       "lang": "tr",
+       "why": {
+        "en": "'şurup' = syrup"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ambulans",
+       "lang": "tr",
+       "why": {
+        "en": "'ambulans' = ambulance"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "alerji = allergy"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "yara",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'yara' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "wound",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "insurance",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'sigorta'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "blood",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'kan'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "yara = wound"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "kan",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'kan' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "blood",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "appointment",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'randevu'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "stomach ache",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'mide ağrısı'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kan = blood"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: 'blood'"
+     },
+     "stimulus": {
+      "text": "blood",
+      "lang": "en"
+     },
+     "answers": [
+      "kan"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "kan = blood"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "sağlık, muayene, randevu, reçete, hap, şurup",
+     "lang": "tr",
+     "translation": {
+      "en": "health, examination, check-up, appointment, prescription, pill, tablet, syrup"
+     }
+    },
+    {
+     "text": "iğne, ambulans, acil servis, yara, kan, alerji",
+     "lang": "tr",
+     "translation": {
+      "en": "injection, ambulance, emergency department, wound, blood, allergy"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'syrup' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "şurup",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "iğne",
+       "lang": "tr",
+       "why": {
+        "en": "'iğne' = injection"
+       }
+      },
+      {
+       "id": "c",
+       "text": "reçete",
+       "lang": "tr",
+       "why": {
+        "en": "'reçete' = prescription"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "şurup = syrup"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'examination, check-up' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "muayene",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "bulantı",
+       "lang": "tr",
+       "why": {
+        "en": "'bulantı' = nausea"
+       }
+      },
+      {
+       "id": "c",
+       "text": "baş dönmesi",
+       "lang": "tr",
+       "why": {
+        "en": "'baş dönmesi' = dizziness"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "muayene = examination, check-up"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'emergency department' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "acil servis",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "bulantı",
+       "lang": "tr",
+       "why": {
+        "en": "'bulantı' = nausea"
+       }
+      },
+      {
+       "id": "c",
+       "text": "şurup",
+       "lang": "tr",
+       "why": {
+        "en": "'şurup' = syrup"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "acil servis = emergency department"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "sağlık",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "health",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "ambulans",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ambulance",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "alerji",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "allergy",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "yara",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "wound",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "kan",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "blood",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "sağlık = health; ambulans = ambulance; alerji = allergy; yara = wound; kan = blood"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "iğne",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'iğne' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "injection",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "ambulance",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ambulans'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "dizziness",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'baş dönmesi'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "iğne = injection"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "randevu",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'randevu' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "appointment",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "health",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'sağlık'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "emergency department",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'acil servis'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "randevu = appointment"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'pill, tablet' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hap",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "bulantı",
+       "lang": "tr",
+       "why": {
+        "en": "'bulantı' = nausea"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kan",
+       "lang": "tr",
+       "why": {
+        "en": "'kan' = blood"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "hap = pill, tablet"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'prescription' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "reçete",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "ambulans",
+       "lang": "tr",
+       "why": {
+        "en": "'ambulans' = ambulance"
+       }
+      },
+      {
+       "id": "c",
+       "text": "baş dönmesi",
+       "lang": "tr",
+       "why": {
+        "en": "'baş dönmesi' = dizziness"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "reçete = prescription"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: sağlık, muayene, randevu, reçete, hap, şurup, iğne, ambulans, acil servis, yara, kan, alerji"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

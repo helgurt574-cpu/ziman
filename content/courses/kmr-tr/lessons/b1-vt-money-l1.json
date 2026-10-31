@@ -1,0 +1,817 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-tr.b1.vt-money.l1",
+ "courseId": "kmr-tr",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "kmr": "Pere û bank 1"
+ },
+ "objective": {
+  "kmr": "Li ser pere û bankê 12 peyvên tirkî nas bike, guhdarî bike û binivîse: hesap, borç, kredi, faiz, fatura, bütçe, birikim, gelir, gider, bankamatik, cüzdan, yatırım."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez wateya van peyvan dizanim."
+  },
+  {
+   "kmr": "Dema ez dibihîzim, ez peyvan nas dikim."
+  },
+  {
+   "kmr": "Ez dikarim peyvan bi tirkî binivîsim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "kmr-tr.b1.vt-education.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.v.account",
+  "tr.v.debt",
+  "tr.v.loan",
+  "tr.v.interest-on-money",
+  "tr.v.bill",
+  "tr.kz.butce",
+  "tr.v.savings",
+  "tr.v.income",
+  "tr.v.expense",
+  "tr.v.cash-machine",
+  "tr.a2.cuzdan",
+  "tr.v.investment"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû bi dengekî bilind dubare bike û li kartên dubarekirinê zêde bike."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Peyvên nû"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Di vê dersê de li ser pere û bankê 12 peyv hene. Guh bide her peyvê û bi dengekî bilind dubare bike."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyv"
+   },
+   "words": [
+    {
+     "entryId": "tr.v.account"
+    },
+    {
+     "entryId": "tr.v.debt"
+    },
+    {
+     "entryId": "tr.v.loan"
+    },
+    {
+     "entryId": "tr.v.interest-on-money"
+    },
+    {
+     "entryId": "tr.v.bill"
+    },
+    {
+     "entryId": "tr.kz.butce"
+    },
+    {
+     "entryId": "tr.v.savings"
+    },
+    {
+     "entryId": "tr.v.income"
+    },
+    {
+     "entryId": "tr.v.expense"
+    },
+    {
+     "entryId": "tr.v.cash-machine"
+    },
+    {
+     "entryId": "tr.a2.cuzdan"
+    },
+    {
+     "entryId": "tr.v.investment"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Hevokên mînak"
+   },
+   "sentences": [
+    {
+     "id": "b1-vt-money-l1.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bankada bir hesap açmak istiyorum."
+      }
+     ],
+     "translations": {
+      "kmr": "Ez dixwazim li bankê hesabekî vekim."
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Her ay maaşımın bir kısmını biriktiriyorum."
+      }
+     ],
+     "translations": {
+      "kmr": "Her meh ez beşek ji meaşê xwe berhev dikim."
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Elektrik faturası bu ay çok yüksek geldi."
+      }
+     ],
+     "translations": {
+      "kmr": "Fatûreya elektrîkê vê mehê pir zêde hat."
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Arkadaşımdan biraz borç aldım, gelecek hafta geri vereceğim."
+      }
+     ],
+     "translations": {
+      "kmr": "Min hinek pere ji hevalê xwe deyn kir, ez ê hefteya bê vegerînim."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-money-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "faiz",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "faiz",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "gelir",
+       "lang": "tr",
+       "why": {
+        "kmr": "'gelir' = dahat"
+       }
+      },
+      {
+       "id": "c",
+       "text": "fatura",
+       "lang": "tr",
+       "why": {
+        "kmr": "'fatura' = fatûre"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "faiz = faîz"
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "cüzdan",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cüzdan",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yatırım",
+       "lang": "tr",
+       "why": {
+        "kmr": "'yatırım' = veberhênan"
+       }
+      },
+      {
+       "id": "c",
+       "text": "birikim",
+       "lang": "tr",
+       "why": {
+        "kmr": "'birikim' = pereyê berhevkirî"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "cüzdan = cizdan"
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "borç",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "borç",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "hesap",
+       "lang": "tr",
+       "why": {
+        "kmr": "'hesap' = hesab"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kredi",
+       "lang": "tr",
+       "why": {
+        "kmr": "'kredi' = kredî"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "borç = deyn"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-money-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "gider",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'gider' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "lêçûn",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "veberhênan",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'yatırım' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kredî",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'kredi' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "gider = lêçûn"
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "bütçe",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'bütçe' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "budçe",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "hesab",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'hesap' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "bankamatîk",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'bankamatik' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "bütçe = budçe"
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Bi tirkî binivîse: 'budçe'"
+     },
+     "stimulus": {
+      "text": "budçe",
+      "lang": "kmr"
+     },
+     "answers": [
+      "bütçe"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ç",
+      "ü"
+     ],
+     "explanation": {
+      "kmr": "bütçe = budçe"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Peyvan yek bi yek bi dengekî bilind bêje û xwe tomar bike."
+   },
+   "prompts": [
+    {
+     "text": "hesap, borç, kredi, faiz, fatura, bütçe",
+     "lang": "tr",
+     "translation": {
+      "kmr": "hesab, deyn, kredî, faîz, fatûre, budçe"
+     }
+    },
+    {
+     "text": "birikim, gelir, gider, bankamatik, cüzdan, yatırım",
+     "lang": "tr",
+     "translation": {
+      "kmr": "pereyê berhevkirî, dahat, lêçûn, bankamatîk, cizdan, veberhênan"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Kurmancî → tirkî"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-money-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'fatûre' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "fatura",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "hesap",
+       "lang": "tr",
+       "why": {
+        "kmr": "'hesap' = hesab"
+       }
+      },
+      {
+       "id": "c",
+       "text": "yatırım",
+       "lang": "tr",
+       "why": {
+        "kmr": "'yatırım' = veberhênan"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "fatura = fatûre"
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'hesab' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hesap",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "faiz",
+       "lang": "tr",
+       "why": {
+        "kmr": "'faiz' = faîz"
+       }
+      },
+      {
+       "id": "c",
+       "text": "bütçe",
+       "lang": "tr",
+       "why": {
+        "kmr": "'bütçe' = budçe"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "hesap = hesab"
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'bankamatîk' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bankamatik",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "faiz",
+       "lang": "tr",
+       "why": {
+        "kmr": "'faiz' = faîz"
+       }
+      },
+      {
+       "id": "c",
+       "text": "borç",
+       "lang": "tr",
+       "why": {
+        "kmr": "'borç' = deyn"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "bankamatik = bankamatîk"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "tirkî → kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-money-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "faiz",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "faîz",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "cüzdan",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "cizdan",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "borç",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "deyn",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "gider",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "lêçûn",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "bütçe",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "budçe",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "faiz = faîz; cüzdan = cizdan; borç = deyn; gider = lêçûn; bütçe = budçe"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-money-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "kredi",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'kredi' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kredî",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "budçe",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'bütçe' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "deyn",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'borç' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "kredi = kredî"
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "birikim",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'birikim' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "pereyê berhevkirî",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "hesab",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'hesap' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "lêçûn",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'gider' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "birikim = pereyê berhevkirî"
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'dahat' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "gelir",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "borç",
+       "lang": "tr",
+       "why": {
+        "kmr": "'borç' = deyn"
+       }
+      },
+      {
+       "id": "c",
+       "text": "yatırım",
+       "lang": "tr",
+       "why": {
+        "kmr": "'yatırım' = veberhênan"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "gelir = dahat"
+     }
+    },
+    {
+     "id": "b1-vt-money-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'veberhênan' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yatırım",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "bütçe",
+       "lang": "tr",
+       "why": {
+        "kmr": "'bütçe' = budçe"
+       }
+      },
+      {
+       "id": "c",
+       "text": "bankamatik",
+       "lang": "tr",
+       "why": {
+        "kmr": "'bankamatik' = bankamatîk"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "yatırım = veberhênan"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû: hesap, borç, kredi, faiz, fatura, bütçe, birikim, gelir, gider, bankamatik, cüzdan, yatırım"
+    },
+    {
+     "kmr": "Bi kartên dubarekirinê re berdewam bike."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Dersa peyvan ji lîsteyên mijaran (scripts/vocab) hatiye çêkirin; wate û hevok divê ji aliyê axêverekî zimanê dayikê ve werin kontrolkirin."
+ }
+}

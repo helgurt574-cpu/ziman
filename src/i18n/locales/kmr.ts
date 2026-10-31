@@ -122,8 +122,7 @@ const kmr: PartialMessages = {
   topics: {
     things: 'tişt', colours: 'reng', numbers: 'hejmar', people: 'mirov', technology: 'teknolojî', grammar: 'rêziman', time: 'dem',
     nature: 'xweza', quality: 'taybetmendî', greeting: 'silavkirin', food: 'xwarin', family: 'malbat', school: 'dibistan', body: 'laş',
-    place: 'cih', home: 'mal', transport: 'veguhastin', animals: 'heywan', daily: 'jiyana rojane',
-  },
+    place: 'cih', home: 'mal', transport: 'veguhastin', animals: 'heywan', daily: 'jiyana rojane', fruitveg: 'fêkî û sebze', house: 'mal û tişt', clothes: 'cil û berg', weather: 'hewa', calendar: 'roj û meh', jobs: 'pîşe', city: 'bajar', hobbies: 'hobî û werziş', adjectives: 'rengdêr', verbs: 'lêker', feelings: 'hest', shopping: 'kirîn û firotin', travel: 'rêwîtî', health: 'tendurist', kitchen: 'metbex', work: 'jiyana kar', chores: 'karên malê', environment: 'jîngeh', media: 'medya', society: 'civak', education: 'perwerde', money: 'pere', life: 'jiyan û têkilî', culture: 'çand', a1: 'A1', a2: 'A2', b1: 'B1' },
   pos: {
     noun: 'navdêr', verb: 'lêker', adjective: 'rengdêr', adverb: 'hoker', pronoun: 'cînav', preposition: 'pêşdaçek', postposition: 'paşdaçek',
     conjunction: 'girêdek', interjection: 'baneşan / qalib', numeral: 'jimar', particle: 'qertaf', phrase: 'koma peyvan', suffix: 'paşgir',

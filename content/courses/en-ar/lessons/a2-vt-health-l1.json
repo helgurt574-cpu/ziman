@@ -1,0 +1,827 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a2.vt-health.l1",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "en": "At the doctor's 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Arabic words about at the doctor's: صِحَّة, فَحْص, مَوْعِد, وَصْفَةٌ طِبِّيَّة, حَبَّة, شَرَاب, حُقْنَة, سَيَّارَةُ إِسْعَاف, الطَّوَارِئ, جُرْح, دَم, حَسَاسِيَّة."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Arabic."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-ar.a2.vt-travel.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.v.health",
+  "ar.v.examination-check-up",
+  "ar.a2.mawid",
+  "ar.v.prescription",
+  "ar.v.pill-tablet",
+  "ar.v.syrup",
+  "ar.v.injection",
+  "ar.v.ambulance",
+  "ar.v.emergency-department",
+  "ar.v.wound",
+  "ar.v.blood",
+  "ar.v.allergy"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about at the doctor's. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.v.health"
+    },
+    {
+     "entryId": "ar.v.examination-check-up"
+    },
+    {
+     "entryId": "ar.a2.mawid"
+    },
+    {
+     "entryId": "ar.v.prescription"
+    },
+    {
+     "entryId": "ar.v.pill-tablet"
+    },
+    {
+     "entryId": "ar.v.syrup"
+    },
+    {
+     "entryId": "ar.v.injection"
+    },
+    {
+     "entryId": "ar.v.ambulance"
+    },
+    {
+     "entryId": "ar.v.emergency-department"
+    },
+    {
+     "entryId": "ar.v.wound"
+    },
+    {
+     "entryId": "ar.v.blood"
+    },
+    {
+     "entryId": "ar.v.allergy"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a2-vt-health-l1.s0",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَخَذْتُ مَوْعِدًا عِنْدَ الطَّبِيبِ لِلْغَدِ."
+      }
+     ],
+     "translations": {
+      "en": "I made an appointment with the doctor for tomorrow."
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "فَحَصَنِي الطَّبِيبُ وَكَتَبَ لِي وَصْفَةً طِبِّيَّةً."
+      }
+     ],
+     "translations": {
+      "en": "The doctor examined me and wrote a prescription."
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.s2",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "تَنَاوَلْ هَذِهِ الْحُبُوبَ بَعْدَ الْأَكْلِ."
+      }
+     ],
+     "translations": {
+      "en": "Take these pills after meals."
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.s3",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَشْعُرُ بِالْغَثَيَانِ وَالدُّوَارِ."
+      }
+     ],
+     "translations": {
+      "en": "I feel sick and dizzy."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "سَيَّارَةُ إِسْعَاف",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سَيَّارَةُ إِسْعَاف",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "دُوَار",
+       "lang": "ar",
+       "why": {
+        "en": "'دُوَار' = dizziness"
+       }
+      },
+      {
+       "id": "c",
+       "text": "جُرْح",
+       "lang": "ar",
+       "why": {
+        "en": "'جُرْح' = wound"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سَيَّارَةُ إِسْعَاف = ambulance"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "دَم",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دَم",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "حُقْنَة",
+       "lang": "ar",
+       "why": {
+        "en": "'حُقْنَة' = injection"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سَيَّارَةُ إِسْعَاف",
+       "lang": "ar",
+       "why": {
+        "en": "'سَيَّارَةُ إِسْعَاف' = ambulance"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دَم = blood"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "حُقْنَة",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "حُقْنَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مَوْعِد",
+       "lang": "ar",
+       "why": {
+        "en": "'مَوْعِد' = appointment"
+       }
+      },
+      {
+       "id": "c",
+       "text": "جُرْح",
+       "lang": "ar",
+       "why": {
+        "en": "'جُرْح' = wound"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "حُقْنَة = injection"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "حَسَاسِيَّة",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'حَسَاسِيَّة' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "allergy",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "flu",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'إِنْفُلُونْزَا'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "examination, check-up",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'فَحْص'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "حَسَاسِيَّة = allergy"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "الطَّوَارِئ",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'الطَّوَارِئ' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "emergency department",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "wound",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'جُرْح'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "stomach ache",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'أَلَمُ الْمَعِدَة'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "الطَّوَارِئ = emergency department"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'emergency department' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الطَّوَارِئ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "حَسَاسِيَّة",
+       "lang": "ar",
+       "why": {
+        "en": "'حَسَاسِيَّة' = allergy"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَلَمُ الْمَعِدَة",
+       "lang": "ar",
+       "why": {
+        "en": "'أَلَمُ الْمَعِدَة' = stomach ache"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "الطَّوَارِئ = emergency department"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "صِحَّة, فَحْص, مَوْعِد, وَصْفَةٌ طِبِّيَّة, حَبَّة, شَرَاب",
+     "lang": "ar",
+     "translation": {
+      "en": "health, examination, check-up, appointment, prescription, pill, tablet, syrup"
+     }
+    },
+    {
+     "text": "حُقْنَة, سَيَّارَةُ إِسْعَاف, الطَّوَارِئ, جُرْح, دَم, حَسَاسِيَّة",
+     "lang": "ar",
+     "translation": {
+      "en": "injection, ambulance, emergency department, wound, blood, allergy"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'pill, tablet' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "حَبَّة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "إِنْفُلُونْزَا",
+       "lang": "ar",
+       "why": {
+        "en": "'إِنْفُلُونْزَا' = flu"
+       }
+      },
+      {
+       "id": "c",
+       "text": "حُقْنَة",
+       "lang": "ar",
+       "why": {
+        "en": "'حُقْنَة' = injection"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "حَبَّة = pill, tablet"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'appointment' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مَوْعِد",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "إِنْفُلُونْزَا",
+       "lang": "ar",
+       "why": {
+        "en": "'إِنْفُلُونْزَا' = flu"
+       }
+      },
+      {
+       "id": "c",
+       "text": "غَثَيَان",
+       "lang": "ar",
+       "why": {
+        "en": "'غَثَيَان' = nausea"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مَوْعِد = appointment"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'examination, check-up' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فَحْص",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "حَسَاسِيَّة",
+       "lang": "ar",
+       "why": {
+        "en": "'حَسَاسِيَّة' = allergy"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مَوْعِد",
+       "lang": "ar",
+       "why": {
+        "en": "'مَوْعِد' = appointment"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "فَحْص = examination, check-up"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "سَيَّارَةُ إِسْعَاف",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "ambulance",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دَم",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "blood",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "حُقْنَة",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "injection",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "حَسَاسِيَّة",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "allergy",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "الطَّوَارِئ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "emergency department",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "سَيَّارَةُ إِسْعَاف = ambulance; دَم = blood; حُقْنَة = injection; حَسَاسِيَّة = allergy; الطَّوَارِئ = emergency department"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "وَصْفَةٌ طِبِّيَّة",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'وَصْفَةٌ طِبِّيَّة' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "prescription",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "ambulance",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'سَيَّارَةُ إِسْعَاف'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "nausea",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'غَثَيَان'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "وَصْفَةٌ طِبِّيَّة = prescription"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "جُرْح",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'جُرْح' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "wound",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "blood",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'دَم'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "health",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'صِحَّة'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "جُرْح = wound"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'syrup' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شَرَاب",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "حَبَّة",
+       "lang": "ar",
+       "why": {
+        "en": "'حَبَّة' = pill, tablet"
+       }
+      },
+      {
+       "id": "c",
+       "text": "غَثَيَان",
+       "lang": "ar",
+       "why": {
+        "en": "'غَثَيَان' = nausea"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "شَرَاب = syrup"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'health' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صِحَّة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "حَسَاسِيَّة",
+       "lang": "ar",
+       "why": {
+        "en": "'حَسَاسِيَّة' = allergy"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مَوْعِد",
+       "lang": "ar",
+       "why": {
+        "en": "'مَوْعِد' = appointment"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "صِحَّة = health"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: صِحَّة, فَحْص, مَوْعِد, وَصْفَةٌ طِبِّيَّة, حَبَّة, شَرَاب, حُقْنَة, سَيَّارَةُ إِسْعَاف, الطَّوَارِئ, جُرْح, دَم, حَسَاسِيَّة"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

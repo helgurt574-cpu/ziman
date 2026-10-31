@@ -1,0 +1,827 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-fa.a2.vt-travel.l1",
+ "courseId": "tr-fa",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "tr": "Seyahat ve tatil 1"
+ },
+ "objective": {
+  "tr": "Seyahat ve tatil konusunda 12 Farsça kelimeyi tanımak, dinlemek ve yazmak: سفر, گذرنامه, ویزا, چمدان, رزرو, گردشگر, راهنما, گمرک, مرز, پرواز, دریا, ساحل."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri Farsça yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-fa.a2.vt-shopping.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.trip-travel",
+  "fa.a2.gozarname",
+  "fa.v.visa",
+  "fa.v.suitcase",
+  "fa.v.booking-reservation",
+  "fa.v.tourist",
+  "fa.v.guide",
+  "fa.v.customs",
+  "fa.v.border",
+  "fa.v.flight",
+  "fa.v.sea",
+  "fa.v.beach"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Seyahat ve tatil» konusundan 12 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.trip-travel"
+    },
+    {
+     "entryId": "fa.a2.gozarname"
+    },
+    {
+     "entryId": "fa.v.visa"
+    },
+    {
+     "entryId": "fa.v.suitcase"
+    },
+    {
+     "entryId": "fa.v.booking-reservation"
+    },
+    {
+     "entryId": "fa.v.tourist"
+    },
+    {
+     "entryId": "fa.v.guide"
+    },
+    {
+     "entryId": "fa.v.customs"
+    },
+    {
+     "entryId": "fa.v.border"
+    },
+    {
+     "entryId": "fa.v.flight"
+    },
+    {
+     "entryId": "fa.v.sea"
+    },
+    {
+     "entryId": "fa.v.beach"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a2-vt-travel-l1.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "گذرنامه و ویزایت را فراموش نکن!"
+      }
+     ],
+     "translations": {
+      "tr": "Pasaportunu ve vizeni unutma!"
+     }
+    },
+    {
+     "id": "a2-vt-travel-l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "می‌خواهم یک اتاق دونفره برای سه شب رزرو کنم."
+      }
+     ],
+     "translations": {
+      "tr": "Üç gece için iki kişilik bir oda ayırtmak istiyorum."
+     }
+    },
+    {
+     "id": "a2-vt-travel-l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "پروازمان تأخیر داشت؛ نیمه‌شب رسیدیم."
+      }
+     ],
+     "translations": {
+      "tr": "Uçuşumuz gecikti, gece yarısı vardık."
+     }
+    },
+    {
+     "id": "a2-vt-travel-l1.s3",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "راهنما بخش قدیمی شهر را به ما نشان داد."
+      }
+     ],
+     "translations": {
+      "tr": "Rehber bize şehrin eski kısmını gezdirdi."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-travel-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "سفر",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سفر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پایتخت",
+       "lang": "fa",
+       "why": {
+        "tr": "'پایتخت' = başkent"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پذیرش",
+       "lang": "fa",
+       "why": {
+        "tr": "'پذیرش' = resepsiyon"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "سفر = seyahat"
+     }
+    },
+    {
+     "id": "a2-vt-travel-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "گذرنامه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "گذرنامه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "راهنما",
+       "lang": "fa",
+       "why": {
+        "tr": "'راهنما' = rehber"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پایتخت",
+       "lang": "fa",
+       "why": {
+        "tr": "'پایتخت' = başkent"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "گذرنامه = pasaport"
+     }
+    },
+    {
+     "id": "a2-vt-travel-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "پرواز",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پرواز",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "گردشگر",
+       "lang": "fa",
+       "why": {
+        "tr": "'گردشگر' = turist"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خارجی",
+       "lang": "fa",
+       "why": {
+        "tr": "'خارجی' = yabancı"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "پرواز = uçuş"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-travel-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "گردشگر",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'گردشگر' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "turist",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "sınır",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'مرز' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "bavul",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'چمدان' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "گردشگر = turist"
+     }
+    },
+    {
+     "id": "a2-vt-travel-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "چمدان",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'چمدان' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bavul",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "plaj",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'ساحل' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "manzara",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'منظره' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "چمدان = bavul"
+     }
+    },
+    {
+     "id": "a2-vt-travel-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "tr": "'bavul' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "چمدان",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پذیرش",
+       "lang": "fa",
+       "why": {
+        "tr": "'پذیرش' = resepsiyon"
+       }
+      },
+      {
+       "id": "c",
+       "text": "اتاق یک‌نفره",
+       "lang": "fa",
+       "why": {
+        "tr": "'اتاق یک‌نفره' = tek kişilik oda"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "چمدان = bavul"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "سفر, گذرنامه, ویزا, چمدان, رزرو, گردشگر",
+     "lang": "fa",
+     "translation": {
+      "tr": "seyahat, pasaport, vize, bavul, rezervasyon, turist"
+     }
+    },
+    {
+     "text": "راهنما, گمرک, مرز, پرواز, دریا, ساحل",
+     "lang": "fa",
+     "translation": {
+      "tr": "rehber, gümrük, sınır, uçuş, deniz, plaj"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → Farsça"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-travel-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'deniz' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دریا",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ویزا",
+       "lang": "fa",
+       "why": {
+        "tr": "'ویزا' = vize"
+       }
+      },
+      {
+       "id": "c",
+       "text": "راهنما",
+       "lang": "fa",
+       "why": {
+        "tr": "'راهنما' = rehber"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "دریا = deniz"
+     }
+    },
+    {
+     "id": "a2-vt-travel-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'rehber' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "راهنما",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "گذرنامه",
+       "lang": "fa",
+       "why": {
+        "tr": "'گذرنامه' = pasaport"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کشور",
+       "lang": "fa",
+       "why": {
+        "tr": "'کشور' = ülke"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "راهنما = rehber"
+     }
+    },
+    {
+     "id": "a2-vt-travel-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'vize' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ویزا",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "اتاق دونفره",
+       "lang": "fa",
+       "why": {
+        "tr": "'اتاق دونفره' = iki kişilik oda"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مرز",
+       "lang": "fa",
+       "why": {
+        "tr": "'مرز' = sınır"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "ویزا = vize"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Farsça → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-travel-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "سفر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "seyahat",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "گذرنامه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "pasaport",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "پرواز",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "uçuş",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "گردشگر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "turist",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "چمدان",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "bavul",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "سفر = seyahat; گذرنامه = pasaport; پرواز = uçuş; گردشگر = turist; چمدان = bavul"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-travel-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "مرز",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'مرز' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sınır",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "iki kişilik oda",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'اتاق دونفره' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "plaj",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'ساحل' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "مرز = sınır"
+     }
+    },
+    {
+     "id": "a2-vt-travel-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "گمرک",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'گمرک' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "gümrük",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "tek kişilik oda",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'اتاق یک‌نفره' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "deniz",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'دریا' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "گمرک = gümrük"
+     }
+    },
+    {
+     "id": "a2-vt-travel-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'rezervasyon' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "رزرو",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "چمدان",
+       "lang": "fa",
+       "why": {
+        "tr": "'چمدان' = bavul"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مرز",
+       "lang": "fa",
+       "why": {
+        "tr": "'مرز' = sınır"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "رزرو = rezervasyon"
+     }
+    },
+    {
+     "id": "a2-vt-travel-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'plaj' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ساحل",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پذیرش",
+       "lang": "fa",
+       "why": {
+        "tr": "'پذیرش' = resepsiyon"
+       }
+      },
+      {
+       "id": "c",
+       "text": "راهنما",
+       "lang": "fa",
+       "why": {
+        "tr": "'راهنما' = rehber"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "ساحل = plaj"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: سفر, گذرنامه, ویزا, چمدان, رزرو, گردشگر, راهنما, گمرک, مرز, پرواز, دریا, ساحل"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

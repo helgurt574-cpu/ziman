@@ -1,0 +1,717 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a2.vt-nature.l3",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "en": "Nature 3"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 9 Arabic words about nature: شُرُوقُ الشَّمْس, غُرُوبُ الشَّمْس, بَرِّيّ, طَبِيعِيّ, عَمِيق, خَطِير, تَسَلَّقَ, نَمَا, زَرَعَ."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Arabic."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-ar.a2.vt-nature.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.v.sunrise",
+  "ar.v.sunset",
+  "ar.v.wild",
+  "ar.v.natural",
+  "ar.v.deep",
+  "ar.v.dangerous",
+  "ar.v.to-climb",
+  "ar.v.to-grow",
+  "ar.v.to-plant"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 9 words about nature. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.v.sunrise"
+    },
+    {
+     "entryId": "ar.v.sunset"
+    },
+    {
+     "entryId": "ar.v.wild"
+    },
+    {
+     "entryId": "ar.v.natural"
+    },
+    {
+     "entryId": "ar.v.deep"
+    },
+    {
+     "entryId": "ar.v.dangerous"
+    },
+    {
+     "entryId": "ar.v.to-climb"
+    },
+    {
+     "entryId": "ar.v.to-grow"
+    },
+    {
+     "entryId": "ar.v.to-plant"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a2-vt-nature-l3.s0",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "حَدَثَ زِلْزَالٌ صَغِيرٌ لَيْلَةَ أَمْسِ."
+      }
+     ],
+     "translations": {
+      "en": "Last night there was a small earthquake."
+     }
+    },
+    {
+     "id": "a2-vt-nature-l3.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "بِجَانِبِ الْقَرْيَةِ نَبْعٌ مَاؤُهُ بَارِدٌ."
+      }
+     ],
+     "translations": {
+      "en": "Next to the village there is a spring with cold water."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-nature-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "عَمِيق",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عَمِيق",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "خَطِير",
+       "lang": "ar",
+       "why": {
+        "en": "'خَطِير' = dangerous"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بَرِّيّ",
+       "lang": "ar",
+       "why": {
+        "en": "'بَرِّيّ' = wild"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "عَمِيق = deep"
+     }
+    },
+    {
+     "id": "a2-vt-nature-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "طَبِيعِيّ",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "طَبِيعِيّ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "عَمِيق",
+       "lang": "ar",
+       "why": {
+        "en": "'عَمِيق' = deep"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خَطِير",
+       "lang": "ar",
+       "why": {
+        "en": "'خَطِير' = dangerous"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "طَبِيعِيّ = natural"
+     }
+    },
+    {
+     "id": "a2-vt-nature-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "تَسَلَّقَ",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تَسَلَّقَ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "زَرَعَ",
+       "lang": "ar",
+       "why": {
+        "en": "'زَرَعَ' = to plant"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نَمَا",
+       "lang": "ar",
+       "why": {
+        "en": "'نَمَا' = to grow"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "تَسَلَّقَ = to climb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-nature-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "بَرِّيّ",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'بَرِّيّ' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "wild",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "deep",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'عَمِيق'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "dangerous",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'خَطِير'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بَرِّيّ = wild"
+     }
+    },
+    {
+     "id": "a2-vt-nature-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "شُرُوقُ الشَّمْس",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'شُرُوقُ الشَّمْس' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sunrise",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "sunset",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'غُرُوبُ الشَّمْس'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "river",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'نَهْر'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "شُرُوقُ الشَّمْس = sunrise"
+     }
+    },
+    {
+     "id": "a2-vt-nature-l3.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'sunrise' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شُرُوقُ الشَّمْس",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "وَرَقَةُ شَجَر",
+       "lang": "ar",
+       "why": {
+        "en": "'وَرَقَةُ شَجَر' = leaf"
+       }
+      },
+      {
+       "id": "c",
+       "text": "وَادٍ",
+       "lang": "ar",
+       "why": {
+        "en": "'وَادٍ' = valley"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "شُرُوقُ الشَّمْس = sunrise"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "شُرُوقُ الشَّمْس, غُرُوبُ الشَّمْس, بَرِّيّ, طَبِيعِيّ, عَمِيق, خَطِير",
+     "lang": "ar",
+     "translation": {
+      "en": "sunrise, sunset, wild, natural, deep, dangerous"
+     }
+    },
+    {
+     "text": "تَسَلَّقَ, نَمَا, زَرَعَ",
+     "lang": "ar",
+     "translation": {
+      "en": "to climb, to grow, to plant"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-nature-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'to plant' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "زَرَعَ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "تَسَلَّقَ",
+       "lang": "ar",
+       "why": {
+        "en": "'تَسَلَّقَ' = to climb"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نَمَا",
+       "lang": "ar",
+       "why": {
+        "en": "'نَمَا' = to grow"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "زَرَعَ = to plant"
+     }
+    },
+    {
+     "id": "a2-vt-nature-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'dangerous' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خَطِير",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "طَبِيعِيّ",
+       "lang": "ar",
+       "why": {
+        "en": "'طَبِيعِيّ' = natural"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بَرِّيّ",
+       "lang": "ar",
+       "why": {
+        "en": "'بَرِّيّ' = wild"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خَطِير = dangerous"
+     }
+    },
+    {
+     "id": "a2-vt-nature-l3.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'sunset' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "غُرُوبُ الشَّمْس",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "تُرَاب",
+       "lang": "ar",
+       "why": {
+        "en": "'تُرَاب' = soil, earth"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بُحَيْرَة",
+       "lang": "ar",
+       "why": {
+        "en": "'بُحَيْرَة' = lake"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "غُرُوبُ الشَّمْس = sunset"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-nature-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "عَمِيق",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "deep",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "طَبِيعِيّ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "natural",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "تَسَلَّقَ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "to climb",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "بَرِّيّ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "wild",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "شُرُوقُ الشَّمْس",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "sunrise",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "عَمِيق = deep; طَبِيعِيّ = natural; تَسَلَّقَ = to climb; بَرِّيّ = wild; شُرُوقُ الشَّمْس = sunrise"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-nature-l3.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "نَمَا",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'نَمَا' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to grow",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to climb",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'تَسَلَّقَ'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "to plant",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'زَرَعَ'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نَمَا = to grow"
+     }
+    },
+    {
+     "id": "a2-vt-nature-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'deep' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عَمِيق",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بَرِّيّ",
+       "lang": "ar",
+       "why": {
+        "en": "'بَرِّيّ' = wild"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خَطِير",
+       "lang": "ar",
+       "why": {
+        "en": "'خَطِير' = dangerous"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "عَمِيق = deep"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: شُرُوقُ الشَّمْس, غُرُوبُ الشَّمْس, بَرِّيّ, طَبِيعِيّ, عَمِيق, خَطِير, تَسَلَّقَ, نَمَا, زَرَعَ"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

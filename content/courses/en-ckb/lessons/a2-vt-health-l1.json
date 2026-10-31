@@ -1,0 +1,827 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ckb.a2.vt-health.l1",
+ "courseId": "en-ckb",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "en": "At the doctor's 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Sorani words about at the doctor's: تەندروستی, پشکنین, مەوعید, ڕەچەتە, حەب, شەربەت, دەرزی, ئەمبولانس, فریاکەوتن, برین, خوێن, هەستیاری."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Sorani."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-ckb.a2.vt-travel.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.v.health",
+  "ckb.v.examination-check-up",
+  "ckb.a2.mewid",
+  "ckb.v.prescription",
+  "ckb.v.pill-tablet",
+  "ckb.v.syrup",
+  "ckb.v.injection",
+  "ckb.v.ambulance",
+  "ckb.v.emergency-department",
+  "ckb.v.wound",
+  "ckb.v.blood",
+  "ckb.v.allergy"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about at the doctor's. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ckb.v.health"
+    },
+    {
+     "entryId": "ckb.v.examination-check-up"
+    },
+    {
+     "entryId": "ckb.a2.mewid"
+    },
+    {
+     "entryId": "ckb.v.prescription"
+    },
+    {
+     "entryId": "ckb.v.pill-tablet"
+    },
+    {
+     "entryId": "ckb.v.syrup"
+    },
+    {
+     "entryId": "ckb.v.injection"
+    },
+    {
+     "entryId": "ckb.v.ambulance"
+    },
+    {
+     "entryId": "ckb.v.emergency-department"
+    },
+    {
+     "entryId": "ckb.v.wound"
+    },
+    {
+     "entryId": "ckb.v.blood"
+    },
+    {
+     "entryId": "ckb.v.allergy"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a2-vt-health-l1.s0",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "بۆ سبەی مەوعیدم لە پزیشک وەرگرت."
+      }
+     ],
+     "translations": {
+      "en": "I made an appointment with the doctor for tomorrow."
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.s1",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "پزیشکەکە پشکنینی بۆ کردم و ڕەچەتەیەکی نووسی."
+      }
+     ],
+     "translations": {
+      "en": "The doctor examined me and wrote a prescription."
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.s2",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "ئەم حەبانە دوای نانخواردن بخۆ."
+      }
+     ],
+     "translations": {
+      "en": "Take these pills after meals."
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.s3",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "هێڵنجم دێت و سەرم گێژ دەخوات."
+      }
+     ],
+     "translations": {
+      "en": "I feel sick and dizzy."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "پشکنین",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پشکنین",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "بیمە",
+       "lang": "ckb",
+       "why": {
+        "en": "'بیمە' = insurance"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ڕەچەتە",
+       "lang": "ckb",
+       "why": {
+        "en": "'ڕەچەتە' = prescription"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پشکنین = examination, check-up"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "حەب",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "حەب",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ئەمبولانس",
+       "lang": "ckb",
+       "why": {
+        "en": "'ئەمبولانس' = ambulance"
+       }
+      },
+      {
+       "id": "c",
+       "text": "شەربەت",
+       "lang": "ckb",
+       "why": {
+        "en": "'شەربەت' = syrup"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "حەب = pill, tablet"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "ڕەچەتە",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ڕەچەتە",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "دەرزی",
+       "lang": "ckb",
+       "why": {
+        "en": "'دەرزی' = injection"
+       }
+      },
+      {
+       "id": "c",
+       "text": "فریاکەوتن",
+       "lang": "ckb",
+       "why": {
+        "en": "'فریاکەوتن' = emergency department"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ڕەچەتە = prescription"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "تەندروستی",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "en": "What does 'تەندروستی' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "health",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "injection",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'دەرزی'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "blood",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'خوێن'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "تەندروستی = health"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "خوێن",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "en": "What does 'خوێن' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "blood",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "flu",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ئەنفلۆنزا'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "allergy",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'هەستیاری'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خوێن = blood"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'blood' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خوێن",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "دەرزی",
+       "lang": "ckb",
+       "why": {
+        "en": "'دەرزی' = injection"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ئەنفلۆنزا",
+       "lang": "ckb",
+       "why": {
+        "en": "'ئەنفلۆنزا' = flu"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خوێن = blood"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "تەندروستی, پشکنین, مەوعید, ڕەچەتە, حەب, شەربەت",
+     "lang": "ckb",
+     "translation": {
+      "en": "health, examination, check-up, appointment, prescription, pill, tablet, syrup"
+     }
+    },
+    {
+     "text": "دەرزی, ئەمبولانس, فریاکەوتن, برین, خوێن, هەستیاری",
+     "lang": "ckb",
+     "translation": {
+      "en": "injection, ambulance, emergency department, wound, blood, allergy"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'appointment' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مەوعید",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "دەرزی",
+       "lang": "ckb",
+       "why": {
+        "en": "'دەرزی' = injection"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سەرگێژە",
+       "lang": "ckb",
+       "why": {
+        "en": "'سەرگێژە' = dizziness"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مەوعید = appointment"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'injection' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دەرزی",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "هێڵنج",
+       "lang": "ckb",
+       "why": {
+        "en": "'هێڵنج' = nausea"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سەرگێژە",
+       "lang": "ckb",
+       "why": {
+        "en": "'سەرگێژە' = dizziness"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دەرزی = injection"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'wound' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "برین",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سەرگێژە",
+       "lang": "ckb",
+       "why": {
+        "en": "'سەرگێژە' = dizziness"
+       }
+      },
+      {
+       "id": "c",
+       "text": "فریاکەوتن",
+       "lang": "ckb",
+       "why": {
+        "en": "'فریاکەوتن' = emergency department"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "برین = wound"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Sorani → English"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "پشکنین",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "examination, check-up",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "حەب",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "pill, tablet",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "ڕەچەتە",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "prescription",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "تەندروستی",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "health",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "خوێن",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "blood",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "پشکنین = examination, check-up; حەب = pill, tablet; ڕەچەتە = prescription; تەندروستی = health; خوێن = blood"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "شەربەت",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "en": "What does 'شەربەت' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "syrup",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "flu",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ئەنفلۆنزا'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "stomach ache",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'سکئێشە'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "شەربەت = syrup"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "فریاکەوتن",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "en": "What does 'فریاکەوتن' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "emergency department",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "insurance",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'بیمە'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "pill, tablet",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'حەب'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "فریاکەوتن = emergency department"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'allergy' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هەستیاری",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ئەمبولانس",
+       "lang": "ckb",
+       "why": {
+        "en": "'ئەمبولانس' = ambulance"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ئەنفلۆنزا",
+       "lang": "ckb",
+       "why": {
+        "en": "'ئەنفلۆنزا' = flu"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "هەستیاری = allergy"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'ambulance' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ئەمبولانس",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "پشکنین",
+       "lang": "ckb",
+       "why": {
+        "en": "'پشکنین' = examination, check-up"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ڕەچەتە",
+       "lang": "ckb",
+       "why": {
+        "en": "'ڕەچەتە' = prescription"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ئەمبولانس = ambulance"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: تەندروستی, پشکنین, مەوعید, ڕەچەتە, حەب, شەربەت, دەرزی, ئەمبولانس, فریاکەوتن, برین, خوێن, هەستیاری"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

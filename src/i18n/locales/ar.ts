@@ -129,8 +129,7 @@ const ar: PartialMessages = {
   topics: {
     things: 'أشياء', colours: 'ألوان', numbers: 'أعداد', people: 'أشخاص', technology: 'تقنية', grammar: 'قواعد', time: 'وقت',
     nature: 'طبيعة', quality: 'صفات', greeting: 'تحية', food: 'طعام', family: 'عائلة', school: 'مدرسة', body: 'جسم',
-    place: 'مكان', home: 'بيت', transport: 'مواصلات', animals: 'حيوانات', daily: 'الحياة اليومية',
-  },
+    place: 'مكان', home: 'بيت', transport: 'مواصلات', animals: 'حيوانات', daily: 'الحياة اليومية', fruitveg: 'الفواكه والخضار', house: 'البيت والأثاث', clothes: 'الملابس', weather: 'الطقس', calendar: 'الأيام والشهور', jobs: 'المهن', city: 'المدينة', hobbies: 'الهوايات والرياضة', adjectives: 'الصفات', verbs: 'الأفعال', feelings: 'المشاعر', shopping: 'التسوق', travel: 'السفر', health: 'الصحة', kitchen: 'المطبخ', work: 'الحياة المهنية', chores: 'أعمال المنزل', environment: 'البيئة', media: 'الإعلام', society: 'المجتمع', education: 'التعليم', money: 'المال', life: 'الحياة والعلاقات', culture: 'الثقافة', a1: 'A1', a2: 'A2', b1: 'B1' },
   pos: {
     noun: 'اسم', verb: 'فعل', adjective: 'صفة', adverb: 'ظرف', pronoun: 'ضمير', preposition: 'حرف جر (سابق)', postposition: 'أداة لاحقة',
     conjunction: 'حرف عطف', interjection: 'تعجّب / عبارة جاهزة', numeral: 'عدد', particle: 'أداة', phrase: 'عبارة', suffix: 'لاحقة',

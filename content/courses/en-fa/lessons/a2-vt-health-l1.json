@@ -1,0 +1,827 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a2.vt-health.l1",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "en": "At the doctor's 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Persian words about at the doctor's: سلامت, معاینه, نوبت, نسخه, قرص, شربت, آمپول, آمبولانس, اورژانس, زخم, خون, آلرژی."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Persian."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-fa.a2.vt-travel.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.health",
+  "fa.v.examination-check-up",
+  "fa.v.appointment",
+  "fa.v.prescription",
+  "fa.v.pill-tablet",
+  "fa.v.syrup",
+  "fa.v.injection",
+  "fa.v.ambulance",
+  "fa.v.emergency-department",
+  "fa.v.wound",
+  "fa.ls.blood",
+  "fa.v.allergy"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about at the doctor's. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.health"
+    },
+    {
+     "entryId": "fa.v.examination-check-up"
+    },
+    {
+     "entryId": "fa.v.appointment"
+    },
+    {
+     "entryId": "fa.v.prescription"
+    },
+    {
+     "entryId": "fa.v.pill-tablet"
+    },
+    {
+     "entryId": "fa.v.syrup"
+    },
+    {
+     "entryId": "fa.v.injection"
+    },
+    {
+     "entryId": "fa.v.ambulance"
+    },
+    {
+     "entryId": "fa.v.emergency-department"
+    },
+    {
+     "entryId": "fa.v.wound"
+    },
+    {
+     "entryId": "fa.ls.blood"
+    },
+    {
+     "entryId": "fa.v.allergy"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a2-vt-health-l1.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "برای فردا از دکتر نوبت گرفتم."
+      }
+     ],
+     "translations": {
+      "en": "I made an appointment with the doctor for tomorrow."
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "دکتر مرا معاینه کرد و یک نسخه نوشت."
+      }
+     ],
+     "translations": {
+      "en": "The doctor examined me and wrote a prescription."
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این قرص‌ها را بعد از غذا بخور."
+      }
+     ],
+     "translations": {
+      "en": "Take these pills after meals."
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.s3",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "حالت تهوع دارم و سرم گیج می‌رود."
+      }
+     ],
+     "translations": {
+      "en": "I feel sick and dizzy."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "آلرژی",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "آلرژی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "زخم",
+       "lang": "fa",
+       "why": {
+        "en": "'زخم' = wound"
+       }
+      },
+      {
+       "id": "c",
+       "text": "آنفولانزا",
+       "lang": "fa",
+       "why": {
+        "en": "'آنفولانزا' = flu"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "آلرژی = allergy"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "نسخه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نسخه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "خون",
+       "lang": "fa",
+       "why": {
+        "en": "'خون' = blood"
+       }
+      },
+      {
+       "id": "c",
+       "text": "شربت",
+       "lang": "fa",
+       "why": {
+        "en": "'شربت' = syrup"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نسخه = prescription"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "شربت",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شربت",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سلامت",
+       "lang": "fa",
+       "why": {
+        "en": "'سلامت' = health"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خون",
+       "lang": "fa",
+       "why": {
+        "en": "'خون' = blood"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "شربت = syrup"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "آمپول",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'آمپول' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "injection",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "flu",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'آنفولانزا'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "prescription",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'نسخه'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "آمپول = injection"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "قرص",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'قرص' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "pill, tablet",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "nausea",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'حالت تهوع'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "blood",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'خون'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "قرص = pill, tablet"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'pill, tablet' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "قرص",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "خون",
+       "lang": "fa",
+       "why": {
+        "en": "'خون' = blood"
+       }
+      },
+      {
+       "id": "c",
+       "text": "اورژانس",
+       "lang": "fa",
+       "why": {
+        "en": "'اورژانس' = emergency department"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "قرص = pill, tablet"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "سلامت, معاینه, نوبت, نسخه, قرص, شربت",
+     "lang": "fa",
+     "translation": {
+      "en": "health, examination, check-up, appointment, prescription, pill, tablet, syrup"
+     }
+    },
+    {
+     "text": "آمپول, آمبولانس, اورژانس, زخم, خون, آلرژی",
+     "lang": "fa",
+     "translation": {
+      "en": "injection, ambulance, emergency department, wound, blood, allergy"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'examination, check-up' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "معاینه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "آلرژی",
+       "lang": "fa",
+       "why": {
+        "en": "'آلرژی' = allergy"
+       }
+      },
+      {
+       "id": "c",
+       "text": "حالت تهوع",
+       "lang": "fa",
+       "why": {
+        "en": "'حالت تهوع' = nausea"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "معاینه = examination, check-up"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'ambulance' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "آمبولانس",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سرگیجه",
+       "lang": "fa",
+       "why": {
+        "en": "'سرگیجه' = dizziness"
+       }
+      },
+      {
+       "id": "c",
+       "text": "زخم",
+       "lang": "fa",
+       "why": {
+        "en": "'زخم' = wound"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "آمبولانس = ambulance"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'health' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سلامت",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "خون",
+       "lang": "fa",
+       "why": {
+        "en": "'خون' = blood"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نوبت",
+       "lang": "fa",
+       "why": {
+        "en": "'نوبت' = appointment"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سلامت = health"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "آلرژی",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "allergy",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "نسخه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "prescription",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "شربت",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "syrup",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "آمپول",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "injection",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "قرص",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "pill, tablet",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "آلرژی = allergy; نسخه = prescription; شربت = syrup; آمپول = injection; قرص = pill, tablet"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-health-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "زخم",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'زخم' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "wound",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "insurance",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'بیمه'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "blood",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'خون'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "زخم = wound"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "خون",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'خون' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "blood",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "stomach ache",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'دل‌درد'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "prescription",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'نسخه'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خون = blood"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'appointment' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نوبت",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "حالت تهوع",
+       "lang": "fa",
+       "why": {
+        "en": "'حالت تهوع' = nausea"
+       }
+      },
+      {
+       "id": "c",
+       "text": "اورژانس",
+       "lang": "fa",
+       "why": {
+        "en": "'اورژانس' = emergency department"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نوبت = appointment"
+     }
+    },
+    {
+     "id": "a2-vt-health-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'emergency department' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اورژانس",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "آمپول",
+       "lang": "fa",
+       "why": {
+        "en": "'آمپول' = injection"
+       }
+      },
+      {
+       "id": "c",
+       "text": "حالت تهوع",
+       "lang": "fa",
+       "why": {
+        "en": "'حالت تهوع' = nausea"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "اورژانس = emergency department"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: سلامت, معاینه, نوبت, نسخه, قرص, شربت, آمپول, آمبولانس, اورژانس, زخم, خون, آلرژی"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}
