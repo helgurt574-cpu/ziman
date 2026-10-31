@@ -151,7 +151,7 @@ function LessonRun({ lesson }: { lesson: Lesson }) {
   return (
     <div className="lesson">
       <div className="lesson-top">
-        <Link to={`/course/${course.id}`} className="btn btn-ghost btn-small" aria-label={t('lesson.exit')}>✕ {t('lesson.exit')}</Link>
+        <Link to={`/course/${course.id}`} className="btn btn-small btn-exit" aria-label={t('lesson.exit')}><span aria-hidden="true">✕</span> {t('lesson.exit')}</Link>
         <ProgressBar value={progressValue} label={t('lesson.progress', { current: index + 1, total: steps.length })} />
         <label className="page-jump small">
           <span className="sr-only">{t('lesson.jumpTo')}</span>

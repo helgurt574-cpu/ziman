@@ -137,7 +137,7 @@ function CourseMapInner() {
           <li key={level.code} className={`level level-${level.status}`}>
             <h2>
               <span className="level-code">{level.code}</span>{' '}
-              <span className={`tag ${level.status === 'planned' ? 'tag-muted' : level.status === 'partial' ? 'tag-warn' : 'tag-ok'}`}>{t(`courses.levelStatus.${level.status}`)}</span>
+              {level.status === 'planned' && <span className="tag tag-muted">{t('courses.levelStatus.planned')}</span>}
             </h2>
             {level.units.length === 0 && <p className="muted small">{t('courses.levelEmpty')}</p>}
             {level.units.map((unit) => (

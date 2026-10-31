@@ -109,7 +109,6 @@ export function Home() {
                 <span className="area-icon" aria-hidden="true">{a.icon}</span>
                 <span className="area-name">{t(`areas.${a.key}`)}</span>
                 {a.key === 'review' && due > 0 && <span className="tag tag-info">{due}</span>}
-                {a.status === 'partial' && <span className="tag tag-muted">{t('areas.partial')}</span>}
               </Link>
             </li>
           ))}

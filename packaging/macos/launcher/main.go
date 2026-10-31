@@ -4,8 +4,14 @@
 // Bu küçük program Ziman.app'in içindeki web uygulamasını (Contents/Resources/web) yalnızca
 // bu bilgisayara açık bir adreste (127.0.0.1) sunar ve onu ayrı bir uygulama penceresi olarak
 // açar: Chrome / Edge / Brave varsa "--app" penceresiyle, yoksa varsayılan tarayıcıda.
-// İnternet kullanılmaz. Sabit port, tarayıcıdaki ilerleme kayıtlarının (IndexedDB) her
-// açılışta aynı yerde kalmasını sağlar.
+// İnternet kullanılmaz. Sabit port, ilerleme kayıtlarının (IndexedDB) her açılışta aynı
+// yerde kalmasını sağlar.
+//
+// İki kip vardır:
+//   - Simgeye tıklanınca (kipsiz): gerekirse kendini Uygulamalar klasörüne kurar, sunucu
+//     çalışmıyorsa onu ayrı bir süreç olarak başlatır, pencereyi açar ve HEMEN ÇIKAR.
+//     Böylece macOS uygulamayı "açık" saymaz; simgeye her tıklayışta pencere yeniden açılır.
+//   - "--serve": arka planda sunucu; uzun süre istek gelmezse kendini kapatır.
 package main
 
 import (
@@ -17,7 +23,9 @@ import (
 	"os/exec"
 	"path/filepath"
 	"runtime"
+	"strings"
 	"sync/atomic"
+	"syscall"
 	"time"
 )
 
@@ -26,22 +34,43 @@ const (
 	idleLimit = 8 * time.Hour // hiç istek gelmezse sunucu kendini kapatır
 )
 
-func webDir() (string, error) {
-	if dir := os.Getenv("ZIMAN_WEB"); dir != "" {
-		return dir, nil
-	}
+func executable() string {
 	exe, err := os.Executable()
 	if err != nil {
-		return "", err
+		return ""
 	}
-	if exe, err = filepath.EvalSymlinks(exe); err != nil {
-		return "", err
+	if real, err := filepath.EvalSymlinks(exe); err == nil {
+		return real
 	}
-	return filepath.Join(filepath.Dir(exe), "..", "Resources", "web"), nil
+	return exe
 }
 
-// Aynı port Ziman tarafından zaten kullanılıyorsa (uygulama açıksa) yalnızca pencere açılır.
-func alreadyRunning(base string) bool {
+func webDir() string {
+	if dir := os.Getenv("ZIMAN_WEB"); dir != "" {
+		return dir
+	}
+	return filepath.Join(filepath.Dir(executable()), "..", "Resources", "web")
+}
+
+// Sunucunun gerçek adresi burada tutulur (port başka programdaysa geçici port seçilir).
+func stateFile() string {
+	dir, err := os.UserConfigDir()
+	if err != nil {
+		dir = os.TempDir()
+	}
+	return filepath.Join(dir, "Ziman", "server-url")
+}
+
+func serverURL() string {
+	if b, err := os.ReadFile(stateFile()); err == nil {
+		if u := strings.TrimSpace(string(b)); strings.HasPrefix(u, "http://127.0.0.1:") {
+			return u
+		}
+	}
+	return fmt.Sprintf("http://127.0.0.1:%d/", port)
+}
+
+func isZiman(base string) bool {
 	client := http.Client{Timeout: 2 * time.Second}
 	res, err := client.Get(base + "__ziman")
 	if err != nil {
@@ -49,6 +78,20 @@ func alreadyRunning(base string) bool {
 	}
 	defer res.Body.Close()
 	return res.StatusCode == http.StatusOK && res.Header.Get("X-Ziman") == "1"
+}
+
+func notify(text string) {
+	if runtime.GOOS == "darwin" {
+		_ = exec.Command("osascript", "-e", fmt.Sprintf(`display notification %q with title "Ziman"`, text)).Run()
+	}
+}
+
+func alert(text string) {
+	fmt.Fprintln(os.Stderr, "Ziman:", text)
+	if runtime.GOOS == "darwin" {
+		_ = exec.Command("osascript", "-e",
+			fmt.Sprintf(`display dialog %q buttons {"Tamam"} default button 1 with icon stop with title "Ziman"`, text)).Run()
+	}
 }
 
 func openWindow(url string) {
@@ -70,30 +113,89 @@ func openWindow(url string) {
 	_ = exec.Command("open", url).Run() // Safari ya da varsayılan tarayıcı
 }
 
-func main() {
-	dir, err := webDir()
-	if err == nil {
-		_, err = os.Stat(filepath.Join(dir, "index.html"))
+// Ziman.app Uygulamalar klasörü dışından (ör. Masaüstü, İndirilenler) açıldıysa kendini
+// /Applications'a (yazılamıyorsa ~/Applications'a) kopyalar ve oradan açılır. true dönerse
+// yeni kopya başlatılmıştır; bu süreç çıkmalıdır.
+func installToApplications() bool {
+	if runtime.GOOS != "darwin" || os.Getenv("ZIMAN_NO_INSTALL") != "" {
+		return false
 	}
-	if err != nil {
+	bundle := filepath.Clean(filepath.Join(filepath.Dir(executable()), "..", ".."))
+	if !strings.HasSuffix(bundle, ".app") {
+		return false
+	}
+	home, _ := os.UserHomeDir()
+	userApps := filepath.Join(home, "Applications")
+	if strings.HasPrefix(bundle, "/Applications/") || strings.HasPrefix(bundle, userApps+"/") {
+		return false
+	}
+	targets := []string{"/Applications"}
+	if home != "" {
+		targets = append(targets, userApps)
+	}
+	notify("Ziman, Uygulamalar klasörüne kuruluyor (bir-iki dakika sürebilir)…")
+	for _, dir := range targets {
+		if err := os.MkdirAll(dir, 0o755); err != nil {
+			continue
+		}
+		dest := filepath.Join(dir, "Ziman.app")
+		_ = os.RemoveAll(dest) // eski sürüm varsa yenisiyle değiştirilir; ilerleme kayıtları ayrı yerde durur
+		if err := exec.Command("ditto", bundle, dest).Run(); err != nil {
+			_ = os.RemoveAll(dest)
+			continue
+		}
+		// Bu kopya kullanıcının kendi kurulumu: indirme işaretini kaldır ki her açılışta engellenmesin
+		_ = exec.Command("xattr", "-dr", "com.apple.quarantine", dest).Run()
+		if exec.Command("open", "-n", dest).Run() == nil {
+			notify("Ziman kuruldu: " + dest + ". Masaüstündeki kopyayı ve zip dosyasını silebilirsin.")
+			return true
+		}
+	}
+	return false // kurulamadıysa bulunduğu yerden çalışmaya devam eder
+}
+
+// Sunucu çalışmıyorsa ayrı (bu süreçten bağımsız) bir süreç olarak başlatır ve hazır olmasını bekler.
+func ensureServer() (string, error) {
+	if base := serverURL(); isZiman(base) {
+		return base, nil
+	}
+	_ = os.Remove(stateFile())
+	cmd := exec.Command(executable(), "--serve")
+	cmd.Env = os.Environ()
+	cmd.SysProcAttr = &syscall.SysProcAttr{Setsid: true}
+	if err := cmd.Start(); err != nil {
+		return "", err
+	}
+	_ = cmd.Process.Release()
+	for i := 0; i < 100; i++ {
+		time.Sleep(100 * time.Millisecond)
+		if base := serverURL(); isZiman(base) {
+			return base, nil
+		}
+	}
+	return "", errors.New("sunucu zamanında başlamadı")
+}
+
+func serve() {
+	dir := webDir()
+	if _, err := os.Stat(filepath.Join(dir, "index.html")); err != nil {
 		fmt.Fprintln(os.Stderr, "Ziman: uygulama dosyaları bulunamadı:", err)
 		os.Exit(1)
 	}
-
-	base := fmt.Sprintf("http://127.0.0.1:%d/", port)
 	ln, err := net.Listen("tcp", fmt.Sprintf("127.0.0.1:%d", port))
 	if err != nil {
-		if alreadyRunning(base) {
-			openWindow(base)
-			return
+		if isZiman(fmt.Sprintf("http://127.0.0.1:%d/", port)) {
+			return // zaten çalışıyor
 		}
 		// Port başka bir programda: geçici bir porta geç (bu oturumun ilerlemesi ayrı tutulur)
 		if ln, err = net.Listen("tcp", "127.0.0.1:0"); err != nil {
 			fmt.Fprintln(os.Stderr, "Ziman: sunucu başlatılamadı:", err)
 			os.Exit(1)
 		}
-		base = fmt.Sprintf("http://%s/", ln.Addr().String())
 	}
+	base := fmt.Sprintf("http://%s/", ln.Addr().String())
+	_ = os.MkdirAll(filepath.Dir(stateFile()), 0o755)
+	_ = os.WriteFile(stateFile(), []byte(base), 0o644)
 
 	var last atomic.Int64
 	last.Store(time.Now().Unix())
@@ -107,22 +209,37 @@ func main() {
 		last.Store(time.Now().Unix())
 		files.ServeHTTP(w, r)
 	})
-
 	go func() {
 		for range time.Tick(time.Minute) {
 			if time.Since(time.Unix(last.Load(), 0)) > idleLimit {
+				_ = os.Remove(stateFile())
 				os.Exit(0)
 			}
 		}
 	}()
-	go func() {
-		time.Sleep(300 * time.Millisecond)
-		openWindow(base)
-	}()
-
 	srv := &http.Server{Handler: mux, ReadHeaderTimeout: 10 * time.Second}
 	if err := srv.Serve(ln); err != nil && !errors.Is(err, http.ErrServerClosed) {
 		fmt.Fprintln(os.Stderr, "Ziman:", err)
 		os.Exit(1)
 	}
+}
+
+func main() {
+	if len(os.Args) > 1 && os.Args[1] == "--serve" {
+		serve()
+		return
+	}
+	if installToApplications() {
+		return
+	}
+	if _, err := os.Stat(filepath.Join(webDir(), "index.html")); err != nil {
+		alert("Uygulama dosyaları bulunamadı. Ziman'ı yeniden kurmayı dene.")
+		os.Exit(1)
+	}
+	base, err := ensureServer()
+	if err != nil {
+		alert("Ziman başlatılamadı: " + err.Error())
+		os.Exit(1)
+	}
+	openWindow(base)
 }
