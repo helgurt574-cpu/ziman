@@ -231,6 +231,23 @@ def courses():
     return out
 
 
+# Konu ünitesi ilgili ünitenin hemen ardından açılır (kursun sonunda kilitli kalmasın).
+# Değer: o ünitenin son dersi ön koşul olur; ünite kursta yoksa seviyenin ilk dersi.
+ANCHOR = {
+    'numbers': 'a0.u5', 'family': 'a0.u3', 'colours': 'a0.u3', 'house': 'a0.u3', 'animals': 'a0.u3',
+    'adjectives': 'a0.u3', 'food': 'a0.u4', 'fruitveg': 'a0.u4', 'time': 'a0.u5', 'countries': 'a0.u2',
+    'smallwords': 'a0.u2', 'calendar': 'a1.u11', 'weather': 'a1.u5', 'jobs': 'a1.u6', 'body': 'a1.u4',
+    'clothes': 'a1.u10', 'transport': 'a1.u7', 'city': 'a1.u3', 'hobbies': 'a1.u8', 'school': 'a1.u1',
+    'verbs': 'a1.u1', 'feelings': 'a1.u1',
+    'shopping': 'a1.u3', 'travel': 'a1.u12', 'health': 'a2.u6', 'nature': 'a1.u5', 'technology': 'a2.u1',
+    'kitchen': 'a0.u4', 'work': 'a2.u2', 'chores': 'a1.u9', 'people': 'a0.u3', 'restaurant': 'a0.u4',
+    'routine': 'a1.u1',
+    'environment': 'b1.u11', 'media': 'b1.u17', 'society': 'b1.u7', 'education': 'b1.u15', 'money': 'b1.u28',
+    'life': 'b1.u24', 'culture': 'b1.u25', 'opinions': 'b1.u4', 'lifestyle': 'b1.u9', 'crime': 'b1.u2',
+    'science': 'b1.u15',
+}
+
+
 def build_course(cid, src, tgt, topics, resolved):
     cdir = ROOT / 'content/courses' / cid
     course = json.loads((cdir / 'course.json').read_text(encoding='utf-8'))
@@ -239,14 +256,19 @@ def build_course(cid, src, tgt, topics, resolved):
     for lvl in course['levels']:
         lvl['units'] = [u for u in lvl['units'] if '.vt-' not in u['id']]
     total = 0
-    prev_by_level = {}
+    units = {u['id']: (lvl, u) for lvl in course['levels'] for u in lvl['units']}
+    first_by_level = {}
     for lvl in course['levels']:
         avail = [x['id'] for u in lvl['units'] for x in u['lessons'] if x['status'] == 'available' and '.lida' not in u['id'] and '.sbc' not in u['id']]
         if avail:
-            prev_by_level[lvl['code']] = avail[-1]
+            first_by_level[lvl['code']] = avail[0]
+    after = {}  # bağlanan ünite kimliği -> o seviyede en son eklenen konu ünitesi (sıra korunur)
     for t in topics:
         level = next(l for l in course['levels'] if l['code'] == t['level'])
-        prev = prev_by_level.get(t['level'])
+        anchor = f'{cid}.{ANCHOR.get(t["id"], "")}'
+        alvl, au = units.get(anchor, (None, None))
+        aless = [x['id'] for x in au['lessons'] if x['status'] == 'available'] if au else []
+        prev = aless[-1] if aless else first_by_level.get(t['level'])
         items = [(resolved[(t['id'], i, tgt)], row) for i, row in enumerate(t['rows'])]
         chunks = [items[i:i + PER_LESSON] for i in range(0, len(items), PER_LESSON)]
         if len(chunks) > 1 and len(chunks[-1]) < MIN_LESSON:
@@ -265,10 +287,20 @@ def build_course(cid, src, tgt, topics, resolved):
             prev, total = lid, total + 1
         T = UI[src]
         topic = t['title'][src]
-        level['units'].append({'id': uid, 'icon': t['icon'], 'title': {src: T['unit'].format(topic=topic)},
-                               'description': {src: T['unit_desc'].format(topic=topic, topic_l=topic_lower(t, src), count=len(items))},
-                               'lessons': lessons})
-        prev_by_level[t['level']] = prev
+        unit = {'id': uid, 'icon': t['icon'], 'title': {src: T['unit'].format(topic=topic)},
+                'description': {src: T['unit_desc'].format(topic=topic, topic_l=topic_lower(t, src), count=len(items))},
+                'lessons': lessons}
+        ids = [u['id'] for u in level['units']]
+        key = (t['level'], anchor if alvl is level else '')
+        ref = after.get(key) or (anchor if alvl is level else None)
+        if ref in ids:
+            pos = ids.index(ref) + 1
+        else:  # bağlanan ünite başka seviyede: seviyenin ilk ünitesinden sonra
+            pos = min(1, len(ids))
+            if after.get(key) in ids:
+                pos = ids.index(after[key]) + 1
+        level['units'].insert(pos, unit)
+        after[key] = uid
     (cdir / 'course.json').write_text(json.dumps(course, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     return total
 
