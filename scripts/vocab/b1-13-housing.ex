@@ -1,0 +1,20 @@
+# tr kelime	tr	en	kmr	ckb	ar	fa
+ev sahibi	Ev sahibi kirayı artırdı.	The landlord raised the rent.	Xwediyê malê kirê zêde kir.	خاوەن ماڵەکە کرێکەی زیاد کرد.	رَفَعَ مَالِكُ الْبَيْتِ الْإِيجَارَ.	صاحبخانه اجاره را بالا برد.
+kiracı	Yeni kiracılar çok sessiz insanlar.	The new tenants are very quiet people.	Kirêdarên nû mirovên pir bêdeng in.	بەکرێگرە نوێیەکان خەڵکێکی زۆر بێدەنگن.	الْمُسْتَأْجِرُونَ الْجُدُدُ أُنَاسٌ هَادِئُونَ جِدًّا.	مستأجرهای جدید آدم‌های خیلی آرامی‌اند.
+depozito	Taşınırken depozitomu geri aldım.	I got my deposit back when I moved out.	Gava min bar kir, depozîtoya xwe paşve stand.	کاتێک گواستمەوە بارمتەکەمم وەرگرتەوە.	اسْتَرْدَدْتُ تَأْمِينِي عِنْدَمَا انْتَقَلْتُ.	موقع اسباب‌کشی ودیعه‌ام را پس گرفتم.
+ısıtma	Bu evin ısıtması doğalgazla.	This house is heated with natural gas.	Germkirina vê malê bi gazê ye.	گەرمکردنەوەی ئەم ماڵە بە غازە.	تَدْفِئَةُ هَذَا الْبَيْتِ بِالْغَازِ الطَّبِيعِيِّ.	گرمایش این خانه با گاز است.
+asansör	Asansörde mahsur kaldık.	We got stuck in the lift.	Em di asansorê de asê man.	لە ئاسانسۆرەکەدا گیرمان خوارد.	عَلِقْنَا فِي الْمِصْعَدِ.	در آسانسور گیر کردیم.
+kat	Kaçıncı katta oturuyorsunuz?	Which floor do you live on?	Hûn li qata çendan dimînin?	لە نهۆمی چەندەم دەژین؟	فِي أَيِّ طَابِقٍ تَسْكُنُونَ؟	در طبقهٔ چندم زندگی می‌کنید؟
+aidat	Bu binanın aidatı çok yüksek.	The service charge for this building is very high.	Aîdata vê avahiyê pir bilind e.	کرێی خزمەتگوزاری ئەم بینایە زۆر بەرزە.	رُسُومُ صِيَانَةِ هَذَا الْمَبْنَى مُرْتَفِعَةٌ جِدًّا.	شارژ این ساختمان خیلی بالاست.
+tadilat	Mutfakta tadilat yapıyoruz.	We're renovating the kitchen.	Em metbexê nûjen dikin.	چێشتخانەکە نۆژەن دەکەینەوە.	نُرَمِّمُ الْمَطْبَخَ.	آشپزخانه را بازسازی می‌کنیم.
+eşya	Bütün eşyalarımızı bir kamyona yükledik.	We loaded all our belongings onto a lorry.	Me hemû tişt û miştên xwe li kamyonekê bar kirin.	هەموو کەلوپەلەکانمان خستە ناو بارهەڵگرێک.	حَمَّلْنَا كُلَّ أَثَاثِنَا فِي شَاحِنَةٍ.	همهٔ وسایلمان را در یک کامیون بار کردیم.
+musluk	Musluğu kapatmayı unutma.	Don't forget to turn off the tap.	Girtina lûleyê ji bîr neke.	داخستنی بۆڕی ئاوەکە لەبیر مەکە.	لَا تَنْسَ إِغْلَاقَ الصُّنْبُورِ.	بستن شیر آب را فراموش نکن.
+priz	Telefonu prize tak.	Plug the phone into the socket.	Telefonê bi prîzê ve girê bide.	مۆبایلەکە بخە سەر پریزەکە.	صِلِ الْهَاتِفَ بِالْمَقْبِسِ.	گوشی را به پریز بزن.
+müstakil ev	Bahçeli müstakil bir ev istiyoruz.	We want a detached house with a garden.	Em xaniyekî serbixwe yê bi baxçe dixwazin.	ماڵێکی سەربەخۆی باخچەدارمان دەوێت.	نُرِيدُ بَيْتًا مُسْتَقِلًّا بِحَدِيقَةٍ.	یک خانهٔ ویلایی با باغچه می‌خواهیم.
+eşyalı	Öğrenciler için eşyalı odalar var.	There are furnished rooms for students.	Ji bo xwendekaran odeyên bi tişt û mişt hene.	ژووری کەلوپەلدار بۆ قوتابیان هەیە.	تُوجَدُ غُرَفٌ مَفْرُوشَةٌ لِلطُّلَّابِ.	برای دانشجوها اتاق‌های مبله هست.
+nemli	Bodrum nemli ve karanlık.	The basement is damp and dark.	Jêrzemîn nemdar û tarî ye.	ژێرزەمینەکە شێدار و تاریکە.	الْقَبْوُ رَطْبٌ وَمُظْلِمٌ.	زیرزمین نمور و تاریک است.
+ferah	Salon çok ferah.	The living room is very spacious.	Odeya rûniştinê pir fireh û ronî ye.	ژووری دانیشتنەکە زۆر فراوانە.	غُرْفَةُ الْجُلُوسِ فَسِيحَةٌ جِدًّا.	اتاق نشیمن خیلی دلباز است.
+kiralamak	Tatil için bir araba kiraladık.	We rented a car for the holiday.	Me ji bo betlaneyê erebeyek bi kirê girt.	بۆ پشوو ئۆتۆمبێلێکمان بەکرێ گرت.	اسْتَأْجَرْنَا سَيَّارَةً لِلْعُطْلَةِ.	برای تعطیلات یک ماشین اجاره کردیم.
+kiraya vermek	Üst kattaki daireyi kiraya verdik.	We let the flat upstairs.	Me xaniyê qata jor bi kirê da.	شوقەی نهۆمی سەرەوەمان بەکرێ دا.	أَجَّرْنَا الشَّقَّةَ فِي الطَّابِقِ الْعُلْوِيِّ.	آپارتمان طبقهٔ بالا را اجاره دادیم.
+yerleşmek	Yeni şehre kolayca yerleştik.	We settled into the new city easily.	Em bi hêsanî li bajarê nû bi cih bûn.	بە ئاسانی لە شارە نوێیەکەدا نیشتەجێ بووین.	اسْتَقْرَرْنَا فِي الْمَدِينَةِ الْجَدِيدَةِ بِسُهُولَةٍ.	به‌راحتی در شهر جدید ساکن شدیم.
+evden çıkmak (taşınma)	Ay sonunda evden çıkmamız lazım.	We have to move out at the end of the month.	Divê em dawiya mehê ji malê bar bikin.	دەبێت کۆتایی مانگ ماڵەکە چۆڵ بکەین.	يَجِبُ أَنْ نُخْلِيَ الْبَيْتَ فِي نِهَايَةِ الشَّهْرِ.	باید آخر ماه خانه را تخلیه کنیم.

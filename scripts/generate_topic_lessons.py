@@ -267,6 +267,9 @@ ANCHOR = {
     'environment': 'b1.u11', 'media': 'b1.u17', 'society': 'b1.u7', 'education': 'b1.u15', 'money': 'b1.u28',
     'life': 'b1.u24', 'culture': 'b1.u25', 'opinions': 'b1.u4', 'lifestyle': 'b1.u9', 'crime': 'b1.u2',
     'science': 'b1.u15',
+    'services': 'a2.u7', 'actions': 'a1.u8', 'materials': 'a1.u10', 'village': 'a1.u9', 'geography': 'a1.u12',
+    'quantities': 'a1.u3', 'problems': 'b1.u8', 'housing': 'b1.u6', 'hospital': 'b1.u9', 'digital': 'b1.u10',
+    'economy': 'b1.u28', 'abstract': 'b1.u4', 'communication': 'b1.u18', 'driving': 'b1.u23',
 }
 
 

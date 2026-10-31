@@ -1,0 +1,21 @@
+# tr kelime	tr	en	kmr	ckb	ar	fa
+ehliyet	Ehliyetin yanında mı?	Do you have your driving licence with you?	Ehliyeta te bi te re ye?	مۆڵەتی شۆفێرییەکەت پێیە؟	هَلْ رُخْصَةُ الْقِيَادَةِ مَعَكَ؟	گواهینامه‌ات همراهت است؟
+trafik ışığı	Trafik ışığı yeşile döndü.	The traffic light turned green.	Ronahiya trafîkê bû kesk.	گڵۆپی هاتوچۆکە سەوز بوو.	تَحَوَّلَتْ إِشَارَةُ الْمُرُورِ إِلَى الْأَخْضَرِ.	چراغ راهنمایی سبز شد.
+kavşak	Kavşakta bir kaza oldu.	There was an accident at the junction.	Li xaçerê qezayek çêbû.	ڕووداوێک لە چوارڕێیانەکەدا ڕوویدا.	وَقَعَ حَادِثٌ عِنْدَ التَّقَاطُعِ.	سر تقاطع تصادفی شد.
+otopark	Otopark dolu, başka yer bulmalıyız.	The car park is full; we must find another place.	Parkîng tije ye, divê em cihekî din bibînin.	پارکینگەکە پڕە، دەبێت شوێنێکی تر بدۆزینەوە.	مَوْقِفُ السَّيَّارَاتِ مُمْتَلِئٌ، يَجِبُ أَنْ نَجِدَ مَكَانًا آخَرَ.	پارکینگ پر است؛ باید جای دیگری پیدا کنیم.
+otoyol	Otoyoldan gitmek daha hızlı.	Going by the motorway is faster.	Çûyîna bi otobanê bileztir e.	ڕۆیشتن بە ڕێگای خێرادا خێراترە.	السَّفَرُ عَلَى الطَّرِيقِ السَّرِيعِ أَسْرَعُ.	رفتن از آزادراه سریع‌تر است.
+hız	Şehirde hızını düşür.	Reduce your speed in town.	Li bajêr leza xwe kêm bike.	لە شاردا خێراییت کەم بکەرەوە.	خَفِّفْ سُرْعَتَكَ فِي الْمَدِينَةِ.	در شهر سرعتت را کم کن.
+lastik	Kışlık lastikleri taktırdık.	We had the winter tyres fitted.	Me lastîkên zivistanê dan danîn.	تایەی زستانەمان دانا.	رَكَّبْنَا الْإِطَارَاتِ الشَّتْوِيَّةَ.	لاستیک‌های زمستانی را عوض کردیم.
+direksiyon	İki elinle direksiyonu tut.	Hold the steering wheel with both hands.	Direksiyonê bi her du destan bigire.	سوکانەکە بە هەردوو دەست بگرە.	أَمْسِكِ الْمِقْوَدَ بِكِلْتَا يَدَيْكَ.	فرمان را با دو دست بگیر.
+fren	Freni zamanında bastım.	I braked in time.	Min fren di wextê xwe de da.	لە کاتی خۆیدا برێکم گرت.	ضَغَطْتُ عَلَى الْفَرَامِلِ فِي الْوَقْتِ الْمُنَاسِبِ.	به‌موقع ترمز گرفتم.
+emniyet kemeri	Çocuklar da emniyet kemeri takmalı.	Children must wear seat belts too.	Divê zarok jî kembera ewlehiyê girê bidin.	منداڵانیش دەبێت پشتێنی سەلامەتی ببەستن.	يَجِبُ أَنْ يَرْبِطَ الْأَطْفَالُ أَيْضًا حِزَامَ الْأَمَانِ.	بچه‌ها هم باید کمربند ایمنی ببندند.
+benzin istasyonu	Bir sonraki benzin istasyonunda duralım.	Let's stop at the next petrol station.	Werin em li stasyona benzînê ya bê rawestin.	با لە بەنزینخانەی داهاتوو بوەستین.	لِنَتَوَقَّفْ عِنْدَ مَحَطَّةِ الْوَقُودِ التَّالِيَةِ.	در پمپ بنزین بعدی توقف کنیم.
+tamirhane	Araba üç gündür tamirhanede.	The car has been at the garage for three days.	Erebe sê roj in li tamîrxaneyê ye.	ئۆتۆمبێلەکە سێ ڕۆژە لە گەراجە.	السَّيَّارَةُ فِي وَرْشَةِ التَّصْلِيحِ مُنْذُ ثَلَاثَةِ أَيَّامٍ.	ماشین سه روز است در تعمیرگاه است.
+yaya	Yayalara yol ver.	Give way to pedestrians.	Rê bide peyayan.	ڕێگا بدە بە ڕێبواران.	أَفْسِحِ الطَّرِيقَ لِلْمُشَاةِ.	به عابران پیاده راه بده.
+yaya geçidi	Yolu yaya geçidinden geç.	Cross the road at the zebra crossing.	Ji derbasgeha peyayan derbasî aliyê din bibe.	لە پەڕینەوەی ڕێبوارەوە بپەڕەوە.	اعْبُرِ الطَّرِيقَ مِنْ مَمَرِّ الْمُشَاةِ.	از خط عابر پیاده رد شو.
+park etmek	Buraya park edemezsin.	You can't park here.	Tu nikarî li vir park bikî.	ناتوانیت لێرە پارک بکەیت.	لَا يُمْكِنُكَ أَنْ تَرْكُنَ هُنَا.	اینجا نمی‌توانی پارک کنی.
+hızlanmak	Yokuşta biraz hızlan.	Speed up a little on the hill.	Li hevrazê hinekî lezê zêde bike.	لە سەرەولێژەکەدا کەمێک خێرا بکە.	زِدِ السُّرْعَةَ قَلِيلًا عَلَى الْمُرْتَفَعِ.	در سربالایی کمی سرعت بگیر.
+yavaşlamak	Okulun önünde yavaşla.	Slow down in front of the school.	Li ber dibistanê hêdî bibe.	لە بەردەم قوتابخانەکەدا هێواش بکەرەوە.	أَبْطِئْ أَمَامَ الْمَدْرَسَةِ.	جلوی مدرسه سرعتت را کم کن.
+sollamak	Virajda sollamak çok tehlikeli.	Overtaking on a bend is very dangerous.	Derbaskirin li çivanokê pir xeternak e.	تێپەڕاندن لە پێچدا زۆر مەترسیدارە.	التَّجَاوُزُ فِي الْمُنْعَطَفِ خَطِيرٌ جِدًّا.	سبقت گرفتن در پیچ خیلی خطرناک است.
+ceza yemek	Yanlış park ettiğim için ceza yedim.	I got a fine for parking in the wrong place.	Ji ber ku min şaş park kir, min ceza xwar.	لەبەر پارککردنی هەڵە غەرامە کرام.	غُرِّمْتُ لِأَنِّي رَكَنْتُ فِي مَكَانٍ خَاطِئٍ.	به خاطر پارک اشتباه جریمه شدم.
+çarpmak	Araba ağaca çarptı.	The car crashed into a tree.	Erebe li darê ket.	ئۆتۆمبێلەکە بەر دارەکە کەوت.	اصْطَدَمَتِ السَّيَّارَةُ بِشَجَرَةٍ.	ماشین به درخت خورد.

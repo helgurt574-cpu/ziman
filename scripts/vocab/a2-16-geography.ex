@@ -1,0 +1,18 @@
+# tr kelime	tr	en	kmr	ckb	ar	fa
+kuzey	Kışın kuzeyden soğuk rüzgârlar eser.	In winter cold winds blow from the north.	Zivistanê bayên sar ji bakur tên.	لە زستاندا بای سارد لە باکوورەوە هەڵدەکات.	تَهُبُّ رِيَاحٌ بَارِدَةٌ مِنَ الشَّمَالِ فِي الشِّتَاءِ.	زمستان بادهای سرد از شمال می‌وزد.
+güney	Güneyde hava daha sıcak.	It's warmer in the south.	Li başûr hewa germtir e.	لە باشوور هەوا گەرمترە.	الْجَوُّ أَدْفَأُ فِي الْجَنُوبِ.	در جنوب هوا گرم‌تر است.
+doğu	Şehrin doğusunda büyük bir park var.	There's a big park in the east of the city.	Li rojhilatê bajêr parkeke mezin heye.	لە ڕۆژهەڵاتی شارەکەدا پارکێکی گەورە هەیە.	فِي شَرْقِ الْمَدِينَةِ حَدِيقَةٌ كَبِيرَةٌ.	در شرق شهر یک پارک بزرگ هست.
+batı	Havalimanı şehrin batısında.	The airport is to the west of the city.	Balafirgeh li rojavayê bajêr e.	فڕۆکەخانەکە لە ڕۆژئاوای شارەکەیە.	الْمَطَارُ فِي غَرْبِ الْمَدِينَةِ.	فرودگاه در غرب شهر است.
+bölge	Bu bölgede çok yağmur yağar.	It rains a lot in this region.	Li vê herêmê gelek baran dibare.	لەم ناوچەیەدا بارانی زۆر دەبارێت.	تُمْطِرُ كَثِيرًا فِي هَذِهِ الْمِنْطَقَةِ.	در این منطقه باران زیادی می‌بارد.
+kıyı	Kıyı boyunca yürüdük.	We walked along the coast.	Em li ser qeraxê meşiyan.	بە درێژایی کەنارەکە پیاسەمان کرد.	مَشَيْنَا عَلَى طُولِ السَّاحِلِ.	در امتداد کرانه قدم زدیم.
+kıta	Dünyada yedi kıta var.	There are seven continents in the world.	Li dinyayê heft parzemîn hene.	جیهان حەوت کیشوەری هەیە.	فِي الْعَالَمِ سَبْعُ قَارَّاتٍ.	جهان هفت قاره دارد.
+il	Türkiye'de seksen bir il var.	Turkey has eighty-one provinces.	Li Tirkiyeyê heştê û yek parêzgeh hene.	تورکیا هەشتا و یەک پارێزگای هەیە.	فِي تُرْكِيَا إِحْدَى وَثَمَانُونَ مُحَافَظَةً.	ترکیه هشتاد و یک استان دارد.
+ilçe	Köyümüz bu ilçeye bağlı.	Our village belongs to this district.	Gundê me girêdayî vê navçeyê ye.	گوندەکەمان سەر بەم قەزایەیە.	قَرْيَتُنَا تَابِعَةٌ لِهَذَا الْقَضَاءِ.	روستای ما تابع این شهرستان است.
+yön	Rüzgârın yönü değişti.	The direction of the wind has changed.	Aliyê bayê guherî.	ئاراستەی باکە گۆڕا.	تَغَيَّرَ اتِّجَاهُ الرِّيحِ.	جهت باد عوض شد.
+merkez	Şehir merkezine otobüsle gidebilirsin.	You can go to the city centre by bus.	Tu dikarî bi otobûsê biçî navenda bajêr.	دەتوانیت بە پاس بچیت بۆ ناوەندی شار.	يُمْكِنُكَ الذَّهَابُ إِلَى مَرْكَزِ الْمَدِينَةِ بِالْحَافِلَةِ.	می‌توانی با اتوبوس به مرکز شهر بروی.
+körfez	Körfezde küçük tekneler var.	There are small boats in the bay.	Di kendavê de keştiyên biçûk hene.	بەلەمی بچووک لە کەنداوەکەدا هەیە.	فِي الْخَلِيجِ قَوَارِبُ صَغِيرَةٌ.	در خلیج قایق‌های کوچک هست.
+yüzölçümü	Bu ülkenin yüzölçümü çok büyük.	This country's area is very large.	Rûbera vî welatî pir mezin e.	ڕووبەری ئەم وڵاتە زۆر گەورەیە.	مِسَاحَةُ هَذَا الْبَلَدِ كَبِيرَةٌ جِدًّا.	مساحت این کشور خیلی بزرگ است.
+yer	Burası çok güzel bir yer.	This is a very beautiful place.	Ev cih pir xweşik e.	ئێرە شوێنێکی زۆر جوانە.	هَذَا مَكَانٌ جَمِيلٌ جِدًّا.	اینجا جای خیلی زیبایی است.
+uzaklık	Okulla ev arasındaki uzaklık ne kadar?	How far is it between the school and the house?	Dûrahiya di navbera dibistan û malê de çiqas e?	دووری نێوان قوتابخانە و ماڵ چەندە؟	مَا الْمَسَافَةُ بَيْنَ الْمَدْرَسَةِ وَالْبَيْتِ؟	فاصلهٔ مدرسه تا خانه چقدر است؟
+dağlık	Dağlık bölgelerde kış uzun sürer.	Winter lasts a long time in mountainous regions.	Li herêmên çiyayî zivistan dirêj dikişîne.	لە ناوچە شاخاوییەکاندا زستان درێژ دەخایەنێت.	يَطُولُ الشِّتَاءُ فِي الْمَنَاطِقِ الْجَبَلِيَّةِ.	در مناطق کوهستانی زمستان طولانی است.
+verimli	Nehir kenarındaki topraklar çok verimli.	The land by the river is very fertile.	Axa li qeraxa çem pir berdar e.	خاکی کەناری ڕووبارەکە زۆر بەپیتە.	الْأَرَاضِي عَلَى ضِفَّةِ النَّهْرِ خَصْبَةٌ جِدًّا.	زمین‌های کنار رودخانه خیلی حاصلخیزند.

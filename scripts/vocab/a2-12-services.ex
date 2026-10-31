@@ -1,0 +1,22 @@
+# tr kelime	tr	en	kmr	ckb	ar	fa
+mektup	Dedeme uzun bir mektup yazdım.	I wrote a long letter to my grandfather.	Min nameyeke dirêj ji bapîrê xwe re nivîsî.	نامەیەکی درێژم بۆ باپیرم نووسی.	كَتَبْتُ رِسَالَةً طَوِيلَةً لِجَدِّي.	نامهٔ بلندی برای پدربزرگم نوشتم.
+koli	Koli iki gün içinde gelecek.	The parcel will arrive within two days.	Pakêt dê di du rojan de bigihîje.	پاکەتەکە لە ماوەی دوو ڕۆژدا دەگات.	سَيَصِلُ الطَّرْدُ خِلَالَ يَوْمَيْنِ.	بسته ظرف دو روز می‌رسد.
+pul	Zarfın üstüne bir pul yapıştır.	Stick a stamp on the envelope.	Pûlekê li ser zerfê bizeliqîne.	پووڵێک بە زەرفەکەوە بنووسێنە.	الْصِقْ طَابَعًا عَلَى الظَّرْفِ.	یک تمبر روی پاکت بچسبان.
+zarf	Mektubu zarfa koydum.	I put the letter in the envelope.	Min name xist nav zerfê.	نامەکەم خستە ناو زەرفەکەوە.	وَضَعْتُ الرِّسَالَةَ فِي الظَّرْفِ.	نامه را در پاکت گذاشتم.
+adres	Yeni adresimi sana mesajla göndereceğim.	I'll send you my new address by message.	Ez ê navnîşana xwe ya nû bi peyamê ji te re bişînim.	ناونیشانە نوێیەکەمت بە پەیام بۆ دەنێرم.	سَأُرْسِلُ لَكَ عُنْوَانِي الْجَدِيدَ فِي رِسَالَةٍ.	نشانی جدیدم را با پیام برایت می‌فرستم.
+form	Bu formu nereye teslim etmeliyim?	Where should I hand in this form?	Divê ez vê formê bidim ku derê?	ئەم فۆڕمە بدەمە کوێ؟	أَيْنَ يَجِبُ أَنْ أُسَلِّمَ هَذِهِ الِاسْتِمَارَةَ؟	این فرم را کجا باید تحویل بدهم؟
+imza	Burada imzanız eksik.	Your signature is missing here.	Li vir îmzeya we kêm e.	واژۆکەتان لێرە نییە.	تَوْقِيعُكَ نَاقِصٌ هُنَا.	اینجا امضای شما کم است.
+kimlik kartı	Kimlik kartımı kaybettim, yenisini almam lazım.	I've lost my identity card; I need to get a new one.	Min nasnameya xwe winda kir, divê ya nû bistînim.	ناسنامەکەمم ون کرد، پێویستە نوێیەکی وەربگرم.	أَضَعْتُ بِطَاقَةَ هُوِيَّتِي، وَيَجِبُ أَنْ أَحْصُلَ عَلَى جَدِيدَةٍ.	کارت ملی‌ام را گم کردم؛ باید یکی جدید بگیرم.
+sıra (kuyruk)	Lütfen sıraya girin.	Please join the queue.	Ji kerema xwe bikevin rêzê.	تکایە بچنە ناو ڕیزەکەوە.	قِفُوا فِي الطَّابُورِ مِنْ فَضْلِكُمْ.	لطفاً در صف بایستید.
+telefon numarası	Telefon numaram değişti.	My phone number has changed.	Hejmara telefona min guherî.	ژمارەی تەلەفۆنەکەم گۆڕا.	تَغَيَّرَ رَقْمُ هَاتِفِي.	شمارهٔ تلفنم عوض شد.
+posta kodu	Posta kodunu bilmiyorum.	I don't know the postcode.	Ez koda postê nizanim.	کۆدی پۆستەکە نازانم.	لَا أَعْرِفُ الرَّمْزَ الْبَرِيدِيَّ.	کد پستی را نمی‌دانم.
+belge	Pasaport için hangi belgeler gerekli?	Which documents are needed for a passport?	Ji bo pasaportê kîjan belge pêwîst in?	بۆ پاسپۆرت چ بەڵگەنامەیەک پێویستە؟	مَا الْوَثَائِقُ الْمَطْلُوبَةُ لِجَوَازِ السَّفَرِ؟	برای گذرنامه چه مدارکی لازم است؟
+başvuru	Başvurunuz kabul edildi.	Your application has been accepted.	Serlêdana we hat qebûlkirin.	داواکارییەکەتان قبووڵ کرا.	قُبِلَ طَلَبُكَ.	درخواست شما پذیرفته شد.
+ücret	Hizmet ücreti on lira.	The service charge is ten lira.	Heqê xizmetê deh lîre ye.	تێچووی خزمەتگوزارییەکە دە لیرەیە.	رَسْمُ الْخِدْمَةِ عَشْرُ لِيرَاتٍ.	هزینهٔ خدمات ده لیر است.
+doldurmak (form)	Formu büyük harflerle doldurun.	Fill in the form in capital letters.	Formê bi tîpên mezin tije bikin.	فۆڕمەکە بە پیتی گەورە پڕ بکەنەوە.	امْلَأِ الِاسْتِمَارَةَ بِأَحْرُفٍ كَبِيرَةٍ.	فرم را با حروف بزرگ پر کنید.
+imzalamak	Sözleşmeyi imzalamadan önce oku.	Read the contract before you sign it.	Berî ku peymanê îmze bikî, wê bixwîne.	پێش واژۆکردنی گرێبەستەکە بیخوێنەوە.	اقْرَأِ الْعَقْدَ قَبْلَ أَنْ تُوَقِّعَهُ.	قبل از امضای قرارداد آن را بخوان.
+postalamak	Kartpostalı dün postaladım.	I posted the postcard yesterday.	Min kartpostal duh bi postê şand.	کارتەکەم دوێنێ بە پۆستە نارد.	أَرْسَلْتُ الْبِطَاقَةَ الْبَرِيدِيَّةَ بِالْبَرِيدِ أَمْسِ.	کارت‌پستال را دیروز پست کردم.
+teslim almak	Paketi kapıda teslim aldım.	I received the package at the door.	Min pakêt li ber derî wergirt.	پاکەتەکەم لە بەردەم دەرگا وەرگرت.	اسْتَلَمْتُ الطَّرْدَ عِنْدَ الْبَابِ.	بسته را دم در تحویل گرفتم.
+cevap vermek	Mesajıma hâlâ cevap vermedi.	She still hasn't answered my message.	Wê hîn bersiva peyama min nedaye.	هێشتا وەڵامی پەیامەکەمی نەداوەتەوە.	لَمْ تُجِبْ عَلَى رِسَالَتِي بَعْدُ.	هنوز به پیامم جواب نداده است.
+telefonu kapatmak	Konuşmayı bitirip telefonu kapattım.	I finished talking and hung up.	Min axaftin qedand û telefon girt.	قسەکەم تەواو کرد و تەلەفۆنەکەم داخست.	أَنْهَيْتُ الْكَلَامَ وَأَغْلَقْتُ الْخَطَّ.	صحبتم را تمام کردم و گوشی را گذاشتم.
+sıra beklemek	Bankada yarım saat sıra bekledim.	I waited in line at the bank for half an hour.	Ez li bankê nîv saetê di rêzê de mam.	لە بانکەکە نیو کاتژمێر لە ڕیزدا وەستام.	وَقَفْتُ فِي الطَّابُورِ فِي الْبَنْكِ نِصْفَ سَاعَةٍ.	در بانک نیم ساعت در صف ایستادم.

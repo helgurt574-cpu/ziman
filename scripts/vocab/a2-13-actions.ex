@@ -1,0 +1,21 @@
+# tr kelime	tr	en	kmr	ckb	ar	fa
+zıplamak	Kedi masanın üstüne zıpladı.	The cat jumped onto the table.	Pisîk baz da ser maseyê.	پشیلەکە بازی دایە سەر مێزەکە.	قَفَزَتِ الْقِطَّةُ عَلَى الطَّاوِلَةِ.	گربه روی میز پرید.
+düşmek	Buzda kaydım ve düştüm.	I slipped on the ice and fell.	Ez li ser qeşayê şemitîm û ketim.	لەسەر سەهۆڵەکە خلیسکام و کەوتم.	انْزَلَقْتُ عَلَى الْجَلِيدِ وَسَقَطْتُ.	روی یخ لیز خوردم و افتادم.
+itmek	Arabayı itmemiz lazım, çalışmıyor.	We need to push the car; it won't start.	Divê em erebeyê pal bidin, naxebite.	پێویستە ئۆتۆمبێلەکە پاڵ بنێین، کار ناکات.	يَجِبُ أَنْ نَدْفَعَ السَّيَّارَةَ، إِنَّهَا لَا تَعْمَلُ.	باید ماشین را هل بدهیم؛ روشن نمی‌شود.
+çekmek	Perdeyi çek, güneş gözüme geliyor.	Pull the curtain; the sun is in my eyes.	Perdeyê bikişîne, roj li çavê min dixe.	پەردەکە ڕابکێشە، خۆر دەدات لە چاوم.	اسْحَبِ السِّتَارَةَ، الشَّمْسُ فِي عَيْنِي.	پرده را بکش؛ آفتاب توی چشمم است.
+taşımak	Bavulları otele kadar taşıdık.	We carried the suitcases all the way to the hotel.	Me valîz heta otêlê hilgirtin.	جانتاکانمان تا ئوتێلەکە هەڵگرت.	حَمَلْنَا الْحَقَائِبَ حَتَّى الْفُنْدُقِ.	چمدان‌ها را تا هتل حمل کردیم.
+tutmak	Bebeği bir dakika tutar mısın?	Could you hold the baby for a minute?	Tu dikarî deqeyekê pitikê bigirî?	دەتوانیت خولەکێک کۆرپەکە ڕابگریت؟	هَلْ يُمْكِنُكَ أَنْ تُمْسِكَ الرَّضِيعَ دَقِيقَةً؟	می‌توانی یک دقیقه بچه را نگه داری؟
+kaldırmak	Bu taşı tek başıma kaldıramam.	I can't lift this stone on my own.	Ez nikarim vî kevirî bi tena serê xwe bilind bikim.	ناتوانم بە تەنیا ئەم بەردە بەرز بکەمەوە.	لَا أَسْتَطِيعُ رَفْعَ هَذَا الْحَجَرِ وَحْدِي.	نمی‌توانم این سنگ را به‌تنهایی بلند کنم.
+koymak	Anahtarları nereye koydun?	Where did you put the keys?	Te mifte danîn ku derê?	کلیلەکانت لە کوێ دانا؟	أَيْنَ وَضَعْتَ الْمَفَاتِيحَ؟	کلیدها را کجا گذاشتی؟
+dönmek	Dünya güneşin etrafında döner.	The earth turns around the sun.	Dinya li dora rojê dizivire.	زەوی بە دەوری خۆردا دەسووڕێتەوە.	تَدُورُ الْأَرْضُ حَوْلَ الشَّمْسِ.	زمین به دور خورشید می‌چرخد.
+dokunmak	Lütfen tablolara dokunmayın.	Please don't touch the paintings.	Ji kerema xwe dest li tabloyan nedin.	تکایە دەست لە تابلۆکان مەدەن.	مِنْ فَضْلِكُمْ لَا تَلْمِسُوا اللَّوْحَاتِ.	لطفاً به تابلوها دست نزنید.
+göstermek	Bana yolu gösterir misiniz?	Could you show me the way?	Hûn dikarin rê nîşanî min bidin?	دەتوانن ڕێگاکەم پیشان بدەن؟	هَلْ يُمْكِنُكَ أَنْ تُرِيَنِي الطَّرِيقَ؟	می‌شود راه را به من نشان دهید؟
+saklamak	Çocuklar hediyeyi dolaba sakladı.	The children hid the present in the cupboard.	Zarokan diyarî di dolabê de veşart.	منداڵەکان دیارییەکەیان لە دۆڵابەکەدا شاردەوە.	خَبَّأَ الْأَطْفَالُ الْهَدِيَّةَ فِي الْخِزَانَةِ.	بچه‌ها هدیه را در کمد پنهان کردند.
+bulmak	Sonunda iyi bir iş buldum.	At last I've found a good job.	Di dawiyê de min karekî baş dît.	لە کۆتاییدا کارێکی باشم دۆزییەوە.	أَخِيرًا وَجَدْتُ عَمَلًا جَيِّدًا.	بالاخره یک کار خوب پیدا کردم.
+kaybetmek (eşya)	Otobüste şemsiyemi kaybettim.	I lost my umbrella on the bus.	Min sîwana xwe di otobûsê de winda kir.	چەترەکەمم لە پاسەکەدا ون کرد.	أَضَعْتُ مِظَلَّتِي فِي الْحَافِلَةِ.	چترم را در اتوبوس گم کردم.
+eğilmek	Eğil ve topu al.	Bend down and pick up the ball.	Xwe xwar bike û gogê hilîne.	بچەمێوە و تۆپەکە هەڵبگرە.	انْحَنِ وَالْتَقِطِ الْكُرَةَ.	خم شو و توپ را بردار.
+bırakmak	Elimi bırakma, karanlık.	Don't let go of my hand; it's dark.	Destê min bernede, tarî ye.	دەستم بەرمەدە، تاریکە.	لَا تَتْرُكْ يَدِي، الْمَكَانُ مُظْلِمٌ.	دستم را رها نکن؛ تاریک است.
+kırmak	Futbol oynarken pencereyi kırdılar.	They broke the window while playing football.	Gava futbol dilîstin, pencere şikandin.	کاتێک تۆپی پێیان یاری دەکرد پەنجەرەکەیان شکاند.	كَسَرُوا النَّافِذَةَ وَهُمْ يَلْعَبُونَ كُرَةَ الْقَدَمِ.	موقع فوتبال پنجره را شکستند.
+bağlamak	Köpeği ağaca bağladım.	I tied the dog to the tree.	Min kûçik bi darê ve girê da.	سەگەکەم بە دارەکەوە بەست.	رَبَطْتُ الْكَلْبَ بِالشَّجَرَةِ.	سگ را به درخت بستم.
+çizmek	Kızım evimizin resmini çizdi.	My daughter drew a picture of our house.	Keça min wêneyê mala me xêz kir.	کچەکەم وێنەی ماڵەکەمانی کێشا.	رَسَمَتِ ابْنَتِي صُورَةً لِبَيْتِنَا.	دخترم نقاشی خانه‌مان را کشید.
+sallamak	Tren hareket ederken el salladık.	We waved as the train pulled out.	Gava trên dikeve rê, me dest hejandin.	کاتێک شەمەندەفەرەکە کەوتە ڕێ دەستمان ڕاوەشاند.	لَوَّحْنَا بِأَيْدِينَا عِنْدَمَا انْطَلَقَ الْقِطَارُ.	وقتی قطار راه افتاد دست تکان دادیم.

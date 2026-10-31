@@ -1,0 +1,20 @@
+# tr kelime	tr	en	kmr	ckb	ar	fa
+konuşma	Telefondaki konuşma çok uzun sürdü.	The phone conversation went on for a long time.	Axaftina li ser telefonê pir dirêj kişand.	گفتوگۆی تەلەفۆنەکە زۆر درێژەی کێشا.	اسْتَمَرَّتِ الْمُحَادَثَةُ الْهَاتِفِيَّةُ وَقْتًا طَوِيلًا.	گفتگوی تلفنی خیلی طول کشید.
+ses	Sesin çok güzel, şarkı söyle!	Your voice is beautiful; sing!	Dengê te pir xweş e, stranekê bibêje!	دەنگت زۆر جوانە، گۆرانییەک بڵێ!	صَوْتُكَ جَمِيلٌ جِدًّا، غَنِّ!	صدایت خیلی قشنگ است؛ آواز بخوان!
+tavsiye	Senden bir tavsiye istiyorum.	I'd like some advice from you.	Ez ji te şîretekê dixwazim.	ئامۆژگارییەکم لێت دەوێت.	أُرِيدُ مِنْكَ نَصِيحَةً.	از تو نصیحتی می‌خواهم.
+net	Cevabın net değil, tekrar anlat.	Your answer isn't clear; explain again.	Bersiva te ne zelal e, dîsa vebêje.	وەڵامەکەت ڕوون نییە، دووبارە ڕوونی بکەرەوە.	جَوَابُكَ غَيْرُ وَاضِحٍ، اشْرَحْ مَرَّةً أُخْرَى.	جوابت واضح نیست؛ دوباره توضیح بده.
+açıklamak	Bana durumu açıklar mısın?	Can you explain the situation to me?	Tu dikarî rewşê ji min re rave bikî?	دەتوانیت دۆخەکەم بۆ ڕوون بکەیتەوە؟	هَلْ يُمْكِنُكَ أَنْ تَشْرَحَ لِي الْوَضْعَ؟	می‌توانی وضعیت را برایم توضیح دهی؟
+tarif etmek	Hırsızı polise tarif ettim.	I described the thief to the police.	Min diz ji polîsan re wesif kir.	دزەکەم بۆ پۆلیس وەسف کرد.	وَصَفْتُ اللِّصَّ لِلشُّرْطَةِ.	دزد را برای پلیس توصیف کردم.
+söz vermek	Bana yardım edeceğine söz verdi.	He promised he would help me.	Wî soz da ku alîkariya min bike.	بەڵێنی دا یارمەتیم بدات.	وَعَدَنِي بِأَنْ يُسَاعِدَنِي.	قول داد به من کمک کند.
+uyarmak	Doktor beni sigara konusunda uyardı.	The doctor warned me about smoking.	Bijîşk ez li ser cixareyê hişyar kirim.	پزیشکەکە سەبارەت بە جگەرە ئاگاداری کردمەوە.	حَذَّرَنِي الطَّبِيبُ مِنَ التَّدْخِينِ.	دکتر دربارهٔ سیگار به من هشدار داد.
+önermek	Bu akşam sinemaya gitmeyi önerdim.	I suggested going to the cinema this evening.	Min pêşniyar kir ku em vê êvarê biçin sînemayê.	پێشنیارم کرد ئەم ئێوارەیە بچین بۆ سینەما.	اقْتَرَحْتُ أَنْ نَذْهَبَ إِلَى السِّينَمَا هَذَا الْمَسَاءَ.	پیشنهاد دادم امشب به سینما برویم.
+teşekkür etmek	Öğretmene teşekkür etmeyi unutma.	Don't forget to thank the teacher.	Spaskirina mamoste ji bîr neke.	سوپاسکردنی مامۆستاکە لەبیر مەکە.	لَا تَنْسَ أَنْ تَشْكُرَ الْمُعَلِّمَ.	تشکر از معلم را فراموش نکن.
+rica etmek	Sizden bir şey rica edebilir miyim?	May I ask you a favour?	Ez dikarim tiştekî ji we rica bikim?	دەتوانم تکایەکتان لێ بکەم؟	هَلْ يُمْكِنُنِي أَنْ أَرْجُوَ مِنْكَ شَيْئًا؟	می‌توانم از شما خواهشی بکنم؟
+anlaşmak	Fiyatta anlaştık.	We agreed on the price.	Em li ser bihayê li hev kirin.	لەسەر نرخەکە ڕێککەوتین.	اتَّفَقْنَا عَلَى السِّعْرِ.	سر قیمت توافق کردیم.
+bağırmak	Neden bana bağırıyorsun?	Why are you shouting at me?	Tu çima li min diqîrî?	بۆچی هاوارم لێ دەکەیت؟	لِمَاذَا تَصْرُخُ عَلَيَّ؟	چرا سر من داد می‌زنی؟
+fısıldamak	Kulağıma bir şey fısıldadı.	She whispered something in my ear.	Wê tiştek di guhê min de pistepist kir.	شتێکی بە چرپە بە گوێمدا وت.	هَمَسَتْ شَيْئًا فِي أُذُنِي.	چیزی در گوشم پچ‌پچ کرد.
+yalan söylemek	Yalan söyleme, doğruyu söyle.	Don't lie; tell the truth.	Derewan neke, rastiyê bibêje.	درۆ مەکە، ڕاستییەکە بڵێ.	لَا تَكْذِبْ، قُلِ الْحَقِيقَةَ.	دروغ نگو؛ راستش را بگو.
+selamlamak	Komşumuzu sokakta selamladım.	I greeted our neighbour in the street.	Min li kolanê silav da cîranê xwe.	لە شەقامەکەدا سڵاوم لە دراوسێکەمان کرد.	حَيَّيْتُ جَارَنَا فِي الشَّارِعِ.	در خیابان به همسایه‌مان سلام کردم.
+bahsetmek	Bana yeni işinden bahsetti.	He told me about his new job.	Wî behsa karê xwe yê nû ji min re kir.	باسی کارە نوێیەکەی بۆ کردم.	حَدَّثَنِي عَنْ عَمَلِهِ الْجَدِيدِ.	از کار جدیدش برایم گفت.
+çevirmek (dil)	Bu kitabı Farsçaya kim çevirdi?	Who translated this book into Persian?	Kê ev pirtûk wergerand farisî?	کێ ئەم کتێبەی وەرگێڕایە سەر فارسی؟	مَنْ تَرْجَمَ هَذَا الْكِتَابَ إِلَى الْفَارِسِيَّةِ؟	چه کسی این کتاب را به فارسی ترجمه کرد؟
+sözünü kesmek	Sözünüzü kestiğim için özür dilerim.	Sorry for interrupting you.	Ji ber ku min gotina we birî, lêborînê dixwazim.	ببورن کە قسەکەتانم پێبڕی.	آسِفٌ لِأَنِّي قَاطَعْتُكَ.	ببخشید که وسط حرفتان پریدم.

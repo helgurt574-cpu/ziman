@@ -1,0 +1,804 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-fa.b1.vt-driving.l2",
+ "courseId": "ckb-fa",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "ckb": "ئۆتۆمبێل و هاتوچۆ 2"
+ },
+ "objective": {
+  "ckb": "ناسین، بیستن و نووسینی 8 وشەی فارسی دەربارەی ئۆتۆمبێل و هاتوچۆ: عابر پیاده, خط عابر پیاده, پارک کردن, سرعت گرفتن, سرعت کم کردن, سبقت گرفتن, جریمه شدن, تصادف کردن."
+ },
+ "outcomes": [
+  {
+   "ckb": "واتای ئەم وشانە دەزانم."
+  },
+  {
+   "ckb": "کاتێک دەیانبیستم، وشەکان دەناسمەوە."
+  },
+  {
+   "ckb": "دەتوانم وشەکان بە فارسی بنووسم."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "ckb-fa.b1.vt-driving.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.pedestrian",
+  "fa.v.zebra-crossing",
+  "fa.v.to-park",
+  "fa.v.to-speed-up",
+  "fa.v.to-slow-down",
+  "fa.v.to-overtake",
+  "fa.v.to-get-a-fine",
+  "fa.v.to-crash-into"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "وشە نوێیەکان بە دەنگی بەرز دووبارە بکەرەوە و بیانخەرە ناو کارتەکانی دووبارەکردنەوە."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "وشە نوێیەکان"
+   },
+   "paragraphs": [
+    {
+     "ckb": "لەم وانەیەدا 8 وشە دەربارەی ئۆتۆمبێل و هاتوچۆ هەیە. گوێ لە هەر وشەیەک بگرە و بە دەنگی بەرز دووبارەی بکەرەوە."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.pedestrian"
+    },
+    {
+     "entryId": "fa.v.zebra-crossing"
+    },
+    {
+     "entryId": "fa.v.to-park"
+    },
+    {
+     "entryId": "fa.v.to-speed-up"
+    },
+    {
+     "entryId": "fa.v.to-slow-down"
+    },
+    {
+     "entryId": "fa.v.to-overtake"
+    },
+    {
+     "entryId": "fa.v.to-get-a-fine"
+    },
+    {
+     "entryId": "fa.v.to-crash-into"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "ڕستەی نموونە"
+   },
+   "sentences": [
+    {
+     "id": "b1-vt-driving-l2.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "لاستیک ترکید؛ باید به نزدیک‌ترین تعمیرگاه برویم."
+      }
+     ],
+     "translations": {
+      "ckb": "تایەکە تەقی؛ دەبێت بچین بۆ نزیکترین گەراج."
+     }
+    },
+    {
+     "id": "b1-vt-driving-l2.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "ماشین را در پارکینگ پارک کردم."
+      }
+     ],
+     "translations": {
+      "ckb": "ئۆتۆمبێلەکەم لە پارکینگەکە پارک کرد."
+     }
+    },
+    {
+     "id": "b1-vt-driving-l2.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "به خاطر سرعت زیاد جریمه شد."
+      }
+     ],
+     "translations": {
+      "ckb": "لەبەر خێرا لێخوڕین غەرامە کرا."
+     }
+    },
+    {
+     "id": "b1-vt-driving-l2.s3",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "سر تقاطع سرعتت را کم کن و به راست نگاه کن."
+      }
+     ],
+     "translations": {
+      "ckb": "لە چوارڕێیانەکەدا هێواش بکەرەوە و سەیری لای ڕاست بکە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "word-sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "وشەکان لە ڕستەدا"
+   },
+   "sentences": [
+    {
+     "id": "b1-vt-driving-l2.w0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "به عابران پیاده راه بده."
+      }
+     ],
+     "translations": {
+      "ckb": "ڕێگا بدە بە ڕێبواران."
+     }
+    },
+    {
+     "id": "b1-vt-driving-l2.w1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "از خط عابر پیاده رد شو."
+      }
+     ],
+     "translations": {
+      "ckb": "لە پەڕینەوەی ڕێبوارەوە بپەڕەوە."
+     }
+    },
+    {
+     "id": "b1-vt-driving-l2.w2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "اینجا نمی‌توانی پارک کنی."
+      }
+     ],
+     "translations": {
+      "ckb": "ناتوانیت لێرە پارک بکەیت."
+     }
+    },
+    {
+     "id": "b1-vt-driving-l2.w3",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "در سربالایی کمی سرعت بگیر."
+      }
+     ],
+     "translations": {
+      "ckb": "لە سەرەولێژەکەدا کەمێک خێرا بکە."
+     }
+    },
+    {
+     "id": "b1-vt-driving-l2.w4",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "جلوی مدرسه سرعتت را کم کن."
+      }
+     ],
+     "translations": {
+      "ckb": "لە بەردەم قوتابخانەکەدا هێواش بکەرەوە."
+     }
+    },
+    {
+     "id": "b1-vt-driving-l2.w5",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "سبقت گرفتن در پیچ خیلی خطرناک است."
+      }
+     ],
+     "translations": {
+      "ckb": "تێپەڕاندن لە پێچدا زۆر مەترسیدارە."
+     }
+    },
+    {
+     "id": "b1-vt-driving-l2.w6",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "به خاطر پارک اشتباه جریمه شدم."
+      }
+     ],
+     "translations": {
+      "ckb": "لەبەر پارککردنی هەڵە غەرامە کرام."
+     }
+    },
+    {
+     "id": "b1-vt-driving-l2.w7",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "ماشین به درخت خورد."
+      }
+     ],
+     "translations": {
+      "ckb": "ئۆتۆمبێلەکە بەر دارەکە کەوت."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-driving-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "عابر پیاده",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عابر پیاده",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پمپ بنزین",
+       "lang": "fa",
+       "why": {
+        "ckb": "'پمپ بنزین' = بەنزینخانە"
+       }
+      },
+      {
+       "id": "c",
+       "text": "چراغ راهنمایی",
+       "lang": "fa",
+       "why": {
+        "ckb": "'چراغ راهنمایی' = گڵۆپی هاتوچۆ"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "عابر پیاده = ڕێبوار"
+     }
+    },
+    {
+     "id": "b1-vt-driving-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "تصادف کردن",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تصادف کردن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سرعت کم کردن",
+       "lang": "fa",
+       "why": {
+        "ckb": "'سرعت کم کردن' = هێواش کردنەوە"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سبقت گرفتن",
+       "lang": "fa",
+       "why": {
+        "ckb": "'سبقت گرفتن' = تێپەڕاندن"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "تصادف کردن = پێکدادان"
+     }
+    },
+    {
+     "id": "b1-vt-driving-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "سرعت گرفتن",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سرعت گرفتن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "تصادف کردن",
+       "lang": "fa",
+       "why": {
+        "ckb": "'تصادف کردن' = پێکدادان"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سرعت کم کردن",
+       "lang": "fa",
+       "why": {
+        "ckb": "'سرعت کم کردن' = هێواش کردنەوە"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "سرعت گرفتن = خێرا کردن"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-driving-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "پارک کردن",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ckb": "'پارک کردن' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پارک کردن",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "پێکدادان",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'تصادف کردن'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "غەرامە کران",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'جریمه شدن'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "پارک کردن = پارک کردن"
+     }
+    },
+    {
+     "id": "b1-vt-driving-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "سرعت کم کردن",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ckb": "'سرعت کم کردن' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هێواش کردنەوە",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "پارک کردن",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'پارک کردن'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "غەرامە کران",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'جریمه شدن'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "سرعت کم کردن = هێواش کردنەوە"
+     }
+    },
+    {
+     "id": "b1-vt-driving-l2.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "ckb": "'هێواش کردنەوە' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سرعت کم کردن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "جریمه شدن",
+       "lang": "fa",
+       "why": {
+        "ckb": "'جریمه شدن' = غەرامە کران"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تصادف کردن",
+       "lang": "fa",
+       "why": {
+        "ckb": "'تصادف کردن' = پێکدادان"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "سرعت کم کردن = هێواش کردنەوە"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "وشەکان یەک بە یەک بە دەنگی بەرز بڵێ و دەنگی خۆت تۆمار بکە."
+   },
+   "prompts": [
+    {
+     "text": "عابر پیاده, خط عابر پیاده, پارک کردن, سرعت گرفتن, سرعت کم کردن, سبقت گرفتن",
+     "lang": "fa",
+     "translation": {
+      "ckb": "ڕێبوار, پەڕینەوەی ڕێبوار, پارک کردن, خێرا کردن, هێواش کردنەوە, تێپەڕاندن"
+     }
+    },
+    {
+     "text": "جریمه شدن, تصادف کردن",
+     "lang": "fa",
+     "translation": {
+      "ckb": "غەرامە کران, پێکدادان"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "سۆرانی → فارسی"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-driving-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'تێپەڕاندن' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سبقت گرفتن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سرعت کم کردن",
+       "lang": "fa",
+       "why": {
+        "ckb": "'سرعت کم کردن' = هێواش کردنەوە"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پارک کردن",
+       "lang": "fa",
+       "why": {
+        "ckb": "'پارک کردن' = پارک کردن"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "سبقت گرفتن = تێپەڕاندن"
+     }
+    },
+    {
+     "id": "b1-vt-driving-l2.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'غەرامە کران' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "جریمه شدن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پارک کردن",
+       "lang": "fa",
+       "why": {
+        "ckb": "'پارک کردن' = پارک کردن"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تصادف کردن",
+       "lang": "fa",
+       "why": {
+        "ckb": "'تصادف کردن' = پێکدادان"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "جریمه شدن = غەرامە کران"
+     }
+    },
+    {
+     "id": "b1-vt-driving-l2.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'پەڕینەوەی ڕێبوار' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خط عابر پیاده",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پارکینگ",
+       "lang": "fa",
+       "why": {
+        "ckb": "'پارکینگ' = پارکینگ"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ترمز",
+       "lang": "fa",
+       "why": {
+        "ckb": "'ترمز' = برێک"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "خط عابر پیاده = پەڕینەوەی ڕێبوار"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "فارسی → سۆرانی"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-driving-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "جووت بکە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "عابر پیاده",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "ڕێبوار",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "تصادف کردن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "پێکدادان",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "سرعت گرفتن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "خێرا کردن",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "پارک کردن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "پارک کردن",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "سرعت کم کردن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "هێواش کردنەوە",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "عابر پیاده = ڕێبوار; تصادف کردن = پێکدادان; سرعت گرفتن = خێرا کردن; پارک کردن = پارک کردن; سرعت کم کردن = هێواش کردنەوە"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-driving-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "'ڕێبوار' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عابر پیاده",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "گواهینامه",
+       "lang": "fa",
+       "why": {
+        "ckb": "'گواهینامه' = مۆڵەتی شۆفێری"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پمپ بنزین",
+       "lang": "fa",
+       "why": {
+        "ckb": "'پمپ بنزین' = بەنزینخانە"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "عابر پیاده = ڕێبوار"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە"
+   },
+   "points": [
+    {
+     "ckb": "وشە نوێیەکان: عابر پیاده, خط عابر پیاده, پارک کردن, سرعت گرفتن, سرعت کم کردن, سبقت گرفتن, جریمه شدن, تصادف کردن"
+    },
+    {
+     "ckb": "بەردەوام بە لە کارتەکانی دووبارەکردنەوەدا."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "وانەی وشە لە لیستی بابەتەکانەوە (scripts/vocab) دروستکراوە؛ واتا و ڕستەکان دەبێت قسەکەرێکی زگماک پێیاندا بچێتەوە."
+ }
+}
