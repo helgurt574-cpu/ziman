@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a1.vt-colours.l1",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Colours 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Arabic words about colours: لَوْن, أَحْمَر, بُرْتُقَالِيّ, أَصْفَر, أَخْضَر, أَزْرَق, كُحْلِيّ, بَنَفْسَجِيّ, وَرْدِيّ, بُنِّيّ, أَسْوَد, أَبْيَض."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Arabic."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ar.a1.tbu2.l10"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.v.colour",
+  "ar.ahmar",
+  "ar.v.orange",
+  "ar.asfar",
+  "ar.akhdar",
+  "ar.azraq",
+  "ar.v.navy-blue",
+  "ar.v.purple",
+  "ar.v.pink",
+  "ar.v.brown",
+  "ar.aswad",
+  "ar.abyad"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about colours. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.v.colour"
+    },
+    {
+     "entryId": "ar.ahmar"
+    },
+    {
+     "entryId": "ar.v.orange"
+    },
+    {
+     "entryId": "ar.asfar"
+    },
+    {
+     "entryId": "ar.akhdar"
+    },
+    {
+     "entryId": "ar.azraq"
+    },
+    {
+     "entryId": "ar.v.navy-blue"
+    },
+    {
+     "entryId": "ar.v.purple"
+    },
+    {
+     "entryId": "ar.v.pink"
+    },
+    {
+     "entryId": "ar.v.brown"
+    },
+    {
+     "entryId": "ar.aswad"
+    },
+    {
+     "entryId": "ar.abyad"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-colours-l1.s0",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "لِقَوْسِ قُزَحَ سَبْعَةُ أَلْوَانٍ."
+      }
+     ],
+     "translations": {
+      "en": "The rainbow has seven colours."
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "السَّمَاءُ زَرْقَاءُ وَالْعُشْبُ أَخْضَرُ."
+      }
+     ],
+     "translations": {
+      "en": "The sky is blue and the grass is green."
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.s2",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "مَا لَوْنُكَ الْمُفَضَّلُ؟"
+      }
+     ],
+     "translations": {
+      "en": "What is your favourite colour?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-colours-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "كُحْلِيّ",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "كُحْلِيّ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أَسْوَد",
+       "lang": "ar",
+       "why": {
+        "en": "'أَسْوَد' = black"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَخْضَر",
+       "lang": "ar",
+       "why": {
+        "en": "'أَخْضَر' = green"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "كُحْلِيّ = navy blue"
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "أَحْمَر",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَحْمَر",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ذَهَبِيّ",
+       "lang": "ar",
+       "why": {
+        "en": "'ذَهَبِيّ' = golden"
+       }
+      },
+      {
+       "id": "c",
+       "text": "رَمَادِيّ",
+       "lang": "ar",
+       "why": {
+        "en": "'رَمَادِيّ' = grey"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "أَحْمَر = red"
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "بُرْتُقَالِيّ",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بُرْتُقَالِيّ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "فِضِّيّ",
+       "lang": "ar",
+       "why": {
+        "en": "'فِضِّيّ' = silver"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ذَهَبِيّ",
+       "lang": "ar",
+       "why": {
+        "en": "'ذَهَبِيّ' = golden"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بُرْتُقَالِيّ = orange"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-colours-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "أَزْرَق",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'أَزْرَق' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "blue",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "yellow",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'أَصْفَر'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "purple",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'بَنَفْسَجِيّ'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "أَزْرَق = blue"
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "بَنَفْسَجِيّ",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'بَنَفْسَجِيّ' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "purple",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "turquoise",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'فَيْرُوزِيّ'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "orange",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'بُرْتُقَالِيّ'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بَنَفْسَجِيّ = purple"
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'purple' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بَنَفْسَجِيّ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "وَرْدِيّ",
+       "lang": "ar",
+       "why": {
+        "en": "'وَرْدِيّ' = pink"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَخْضَر",
+       "lang": "ar",
+       "why": {
+        "en": "'أَخْضَر' = green"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بَنَفْسَجِيّ = purple"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "لَوْن, أَحْمَر, بُرْتُقَالِيّ, أَصْفَر, أَخْضَر, أَزْرَق",
+     "lang": "ar",
+     "translation": {
+      "en": "colour, red, orange, yellow, green, blue"
+     }
+    },
+    {
+     "text": "كُحْلِيّ, بَنَفْسَجِيّ, وَرْدِيّ, بُنِّيّ, أَسْوَد, أَبْيَض",
+     "lang": "ar",
+     "translation": {
+      "en": "navy blue, purple, pink, brown, black, white"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-colours-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'brown' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بُنِّيّ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بَنَفْسَجِيّ",
+       "lang": "ar",
+       "why": {
+        "en": "'بَنَفْسَجِيّ' = purple"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَزْرَق",
+       "lang": "ar",
+       "why": {
+        "en": "'أَزْرَق' = blue"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بُنِّيّ = brown"
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'pink' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "وَرْدِيّ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ذَهَبِيّ",
+       "lang": "ar",
+       "why": {
+        "en": "'ذَهَبِيّ' = golden"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَصْفَر",
+       "lang": "ar",
+       "why": {
+        "en": "'أَصْفَر' = yellow"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "وَرْدِيّ = pink"
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'yellow' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَصْفَر",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بَنَفْسَجِيّ",
+       "lang": "ar",
+       "why": {
+        "en": "'بَنَفْسَجِيّ' = purple"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بُرْتُقَالِيّ",
+       "lang": "ar",
+       "why": {
+        "en": "'بُرْتُقَالِيّ' = orange"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "أَصْفَر = yellow"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-colours-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "كُحْلِيّ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "navy blue",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "أَحْمَر",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "red",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "بُرْتُقَالِيّ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "orange",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "أَزْرَق",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "blue",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "بَنَفْسَجِيّ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "purple",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "كُحْلِيّ = navy blue; أَحْمَر = red; بُرْتُقَالِيّ = orange; أَزْرَق = blue; بَنَفْسَجِيّ = purple"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-colours-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "أَبْيَض",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'أَبْيَض' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "white",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "brown",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'بُنِّيّ'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "turquoise",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'فَيْرُوزِيّ'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "أَبْيَض = white"
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "أَخْضَر",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'أَخْضَر' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "green",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "dark (colour)",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'غَامِق'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "purple",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'بَنَفْسَجِيّ'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "أَخْضَر = green"
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'black' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَسْوَد",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أَزْرَق",
+       "lang": "ar",
+       "why": {
+        "en": "'أَزْرَق' = blue"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَصْفَر",
+       "lang": "ar",
+       "why": {
+        "en": "'أَصْفَر' = yellow"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "أَسْوَد = black"
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'colour' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "لَوْن",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بُرْتُقَالِيّ",
+       "lang": "ar",
+       "why": {
+        "en": "'بُرْتُقَالِيّ' = orange"
+       }
+      },
+      {
+       "id": "c",
+       "text": "كُحْلِيّ",
+       "lang": "ar",
+       "why": {
+        "en": "'كُحْلِيّ' = navy blue"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "لَوْن = colour"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: لَوْن, أَحْمَر, بُرْتُقَالِيّ, أَصْفَر, أَخْضَر, أَزْرَق, كُحْلِيّ, بَنَفْسَجِيّ, وَرْدِيّ, بُنِّيّ, أَسْوَد, أَبْيَض"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

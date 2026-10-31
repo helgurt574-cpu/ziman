@@ -95,7 +95,15 @@ func alert(text string) {
 }
 
 func openWindow(url string) {
-	if os.Getenv("ZIMAN_NO_OPEN") != "" || runtime.GOOS != "darwin" {
+	if os.Getenv("ZIMAN_NO_OPEN") != "" {
+		fmt.Println("Ziman:", url)
+		return
+	}
+	if runtime.GOOS == "linux" {
+		openWindowLinux(url)
+		return
+	}
+	if runtime.GOOS != "darwin" {
 		fmt.Println("Ziman:", url)
 		return
 	}
@@ -111,6 +119,32 @@ func openWindow(url string) {
 		}
 	}
 	_ = exec.Command("open", url).Run() // Safari ya da varsayılan tarayıcı
+}
+
+// Linux: WebKitGTK yoksa bu başlatıcı kullanılır. Chromium tabanlı bir tarayıcı varsa ayrı
+// uygulama penceresi (--app), yoksa varsayılan tarayıcı (xdg-open, ör. Firefox).
+func openWindowLinux(url string) {
+	dataHome := os.Getenv("XDG_DATA_HOME")
+	if dataHome == "" {
+		home, _ := os.UserHomeDir()
+		dataHome = filepath.Join(home, ".local", "share")
+	}
+	profile := filepath.Join(dataHome, "ziman", "browser")
+	for _, name := range []string{"chromium", "chromium-browser", "google-chrome", "google-chrome-stable", "microsoft-edge", "brave-browser"} {
+		if path, err := exec.LookPath(name); err == nil {
+			cmd := exec.Command(path, "--app="+url, "--user-data-dir="+profile, "--no-first-run", "--no-default-browser-check")
+			cmd.SysProcAttr = &syscall.SysProcAttr{Setsid: true}
+			if cmd.Start() == nil {
+				_ = cmd.Process.Release()
+				return
+			}
+		}
+	}
+	if path, err := exec.LookPath("xdg-open"); err == nil {
+		_ = exec.Command(path, url).Run()
+		return
+	}
+	fmt.Println("Ziman:", url)
 }
 
 // Ziman.app Uygulamalar klasörü dışından (ör. Masaüstü, İndirilenler) açıldıysa kendini

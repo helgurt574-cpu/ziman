@@ -1,0 +1,793 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-tr.a1.vt-jobs.l1",
+ "courseId": "kmr-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "kmr": "Pîşe 1"
+ },
+ "objective": {
+  "kmr": "Li ser pîşeyan 12 peyvên tirkî nas bike, guhdarî bike û binivîse: meslek, iş, doktor, hemşire, diş hekimi, eczacı, öğretmen, öğrenci, mühendis, avukat, hâkim, polis."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez wateya van peyvan dizanim."
+  },
+  {
+   "kmr": "Dema ez dibihîzim, ez peyvan nas dikim."
+  },
+  {
+   "kmr": "Ez dikarim peyvan bi tirkî binivîsim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "kmr-tr.a1.vt-colours.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.v.job-profession",
+  "tr.kz.is",
+  "tr.kz.doktor",
+  "tr.v.nurse",
+  "tr.v.dentist",
+  "tr.v.pharmacist",
+  "tr.ogretmen",
+  "tr.ogrenci",
+  "tr.v.engineer",
+  "tr.v.lawyer",
+  "tr.v.judge",
+  "tr.kz.polis"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû bi dengekî bilind dubare bike û li kartên dubarekirinê zêde bike."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Peyvên nû"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Di vê dersê de li ser pîşeyan 12 peyv hene. Guh bide her peyvê û bi dengekî bilind dubare bike."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyv"
+   },
+   "words": [
+    {
+     "entryId": "tr.v.job-profession"
+    },
+    {
+     "entryId": "tr.kz.is"
+    },
+    {
+     "entryId": "tr.kz.doktor"
+    },
+    {
+     "entryId": "tr.v.nurse"
+    },
+    {
+     "entryId": "tr.v.dentist"
+    },
+    {
+     "entryId": "tr.v.pharmacist"
+    },
+    {
+     "entryId": "tr.ogretmen"
+    },
+    {
+     "entryId": "tr.ogrenci"
+    },
+    {
+     "entryId": "tr.v.engineer"
+    },
+    {
+     "entryId": "tr.v.lawyer"
+    },
+    {
+     "entryId": "tr.v.judge"
+    },
+    {
+     "entryId": "tr.kz.polis"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Hevokên mînak"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-jobs-l1.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Annem hemşire, babam öğretmen."
+      }
+     ],
+     "translations": {
+      "kmr": "Diya min hemşîre ye, bavê min mamoste ye."
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ne iş yapıyorsun?"
+      }
+     ],
+     "translations": {
+      "kmr": "Tu çi karî dikî?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "mühendis",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "mühendis",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "şoför",
+       "lang": "tr",
+       "why": {
+        "kmr": "'şoför' = ajovan"
+       }
+      },
+      {
+       "id": "c",
+       "text": "bakkal",
+       "lang": "tr",
+       "why": {
+        "kmr": "'bakkal' = beqal"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "mühendis = endezyar"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "hemşire",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hemşire",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yazar",
+       "lang": "tr",
+       "why": {
+        "kmr": "'yazar' = nivîskar"
+       }
+      },
+      {
+       "id": "c",
+       "text": "temizlikçi",
+       "lang": "tr",
+       "why": {
+        "kmr": "'temizlikçi' = paqijker"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "hemşire = hemşîre"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "öğrenci",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "öğrenci",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "çoban",
+       "lang": "tr",
+       "why": {
+        "kmr": "'çoban' = şivan"
+       }
+      },
+      {
+       "id": "c",
+       "text": "hâkim",
+       "lang": "tr",
+       "why": {
+        "kmr": "'hâkim' = dadger"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "öğrenci = xwendekar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "doktor",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'doktor' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bijîşk",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "cotkar",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'çiftçi' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "garson",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'garson' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "doktor = bijîşk"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "öğretmen",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'öğretmen' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "mamoste",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "berber",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'berber' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "wênegir",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'fotoğrafçı' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "öğretmen = mamoste"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Bi tirkî binivîse: 'mamoste'"
+     },
+     "stimulus": {
+      "text": "mamoste",
+      "lang": "kmr"
+     },
+     "answers": [
+      "öğretmen"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ö",
+      "ğ"
+     ],
+     "explanation": {
+      "kmr": "öğretmen = mamoste"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Peyvan yek bi yek bi dengekî bilind bêje û xwe tomar bike."
+   },
+   "prompts": [
+    {
+     "text": "meslek, iş, doktor, hemşire, diş hekimi, eczacı",
+     "lang": "tr",
+     "translation": {
+      "kmr": "pîşe, kar, bijîşk, hemşîre, bijîşkê diranan, dermanfiroş"
+     }
+    },
+    {
+     "text": "öğretmen, öğrenci, mühendis, avukat, hâkim, polis",
+     "lang": "tr",
+     "translation": {
+      "kmr": "mamoste, xwendekar, endezyar, parêzer, dadger, polîs"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Kurmancî → tirkî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'bijîşkê diranan' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "diş hekimi",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "fotoğrafçı",
+       "lang": "tr",
+       "why": {
+        "kmr": "'fotoğrafçı' = wênegir"
+       }
+      },
+      {
+       "id": "c",
+       "text": "elektrikçi",
+       "lang": "tr",
+       "why": {
+        "kmr": "'elektrikçi' = elektrîkvan"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "diş hekimi = bijîşkê diranan"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'dermanfiroş' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "eczacı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yazar",
+       "lang": "tr",
+       "why": {
+        "kmr": "'yazar' = nivîskar"
+       }
+      },
+      {
+       "id": "c",
+       "text": "oyuncu",
+       "lang": "tr",
+       "why": {
+        "kmr": "'oyuncu' = lîstikvan"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "eczacı = dermanfiroş"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'pîşe' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "meslek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "hemşire",
+       "lang": "tr",
+       "why": {
+        "kmr": "'hemşire' = hemşîre"
+       }
+      },
+      {
+       "id": "c",
+       "text": "terzi",
+       "lang": "tr",
+       "why": {
+        "kmr": "'terzi' = terzî"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "meslek = pîşe"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "tirkî → kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "mühendis",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "endezyar",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "hemşire",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "hemşîre",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "öğrenci",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "xwendekar",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "doktor",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "bijîşk",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "öğretmen",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "mamoste",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "mühendis = endezyar; hemşire = hemşîre; öğrenci = xwendekar; doktor = bijîşk; öğretmen = mamoste"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "avukat",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'avukat' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "parêzer",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "bijîşk",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'doktor' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "terzî",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'terzi' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "avukat = parêzer"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "iş",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'iş' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kar",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "rojnamevan",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'gazeteci' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "tamîrkar",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'tamirci' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "iş = kar"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'dadger' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hâkim",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "balıkçı",
+       "lang": "tr",
+       "why": {
+        "kmr": "'balıkçı' = masîgir"
+       }
+      },
+      {
+       "id": "c",
+       "text": "bakkal",
+       "lang": "tr",
+       "why": {
+        "kmr": "'bakkal' = beqal"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "hâkim = dadger"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'polîs' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "polis",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yazar",
+       "lang": "tr",
+       "why": {
+        "kmr": "'yazar' = nivîskar"
+       }
+      },
+      {
+       "id": "c",
+       "text": "balıkçı",
+       "lang": "tr",
+       "why": {
+        "kmr": "'balıkçı' = masîgir"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "polis = polîs"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû: meslek, iş, doktor, hemşire, diş hekimi, eczacı, öğretmen, öğrenci, mühendis, avukat, hâkim, polis"
+    },
+    {
+     "kmr": "Bi kartên dubarekirinê re berdewam bike."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Dersa peyvan ji lîsteyên mijaran (scripts/vocab) hatiye çêkirin; wate û hevok divê ji aliyê axêverekî zimanê dayikê ve werin kontrolkirin."
+ }
+}

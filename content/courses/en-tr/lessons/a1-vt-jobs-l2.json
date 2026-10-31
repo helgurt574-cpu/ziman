@@ -1,0 +1,793 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.vt-jobs.l2",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Jobs 2"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Turkish words about jobs: asker, itfaiyeci, çiftçi, çoban, aşçı, garson, fırıncı, kasap, bakkal, satıcı, şoför, pilot."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Turkish."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-tr.a1.vt-jobs.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.v.soldier",
+  "tr.v.firefighter",
+  "tr.kz.ciftci",
+  "tr.v.shepherd",
+  "tr.a2.asci",
+  "tr.v.waiter",
+  "tr.kz.firinci",
+  "tr.v.butcher",
+  "tr.v.grocer",
+  "tr.v.seller",
+  "tr.a1.sofor",
+  "tr.v.pilot"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about jobs. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.v.soldier"
+    },
+    {
+     "entryId": "tr.v.firefighter"
+    },
+    {
+     "entryId": "tr.kz.ciftci"
+    },
+    {
+     "entryId": "tr.v.shepherd"
+    },
+    {
+     "entryId": "tr.a2.asci"
+    },
+    {
+     "entryId": "tr.v.waiter"
+    },
+    {
+     "entryId": "tr.kz.firinci"
+    },
+    {
+     "entryId": "tr.v.butcher"
+    },
+    {
+     "entryId": "tr.v.grocer"
+    },
+    {
+     "entryId": "tr.v.seller"
+    },
+    {
+     "entryId": "tr.a1.sofor"
+    },
+    {
+     "entryId": "tr.v.pilot"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-jobs-l2.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kardeşim hastanede doktor olarak çalışıyor."
+      }
+     ],
+     "translations": {
+      "en": "My brother works as a doctor at the hospital."
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Fırıncı her sabah ekmek pişirir."
+      }
+     ],
+     "translations": {
+      "en": "The baker bakes bread every morning."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "kasap",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kasap",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "garson",
+       "lang": "tr",
+       "why": {
+        "en": "'garson' = waiter"
+       }
+      },
+      {
+       "id": "c",
+       "text": "avukat",
+       "lang": "tr",
+       "why": {
+        "en": "'avukat' = lawyer"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kasap = butcher"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "fırıncı",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "fırıncı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "polis",
+       "lang": "tr",
+       "why": {
+        "en": "'polis' = police officer"
+       }
+      },
+      {
+       "id": "c",
+       "text": "çiftçi",
+       "lang": "tr",
+       "why": {
+        "en": "'çiftçi' = farmer"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "fırıncı = baker"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "pilot",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "pilot",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "inşaat ustası",
+       "lang": "tr",
+       "why": {
+        "en": "'inşaat ustası' = builder"
+       }
+      },
+      {
+       "id": "c",
+       "text": "garson",
+       "lang": "tr",
+       "why": {
+        "en": "'garson' = waiter"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "pilot = pilot"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "çoban",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'çoban' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "shepherd",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "nurse",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'hemşire'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "pilot",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'pilot'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "çoban = shepherd"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "şoför",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'şoför' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "driver",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "student",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'öğrenci'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "barber",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'berber'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "şoför = driver"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: 'driver'"
+     },
+     "stimulus": {
+      "text": "driver",
+      "lang": "en"
+     },
+     "answers": [
+      "şoför"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ö",
+      "ş"
+     ],
+     "explanation": {
+      "en": "şoför = driver"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "asker, itfaiyeci, çiftçi, çoban, aşçı, garson",
+     "lang": "tr",
+     "translation": {
+      "en": "soldier, firefighter, farmer, shepherd, cook, waiter"
+     }
+    },
+    {
+     "text": "fırıncı, kasap, bakkal, satıcı, şoför, pilot",
+     "lang": "tr",
+     "translation": {
+      "en": "baker, butcher, grocer, seller, driver, pilot"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'soldier' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "asker",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "terzi",
+       "lang": "tr",
+       "why": {
+        "en": "'terzi' = tailor"
+       }
+      },
+      {
+       "id": "c",
+       "text": "şoför",
+       "lang": "tr",
+       "why": {
+        "en": "'şoför' = driver"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "asker = soldier"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'seller' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "satıcı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "aşçı",
+       "lang": "tr",
+       "why": {
+        "en": "'aşçı' = cook"
+       }
+      },
+      {
+       "id": "c",
+       "text": "müdür",
+       "lang": "tr",
+       "why": {
+        "en": "'müdür' = manager"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "satıcı = seller"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'farmer' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "çiftçi",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "marangoz",
+       "lang": "tr",
+       "why": {
+        "en": "'marangoz' = carpenter"
+       }
+      },
+      {
+       "id": "c",
+       "text": "fotoğrafçı",
+       "lang": "tr",
+       "why": {
+        "en": "'fotoğrafçı' = photographer"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "çiftçi = farmer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "kasap",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "butcher",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "fırıncı",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "baker",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "pilot",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "pilot",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "çoban",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "shepherd",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "şoför",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "driver",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "kasap = butcher; fırıncı = baker; pilot = pilot; çoban = shepherd; şoför = driver"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l2.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "aşçı",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'aşçı' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cook",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "mechanic",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'tamirci'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "lawyer",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'avukat'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "aşçı = cook"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "garson",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'garson' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "waiter",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "baker",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'fırıncı'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "cleaner",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'temizlikçi'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "garson = waiter"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'grocer' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bakkal",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "inşaat ustası",
+       "lang": "tr",
+       "why": {
+        "en": "'inşaat ustası' = builder"
+       }
+      },
+      {
+       "id": "c",
+       "text": "temizlikçi",
+       "lang": "tr",
+       "why": {
+        "en": "'temizlikçi' = cleaner"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "bakkal = grocer"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'firefighter' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "itfaiyeci",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "şoför",
+       "lang": "tr",
+       "why": {
+        "en": "'şoför' = driver"
+       }
+      },
+      {
+       "id": "c",
+       "text": "çiftçi",
+       "lang": "tr",
+       "why": {
+        "en": "'çiftçi' = farmer"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "itfaiyeci = firefighter"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: asker, itfaiyeci, çiftçi, çoban, aşçı, garson, fırıncı, kasap, bakkal, satıcı, şoför, pilot"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

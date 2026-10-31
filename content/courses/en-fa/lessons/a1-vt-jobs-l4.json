@@ -1,0 +1,803 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a1.vt-jobs.l4",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Jobs 4"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Persian words about jobs: نویسنده, نقاش, نوازنده, بازیگر, عکاس, دانشمند, برنامه‌نویس, مترجم, نظافتچی, خانه‌دار, ماهیگیر, نامه‌رسان."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Persian."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-fa.a1.vt-jobs.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.writer",
+  "fa.v.painter",
+  "fa.v.musician",
+  "fa.v.actor",
+  "fa.v.photographer",
+  "fa.v.scientist",
+  "fa.v.programmer",
+  "fa.v.translator",
+  "fa.v.cleaner",
+  "fa.v.housewife",
+  "fa.v.fisherman",
+  "fa.v.postman"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about jobs. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.writer"
+    },
+    {
+     "entryId": "fa.v.painter"
+    },
+    {
+     "entryId": "fa.v.musician"
+    },
+    {
+     "entryId": "fa.v.actor"
+    },
+    {
+     "entryId": "fa.v.photographer"
+    },
+    {
+     "entryId": "fa.v.scientist"
+    },
+    {
+     "entryId": "fa.v.programmer"
+    },
+    {
+     "entryId": "fa.v.translator"
+    },
+    {
+     "entryId": "fa.v.cleaner"
+    },
+    {
+     "entryId": "fa.v.housewife"
+    },
+    {
+     "entryId": "fa.v.fisherman"
+    },
+    {
+     "entryId": "fa.v.postman"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-jobs-l4.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "خیاط برایم یک کت نو دوخت."
+      }
+     ],
+     "translations": {
+      "en": "The tailor made me a new jacket."
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l4.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "پلیس راه را به ما نشان داد."
+      }
+     ],
+     "translations": {
+      "en": "The police officer showed us the way."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l4.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "نامه‌رسان",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نامه‌رسان",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نظافتچی",
+       "lang": "fa",
+       "why": {
+        "en": "'نظافتچی' = cleaner"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پرستار",
+       "lang": "fa",
+       "why": {
+        "en": "'پرستار' = nurse"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نامه‌رسان = postman"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l4.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "دانشمند",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دانشمند",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نویسنده",
+       "lang": "fa",
+       "why": {
+        "en": "'نویسنده' = writer"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دندانپزشک",
+       "lang": "fa",
+       "why": {
+        "en": "'دندانپزشک' = dentist"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دانشمند = scientist"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l4.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "بازیگر",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بازیگر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "وکیل",
+       "lang": "fa",
+       "why": {
+        "en": "'وکیل' = lawyer"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پرستار",
+       "lang": "fa",
+       "why": {
+        "en": "'پرستار' = nurse"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بازیگر = actor"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l4.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "خانه‌دار",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'خانه‌دار' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "housewife",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "mechanic",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مکانیک'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "postman",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'نامه‌رسان'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خانه‌دار = housewife"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l4.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "ماهیگیر",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'ماهیگیر' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "fisherman",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "painter",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'نقاش'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "translator",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مترجم'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ماهیگیر = fisherman"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l4.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'fisherman' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ماهیگیر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "آتش‌نشان",
+       "lang": "fa",
+       "why": {
+        "en": "'آتش‌نشان' = firefighter"
+       }
+      },
+      {
+       "id": "c",
+       "text": "آشپز",
+       "lang": "fa",
+       "why": {
+        "en": "'آشپز' = cook"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ماهیگیر = fisherman"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "نویسنده, نقاش, نوازنده, بازیگر, عکاس, دانشمند",
+     "lang": "fa",
+     "translation": {
+      "en": "writer, painter, musician, actor, photographer, scientist"
+     }
+    },
+    {
+     "text": "برنامه‌نویس, مترجم, نظافتچی, خانه‌دار, ماهیگیر, نامه‌رسان",
+     "lang": "fa",
+     "translation": {
+      "en": "programmer, translator, cleaner, housewife, fisherman, postman"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l4.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'writer' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نویسنده",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "عکاس",
+       "lang": "fa",
+       "why": {
+        "en": "'عکاس' = photographer"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پیشخدمت",
+       "lang": "fa",
+       "why": {
+        "en": "'پیشخدمت' = waiter"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نویسنده = writer"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l4.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'photographer' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عکاس",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "آتش‌نشان",
+       "lang": "fa",
+       "why": {
+        "en": "'آتش‌نشان' = firefighter"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نانوا",
+       "lang": "fa",
+       "why": {
+        "en": "'نانوا' = baker"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "عکاس = photographer"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l4.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'musician' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نوازنده",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دانش‌آموز",
+       "lang": "fa",
+       "why": {
+        "en": "'دانش‌آموز' = student"
+       }
+      },
+      {
+       "id": "c",
+       "text": "داروساز",
+       "lang": "fa",
+       "why": {
+        "en": "'داروساز' = pharmacist"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نوازنده = musician"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l4.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "نامه‌رسان",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "postman",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دانشمند",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "scientist",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "بازیگر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "actor",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "خانه‌دار",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "housewife",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "ماهیگیر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "fisherman",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "نامه‌رسان = postman; دانشمند = scientist; بازیگر = actor; خانه‌دار = housewife; ماهیگیر = fisherman"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l4.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "برنامه‌نویس",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'برنامه‌نویس' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "programmer",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "shepherd",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'چوپان'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "accountant",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'حسابدار'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "برنامه‌نویس = programmer"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l4.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "نقاش",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'نقاش' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "painter",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "butcher",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'قصاب'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "dentist",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'دندانپزشک'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نقاش = painter"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l4.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'translator' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مترجم",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "وکیل",
+       "lang": "fa",
+       "why": {
+        "en": "'وکیل' = lawyer"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ماهیگیر",
+       "lang": "fa",
+       "why": {
+        "en": "'ماهیگیر' = fisherman"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مترجم = translator"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l4.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'cleaner' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نظافتچی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "بازیگر",
+       "lang": "fa",
+       "why": {
+        "en": "'بازیگر' = actor"
+       }
+      },
+      {
+       "id": "c",
+       "text": "چوپان",
+       "lang": "fa",
+       "why": {
+        "en": "'چوپان' = shepherd"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نظافتچی = cleaner"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: نویسنده, نقاش, نوازنده, بازیگر, عکاس, دانشمند, برنامه‌نویس, مترجم, نظافتچی, خانه‌دار, ماهیگیر, نامه‌رسان"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

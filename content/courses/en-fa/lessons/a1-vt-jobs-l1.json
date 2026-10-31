@@ -1,0 +1,803 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a1.vt-jobs.l1",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Jobs 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Persian words about jobs: شغل, کار, پزشک, پرستار, دندانپزشک, داروساز, معلم, دانش‌آموز, مهندس, وکیل, قاضی, پلیس."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Persian."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-fa.a1.vt-colours.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.job-profession",
+  "fa.ls.work",
+  "fa.v.doctor",
+  "fa.v.nurse",
+  "fa.v.dentist",
+  "fa.v.pharmacist",
+  "fa.moallem",
+  "fa.ls.student",
+  "fa.v.engineer",
+  "fa.v.lawyer",
+  "fa.v.judge",
+  "fa.b1.polis"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about jobs. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.job-profession"
+    },
+    {
+     "entryId": "fa.ls.work"
+    },
+    {
+     "entryId": "fa.v.doctor"
+    },
+    {
+     "entryId": "fa.v.nurse"
+    },
+    {
+     "entryId": "fa.v.dentist"
+    },
+    {
+     "entryId": "fa.v.pharmacist"
+    },
+    {
+     "entryId": "fa.moallem"
+    },
+    {
+     "entryId": "fa.ls.student"
+    },
+    {
+     "entryId": "fa.v.engineer"
+    },
+    {
+     "entryId": "fa.v.lawyer"
+    },
+    {
+     "entryId": "fa.v.judge"
+    },
+    {
+     "entryId": "fa.b1.polis"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-jobs-l1.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "مادرم پرستار است و پدرم معلم."
+      }
+     ],
+     "translations": {
+      "en": "My mother is a nurse and my father is a teacher."
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "شغلت چیست؟"
+      }
+     ],
+     "translations": {
+      "en": "What do you do for a living?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "داروساز",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "داروساز",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "خانه‌دار",
+       "lang": "fa",
+       "why": {
+        "en": "'خانه‌دار' = housewife"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خلبان",
+       "lang": "fa",
+       "why": {
+        "en": "'خلبان' = pilot"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "داروساز = pharmacist"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "دندانپزشک",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دندانپزشک",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نویسنده",
+       "lang": "fa",
+       "why": {
+        "en": "'نویسنده' = writer"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مترجم",
+       "lang": "fa",
+       "why": {
+        "en": "'مترجم' = translator"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دندانپزشک = dentist"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "پلیس",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پلیس",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نویسنده",
+       "lang": "fa",
+       "why": {
+        "en": "'نویسنده' = writer"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کارمند",
+       "lang": "fa",
+       "why": {
+        "en": "'کارمند' = civil servant"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پلیس = police officer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "وکیل",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'وکیل' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "lawyer",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "journalist",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'روزنامه‌نگار'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "nurse",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'پرستار'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "وکیل = lawyer"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "دانش‌آموز",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'دانش‌آموز' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "student",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "engineer",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مهندس'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "farmer",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'کشاورز'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دانش‌آموز = student"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'student' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دانش‌آموز",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "آشپز",
+       "lang": "fa",
+       "why": {
+        "en": "'آشپز' = cook"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دانشمند",
+       "lang": "fa",
+       "why": {
+        "en": "'دانشمند' = scientist"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دانش‌آموز = student"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "شغل, کار, پزشک, پرستار, دندانپزشک, داروساز",
+     "lang": "fa",
+     "translation": {
+      "en": "job, profession, work, doctor, nurse, dentist, pharmacist"
+     }
+    },
+    {
+     "text": "معلم, دانش‌آموز, مهندس, وکیل, قاضی, پلیس",
+     "lang": "fa",
+     "translation": {
+      "en": "teacher, student, engineer, lawyer, judge, police officer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'job, profession' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شغل",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پزشک",
+       "lang": "fa",
+       "why": {
+        "en": "'پزشک' = doctor"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کشاورز",
+       "lang": "fa",
+       "why": {
+        "en": "'کشاورز' = farmer"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "شغل = job, profession"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'engineer' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مهندس",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دانشمند",
+       "lang": "fa",
+       "why": {
+        "en": "'دانشمند' = scientist"
+       }
+      },
+      {
+       "id": "c",
+       "text": "آتش‌نشان",
+       "lang": "fa",
+       "why": {
+        "en": "'آتش‌نشان' = firefighter"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مهندس = engineer"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'nurse' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پرستار",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "روزنامه‌نگار",
+       "lang": "fa",
+       "why": {
+        "en": "'روزنامه‌نگار' = journalist"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دندانپزشک",
+       "lang": "fa",
+       "why": {
+        "en": "'دندانپزشک' = dentist"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پرستار = nurse"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "داروساز",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "pharmacist",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دندانپزشک",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "dentist",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "پلیس",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "police officer",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "وکیل",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "lawyer",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دانش‌آموز",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "student",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "داروساز = pharmacist; دندانپزشک = dentist; پلیس = police officer; وکیل = lawyer; دانش‌آموز = student"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "کار",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'کار' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "work",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "musician",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'نوازنده'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "driver",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'راننده'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "کار = work"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "قاضی",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'قاضی' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "judge",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "journalist",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'روزنامه‌نگار'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "lawyer",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'وکیل'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "قاضی = judge"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'teacher' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "معلم",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نانوا",
+       "lang": "fa",
+       "why": {
+        "en": "'نانوا' = baker"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نوازنده",
+       "lang": "fa",
+       "why": {
+        "en": "'نوازنده' = musician"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "معلم = teacher"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'doctor' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پزشک",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نقاش",
+       "lang": "fa",
+       "why": {
+        "en": "'نقاش' = painter"
+       }
+      },
+      {
+       "id": "c",
+       "text": "حسابدار",
+       "lang": "fa",
+       "why": {
+        "en": "'حسابدار' = accountant"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پزشک = doctor"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: شغل, کار, پزشک, پرستار, دندانپزشک, داروساز, معلم, دانش‌آموز, مهندس, وکیل, قاضی, پلیس"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

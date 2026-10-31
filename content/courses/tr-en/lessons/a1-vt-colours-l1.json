@@ -1,0 +1,802 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.vt-colours.l1",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Renkler 1"
+ },
+ "objective": {
+  "tr": "Renkler konusunda 12 İngilizce kelimeyi tanımak, dinlemek ve yazmak: colour, red, orange, yellow, green, blue, navy blue, purple, pink, brown, black, white."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri İngilizce yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-en.a1.tbu2.l10"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.v.colour",
+  "en.red",
+  "en.v.orange",
+  "en.yellow",
+  "en.green",
+  "en.blue",
+  "en.v.navy-blue",
+  "en.v.purple",
+  "en.v.pink",
+  "en.v.brown",
+  "en.black",
+  "en.white"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Renkler» konusundan 12 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.v.colour"
+    },
+    {
+     "entryId": "en.red"
+    },
+    {
+     "entryId": "en.v.orange"
+    },
+    {
+     "entryId": "en.yellow"
+    },
+    {
+     "entryId": "en.green"
+    },
+    {
+     "entryId": "en.blue"
+    },
+    {
+     "entryId": "en.v.navy-blue"
+    },
+    {
+     "entryId": "en.v.purple"
+    },
+    {
+     "entryId": "en.v.pink"
+    },
+    {
+     "entryId": "en.v.brown"
+    },
+    {
+     "entryId": "en.black"
+    },
+    {
+     "entryId": "en.white"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-colours-l1.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The rainbow has seven colours."
+      }
+     ],
+     "translations": {
+      "tr": "Gökkuşağının yedi rengi var."
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The sky is blue and the grass is green."
+      }
+     ],
+     "translations": {
+      "tr": "Gökyüzü mavi, çimen yeşil."
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "What is your favourite colour?"
+      }
+     ],
+     "translations": {
+      "tr": "En sevdiğin renk ne?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-colours-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "yellow",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yellow",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "brown",
+       "lang": "en",
+       "why": {
+        "tr": "'brown' = kahverengi"
+       }
+      },
+      {
+       "id": "c",
+       "text": "blue",
+       "lang": "en",
+       "why": {
+        "tr": "'blue' = mavi"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "yellow = sarı"
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "blue",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "blue",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "grey",
+       "lang": "en",
+       "why": {
+        "tr": "'grey' = gri"
+       }
+      },
+      {
+       "id": "c",
+       "text": "green",
+       "lang": "en",
+       "why": {
+        "tr": "'green' = yeşil"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "blue = mavi"
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "orange",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "orange",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "turquoise",
+       "lang": "en",
+       "why": {
+        "tr": "'turquoise' = turkuaz"
+       }
+      },
+      {
+       "id": "c",
+       "text": "blue",
+       "lang": "en",
+       "why": {
+        "tr": "'blue' = mavi"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "orange = turuncu"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-colours-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "pink",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'pink' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "pembe",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "sarı",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'yellow' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "altın rengi",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'golden' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "pink = pembe"
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "green",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'green' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yeşil",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kahverengi",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'brown' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "gümüş rengi",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'silver' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "green = yeşil"
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'yeşil'"
+     },
+     "stimulus": {
+      "text": "yeşil",
+      "lang": "tr"
+     },
+     "answers": [
+      "green"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "tr": "green = yeşil"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "colour, red, orange, yellow, green, blue",
+     "lang": "en",
+     "translation": {
+      "tr": "renk, kırmızı, turuncu, sarı, yeşil, mavi"
+     }
+    },
+    {
+     "text": "navy blue, purple, pink, brown, black, white",
+     "lang": "en",
+     "translation": {
+      "tr": "lacivert, mor, pembe, kahverengi, siyah, beyaz"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → İngilizce"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-colours-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'renk' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "colour",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "turquoise",
+       "lang": "en",
+       "why": {
+        "tr": "'turquoise' = turkuaz"
+       }
+      },
+      {
+       "id": "c",
+       "text": "silver",
+       "lang": "en",
+       "why": {
+        "tr": "'silver' = gümüş rengi"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "colour = renk"
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'siyah' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "black",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "pink",
+       "lang": "en",
+       "why": {
+        "tr": "'pink' = pembe"
+       }
+      },
+      {
+       "id": "c",
+       "text": "white",
+       "lang": "en",
+       "why": {
+        "tr": "'white' = beyaz"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "black = siyah"
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'beyaz' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "white",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "dark (colour)",
+       "lang": "en",
+       "why": {
+        "tr": "'dark (colour)' = koyu (renk)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "orange",
+       "lang": "en",
+       "why": {
+        "tr": "'orange' = turuncu"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "white = beyaz"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizce → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-colours-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "yellow",
+        "lang": "en"
+       },
+       "right": {
+        "text": "sarı",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "blue",
+        "lang": "en"
+       },
+       "right": {
+        "text": "mavi",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "orange",
+        "lang": "en"
+       },
+       "right": {
+        "text": "turuncu",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "pink",
+        "lang": "en"
+       },
+       "right": {
+        "text": "pembe",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "green",
+        "lang": "en"
+       },
+       "right": {
+        "text": "yeşil",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "yellow = sarı; blue = mavi; orange = turuncu; pink = pembe; green = yeşil"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-colours-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "purple",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'purple' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "mor",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "mavi",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'blue' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "beyaz",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'white' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "purple = mor"
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "red",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'red' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kırmızı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "lacivert",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'navy blue' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kahverengi",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'brown' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "red = kırmızı"
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'kahverengi' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "brown",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "pink",
+       "lang": "en",
+       "why": {
+        "tr": "'pink' = pembe"
+       }
+      },
+      {
+       "id": "c",
+       "text": "white",
+       "lang": "en",
+       "why": {
+        "tr": "'white' = beyaz"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "brown = kahverengi"
+     }
+    },
+    {
+     "id": "a1-vt-colours-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'lacivert' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "navy blue",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "red",
+       "lang": "en",
+       "why": {
+        "tr": "'red' = kırmızı"
+       }
+      },
+      {
+       "id": "c",
+       "text": "silver",
+       "lang": "en",
+       "why": {
+        "tr": "'silver' = gümüş rengi"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "navy blue = lacivert"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: colour, red, orange, yellow, green, blue, navy blue, purple, pink, brown, black, white"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

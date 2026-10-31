@@ -1,0 +1,790 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-en.a1.vt-jobs.l2",
+ "courseId": "fa-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "fa": "شغل‌ها 2"
+ },
+ "objective": {
+  "fa": "شناختن، شنیدن و نوشتن 12 واژهٔ انگلیسی دربارهٔ شغل‌ها: soldier, firefighter, farmer, shepherd, cook, waiter, baker, butcher, grocer, seller, driver, pilot."
+ },
+ "outcomes": [
+  {
+   "fa": "معنی این واژه‌ها را می‌دانم."
+  },
+  {
+   "fa": "وقتی واژه‌ها را می‌شنوم آن‌ها را می‌شناسم."
+  },
+  {
+   "fa": "می‌توانم واژه‌ها را به انگلیسی بنویسم."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "fa-en.a1.vt-jobs.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.v.soldier",
+  "en.v.firefighter",
+  "en.v.farmer",
+  "en.v.shepherd",
+  "en.v.cook",
+  "en.v.waiter",
+  "en.v.baker",
+  "en.v.butcher",
+  "en.v.grocer",
+  "en.v.seller",
+  "en.a1.driver",
+  "en.v.pilot"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های قبل"
+   },
+   "points": [
+    {
+     "fa": "واژه‌های تازه را بلند تکرار کن و به کارت‌های مرور اضافه کن."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "واژه‌های تازه"
+   },
+   "paragraphs": [
+    {
+     "fa": "در این درس 12 واژه دربارهٔ شغل‌ها هست. به هر واژه گوش کن و بلند تکرارش کن."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌ها"
+   },
+   "words": [
+    {
+     "entryId": "en.v.soldier"
+    },
+    {
+     "entryId": "en.v.firefighter"
+    },
+    {
+     "entryId": "en.v.farmer"
+    },
+    {
+     "entryId": "en.v.shepherd"
+    },
+    {
+     "entryId": "en.v.cook"
+    },
+    {
+     "entryId": "en.v.waiter"
+    },
+    {
+     "entryId": "en.v.baker"
+    },
+    {
+     "entryId": "en.v.butcher"
+    },
+    {
+     "entryId": "en.v.grocer"
+    },
+    {
+     "entryId": "en.v.seller"
+    },
+    {
+     "entryId": "en.a1.driver"
+    },
+    {
+     "entryId": "en.v.pilot"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "جمله‌های نمونه"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-jobs-l2.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My brother works as a doctor at the hospital."
+      }
+     ],
+     "translations": {
+      "fa": "برادرم در بیمارستان پزشک است."
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The baker bakes bread every morning."
+      }
+     ],
+     "translations": {
+      "fa": "نانوا هر صبح نان می‌پزد."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام واژه؟"
+     },
+     "audio": {
+      "text": "firefighter",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "firefighter",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "carpenter",
+       "lang": "en",
+       "why": {
+        "fa": "«carpenter» = نجار"
+       }
+      },
+      {
+       "id": "c",
+       "text": "tailor",
+       "lang": "en",
+       "why": {
+        "fa": "«tailor» = خیاط"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "firefighter = آتش‌نشان"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام واژه؟"
+     },
+     "audio": {
+      "text": "grocer",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "grocer",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "writer",
+       "lang": "en",
+       "why": {
+        "fa": "«writer» = نویسنده"
+       }
+      },
+      {
+       "id": "c",
+       "text": "translator",
+       "lang": "en",
+       "why": {
+        "fa": "«translator» = مترجم"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "grocer = بقال"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام واژه؟"
+     },
+     "audio": {
+      "text": "soldier",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "soldier",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "nurse",
+       "lang": "en",
+       "why": {
+        "fa": "«nurse» = پرستار"
+       }
+      },
+      {
+       "id": "c",
+       "text": "waiter",
+       "lang": "en",
+       "why": {
+        "fa": "«waiter» = پیشخدمت"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "soldier = سرباز"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "baker",
+      "lang": "en"
+     },
+     "prompt": {
+      "fa": "«baker» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نانوا",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "راننده",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «driver» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "قصاب",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «butcher» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "baker = نانوا"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "pilot",
+      "lang": "en"
+     },
+     "prompt": {
+      "fa": "«pilot» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خلبان",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پیشخدمت",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «waiter» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "مهندس",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «engineer» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "pilot = خلبان"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "fa": "به انگلیسی بنویس: «خلبان»"
+     },
+     "stimulus": {
+      "text": "خلبان",
+      "lang": "fa"
+     },
+     "answers": [
+      "pilot"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "fa": "pilot = خلبان"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "صحبت کردن"
+   },
+   "intro": {
+    "fa": "واژه‌ها را یکی‌یکی بلند بگو و صدایت را ضبط کن."
+   },
+   "prompts": [
+    {
+     "text": "soldier, firefighter, farmer, shepherd, cook, waiter",
+     "lang": "en",
+     "translation": {
+      "fa": "سرباز, آتش‌نشان, کشاورز, چوپان, آشپز, پیشخدمت"
+     }
+    },
+    {
+     "text": "baker, butcher, grocer, seller, driver, pilot",
+     "lang": "en",
+     "translation": {
+      "fa": "نانوا, قصاب, بقال, فروشنده, راننده, خلبان"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "فارسی ← انگلیسی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«چوپان» به انگلیسی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "shepherd",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "farmer",
+       "lang": "en",
+       "why": {
+        "fa": "«farmer» = کشاورز"
+       }
+      },
+      {
+       "id": "c",
+       "text": "grocer",
+       "lang": "en",
+       "why": {
+        "fa": "«grocer» = بقال"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "shepherd = چوپان"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«پیشخدمت» به انگلیسی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "waiter",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "worker",
+       "lang": "en",
+       "why": {
+        "fa": "«worker» = کارگر"
+       }
+      },
+      {
+       "id": "c",
+       "text": "painter",
+       "lang": "en",
+       "why": {
+        "fa": "«painter» = نقاش"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "waiter = پیشخدمت"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«راننده» به انگلیسی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "driver",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "firefighter",
+       "lang": "en",
+       "why": {
+        "fa": "«firefighter» = آتش‌نشان"
+       }
+      },
+      {
+       "id": "c",
+       "text": "postman",
+       "lang": "en",
+       "why": {
+        "fa": "«postman» = نامه‌رسان"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "driver = راننده"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "انگلیسی ← فارسی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جفت کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "firefighter",
+        "lang": "en"
+       },
+       "right": {
+        "text": "آتش‌نشان",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "grocer",
+        "lang": "en"
+       },
+       "right": {
+        "text": "بقال",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "soldier",
+        "lang": "en"
+       },
+       "right": {
+        "text": "سرباز",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "baker",
+        "lang": "en"
+       },
+       "right": {
+        "text": "نانوا",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "pilot",
+        "lang": "en"
+       },
+       "right": {
+        "text": "خلبان",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "firefighter = آتش‌نشان; grocer = بقال; soldier = سرباز; baker = نانوا; pilot = خلبان"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l2.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "farmer",
+      "lang": "en"
+     },
+     "prompt": {
+      "fa": "«farmer» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کشاورز",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دانشمند",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «scientist» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "مدیر",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «manager» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "farmer = کشاورز"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "cook",
+      "lang": "en"
+     },
+     "prompt": {
+      "fa": "«cook» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "آشپز",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دندانپزشک",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «dentist» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "روزنامه‌نگار",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «journalist» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "cook = آشپز"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "«قصاب» به انگلیسی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "butcher",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "work",
+       "lang": "en",
+       "why": {
+        "fa": "«work» = کار"
+       }
+      },
+      {
+       "id": "c",
+       "text": "soldier",
+       "lang": "en",
+       "why": {
+        "fa": "«soldier» = سرباز"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "butcher = قصاب"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "«فروشنده» به انگلیسی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "seller",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "photographer",
+       "lang": "en",
+       "why": {
+        "fa": "«photographer» = عکاس"
+       }
+      },
+      {
+       "id": "c",
+       "text": "writer",
+       "lang": "en",
+       "why": {
+        "fa": "«writer» = نویسنده"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "seller = فروشنده"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "واژه‌های تازه: soldier, firefighter, farmer, shepherd, cook, waiter, baker, butcher, grocer, seller, driver, pilot"
+    },
+    {
+     "fa": "تمرین را با کارت‌های مرور ادامه بده."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "درس واژه از فهرست‌های موضوعی (scripts/vocab) ساخته شده است؛ معنی‌ها و جمله‌ها باید به‌دست گویشور بومی بازبینی شوند."
+ }
+}

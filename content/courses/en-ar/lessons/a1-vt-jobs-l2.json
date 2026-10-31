@@ -1,0 +1,803 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a1.vt-jobs.l2",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Jobs 2"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Arabic words about jobs: جُنْدِيّ, إِطْفَائِيّ, مُزَارِع, رَاعٍ, طَبَّاخ, نَادِل, خَبَّاز, جَزَّار, بَقَّال, بَائِع, سَائِق, طَيَّار."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Arabic."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ar.a1.vt-jobs.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.v.soldier",
+  "ar.v.firefighter",
+  "ar.v.farmer",
+  "ar.v.shepherd",
+  "ar.a2.tabbakh",
+  "ar.v.waiter",
+  "ar.v.baker",
+  "ar.v.butcher",
+  "ar.v.grocer",
+  "ar.v.seller",
+  "ar.a1.saiq",
+  "ar.v.pilot"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about jobs. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.v.soldier"
+    },
+    {
+     "entryId": "ar.v.firefighter"
+    },
+    {
+     "entryId": "ar.v.farmer"
+    },
+    {
+     "entryId": "ar.v.shepherd"
+    },
+    {
+     "entryId": "ar.a2.tabbakh"
+    },
+    {
+     "entryId": "ar.v.waiter"
+    },
+    {
+     "entryId": "ar.v.baker"
+    },
+    {
+     "entryId": "ar.v.butcher"
+    },
+    {
+     "entryId": "ar.v.grocer"
+    },
+    {
+     "entryId": "ar.v.seller"
+    },
+    {
+     "entryId": "ar.a1.saiq"
+    },
+    {
+     "entryId": "ar.v.pilot"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-jobs-l2.s0",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "يَعْمَلُ أَخِي طَبِيبًا فِي الْمُسْتَشْفَى."
+      }
+     ],
+     "translations": {
+      "en": "My brother works as a doctor at the hospital."
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "يَخْبِزُ الْخَبَّازُ الْخُبْزَ كُلَّ صَبَاحٍ."
+      }
+     ],
+     "translations": {
+      "en": "The baker bakes bread every morning."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "بَقَّال",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بَقَّال",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "طَبِيب",
+       "lang": "ar",
+       "why": {
+        "en": "'طَبِيب' = doctor"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سِكْرِتِير",
+       "lang": "ar",
+       "why": {
+        "en": "'سِكْرِتِير' = secretary"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بَقَّال = grocer"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "بَائِع",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بَائِع",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "رَاعٍ",
+       "lang": "ar",
+       "why": {
+        "en": "'رَاعٍ' = shepherd"
+       }
+      },
+      {
+       "id": "c",
+       "text": "طَبَّاخ",
+       "lang": "ar",
+       "why": {
+        "en": "'طَبَّاخ' = cook"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بَائِع = seller"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "إِطْفَائِيّ",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "إِطْفَائِيّ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مُهَنْدِس",
+       "lang": "ar",
+       "why": {
+        "en": "'مُهَنْدِس' = engineer"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مِيكَانِيكِيّ",
+       "lang": "ar",
+       "why": {
+        "en": "'مِيكَانِيكِيّ' = mechanic"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "إِطْفَائِيّ = firefighter"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "طَبَّاخ",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'طَبَّاخ' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cook",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "mechanic",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مِيكَانِيكِيّ'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "teacher",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مُعَلِّم'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "طَبَّاخ = cook"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "جَزَّار",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'جَزَّار' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "butcher",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "teacher",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مُعَلِّم'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "scientist",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'عَالِم'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "جَزَّار = butcher"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'butcher' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "جَزَّار",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بَائِع",
+       "lang": "ar",
+       "why": {
+        "en": "'بَائِع' = seller"
+       }
+      },
+      {
+       "id": "c",
+       "text": "كَاتِب",
+       "lang": "ar",
+       "why": {
+        "en": "'كَاتِب' = writer"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "جَزَّار = butcher"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "جُنْدِيّ, إِطْفَائِيّ, مُزَارِع, رَاعٍ, طَبَّاخ, نَادِل",
+     "lang": "ar",
+     "translation": {
+      "en": "soldier, firefighter, farmer, shepherd, cook, waiter"
+     }
+    },
+    {
+     "text": "خَبَّاز, جَزَّار, بَقَّال, بَائِع, سَائِق, طَيَّار",
+     "lang": "ar",
+     "translation": {
+      "en": "baker, butcher, grocer, seller, driver, pilot"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'pilot' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "طَيَّار",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "شُرْطِيّ",
+       "lang": "ar",
+       "why": {
+        "en": "'شُرْطِيّ' = police officer"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خَبَّاز",
+       "lang": "ar",
+       "why": {
+        "en": "'خَبَّاز' = baker"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "طَيَّار = pilot"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'shepherd' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "رَاعٍ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مُعَلِّم",
+       "lang": "ar",
+       "why": {
+        "en": "'مُعَلِّم' = teacher"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بَقَّال",
+       "lang": "ar",
+       "why": {
+        "en": "'بَقَّال' = grocer"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "رَاعٍ = shepherd"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'baker' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خَبَّاز",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مُتَرْجِم",
+       "lang": "ar",
+       "why": {
+        "en": "'مُتَرْجِم' = translator"
+       }
+      },
+      {
+       "id": "c",
+       "text": "جُنْدِيّ",
+       "lang": "ar",
+       "why": {
+        "en": "'جُنْدِيّ' = soldier"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خَبَّاز = baker"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "بَقَّال",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "grocer",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "بَائِع",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "seller",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "إِطْفَائِيّ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "firefighter",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "طَبَّاخ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "cook",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "جَزَّار",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "butcher",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "بَقَّال = grocer; بَائِع = seller; إِطْفَائِيّ = firefighter; طَبَّاخ = cook; جَزَّار = butcher"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l2.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "مُزَارِع",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'مُزَارِع' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "farmer",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "secretary",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'سِكْرِتِير'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "firefighter",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'إِطْفَائِيّ'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مُزَارِع = farmer"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "نَادِل",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'نَادِل' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "waiter",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "mechanic",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مِيكَانِيكِيّ'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "teacher",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مُعَلِّم'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نَادِل = waiter"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'driver' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سَائِق",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "نَادِل",
+       "lang": "ar",
+       "why": {
+        "en": "'نَادِل' = waiter"
+       }
+      },
+      {
+       "id": "c",
+       "text": "رَاعٍ",
+       "lang": "ar",
+       "why": {
+        "en": "'رَاعٍ' = shepherd"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سَائِق = driver"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'soldier' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "جُنْدِيّ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "طَبِيب",
+       "lang": "ar",
+       "why": {
+        "en": "'طَبِيب' = doctor"
+       }
+      },
+      {
+       "id": "c",
+       "text": "صَحَفِيّ",
+       "lang": "ar",
+       "why": {
+        "en": "'صَحَفِيّ' = journalist"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "جُنْدِيّ = soldier"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: جُنْدِيّ, إِطْفَائِيّ, مُزَارِع, رَاعٍ, طَبَّاخ, نَادِل, خَبَّاز, جَزَّار, بَقَّال, بَائِع, سَائِق, طَيَّار"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

@@ -1,0 +1,790 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.vt-jobs.l4",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Jobs 4"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Turkish words about jobs: yazar, ressam, müzisyen, oyuncu, fotoğrafçı, bilim insanı, yazılımcı, çevirmen, temizlikçi, ev hanımı, balıkçı, postacı."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Turkish."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-tr.a1.vt-jobs.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.yazar",
+  "tr.v.painter",
+  "tr.kz.muzisyen",
+  "tr.kz.oyuncu",
+  "tr.v.photographer",
+  "tr.v.scientist",
+  "tr.v.programmer",
+  "tr.kz.cevirmen",
+  "tr.v.cleaner",
+  "tr.v.housewife",
+  "tr.v.fisherman",
+  "tr.v.postman"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about jobs. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.yazar"
+    },
+    {
+     "entryId": "tr.v.painter"
+    },
+    {
+     "entryId": "tr.kz.muzisyen"
+    },
+    {
+     "entryId": "tr.kz.oyuncu"
+    },
+    {
+     "entryId": "tr.v.photographer"
+    },
+    {
+     "entryId": "tr.v.scientist"
+    },
+    {
+     "entryId": "tr.v.programmer"
+    },
+    {
+     "entryId": "tr.kz.cevirmen"
+    },
+    {
+     "entryId": "tr.v.cleaner"
+    },
+    {
+     "entryId": "tr.v.housewife"
+    },
+    {
+     "entryId": "tr.v.fisherman"
+    },
+    {
+     "entryId": "tr.v.postman"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-jobs-l4.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Terzi bana yeni bir ceket dikti."
+      }
+     ],
+     "translations": {
+      "en": "The tailor made me a new jacket."
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l4.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Polis bize yolu gösterdi."
+      }
+     ],
+     "translations": {
+      "en": "The police officer showed us the way."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l4.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "ev hanımı",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ev hanımı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "oyuncu",
+       "lang": "tr",
+       "why": {
+        "en": "'oyuncu' = actor"
+       }
+      },
+      {
+       "id": "c",
+       "text": "polis",
+       "lang": "tr",
+       "why": {
+        "en": "'polis' = police officer"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ev hanımı = housewife"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l4.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "temizlikçi",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "temizlikçi",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "ev hanımı",
+       "lang": "tr",
+       "why": {
+        "en": "'ev hanımı' = housewife"
+       }
+      },
+      {
+       "id": "c",
+       "text": "pilot",
+       "lang": "tr",
+       "why": {
+        "en": "'pilot' = pilot"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "temizlikçi = cleaner"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l4.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "müzisyen",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "müzisyen",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "ressam",
+       "lang": "tr",
+       "why": {
+        "en": "'ressam' = painter"
+       }
+      },
+      {
+       "id": "c",
+       "text": "elektrikçi",
+       "lang": "tr",
+       "why": {
+        "en": "'elektrikçi' = electrician"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "müzisyen = musician"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l4.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "ressam",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'ressam' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "painter",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "tailor",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'terzi'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "farmer",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'çiftçi'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ressam = painter"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l4.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "yazar",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'yazar' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "writer",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "journalist",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'gazeteci'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "butcher",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'kasap'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "yazar = writer"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l4.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: 'writer'"
+     },
+     "stimulus": {
+      "text": "writer",
+      "lang": "en"
+     },
+     "answers": [
+      "yazar"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "yazar = writer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "yazar, ressam, müzisyen, oyuncu, fotoğrafçı, bilim insanı",
+     "lang": "tr",
+     "translation": {
+      "en": "writer, painter, musician, actor, photographer, scientist"
+     }
+    },
+    {
+     "text": "yazılımcı, çevirmen, temizlikçi, ev hanımı, balıkçı, postacı",
+     "lang": "tr",
+     "translation": {
+      "en": "programmer, translator, cleaner, housewife, fisherman, postman"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l4.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'scientist' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bilim insanı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "diş hekimi",
+       "lang": "tr",
+       "why": {
+        "en": "'diş hekimi' = dentist"
+       }
+      },
+      {
+       "id": "c",
+       "text": "aşçı",
+       "lang": "tr",
+       "why": {
+        "en": "'aşçı' = cook"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "bilim insanı = scientist"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l4.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'postman' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "postacı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "iş",
+       "lang": "tr",
+       "why": {
+        "en": "'iş' = work"
+       }
+      },
+      {
+       "id": "c",
+       "text": "satıcı",
+       "lang": "tr",
+       "why": {
+        "en": "'satıcı' = seller"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "postacı = postman"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l4.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'translator' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "çevirmen",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "mühendis",
+       "lang": "tr",
+       "why": {
+        "en": "'mühendis' = engineer"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kasap",
+       "lang": "tr",
+       "why": {
+        "en": "'kasap' = butcher"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "çevirmen = translator"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l4.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "ev hanımı",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "housewife",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "temizlikçi",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "cleaner",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "müzisyen",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "musician",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "ressam",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "painter",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "yazar",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "writer",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "ev hanımı = housewife; temizlikçi = cleaner; müzisyen = musician; ressam = painter; yazar = writer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l4.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "oyuncu",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'oyuncu' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "actor",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "manager",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'müdür'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "translator",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'çevirmen'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "oyuncu = actor"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l4.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "fotoğrafçı",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'fotoğrafçı' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "photographer",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "translator",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'çevirmen'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "builder",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'inşaat ustası'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "fotoğrafçı = photographer"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l4.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'fisherman' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "balıkçı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "işçi",
+       "lang": "tr",
+       "why": {
+        "en": "'işçi' = worker"
+       }
+      },
+      {
+       "id": "c",
+       "text": "bilim insanı",
+       "lang": "tr",
+       "why": {
+        "en": "'bilim insanı' = scientist"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "balıkçı = fisherman"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l4.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'programmer' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yazılımcı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "müzisyen",
+       "lang": "tr",
+       "why": {
+        "en": "'müzisyen' = musician"
+       }
+      },
+      {
+       "id": "c",
+       "text": "temizlikçi",
+       "lang": "tr",
+       "why": {
+        "en": "'temizlikçi' = cleaner"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "yazılımcı = programmer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: yazar, ressam, müzisyen, oyuncu, fotoğrafçı, bilim insanı, yazılımcı, çevirmen, temizlikçi, ev hanımı, balıkçı, postacı"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

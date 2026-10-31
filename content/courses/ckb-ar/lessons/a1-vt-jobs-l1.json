@@ -1,0 +1,803 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-ar.a1.vt-jobs.l1",
+ "courseId": "ckb-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ckb": "پیشەکان 1"
+ },
+ "objective": {
+  "ckb": "ناسین، بیستن و نووسینی 12 وشەی عەرەبی دەربارەی پیشەکان: مِهْنَة, عَمَل, طَبِيب, مُمَرِّض, طَبِيبُ أَسْنَانٍ, صَيْدَلِيّ, مُعَلِّم, طَالِب, مُهَنْدِس, مُحَامٍ, قَاضٍ, شُرْطِيّ."
+ },
+ "outcomes": [
+  {
+   "ckb": "واتای ئەم وشانە دەزانم."
+  },
+  {
+   "ckb": "کاتێک دەیانبیستم، وشەکان دەناسمەوە."
+  },
+  {
+   "ckb": "دەتوانم وشەکان بە عەرەبی بنووسم."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "ckb-ar.a1.vt-colours.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.v.job-profession",
+  "ar.v.work",
+  "ar.tabib",
+  "ar.v.nurse",
+  "ar.v.dentist",
+  "ar.v.pharmacist",
+  "ar.muallim",
+  "ar.talib",
+  "ar.v.engineer",
+  "ar.v.lawyer",
+  "ar.v.judge",
+  "ar.v.police-officer"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "وشە نوێیەکان بە دەنگی بەرز دووبارە بکەرەوە و بیانخەرە ناو کارتەکانی دووبارەکردنەوە."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "وشە نوێیەکان"
+   },
+   "paragraphs": [
+    {
+     "ckb": "لەم وانەیەدا 12 وشە دەربارەی پیشەکان هەیە. گوێ لە هەر وشەیەک بگرە و بە دەنگی بەرز دووبارەی بکەرەوە."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان"
+   },
+   "words": [
+    {
+     "entryId": "ar.v.job-profession"
+    },
+    {
+     "entryId": "ar.v.work"
+    },
+    {
+     "entryId": "ar.tabib"
+    },
+    {
+     "entryId": "ar.v.nurse"
+    },
+    {
+     "entryId": "ar.v.dentist"
+    },
+    {
+     "entryId": "ar.v.pharmacist"
+    },
+    {
+     "entryId": "ar.muallim"
+    },
+    {
+     "entryId": "ar.talib"
+    },
+    {
+     "entryId": "ar.v.engineer"
+    },
+    {
+     "entryId": "ar.v.lawyer"
+    },
+    {
+     "entryId": "ar.v.judge"
+    },
+    {
+     "entryId": "ar.v.police-officer"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "ڕستەی نموونە"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-jobs-l1.s0",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أُمِّي مُمَرِّضَةٌ وَأَبِي مُعَلِّمٌ."
+      }
+     ],
+     "translations": {
+      "ckb": "دایکم پەرستارە و باوکم مامۆستایە."
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "مَاذَا تَعْمَلُ؟"
+      }
+     ],
+     "translations": {
+      "ckb": "چ کارێک دەکەیت؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "مِهْنَة",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مِهْنَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "طَيَّار",
+       "lang": "ar",
+       "why": {
+        "ckb": "'طَيَّار' = فڕۆکەوان"
+       }
+      },
+      {
+       "id": "c",
+       "text": "حَلَّاق",
+       "lang": "ar",
+       "why": {
+        "ckb": "'حَلَّاق' = سەرتاش"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "مِهْنَة = پیشە"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "صَيْدَلِيّ",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صَيْدَلِيّ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مُصَوِّر",
+       "lang": "ar",
+       "why": {
+        "ckb": "'مُصَوِّر' = وێنەگر"
+       }
+      },
+      {
+       "id": "c",
+       "text": "رَاعٍ",
+       "lang": "ar",
+       "why": {
+        "ckb": "'رَاعٍ' = شوان"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "صَيْدَلِيّ = دەرمانساز"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "مُهَنْدِس",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مُهَنْدِس",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مُحَاسِب",
+       "lang": "ar",
+       "why": {
+        "ckb": "'مُحَاسِب' = ژمێریار"
+       }
+      },
+      {
+       "id": "c",
+       "text": "إِطْفَائِيّ",
+       "lang": "ar",
+       "why": {
+        "ckb": "'إِطْفَائِيّ' = ئاگرکوژێنەرەوە"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "مُهَنْدِس = ئەندازیار"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "مُمَرِّض",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ckb": "'مُمَرِّض' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پەرستار",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سکرتێر",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'سِكْرِتِير'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "نووسەر",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'كَاتِب'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "مُمَرِّض = پەرستار"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "طَالِب",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ckb": "'طَالِب' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "قوتابی",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "بەقاڵ",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'بَقَّال'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "کار",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'عَمَل'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "طَالِب = قوتابی"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "ckb": "'قوتابی' بە عەرەبی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "طَالِب",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "سَاعِي الْبَرِيدِ",
+       "lang": "ar",
+       "why": {
+        "ckb": "'سَاعِي الْبَرِيدِ' = نامەبەر"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مُعَلِّم",
+       "lang": "ar",
+       "why": {
+        "ckb": "'مُعَلِّم' = مامۆستا"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "طَالِب = قوتابی"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "وشەکان یەک بە یەک بە دەنگی بەرز بڵێ و دەنگی خۆت تۆمار بکە."
+   },
+   "prompts": [
+    {
+     "text": "مِهْنَة, عَمَل, طَبِيب, مُمَرِّض, طَبِيبُ أَسْنَانٍ, صَيْدَلِيّ",
+     "lang": "ar",
+     "translation": {
+      "ckb": "پیشە, کار, پزیشک, پەرستار, پزیشکی ددان, دەرمانساز"
+     }
+    },
+    {
+     "text": "مُعَلِّم, طَالِب, مُهَنْدِس, مُحَامٍ, قَاضٍ, شُرْطِيّ",
+     "lang": "ar",
+     "translation": {
+      "ckb": "مامۆستا, قوتابی, ئەندازیار, پارێزەر, دادوەر, پۆلیس"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "سۆرانی → عەرەبی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'مامۆستا' بە عەرەبی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مُعَلِّم",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مُمَرِّض",
+       "lang": "ar",
+       "why": {
+        "ckb": "'مُمَرِّض' = پەرستار"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مُمَثِّل",
+       "lang": "ar",
+       "why": {
+        "ckb": "'مُمَثِّل' = ئەکتەر"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "مُعَلِّم = مامۆستا"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'پزیشکی ددان' بە عەرەبی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "طَبِيبُ أَسْنَانٍ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مِهْنَة",
+       "lang": "ar",
+       "why": {
+        "ckb": "'مِهْنَة' = پیشە"
+       }
+      },
+      {
+       "id": "c",
+       "text": "طَالِب",
+       "lang": "ar",
+       "why": {
+        "ckb": "'طَالِب' = قوتابی"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "طَبِيبُ أَسْنَانٍ = پزیشکی ددان"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'دادوەر' بە عەرەبی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "قَاضٍ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "صَحَفِيّ",
+       "lang": "ar",
+       "why": {
+        "ckb": "'صَحَفِيّ' = ڕۆژنامەنووس"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خَيَّاط",
+       "lang": "ar",
+       "why": {
+        "ckb": "'خَيَّاط' = بەرگدروو"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "قَاضٍ = دادوەر"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "عەرەبی → سۆرانی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "جووت بکە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "مِهْنَة",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "پیشە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "صَيْدَلِيّ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "دەرمانساز",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "مُهَنْدِس",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "ئەندازیار",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "مُمَرِّض",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "پەرستار",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "طَالِب",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "قوتابی",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "مِهْنَة = پیشە; صَيْدَلِيّ = دەرمانساز; مُهَنْدِس = ئەندازیار; مُمَرِّض = پەرستار; طَالِب = قوتابی"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "مُحَامٍ",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ckb": "'مُحَامٍ' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پارێزەر",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "بەرگدروو",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'خَيَّاط'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "وەرگێڕ",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'مُتَرْجِم'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "مُحَامٍ = پارێزەر"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "طَبِيب",
+      "lang": "ar"
+     },
+     "prompt": {
+      "ckb": "'طَبِيب' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پزیشک",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "پزیشکی ددان",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'طَبِيبُ أَسْنَانٍ'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "جووتیار",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'مُزَارِع'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "طَبِيب = پزیشک"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "'پۆلیس' بە عەرەبی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شُرْطِيّ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مُبَرْمِج",
+       "lang": "ar",
+       "why": {
+        "ckb": "'مُبَرْمِج' = پرۆگرامەر"
+       }
+      },
+      {
+       "id": "c",
+       "text": "كَاتِب",
+       "lang": "ar",
+       "why": {
+        "ckb": "'كَاتِب' = نووسەر"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "شُرْطِيّ = پۆلیس"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "'کار' بە عەرەبی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عَمَل",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مُهَنْدِس",
+       "lang": "ar",
+       "why": {
+        "ckb": "'مُهَنْدِس' = ئەندازیار"
+       }
+      },
+      {
+       "id": "c",
+       "text": "طَبِيبُ أَسْنَانٍ",
+       "lang": "ar",
+       "why": {
+        "ckb": "'طَبِيبُ أَسْنَانٍ' = پزیشکی ددان"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "عَمَل = کار"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە"
+   },
+   "points": [
+    {
+     "ckb": "وشە نوێیەکان: مِهْنَة, عَمَل, طَبِيب, مُمَرِّض, طَبِيبُ أَسْنَانٍ, صَيْدَلِيّ, مُعَلِّم, طَالِب, مُهَنْدِس, مُحَامٍ, قَاضٍ, شُرْطِيّ"
+    },
+    {
+     "ckb": "بەردەوام بە لە کارتەکانی دووبارەکردنەوەدا."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "وانەی وشە لە لیستی بابەتەکانەوە (scripts/vocab) دروستکراوە؛ واتا و ڕستەکان دەبێت قسەکەرێکی زگماک پێیاندا بچێتەوە."
+ }
+}

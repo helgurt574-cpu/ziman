@@ -1,0 +1,790 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-en.a1.vt-jobs.l2",
+ "courseId": "kmr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "kmr": "Pîşe 2"
+ },
+ "objective": {
+  "kmr": "Li ser pîşeyan 12 peyvên îngilîzî nas bike, guhdarî bike û binivîse: soldier, firefighter, farmer, shepherd, cook, waiter, baker, butcher, grocer, seller, driver, pilot."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez wateya van peyvan dizanim."
+  },
+  {
+   "kmr": "Dema ez dibihîzim, ez peyvan nas dikim."
+  },
+  {
+   "kmr": "Ez dikarim peyvan bi îngilîzî binivîsim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "kmr-en.a1.vt-jobs.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.v.soldier",
+  "en.v.firefighter",
+  "en.v.farmer",
+  "en.v.shepherd",
+  "en.v.cook",
+  "en.v.waiter",
+  "en.v.baker",
+  "en.v.butcher",
+  "en.v.grocer",
+  "en.v.seller",
+  "en.a1.driver",
+  "en.v.pilot"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû bi dengekî bilind dubare bike û li kartên dubarekirinê zêde bike."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Peyvên nû"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Di vê dersê de li ser pîşeyan 12 peyv hene. Guh bide her peyvê û bi dengekî bilind dubare bike."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyv"
+   },
+   "words": [
+    {
+     "entryId": "en.v.soldier"
+    },
+    {
+     "entryId": "en.v.firefighter"
+    },
+    {
+     "entryId": "en.v.farmer"
+    },
+    {
+     "entryId": "en.v.shepherd"
+    },
+    {
+     "entryId": "en.v.cook"
+    },
+    {
+     "entryId": "en.v.waiter"
+    },
+    {
+     "entryId": "en.v.baker"
+    },
+    {
+     "entryId": "en.v.butcher"
+    },
+    {
+     "entryId": "en.v.grocer"
+    },
+    {
+     "entryId": "en.v.seller"
+    },
+    {
+     "entryId": "en.a1.driver"
+    },
+    {
+     "entryId": "en.v.pilot"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Hevokên mînak"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-jobs-l2.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My brother works as a doctor at the hospital."
+      }
+     ],
+     "translations": {
+      "kmr": "Birayê min li nexweşxaneyê wek bijîşk dixebite."
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The baker bakes bread every morning."
+      }
+     ],
+     "translations": {
+      "kmr": "Nanpêj her sibê nan dipêje."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "firefighter",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "firefighter",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "work",
+       "lang": "en",
+       "why": {
+        "kmr": "'work' = kar"
+       }
+      },
+      {
+       "id": "c",
+       "text": "driver",
+       "lang": "en",
+       "why": {
+        "kmr": "'driver' = ajovan"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "firefighter = agirkuj"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "seller",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "seller",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "dentist",
+       "lang": "en",
+       "why": {
+        "kmr": "'dentist' = bijîşkê diranan"
+       }
+      },
+      {
+       "id": "c",
+       "text": "driver",
+       "lang": "en",
+       "why": {
+        "kmr": "'driver' = ajovan"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "seller = firoşkar"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "soldier",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "soldier",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "civil servant",
+       "lang": "en",
+       "why": {
+        "kmr": "'civil servant' = karmend"
+       }
+      },
+      {
+       "id": "c",
+       "text": "doctor",
+       "lang": "en",
+       "why": {
+        "kmr": "'doctor' = bijîşk"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "soldier = leşker"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "shepherd",
+      "lang": "en"
+     },
+     "prompt": {
+      "kmr": "'shepherd' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "şivan",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "parêzer",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'lawyer' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "bijîşk",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'doctor' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "shepherd = şivan"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "cook",
+      "lang": "en"
+     },
+     "prompt": {
+      "kmr": "'cook' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "aşpêj",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "parêzer",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'lawyer' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "sekreter",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'secretary' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "cook = aşpêj"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "kmr": "Bi îngilîzî binivîse: 'aşpêj'"
+     },
+     "stimulus": {
+      "text": "aşpêj",
+      "lang": "kmr"
+     },
+     "answers": [
+      "cook"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "kmr": "cook = aşpêj"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Peyvan yek bi yek bi dengekî bilind bêje û xwe tomar bike."
+   },
+   "prompts": [
+    {
+     "text": "soldier, firefighter, farmer, shepherd, cook, waiter",
+     "lang": "en",
+     "translation": {
+      "kmr": "leşker, agirkuj, cotkar, şivan, aşpêj, garson"
+     }
+    },
+    {
+     "text": "baker, butcher, grocer, seller, driver, pilot",
+     "lang": "en",
+     "translation": {
+      "kmr": "nanpêj, qesab, beqal, firoşkar, ajovan, pîlot"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Kurmancî → îngilîzî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'beqal' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "grocer",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "scientist",
+       "lang": "en",
+       "why": {
+        "kmr": "'scientist' = zanyar"
+       }
+      },
+      {
+       "id": "c",
+       "text": "housewife",
+       "lang": "en",
+       "why": {
+        "kmr": "'housewife' = kabaniya malê"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "grocer = beqal"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'nanpêj' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "baker",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "job, profession",
+       "lang": "en",
+       "why": {
+        "kmr": "'job, profession' = pîşe"
+       }
+      },
+      {
+       "id": "c",
+       "text": "accountant",
+       "lang": "en",
+       "why": {
+        "kmr": "'accountant' = hesabdar"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "baker = nanpêj"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'garson' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "waiter",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "doctor",
+       "lang": "en",
+       "why": {
+        "kmr": "'doctor' = bijîşk"
+       }
+      },
+      {
+       "id": "c",
+       "text": "worker",
+       "lang": "en",
+       "why": {
+        "kmr": "'worker' = karker"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "waiter = garson"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "îngilîzî → kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "firefighter",
+        "lang": "en"
+       },
+       "right": {
+        "text": "agirkuj",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "seller",
+        "lang": "en"
+       },
+       "right": {
+        "text": "firoşkar",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "soldier",
+        "lang": "en"
+       },
+       "right": {
+        "text": "leşker",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "shepherd",
+        "lang": "en"
+       },
+       "right": {
+        "text": "şivan",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "cook",
+        "lang": "en"
+       },
+       "right": {
+        "text": "aşpêj",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "firefighter = agirkuj; seller = firoşkar; soldier = leşker; shepherd = şivan; cook = aşpêj"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l2.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "pilot",
+      "lang": "en"
+     },
+     "prompt": {
+      "kmr": "'pilot' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "pîlot",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "rojnamevan",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'journalist' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "firoşkar",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'seller' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "pilot = pîlot"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "farmer",
+      "lang": "en"
+     },
+     "prompt": {
+      "kmr": "'farmer' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cotkar",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "nivîskar",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'writer' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "nameber",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'postman' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "farmer = cotkar"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'qesab' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "butcher",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "postman",
+       "lang": "en",
+       "why": {
+        "kmr": "'postman' = nameber"
+       }
+      },
+      {
+       "id": "c",
+       "text": "firefighter",
+       "lang": "en",
+       "why": {
+        "kmr": "'firefighter' = agirkuj"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "butcher = qesab"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l2.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'ajovan' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "driver",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "student",
+       "lang": "en",
+       "why": {
+        "kmr": "'student' = xwendekar"
+       }
+      },
+      {
+       "id": "c",
+       "text": "shepherd",
+       "lang": "en",
+       "why": {
+        "kmr": "'shepherd' = şivan"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "driver = ajovan"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû: soldier, firefighter, farmer, shepherd, cook, waiter, baker, butcher, grocer, seller, driver, pilot"
+    },
+    {
+     "kmr": "Bi kartên dubarekirinê re berdewam bike."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Dersa peyvan ji lîsteyên mijaran (scripts/vocab) hatiye çêkirin; wate û hevok divê ji aliyê axêverekî zimanê dayikê ve werin kontrolkirin."
+ }
+}

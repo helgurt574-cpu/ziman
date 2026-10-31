@@ -1,0 +1,803 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ckb.a1.vt-jobs.l1",
+ "courseId": "en-ckb",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Jobs 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Sorani words about jobs: پیشە, کار, پزیشک, پەرستار, پزیشکی ددان, دەرمانساز, مامۆستا, قوتابی, ئەندازیار, پارێزەر, دادوەر, پۆلیس."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Sorani."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ckb.a1.vt-colours.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.v.job-profession",
+  "ckb.b1.kar",
+  "ckb.v.doctor",
+  "ckb.v.nurse",
+  "ckb.v.dentist",
+  "ckb.v.pharmacist",
+  "ckb.mamosta",
+  "ckb.v.student",
+  "ckb.v.engineer",
+  "ckb.v.lawyer",
+  "ckb.v.judge",
+  "ckb.b1.polis"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about jobs. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ckb.v.job-profession"
+    },
+    {
+     "entryId": "ckb.b1.kar"
+    },
+    {
+     "entryId": "ckb.v.doctor"
+    },
+    {
+     "entryId": "ckb.v.nurse"
+    },
+    {
+     "entryId": "ckb.v.dentist"
+    },
+    {
+     "entryId": "ckb.v.pharmacist"
+    },
+    {
+     "entryId": "ckb.mamosta"
+    },
+    {
+     "entryId": "ckb.v.student"
+    },
+    {
+     "entryId": "ckb.v.engineer"
+    },
+    {
+     "entryId": "ckb.v.lawyer"
+    },
+    {
+     "entryId": "ckb.v.judge"
+    },
+    {
+     "entryId": "ckb.b1.polis"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-jobs-l1.s0",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "دایکم پەرستارە و باوکم مامۆستایە."
+      }
+     ],
+     "translations": {
+      "en": "My mother is a nurse and my father is a teacher."
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.s1",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "چ کارێک دەکەیت؟"
+      }
+     ],
+     "translations": {
+      "en": "What do you do for a living?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "پیشە",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پیشە",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "دادوەر",
+       "lang": "ckb",
+       "why": {
+        "en": "'دادوەر' = judge"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پاککەرەوە",
+       "lang": "ckb",
+       "why": {
+        "en": "'پاککەرەوە' = cleaner"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پیشە = job, profession"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "ئەندازیار",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ئەندازیار",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "چێشتلێنەر",
+       "lang": "ckb",
+       "why": {
+        "en": "'چێشتلێنەر' = cook"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پزیشک",
+       "lang": "ckb",
+       "why": {
+        "en": "'پزیشک' = doctor"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ئەندازیار = engineer"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "کار",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کار",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سەرتاش",
+       "lang": "ckb",
+       "why": {
+        "en": "'سەرتاش' = barber"
+       }
+      },
+      {
+       "id": "c",
+       "text": "وێنەگر",
+       "lang": "ckb",
+       "why": {
+        "en": "'وێنەگر' = photographer"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "کار = work"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "قوتابی",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "en": "What does 'قوتابی' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "student",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "scientist",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'زانا'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "engineer",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ئەندازیار'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "قوتابی = student"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "پەرستار",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "en": "What does 'پەرستار' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "nurse",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "driver",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'شۆفێر'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "grocer",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'بەقاڵ'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پەرستار = nurse"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'nurse' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پەرستار",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "قوتابی",
+       "lang": "ckb",
+       "why": {
+        "en": "'قوتابی' = student"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سەرتاش",
+       "lang": "ckb",
+       "why": {
+        "en": "'سەرتاش' = barber"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پەرستار = nurse"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "پیشە, کار, پزیشک, پەرستار, پزیشکی ددان, دەرمانساز",
+     "lang": "ckb",
+     "translation": {
+      "en": "job, profession, work, doctor, nurse, dentist, pharmacist"
+     }
+    },
+    {
+     "text": "مامۆستا, قوتابی, ئەندازیار, پارێزەر, دادوەر, پۆلیس",
+     "lang": "ckb",
+     "translation": {
+      "en": "teacher, student, engineer, lawyer, judge, police officer"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'judge' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دادوەر",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "پۆلیس",
+       "lang": "ckb",
+       "why": {
+        "en": "'پۆلیس' = police officer"
+       }
+      },
+      {
+       "id": "c",
+       "text": "قوتابی",
+       "lang": "ckb",
+       "why": {
+        "en": "'قوتابی' = student"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دادوەر = judge"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'lawyer' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پارێزەر",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "پزیشک",
+       "lang": "ckb",
+       "why": {
+        "en": "'پزیشک' = doctor"
+       }
+      },
+      {
+       "id": "c",
+       "text": "فەرمانبەر",
+       "lang": "ckb",
+       "why": {
+        "en": "'فەرمانبەر' = civil servant"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پارێزەر = lawyer"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'teacher' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مامۆستا",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "فرۆشیار",
+       "lang": "ckb",
+       "why": {
+        "en": "'فرۆشیار' = seller"
+       }
+      },
+      {
+       "id": "c",
+       "text": "وێنەکێش",
+       "lang": "ckb",
+       "why": {
+        "en": "'وێنەکێش' = painter"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مامۆستا = teacher"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Sorani → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "پیشە",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "job, profession",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "ئەندازیار",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "engineer",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "کار",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "work",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "قوتابی",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "student",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "پەرستار",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "nurse",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "پیشە = job, profession; ئەندازیار = engineer; کار = work; قوتابی = student; پەرستار = nurse"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-jobs-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "دەرمانساز",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "en": "What does 'دەرمانساز' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "pharmacist",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "fisherman",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ماسیگر'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "firefighter",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ئاگرکوژێنەرەوە'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دەرمانساز = pharmacist"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "پزیشک",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "en": "What does 'پزیشک' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "doctor",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "pilot",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'فڕۆکەوان'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "police officer",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'پۆلیس'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پزیشک = doctor"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'police officer' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پۆلیس",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سەرتاش",
+       "lang": "ckb",
+       "why": {
+        "en": "'سەرتاش' = barber"
+       }
+      },
+      {
+       "id": "c",
+       "text": "وێنەگر",
+       "lang": "ckb",
+       "why": {
+        "en": "'وێنەگر' = photographer"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پۆلیس = police officer"
+     }
+    },
+    {
+     "id": "a1-vt-jobs-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'dentist' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پزیشکی ددان",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "فرۆشیار",
+       "lang": "ckb",
+       "why": {
+        "en": "'فرۆشیار' = seller"
+       }
+      },
+      {
+       "id": "c",
+       "text": "وەرگێڕ",
+       "lang": "ckb",
+       "why": {
+        "en": "'وەرگێڕ' = translator"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پزیشکی ددان = dentist"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: پیشە, کار, پزیشک, پەرستار, پزیشکی ددان, دەرمانساز, مامۆستا, قوتابی, ئەندازیار, پارێزەر, دادوەر, پۆلیس"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}
