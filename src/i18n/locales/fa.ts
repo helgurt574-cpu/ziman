@@ -116,6 +116,7 @@ const fa: PartialMessages = {
     examples: 'واژه‌های نمونه', filter: 'پالایش حروف', filters: { all: 'همه', vowel: 'واکه‌ها', consonant: 'همخوان‌ها' },
   },
   words: {
+    more: 'نمایش {{count}} واژهٔ دیگر',
     title: 'واژه‌نامه و واژه‌ها', search: 'جستجو…', direction: 'جهت جستجو', topic: 'موضوع', allTopics: 'همهٔ موضوع‌ها',
     count_one: '{{count}} واژه', count_other: '{{count}} واژه', addToReview: 'افزودن به فهرست مطالعه', inReview: 'در فهرست شماست',
     forms: 'صرف‌ها و شکل‌ها', examples: 'نمونه‌ها', related: 'واژه‌های مرتبط',

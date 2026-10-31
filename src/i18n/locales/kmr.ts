@@ -115,6 +115,7 @@ const kmr: PartialMessages = {
     examples: 'Peyvên mînak', filter: 'Tîpan parzûn bike', filters: { all: 'Hemû', vowel: 'Dengdêr', consonant: 'Dengdar' },
   },
   words: {
+    more: '{{count}} peyvên din nîşan bide',
     title: 'Ferheng û peyv', search: 'Bigere…', direction: 'Aliyê lêgerînê', topic: 'Mijar', allTopics: 'Hemû mijar',
     count_one: '{{count}} peyv', count_other: '{{count}} peyv', addToReview: 'Li lîsteya xebatê zêde bike', inReview: 'Di lîsteya te de ye',
     forms: 'Kişandin û form', examples: 'Mînak', related: 'Peyvên têkildar',

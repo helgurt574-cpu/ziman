@@ -121,6 +121,7 @@ const ar: PartialMessages = {
     examples: 'كلمات نموذجية', filter: 'تصفية الحروف', filters: { all: 'الكل', vowel: 'حروف العلة', consonant: 'الحروف الساكنة' },
   },
   words: {
+    more: 'اعرض {{count}} كلمة أخرى',
     title: 'المعجم والكلمات', search: 'ابحث…', direction: 'اتجاه البحث', topic: 'الموضوع', allTopics: 'كل المواضيع',
     count_zero: 'لا كلمات', count_one: 'كلمة واحدة', count_two: 'كلمتان', count_few: '{{count}} كلمات', count_many: '{{count}} كلمة', count_other: '{{count}} كلمة',
     addToReview: 'أضف إلى قائمة دراستي', inReview: 'في قائمتك',

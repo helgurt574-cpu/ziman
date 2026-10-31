@@ -116,6 +116,7 @@ const ckb: PartialMessages = {
     examples: 'وشەی نموونە', filter: 'پاڵاوتنی پیتەکان', filters: { all: 'هەمووی', vowel: 'بزوێنەکان', consonant: 'نەبزوێنەکان' },
   },
   words: {
+    more: '{{count}} وشەی تر پیشان بدە',
     title: 'فەرهەنگ و وشەکان', search: 'گەڕان…', direction: 'ئاراستەی گەڕان', topic: 'بابەت', allTopics: 'هەموو بابەتەکان',
     count_one: '{{count}} وشە', count_other: '{{count}} وشە', addToReview: 'زیادی بکە بۆ لیستی خوێندنم', inReview: 'لە لیستەکەتدایە',
     forms: 'گەردان و شێوەکان', examples: 'نموونەکان', related: 'وشە پەیوەندیدارەکان',

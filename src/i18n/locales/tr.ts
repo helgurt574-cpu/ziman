@@ -105,6 +105,7 @@ const tr = {
     examples: 'Örnek kelimeler', filter: 'Harfleri süz', filters: { all: 'Tümü', vowel: 'Ünlüler', consonant: 'Ünsüzler' },
   },
   words: {
+    more: '{{count}} kelime daha göster',
     title: 'Sözlük ve kelimeler', search: 'Ara…', direction: 'Arama yönü', topic: 'Konu', allTopics: 'Bütün konular',
     count_one: '{{count}} kelime', count_other: '{{count}} kelime', addToReview: 'Çalışma listeme ekle', inReview: 'Listende',
     forms: 'Çekimler ve biçimler', examples: 'Örnekler', related: 'İlgili kelimeler',

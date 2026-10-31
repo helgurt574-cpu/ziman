@@ -122,6 +122,8 @@ export function GrammarPage() {
 }
 
 /** Çift yönlü sözlük: hedef dilde ya da ana dildeki karşılıkta arama. */
+const WORDS_PAGE = 120;
+
 export function WordsPage() {
   const { t } = useTranslation();
   const { bundle } = useApp();
@@ -129,6 +131,8 @@ export function WordsPage() {
   const [q, setQ] = useState('');
   const [dir, setDir] = useState<'target' | 'source'>('target');
   const [tag, setTag] = useState('');
+  // Binlerce kart birden çizilmesin (telefonlar ve testler için ağır): ilk sayfa + "daha fazla"
+  const [limit, setLimit] = useState(WORDS_PAGE);
   const langName = useLanguageName();
   if (!course) return <Notice kind="info">{t('common.chooseCourse')}</Notice>;
   const entries = [...(bundle.lexicons.get(course.target)?.values() ?? [])];
@@ -151,18 +155,23 @@ export function WordsPage() {
           <button type="button" className={`btn btn-small ${dir === 'source' ? 'btn-primary' : 'btn-ghost'}`} aria-pressed={dir === 'source'} onClick={() => setDir('source')}>{langName(course.source)} <span className="arrow" aria-hidden="true">→</span> {langName(course.target)}</button>
         </div>
         <label className="sr-only" htmlFor="word-search">{t('words.search')}</label>
-        <input id="word-search" type="search" className="text-input" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t('words.search')}
+        <input id="word-search" type="search" className="text-input" value={q} onChange={(e) => { setQ(e.target.value); setLimit(WORDS_PAGE); }} placeholder={t('words.search')}
           lang={dir === 'target' ? course.target : course.source} dir="auto" />
         <label className="sr-only" htmlFor="word-tag">{t('words.topic')}</label>
-        <select id="word-tag" className="text-input" value={tag} onChange={(e) => setTag(e.target.value)}>
+        <select id="word-tag" className="text-input" value={tag} onChange={(e) => { setTag(e.target.value); setLimit(WORDS_PAGE); }}>
           <option value="">{t('words.allTopics')}</option>
           {tags.map((x) => <option key={x} value={x}>{t(`topics.${x}`, { defaultValue: x })}</option>)}
         </select>
       </div>
       <p className="small muted" aria-live="polite">{t('words.count', { count: results.length })}</p>
       <div className="word-grid">
-        {results.map((e) => <WordCard key={e.id} entry={e} lang={course.target} courseId={course.id} />)}
+        {results.slice(0, limit).map((e) => <WordCard key={e.id} entry={e} lang={course.target} courseId={course.id} />)}
       </div>
+      {results.length > limit && (
+        <button type="button" className="btn" onClick={() => setLimit(limit + WORDS_PAGE)}>
+          {t('words.more', { count: Math.min(WORDS_PAGE, results.length - limit) })}
+        </button>
+      )}
     </div>
   );
 }

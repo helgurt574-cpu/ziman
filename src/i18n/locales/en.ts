@@ -107,6 +107,7 @@ const en: Messages = {
     examples: 'Example words', filter: 'Filter letters', filters: { all: 'All', vowel: 'Vowels', consonant: 'Consonants' },
   },
   words: {
+    more: 'Show {{count}} more words',
     title: 'Dictionary & words', search: 'Search…', direction: 'Search direction', topic: 'Topic', allTopics: 'All topics',
     count_one: '{{count}} word', count_other: '{{count}} words', addToReview: 'Add to my study list', inReview: 'In your list',
     forms: 'Inflections & forms', examples: 'Examples', related: 'Related words',
