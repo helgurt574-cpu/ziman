@@ -1,0 +1,27 @@
+# tr kelime	tr	en	kmr	ckb	ar	fa
+hava	Hava bugün çok güzel.	The weather is very nice today.	Îro hewa pir xweş e.	ئەمڕۆ کەشوهەوا زۆر خۆشە.	الطَّقْسُ جَمِيلٌ جِدًّا الْيَوْمَ.	امروز هوا خیلی خوب است.
+güneş	Güneş doğudan doğar.	The sun rises in the east.	Roj ji rojhilat hiltê.	خۆر لە ڕۆژهەڵاتەوە هەڵدێت.	تَشْرُقُ الشَّمْسُ مِنَ الشَّرْقِ.	خورشید از شرق طلوع می‌کند.
+yağmur	Yağmur bütün gün durmadı.	The rain didn't stop all day.	Baran hemû rojê nesekinî.	باران هەموو ڕۆژەکە نەوەستا.	لَمْ يَتَوَقَّفِ الْمَطَرُ طَوَالَ الْيَوْمِ.	باران تمام روز بند نیامد.
+kar	Çocuklar karda oynuyor.	The children are playing in the snow.	Zarok di berfê de dilîzin.	منداڵەکان لە بەفرەکەدا یاری دەکەن.	الْأَطْفَالُ يَلْعَبُونَ فِي الثَّلْجِ.	بچه‌ها در برف بازی می‌کنند.
+rüzgâr	Rüzgâr çok sert esiyor.	The wind is blowing very hard.	Ba pir bi hêz tê.	با زۆر بەهێز هەڵدەکات.	الرِّيحُ تَهُبُّ بِشِدَّةٍ.	باد خیلی شدید می‌وزد.
+bulut	Gökyüzünde kara bulutlar var.	There are dark clouds in the sky.	Li asîman ewrên reş hene.	هەوری ڕەش لە ئاسماندا هەیە.	فِي السَّمَاءِ غُيُومٌ سَوْدَاءُ.	در آسمان ابرهای سیاه هست.
+fırtına	Fırtına yüzünden gemiler limandan çıkmadı.	Because of the storm the ships didn't leave the port.	Ji ber bahozê keştî ji benderê derneketin.	بەهۆی زریانەکەوە کەشتییەکان لە بەندەر دەرنەچوون.	بِسَبَبِ الْعَاصِفَةِ لَمْ تَخْرُجِ السُّفُنُ مِنَ الْمِينَاءِ.	به خاطر طوفان کشتی‌ها از بندر بیرون نرفتند.
+sis	Sabah sis vardı, hiçbir şey görünmüyordu.	There was fog in the morning; you couldn't see anything.	Sibehê mij hebû, tiştek xuya nedikir.	بەیانی تەم هەبوو، هیچ شتێک دیار نەبوو.	كَانَ هُنَاكَ ضَبَابٌ صَبَاحًا، وَلَمْ يَكُنْ يُرَى شَيْءٌ.	صبح مه بود و هیچ چیز دیده نمی‌شد.
+buz	Yol buz tuttu, dikkatli sür.	The road is icy; drive carefully.	Rê qeşa girtiye, bi baldarî bajo.	ڕێگاکە سەهۆڵی گرتووە، بە وریاییەوە لێبخوڕە.	الطَّرِيقُ مُغَطًّى بِالْجَلِيدِ، قُدْ بِحَذَرٍ.	جاده یخ زده است؛ با احتیاط رانندگی کن.
+gökyüzü	Gece gökyüzü çok açıktı.	The night sky was very clear.	Bi şev asîman pir sayî bû.	شەو ئاسمان زۆر ساماڵ بوو.	كَانَتِ السَّمَاءُ صَافِيَةً جِدًّا فِي اللَّيْلِ.	شب آسمان خیلی صاف بود.
+ay (gökteki)	Bu gece ay dolunay.	Tonight the moon is full.	Îşev heyv tije ye.	ئەمشەو مانگ چواردەیە.	الْقَمَرُ بَدْرٌ هَذِهِ اللَّيْلَةَ.	امشب ماه کامل است.
+yıldız	Köyde gece yıldızları görebilirsin.	In the village you can see the stars at night.	Li gund bi şev tu dikarî stêrkan bibînî.	لە گوند شەوان دەتوانیت ئەستێرەکان ببینیت.	يُمْكِنُكَ أَنْ تَرَى النُّجُومَ لَيْلًا فِي الْقَرْيَةِ.	در روستا شب می‌توانی ستاره‌ها را ببینی.
+sıcaklık	Yarın sıcaklık düşecek.	Tomorrow the temperature will drop.	Sibê germahî dê dakeve.	سبەی پلەی گەرما دادەبەزێت.	سَتَنْخَفِضُ دَرَجَةُ الْحَرَارَةِ غَدًا.	فردا دما پایین می‌آید.
+derece	Bugün hava sıfırın altında beş derece.	Today it's five degrees below zero.	Îro hewa pênc derece di bin sifirê de ye.	ئەمڕۆ پێنج پلە لە ژێر سفرە.	دَرَجَةُ الْحَرَارَةِ الْيَوْمَ خَمْسُ دَرَجَاتٍ تَحْتَ الصِّفْرِ.	امروز هوا پنج درجه زیر صفر است.
+mevsim	Bir yılda dört mevsim var.	There are four seasons in a year.	Di salekê de çar demsal hene.	ساڵ چوار وەرزی هەیە.	فِي السَّنَةِ أَرْبَعَةُ فُصُولٍ.	سال چهار فصل دارد.
+ilkbahar	İlkbaharda ağaçlar çiçek açar.	In spring the trees blossom.	Biharê dar kulîlk didin.	لە بەهاردا دارەکان گوڵ دەکەن.	تُزْهِرُ الْأَشْجَارُ فِي الرَّبِيعِ.	در بهار درختان شکوفه می‌دهند.
+yaz	Yazın denize gideriz.	In summer we go to the seaside.	Havînê em diçin ber deryayê.	لە هاویندا دەچینە کەناری دەریا.	نَذْهَبُ إِلَى الْبَحْرِ فِي الصَّيْفِ.	تابستان به کنار دریا می‌رویم.
+sonbahar	Sonbaharda yapraklar düşer.	In autumn the leaves fall.	Payîzê pel dikevin.	لە پاییزدا گەڵاکان هەڵدەوەرن.	تَتَسَاقَطُ الْأَوْرَاقُ فِي الْخَرِيفِ.	در پاییز برگ‌ها می‌ریزند.
+kış	Kış burada çok uzun sürer.	Winter lasts a very long time here.	Li vir zivistan pir dirêj dikişîne.	لێرە زستان زۆر درێژ دەخایەنێت.	الشِّتَاءُ هُنَا طَوِيلٌ جِدًّا.	زمستان اینجا خیلی طول می‌کشد.
+şemsiye	Şemsiyemi otobüste unuttum.	I left my umbrella on the bus.	Min sîwana xwe di otobûsê de ji bîr kir.	چەترەکەمم لە پاسەکەدا بەجێهێشت.	نَسِيتُ مِظَلَّتِي فِي الْحَافِلَةِ.	چترم را در اتوبوس جا گذاشتم.
+sıcak	Bugün çok sıcak, dışarı çıkmayalım.	It's very hot today; let's not go out.	Îro pir germ e, werin em dernekevin.	ئەمڕۆ زۆر گەرمە، با نەچینە دەرەوە.	الْجَوُّ حَارٌّ جِدًّا الْيَوْمَ، لِنَبْقَ فِي الْبَيْتِ.	امروز خیلی گرم است؛ بیرون نرویم.
+soğuk	Su çok soğuk, yüzemem.	The water is very cold; I can't swim.	Av pir sar e, ez nikarim avjeniyê bikim.	ئاوەکە زۆر ساردە، ناتوانم مەلە بکەم.	الْمَاءُ بَارِدٌ جِدًّا، لَا أَسْتَطِيعُ السِّبَاحَةَ.	آب خیلی سرد است؛ نمی‌توانم شنا کنم.
+yağmurlu	Yağmurlu günlerde evde kitap okurum.	On rainy days I read books at home.	Di rojên baranî de ez li malê pirtûkan dixwînim.	لە ڕۆژە بارانییەکاندا لە ماڵەوە کتێب دەخوێنمەوە.	فِي الْأَيَّامِ الْمُمْطِرَةِ أَقْرَأُ الْكُتُبَ فِي الْبَيْتِ.	در روزهای بارانی در خانه کتاب می‌خوانم.
+bulutlu	Hava bulutlu ama yağmur yok.	It's cloudy, but there's no rain.	Hewa ewrayî ye, lê baran tune.	کەشوهەوا هەوراوییە، بەڵام باران نییە.	الْجَوُّ غَائِمٌ لَكِنْ لَا يُوجَدُ مَطَرٌ.	هوا ابری است ولی باران نمی‌بارد.
+kuru	Bu yaz çok kuru geçti.	This summer was very dry.	Ev havîn pir hişk derbas bû.	ئەم هاوینە زۆر وشک بوو.	كَانَ هَذَا الصَّيْفُ جَافًّا جِدًّا.	این تابستان خیلی خشک گذشت.
+ıslak	Saçların ıslak, kurula.	Your hair is wet; dry it.	Porê te şil e, hişk bike.	قژت تەڕە، وشکی بکەرەوە.	شَعْرُكَ مُبْتَلٌّ، جَفِّفْهُ.	موهایت خیس است؛ خشکش کن.

@@ -42,7 +42,7 @@ UI = {
   out1='Bu kelimelerin anlamını bilirim.', out2='Kelimeleri duyduğumda tanırım.', out3='Kelimeleri {T} yazabilirim.',
   review='Önceki derslerden', rev1='Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle.',
   intro='Yeni kelimeler', p1='Bu derste «{topic}» konusundan {count} kelime var. Her kelimeyi dinle ve sesli tekrar et.',
-  words='Kelimeler', sentences='Örnek cümleler', listening='Dinleme', rw='Okuma ve yazma', to_target='Türkçe → {T}',
+  words='Kelimeler', sentences='Örnek cümleler', wordsent='Kelimeler cümlede', listening='Dinleme', rw='Okuma ve yazma', to_target='Türkçe → {T}',
   to_source='{T} → Türkçe', assessment='Değerlendirme', summary='Özet', speaking='Konuşma',
   speak_intro='Kelimeleri sırayla sesli söyle ve kendini kaydet.',
   listen_p='Dinle. Hangi kelime?', mc_p="'{g}' {T} hangisi?", meaning_p="'{w}' ne demek?", type_p="{T} yaz: '{g}'",
@@ -54,7 +54,7 @@ UI = {
   out1='I know the meaning of these words.', out2='I recognise the words when I hear them.', out3='I can write the words in {T}.',
   review='From earlier lessons', rev1='Say the new words aloud and add them to your review cards.',
   intro='New words', p1='This lesson has {count} words about {topic_l}. Listen to each word and repeat it aloud.',
-  words='Words', sentences='Example sentences', listening='Listening', rw='Reading and writing', to_target='English → {T}',
+  words='Words', sentences='Example sentences', wordsent='Words in sentences', listening='Listening', rw='Reading and writing', to_target='English → {T}',
   to_source='{T} → English', assessment='Assessment', summary='Summary', speaking='Speaking',
   speak_intro='Say the words aloud one by one and record yourself.',
   listen_p='Listen. Which word?', mc_p="Which is '{g}' in {T}?", meaning_p="What does '{w}' mean?", type_p="Write in {T}: '{g}'",
@@ -66,7 +66,7 @@ UI = {
   out1='Ez wateya van peyvan dizanim.', out2='Dema ez dibihîzim, ez peyvan nas dikim.', out3='Ez dikarim peyvan bi {T} binivîsim.',
   review='Ji dersên berê', rev1='Peyvên nû bi dengekî bilind dubare bike û li kartên dubarekirinê zêde bike.',
   intro='Peyvên nû', p1='Di vê dersê de li ser {topic_l} {count} peyv hene. Guh bide her peyvê û bi dengekî bilind dubare bike.',
-  words='Peyv', sentences='Hevokên mînak', listening='Guhdarî', rw='Xwendin û nivîsandin', to_target='Kurmancî → {T}',
+  words='Peyv', sentences='Hevokên mînak', wordsent='Peyv di hevokan de', listening='Guhdarî', rw='Xwendin û nivîsandin', to_target='Kurmancî → {T}',
   to_source='{T} → kurmancî', assessment='Nirxandin', summary='Kurte', speaking='Axaftin',
   speak_intro='Peyvan yek bi yek bi dengekî bilind bêje û xwe tomar bike.',
   listen_p='Guhdarî bike. Kîjan peyv?', mc_p="'{g}' bi {T} kîjan e?", meaning_p="'{w}' çi ye?", type_p="Bi {T} binivîse: '{g}'",
@@ -78,7 +78,7 @@ UI = {
   out1='واتای ئەم وشانە دەزانم.', out2='کاتێک دەیانبیستم، وشەکان دەناسمەوە.', out3='دەتوانم وشەکان بە {T} بنووسم.',
   review='لە وانەکانی پێشوو', rev1='وشە نوێیەکان بە دەنگی بەرز دووبارە بکەرەوە و بیانخەرە ناو کارتەکانی دووبارەکردنەوە.',
   intro='وشە نوێیەکان', p1='لەم وانەیەدا {count} وشە دەربارەی {topic_l} هەیە. گوێ لە هەر وشەیەک بگرە و بە دەنگی بەرز دووبارەی بکەرەوە.',
-  words='وشەکان', sentences='ڕستەی نموونە', listening='گوێگرتن', rw='خوێندنەوە و نووسین', to_target='سۆرانی → {T}',
+  words='وشەکان', sentences='ڕستەی نموونە', wordsent='وشەکان لە ڕستەدا', listening='گوێگرتن', rw='خوێندنەوە و نووسین', to_target='سۆرانی → {T}',
   to_source='{T} → سۆرانی', assessment='هەڵسەنگاندن', summary='کورتە', speaking='قسەکردن',
   speak_intro='وشەکان یەک بە یەک بە دەنگی بەرز بڵێ و دەنگی خۆت تۆمار بکە.',
   listen_p='گوێ بگرە. کام وشە؟', mc_p="'{g}' بە {T} کامەیە؟", meaning_p="'{w}' واتای چییە؟", type_p="بە {T} بنووسە: '{g}'",
@@ -90,7 +90,7 @@ UI = {
   out1='أعرف معنى هذه الكلمات.', out2='أتعرّف على الكلمات عندما أسمعها.', out3='أستطيع كتابة الكلمات بـ{T}.',
   review='من الدروس السابقة', rev1='ردّد الكلمات الجديدة بصوت عالٍ وأضفها إلى بطاقات المراجعة.',
   intro='كلمات جديدة', p1='في هذا الدرس {count} كلمة عن {topic_l}. استمع إلى كلّ كلمة وردّدها بصوت عالٍ.',
-  words='الكلمات', sentences='جمل أمثلة', listening='الاستماع', rw='القراءة والكتابة', to_target='العربيّة ← {T}',
+  words='الكلمات', sentences='جمل أمثلة', wordsent='الكلمات في جمل', listening='الاستماع', rw='القراءة والكتابة', to_target='العربيّة ← {T}',
   to_source='{T} ← العربيّة', assessment='التقييم', summary='الخلاصة', speaking='التحدّث',
   speak_intro='قل الكلمات واحدة واحدة بصوت عالٍ وسجّل صوتك.',
   listen_p='استمع. أيّ كلمة؟', mc_p="ما «{g}» بـ{T}؟", meaning_p="ما معنى «{w}»؟", type_p="اكتب بـ{T}: «{g}»",
@@ -102,7 +102,7 @@ UI = {
   out1='معنی این واژه‌ها را می‌دانم.', out2='وقتی واژه‌ها را می‌شنوم آن‌ها را می‌شناسم.', out3='می‌توانم واژه‌ها را به {T} بنویسم.',
   review='از درس‌های قبل', rev1='واژه‌های تازه را بلند تکرار کن و به کارت‌های مرور اضافه کن.',
   intro='واژه‌های تازه', p1='در این درس {count} واژه دربارهٔ {topic_l} هست. به هر واژه گوش کن و بلند تکرارش کن.',
-  words='واژه‌ها', sentences='جمله‌های نمونه', listening='شنیدن', rw='خواندن و نوشتن', to_target='فارسی ← {T}',
+  words='واژه‌ها', sentences='جمله‌های نمونه', wordsent='واژه‌ها در جمله', listening='شنیدن', rw='خواندن و نوشتن', to_target='فارسی ← {T}',
   to_source='{T} ← فارسی', assessment='ارزیابی', summary='خلاصه', speaking='صحبت کردن',
   speak_intro='واژه‌ها را یکی‌یکی بلند بگو و صدایت را ضبط کن.',
   listen_p='گوش کن. کدام واژه؟', mc_p="«{g}» به {T} کدام است؟", meaning_p="«{w}» یعنی چه؟", type_p="به {T} بنویس: «{g}»",
@@ -110,6 +110,9 @@ UI = {
   sum1='واژه‌های تازه: {words}', sum2='تمرین را با کارت‌های مرور ادامه بده.',
   notes='درس واژه از فهرست‌های موضوعی (scripts/vocab) ساخته شده است؛ معنی‌ها و جمله‌ها باید به‌دست گویشور بومی بازبینی شوند.'),
 }
+
+
+LANGS_EX = ['tr', 'en', 'kmr', 'ckb', 'ar', 'fa']
 
 
 def load_topics():
@@ -148,6 +151,22 @@ def load_topics():
                 if raw.strip() and not raw.startswith('#'):
                     tg, sr, text = raw.split('\t', 2)
                     rules.setdefault((tg, sr), []).append(text.strip())
+        # İsteğe bağlı kelime başına örnek cümle: <dosya>.ex — "tr kelime<TAB>tr<TAB>en<TAB>kmr<TAB>ckb<TAB>ar<TAB>fa"
+        ex = {}
+        ef = f.with_suffix('.ex')
+        if ef.exists():
+            for raw in ef.read_text(encoding='utf-8').splitlines():
+                if raw.strip() and not raw.startswith('#'):
+                    cells = [c.strip() for c in raw.split('\t')]
+                    if len(cells) != 7 or not all(cells):
+                        raise SystemExit(f'{ef.name}: 7 sütun gerekli: {raw}')
+                    ex[cells[0]] = dict(zip(LANGS_EX, cells[1:]))
+            keys = {r['tr'] for r in rows}
+            bad = [k for k in ex if k not in keys]
+            if bad:
+                raise SystemExit(f'{ef.name}: listede olmayan kelime: {bad}')
+        for r in rows:
+            r['_ex'] = ex.get(r['tr'])
         topics.append({'file': f.stem, 'id': meta['topic'], 'rules': rules, 'level': meta.get('level', 'A1'), 'icon': meta.get('icon', '📚'),
                        'title': meta['title'], 'title_l': meta['title_l'], 'rows': rows, 'sentences': sents})
     return topics
@@ -216,6 +235,9 @@ def build_lexicons(topics):
                         entry['tags'].append(tag)
                 if row.get('img') and not entry.get('image'):
                     entry['image'] = row['img']
+                x = row.get('_ex')
+                if x and not any(e.get('text') == x[l] for e in entry.setdefault('examples', [])):
+                    entry['examples'].append({'text': x[l], 'translations': {o: x[o] for o in LANGS if o != l}})
                 resolved[(t['id'], i, l)] = entry
     for l in LANGS:
         (ROOT / f'content/lexicon/{l}.json').write_text(json.dumps(lex[l], ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
@@ -389,6 +411,11 @@ def make_lesson(cid, src, tgt, t, lid, n, nlessons, chunk, all_items, sentences,
         sections.append({'id': 'sentences', 'type': 'sentences', 'slot': 'sentences', 'title': L(fmt('sentences')),
                          'sentences': [{'id': f'{tag}.s{i}', 'lang': tgt, 'segments': [{'text': s[tgt]}], 'translations': L(s[src])}
                                        for i, s in enumerate(sentences)]})
+    wex = [(it, it[1]['_ex']) for it in words if it[1].get('_ex')]
+    if wex:
+        sections.append({'id': 'word-sentences', 'type': 'sentences', 'slot': 'sentences', 'title': L(fmt('wordsent')),
+                         'sentences': [{'id': f'{tag}.w{i}', 'lang': tgt, 'segments': [{'text': x[tgt]}], 'translations': L(x[src])}
+                                       for i, (it, x) in enumerate(wex)]})
     sections += [
         {'id': 'listening', 'type': 'exercises', 'slot': 'listening', 'title': L(fmt('listening')),
          'exercises': [listen(f'{tag}.listen.{i}', it) for i, it in enumerate(w[:3])]},
@@ -426,7 +453,7 @@ MORE = {
     'ar': ('كلمات أكثر: {topic}', 'جمل أمثلة أكثر: {topic}'),
     'fa': ('واژه‌های بیشتر: {topic}', 'جمله‌های نمونهٔ بیشتر: {topic}'),
 }
-MORE_WORDS, MORE_SENTS, MAX_TOPICS = 24, 3, 2
+MORE_WORDS, MORE_SENTS, MAX_TOPICS, MORE_WORD_SENTS = 24, 3, 2, 6
 
 
 def enrich_old_lessons(cid, src, tgt, topics, resolved):
@@ -469,7 +496,8 @@ def enrich_old_lessons(cid, src, tgt, topics, resolved):
         wt, st = (x.format(topic=topic) for x in MORE[src])
         new = [{'id': f'more-{t["id"]}', 'type': 'vocabulary', 'slot': 'vocabulary', 'title': {src: wt},
                 'words': [{'entryId': i} for i in extra]}]
-        sents = t['sentences'][:MORE_SENTS]
+        exs = {resolved[(t['id'], i, tgt)]['id']: r['_ex'] for i, r in enumerate(t['rows']) if r.get('_ex')}
+        sents = t['sentences'][:MORE_SENTS] + [exs[i] for i in extra if i in exs][:MORE_WORD_SENTS]
         if sents:
             new.append({'id': f'more-{t["id"]}-s', 'type': 'sentences', 'slot': 'sentences', 'title': {src: st},
                         'sentences': [{'id': f'{d["id"]}.more-{t["id"]}.s{i}', 'lang': tgt, 'segments': [{'text': x[tgt]}],

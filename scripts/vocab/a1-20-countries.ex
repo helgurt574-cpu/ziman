@@ -1,0 +1,24 @@
+# tr kelime	tr	en	kmr	ckb	ar	fa
+Türkiye	Türkiye'de çok güzel deniz kenarları var.	Turkey has very beautiful coasts.	Li Tirkiyeyê qeraxên deryayê yên pir xweşik hene.	تورکیا کەناری دەریای زۆر جوانی هەیە.	فِي تُرْكِيَا شَوَاطِئُ جَمِيلَةٌ جِدًّا.	ترکیه سواحل خیلی زیبایی دارد.
+Irak	Irak'ta iki büyük nehir var: Dicle ve Fırat.	Iraq has two big rivers: the Tigris and the Euphrates.	Li Iraqê du çemên mezin hene: Dîcle û Firat.	عێراق دوو ڕووباری گەورەی هەیە: دیجلە و فورات.	فِي الْعِرَاقِ نَهْرَانِ كَبِيرَانِ: دِجْلَةُ وَالْفُرَاتُ.	عراق دو رود بزرگ دارد: دجله و فرات.
+İran	İran'da Nevruz büyük bir bayramdır.	In Iran Newroz is a big festival.	Li Îranê Newroz cejneke mezin e.	لە ئێران نەورۆز جەژنێکی گەورەیە.	النَّوْرُوزُ عِيدٌ كَبِيرٌ فِي إِيرَانَ.	در ایران نوروز جشن بزرگی است.
+Suriye	Halep Suriye'nin eski bir şehri.	Aleppo is an old city in Syria.	Heleb bajarekî kevn ê Sûriyeyê ye.	حەلەب شارێکی کۆنی سووریایە.	حَلَبُ مَدِينَةٌ قَدِيمَةٌ فِي سُورِيَا.	حلب شهری قدیمی در سوریه است.
+Kürdistan	Kürdistan'ın dağları çok yüksek.	The mountains of Kurdistan are very high.	Çiyayên Kurdistanê pir bilind in.	شاخەکانی کوردستان زۆر بەرزن.	جِبَالُ كُرْدِسْتَانَ عَالِيَةٌ جِدًّا.	کوه‌های کردستان خیلی بلندند.
+Almanya	Kuzenim Almanya'da mühendis.	My cousin is an engineer in Germany.	Pismamê min li Almanyayê endezyar e.	ئامۆزاکەم لە ئەڵمانیا ئەندازیارە.	ابْنُ عَمِّي مُهَنْدِسٌ فِي أَلْمَانِيَا.	پسرعمویم در آلمان مهندس است.
+İngiltere	Londra İngiltere'nin başkenti.	London is the capital of England.	Londra paytexta Îngilîstanê ye.	لەندەن پایتەختی ئینگلتەرایە.	لَنْدَنُ عَاصِمَةُ إِنْجِلْتِرَا.	لندن پایتخت انگلستان است.
+Amerika	Amerika çok uzak bir ülke.	America is a very distant country.	Amerîka welatekî pir dûr e.	ئەمریکا وڵاتێکی زۆر دوورە.	أَمْرِيكَا بَلَدٌ بَعِيدٌ جِدًّا.	آمریکا کشور خیلی دوری است.
+Fransa	Fransa'ya hiç gittin mi?	Have you ever been to France?	Tu qet çûyî Fransayê?	هەرگیز چوویت بۆ فەرەنسا؟	هَلْ ذَهَبْتَ إِلَى فَرَنْسَا مِنْ قَبْلُ؟	تا حالا به فرانسه رفته‌ای؟
+Rusya	Rusya dünyanın en büyük ülkesi.	Russia is the biggest country in the world.	Rûsya welatê herî mezin ê cîhanê ye.	ڕووسیا گەورەترین وڵاتی جیهانە.	رُوسِيَا أَكْبَرُ دَوْلَةٍ فِي الْعَالَمِ.	روسیه بزرگ‌ترین کشور جهان است.
+Avrupa	Bu yaz Avrupa'yı gezeceğiz.	This summer we'll travel around Europe.	Vê havînê em ê li Ewropayê bigerin.	ئەم هاوینە بە ئەورووپادا دەگەڕێین.	سَنَتَجَوَّلُ فِي أُورُوبَّا هَذَا الصَّيْفَ.	این تابستان در اروپا گردش می‌کنیم.
+Asya	Asya en büyük kıtadır.	Asia is the largest continent.	Asya parzemîna herî mezin e.	ئاسیا گەورەترین کیشوەرە.	آسِيَا أَكْبَرُ قَارَّةٍ.	آسیا بزرگ‌ترین قاره است.
+Afrika	Afrika'da filler ve aslanlar yaşar.	Elephants and lions live in Africa.	Li Afrîkayê fîl û şêr dijîn.	لە ئەفریقا فیل و شێر دەژین.	تَعِيشُ الْفِيَلَةُ وَالْأُسُودُ فِي أَفْرِيقِيَا.	در آفریقا فیل و شیر زندگی می‌کنند.
+Türkçe	Türkçeyi İstanbul'da öğrendim.	I learnt Turkish in Istanbul.	Min tirkî li Stenbolê hîn bû.	تورکیم لە ئەستەنبوڵ فێر بووم.	تَعَلَّمْتُ التُّرْكِيَّةَ فِي إِسْطَنْبُولَ.	ترکی را در استانبول یاد گرفتم.
+İngilizce	İngilizceyi iyi konuşuyor musun?	Do you speak English well?	Tu baş bi îngilîzî diaxivî?	ئینگلیزی باش قسە دەکەیت؟	هَلْ تَتَكَلَّمُ الْإِنْجِلِيزِيَّةَ جَيِّدًا؟	انگلیسی را خوب صحبت می‌کنی؟
+Kürtçe	Evde Kürtçe konuşuyoruz.	We speak Kurdish at home.	Em li malê bi kurdî diaxivin.	لە ماڵەوە بە کوردی قسە دەکەین.	نَتَكَلَّمُ الْكُرْدِيَّةَ فِي الْبَيْتِ.	در خانه کردی صحبت می‌کنیم.
+Arapça	Arapça okumayı öğreniyorum.	I'm learning to read Arabic.	Ez fêrî xwendina erebî dibim.	فێری خوێندنەوەی عەرەبی دەبم.	أَتَعَلَّمُ قِرَاءَةَ الْعَرَبِيَّةِ.	دارم خواندن عربی را یاد می‌گیرم.
+Farsça	Farsça şiirleri çok güzel.	Persian poems are very beautiful.	Helbestên farisî pir xweşik in.	شیعرە فارسییەکان زۆر جوانن.	الْأَشْعَارُ الْفَارِسِيَّةُ جَمِيلَةٌ جِدًّا.	شعرهای فارسی خیلی زیبا هستند.
+Almanca	Almanca zor bir dil mi?	Is German a difficult language?	Almanî zimanekî zehmet e?	ئەڵمانی زمانێکی قورسە؟	هَلِ الْأَلْمَانِيَّةُ لُغَةٌ صَعْبَةٌ؟	آیا آلمانی زبان سختی است؟
+Türk	Komşumuz Türk, eşi Kürt.	Our neighbour is Turkish and his wife is Kurdish.	Cîranê me Tirk e, jina wî Kurd e.	دراوسێکەمان تورکە و ژنەکەی کوردە.	جَارُنَا تُرْكِيٌّ وَزَوْجَتُهُ كُرْدِيَّةٌ.	همسایه‌مان ترک است و همسرش کرد.
+Kürt	Kürtler Nevruz'u kutlar.	Kurds celebrate Newroz.	Kurd Newrozê pîroz dikin.	کورد نەورۆز ئاهەنگ دەگێڕن.	يَحْتَفِلُ الْكُرْدُ بِالنَّوْرُوزِ.	کردها نوروز را جشن می‌گیرند.
+Arap	Sınıfımızda Arap öğrenciler de var.	There are Arab students in our class too.	Di pola me de xwendekarên Ereb jî hene.	قوتابیی عەرەبیش لە پۆلەکەماندا هەن.	فِي صَفِّنَا طُلَّابٌ عَرَبٌ أَيْضًا.	در کلاس ما دانش‌آموزان عرب هم هستند.
+milliyet	Formda milliyetinizi yazın.	Write your nationality on the form.	Neteweyiya xwe li ser formê binivîsin.	ڕەگەزنامەکەت لەسەر فۆڕمەکە بنووسە.	اكْتُبْ جِنْسِيَّتَكَ فِي الِاسْتِمَارَةِ.	ملیتتان را در فرم بنویسید.

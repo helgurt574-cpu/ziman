@@ -1,0 +1,28 @@
+# tr kelime	tr	en	kmr	ckb	ar	fa
+gün	Bugün güzel bir gün.	Today is a lovely day.	Îro rojeke xweş e.	ئەمڕۆ ڕۆژێکی خۆشە.	الْيَوْمُ يَوْمٌ جَمِيلٌ.	امروز روز خوبی است.
+hafta	Haftada üç gün spor yapıyorum.	I do sport three days a week.	Ez hefteyê sê rojan werzişê dikim.	هەفتەی سێ ڕۆژ وەرزش دەکەم.	أُمَارِسُ الرِّيَاضَةَ ثَلَاثَةَ أَيَّامٍ فِي الْأُسْبُوعِ.	هفته‌ای سه روز ورزش می‌کنم.
+ay (takvim)	Gelecek ay tatile çıkıyoruz.	Next month we're going on holiday.	Meha bê em diçin betlaneyê.	مانگی داهاتوو دەچینە پشوو.	سَنَذْهَبُ فِي عُطْلَةٍ الشَّهْرَ الْقَادِمَ.	ماه آینده به تعطیلات می‌رویم.
+yıl	Üç yıldır Kürtçe öğreniyorum.	I've been learning Kurdish for three years.	Sê sal in ez kurdî hîn dibim.	سێ ساڵە کوردی فێر دەبم.	أَتَعَلَّمُ الْكُرْدِيَّةَ مُنْذُ ثَلَاثِ سَنَوَاتٍ.	سه سال است کردی یاد می‌گیرم.
+pazartesi	Pazartesi işe dönüyorum.	On Monday I go back to work.	Duşemê ez vedigerim kar.	دووشەممە دەگەڕێمەوە سەر کار.	أَعُودُ إِلَى الْعَمَلِ يَوْمَ الْإِثْنَيْنِ.	دوشنبه سر کار برمی‌گردم.
+salı	Salı günü doktor randevum var.	I have a doctor's appointment on Tuesday.	Roja sêşemê randevûya min a bijîşk heye.	سێشەممە مەوعیدی پزیشکم هەیە.	عِنْدِي مَوْعِدٌ عِنْدَ الطَّبِيبِ يَوْمَ الثُّلَاثَاءِ.	سه‌شنبه نوبت دکتر دارم.
+çarşamba	Çarşamba akşamı futbol maçı var.	There's a football match on Wednesday evening.	Çarşem êvarê maça futbolê heye.	چوارشەممە ئێوارە یاری تۆپی پێ هەیە.	هُنَاكَ مُبَارَاةُ كُرَةِ قَدَمٍ مَسَاءَ الْأَرْبِعَاءِ.	چهارشنبه عصر مسابقهٔ فوتبال است.
+perşembe	Perşembe günleri pazar kurulur.	The market is held on Thursdays.	Rojên pêncşemê bazar tê danîn.	ڕۆژانی پێنجشەممە بازاڕ دادەنرێت.	يُقَامُ السُّوقُ أَيَّامَ الْخَمِيسِ.	پنجشنبه‌ها بازار برپا می‌شود.
+cuma	Cuma günü erken çıkıyorum.	On Friday I leave early.	Roja înê ez zû derdikevim.	هەینی زوو دەردەچم.	أَخْرُجُ مُبَكِّرًا يَوْمَ الْجُمُعَةِ.	جمعه زود بیرون می‌روم.
+cumartesi	Cumartesi arkadaşlarla buluşacağız.	On Saturday we'll meet our friends.	Şemiyê em ê bi hevalan re hev bibînin.	شەممە لەگەڵ هاوڕێکان یەکتر دەبینین.	سَنَلْتَقِي بِالْأَصْدِقَاءِ يَوْمَ السَّبْتِ.	شنبه با دوستان قرار داریم.
+pazar (gün)	Pazar günü geç kalkarım.	On Sunday I get up late.	Roja yekşemê ez dereng radibim.	یەکشەممە درەنگ هەڵدەستم.	أَسْتَيْقِظُ مُتَأَخِّرًا يَوْمَ الْأَحَدِ.	یکشنبه دیر بیدار می‌شوم.
+ocak	Ocakta çok kar yağar.	It snows a lot in January.	Di Kanûna Paşîn de gelek berf dibare.	لە کانوونی دووەمدا بەفری زۆر دەبارێت.	يَتَسَاقَطُ الثَّلْجُ كَثِيرًا فِي يَنَايِرَ.	در ژانویه برف زیادی می‌بارد.
+şubat	Şubat en kısa aydır.	February is the shortest month.	Sibat meha herî kurt e.	شوبات کورتترین مانگە.	فِبْرَايِرُ أَقْصَرُ شَهْرٍ.	فوریه کوتاه‌ترین ماه است.
+mart	Nevruz yirmi bir martta.	Newroz is on the twenty-first of March.	Newroz di bîst û yekê Adarê de ye.	نەورۆز لە بیست و یەکی ئازارە.	عِيدُ النَّوْرُوزِ فِي الْحَادِي وَالْعِشْرِينَ مِنْ مَارِسَ.	نوروز بیست و یکم مارس است.
+nisan	Nisanda bahçeye çiçek ekeriz.	In April we plant flowers in the garden.	Di Nîsanê de em kulîlkan li baxçeyê diçînin.	لە نیساندا گوڵ لە باخچەکە دەچێنین.	نَزْرَعُ الزُّهُورَ فِي الْحَدِيقَةِ فِي أَبْرِيلَ.	در آوریل در باغچه گل می‌کاریم.
+mayıs	Mayısta hava ısınmaya başlar.	In May the weather starts to get warm.	Di Gulanê de hewa dest bi germbûnê dike.	لە ئایاردا هەوا دەست بە گەرمبوون دەکات.	يَبْدَأُ الْجَوُّ بِالدِّفْءِ فِي مَايُو.	در ماه مه هوا شروع به گرم شدن می‌کند.
+haziran	Okullar haziranda kapanıyor.	Schools close in June.	Dibistan di Hezîranê de tên girtin.	قوتابخانەکان لە حوزەیراندا دادەخرێن.	تُغْلَقُ الْمَدَارِسُ فِي يُونْيُو.	مدرسه‌ها در ژوئن تعطیل می‌شوند.
+temmuz	Temmuz yılın en sıcak ayı.	July is the hottest month of the year.	Tîrmeh meha herî germ a salê ye.	تەممووز گەرمترین مانگی ساڵە.	يُولْيُو أَحَرُّ شُهُورِ السَّنَةِ.	ژوئیه گرم‌ترین ماه سال است.
+ağustos	Ağustosta deniz kenarı çok kalabalık.	In August the seaside is very crowded.	Di Tebaxê de ber derya pir qelebalix e.	لە ئابدا کەناری دەریا زۆر قەرەباڵغە.	يَكُونُ الشَّاطِئُ مُزْدَحِمًا جِدًّا فِي أَغُسْطُسَ.	در اوت کنار دریا خیلی شلوغ است.
+eylül	Eylülde okul başlıyor.	School starts in September.	Di Îlonê de dibistan dest pê dike.	لە ئەیلوولدا قوتابخانە دەست پێدەکات.	تَبْدَأُ الْمَدْرَسَةُ فِي سِبْتَمْبِرَ.	مدرسه در سپتامبر شروع می‌شود.
+ekim	Ekimde yağmurlar başlar.	The rains begin in October.	Di Cotmehê de baran dest pê dikin.	لە تشرینی یەکەمدا باران دەست پێدەکات.	تَبْدَأُ الْأَمْطَارُ فِي أُكْتُوبَرَ.	در اکتبر باران‌ها شروع می‌شود.
+kasım	Kasımda hava soğumaya başlar.	In November it starts to get cold.	Di Mijdarê de hewa dest bi sarbûnê dike.	لە تشرینی دووەمدا هەوا دەست بە ساردبوون دەکات.	يَبْدَأُ الْجَوُّ بِالْبُرُودَةِ فِي نُوفَمْبِرَ.	در نوامبر هوا شروع به سرد شدن می‌کند.
+aralık	Aralık yılın son ayıdır.	December is the last month of the year.	Kanûna Pêşîn meha dawî ya salê ye.	کانوونی یەکەم دوایین مانگی ساڵە.	دِيسَمْبِرُ آخِرُ شَهْرٍ فِي السَّنَةِ.	دسامبر آخرین ماه سال است.
+hafta sonu	Hafta sonu dinlenmek istiyorum.	At the weekend I want to rest.	Dawiya hefteyê ez dixwazim bêhna xwe vedim.	کۆتایی هەفتە دەمەوێت پشوو بدەم.	أُرِيدُ أَنْ أَسْتَرِيحَ فِي عُطْلَةِ نِهَايَةِ الْأُسْبُوعِ.	آخر هفته می‌خواهم استراحت کنم.
+takvim	Toplantıyı takvime yazdım.	I wrote the meeting in the calendar.	Min civîn li salnameyê nivîsî.	کۆبوونەوەکەم لە ساڵنامەکەدا نووسی.	كَتَبْتُ الِاجْتِمَاعَ فِي التَّقْوِيمِ.	جلسه را در تقویم نوشتم.
+tarih	Bugünün tarihi ne?	What's today's date?	Dîroka îro çi ye?	ڕێکەوتی ئەمڕۆ چەندە؟	مَا تَارِيخُ الْيَوْمِ؟	تاریخ امروز چیست؟
+tatil	Tatilde köye gideceğiz.	During the holiday we'll go to the village.	Di betlaneyê de em ê biçin gund.	لە پشوودا دەچینە گوند.	سَنَذْهَبُ إِلَى الْقَرْيَةِ فِي الْعُطْلَةِ.	در تعطیلات به روستا می‌رویم.
