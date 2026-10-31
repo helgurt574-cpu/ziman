@@ -79,13 +79,13 @@
     <li><span class="file">Ziman_0.1.0_linux_amd64.deb</span> dosyasını bilgisayarına kopyala (ör. <i>İndirilenler</i> klasörüne).</li>
     <li>Dosyanın bulunduğu klasörde bir terminal aç.</li>
     <li>Şu komutu yaz ve şifreni gir:
-      <span class="cmd">sudo apt install ./Ziman_0.1.0_linux_amd64.deb</span></li>
-    <li>Kurulum birkaç dakika sürebilir (dosya büyük). Bitince menüde <b>Ziman</b> görünür.</li>
+      <span class="cmd">sudo dpkg -i Ziman_0.1.0_linux_amd64.deb</span></li>
+    <li>Kurulum birkaç dakika sürebilir (dosya büyük). Bitince menüde <b>Ziman</b> görünür. <b>İnternet gerekmez.</b></li>
   </ol>
 
-  <div class="box warn"><b>Daha önce Ziman kurduysan:</b> yeni sürüm eskisinin üzerine kurulur. Sürüm numarası aynıysa komut «zaten kurulu» diyebilir; o zaman şunu kullan:
-    <span class="cmd">sudo apt install --reinstall ./Ziman_0.1.0_linux_amd64.deb</span>
-    Ziman açıksa kapatıp yeniden aç.</div>
+  <div class="box note"><b>Pencere nasıl açılır?</b> Bilgisayarda WebKitGTK kütüphanesi varsa (çoğu masaüstü Linux'ta vardır) Ziman kendi penceresinde açılır. Yoksa Ziman bunu kendisi anlar ve uygulamayı bilgisayardaki tarayıcıda açar (Chromium/Chrome varsa ayrı bir pencerede, yoksa Firefox'ta). Hiçbir şey indirilmez; dersler, sesler ve ilerleme aynıdır.</div>
+
+  <div class="box warn"><b>Daha önce Ziman kurduysan:</b> yeni sürüm aynı komutla eskisinin üzerine kurulur; ilerlemen silinmez. Ziman açıksa kapatıp yeniden aç.</div>
 
   <h3>Açmak</h3>
   <p>Uygulama menüsünde «Ziman»ı ara ya da terminale <code>ziman</code> yaz.</p>
@@ -108,8 +108,8 @@
   <ol>
     <li><span class="file">Ziman_0.1.0_linux_arm64.deb</span> dosyasını cihaza kopyala.</li>
     <li>Dosyanın bulunduğu klasörde terminal aç ve şunu yaz:
-      <span class="cmd">sudo apt install ./Ziman_0.1.0_linux_arm64.deb</span></li>
-    <li>Gerekli kütüphaneler (WebKitGTK) eksikse apt bunları kendisi kurar; bunun için bir kerelik internet gerekebilir.</li>
+      <span class="cmd">sudo dpkg -i Ziman_0.1.0_linux_arm64.deb</span></li>
+    <li>İnternet gerekmez. WebKitGTK yoksa Ziman tarayıcıda açılır (1. bölümdeki nota bak).</li>
     <li>Bitince menüde <b>Ziman</b> görünür; terminalden <code>ziman</code> ile de açılır.</li>
   </ol>
 
@@ -132,7 +132,7 @@
     <li>Kurulum birkaç dakika sürebilir. Bitince masaüstünde ve Başlat menüsünde <b>Ziman</b> görünür.</li>
   </ol>
 
-  <div class="box note"><b>WebView2 hakkında:</b> Ziman, Windows'ta Microsoft'un «WebView2» bileşenini kullanır. Windows 11'de ve güncel Windows 10'larda zaten vardır. Yoksa kurulum programı onu indirmek ister — bu tek seferlik iş için internet gerekir.</div>
+  <div class="box note"><b>WebView2 hakkında:</b> Ziman, Windows'ta Microsoft'un «WebView2» bileşenini kullanır. Windows 11'de ve güncel Windows 10'larda zaten vardır; yoksa kurulum dosyasının <b>içindeki</b> kopyayı kendisi kurar. <b>İnternet gerekmez.</b></div>
 
   <h3>Kaldırmak</h3>
   <p><i>Ayarlar → Uygulamalar → Yüklü uygulamalar</i> → Ziman → <b>Kaldır</b>.</p>
@@ -157,6 +157,7 @@
     <li><b>Yükle</b>'ye dokun. Dosya büyük olduğu için bir-iki dakika sürebilir.</li>
     <li>«Play Protect» bir uyarı gösterirse <b>Yine de yükle</b>'yi seç (uygulama mağazadan gelmediği için çıkar).</li>
     <li>Bitince <b>Aç</b>'a dokun. Ana ekranda <b>Ziman</b> simgesi görünür.</li>
+    <li>İlk konuşma alıştırmasında Ziman <b>mikrofon izni</b> ister: <b>İzin ver</b>'e dokun. (Kayıtların telefondan çıkmaz.)</li>
   </ol>
   <p class="small">Kurulumdan sonra <span class="file">.apk</span> dosyasını silebilirsin; 1,25 GB yer açılır.</p>
 
@@ -174,8 +175,8 @@
   <h3>Kurulum</h3>
   <ol>
     <li><span class="file">Ziman_0.1.0_macos.zip</span> dosyasını Mac'e kopyala ve <b>çift tıkla</b>. Yanında <b>Ziman</b> uygulaması belirir (açılması bir-iki dakika sürebilir).</li>
-    <li><b>Ziman</b> simgesini <b>Uygulamalar</b> (Applications) klasörüne sürükle.</li>
-    <li>Uygulamalar klasöründe <b>Ziman</b>'a <b>sağ tıkla</b> (ya da Control tuşuyla tıkla) → <b>Aç</b> → çıkan uyarıda yine <b>Aç</b>.</li>
+    <li><b>Ziman</b>'a <b>sağ tıkla</b> (ya da Control tuşuyla tıkla) → <b>Aç</b> → çıkan uyarıda yine <b>Aç</b>.</li>
+    <li>Ziman kendini <b>Uygulamalar</b> (Applications) klasörüne kurar ve oradan açılır (bir-iki dakika sürebilir; ekranın köşesinde «kuruluyor» bildirimi görünür). Sonra masaüstündeki kopyayı ve zip dosyasını silebilirsin.</li>
   </ol>
 
   <h3>«Açılamıyor» ya da «hasarlı» uyarısı çıkarsa</h3>
@@ -189,8 +190,8 @@
 
   <h3>Kullanırken</h3>
   <ul>
-    <li>Ziman açıkken arka planda küçük bir yardımcı çalışır; Dock'ta ayrı simge göstermez. Pencereyi kapatman yeterli; yardımcı uzun süre kullanılmazsa kendiliğinden kapanır.</li>
-    <li>İlerlemen Mac'te kalır. Pencereyi her zaman Ziman simgesinden aç (tarayıcıyı elle açıp adres yazmana gerek yok).</li>
+    <li>Ziman açıkken arka planda küçük bir yardımcı çalışır; Dock'ta ayrı simge göstermez. Pencereyi kapatman yeterli; Ziman simgesine her tıkladığında pencere yeniden açılır.</li>
+    <li>İlerlemen Mac'te kalır; pencereyi kapatıp açınca kaldığın yerden devam edersin. Pencereyi her zaman Ziman simgesinden aç (Launchpad'de ya da Uygulamalar klasöründe).</li>
   </ul>
 
   <h3>Kaldırmak</h3>
@@ -205,7 +206,7 @@
     <tr><th>Sorun</th><th>Ne yapmalı</th></tr>
     <tr><td>Ses çıkmıyor</td><td>Cihazın sesi açık mı bak. Ziman'da <i>Ayarlar → Ses</i> bölümünde «Yapay sesleri kullan» işaretli olmalı. Yalnızca Latin harfli kısaltmalar içeren birkaç Soranî cümlenin sesi yoktur; bu normaldir.</td></tr>
     <tr><td>Kurulum «yer yok» diyor</td><td>En az 3 GB boş yer aç ve tekrar dene.</td></tr>
-    <tr><td>Linux: «zaten en yeni sürüm» diyor</td><td><code>--reinstall</code> ile kur (1. bölüm).</td></tr>
+    <tr><td>Linux: Ziman tarayıcıda açılıyor</td><td>Normaldir: bilgisayarda WebKitGTK yok demektir. Uygulama aynen çalışır (1. bölüm).</td></tr>
     <tr><td>Windows: kurulum dosyası açılmıyor</td><td>«Ek bilgi» → «Yine de çalıştır» (3. bölüm). Antivirüs engelliyorsa dosyaya izin ver.</td></tr>
     <tr><td>Android: «Uygulama yüklenmedi»</td><td>Boş yeri kontrol et; eski bir Ziman varsa önce kaldırıp yeniden dene.</td></tr>
     <tr><td>İlerlemem kayboldu mu?</td><td>Kaydedilen ilerleme cihazda kalır. Başka cihaza taşımak için <i>Ayarlar → Yedekleme ve geri yükleme</i> bölümünden yedek alıp diğer cihazda geri yükleyebilirsin.</td></tr>
