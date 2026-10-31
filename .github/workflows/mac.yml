@@ -1,0 +1,34 @@
+name: Mac (Apple Silicon) paketi
+
+# Elle başlatılır. Paket (~1,2 GB) yapıt kotasına sığmadığı için depo içindeki
+# "Releases" bölümüne yüklenir (özel depoda Releases da özeldir).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  mac:
+    name: macOS arm64 .dmg
+    runs-on: macos-14
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: dtolnay/rust-toolchain@stable
+      - run: npm ci
+      # beforeBuildCommand: npm run build && node scripts/desktop-dist.mjs (sesler pakete kaynak olarak eklenir)
+      - run: npx tauri build --bundles app,dmg
+      - name: Releases bölümüne yükle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          DMG=$(ls src-tauri/target/release/bundle/dmg/*.dmg | head -1)
+          cp "$DMG" Ziman_0.1.0_macos_arm64.dmg
+          ls -la Ziman_0.1.0_macos_arm64.dmg
+          gh release view mac-v0.1.0 >/dev/null 2>&1 || gh release create mac-v0.1.0 --title "Ziman 0.1.0 — Mac (Apple Silicon)" --notes "M1/M2/M3/M4 Mac'ler için imzasız (ad-hoc) deneme paketi. Kurulum: docs/kurulum-rehberi.html"
+          gh release upload mac-v0.1.0 Ziman_0.1.0_macos_arm64.dmg --clobber

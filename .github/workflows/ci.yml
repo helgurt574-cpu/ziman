@@ -1,9 +1,9 @@
 name: CI
 
+# Yalnız elle başlatılır: depo özel ve ses dosyaları büyük (her itişte çalışsa ücretsiz
+# GitHub dakikaları ve yapıt depolama kotası hızla dolar).
 on:
-  push:
-    branches: [main, master]
-  pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
