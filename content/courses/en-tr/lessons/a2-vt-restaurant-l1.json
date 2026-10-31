@@ -1,0 +1,817 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a2.vt-restaurant.l1",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "en": "At the restaurant 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Turkish words about at the restaurant: menü, hesap, bahşiş, ana yemek, tatlı, kebap, aşçı, servis, vejetaryen, ızgara, acı, çiğ."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Turkish."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.a2.vt-people.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.v.menu",
+  "tr.hesap",
+  "tr.v.tip",
+  "tr.v.main-course",
+  "tr.v.dessert",
+  "tr.v.kebab",
+  "tr.a2.asci",
+  "tr.v.service",
+  "tr.v.vegetarian",
+  "tr.v.grilled",
+  "tr.v.spicy-hot",
+  "tr.kz.cig"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about at the restaurant. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.v.menu"
+    },
+    {
+     "entryId": "tr.hesap"
+    },
+    {
+     "entryId": "tr.v.tip"
+    },
+    {
+     "entryId": "tr.v.main-course"
+    },
+    {
+     "entryId": "tr.v.dessert"
+    },
+    {
+     "entryId": "tr.v.kebab"
+    },
+    {
+     "entryId": "tr.a2.asci"
+    },
+    {
+     "entryId": "tr.v.service"
+    },
+    {
+     "entryId": "tr.v.vegetarian"
+    },
+    {
+     "entryId": "tr.v.grilled"
+    },
+    {
+     "entryId": "tr.v.spicy-hot"
+    },
+    {
+     "entryId": "tr.kz.cig"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a2-vt-restaurant-l1.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Menüyü getirebilir misiniz?"
+      }
+     ],
+     "translations": {
+      "en": "Could you bring the menu?"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ne tavsiye edersiniz? — Izgara balığımız çok taze."
+      }
+     ],
+     "translations": {
+      "en": "What do you recommend? — Our grilled fish is very fresh."
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ben vejetaryenim, etsiz bir yemeğiniz var mı?"
+      }
+     ],
+     "translations": {
+      "en": "I'm vegetarian; do you have a dish without meat?"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ana yemek olarak kebap sipariş ettim."
+      }
+     ],
+     "translations": {
+      "en": "I ordered kebab as my main course."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "menü",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "menü",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kebap",
+       "lang": "tr",
+       "why": {
+        "en": "'kebap' = kebab"
+       }
+      },
+      {
+       "id": "c",
+       "text": "tatlı",
+       "lang": "tr",
+       "why": {
+        "en": "'tatlı' = dessert"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "menü = menu"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "aşçı",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "aşçı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "hesap",
+       "lang": "tr",
+       "why": {
+        "en": "'hesap' = bill (in a restaurant)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ana yemek",
+       "lang": "tr",
+       "why": {
+        "en": "'ana yemek' = main course"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "aşçı = cook, chef"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "ana yemek",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ana yemek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "tatlı",
+       "lang": "tr",
+       "why": {
+        "en": "'tatlı' = dessert"
+       }
+      },
+      {
+       "id": "c",
+       "text": "aşçı",
+       "lang": "tr",
+       "why": {
+        "en": "'aşçı' = cook, chef"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ana yemek = main course"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "acı",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'acı' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "spicy, hot",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "raw",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'çiğ'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "vegetarian",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'vejetaryen'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "acı = spicy, hot"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "çiğ",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'çiğ' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "raw",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "grilled",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ızgara'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "vegetarian",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'vejetaryen'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "çiğ = raw"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: 'raw'"
+     },
+     "stimulus": {
+      "text": "raw",
+      "lang": "en"
+     },
+     "answers": [
+      "çiğ"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ç",
+      "ğ"
+     ],
+     "explanation": {
+      "en": "çiğ = raw"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "menü, hesap, bahşiş, ana yemek, tatlı, kebap",
+     "lang": "tr",
+     "translation": {
+      "en": "menu, bill (in a restaurant), tip, main course, dessert, kebab"
+     }
+    },
+    {
+     "text": "aşçı, servis, vejetaryen, ızgara, acı, çiğ",
+     "lang": "tr",
+     "translation": {
+      "en": "cook, chef, service, vegetarian, grilled, spicy, hot, raw"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'bill (in a restaurant)' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hesap",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kebap",
+       "lang": "tr",
+       "why": {
+        "en": "'kebap' = kebab"
+       }
+      },
+      {
+       "id": "c",
+       "text": "tatlı",
+       "lang": "tr",
+       "why": {
+        "en": "'tatlı' = dessert"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "hesap = bill (in a restaurant)"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'tip' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bahşiş",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "tatlı",
+       "lang": "tr",
+       "why": {
+        "en": "'tatlı' = dessert"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kebap",
+       "lang": "tr",
+       "why": {
+        "en": "'kebap' = kebab"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "bahşiş = tip"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'kebab' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kebap",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "menü",
+       "lang": "tr",
+       "why": {
+        "en": "'menü' = menu"
+       }
+      },
+      {
+       "id": "c",
+       "text": "tatlı",
+       "lang": "tr",
+       "why": {
+        "en": "'tatlı' = dessert"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kebap = kebab"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "menü",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "menu",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "aşçı",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "cook, chef",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "ana yemek",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "main course",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "acı",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "spicy, hot",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "çiğ",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "raw",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "menü = menu; aşçı = cook, chef; ana yemek = main course; acı = spicy, hot; çiğ = raw"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "ızgara",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'ızgara' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "grilled",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "raw",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'çiğ'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "spicy, hot",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'acı'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ızgara = grilled"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "vejetaryen",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'vejetaryen' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "vegetarian",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "grilled",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ızgara'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "spicy, hot",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'acı'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "vejetaryen = vegetarian"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'service' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "servis",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kebap",
+       "lang": "tr",
+       "why": {
+        "en": "'kebap' = kebab"
+       }
+      },
+      {
+       "id": "c",
+       "text": "hesap",
+       "lang": "tr",
+       "why": {
+        "en": "'hesap' = bill (in a restaurant)"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "servis = service"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'dessert' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "tatlı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "bahşiş",
+       "lang": "tr",
+       "why": {
+        "en": "'bahşiş' = tip"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kebap",
+       "lang": "tr",
+       "why": {
+        "en": "'kebap' = kebab"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "tatlı = dessert"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: menü, hesap, bahşiş, ana yemek, tatlı, kebap, aşçı, servis, vejetaryen, ızgara, acı, çiğ"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

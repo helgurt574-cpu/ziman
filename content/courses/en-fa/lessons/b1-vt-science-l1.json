@@ -1,0 +1,827 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.b1.vt-science.l1",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "en": "Science 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Persian words about science: دانشمند, آزمایش, آزمایشگاه, فضا, سیاره, نظریه, نتیجه, داده, روش, فیزیک, شیمی, زیست‌شناسی."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Persian."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-fa.b1.vt-crime.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.scientist",
+  "fa.v.experiment",
+  "fa.v.laboratory",
+  "fa.ls.space",
+  "fa.v.planet",
+  "fa.v.theory",
+  "fa.v.result",
+  "fa.v.data",
+  "fa.v.method",
+  "fa.v.physics",
+  "fa.v.chemistry",
+  "fa.v.biology"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about science. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.scientist"
+    },
+    {
+     "entryId": "fa.v.experiment"
+    },
+    {
+     "entryId": "fa.v.laboratory"
+    },
+    {
+     "entryId": "fa.ls.space"
+    },
+    {
+     "entryId": "fa.v.planet"
+    },
+    {
+     "entryId": "fa.v.theory"
+    },
+    {
+     "entryId": "fa.v.result"
+    },
+    {
+     "entryId": "fa.v.data"
+    },
+    {
+     "entryId": "fa.v.method"
+    },
+    {
+     "entryId": "fa.v.physics"
+    },
+    {
+     "entryId": "fa.v.chemistry"
+    },
+    {
+     "entryId": "fa.v.biology"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "b1-vt-science-l1.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "دانشمندان یک سیارهٔ جدید کشف کردند."
+      }
+     ],
+     "translations": {
+      "en": "Scientists have discovered a new planet."
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "در آزمایشگاه یک آزمایش جالب انجام دادیم."
+      }
+     ],
+     "translations": {
+      "en": "We did an interesting experiment in the lab."
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "چه کسی تلفن را اختراع کرد؟"
+      }
+     ],
+     "translations": {
+      "en": "Who invented the telephone?"
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.s3",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "نتایج آزمایش نظریه را ثابت کرد."
+      }
+     ],
+     "translations": {
+      "en": "The results of the experiment proved the theory."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-science-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "دانشمند",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دانشمند",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سلول",
+       "lang": "fa",
+       "why": {
+        "en": "'سلول' = cell"
+       }
+      },
+      {
+       "id": "c",
+       "text": "شیمی",
+       "lang": "fa",
+       "why": {
+        "en": "'شیمی' = chemistry"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دانشمند = scientist"
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "آزمایش",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "آزمایش",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نتیجه",
+       "lang": "fa",
+       "why": {
+        "en": "'نتیجه' = result"
+       }
+      },
+      {
+       "id": "c",
+       "text": "آزمایشگاه",
+       "lang": "fa",
+       "why": {
+        "en": "'آزمایشگاه' = laboratory"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "آزمایش = experiment"
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "فیزیک",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فیزیک",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "فضا",
+       "lang": "fa",
+       "why": {
+        "en": "'فضا' = space (outer space)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "آزمایش",
+       "lang": "fa",
+       "why": {
+        "en": "'آزمایش' = experiment"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "فیزیک = physics"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-science-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "نظریه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'نظریه' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "theory",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "scientist",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'دانشمند'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "data",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'داده'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نظریه = theory"
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "زیست‌شناسی",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'زیست‌شناسی' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "biology",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "chemistry",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'شیمی'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "laboratory",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'آزمایشگاه'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "زیست‌شناسی = biology"
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'biology' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "زیست‌شناسی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نتیجه",
+       "lang": "fa",
+       "why": {
+        "en": "'نتیجه' = result"
+       }
+      },
+      {
+       "id": "c",
+       "text": "شیمی",
+       "lang": "fa",
+       "why": {
+        "en": "'شیمی' = chemistry"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "زیست‌شناسی = biology"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "دانشمند, آزمایش, آزمایشگاه, فضا, سیاره, نظریه",
+     "lang": "fa",
+     "translation": {
+      "en": "scientist, experiment, laboratory, space (outer space), planet, theory"
+     }
+    },
+    {
+     "text": "نتیجه, داده, روش, فیزیک, شیمی, زیست‌شناسی",
+     "lang": "fa",
+     "translation": {
+      "en": "result, data, method, physics, chemistry, biology"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-science-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'result' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نتیجه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سلول",
+       "lang": "fa",
+       "why": {
+        "en": "'سلول' = cell"
+       }
+      },
+      {
+       "id": "c",
+       "text": "زیست‌شناسی",
+       "lang": "fa",
+       "why": {
+        "en": "'زیست‌شناسی' = biology"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نتیجه = result"
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'laboratory' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "آزمایشگاه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "فیزیک",
+       "lang": "fa",
+       "why": {
+        "en": "'فیزیک' = physics"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سیاره",
+       "lang": "fa",
+       "why": {
+        "en": "'سیاره' = planet"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "آزمایشگاه = laboratory"
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'method' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "روش",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "داده",
+       "lang": "fa",
+       "why": {
+        "en": "'داده' = data"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پزشکی",
+       "lang": "fa",
+       "why": {
+        "en": "'پزشکی' = medicine (science)"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "روش = method"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-science-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "دانشمند",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "scientist",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "آزمایش",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "experiment",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "فیزیک",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "physics",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "نظریه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "theory",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "زیست‌شناسی",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "biology",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "دانشمند = scientist; آزمایش = experiment; فیزیک = physics; نظریه = theory; زیست‌شناسی = biology"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-science-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "شیمی",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'شیمی' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "chemistry",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "scientist",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'دانشمند'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "physics",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'فیزیک'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "شیمی = chemistry"
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "فضا",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'فضا' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "space (outer space)",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "biology",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'زیست‌شناسی'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "data",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'داده'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "فضا = space (outer space)"
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'data' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "داده",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "آزمایشگاه",
+       "lang": "fa",
+       "why": {
+        "en": "'آزمایشگاه' = laboratory"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تلسکوپ",
+       "lang": "fa",
+       "why": {
+        "en": "'تلسکوپ' = telescope"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "داده = data"
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'planet' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سیاره",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "تلسکوپ",
+       "lang": "fa",
+       "why": {
+        "en": "'تلسکوپ' = telescope"
+       }
+      },
+      {
+       "id": "c",
+       "text": "آزمایش",
+       "lang": "fa",
+       "why": {
+        "en": "'آزمایش' = experiment"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سیاره = planet"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: دانشمند, آزمایش, آزمایشگاه, فضا, سیاره, نظریه, نتیجه, داده, روش, فیزیک, شیمی, زیست‌شناسی"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

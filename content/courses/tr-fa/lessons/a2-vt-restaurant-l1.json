@@ -1,0 +1,827 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-fa.a2.vt-restaurant.l1",
+ "courseId": "tr-fa",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "tr": "Restoranda 1"
+ },
+ "objective": {
+  "tr": "Restoranda konusunda 12 Farsça kelimeyi tanımak, dinlemek ve yazmak: منو, صورت‌حساب, انعام, غذای اصلی, دسر, کباب, آشپز, سرویس, گیاه‌خوار, کبابی, تند, خام."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri Farsça yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-fa.a2.vt-people.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.ls.menu",
+  "fa.surathesab",
+  "fa.v.tip",
+  "fa.v.main-course",
+  "fa.v.dessert",
+  "fa.v.kebab",
+  "fa.a2.ashpaz",
+  "fa.v.service",
+  "fa.v.vegetarian",
+  "fa.v.grilled",
+  "fa.v.spicy-hot",
+  "fa.ls.raw"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Restoranda» konusundan 12 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "fa.ls.menu"
+    },
+    {
+     "entryId": "fa.surathesab"
+    },
+    {
+     "entryId": "fa.v.tip"
+    },
+    {
+     "entryId": "fa.v.main-course"
+    },
+    {
+     "entryId": "fa.v.dessert"
+    },
+    {
+     "entryId": "fa.v.kebab"
+    },
+    {
+     "entryId": "fa.a2.ashpaz"
+    },
+    {
+     "entryId": "fa.v.service"
+    },
+    {
+     "entryId": "fa.v.vegetarian"
+    },
+    {
+     "entryId": "fa.v.grilled"
+    },
+    {
+     "entryId": "fa.v.spicy-hot"
+    },
+    {
+     "entryId": "fa.ls.raw"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a2-vt-restaurant-l1.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "می‌شود منو را بیاورید؟"
+      }
+     ],
+     "translations": {
+      "tr": "Menüyü getirebilir misiniz?"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "چه پیشنهاد می‌کنید؟ — ماهی کبابی ما خیلی تازه است."
+      }
+     ],
+     "translations": {
+      "tr": "Ne tavsiye edersiniz? — Izgara balığımız çok taze."
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "من گیاه‌خوارم؛ غذای بدون گوشت دارید؟"
+      }
+     ],
+     "translations": {
+      "tr": "Ben vejetaryenim, etsiz bir yemeğiniz var mı?"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.s3",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "برای غذای اصلی کباب سفارش دادم."
+      }
+     ],
+     "translations": {
+      "tr": "Ana yemek olarak kebap sipariş ettim."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "انعام",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "انعام",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دسر",
+       "lang": "fa",
+       "why": {
+        "tr": "'دسر' = tatlı (yemek)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "آشپز",
+       "lang": "fa",
+       "why": {
+        "tr": "'آشپز' = aşçı"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "انعام = bahşiş"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "سرویس",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سرویس",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "صورت‌حساب",
+       "lang": "fa",
+       "why": {
+        "tr": "'صورت‌حساب' = hesap (restoran)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "منو",
+       "lang": "fa",
+       "why": {
+        "tr": "'منو' = menü"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "سرویس = servis"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "کبابی",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کبابی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "تند",
+       "lang": "fa",
+       "why": {
+        "tr": "'تند' = acı"
+       }
+      },
+      {
+       "id": "c",
+       "text": "گیاه‌خوار",
+       "lang": "fa",
+       "why": {
+        "tr": "'گیاه‌خوار' = vejetaryen"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "کبابی = ızgara"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "گیاه‌خوار",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'گیاه‌خوار' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "vejetaryen",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "acı",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'تند' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ızgara",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'کبابی' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "گیاه‌خوار = vejetaryen"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "خام",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'خام' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "çiğ",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Afiyet olsun!",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'نوش جان!' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "İki kişilik bir masa, lütfen.",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'یک میز برای دو نفر، لطفاً.' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "خام = çiğ"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "tr": "'çiğ' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خام",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "یک میز برای دو نفر، لطفاً.",
+       "lang": "fa",
+       "why": {
+        "tr": "'یک میز برای دو نفر، لطفاً.' = İki kişilik bir masa, lütfen."
+       }
+      },
+      {
+       "id": "c",
+       "text": "صورت‌حساب، لطفاً.",
+       "lang": "fa",
+       "why": {
+        "tr": "'صورت‌حساب، لطفاً.' = Hesap, lütfen."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "خام = çiğ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "منو, صورت‌حساب, انعام, غذای اصلی, دسر, کباب",
+     "lang": "fa",
+     "translation": {
+      "tr": "menü, hesap (restoran), bahşiş, ana yemek, tatlı (yemek), kebap"
+     }
+    },
+    {
+     "text": "آشپز, سرویس, گیاه‌خوار, کبابی, تند, خام",
+     "lang": "fa",
+     "translation": {
+      "tr": "aşçı, servis, vejetaryen, ızgara, acı, çiğ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → Farsça"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'hesap (restoran)' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صورت‌حساب",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دسر",
+       "lang": "fa",
+       "why": {
+        "tr": "'دسر' = tatlı (yemek)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کباب",
+       "lang": "fa",
+       "why": {
+        "tr": "'کباب' = kebap"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "صورت‌حساب = hesap (restoran)"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'ana yemek' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "غذای اصلی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سرویس",
+       "lang": "fa",
+       "why": {
+        "tr": "'سرویس' = servis"
+       }
+      },
+      {
+       "id": "c",
+       "text": "منو",
+       "lang": "fa",
+       "why": {
+        "tr": "'منو' = menü"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "غذای اصلی = ana yemek"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'aşçı' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "آشپز",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "صورت‌حساب",
+       "lang": "fa",
+       "why": {
+        "tr": "'صورت‌حساب' = hesap (restoran)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دسر",
+       "lang": "fa",
+       "why": {
+        "tr": "'دسر' = tatlı (yemek)"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "آشپز = aşçı"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Farsça → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "انعام",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "bahşiş",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "سرویس",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "servis",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "کبابی",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "ızgara",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "گیاه‌خوار",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "vejetaryen",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "خام",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "çiğ",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "انعام = bahşiş; سرویس = servis; کبابی = ızgara; گیاه‌خوار = vejetaryen; خام = çiğ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "کباب",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'کباب' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kebap",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "menü",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'منو' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "hesap (restoran)",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'صورت‌حساب' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "کباب = kebap"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "تند",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'تند' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "acı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "ızgara",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'کبابی' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "vejetaryen",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'گیاه‌خوار' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "تند = acı"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'tatlı (yemek)' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دسر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "صورت‌حساب",
+       "lang": "fa",
+       "why": {
+        "tr": "'صورت‌حساب' = hesap (restoran)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "انعام",
+       "lang": "fa",
+       "why": {
+        "tr": "'انعام' = bahşiş"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "دسر = tatlı (yemek)"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'menü' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "منو",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "غذای اصلی",
+       "lang": "fa",
+       "why": {
+        "tr": "'غذای اصلی' = ana yemek"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کباب",
+       "lang": "fa",
+       "why": {
+        "tr": "'کباب' = kebap"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "منو = menü"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: منو, صورت‌حساب, انعام, غذای اصلی, دسر, کباب, آشپز, سرویس, گیاه‌خوار, کبابی, تند, خام"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

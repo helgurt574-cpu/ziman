@@ -1,0 +1,814 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-tr.a2.vt-restaurant.l1",
+ "courseId": "kmr-tr",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "kmr": "Li xwaringehê 1"
+ },
+ "objective": {
+  "kmr": "Li ser li xwaringehê 12 peyvên tirkî nas bike, guhdarî bike û binivîse: menü, hesap, bahşiş, ana yemek, tatlı, kebap, aşçı, servis, vejetaryen, ızgara, acı, çiğ."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez wateya van peyvan dizanim."
+  },
+  {
+   "kmr": "Dema ez dibihîzim, ez peyvan nas dikim."
+  },
+  {
+   "kmr": "Ez dikarim peyvan bi tirkî binivîsim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "kmr-tr.a2.vt-people.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.v.menu",
+  "tr.hesap",
+  "tr.v.tip",
+  "tr.v.main-course",
+  "tr.v.dessert",
+  "tr.v.kebab",
+  "tr.a2.asci",
+  "tr.v.service",
+  "tr.v.vegetarian",
+  "tr.v.grilled",
+  "tr.v.spicy-hot",
+  "tr.kz.cig"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû bi dengekî bilind dubare bike û li kartên dubarekirinê zêde bike."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Peyvên nû"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Di vê dersê de li ser li xwaringehê 12 peyv hene. Guh bide her peyvê û bi dengekî bilind dubare bike."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyv"
+   },
+   "words": [
+    {
+     "entryId": "tr.v.menu"
+    },
+    {
+     "entryId": "tr.hesap"
+    },
+    {
+     "entryId": "tr.v.tip"
+    },
+    {
+     "entryId": "tr.v.main-course"
+    },
+    {
+     "entryId": "tr.v.dessert"
+    },
+    {
+     "entryId": "tr.v.kebab"
+    },
+    {
+     "entryId": "tr.a2.asci"
+    },
+    {
+     "entryId": "tr.v.service"
+    },
+    {
+     "entryId": "tr.v.vegetarian"
+    },
+    {
+     "entryId": "tr.v.grilled"
+    },
+    {
+     "entryId": "tr.v.spicy-hot"
+    },
+    {
+     "entryId": "tr.kz.cig"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Hevokên mînak"
+   },
+   "sentences": [
+    {
+     "id": "a2-vt-restaurant-l1.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Menüyü getirebilir misiniz?"
+      }
+     ],
+     "translations": {
+      "kmr": "Hûn dikarin menûyê bînin?"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ne tavsiye edersiniz? — Izgara balığımız çok taze."
+      }
+     ],
+     "translations": {
+      "kmr": "Hûn çi pêşniyar dikin? — Masiyê me yê biraştî pir teze ye."
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ben vejetaryenim, etsiz bir yemeğiniz var mı?"
+      }
+     ],
+     "translations": {
+      "kmr": "Ez goştnexwer im, xwarineke we ya bê goşt heye?"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ana yemek olarak kebap sipariş ettim."
+      }
+     ],
+     "translations": {
+      "kmr": "Min wek xwarina sereke kebab sîparîş kir."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "vejetaryen",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "vejetaryen",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "çiğ",
+       "lang": "tr",
+       "why": {
+        "kmr": "'çiğ' = xav"
+       }
+      },
+      {
+       "id": "c",
+       "text": "acı",
+       "lang": "tr",
+       "why": {
+        "kmr": "'acı' = tûj"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "vejetaryen = goştnexwer"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "menü",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "menü",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "servis",
+       "lang": "tr",
+       "why": {
+        "kmr": "'servis' = xizmet"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kebap",
+       "lang": "tr",
+       "why": {
+        "kmr": "'kebap' = kebab"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "menü = menû"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "tatlı",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "tatlı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "aşçı",
+       "lang": "tr",
+       "why": {
+        "kmr": "'aşçı' = aşpêj"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ana yemek",
+       "lang": "tr",
+       "why": {
+        "kmr": "'ana yemek' = xwarina sereke"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "tatlı = şîranî"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "servis",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'servis' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "xizmet",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "bexşîş",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'bahşiş' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "hesab",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'hesap' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "servis = xizmet"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "kebap",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'kebap' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kebab",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "şîranî",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'tatlı' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "aşpêj",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'aşçı' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "kebap = kebab"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Bi tirkî binivîse: 'kebab'"
+     },
+     "stimulus": {
+      "text": "kebab",
+      "lang": "kmr"
+     },
+     "answers": [
+      "kebap"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "kmr": "kebap = kebab"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Peyvan yek bi yek bi dengekî bilind bêje û xwe tomar bike."
+   },
+   "prompts": [
+    {
+     "text": "menü, hesap, bahşiş, ana yemek, tatlı, kebap",
+     "lang": "tr",
+     "translation": {
+      "kmr": "menû, hesab, bexşîş, xwarina sereke, şîranî, kebab"
+     }
+    },
+    {
+     "text": "aşçı, servis, vejetaryen, ızgara, acı, çiğ",
+     "lang": "tr",
+     "translation": {
+      "kmr": "aşpêj, xizmet, goştnexwer, biraştî, tûj, xav"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Kurmancî → tirkî"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'tûj' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "acı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "ızgara",
+       "lang": "tr",
+       "why": {
+        "kmr": "'ızgara' = biraştî"
+       }
+      },
+      {
+       "id": "c",
+       "text": "vejetaryen",
+       "lang": "tr",
+       "why": {
+        "kmr": "'vejetaryen' = goştnexwer"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "acı = tûj"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'bexşîş' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bahşiş",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "servis",
+       "lang": "tr",
+       "why": {
+        "kmr": "'servis' = xizmet"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kebap",
+       "lang": "tr",
+       "why": {
+        "kmr": "'kebap' = kebab"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "bahşiş = bexşîş"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'biraştî' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ızgara",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "çiğ",
+       "lang": "tr",
+       "why": {
+        "kmr": "'çiğ' = xav"
+       }
+      },
+      {
+       "id": "c",
+       "text": "acı",
+       "lang": "tr",
+       "why": {
+        "kmr": "'acı' = tûj"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "ızgara = biraştî"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "tirkî → kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "vejetaryen",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "goştnexwer",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "menü",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "menû",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "tatlı",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "şîranî",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "servis",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "xizmet",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "kebap",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "kebab",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "vejetaryen = goştnexwer; menü = menû; tatlı = şîranî; servis = xizmet; kebap = kebab"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "çiğ",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'çiğ' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "xav",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "tûj",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'acı' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "goştnexwer",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'vejetaryen' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "çiğ = xav"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "hesap",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'hesap' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hesab",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "aşpêj",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'aşçı' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şîranî",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'tatlı' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "hesap = hesab"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'xwarina sereke' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ana yemek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "servis",
+       "lang": "tr",
+       "why": {
+        "kmr": "'servis' = xizmet"
+       }
+      },
+      {
+       "id": "c",
+       "text": "tatlı",
+       "lang": "tr",
+       "why": {
+        "kmr": "'tatlı' = şîranî"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "ana yemek = xwarina sereke"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'aşpêj' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "aşçı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kebap",
+       "lang": "tr",
+       "why": {
+        "kmr": "'kebap' = kebab"
+       }
+      },
+      {
+       "id": "c",
+       "text": "tatlı",
+       "lang": "tr",
+       "why": {
+        "kmr": "'tatlı' = şîranî"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "aşçı = aşpêj"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû: menü, hesap, bahşiş, ana yemek, tatlı, kebap, aşçı, servis, vejetaryen, ızgara, acı, çiğ"
+    },
+    {
+     "kmr": "Bi kartên dubarekirinê re berdewam bike."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Dersa peyvan ji lîsteyên mijaran (scripts/vocab) hatiye çêkirin; wate û hevok divê ji aliyê axêverekî zimanê dayikê ve werin kontrolkirin."
+ }
+}

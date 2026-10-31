@@ -1,0 +1,600 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-en.a2.vt-restaurant.l2",
+ "courseId": "ckb-en",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "ckb": "لە ڕێستۆرانت 2"
+ },
+ "objective": {
+  "ckb": "ناسین، بیستن و نووسینی 6 وشەی ئینگلیزی دەربارەی لە ڕێستۆرانت: to order, to recommend, to share, Enjoy your meal!, The bill, please., A table for two, please.."
+ },
+ "outcomes": [
+  {
+   "ckb": "واتای ئەم وشانە دەزانم."
+  },
+  {
+   "ckb": "کاتێک دەیانبیستم، وشەکان دەناسمەوە."
+  },
+  {
+   "ckb": "دەتوانم وشەکان بە ئینگلیزی بنووسم."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "ckb-en.a2.vt-restaurant.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.v.to-order",
+  "en.v.to-recommend",
+  "en.v.to-share",
+  "en.v.enjoy-your-meal",
+  "en.v.the-bill-please",
+  "en.v.a-table-for-two-please"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "وشە نوێیەکان بە دەنگی بەرز دووبارە بکەرەوە و بیانخەرە ناو کارتەکانی دووبارەکردنەوە."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "وشە نوێیەکان"
+   },
+   "paragraphs": [
+    {
+     "ckb": "لەم وانەیەدا 6 وشە دەربارەی لە ڕێستۆرانت هەیە. گوێ لە هەر وشەیەک بگرە و بە دەنگی بەرز دووبارەی بکەرەوە."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان"
+   },
+   "words": [
+    {
+     "entryId": "en.v.to-order"
+    },
+    {
+     "entryId": "en.v.to-recommend"
+    },
+    {
+     "entryId": "en.v.to-share"
+    },
+    {
+     "entryId": "en.v.enjoy-your-meal"
+    },
+    {
+     "entryId": "en.v.the-bill-please"
+    },
+    {
+     "entryId": "en.v.a-table-for-two-please"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "ڕستەی نموونە"
+   },
+   "sentences": [
+    {
+     "id": "a2-vt-restaurant-l2.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "This dish is very spicy; could I have some water?"
+      }
+     ],
+     "translations": {
+      "ckb": "ئەم خواردنە زۆر تیژە، دەتوانم کەمێک ئاو وەربگرم؟"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Shall we share the dessert?"
+      }
+     ],
+     "translations": {
+      "ckb": "شیرینییەکە بەش بکەین؟"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The service was very good; we left the waiter a tip."
+      }
+     ],
+     "translations": {
+      "ckb": "خزمەتگوزارییەکە زۆر باش بوو، بەخشیشمان بۆ گارسۆنەکە دانا."
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Enjoy your meal! — Thank you, you too."
+      }
+     ],
+     "translations": {
+      "ckb": "نۆشی گیان بێت! — سوپاس، بۆ ئێوەش."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "to order",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to order",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to share",
+       "lang": "en",
+       "why": {
+        "ckb": "'to share' = بەشکردن"
+       }
+      },
+      {
+       "id": "c",
+       "text": "to recommend",
+       "lang": "en",
+       "why": {
+        "ckb": "'to recommend' = پێشنیار کردن"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "to order = داوا کردن"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "A table for two, please.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "A table for two, please.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Enjoy your meal!",
+       "lang": "en",
+       "why": {
+        "ckb": "'Enjoy your meal!' = نۆشی گیان بێت!"
+       }
+      },
+      {
+       "id": "c",
+       "text": "The bill, please.",
+       "lang": "en",
+       "why": {
+        "ckb": "'The bill, please.' = حیسابەکە، تکایە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "A table for two, please. = مێزێک بۆ دوو کەس، تکایە."
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "The bill, please.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "The bill, please.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "A table for two, please.",
+       "lang": "en",
+       "why": {
+        "ckb": "'A table for two, please.' = مێزێک بۆ دوو کەس، تکایە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Enjoy your meal!",
+       "lang": "en",
+       "why": {
+        "ckb": "'Enjoy your meal!' = نۆشی گیان بێت!"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "The bill, please. = حیسابەکە، تکایە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "to share",
+      "lang": "en"
+     },
+     "prompt": {
+      "ckb": "'to share' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بەشکردن",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "داوا کردن",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'to order'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "پێشنیار کردن",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'to recommend'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "to share = بەشکردن"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "to recommend",
+      "lang": "en"
+     },
+     "prompt": {
+      "ckb": "'to recommend' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پێشنیار کردن",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "بەشکردن",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'to share'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "داوا کردن",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'to order'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "to recommend = پێشنیار کردن"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l2.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ckb": "بە ئینگلیزی بنووسە: 'پێشنیار کردن'"
+     },
+     "stimulus": {
+      "text": "پێشنیار کردن",
+      "lang": "ckb"
+     },
+     "answers": [
+      "to recommend"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "to recommend = پێشنیار کردن"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "وشەکان یەک بە یەک بە دەنگی بەرز بڵێ و دەنگی خۆت تۆمار بکە."
+   },
+   "prompts": [
+    {
+     "text": "to order, to recommend, to share, Enjoy your meal!, The bill, please., A table for two, please.",
+     "lang": "en",
+     "translation": {
+      "ckb": "داوا کردن, پێشنیار کردن, بەشکردن, نۆشی گیان بێت!, حیسابەکە، تکایە., مێزێک بۆ دوو کەس، تکایە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "سۆرانی → ئینگلیزی"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'نۆشی گیان بێت!' بە ئینگلیزی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Enjoy your meal!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "The bill, please.",
+       "lang": "en",
+       "why": {
+        "ckb": "'The bill, please.' = حیسابەکە، تکایە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "A table for two, please.",
+       "lang": "en",
+       "why": {
+        "ckb": "'A table for two, please.' = مێزێک بۆ دوو کەس، تکایە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "Enjoy your meal! = نۆشی گیان بێت!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "ئینگلیزی → سۆرانی"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "جووت بکە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "to order",
+        "lang": "en"
+       },
+       "right": {
+        "text": "داوا کردن",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "A table for two, please.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "مێزێک بۆ دوو کەس، تکایە.",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "The bill, please.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "حیسابەکە، تکایە.",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "to share",
+        "lang": "en"
+       },
+       "right": {
+        "text": "بەشکردن",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "to recommend",
+        "lang": "en"
+       },
+       "right": {
+        "text": "پێشنیار کردن",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "to order = داوا کردن; A table for two, please. = مێزێک بۆ دوو کەس، تکایە.; The bill, please. = حیسابەکە، تکایە.; to share = بەشکردن; to recommend = پێشنیار کردن"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "'داوا کردن' بە ئینگلیزی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to order",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to recommend",
+       "lang": "en",
+       "why": {
+        "ckb": "'to recommend' = پێشنیار کردن"
+       }
+      },
+      {
+       "id": "c",
+       "text": "to share",
+       "lang": "en",
+       "why": {
+        "ckb": "'to share' = بەشکردن"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "to order = داوا کردن"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە"
+   },
+   "points": [
+    {
+     "ckb": "وشە نوێیەکان: to order, to recommend, to share, Enjoy your meal!, The bill, please., A table for two, please."
+    },
+    {
+     "ckb": "بەردەوام بە لە کارتەکانی دووبارەکردنەوەدا."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "وانەی وشە لە لیستی بابەتەکانەوە (scripts/vocab) دروستکراوە؛ واتا و ڕستەکان دەبێت قسەکەرێکی زگماک پێیاندا بچێتەوە."
+ }
+}

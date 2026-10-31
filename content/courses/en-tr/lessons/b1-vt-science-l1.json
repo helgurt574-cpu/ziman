@@ -1,0 +1,816 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.b1.vt-science.l1",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "en": "Science 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Turkish words about science: bilim insanı, deney, laboratuvar, uzay, gezegen, teori, sonuç, veri, yöntem, fizik, kimya, biyoloji."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Turkish."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "en-tr.b1.vt-crime.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.v.scientist",
+  "tr.v.experiment",
+  "tr.kz.laboratuvar",
+  "tr.v.space-outer-space",
+  "tr.kz.gezegen",
+  "tr.v.theory",
+  "tr.v.result",
+  "tr.kz.veri",
+  "tr.v.method",
+  "tr.v.physics",
+  "tr.v.chemistry",
+  "tr.v.biology"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about science. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.v.scientist"
+    },
+    {
+     "entryId": "tr.v.experiment"
+    },
+    {
+     "entryId": "tr.kz.laboratuvar"
+    },
+    {
+     "entryId": "tr.v.space-outer-space"
+    },
+    {
+     "entryId": "tr.kz.gezegen"
+    },
+    {
+     "entryId": "tr.v.theory"
+    },
+    {
+     "entryId": "tr.v.result"
+    },
+    {
+     "entryId": "tr.kz.veri"
+    },
+    {
+     "entryId": "tr.v.method"
+    },
+    {
+     "entryId": "tr.v.physics"
+    },
+    {
+     "entryId": "tr.v.chemistry"
+    },
+    {
+     "entryId": "tr.v.biology"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "b1-vt-science-l1.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bilim insanları yeni bir gezegen keşfetti."
+      }
+     ],
+     "translations": {
+      "en": "Scientists have discovered a new planet."
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Laboratuvarda ilginç bir deney yaptık."
+      }
+     ],
+     "translations": {
+      "en": "We did an interesting experiment in the lab."
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Telefonu kim icat etti?"
+      }
+     ],
+     "translations": {
+      "en": "Who invented the telephone?"
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Deneyin sonuçları teoriyi kanıtladı."
+      }
+     ],
+     "translations": {
+      "en": "The results of the experiment proved the theory."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-science-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "fizik",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "fizik",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "uzay",
+       "lang": "tr",
+       "why": {
+        "en": "'uzay' = space (outer space)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "hücre",
+       "lang": "tr",
+       "why": {
+        "en": "'hücre' = cell"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "fizik = physics"
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "deney",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "deney",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yöntem",
+       "lang": "tr",
+       "why": {
+        "en": "'yöntem' = method"
+       }
+      },
+      {
+       "id": "c",
+       "text": "veri",
+       "lang": "tr",
+       "why": {
+        "en": "'veri' = data"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "deney = experiment"
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "uzay",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "uzay",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "hücre",
+       "lang": "tr",
+       "why": {
+        "en": "'hücre' = cell"
+       }
+      },
+      {
+       "id": "c",
+       "text": "tıp",
+       "lang": "tr",
+       "why": {
+        "en": "'tıp' = medicine (science)"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "uzay = space (outer space)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-science-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "veri",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'veri' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "data",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "experiment",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'deney'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "chemistry",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'kimya'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "veri = data"
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "bilim insanı",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'bilim insanı' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "scientist",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "chemistry",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'kimya'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "result",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'sonuç'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "bilim insanı = scientist"
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: 'scientist'"
+     },
+     "stimulus": {
+      "text": "scientist",
+      "lang": "en"
+     },
+     "answers": [
+      "bilim insanı"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ı"
+     ],
+     "explanation": {
+      "en": "bilim insanı = scientist"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "bilim insanı, deney, laboratuvar, uzay, gezegen, teori",
+     "lang": "tr",
+     "translation": {
+      "en": "scientist, experiment, laboratory, space (outer space), planet, theory"
+     }
+    },
+    {
+     "text": "sonuç, veri, yöntem, fizik, kimya, biyoloji",
+     "lang": "tr",
+     "translation": {
+      "en": "result, data, method, physics, chemistry, biology"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-science-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'planet' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "gezegen",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "teori",
+       "lang": "tr",
+       "why": {
+        "en": "'teori' = theory"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kimya",
+       "lang": "tr",
+       "why": {
+        "en": "'kimya' = chemistry"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "gezegen = planet"
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'theory' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "teori",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "veri",
+       "lang": "tr",
+       "why": {
+        "en": "'veri' = data"
+       }
+      },
+      {
+       "id": "c",
+       "text": "bilim insanı",
+       "lang": "tr",
+       "why": {
+        "en": "'bilim insanı' = scientist"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "teori = theory"
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'biology' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "biyoloji",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "veri",
+       "lang": "tr",
+       "why": {
+        "en": "'veri' = data"
+       }
+      },
+      {
+       "id": "c",
+       "text": "laboratuvar",
+       "lang": "tr",
+       "why": {
+        "en": "'laboratuvar' = laboratory"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "biyoloji = biology"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-science-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "fizik",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "physics",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "deney",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "experiment",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "uzay",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "space (outer space)",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "veri",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "data",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "bilim insanı",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "scientist",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "fizik = physics; deney = experiment; uzay = space (outer space); veri = data; bilim insanı = scientist"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-science-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "kimya",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'kimya' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "chemistry",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "scientist",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'bilim insanı'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "space (outer space)",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'uzay'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kimya = chemistry"
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "sonuç",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'sonuç' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "result",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "medicine (science)",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'tıp'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "experiment",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'deney'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "sonuç = result"
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'laboratory' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "laboratuvar",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "hücre",
+       "lang": "tr",
+       "why": {
+        "en": "'hücre' = cell"
+       }
+      },
+      {
+       "id": "c",
+       "text": "biyoloji",
+       "lang": "tr",
+       "why": {
+        "en": "'biyoloji' = biology"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "laboratuvar = laboratory"
+     }
+    },
+    {
+     "id": "b1-vt-science-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'method' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yöntem",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "bilim insanı",
+       "lang": "tr",
+       "why": {
+        "en": "'bilim insanı' = scientist"
+       }
+      },
+      {
+       "id": "c",
+       "text": "gezegen",
+       "lang": "tr",
+       "why": {
+        "en": "'gezegen' = planet"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "yöntem = method"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: bilim insanı, deney, laboratuvar, uzay, gezegen, teori, sonuç, veri, yöntem, fizik, kimya, biyoloji"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

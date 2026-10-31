@@ -1,0 +1,600 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a2.vt-restaurant.l2",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A2",
+ "title": {
+  "tr": "Restoranda 2"
+ },
+ "objective": {
+  "tr": "Restoranda konusunda 6 İngilizce kelimeyi tanımak, dinlemek ve yazmak: to order, to recommend, to share, Enjoy your meal!, The bill, please., A table for two, please.."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri İngilizce yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "tr-en.a2.vt-restaurant.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.v.to-order",
+  "en.v.to-recommend",
+  "en.v.to-share",
+  "en.v.enjoy-your-meal",
+  "en.v.the-bill-please",
+  "en.v.a-table-for-two-please"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Restoranda» konusundan 6 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.v.to-order"
+    },
+    {
+     "entryId": "en.v.to-recommend"
+    },
+    {
+     "entryId": "en.v.to-share"
+    },
+    {
+     "entryId": "en.v.enjoy-your-meal"
+    },
+    {
+     "entryId": "en.v.the-bill-please"
+    },
+    {
+     "entryId": "en.v.a-table-for-two-please"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a2-vt-restaurant-l2.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "This dish is very spicy; could I have some water?"
+      }
+     ],
+     "translations": {
+      "tr": "Bu yemek çok acı, biraz su alabilir miyim?"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Shall we share the dessert?"
+      }
+     ],
+     "translations": {
+      "tr": "Tatlıyı paylaşalım mı?"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The service was very good; we left the waiter a tip."
+      }
+     ],
+     "translations": {
+      "tr": "Servis çok iyiydi, garsona bahşiş bıraktık."
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Enjoy your meal! — Thank you, you too."
+      }
+     ],
+     "translations": {
+      "tr": "Afiyet olsun! — Teşekkürler, size de."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "Enjoy your meal!",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Enjoy your meal!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "A table for two, please.",
+       "lang": "en",
+       "why": {
+        "tr": "'A table for two, please.' = İki kişilik bir masa, lütfen."
+       }
+      },
+      {
+       "id": "c",
+       "text": "The bill, please.",
+       "lang": "en",
+       "why": {
+        "tr": "'The bill, please.' = Hesap, lütfen."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Enjoy your meal! = Afiyet olsun!"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "The bill, please.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "The bill, please.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "A table for two, please.",
+       "lang": "en",
+       "why": {
+        "tr": "'A table for two, please.' = İki kişilik bir masa, lütfen."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Enjoy your meal!",
+       "lang": "en",
+       "why": {
+        "tr": "'Enjoy your meal!' = Afiyet olsun!"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "The bill, please. = Hesap, lütfen."
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "to order",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to order",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to share",
+       "lang": "en",
+       "why": {
+        "tr": "'to share' = paylaşmak"
+       }
+      },
+      {
+       "id": "c",
+       "text": "to recommend",
+       "lang": "en",
+       "why": {
+        "tr": "'to recommend' = tavsiye etmek"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "to order = sipariş vermek"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "to recommend",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'to recommend' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "tavsiye etmek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "sipariş vermek",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'to order' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "paylaşmak",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'to share' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "to recommend = tavsiye etmek"
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "A table for two, please.",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'A table for two, please.' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "İki kişilik bir masa, lütfen.",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "Afiyet olsun!",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'Enjoy your meal!' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Hesap, lütfen.",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'The bill, please.' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "A table for two, please. = İki kişilik bir masa, lütfen."
+     }
+    },
+    {
+     "id": "a2-vt-restaurant-l2.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'İki kişilik bir masa, lütfen.'"
+     },
+     "stimulus": {
+      "text": "İki kişilik bir masa, lütfen.",
+      "lang": "tr"
+     },
+     "answers": [
+      "A table for two, please."
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "tr": "A table for two, please. = İki kişilik bir masa, lütfen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "to order, to recommend, to share, Enjoy your meal!, The bill, please., A table for two, please.",
+     "lang": "en",
+     "translation": {
+      "tr": "sipariş vermek, tavsiye etmek, paylaşmak, Afiyet olsun!, Hesap, lütfen., İki kişilik bir masa, lütfen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → İngilizce"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'paylaşmak' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to share",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to recommend",
+       "lang": "en",
+       "why": {
+        "tr": "'to recommend' = tavsiye etmek"
+       }
+      },
+      {
+       "id": "c",
+       "text": "to order",
+       "lang": "en",
+       "why": {
+        "tr": "'to order' = sipariş vermek"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "to share = paylaşmak"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizce → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Enjoy your meal!",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Afiyet olsun!",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "The bill, please.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Hesap, lütfen.",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "to order",
+        "lang": "en"
+       },
+       "right": {
+        "text": "sipariş vermek",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "to recommend",
+        "lang": "en"
+       },
+       "right": {
+        "text": "tavsiye etmek",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "A table for two, please.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "İki kişilik bir masa, lütfen.",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "Enjoy your meal! = Afiyet olsun!; The bill, please. = Hesap, lütfen.; to order = sipariş vermek; to recommend = tavsiye etmek; A table for two, please. = İki kişilik bir masa, lütfen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a2-vt-restaurant-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'Afiyet olsun!' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Enjoy your meal!",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "A table for two, please.",
+       "lang": "en",
+       "why": {
+        "tr": "'A table for two, please.' = İki kişilik bir masa, lütfen."
+       }
+      },
+      {
+       "id": "c",
+       "text": "The bill, please.",
+       "lang": "en",
+       "why": {
+        "tr": "'The bill, please.' = Hesap, lütfen."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Enjoy your meal! = Afiyet olsun!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: to order, to recommend, to share, Enjoy your meal!, The bill, please., A table for two, please."
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

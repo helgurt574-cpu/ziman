@@ -1,0 +1,687 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-tr.b1.vt-science.l2",
+ "courseId": "fa-tr",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "fa": "علم 2"
+ },
+ "objective": {
+  "fa": "شناختن، شنیدن و نوشتن 8 واژهٔ ترکی دربارهٔ علم: tıp, hücre, teleskop, keşfetmek, icat etmek, ölçmek, kanıtlamak, gözlemlemek."
+ },
+ "outcomes": [
+  {
+   "fa": "معنی این واژه‌ها را می‌دانم."
+  },
+  {
+   "fa": "وقتی واژه‌ها را می‌شنوم آن‌ها را می‌شناسم."
+  },
+  {
+   "fa": "می‌توانم واژه‌ها را به ترکی بنویسم."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 3,
+ "prerequisites": [
+  "fa-tr.b1.vt-science.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.v.medicine-science",
+  "tr.kz.hucre",
+  "tr.v.telescope",
+  "tr.v.to-discover",
+  "tr.v.to-invent",
+  "tr.v.to-measure",
+  "tr.v.to-prove",
+  "tr.v.to-observe"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های قبل"
+   },
+   "points": [
+    {
+     "fa": "واژه‌های تازه را بلند تکرار کن و به کارت‌های مرور اضافه کن."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "واژه‌های تازه"
+   },
+   "paragraphs": [
+    {
+     "fa": "در این درس 8 واژه دربارهٔ علم هست. به هر واژه گوش کن و بلند تکرارش کن."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌ها"
+   },
+   "words": [
+    {
+     "entryId": "tr.v.medicine-science"
+    },
+    {
+     "entryId": "tr.kz.hucre"
+    },
+    {
+     "entryId": "tr.v.telescope"
+    },
+    {
+     "entryId": "tr.v.to-discover"
+    },
+    {
+     "entryId": "tr.v.to-invent"
+    },
+    {
+     "entryId": "tr.v.to-measure"
+    },
+    {
+     "entryId": "tr.v.to-prove"
+    },
+    {
+     "entryId": "tr.v.to-observe"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "جمله‌های نمونه"
+   },
+   "sentences": [
+    {
+     "id": "b1-vt-science-l2.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kız kardeşim üniversitede biyoloji, ben kimya okuyorum."
+      }
+     ],
+     "translations": {
+      "fa": "خواهرم در دانشگاه زیست‌شناسی می‌خواند و من شیمی."
+     }
+    },
+    {
+     "id": "b1-vt-science-l2.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Sıcaklığı her saat ölçüp verileri kaydediyoruz."
+      }
+     ],
+     "translations": {
+      "fa": "هر ساعت دما را اندازه می‌گیریم و داده‌ها را ثبت می‌کنیم."
+     }
+    },
+    {
+     "id": "b1-vt-science-l2.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "İnsan vücudu milyarlarca hücreden oluşur."
+      }
+     ],
+     "translations": {
+      "fa": "بدن انسان از میلیاردها سلول تشکیل شده است."
+     }
+    },
+    {
+     "id": "b1-vt-science-l2.s3",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Uzaydaki yıldızları gözlemlemek için güçlü teleskoplar kullanılır."
+      }
+     ],
+     "translations": {
+      "fa": "برای مشاهدهٔ ستارگان در فضا از تلسکوپ‌های قوی استفاده می‌شود."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-science-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام واژه؟"
+     },
+     "audio": {
+      "text": "gözlemlemek",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "gözlemlemek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "ölçmek",
+       "lang": "tr",
+       "why": {
+        "fa": "«ölçmek» = اندازه گرفتن"
+       }
+      },
+      {
+       "id": "c",
+       "text": "keşfetmek",
+       "lang": "tr",
+       "why": {
+        "fa": "«keşfetmek» = کشف کردن"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "gözlemlemek = مشاهده کردن"
+     }
+    },
+    {
+     "id": "b1-vt-science-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام واژه؟"
+     },
+     "audio": {
+      "text": "kanıtlamak",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kanıtlamak",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "gözlemlemek",
+       "lang": "tr",
+       "why": {
+        "fa": "«gözlemlemek» = مشاهده کردن"
+       }
+      },
+      {
+       "id": "c",
+       "text": "keşfetmek",
+       "lang": "tr",
+       "why": {
+        "fa": "«keşfetmek» = کشف کردن"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "kanıtlamak = ثابت کردن"
+     }
+    },
+    {
+     "id": "b1-vt-science-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام واژه؟"
+     },
+     "audio": {
+      "text": "tıp",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "tıp",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "veri",
+       "lang": "tr",
+       "why": {
+        "fa": "«veri» = داده"
+       }
+      },
+      {
+       "id": "c",
+       "text": "yöntem",
+       "lang": "tr",
+       "why": {
+        "fa": "«yöntem» = روش"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "tıp = پزشکی"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-science-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "icat etmek",
+      "lang": "tr"
+     },
+     "prompt": {
+      "fa": "«icat etmek» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اختراع کردن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ثابت کردن",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «kanıtlamak» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "مشاهده کردن",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «gözlemlemek» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "icat etmek = اختراع کردن"
+     }
+    },
+    {
+     "id": "b1-vt-science-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "hücre",
+      "lang": "tr"
+     },
+     "prompt": {
+      "fa": "«hücre» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سلول",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "شیمی",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «kimya» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "آزمایش",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «deney» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "hücre = سلول"
+     }
+    },
+    {
+     "id": "b1-vt-science-l2.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "fa": "به ترکی بنویس: «سلول»"
+     },
+     "stimulus": {
+      "text": "سلول",
+      "lang": "fa"
+     },
+     "answers": [
+      "hücre"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ü"
+     ],
+     "explanation": {
+      "fa": "hücre = سلول"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "صحبت کردن"
+   },
+   "intro": {
+    "fa": "واژه‌ها را یکی‌یکی بلند بگو و صدایت را ضبط کن."
+   },
+   "prompts": [
+    {
+     "text": "tıp, hücre, teleskop, keşfetmek, icat etmek, ölçmek",
+     "lang": "tr",
+     "translation": {
+      "fa": "پزشکی, سلول, تلسکوپ, کشف کردن, اختراع کردن, اندازه گرفتن"
+     }
+    },
+    {
+     "text": "kanıtlamak, gözlemlemek",
+     "lang": "tr",
+     "translation": {
+      "fa": "ثابت کردن, مشاهده کردن"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "فارسی ← ترکی"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-science-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«کشف کردن» به ترکی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "keşfetmek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "icat etmek",
+       "lang": "tr",
+       "why": {
+        "fa": "«icat etmek» = اختراع کردن"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kanıtlamak",
+       "lang": "tr",
+       "why": {
+        "fa": "«kanıtlamak» = ثابت کردن"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "keşfetmek = کشف کردن"
+     }
+    },
+    {
+     "id": "b1-vt-science-l2.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«تلسکوپ» به ترکی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "teleskop",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "fizik",
+       "lang": "tr",
+       "why": {
+        "fa": "«fizik» = فیزیک"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kimya",
+       "lang": "tr",
+       "why": {
+        "fa": "«kimya» = شیمی"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "teleskop = تلسکوپ"
+     }
+    },
+    {
+     "id": "b1-vt-science-l2.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«اندازه گرفتن» به ترکی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ölçmek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kanıtlamak",
+       "lang": "tr",
+       "why": {
+        "fa": "«kanıtlamak» = ثابت کردن"
+       }
+      },
+      {
+       "id": "c",
+       "text": "keşfetmek",
+       "lang": "tr",
+       "why": {
+        "fa": "«keşfetmek» = کشف کردن"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "ölçmek = اندازه گرفتن"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "ترکی ← فارسی"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-science-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جفت کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "gözlemlemek",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "مشاهده کردن",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "kanıtlamak",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ثابت کردن",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "tıp",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "پزشکی",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "icat etmek",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "اختراع کردن",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "hücre",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "سلول",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "gözlemlemek = مشاهده کردن; kanıtlamak = ثابت کردن; tıp = پزشکی; icat etmek = اختراع کردن; hücre = سلول"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "exercises": [
+    {
+     "id": "b1-vt-science-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "«مشاهده کردن» به ترکی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "gözlemlemek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kanıtlamak",
+       "lang": "tr",
+       "why": {
+        "fa": "«kanıtlamak» = ثابت کردن"
+       }
+      },
+      {
+       "id": "c",
+       "text": "keşfetmek",
+       "lang": "tr",
+       "why": {
+        "fa": "«keşfetmek» = کشف کردن"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "gözlemlemek = مشاهده کردن"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "واژه‌های تازه: tıp, hücre, teleskop, keşfetmek, icat etmek, ölçmek, kanıtlamak, gözlemlemek"
+    },
+    {
+     "fa": "تمرین را با کارت‌های مرور ادامه بده."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "درس واژه از فهرست‌های موضوعی (scripts/vocab) ساخته شده است؛ معنی‌ها و جمله‌ها باید به‌دست گویشور بومی بازبینی شوند."
+ }
+}
