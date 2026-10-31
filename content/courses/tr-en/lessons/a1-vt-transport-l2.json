@@ -1,0 +1,802 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.vt-transport.l2",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Ulaşım ve yollar 2"
+ },
+ "objective": {
+  "tr": "Ulaşım ve yollar konusunda 12 İngilizce kelimeyi tanımak, dinlemek ve yazmak: ticket, road, way, street, bridge, traffic, driver, passenger, petrol, map, accident, right, left."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri İngilizce yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-en.a1.vt-transport.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.a1.ticket",
+  "en.v.road-way",
+  "en.v.street",
+  "en.v.bridge",
+  "en.b1.traffic",
+  "en.a1.driver",
+  "en.v.passenger",
+  "en.v.petrol",
+  "en.map",
+  "en.b1.accident",
+  "en.a1.right",
+  "en.a1.left"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Ulaşım ve yollar» konusundan 12 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.a1.ticket"
+    },
+    {
+     "entryId": "en.v.road-way"
+    },
+    {
+     "entryId": "en.v.street"
+    },
+    {
+     "entryId": "en.v.bridge"
+    },
+    {
+     "entryId": "en.b1.traffic"
+    },
+    {
+     "entryId": "en.a1.driver"
+    },
+    {
+     "entryId": "en.v.passenger"
+    },
+    {
+     "entryId": "en.v.petrol"
+    },
+    {
+     "entryId": "en.map"
+    },
+    {
+     "entryId": "en.b1.accident"
+    },
+    {
+     "entryId": "en.a1.right"
+    },
+    {
+     "entryId": "en.a1.left"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-transport-l2.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Is the stop near here? — No, it's a bit far."
+      }
+     ],
+     "translations": {
+      "tr": "Durak buraya yakın mı? — Hayır, biraz uzak."
+     }
+    },
+    {
+     "id": "a1-vt-transport-l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I bought my train ticket yesterday."
+      }
+     ],
+     "translations": {
+      "tr": "Tren biletimi dün aldım."
+     }
+    },
+    {
+     "id": "a1-vt-transport-l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "In the mornings the traffic is very heavy."
+      }
+     ],
+     "translations": {
+      "tr": "Sabahları trafik çok yoğun."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "street",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "street",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "stop",
+       "lang": "en",
+       "why": {
+        "tr": "'stop' = durak"
+       }
+      },
+      {
+       "id": "c",
+       "text": "train",
+       "lang": "en",
+       "why": {
+        "tr": "'train' = tren"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "street = cadde"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "ticket",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ticket",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "ship",
+       "lang": "en",
+       "why": {
+        "tr": "'ship' = gemi"
+       }
+      },
+      {
+       "id": "c",
+       "text": "metro, underground",
+       "lang": "en",
+       "why": {
+        "tr": "'metro, underground' = metro"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "ticket = bilet"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "driver",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "driver",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "motorbike",
+       "lang": "en",
+       "why": {
+        "tr": "'motorbike' = motosiklet"
+       }
+      },
+      {
+       "id": "c",
+       "text": "bus",
+       "lang": "en",
+       "why": {
+        "tr": "'bus' = otobüs"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "driver = şoför"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "bridge",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'bridge' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "köprü",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yolcu",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'passenger' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "havalimanı",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'airport' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "bridge = köprü"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "petrol",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'petrol' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "benzin",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "tren",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'train' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kaza",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'accident' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "petrol = benzin"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l2.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'benzin'"
+     },
+     "stimulus": {
+      "text": "benzin",
+      "lang": "tr"
+     },
+     "answers": [
+      "petrol"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "tr": "petrol = benzin"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "ticket, road, way, street, bridge, traffic, driver",
+     "lang": "en",
+     "translation": {
+      "tr": "bilet, yol, cadde, köprü, trafik, şoför"
+     }
+    },
+    {
+     "text": "passenger, petrol, map, accident, right, left",
+     "lang": "en",
+     "translation": {
+      "tr": "yolcu, benzin, harita, kaza, sağ, sol"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → İngilizce"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'yolcu' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "passenger",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "taxi",
+       "lang": "en",
+       "why": {
+        "tr": "'taxi' = taksi"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ship",
+       "lang": "en",
+       "why": {
+        "tr": "'ship' = gemi"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "passenger = yolcu"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l2.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'trafik' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "traffic",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "bicycle",
+       "lang": "en",
+       "why": {
+        "tr": "'bicycle' = bisiklet"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ship",
+       "lang": "en",
+       "why": {
+        "tr": "'ship' = gemi"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "traffic = trafik"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l2.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'yol' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "road, way",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "motorbike",
+       "lang": "en",
+       "why": {
+        "tr": "'motorbike' = motosiklet"
+       }
+      },
+      {
+       "id": "c",
+       "text": "stop",
+       "lang": "en",
+       "why": {
+        "tr": "'stop' = durak"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "road, way = yol"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizce → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "street",
+        "lang": "en"
+       },
+       "right": {
+        "text": "cadde",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "ticket",
+        "lang": "en"
+       },
+       "right": {
+        "text": "bilet",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "driver",
+        "lang": "en"
+       },
+       "right": {
+        "text": "şoför",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "bridge",
+        "lang": "en"
+       },
+       "right": {
+        "text": "köprü",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "petrol",
+        "lang": "en"
+       },
+       "right": {
+        "text": "benzin",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "street = cadde; ticket = bilet; driver = şoför; bridge = köprü; petrol = benzin"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l2.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "left",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'left' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sol",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "uzak",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'far' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "sağ",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'right' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "left = sol"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l2.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "map",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'map' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "harita",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "taksi",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'taxi' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "trafik",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'traffic' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "map = harita"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'kaza' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "accident",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "driver",
+       "lang": "en",
+       "why": {
+        "tr": "'driver' = şoför"
+       }
+      },
+      {
+       "id": "c",
+       "text": "petrol",
+       "lang": "en",
+       "why": {
+        "tr": "'petrol' = benzin"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "accident = kaza"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l2.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'sağ' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "right",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "left",
+       "lang": "en",
+       "why": {
+        "tr": "'left' = sol"
+       }
+      },
+      {
+       "id": "c",
+       "text": "far",
+       "lang": "en",
+       "why": {
+        "tr": "'far' = uzak"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "right = sağ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: ticket, road, way, street, bridge, traffic, driver, passenger, petrol, map, accident, right, left"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a1.vt-body.l2",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Body and health 2"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Persian words about the body and health: بازو, دست, انگشت, سینه, شکم, پشت, ساق پا, زانو, پا, قلب, درد, سردرد."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Persian."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-fa.a1.vt-body.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.ls.arm",
+  "fa.dast",
+  "fa.v.finger",
+  "fa.v.chest",
+  "fa.v.belly-stomach",
+  "fa.v.back-body",
+  "fa.v.leg",
+  "fa.v.knee",
+  "fa.pa",
+  "fa.ls.heart",
+  "fa.a1.dard",
+  "fa.a2.sardard"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about the body and health. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.ls.arm"
+    },
+    {
+     "entryId": "fa.dast"
+    },
+    {
+     "entryId": "fa.v.finger"
+    },
+    {
+     "entryId": "fa.v.chest"
+    },
+    {
+     "entryId": "fa.v.belly-stomach"
+    },
+    {
+     "entryId": "fa.v.back-body"
+    },
+    {
+     "entryId": "fa.v.leg"
+    },
+    {
+     "entryId": "fa.v.knee"
+    },
+    {
+     "entryId": "fa.pa"
+    },
+    {
+     "entryId": "fa.ls.heart"
+    },
+    {
+     "entryId": "fa.a1.dard"
+    },
+    {
+     "entryId": "fa.a2.sardard"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-body-l2.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "دندانم خیلی درد می‌کند؛ باید پیش دندانپزشک بروم."
+      }
+     ],
+     "translations": {
+      "en": "My tooth hurts a lot; I must go to the dentist."
+     }
+    },
+    {
+     "id": "a1-vt-body-l2.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "خیلی خسته‌ام، پاهایم درد می‌کند."
+      }
+     ],
+     "translations": {
+      "en": "I'm very tired; my legs hurt."
+     }
+    },
+    {
+     "id": "a1-vt-body-l2.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این دارو را روزی سه بار بخور."
+      }
+     ],
+     "translations": {
+      "en": "Take this medicine three times a day."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "درد",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "درد",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دندان",
+       "lang": "fa",
+       "why": {
+        "en": "'دندان' = tooth"
+       }
+      },
+      {
+       "id": "c",
+       "text": "زبان",
+       "lang": "fa",
+       "why": {
+        "en": "'زبان' = tongue"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "درد = pain"
+     }
+    },
+    {
+     "id": "a1-vt-body-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "شکم",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شکم",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "زبان",
+       "lang": "fa",
+       "why": {
+        "en": "'زبان' = tongue"
+       }
+      },
+      {
+       "id": "c",
+       "text": "زانو",
+       "lang": "fa",
+       "why": {
+        "en": "'زانو' = knee"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "شکم = belly, stomach"
+     }
+    },
+    {
+     "id": "a1-vt-body-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "زانو",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "زانو",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سر",
+       "lang": "fa",
+       "why": {
+        "en": "'سر' = head"
+       }
+      },
+      {
+       "id": "c",
+       "text": "چشم",
+       "lang": "fa",
+       "why": {
+        "en": "'چشم' = eye"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "زانو = knee"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "قلب",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'قلب' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "heart",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "cough",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'سرفه'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "hand",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'دست'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "قلب = heart"
+     }
+    },
+    {
+     "id": "a1-vt-body-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "دست",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'دست' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hand",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "arm",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'بازو'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "belly, stomach",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'شکم'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دست = hand"
+     }
+    },
+    {
+     "id": "a1-vt-body-l2.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'hand' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دست",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "صورت",
+       "lang": "fa",
+       "why": {
+        "en": "'صورت' = face"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دندان‌درد",
+       "lang": "fa",
+       "why": {
+        "en": "'دندان‌درد' = toothache"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دست = hand"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "بازو, دست, انگشت, سینه, شکم, پشت",
+     "lang": "fa",
+     "translation": {
+      "en": "arm, hand, finger, chest, belly, stomach, back (body)"
+     }
+    },
+    {
+     "text": "ساق پا, زانو, پا, قلب, درد, سردرد",
+     "lang": "fa",
+     "translation": {
+      "en": "leg, knee, foot, heart, pain, headache"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'leg' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ساق پا",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "زانو",
+       "lang": "fa",
+       "why": {
+        "en": "'زانو' = knee"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بازو",
+       "lang": "fa",
+       "why": {
+        "en": "'بازو' = arm"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ساق پا = leg"
+     }
+    },
+    {
+     "id": "a1-vt-body-l2.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'headache' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سردرد",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "شکم",
+       "lang": "fa",
+       "why": {
+        "en": "'شکم' = belly, stomach"
+       }
+      },
+      {
+       "id": "c",
+       "text": "شانه",
+       "lang": "fa",
+       "why": {
+        "en": "'شانه' = shoulder"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سردرد = headache"
+     }
+    },
+    {
+     "id": "a1-vt-body-l2.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'chest' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سینه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "زبان",
+       "lang": "fa",
+       "why": {
+        "en": "'زبان' = tongue"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پا",
+       "lang": "fa",
+       "why": {
+        "en": "'پا' = foot"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سینه = chest"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "درد",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "pain",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "شکم",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "belly, stomach",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "زانو",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "knee",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "قلب",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "heart",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دست",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "hand",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "درد = pain; شکم = belly, stomach; زانو = knee; قلب = heart; دست = hand"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l2.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "انگشت",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'انگشت' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "finger",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "belly, stomach",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'شکم'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "leg",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ساق پا'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "انگشت = finger"
+     }
+    },
+    {
+     "id": "a1-vt-body-l2.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "بازو",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'بازو' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "arm",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "knee",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'زانو'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "leg",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ساق پا'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بازو = arm"
+     }
+    },
+    {
+     "id": "a1-vt-body-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'back (body)' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پشت",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سرماخوردگی",
+       "lang": "fa",
+       "why": {
+        "en": "'سرماخوردگی' = cold (illness)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پا",
+       "lang": "fa",
+       "why": {
+        "en": "'پا' = foot"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پشت = back (body)"
+     }
+    },
+    {
+     "id": "a1-vt-body-l2.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'foot' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پا",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "قلب",
+       "lang": "fa",
+       "why": {
+        "en": "'قلب' = heart"
+       }
+      },
+      {
+       "id": "c",
+       "text": "شانه",
+       "lang": "fa",
+       "why": {
+        "en": "'شانه' = shoulder"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پا = foot"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: بازو, دست, انگشت, سینه, شکم, پشت, ساق پا, زانو, پا, قلب, درد, سردرد"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

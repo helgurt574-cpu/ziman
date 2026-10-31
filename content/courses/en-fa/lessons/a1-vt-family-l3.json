@@ -1,0 +1,764 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a1.vt-family.l3",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Family 3"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 11 Persian words about family: فامیل, دوست, همسایه, سن, نام خانوادگی, تولد, عروسی, متأهل, مجرد, پیر, جوان."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Persian."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-fa.a1.vt-family.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.relative",
+  "fa.dust",
+  "fa.b1.hamsaye",
+  "fa.ls.age",
+  "fa.v.surname",
+  "fa.a1.tavallod",
+  "fa.b1.arusi",
+  "fa.v.married",
+  "fa.v.single-unmarried",
+  "fa.v.old-person",
+  "fa.ls.young"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 11 words about family. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.relative"
+    },
+    {
+     "entryId": "fa.dust"
+    },
+    {
+     "entryId": "fa.b1.hamsaye"
+    },
+    {
+     "entryId": "fa.ls.age"
+    },
+    {
+     "entryId": "fa.v.surname"
+    },
+    {
+     "entryId": "fa.a1.tavallod"
+    },
+    {
+     "entryId": "fa.b1.arusi"
+    },
+    {
+     "entryId": "fa.v.married"
+    },
+    {
+     "entryId": "fa.v.single-unmarried"
+    },
+    {
+     "entryId": "fa.v.old-person"
+    },
+    {
+     "entryId": "fa.ls.young"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-family-l3.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "همسایه‌مان دو نوزاد دوقلو دارد."
+      }
+     ],
+     "translations": {
+      "en": "Our neighbour has twin babies."
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "امروز تولد مادربزرگم است؛ برایش یک کیک خریدیم."
+      }
+     ],
+     "translations": {
+      "en": "Today is my grandmother's birthday; we bought her a cake."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "نام خانوادگی",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نام خانوادگی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "تولد",
+       "lang": "fa",
+       "why": {
+        "en": "'تولد' = birthday"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بچه",
+       "lang": "fa",
+       "why": {
+        "en": "'بچه' = child"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نام خانوادگی = surname"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "پیر",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پیر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "متأهل",
+       "lang": "fa",
+       "why": {
+        "en": "'متأهل' = married"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مجرد",
+       "lang": "fa",
+       "why": {
+        "en": "'مجرد' = single, unmarried"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پیر = old (person)"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "عروسی",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عروسی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "داماد",
+       "lang": "fa",
+       "why": {
+        "en": "'داماد' = groom"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خانواده",
+       "lang": "fa",
+       "why": {
+        "en": "'خانواده' = family"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "عروسی = wedding"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "جوان",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'جوان' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "young",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "single, unmarried",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مجرد'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "family",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'خانواده'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "جوان = young"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "فامیل",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'فامیل' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "relative",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "child",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'بچه'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "wedding",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'عروسی'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "فامیل = relative"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'relative' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فامیل",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دختر",
+       "lang": "fa",
+       "why": {
+        "en": "'دختر' = daughter"
+       }
+      },
+      {
+       "id": "c",
+       "text": "عمو",
+       "lang": "fa",
+       "why": {
+        "en": "'عمو' = uncle (father's brother)"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "فامیل = relative"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "فامیل, دوست, همسایه, سن, نام خانوادگی, تولد",
+     "lang": "fa",
+     "translation": {
+      "en": "relative, friend, neighbour, age, surname, birthday"
+     }
+    },
+    {
+     "text": "عروسی, متأهل, مجرد, پیر, جوان",
+     "lang": "fa",
+     "translation": {
+      "en": "wedding, married, single, unmarried, old (person), young"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'friend' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دوست",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "عمو",
+       "lang": "fa",
+       "why": {
+        "en": "'عمو' = uncle (father's brother)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نامزد",
+       "lang": "fa",
+       "why": {
+        "en": "'نامزد' = fiancé"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دوست = friend"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'neighbour' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "همسایه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دختر",
+       "lang": "fa",
+       "why": {
+        "en": "'دختر' = daughter"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خواهر",
+       "lang": "fa",
+       "why": {
+        "en": "'خواهر' = sister"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "همسایه = neighbour"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'married' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "متأهل",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پیر",
+       "lang": "fa",
+       "why": {
+        "en": "'پیر' = old (person)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مجرد",
+       "lang": "fa",
+       "why": {
+        "en": "'مجرد' = single, unmarried"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "متأهل = married"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "نام خانوادگی",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "surname",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "پیر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "old (person)",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "عروسی",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "wedding",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "جوان",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "young",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "فامیل",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "relative",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "نام خانوادگی = surname; پیر = old (person); عروسی = wedding; جوان = young; فامیل = relative"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "سن",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'سن' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "age",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "family",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'خانواده'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "father",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'پدر'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سن = age"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "تولد",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'تولد' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "birthday",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "groom",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'داماد'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "mother",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مادر'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "تولد = birthday"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'single, unmarried' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مجرد",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "متأهل",
+       "lang": "fa",
+       "why": {
+        "en": "'متأهل' = married"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پیر",
+       "lang": "fa",
+       "why": {
+        "en": "'پیر' = old (person)"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مجرد = single, unmarried"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: فامیل, دوست, همسایه, سن, نام خانوادگی, تولد, عروسی, متأهل, مجرد, پیر, جوان"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

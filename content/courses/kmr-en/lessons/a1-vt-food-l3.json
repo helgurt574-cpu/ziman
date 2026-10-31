@@ -1,0 +1,801 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-en.a1.vt-food.l3",
+ "courseId": "kmr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "kmr": "Xwarin û vexwarin 3"
+ },
+ "objective": {
+  "kmr": "Li ser xwarin û vexwarinê 13 peyvên îngilîzî nas bike, guhdarî bike û binivîse: juice, breakfast, lunch, dinner, restaurant, waiter, hungry, full, thirsty, delicious, tasty, sweet, sour, salty."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez wateya van peyvan dizanim."
+  },
+  {
+   "kmr": "Dema ez dibihîzim, ez peyvan nas dikim."
+  },
+  {
+   "kmr": "Ez dikarim peyvan bi îngilîzî binivîsim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "kmr-en.a1.vt-food.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.v.juice",
+  "en.v.breakfast",
+  "en.v.lunch",
+  "en.v.dinner",
+  "en.v.restaurant",
+  "en.v.waiter",
+  "en.hungry",
+  "en.v.full-after-eating",
+  "en.thirsty",
+  "en.v.delicious-tasty",
+  "en.v.sweet",
+  "en.v.sour",
+  "en.v.salty"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû bi dengekî bilind dubare bike û li kartên dubarekirinê zêde bike."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Peyvên nû"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Di vê dersê de li ser xwarin û vexwarinê 13 peyv hene. Guh bide her peyvê û bi dengekî bilind dubare bike."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyv"
+   },
+   "words": [
+    {
+     "entryId": "en.v.juice"
+    },
+    {
+     "entryId": "en.v.breakfast"
+    },
+    {
+     "entryId": "en.v.lunch"
+    },
+    {
+     "entryId": "en.v.dinner"
+    },
+    {
+     "entryId": "en.v.restaurant"
+    },
+    {
+     "entryId": "en.v.waiter"
+    },
+    {
+     "entryId": "en.hungry"
+    },
+    {
+     "entryId": "en.v.full-after-eating"
+    },
+    {
+     "entryId": "en.thirsty"
+    },
+    {
+     "entryId": "en.v.delicious-tasty"
+    },
+    {
+     "entryId": "en.v.sweet"
+    },
+    {
+     "entryId": "en.v.sour"
+    },
+    {
+     "entryId": "en.v.salty"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Hevokên mînak"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-food-l3.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I'm thirsty; I want to drink a cold juice."
+      }
+     ],
+     "translations": {
+      "kmr": "Ez tî me, dixwazim ava fêkiyan a sar vexwim."
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Thank you, I'm full; I ate a lot."
+      }
+     ],
+     "translations": {
+      "kmr": "Spas, ez têr im; min pir xwar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "juice",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "juice",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "rice",
+       "lang": "en",
+       "why": {
+        "kmr": "'rice' = birinc"
+       }
+      },
+      {
+       "id": "c",
+       "text": "cake",
+       "lang": "en",
+       "why": {
+        "kmr": "'cake' = pasta"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "juice = ava fêkiyan"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "dinner",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dinner",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "milk",
+       "lang": "en",
+       "why": {
+        "kmr": "'milk' = şîr"
+       }
+      },
+      {
+       "id": "c",
+       "text": "drink",
+       "lang": "en",
+       "why": {
+        "kmr": "'drink' = vexwarin"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "dinner = şîv"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "sour",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sour",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "salty",
+       "lang": "en",
+       "why": {
+        "kmr": "'salty' = şor"
+       }
+      },
+      {
+       "id": "c",
+       "text": "delicious, tasty",
+       "lang": "en",
+       "why": {
+        "kmr": "'delicious, tasty' = bitam"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "sour = tirş"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "lunch",
+      "lang": "en"
+     },
+     "prompt": {
+      "kmr": "'lunch' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "firavîn",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "hingiv",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'honey' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "mirîşk",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'chicken' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "lunch = firavîn"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "full",
+      "lang": "en"
+     },
+     "prompt": {
+      "kmr": "'full' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "têr",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "şor",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'salty' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "birçî",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'hungry' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "full = têr"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "kmr": "Bi îngilîzî binivîse: 'têr'"
+     },
+     "stimulus": {
+      "text": "têr",
+      "lang": "kmr"
+     },
+     "answers": [
+      "full"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "kmr": "full = têr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Peyvan yek bi yek bi dengekî bilind bêje û xwe tomar bike."
+   },
+   "prompts": [
+    {
+     "text": "juice, breakfast, lunch, dinner, restaurant, waiter",
+     "lang": "en",
+     "translation": {
+      "kmr": "ava fêkiyan, taştê, firavîn, şîv, xwaringeh, garson"
+     }
+    },
+    {
+     "text": "hungry, full, thirsty, delicious, tasty, sweet, sour",
+     "lang": "en",
+     "translation": {
+      "kmr": "birçî, têr, tî, bitam, şîrîn, tirş"
+     }
+    },
+    {
+     "text": "salty",
+     "lang": "en",
+     "translation": {
+      "kmr": "şor"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Kurmancî → îngilîzî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'tî' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "thirsty",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "hungry",
+       "lang": "en",
+       "why": {
+        "kmr": "'hungry' = birçî"
+       }
+      },
+      {
+       "id": "c",
+       "text": "full",
+       "lang": "en",
+       "why": {
+        "kmr": "'full' = têr"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "thirsty = tî"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'şor' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "salty",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "hungry",
+       "lang": "en",
+       "why": {
+        "kmr": "'hungry' = birçî"
+       }
+      },
+      {
+       "id": "c",
+       "text": "full",
+       "lang": "en",
+       "why": {
+        "kmr": "'full' = têr"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "salty = şor"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'bitam' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "delicious, tasty",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "full",
+       "lang": "en",
+       "why": {
+        "kmr": "'full' = têr"
+       }
+      },
+      {
+       "id": "c",
+       "text": "hungry",
+       "lang": "en",
+       "why": {
+        "kmr": "'hungry' = birçî"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "delicious, tasty = bitam"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "îngilîzî → kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "juice",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ava fêkiyan",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "dinner",
+        "lang": "en"
+       },
+       "right": {
+        "text": "şîv",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "sour",
+        "lang": "en"
+       },
+       "right": {
+        "text": "tirş",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "lunch",
+        "lang": "en"
+       },
+       "right": {
+        "text": "firavîn",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "full",
+        "lang": "en"
+       },
+       "right": {
+        "text": "têr",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "juice = ava fêkiyan; dinner = şîv; sour = tirş; lunch = firavîn; full = têr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l3.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "hungry",
+      "lang": "en"
+     },
+     "prompt": {
+      "kmr": "'hungry' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "birçî",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "têr",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'full' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şor",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'salty' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "hungry = birçî"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "restaurant",
+      "lang": "en"
+     },
+     "prompt": {
+      "kmr": "'restaurant' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "xwaringeh",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "bîbera reş",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'black pepper' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "masî",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'fish' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "restaurant = xwaringeh"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'şîrîn' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sweet",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "delicious, tasty",
+       "lang": "en",
+       "why": {
+        "kmr": "'delicious, tasty' = bitam"
+       }
+      },
+      {
+       "id": "c",
+       "text": "sour",
+       "lang": "en",
+       "why": {
+        "kmr": "'sour' = tirş"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "sweet = şîrîn"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'garson' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "waiter",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "soup",
+       "lang": "en",
+       "why": {
+        "kmr": "'soup' = şorbe"
+       }
+      },
+      {
+       "id": "c",
+       "text": "rice",
+       "lang": "en",
+       "why": {
+        "kmr": "'rice' = birinc"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "waiter = garson"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû: juice, breakfast, lunch, dinner, restaurant, waiter, hungry, full, thirsty, delicious, tasty, sweet, sour, salty"
+    },
+    {
+     "kmr": "Bi kartên dubarekirinê re berdewam bike."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Dersa peyvan ji lîsteyên mijaran (scripts/vocab) hatiye çêkirin; wate û hevok divê ji aliyê axêverekî zimanê dayikê ve werin kontrolkirin."
+ }
+}

@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-fa.a1.vt-transport.l1",
+ "courseId": "ckb-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ckb": "گواستنەوە و ڕێگا 1"
+ },
+ "objective": {
+  "ckb": "ناسین، بیستن و نووسینی 12 وشەی فارسی دەربارەی گواستنەوە و ڕێگا: ماشین, اتوبوس, قطار, هواپیما, کشتی, دوچرخه, موتورسیکلت, تاکسی, مترو, ایستگاه, فرودگاه, بندر."
+ },
+ "outcomes": [
+  {
+   "ckb": "واتای ئەم وشانە دەزانم."
+  },
+  {
+   "ckb": "کاتێک دەیانبیستم، وشەکان دەناسمەوە."
+  },
+  {
+   "ckb": "دەتوانم وشەکان بە فارسی بنووسم."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "ckb-fa.a1.vt-time.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.ls.car",
+  "fa.a1.otobus",
+  "fa.a1.qatar",
+  "fa.v.plane",
+  "fa.v.ship",
+  "fa.v.bicycle",
+  "fa.v.motorbike",
+  "fa.a1.taksi",
+  "fa.b1.metro",
+  "fa.a1.istgah",
+  "fa.v.airport",
+  "fa.v.port-harbour"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "وشە نوێیەکان بە دەنگی بەرز دووبارە بکەرەوە و بیانخەرە ناو کارتەکانی دووبارەکردنەوە."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "وشە نوێیەکان"
+   },
+   "paragraphs": [
+    {
+     "ckb": "لەم وانەیەدا 12 وشە دەربارەی گواستنەوە و ڕێگا هەیە. گوێ لە هەر وشەیەک بگرە و بە دەنگی بەرز دووبارەی بکەرەوە."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان"
+   },
+   "words": [
+    {
+     "entryId": "fa.ls.car"
+    },
+    {
+     "entryId": "fa.a1.otobus"
+    },
+    {
+     "entryId": "fa.a1.qatar"
+    },
+    {
+     "entryId": "fa.v.plane"
+    },
+    {
+     "entryId": "fa.v.ship"
+    },
+    {
+     "entryId": "fa.v.bicycle"
+    },
+    {
+     "entryId": "fa.v.motorbike"
+    },
+    {
+     "entryId": "fa.a1.taksi"
+    },
+    {
+     "entryId": "fa.b1.metro"
+    },
+    {
+     "entryId": "fa.a1.istgah"
+    },
+    {
+     "entryId": "fa.v.airport"
+    },
+    {
+     "entryId": "fa.v.port-harbour"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "ڕستەی نموونە"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-transport-l1.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "هر روز با اتوبوس سر کار می‌روم."
+      }
+     ],
+     "translations": {
+      "ckb": "هەموو ڕۆژێک بە پاس دەچمە سەر کار."
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "چطور به فرودگاه بروم؟ — با تاکسی."
+      }
+     ],
+     "translations": {
+      "ckb": "چۆن بچم بۆ فڕۆکەخانە؟ — بە تەکسی."
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "مستقیم برو، بعد به راست بپیچ."
+      }
+     ],
+     "translations": {
+      "ckb": "ڕاستەوخۆ بڕۆ، پاشان بپێچەوە بۆ لای ڕاست."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "فرودگاه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فرودگاه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "مسافر",
+       "lang": "fa",
+       "why": {
+        "ckb": "'مسافر' = سەرنشین"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بندر",
+       "lang": "fa",
+       "why": {
+        "ckb": "'بندر' = بەندەر"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "فرودگاه = فڕۆکەخانە"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "ماشین",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ماشین",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "اتوبوس",
+       "lang": "fa",
+       "why": {
+        "ckb": "'اتوبوس' = پاس"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دوچرخه",
+       "lang": "fa",
+       "why": {
+        "ckb": "'دوچرخه' = پاسکیل"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "ماشین = ئۆتۆمبێل"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "کشتی",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کشتی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دوچرخه",
+       "lang": "fa",
+       "why": {
+        "ckb": "'دوچرخه' = پاسکیل"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تصادف",
+       "lang": "fa",
+       "why": {
+        "ckb": "'تصادف' = ڕووداو"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "کشتی = کەشتی"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "اتوبوس",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ckb": "'اتوبوس' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پاس",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "پرد",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'پل'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "فڕۆکە",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'هواپیما'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "اتوبوس = پاس"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "دوچرخه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ckb": "'دوچرخه' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پاسکیل",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "فڕۆکەخانە",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'فرودگاه'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "هاتوچۆ",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'ترافیک'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "دوچرخه = پاسکیل"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "ckb": "'پاسکیل' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دوچرخه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "بندر",
+       "lang": "fa",
+       "why": {
+        "ckb": "'بندر' = بەندەر"
+       }
+      },
+      {
+       "id": "c",
+       "text": "جاده",
+       "lang": "fa",
+       "why": {
+        "ckb": "'جاده' = ڕێگا"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "دوچرخه = پاسکیل"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "وشەکان یەک بە یەک بە دەنگی بەرز بڵێ و دەنگی خۆت تۆمار بکە."
+   },
+   "prompts": [
+    {
+     "text": "ماشین, اتوبوس, قطار, هواپیما, کشتی, دوچرخه",
+     "lang": "fa",
+     "translation": {
+      "ckb": "ئۆتۆمبێل, پاس, شەمەندەفەر, فڕۆکە, کەشتی, پاسکیل"
+     }
+    },
+    {
+     "text": "موتورسیکلت, تاکسی, مترو, ایستگاه, فرودگاه, بندر",
+     "lang": "fa",
+     "translation": {
+      "ckb": "ماتۆڕ, تەکسی, مێترۆ, وێستگە, فڕۆکەخانە, بەندەر"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "سۆرانی → فارسی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'فڕۆکە' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هواپیما",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ترافیک",
+       "lang": "fa",
+       "why": {
+        "ckb": "'ترافیک' = هاتوچۆ"
+       }
+      },
+      {
+       "id": "c",
+       "text": "فرودگاه",
+       "lang": "fa",
+       "why": {
+        "ckb": "'فرودگاه' = فڕۆکەخانە"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "هواپیما = فڕۆکە"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'تەکسی' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تاکسی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "قطار",
+       "lang": "fa",
+       "why": {
+        "ckb": "'قطار' = شەمەندەفەر"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نقشه",
+       "lang": "fa",
+       "why": {
+        "ckb": "'نقشه' = نەخشە"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "تاکسی = تەکسی"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'شەمەندەفەر' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "قطار",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "راننده",
+       "lang": "fa",
+       "why": {
+        "ckb": "'راننده' = شۆفێر"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مسافر",
+       "lang": "fa",
+       "why": {
+        "ckb": "'مسافر' = سەرنشین"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "قطار = شەمەندەفەر"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "فارسی → سۆرانی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "جووت بکە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "فرودگاه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "فڕۆکەخانە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "ماشین",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "ئۆتۆمبێل",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "کشتی",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "کەشتی",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "اتوبوس",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "پاس",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "دوچرخه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "پاسکیل",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "فرودگاه = فڕۆکەخانە; ماشین = ئۆتۆمبێل; کشتی = کەشتی; اتوبوس = پاس; دوچرخه = پاسکیل"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "بندر",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ckb": "'بندر' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بەندەر",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "پرد",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'پل'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "بلیت",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'بلیت'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "بندر = بەندەر"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "ایستگاه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ckb": "'ایستگاه' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "وێستگە",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "مێترۆ",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'مترو'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "تەکسی",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'تاکسی'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "ایستگاه = وێستگە"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "'ماتۆڕ' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "موتورسیکلت",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نقشه",
+       "lang": "fa",
+       "why": {
+        "ckb": "'نقشه' = نەخشە"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تاکسی",
+       "lang": "fa",
+       "why": {
+        "ckb": "'تاکسی' = تەکسی"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "موتورسیکلت = ماتۆڕ"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "'مێترۆ' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مترو",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "جاده",
+       "lang": "fa",
+       "why": {
+        "ckb": "'جاده' = ڕێگا"
+       }
+      },
+      {
+       "id": "c",
+       "text": "راست",
+       "lang": "fa",
+       "why": {
+        "ckb": "'راست' = ڕاست"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "مترو = مێترۆ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە"
+   },
+   "points": [
+    {
+     "ckb": "وشە نوێیەکان: ماشین, اتوبوس, قطار, هواپیما, کشتی, دوچرخه, موتورسیکلت, تاکسی, مترو, ایستگاه, فرودگاه, بندر"
+    },
+    {
+     "ckb": "بەردەوام بە لە کارتەکانی دووبارەکردنەوەدا."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "وانەی وشە لە لیستی بابەتەکانەوە (scripts/vocab) دروستکراوە؛ واتا و ڕستەکان دەبێت قسەکەرێکی زگماک پێیاندا بچێتەوە."
+ }
+}

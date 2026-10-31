@@ -1,0 +1,814 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a1.vt-food.l3",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Food and drinks 3"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 13 Persian words about food and drinks: آبمیوه, صبحانه, ناهار, شام, رستوران, گارسون, گرسنه, سیر, تشنه, خوشمزه, شیرین, ترش, شور."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Persian."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-fa.a1.vt-food.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.juice",
+  "fa.v.breakfast",
+  "fa.v.lunch",
+  "fa.v.dinner",
+  "fa.v.restaurant",
+  "fa.v.waiter",
+  "fa.ls.hungry",
+  "fa.v.full-after-eating",
+  "fa.v.thirsty",
+  "fa.v.delicious-tasty",
+  "fa.ls.sweet",
+  "fa.ls.sour",
+  "fa.ls.salty"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 13 words about food and drinks. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.juice"
+    },
+    {
+     "entryId": "fa.v.breakfast"
+    },
+    {
+     "entryId": "fa.v.lunch"
+    },
+    {
+     "entryId": "fa.v.dinner"
+    },
+    {
+     "entryId": "fa.v.restaurant"
+    },
+    {
+     "entryId": "fa.v.waiter"
+    },
+    {
+     "entryId": "fa.ls.hungry"
+    },
+    {
+     "entryId": "fa.v.full-after-eating"
+    },
+    {
+     "entryId": "fa.v.thirsty"
+    },
+    {
+     "entryId": "fa.v.delicious-tasty"
+    },
+    {
+     "entryId": "fa.ls.sweet"
+    },
+    {
+     "entryId": "fa.ls.sour"
+    },
+    {
+     "entryId": "fa.ls.salty"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-food-l3.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "تشنه‌ام، می‌خواهم یک آبمیوهٔ خنک بنوشم."
+      }
+     ],
+     "translations": {
+      "en": "I'm thirsty; I want to drink a cold juice."
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "ممنون، سیرم؛ زیاد خوردم."
+      }
+     ],
+     "translations": {
+      "en": "Thank you, I'm full; I ate a lot."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "سیر",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سیر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "تشنه",
+       "lang": "fa",
+       "why": {
+        "en": "'تشنه' = thirsty"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خوشمزه",
+       "lang": "fa",
+       "why": {
+        "en": "'خوشمزه' = delicious, tasty"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سیر = full (after eating)"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "گارسون",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "گارسون",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "فلفل سیاه",
+       "lang": "fa",
+       "why": {
+        "en": "'فلفل سیاه' = black pepper"
+       }
+      },
+      {
+       "id": "c",
+       "text": "قهوه",
+       "lang": "fa",
+       "why": {
+        "en": "'قهوه' = coffee"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "گارسون = waiter"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "شام",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شام",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "صبحانه",
+       "lang": "fa",
+       "why": {
+        "en": "'صبحانه' = breakfast"
+       }
+      },
+      {
+       "id": "c",
+       "text": "عسل",
+       "lang": "fa",
+       "why": {
+        "en": "'عسل' = honey"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "شام = dinner"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "صبحانه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'صبحانه' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "breakfast",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "black pepper",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'فلفل سیاه'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "drink",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'نوشیدنی'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "صبحانه = breakfast"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "آبمیوه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'آبمیوه' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "juice",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "tea",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'چای'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "restaurant",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'رستوران'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "آبمیوه = juice"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'juice' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "آبمیوه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نمک",
+       "lang": "fa",
+       "why": {
+        "en": "'نمک' = salt"
+       }
+      },
+      {
+       "id": "c",
+       "text": "رستوران",
+       "lang": "fa",
+       "why": {
+        "en": "'رستوران' = restaurant"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "آبمیوه = juice"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "آبمیوه, صبحانه, ناهار, شام, رستوران, گارسون",
+     "lang": "fa",
+     "translation": {
+      "en": "juice, breakfast, lunch, dinner, restaurant, waiter"
+     }
+    },
+    {
+     "text": "گرسنه, سیر, تشنه, خوشمزه, شیرین, ترش",
+     "lang": "fa",
+     "translation": {
+      "en": "hungry, full (after eating), thirsty, delicious, tasty, sweet, sour"
+     }
+    },
+    {
+     "text": "شور",
+     "lang": "fa",
+     "translation": {
+      "en": "salty"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'restaurant' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "رستوران",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "شیر",
+       "lang": "fa",
+       "why": {
+        "en": "'شیر' = milk"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کره",
+       "lang": "fa",
+       "why": {
+        "en": "'کره' = butter"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "رستوران = restaurant"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'sour' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ترش",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "کره",
+       "lang": "fa",
+       "why": {
+        "en": "'کره' = butter"
+       }
+      },
+      {
+       "id": "c",
+       "text": "غذا",
+       "lang": "fa",
+       "why": {
+        "en": "'غذا' = food, meal"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ترش = sour"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'hungry' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "گرسنه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ناهار",
+       "lang": "fa",
+       "why": {
+        "en": "'ناهار' = lunch"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ماهی",
+       "lang": "fa",
+       "why": {
+        "en": "'ماهی' = fish"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "گرسنه = hungry"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "سیر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "full (after eating)",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "گارسون",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "waiter",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "شام",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "dinner",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "صبحانه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "breakfast",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "آبمیوه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "juice",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "سیر = full (after eating); گارسون = waiter; شام = dinner; صبحانه = breakfast; آبمیوه = juice"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l3.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "تشنه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'تشنه' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "thirsty",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "full (after eating)",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'سیر'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "delicious, tasty",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'خوشمزه'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "تشنه = thirsty"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "ناهار",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'ناهار' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "lunch",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "honey",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'عسل'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "water",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'آب'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ناهار = lunch"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'salty' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شور",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "شیر",
+       "lang": "fa",
+       "why": {
+        "en": "'شیر' = milk"
+       }
+      },
+      {
+       "id": "c",
+       "text": "زیتون",
+       "lang": "fa",
+       "why": {
+        "en": "'زیتون' = olive"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "شور = salty"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'delicious, tasty' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خوشمزه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سیر",
+       "lang": "fa",
+       "why": {
+        "en": "'سیر' = full (after eating)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تشنه",
+       "lang": "fa",
+       "why": {
+        "en": "'تشنه' = thirsty"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خوشمزه = delicious, tasty"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: آبمیوه, صبحانه, ناهار, شام, رستوران, گارسون, گرسنه, سیر, تشنه, خوشمزه, شیرین, ترش, شور"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

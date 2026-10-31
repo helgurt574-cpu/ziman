@@ -1,0 +1,751 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.vt-family.l3",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Aile 3"
+ },
+ "objective": {
+  "tr": "Aile konusunda 11 İngilizce kelimeyi tanımak, dinlemek ve yazmak: relative, friend, neighbour, age, surname, birthday, wedding, married, single, unmarried, old, young."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri İngilizce yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-en.a1.vt-family.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.b1.relative",
+  "en.b1.friend",
+  "en.b1.neighbour",
+  "en.v.age",
+  "en.v.surname",
+  "en.a1.birthday",
+  "en.b1.wedding",
+  "en.v.married",
+  "en.v.single-unmarried",
+  "en.b1.old",
+  "en.v.young"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Aile» konusundan 11 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.b1.relative"
+    },
+    {
+     "entryId": "en.b1.friend"
+    },
+    {
+     "entryId": "en.b1.neighbour"
+    },
+    {
+     "entryId": "en.v.age"
+    },
+    {
+     "entryId": "en.v.surname"
+    },
+    {
+     "entryId": "en.a1.birthday"
+    },
+    {
+     "entryId": "en.b1.wedding"
+    },
+    {
+     "entryId": "en.v.married"
+    },
+    {
+     "entryId": "en.v.single-unmarried"
+    },
+    {
+     "entryId": "en.b1.old"
+    },
+    {
+     "entryId": "en.v.young"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-family-l3.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Our neighbour has twin babies."
+      }
+     ],
+     "translations": {
+      "tr": "Komşumuzun ikiz bebekleri var."
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Today is my grandmother's birthday; we bought her a cake."
+      }
+     ],
+     "translations": {
+      "tr": "Bugün büyükannemin doğum günü, ona bir pasta aldık."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "single, unmarried",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "single, unmarried",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "young",
+       "lang": "en",
+       "why": {
+        "tr": "'young' = genç"
+       }
+      },
+      {
+       "id": "c",
+       "text": "married",
+       "lang": "en",
+       "why": {
+        "tr": "'married' = evli"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "single, unmarried = bekâr"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "friend",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "friend",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "sister",
+       "lang": "en",
+       "why": {
+        "tr": "'sister' = kız kardeş"
+       }
+      },
+      {
+       "id": "c",
+       "text": "husband",
+       "lang": "en",
+       "why": {
+        "tr": "'husband' = koca"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "friend = arkadaş"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "birthday",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "birthday",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "nephew, niece",
+       "lang": "en",
+       "why": {
+        "tr": "'nephew, niece' = yeğen"
+       }
+      },
+      {
+       "id": "c",
+       "text": "grandchild",
+       "lang": "en",
+       "why": {
+        "tr": "'grandchild' = torun"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "birthday = doğum günü"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "married",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'married' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "evli",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "genç",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'young' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "bekâr",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'single, unmarried' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "married = evli"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "age",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'age' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yaş",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "anne",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'mother' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "nişanlı",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'fiancé' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "age = yaş"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'yaş'"
+     },
+     "stimulus": {
+      "text": "yaş",
+      "lang": "tr"
+     },
+     "answers": [
+      "age"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "tr": "age = yaş"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "relative, friend, neighbour, age, surname, birthday",
+     "lang": "en",
+     "translation": {
+      "tr": "akraba, arkadaş, komşu, yaş, soyadı, doğum günü"
+     }
+    },
+    {
+     "text": "wedding, married, single, unmarried, old, young",
+     "lang": "en",
+     "translation": {
+      "tr": "düğün, evli, bekâr, yaşlı, genç"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → İngilizce"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'yaşlı' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "old",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "single, unmarried",
+       "lang": "en",
+       "why": {
+        "tr": "'single, unmarried' = bekâr"
+       }
+      },
+      {
+       "id": "c",
+       "text": "young",
+       "lang": "en",
+       "why": {
+        "tr": "'young' = genç"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "old = yaşlı"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'soyadı' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "surname",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "grandchild",
+       "lang": "en",
+       "why": {
+        "tr": "'grandchild' = torun"
+       }
+      },
+      {
+       "id": "c",
+       "text": "baby",
+       "lang": "en",
+       "why": {
+        "tr": "'baby' = bebek"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "surname = soyadı"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'genç' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "young",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "married",
+       "lang": "en",
+       "why": {
+        "tr": "'married' = evli"
+       }
+      },
+      {
+       "id": "c",
+       "text": "single, unmarried",
+       "lang": "en",
+       "why": {
+        "tr": "'single, unmarried' = bekâr"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "young = genç"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizce → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "single, unmarried",
+        "lang": "en"
+       },
+       "right": {
+        "text": "bekâr",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "friend",
+        "lang": "en"
+       },
+       "right": {
+        "text": "arkadaş",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "birthday",
+        "lang": "en"
+       },
+       "right": {
+        "text": "doğum günü",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "married",
+        "lang": "en"
+       },
+       "right": {
+        "text": "evli",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "age",
+        "lang": "en"
+       },
+       "right": {
+        "text": "yaş",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "single, unmarried = bekâr; friend = arkadaş; birthday = doğum günü; married = evli; age = yaş"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "wedding",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'wedding' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "düğün",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "aile",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'family' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "gelin",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'bride' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "wedding = düğün"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "relative",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'relative' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "akraba",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "doğum günü",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'birthday' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "bebek",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'baby' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "relative = akraba"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'komşu' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "neighbour",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "child",
+       "lang": "en",
+       "why": {
+        "tr": "'child' = çocuk"
+       }
+      },
+      {
+       "id": "c",
+       "text": "wife",
+       "lang": "en",
+       "why": {
+        "tr": "'wife' = eş (kadın)"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "neighbour = komşu"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: relative, friend, neighbour, age, surname, birthday, wedding, married, single, unmarried, old, young"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

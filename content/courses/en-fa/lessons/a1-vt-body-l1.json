@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a1.vt-body.l1",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Body and health 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Persian words about the body and health: بدن, سر, مو, صورت, چشم, گوش, بینی, دهان, دندان, زبان, گردن, شانه."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Persian."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-fa.a1.vt-jobs.l4"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.ls.body",
+  "fa.ls.head",
+  "fa.ls.hair",
+  "fa.ls.face",
+  "fa.ls.eye",
+  "fa.ls.ear",
+  "fa.ls.nose",
+  "fa.ls.mouth",
+  "fa.v.tooth",
+  "fa.v.tongue",
+  "fa.v.neck",
+  "fa.v.shoulder"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about the body and health. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.ls.body"
+    },
+    {
+     "entryId": "fa.ls.head"
+    },
+    {
+     "entryId": "fa.ls.hair"
+    },
+    {
+     "entryId": "fa.ls.face"
+    },
+    {
+     "entryId": "fa.ls.eye"
+    },
+    {
+     "entryId": "fa.ls.ear"
+    },
+    {
+     "entryId": "fa.ls.nose"
+    },
+    {
+     "entryId": "fa.ls.mouth"
+    },
+    {
+     "entryId": "fa.v.tooth"
+    },
+    {
+     "entryId": "fa.v.tongue"
+    },
+    {
+     "entryId": "fa.v.neck"
+    },
+    {
+     "entryId": "fa.v.shoulder"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-body-l1.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "سرم درد می‌کند و تب هم دارم."
+      }
+     ],
+     "translations": {
+      "en": "I have a headache and a fever too."
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "دست‌هایت را بشور!"
+      }
+     ],
+     "translations": {
+      "en": "Wash your hands!"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "چشم‌های دخترم آبی است و موهایش بور است."
+      }
+     ],
+     "translations": {
+      "en": "My daughter's eyes are blue and her hair is blond."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "زبان",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "زبان",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "زانو",
+       "lang": "fa",
+       "why": {
+        "en": "'زانو' = knee"
+       }
+      },
+      {
+       "id": "c",
+       "text": "انگشت",
+       "lang": "fa",
+       "why": {
+        "en": "'انگشت' = finger"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "زبان = tongue"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "مو",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مو",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سرماخوردگی",
+       "lang": "fa",
+       "why": {
+        "en": "'سرماخوردگی' = cold (illness)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دندان‌درد",
+       "lang": "fa",
+       "why": {
+        "en": "'دندان‌درد' = toothache"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مو = hair"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "گوش",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "گوش",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پشت",
+       "lang": "fa",
+       "why": {
+        "en": "'پشت' = back (body)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سر",
+       "lang": "fa",
+       "why": {
+        "en": "'سر' = head"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "گوش = ear"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "شانه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'شانه' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "shoulder",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "eye",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'چشم'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "hair",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مو'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "شانه = shoulder"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "سر",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'سر' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "head",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "tongue",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'زبان'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "hospital",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'بیمارستان'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سر = head"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'head' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دهان",
+       "lang": "fa",
+       "why": {
+        "en": "'دهان' = mouth"
+       }
+      },
+      {
+       "id": "c",
+       "text": "درد",
+       "lang": "fa",
+       "why": {
+        "en": "'درد' = pain"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سر = head"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "بدن, سر, مو, صورت, چشم, گوش",
+     "lang": "fa",
+     "translation": {
+      "en": "body, head, hair, face, eye, ear"
+     }
+    },
+    {
+     "text": "بینی, دهان, دندان, زبان, گردن, شانه",
+     "lang": "fa",
+     "translation": {
+      "en": "nose, mouth, tooth, tongue, neck, shoulder"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'nose' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بینی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دندان‌درد",
+       "lang": "fa",
+       "why": {
+        "en": "'دندان‌درد' = toothache"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سرفه",
+       "lang": "fa",
+       "why": {
+        "en": "'سرفه' = cough"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بینی = nose"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'body' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بدن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سر",
+       "lang": "fa",
+       "why": {
+        "en": "'سر' = head"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دندان",
+       "lang": "fa",
+       "why": {
+        "en": "'دندان' = tooth"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بدن = body"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'face' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صورت",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دارو",
+       "lang": "fa",
+       "why": {
+        "en": "'دارو' = medicine"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بینی",
+       "lang": "fa",
+       "why": {
+        "en": "'بینی' = nose"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "صورت = face"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "زبان",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "tongue",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "مو",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "hair",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "گوش",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "ear",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "شانه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "shoulder",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "سر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "head",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "زبان = tongue; مو = hair; گوش = ear; شانه = shoulder; سر = head"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "دهان",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'دهان' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "mouth",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "hospital",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'بیمارستان'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "tongue",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'زبان'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دهان = mouth"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "دندان",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'دندان' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "tooth",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "tongue",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'زبان'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "face",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'صورت'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دندان = tooth"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'neck' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "گردن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "انگشت",
+       "lang": "fa",
+       "why": {
+        "en": "'انگشت' = finger"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ساق پا",
+       "lang": "fa",
+       "why": {
+        "en": "'ساق پا' = leg"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "گردن = neck"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'eye' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "چشم",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سرفه",
+       "lang": "fa",
+       "why": {
+        "en": "'سرفه' = cough"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بدن",
+       "lang": "fa",
+       "why": {
+        "en": "'بدن' = body"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "چشم = eye"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: بدن, سر, مو, صورت, چشم, گوش, بینی, دهان, دندان, زبان, گردن, شانه"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

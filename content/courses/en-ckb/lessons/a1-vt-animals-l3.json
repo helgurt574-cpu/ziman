@@ -1,0 +1,635 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ckb.a1.vt-animals.l3",
+ "courseId": "en-ckb",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Animals 3"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 7 Sorani words about animals: فیل, مەیموون, بۆق, مێروو, کلک, ئاژەڵی ماڵی, باخچەی ئاژەڵان."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Sorani."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ckb.a1.vt-animals.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.v.elephant",
+  "ckb.v.monkey",
+  "ckb.v.frog",
+  "ckb.v.insect",
+  "ckb.v.tail",
+  "ckb.v.pet",
+  "ckb.v.zoo"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 7 words about animals. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ckb.v.elephant"
+    },
+    {
+     "entryId": "ckb.v.monkey"
+    },
+    {
+     "entryId": "ckb.v.frog"
+    },
+    {
+     "entryId": "ckb.v.insect"
+    },
+    {
+     "entryId": "ckb.v.tail"
+    },
+    {
+     "entryId": "ckb.v.pet"
+    },
+    {
+     "entryId": "ckb.v.zoo"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-animals-l3.s0",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "ئەسپ خێرا ڕادەکات، کەر هێواش دەڕوات."
+      }
+     ],
+     "translations": {
+      "en": "Horses run fast; donkeys walk slowly."
+     }
+    },
+    {
+     "id": "a1-vt-animals-l3.s1",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "کلکی سەگەکەم درێژ و سپییە."
+      }
+     ],
+     "translations": {
+      "en": "My dog's tail is long and white."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "فیل",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فیل",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "کۆتر",
+       "lang": "ckb",
+       "why": {
+        "en": "'کۆتر' = pigeon, dove"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کلک",
+       "lang": "ckb",
+       "why": {
+        "en": "'کلک' = tail"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "فیل = elephant"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "باخچەی ئاژەڵان",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "باخچەی ئاژەڵان",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سەگ",
+       "lang": "ckb",
+       "why": {
+        "en": "'سەگ' = dog"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ئاژەڵ",
+       "lang": "ckb",
+       "why": {
+        "en": "'ئاژەڵ' = animal"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "باخچەی ئاژەڵان = zoo"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "کلک",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کلک",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ورچ",
+       "lang": "ckb",
+       "why": {
+        "en": "'ورچ' = bear"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مانگا",
+       "lang": "ckb",
+       "why": {
+        "en": "'مانگا' = cow"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "کلک = tail"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "ئاژەڵی ماڵی",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "en": "What does 'ئاژەڵی ماڵی' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "pet",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "dog",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'سەگ'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "insect",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مێروو'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ئاژەڵی ماڵی = pet"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "مێروو",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "en": "What does 'مێروو' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "insect",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "bear",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ورچ'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "sheep",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مەڕ'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مێروو = insect"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l3.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'insect' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مێروو",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "کەڵەشێر",
+       "lang": "ckb",
+       "why": {
+        "en": "'کەڵەشێر' = rooster"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مەیموون",
+       "lang": "ckb",
+       "why": {
+        "en": "'مەیموون' = monkey"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مێروو = insect"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "فیل, مەیموون, بۆق, مێروو, کلک, ئاژەڵی ماڵی",
+     "lang": "ckb",
+     "translation": {
+      "en": "elephant, monkey, frog, insect, tail, pet"
+     }
+    },
+    {
+     "text": "باخچەی ئاژەڵان",
+     "lang": "ckb",
+     "translation": {
+      "en": "zoo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'frog' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بۆق",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "کلک",
+       "lang": "ckb",
+       "why": {
+        "en": "'کلک' = tail"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ئاژەڵ",
+       "lang": "ckb",
+       "why": {
+        "en": "'ئاژەڵ' = animal"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بۆق = frog"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'monkey' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مەیموون",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "کەر",
+       "lang": "ckb",
+       "why": {
+        "en": "'کەر' = donkey"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پەپوولە",
+       "lang": "ckb",
+       "why": {
+        "en": "'پەپوولە' = butterfly"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مەیموون = monkey"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Sorani → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "فیل",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "elephant",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "باخچەی ئاژەڵان",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "zoo",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "کلک",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "tail",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "ئاژەڵی ماڵی",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "pet",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "مێروو",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "insect",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "فیل = elephant; باخچەی ئاژەڵان = zoo; کلک = tail; ئاژەڵی ماڵی = pet; مێروو = insect"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'elephant' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فیل",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "باڵندە",
+       "lang": "ckb",
+       "why": {
+        "en": "'باڵندە' = bird"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پشیلە",
+       "lang": "ckb",
+       "why": {
+        "en": "'پشیلە' = cat"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "فیل = elephant"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: فیل, مەیموون, بۆق, مێروو, کلک, ئاژەڵی ماڵی, باخچەی ئاژەڵان"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

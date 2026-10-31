@@ -1,0 +1,802 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-en.a1.vt-transport.l1",
+ "courseId": "ckb-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ckb": "گواستنەوە و ڕێگا 1"
+ },
+ "objective": {
+  "ckb": "ناسین، بیستن و نووسینی 12 وشەی ئینگلیزی دەربارەی گواستنەوە و ڕێگا: car, bus, train, plane, ship, bicycle, motorbike, taxi, metro, underground, stop, airport, port, harbour."
+ },
+ "outcomes": [
+  {
+   "ckb": "واتای ئەم وشانە دەزانم."
+  },
+  {
+   "ckb": "کاتێک دەیانبیستم، وشەکان دەناسمەوە."
+  },
+  {
+   "ckb": "دەتوانم وشەکان بە ئینگلیزی بنووسم."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "ckb-en.a1.vt-time.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.a1.car",
+  "en.bus",
+  "en.a1.train",
+  "en.v.plane",
+  "en.ship",
+  "en.v.bicycle",
+  "en.v.motorbike",
+  "en.a1.taxi",
+  "en.v.metro-underground",
+  "en.v.stop-bus-stop",
+  "en.v.airport",
+  "en.v.port-harbour"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "وشە نوێیەکان بە دەنگی بەرز دووبارە بکەرەوە و بیانخەرە ناو کارتەکانی دووبارەکردنەوە."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "وشە نوێیەکان"
+   },
+   "paragraphs": [
+    {
+     "ckb": "لەم وانەیەدا 12 وشە دەربارەی گواستنەوە و ڕێگا هەیە. گوێ لە هەر وشەیەک بگرە و بە دەنگی بەرز دووبارەی بکەرەوە."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان"
+   },
+   "words": [
+    {
+     "entryId": "en.a1.car"
+    },
+    {
+     "entryId": "en.bus"
+    },
+    {
+     "entryId": "en.a1.train"
+    },
+    {
+     "entryId": "en.v.plane"
+    },
+    {
+     "entryId": "en.ship"
+    },
+    {
+     "entryId": "en.v.bicycle"
+    },
+    {
+     "entryId": "en.v.motorbike"
+    },
+    {
+     "entryId": "en.a1.taxi"
+    },
+    {
+     "entryId": "en.v.metro-underground"
+    },
+    {
+     "entryId": "en.v.stop-bus-stop"
+    },
+    {
+     "entryId": "en.v.airport"
+    },
+    {
+     "entryId": "en.v.port-harbour"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "ڕستەی نموونە"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-transport-l1.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Every day I go to work by bus."
+      }
+     ],
+     "translations": {
+      "ckb": "هەموو ڕۆژێک بە پاس دەچمە سەر کار."
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "How can I get to the airport? — By taxi."
+      }
+     ],
+     "translations": {
+      "ckb": "چۆن بچم بۆ فڕۆکەخانە؟ — بە تەکسی."
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Go straight on, then turn right."
+      }
+     ],
+     "translations": {
+      "ckb": "ڕاستەوخۆ بڕۆ، پاشان بپێچەوە بۆ لای ڕاست."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "train",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "train",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "road, way",
+       "lang": "en",
+       "why": {
+        "ckb": "'road, way' = ڕێگا"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ship",
+       "lang": "en",
+       "why": {
+        "ckb": "'ship' = کەشتی"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "train = شەمەندەفەر"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "port, harbour",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "port, harbour",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "stop",
+       "lang": "en",
+       "why": {
+        "ckb": "'stop' = وێستگە"
+       }
+      },
+      {
+       "id": "c",
+       "text": "bridge",
+       "lang": "en",
+       "why": {
+        "ckb": "'bridge' = پرد"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "port, harbour = بەندەر"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "stop",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "stop",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "accident",
+       "lang": "en",
+       "why": {
+        "ckb": "'accident' = ڕووداو"
+       }
+      },
+      {
+       "id": "c",
+       "text": "bus",
+       "lang": "en",
+       "why": {
+        "ckb": "'bus' = پاس"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "stop = وێستگە"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "airport",
+      "lang": "en"
+     },
+     "prompt": {
+      "ckb": "'airport' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فڕۆکەخانە",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "پرد",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'bridge'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "بەنزین",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'petrol'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "airport = فڕۆکەخانە"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "bus",
+      "lang": "en"
+     },
+     "prompt": {
+      "ckb": "'bus' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پاس",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "بەنزین",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'petrol'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "شۆفێر",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'driver'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "bus = پاس"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ckb": "بە ئینگلیزی بنووسە: 'پاس'"
+     },
+     "stimulus": {
+      "text": "پاس",
+      "lang": "ckb"
+     },
+     "answers": [
+      "bus"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "bus = پاس"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "وشەکان یەک بە یەک بە دەنگی بەرز بڵێ و دەنگی خۆت تۆمار بکە."
+   },
+   "prompts": [
+    {
+     "text": "car, bus, train, plane, ship, bicycle",
+     "lang": "en",
+     "translation": {
+      "ckb": "ئۆتۆمبێل, پاس, شەمەندەفەر, فڕۆکە, کەشتی, پاسکیل"
+     }
+    },
+    {
+     "text": "motorbike, taxi, metro, underground, stop, airport, port, harbour",
+     "lang": "en",
+     "translation": {
+      "ckb": "ماتۆڕ, تەکسی, مێترۆ, وێستگە, فڕۆکەخانە, بەندەر"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "سۆرانی → ئینگلیزی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'کەشتی' بە ئینگلیزی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ship",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "accident",
+       "lang": "en",
+       "why": {
+        "ckb": "'accident' = ڕووداو"
+       }
+      },
+      {
+       "id": "c",
+       "text": "driver",
+       "lang": "en",
+       "why": {
+        "ckb": "'driver' = شۆفێر"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "ship = کەشتی"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'فڕۆکە' بە ئینگلیزی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "plane",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "traffic",
+       "lang": "en",
+       "why": {
+        "ckb": "'traffic' = هاتوچۆ"
+       }
+      },
+      {
+       "id": "c",
+       "text": "taxi",
+       "lang": "en",
+       "why": {
+        "ckb": "'taxi' = تەکسی"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "plane = فڕۆکە"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'ئۆتۆمبێل' بە ئینگلیزی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "car",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "port, harbour",
+       "lang": "en",
+       "why": {
+        "ckb": "'port, harbour' = بەندەر"
+       }
+      },
+      {
+       "id": "c",
+       "text": "plane",
+       "lang": "en",
+       "why": {
+        "ckb": "'plane' = فڕۆکە"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "car = ئۆتۆمبێل"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "ئینگلیزی → سۆرانی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "جووت بکە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "train",
+        "lang": "en"
+       },
+       "right": {
+        "text": "شەمەندەفەر",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "port, harbour",
+        "lang": "en"
+       },
+       "right": {
+        "text": "بەندەر",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "stop",
+        "lang": "en"
+       },
+       "right": {
+        "text": "وێستگە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "airport",
+        "lang": "en"
+       },
+       "right": {
+        "text": "فڕۆکەخانە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "bus",
+        "lang": "en"
+       },
+       "right": {
+        "text": "پاس",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "train = شەمەندەفەر; port, harbour = بەندەر; stop = وێستگە; airport = فڕۆکەخانە; bus = پاس"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "bicycle",
+      "lang": "en"
+     },
+     "prompt": {
+      "ckb": "'bicycle' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پاسکیل",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "وێستگە",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'stop'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "بەندەر",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'port, harbour'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "bicycle = پاسکیل"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "taxi",
+      "lang": "en"
+     },
+     "prompt": {
+      "ckb": "'taxi' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تەکسی",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "سەرنشین",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'passenger'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "وێستگە",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'stop'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "taxi = تەکسی"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "'ماتۆڕ' بە ئینگلیزی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "motorbike",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "bus",
+       "lang": "en",
+       "why": {
+        "ckb": "'bus' = پاس"
+       }
+      },
+      {
+       "id": "c",
+       "text": "port, harbour",
+       "lang": "en",
+       "why": {
+        "ckb": "'port, harbour' = بەندەر"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "motorbike = ماتۆڕ"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "'مێترۆ' بە ئینگلیزی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "metro, underground",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "ship",
+       "lang": "en",
+       "why": {
+        "ckb": "'ship' = کەشتی"
+       }
+      },
+      {
+       "id": "c",
+       "text": "road, way",
+       "lang": "en",
+       "why": {
+        "ckb": "'road, way' = ڕێگا"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "metro, underground = مێترۆ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە"
+   },
+   "points": [
+    {
+     "ckb": "وشە نوێیەکان: car, bus, train, plane, ship, bicycle, motorbike, taxi, metro, underground, stop, airport, port, harbour"
+    },
+    {
+     "ckb": "بەردەوام بە لە کارتەکانی دووبارەکردنەوەدا."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "وانەی وشە لە لیستی بابەتەکانەوە (scripts/vocab) دروستکراوە؛ واتا و ڕستەکان دەبێت قسەکەرێکی زگماک پێیاندا بچێتەوە."
+ }
+}

@@ -1,0 +1,827 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a1.vt-time.l1",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Time and the clock 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Arabic words about time and the clock: وَقْت, سَاعَة, دَقِيقَة, ثَانِيَة, نِصْف, رُبْع, صَبَاح, ظُهْر, بَعْدَ الظُّهْر, مَسَاء, لَيْل, الْيَوْم."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Arabic."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ar.a1.vt-calendar.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.b1.waqt",
+  "ar.b1.saa",
+  "ar.a2.dagiqa",
+  "ar.v.second-time",
+  "ar.b1.nisf",
+  "ar.v.quarter",
+  "ar.sabah",
+  "ar.v.noon",
+  "ar.v.afternoon",
+  "ar.masa",
+  "ar.layl",
+  "ar.yawm"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about time and the clock. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.b1.waqt"
+    },
+    {
+     "entryId": "ar.b1.saa"
+    },
+    {
+     "entryId": "ar.a2.dagiqa"
+    },
+    {
+     "entryId": "ar.v.second-time"
+    },
+    {
+     "entryId": "ar.b1.nisf"
+    },
+    {
+     "entryId": "ar.v.quarter"
+    },
+    {
+     "entryId": "ar.sabah"
+    },
+    {
+     "entryId": "ar.v.noon"
+    },
+    {
+     "entryId": "ar.v.afternoon"
+    },
+    {
+     "entryId": "ar.masa"
+    },
+    {
+     "entryId": "ar.layl"
+    },
+    {
+     "entryId": "ar.yawm"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-time-l1.s0",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "كَمِ السَّاعَةُ؟ — الثَّالِثَةُ وَالنِّصْفُ."
+      }
+     ],
+     "translations": {
+      "en": "What time is it? — It's half past three."
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَسْتَيْقِظُ كُلَّ يَوْمٍ فِي السَّابِعَةِ صَبَاحًا."
+      }
+     ],
+     "translations": {
+      "en": "Every day I get up at seven in the morning."
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.s2",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "نِمْتُ مُتَأَخِّرًا لَيْلَةَ أَمْسِ."
+      }
+     ],
+     "translations": {
+      "en": "Last night I went to bed late."
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.s3",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "لَيْسَ عِنْدِي وَقْتٌ الْآنَ، سَأَتَّصِلُ لَاحِقًا."
+      }
+     ],
+     "translations": {
+      "en": "I don't have time now; I'll call later."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-time-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "لَيْل",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "لَيْل",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ظُهْر",
+       "lang": "ar",
+       "why": {
+        "en": "'ظُهْر' = noon"
+       }
+      },
+      {
+       "id": "c",
+       "text": "وَقْت",
+       "lang": "ar",
+       "why": {
+        "en": "'وَقْت' = time"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "لَيْل = night"
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "ثَانِيَة",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ثَانِيَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "صَبَاح",
+       "lang": "ar",
+       "why": {
+        "en": "'صَبَاح' = morning"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بَعْدَ الظُّهْر",
+       "lang": "ar",
+       "why": {
+        "en": "'بَعْدَ الظُّهْر' = afternoon"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ثَانِيَة = second (time)"
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "دَقِيقَة",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دَقِيقَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بَعْدَ الظُّهْر",
+       "lang": "ar",
+       "why": {
+        "en": "'بَعْدَ الظُّهْر' = afternoon"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نِصْف",
+       "lang": "ar",
+       "why": {
+        "en": "'نِصْف' = half"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دَقِيقَة = minute"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-time-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "بَعْدَ الظُّهْر",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'بَعْدَ الظُّهْر' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "afternoon",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "noon",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ظُهْر'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "hour, o'clock",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'سَاعَة'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بَعْدَ الظُّهْر = afternoon"
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "مَسَاء",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'مَسَاء' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "evening",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "noon",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ظُهْر'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "time",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'وَقْت'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مَسَاء = evening"
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'evening' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مَسَاء",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بَعْدَ الظُّهْر",
+       "lang": "ar",
+       "why": {
+        "en": "'بَعْدَ الظُّهْر' = afternoon"
+       }
+      },
+      {
+       "id": "c",
+       "text": "رُبْع",
+       "lang": "ar",
+       "why": {
+        "en": "'رُبْع' = quarter"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مَسَاء = evening"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "وَقْت, سَاعَة, دَقِيقَة, ثَانِيَة, نِصْف, رُبْع",
+     "lang": "ar",
+     "translation": {
+      "en": "time, hour, o'clock, minute, second (time), half, quarter"
+     }
+    },
+    {
+     "text": "صَبَاح, ظُهْر, بَعْدَ الظُّهْر, مَسَاء, لَيْل, الْيَوْم",
+     "lang": "ar",
+     "translation": {
+      "en": "morning, noon, afternoon, evening, night, today"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-time-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'time' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "وَقْت",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بَعْدَ الظُّهْر",
+       "lang": "ar",
+       "why": {
+        "en": "'بَعْدَ الظُّهْر' = afternoon"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دَقِيقَة",
+       "lang": "ar",
+       "why": {
+        "en": "'دَقِيقَة' = minute"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "وَقْت = time"
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'noon' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ظُهْر",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "سَاعَة",
+       "lang": "ar",
+       "why": {
+        "en": "'سَاعَة' = hour, o'clock"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ثَانِيَة",
+       "lang": "ar",
+       "why": {
+        "en": "'ثَانِيَة' = second (time)"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ظُهْر = noon"
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'morning' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صَبَاح",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "وَقْت",
+       "lang": "ar",
+       "why": {
+        "en": "'وَقْت' = time"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بَعْدَ الظُّهْر",
+       "lang": "ar",
+       "why": {
+        "en": "'بَعْدَ الظُّهْر' = afternoon"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "صَبَاح = morning"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-time-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "لَيْل",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "night",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "ثَانِيَة",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "second (time)",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دَقِيقَة",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "minute",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "بَعْدَ الظُّهْر",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "afternoon",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "مَسَاء",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "evening",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "لَيْل = night; ثَانِيَة = second (time); دَقِيقَة = minute; بَعْدَ الظُّهْر = afternoon; مَسَاء = evening"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-time-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "نِصْف",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'نِصْف' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "half",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "night",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'لَيْل'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "quarter",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'رُبْع'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نِصْف = half"
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "سَاعَة",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'سَاعَة' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hour, o'clock",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "noon",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ظُهْر'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "evening",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مَسَاء'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سَاعَة = hour, o'clock"
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'today' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الْيَوْم",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "الْآن",
+       "lang": "ar",
+       "why": {
+        "en": "'الْآن' = now"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مُبَكِّرًا",
+       "lang": "ar",
+       "why": {
+        "en": "'مُبَكِّرًا' = early"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "الْيَوْم = today"
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'quarter' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "رُبْع",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ثَانِيَة",
+       "lang": "ar",
+       "why": {
+        "en": "'ثَانِيَة' = second (time)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نِصْف",
+       "lang": "ar",
+       "why": {
+        "en": "'نِصْف' = half"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "رُبْع = quarter"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: وَقْت, سَاعَة, دَقِيقَة, ثَانِيَة, نِصْف, رُبْع, صَبَاح, ظُهْر, بَعْدَ الظُّهْر, مَسَاء, لَيْل, الْيَوْم"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

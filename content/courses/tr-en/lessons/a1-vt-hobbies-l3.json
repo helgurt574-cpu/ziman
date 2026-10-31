@@ -1,0 +1,576 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.vt-hobbies.l3",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Hobiler ve spor 3"
+ },
+ "objective": {
+  "tr": "Hobiler ve spor konusunda 6 İngilizce kelimeyi tanımak, dinlemek ve yazmak: to sing, to dance, to play, to watch, to win, to lose."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri İngilizce yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-en.a1.vt-hobbies.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.v.to-sing",
+  "en.v.to-dance",
+  "en.v.to-play-an-instrument",
+  "en.v.to-watch",
+  "en.b1.win",
+  "en.b1.lose"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Hobiler ve spor» konusundan 6 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.v.to-sing"
+    },
+    {
+     "entryId": "en.v.to-dance"
+    },
+    {
+     "entryId": "en.v.to-play-an-instrument"
+    },
+    {
+     "entryId": "en.v.to-watch"
+    },
+    {
+     "entryId": "en.b1.win"
+    },
+    {
+     "entryId": "en.b1.lose"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-hobbies-l3.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Do you like playing chess?"
+      }
+     ],
+     "translations": {
+      "tr": "Satranç oynamayı seviyor musun?"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l3.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "This weekend we are going fishing with my grandfather."
+      }
+     ],
+     "translations": {
+      "tr": "Bu hafta sonu dedemle balık tutmaya gidiyoruz."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-hobbies-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "to dance",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to dance",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to win",
+       "lang": "en",
+       "why": {
+        "tr": "'to win' = kazanmak"
+       }
+      },
+      {
+       "id": "c",
+       "text": "to play",
+       "lang": "en",
+       "why": {
+        "tr": "'to play' = oynamak"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "to dance = dans etmek"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "to win",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to win",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to watch",
+       "lang": "en",
+       "why": {
+        "tr": "'to watch' = izlemek"
+       }
+      },
+      {
+       "id": "c",
+       "text": "to lose",
+       "lang": "en",
+       "why": {
+        "tr": "'to lose' = kaybetmek (oyun)"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "to win = kazanmak"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "to sing",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to sing",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to play",
+       "lang": "en",
+       "why": {
+        "tr": "'to play' = çalmak (çalgı)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "to watch",
+       "lang": "en",
+       "why": {
+        "tr": "'to watch' = izlemek"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "to sing = şarkı söylemek"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-hobbies-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "to lose",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'to lose' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kaybetmek (oyun)",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "dans etmek",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'to dance' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kazanmak",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'to win' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "to lose = kaybetmek (oyun)"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "to play",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'to play' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "çalmak (çalgı)",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yüzmek",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'to swim' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kazanmak",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'to win' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "to play = çalmak (çalgı)"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l3.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'çalmak (çalgı)'"
+     },
+     "stimulus": {
+      "text": "çalmak (çalgı)",
+      "lang": "tr"
+     },
+     "answers": [
+      "to play"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "tr": "to play = çalmak (çalgı)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "to sing, to dance, to play, to watch, to win, to lose",
+     "lang": "en",
+     "translation": {
+      "tr": "şarkı söylemek, dans etmek, çalmak (çalgı), izlemek, kazanmak, kaybetmek (oyun)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → İngilizce"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-hobbies-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'izlemek' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to watch",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to play",
+       "lang": "en",
+       "why": {
+        "tr": "'to play' = çalmak (çalgı)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "to sing",
+       "lang": "en",
+       "why": {
+        "tr": "'to sing' = şarkı söylemek"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "to watch = izlemek"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizce → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-hobbies-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "to dance",
+        "lang": "en"
+       },
+       "right": {
+        "text": "dans etmek",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "to win",
+        "lang": "en"
+       },
+       "right": {
+        "text": "kazanmak",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "to sing",
+        "lang": "en"
+       },
+       "right": {
+        "text": "şarkı söylemek",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "to lose",
+        "lang": "en"
+       },
+       "right": {
+        "text": "kaybetmek (oyun)",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "to play",
+        "lang": "en"
+       },
+       "right": {
+        "text": "çalmak (çalgı)",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "to dance = dans etmek; to win = kazanmak; to sing = şarkı söylemek; to lose = kaybetmek (oyun); to play = çalmak (çalgı)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-hobbies-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'dans etmek' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to dance",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to swim",
+       "lang": "en",
+       "why": {
+        "tr": "'to swim' = yüzmek"
+       }
+      },
+      {
+       "id": "c",
+       "text": "to run",
+       "lang": "en",
+       "why": {
+        "tr": "'to run' = koşmak"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "to dance = dans etmek"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: to sing, to dance, to play, to watch, to win, to lose"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

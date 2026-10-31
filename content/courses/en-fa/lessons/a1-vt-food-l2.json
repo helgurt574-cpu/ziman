@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a1.vt-food.l2",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Food and drinks 2"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Persian words about food and drinks: برنج, سوپ, سالاد, ماست, کره, عسل, شکر, نمک, فلفل سیاه, زیتون, ماکارونی, کیک."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Persian."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-fa.a1.vt-food.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.rice",
+  "fa.v.soup",
+  "fa.v.salad",
+  "fa.v.yogurt",
+  "fa.v.butter",
+  "fa.v.honey",
+  "fa.ls.sugar",
+  "fa.ls.salt",
+  "fa.v.black-pepper",
+  "fa.v.olive",
+  "fa.v.pasta",
+  "fa.b1.keyk"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about food and drinks. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.rice"
+    },
+    {
+     "entryId": "fa.v.soup"
+    },
+    {
+     "entryId": "fa.v.salad"
+    },
+    {
+     "entryId": "fa.v.yogurt"
+    },
+    {
+     "entryId": "fa.v.butter"
+    },
+    {
+     "entryId": "fa.v.honey"
+    },
+    {
+     "entryId": "fa.ls.sugar"
+    },
+    {
+     "entryId": "fa.ls.salt"
+    },
+    {
+     "entryId": "fa.v.black-pepper"
+    },
+    {
+     "entryId": "fa.v.olive"
+    },
+    {
+     "entryId": "fa.v.pasta"
+    },
+    {
+     "entryId": "fa.b1.keyk"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-food-l2.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این غذا خیلی خوشمزه است، ولی کمی شور است."
+      }
+     ],
+     "translations": {
+      "en": "This food is very tasty but a bit salty."
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "برای شام مرغ و سالاد داریم."
+      }
+     ],
+     "translations": {
+      "en": "There is chicken and salad for dinner."
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "گارسون، یک آب لطفاً."
+      }
+     ],
+     "translations": {
+      "en": "Waiter, a water please."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "برنج",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "برنج",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "رستوران",
+       "lang": "fa",
+       "why": {
+        "en": "'رستوران' = restaurant"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سوپ",
+       "lang": "fa",
+       "why": {
+        "en": "'سوپ' = soup"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "برنج = rice"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "ماکارونی",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ماکارونی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پنیر",
+       "lang": "fa",
+       "why": {
+        "en": "'پنیر' = cheese"
+       }
+      },
+      {
+       "id": "c",
+       "text": "آبمیوه",
+       "lang": "fa",
+       "why": {
+        "en": "'آبمیوه' = juice"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ماکارونی = pasta"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "عسل",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عسل",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "آب",
+       "lang": "fa",
+       "why": {
+        "en": "'آب' = water"
+       }
+      },
+      {
+       "id": "c",
+       "text": "رستوران",
+       "lang": "fa",
+       "why": {
+        "en": "'رستوران' = restaurant"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "عسل = honey"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "کیک",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'کیک' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cake",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "salt",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'نمک'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "juice",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'آبمیوه'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "کیک = cake"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "نمک",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'نمک' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "salt",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "soup",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'سوپ'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "lunch",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ناهار'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نمک = salt"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'salt' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نمک",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نوشیدنی",
+       "lang": "fa",
+       "why": {
+        "en": "'نوشیدنی' = drink"
+       }
+      },
+      {
+       "id": "c",
+       "text": "گارسون",
+       "lang": "fa",
+       "why": {
+        "en": "'گارسون' = waiter"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نمک = salt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "برنج, سوپ, سالاد, ماست, کره, عسل",
+     "lang": "fa",
+     "translation": {
+      "en": "rice, soup, salad, yogurt, butter, honey"
+     }
+    },
+    {
+     "text": "شکر, نمک, فلفل سیاه, زیتون, ماکارونی, کیک",
+     "lang": "fa",
+     "translation": {
+      "en": "sugar, salt, black pepper, olive, pasta, cake"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'olive' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "زیتون",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "کره",
+       "lang": "fa",
+       "why": {
+        "en": "'کره' = butter"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مرغ",
+       "lang": "fa",
+       "why": {
+        "en": "'مرغ' = chicken"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "زیتون = olive"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'black pepper' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فلفل سیاه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "مرغ",
+       "lang": "fa",
+       "why": {
+        "en": "'مرغ' = chicken"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نمک",
+       "lang": "fa",
+       "why": {
+        "en": "'نمک' = salt"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "فلفل سیاه = black pepper"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'butter' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کره",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "صبحانه",
+       "lang": "fa",
+       "why": {
+        "en": "'صبحانه' = breakfast"
+       }
+      },
+      {
+       "id": "c",
+       "text": "رستوران",
+       "lang": "fa",
+       "why": {
+        "en": "'رستوران' = restaurant"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "کره = butter"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "برنج",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "rice",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "ماکارونی",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "pasta",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "عسل",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "honey",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "کیک",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "cake",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "نمک",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "salt",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "برنج = rice; ماکارونی = pasta; عسل = honey; کیک = cake; نمک = salt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l2.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "شکر",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'شکر' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sugar",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "meat",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'گوشت'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "egg",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'تخم‌مرغ'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "شکر = sugar"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "سالاد",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'سالاد' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "salad",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "black pepper",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'فلفل سیاه'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "sugar",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'شکر'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سالاد = salad"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'yogurt' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ماست",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سوپ",
+       "lang": "fa",
+       "why": {
+        "en": "'سوپ' = soup"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پنیر",
+       "lang": "fa",
+       "why": {
+        "en": "'پنیر' = cheese"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ماست = yogurt"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'soup' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سوپ",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "مرغ",
+       "lang": "fa",
+       "why": {
+        "en": "'مرغ' = chicken"
+       }
+      },
+      {
+       "id": "c",
+       "text": "شیر",
+       "lang": "fa",
+       "why": {
+        "en": "'شیر' = milk"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سوپ = soup"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: برنج, سوپ, سالاد, ماست, کره, عسل, شکر, نمک, فلفل سیاه, زیتون, ماکارونی, کیک"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

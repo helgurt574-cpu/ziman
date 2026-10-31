@@ -1,0 +1,704 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-tr.a1.vt-body.l3",
+ "courseId": "fa-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "fa": "بدن و سلامت 3"
+ },
+ "objective": {
+  "fa": "شناختن، شنیدن و نوشتن 9 واژهٔ ترکی دربارهٔ بدن و سلامت: diş ağrısı, ateş, öksürük, soğuk algınlığı, ilaç, hastane, hasta, sağlıklı, yorgun."
+ },
+ "outcomes": [
+  {
+   "fa": "معنی این واژه‌ها را می‌دانم."
+  },
+  {
+   "fa": "وقتی واژه‌ها را می‌شنوم آن‌ها را می‌شناسم."
+  },
+  {
+   "fa": "می‌توانم واژه‌ها را به ترکی بنویسم."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "fa-tr.a1.vt-body.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.v.toothache",
+  "tr.a1.ates",
+  "tr.kz.oksuruk",
+  "tr.v.cold-illness",
+  "tr.kz.ilac",
+  "tr.kz.hastane",
+  "tr.kz.hasta",
+  "tr.kz.saglikli",
+  "tr.kz.yorgun"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های قبل"
+   },
+   "points": [
+    {
+     "fa": "واژه‌های تازه را بلند تکرار کن و به کارت‌های مرور اضافه کن."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "واژه‌های تازه"
+   },
+   "paragraphs": [
+    {
+     "fa": "در این درس 9 واژه دربارهٔ بدن و سلامت هست. به هر واژه گوش کن و بلند تکرارش کن."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌ها"
+   },
+   "words": [
+    {
+     "entryId": "tr.v.toothache"
+    },
+    {
+     "entryId": "tr.a1.ates"
+    },
+    {
+     "entryId": "tr.kz.oksuruk"
+    },
+    {
+     "entryId": "tr.v.cold-illness"
+    },
+    {
+     "entryId": "tr.kz.ilac"
+    },
+    {
+     "entryId": "tr.kz.hastane"
+    },
+    {
+     "entryId": "tr.kz.hasta"
+    },
+    {
+     "entryId": "tr.kz.saglikli"
+    },
+    {
+     "entryId": "tr.kz.yorgun"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "جمله‌های نمونه"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-body-l3.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Babam hasta, hastanede."
+      }
+     ],
+     "translations": {
+      "fa": "پدرم بیمار است، در بیمارستان است."
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Soğuk algınlığım var, öksürüyorum."
+      }
+     ],
+     "translations": {
+      "fa": "سرما خورده‌ام و سرفه می‌کنم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام واژه؟"
+     },
+     "audio": {
+      "text": "sağlıklı",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sağlıklı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yorgun",
+       "lang": "tr",
+       "why": {
+        "fa": "«yorgun» = خسته"
+       }
+      },
+      {
+       "id": "c",
+       "text": "hasta",
+       "lang": "tr",
+       "why": {
+        "fa": "«hasta» = بیمار"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "sağlıklı = سالم"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام واژه؟"
+     },
+     "audio": {
+      "text": "soğuk algınlığı",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "soğuk algınlığı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "bacak",
+       "lang": "tr",
+       "why": {
+        "fa": "«bacak» = ساق پا"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ağrı",
+       "lang": "tr",
+       "why": {
+        "fa": "«ağrı» = درد"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "soğuk algınlığı = سرماخوردگی"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام واژه؟"
+     },
+     "audio": {
+      "text": "yorgun",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yorgun",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "hasta",
+       "lang": "tr",
+       "why": {
+        "fa": "«hasta» = بیمار"
+       }
+      },
+      {
+       "id": "c",
+       "text": "sağlıklı",
+       "lang": "tr",
+       "why": {
+        "fa": "«sağlıklı» = سالم"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "yorgun = خسته"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "ilaç",
+      "lang": "tr"
+     },
+     "prompt": {
+      "fa": "«ilaç» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دارو",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "صورت",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «yüz» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "شانه",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «omuz» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "ilaç = دارو"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "hasta",
+      "lang": "tr"
+     },
+     "prompt": {
+      "fa": "«hasta» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بیمار",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "خسته",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «yorgun» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سالم",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «sağlıklı» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "hasta = بیمار"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "fa": "به ترکی بنویس: «بیمار»"
+     },
+     "stimulus": {
+      "text": "بیمار",
+      "lang": "fa"
+     },
+     "answers": [
+      "hasta"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "fa": "hasta = بیمار"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "صحبت کردن"
+   },
+   "intro": {
+    "fa": "واژه‌ها را یکی‌یکی بلند بگو و صدایت را ضبط کن."
+   },
+   "prompts": [
+    {
+     "text": "diş ağrısı, ateş, öksürük, soğuk algınlığı, ilaç, hastane",
+     "lang": "tr",
+     "translation": {
+      "fa": "دندان‌درد, تب, سرفه, سرماخوردگی, دارو, بیمارستان"
+     }
+    },
+    {
+     "text": "hasta, sağlıklı, yorgun",
+     "lang": "tr",
+     "translation": {
+      "fa": "بیمار, سالم, خسته"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "فارسی ← ترکی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«بیمارستان» به ترکی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hastane",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "vücut",
+       "lang": "tr",
+       "why": {
+        "fa": "«vücut» = بدن"
+       }
+      },
+      {
+       "id": "c",
+       "text": "parmak",
+       "lang": "tr",
+       "why": {
+        "fa": "«parmak» = انگشت"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "hastane = بیمارستان"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«دندان‌درد» به ترکی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "diş ağrısı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "boyun",
+       "lang": "tr",
+       "why": {
+        "fa": "«boyun» = گردن"
+       }
+      },
+      {
+       "id": "c",
+       "text": "baş",
+       "lang": "tr",
+       "why": {
+        "fa": "«baş» = سر"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "diş ağrısı = دندان‌درد"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«تب» به ترکی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ateş",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "göz",
+       "lang": "tr",
+       "why": {
+        "fa": "«göz» = چشم"
+       }
+      },
+      {
+       "id": "c",
+       "text": "yüz",
+       "lang": "tr",
+       "why": {
+        "fa": "«yüz» = صورت"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "ateş = تب"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "ترکی ← فارسی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جفت کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "sağlıklı",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "سالم",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "soğuk algınlığı",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "سرماخوردگی",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "yorgun",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "خسته",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "ilaç",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "دارو",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "hasta",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "بیمار",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "sağlıklı = سالم; soğuk algınlığı = سرماخوردگی; yorgun = خسته; ilaç = دارو; hasta = بیمار"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l3.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "öksürük",
+      "lang": "tr"
+     },
+     "prompt": {
+      "fa": "«öksürük» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سرفه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سر",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «baş» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دندان‌درد",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «diş ağrısı» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "öksürük = سرفه"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "«سالم» به ترکی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sağlıklı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yorgun",
+       "lang": "tr",
+       "why": {
+        "fa": "«yorgun» = خسته"
+       }
+      },
+      {
+       "id": "c",
+       "text": "hasta",
+       "lang": "tr",
+       "why": {
+        "fa": "«hasta» = بیمار"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "sağlıklı = سالم"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "واژه‌های تازه: diş ağrısı, ateş, öksürük, soğuk algınlığı, ilaç, hastane, hasta, sağlıklı, yorgun"
+    },
+    {
+     "fa": "تمرین را با کارت‌های مرور ادامه بده."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "درس واژه از فهرست‌های موضوعی (scripts/vocab) ساخته شده است؛ معنی‌ها و جمله‌ها باید به‌دست گویشور بومی بازبینی شوند."
+ }
+}

@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a1.vt-animals.l1",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Animals 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Arabic words about animals: حَيَوَان, قِطَّة, كَلْب, طَائِر, حِصَان, بَقَرَة, خَرُوف, مَاعِز, دِيك, بَطَّة, حِمَار, جَمَل."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Arabic."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ar.a1.vt-city.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.v.animal",
+  "ar.b1.qitta",
+  "ar.b1.kalb",
+  "ar.v.bird",
+  "ar.v.horse",
+  "ar.v.cow",
+  "ar.v.sheep",
+  "ar.v.goat",
+  "ar.v.rooster",
+  "ar.v.duck",
+  "ar.v.donkey",
+  "ar.jamal"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about animals. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.v.animal"
+    },
+    {
+     "entryId": "ar.b1.qitta"
+    },
+    {
+     "entryId": "ar.b1.kalb"
+    },
+    {
+     "entryId": "ar.v.bird"
+    },
+    {
+     "entryId": "ar.v.horse"
+    },
+    {
+     "entryId": "ar.v.cow"
+    },
+    {
+     "entryId": "ar.v.sheep"
+    },
+    {
+     "entryId": "ar.v.goat"
+    },
+    {
+     "entryId": "ar.v.rooster"
+    },
+    {
+     "entryId": "ar.v.duck"
+    },
+    {
+     "entryId": "ar.v.donkey"
+    },
+    {
+     "entryId": "ar.jamal"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-animals-l1.s0",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "عِنْدِي قِطَّةٌ وَكَلْبٌ."
+      }
+     ],
+     "translations": {
+      "en": "I have a cat and a dog."
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "فِي الْقَرْيَةِ أَبْقَارٌ وَخِرَافٌ وَمَاعِزٌ."
+      }
+     ],
+     "translations": {
+      "en": "In the village there are cows, sheep and goats."
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.s2",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "رَأَى الْأَطْفَالُ الْأَسَدَ وَالْفِيلَ فِي حَدِيقَةِ الْحَيَوَانَاتِ."
+      }
+     ],
+     "translations": {
+      "en": "The children saw the lion and the elephant at the zoo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "مَاعِز",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مَاعِز",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "دُبّ",
+       "lang": "ar",
+       "why": {
+        "en": "'دُبّ' = bear"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ضِفْدَع",
+       "lang": "ar",
+       "why": {
+        "en": "'ضِفْدَع' = frog"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مَاعِز = goat"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "دِيك",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دِيك",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أَرْنَب",
+       "lang": "ar",
+       "why": {
+        "en": "'أَرْنَب' = rabbit"
+       }
+      },
+      {
+       "id": "c",
+       "text": "فَأْر",
+       "lang": "ar",
+       "why": {
+        "en": "'فَأْر' = mouse"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دِيك = rooster"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "طَائِر",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "طَائِر",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ضِفْدَع",
+       "lang": "ar",
+       "why": {
+        "en": "'ضِفْدَع' = frog"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ذَيْل",
+       "lang": "ar",
+       "why": {
+        "en": "'ذَيْل' = tail"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "طَائِر = bird"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "بَقَرَة",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'بَقَرَة' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cow",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "animal",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'حَيَوَان'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "frog",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ضِفْدَع'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بَقَرَة = cow"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "جَمَل",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'جَمَل' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "camel",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "mouse",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'فَأْر'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "animal",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'حَيَوَان'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "جَمَل = camel"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'camel' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "جَمَل",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بَقَرَة",
+       "lang": "ar",
+       "why": {
+        "en": "'بَقَرَة' = cow"
+       }
+      },
+      {
+       "id": "c",
+       "text": "حَمَامَة",
+       "lang": "ar",
+       "why": {
+        "en": "'حَمَامَة' = pigeon, dove"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "جَمَل = camel"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "حَيَوَان, قِطَّة, كَلْب, طَائِر, حِصَان, بَقَرَة",
+     "lang": "ar",
+     "translation": {
+      "en": "animal, cat, dog, bird, horse, cow"
+     }
+    },
+    {
+     "text": "خَرُوف, مَاعِز, دِيك, بَطَّة, حِمَار, جَمَل",
+     "lang": "ar",
+     "translation": {
+      "en": "sheep, goat, rooster, duck, donkey, camel"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'duck' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بَطَّة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "فِيل",
+       "lang": "ar",
+       "why": {
+        "en": "'فِيل' = elephant"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نَسْر",
+       "lang": "ar",
+       "why": {
+        "en": "'نَسْر' = eagle"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بَطَّة = duck"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'horse' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "حِصَان",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ذِئْب",
+       "lang": "ar",
+       "why": {
+        "en": "'ذِئْب' = wolf"
+       }
+      },
+      {
+       "id": "c",
+       "text": "حَدِيقَةُ الْحَيَوَانَات",
+       "lang": "ar",
+       "why": {
+        "en": "'حَدِيقَةُ الْحَيَوَانَات' = zoo"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "حِصَان = horse"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'cat' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "قِطَّة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مَاعِز",
+       "lang": "ar",
+       "why": {
+        "en": "'مَاعِز' = goat"
+       }
+      },
+      {
+       "id": "c",
+       "text": "حِصَان",
+       "lang": "ar",
+       "why": {
+        "en": "'حِصَان' = horse"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "قِطَّة = cat"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "مَاعِز",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "goat",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دِيك",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "rooster",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "طَائِر",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "bird",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "بَقَرَة",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "cow",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "جَمَل",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "camel",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "مَاعِز = goat; دِيك = rooster; طَائِر = bird; بَقَرَة = cow; جَمَل = camel"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "حَيَوَان",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'حَيَوَان' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "animal",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "tiger",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'نَمِر'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "duck",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'بَطَّة'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "حَيَوَان = animal"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "حِمَار",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'حِمَار' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "donkey",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "sheep",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'خَرُوف'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "bird",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'طَائِر'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "حِمَار = donkey"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'sheep' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خَرُوف",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ثُعْبَان",
+       "lang": "ar",
+       "why": {
+        "en": "'ثُعْبَان' = snake"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ثَعْلَب",
+       "lang": "ar",
+       "why": {
+        "en": "'ثَعْلَب' = fox"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خَرُوف = sheep"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'dog' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "كَلْب",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ذِئْب",
+       "lang": "ar",
+       "why": {
+        "en": "'ذِئْب' = wolf"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ضِفْدَع",
+       "lang": "ar",
+       "why": {
+        "en": "'ضِفْدَع' = frog"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "كَلْب = dog"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: حَيَوَان, قِطَّة, كَلْب, طَائِر, حِصَان, بَقَرَة, خَرُوف, مَاعِز, دِيك, بَطَّة, حِمَار, جَمَل"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

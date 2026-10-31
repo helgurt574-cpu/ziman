@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a1.vt-food.l2",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Food and drinks 2"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Arabic words about food and drinks: أَرُزّ, حَسَاء, سَلَطَة, زَبَادِي, زُبْدَة, عَسَل, سُكَّر, مِلْح, فُلْفُل أَسْوَد, زَيْتُون, مَعْكَرُونَة, كَعْكَة."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Arabic."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ar.a1.vt-food.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.v.rice",
+  "ar.v.soup",
+  "ar.v.salad",
+  "ar.v.yogurt",
+  "ar.v.butter",
+  "ar.v.honey",
+  "ar.b1.sukkar",
+  "ar.b1.milh",
+  "ar.v.black-pepper",
+  "ar.v.olive",
+  "ar.v.pasta",
+  "ar.b1.kaka"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about food and drinks. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.v.rice"
+    },
+    {
+     "entryId": "ar.v.soup"
+    },
+    {
+     "entryId": "ar.v.salad"
+    },
+    {
+     "entryId": "ar.v.yogurt"
+    },
+    {
+     "entryId": "ar.v.butter"
+    },
+    {
+     "entryId": "ar.v.honey"
+    },
+    {
+     "entryId": "ar.b1.sukkar"
+    },
+    {
+     "entryId": "ar.b1.milh"
+    },
+    {
+     "entryId": "ar.v.black-pepper"
+    },
+    {
+     "entryId": "ar.v.olive"
+    },
+    {
+     "entryId": "ar.v.pasta"
+    },
+    {
+     "entryId": "ar.b1.kaka"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-food-l2.s0",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "هَذَا الطَّعَامُ لَذِيذٌ جِدًّا لَكِنَّهُ مَالِحٌ قَلِيلًا."
+      }
+     ],
+     "translations": {
+      "en": "This food is very tasty but a bit salty."
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "فِي الْعَشَاءِ دَجَاجٌ وَسَلَطَةٌ."
+      }
+     ],
+     "translations": {
+      "en": "There is chicken and salad for dinner."
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.s2",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "يَا نَادِلُ، مَاءً مِنْ فَضْلِكَ."
+      }
+     ],
+     "translations": {
+      "en": "Waiter, a water please."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "مِلْح",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مِلْح",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "غَدَاء",
+       "lang": "ar",
+       "why": {
+        "en": "'غَدَاء' = lunch"
+       }
+      },
+      {
+       "id": "c",
+       "text": "حَسَاء",
+       "lang": "ar",
+       "why": {
+        "en": "'حَسَاء' = soup"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مِلْح = salt"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "زَبَادِي",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "زَبَادِي",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مَعْكَرُونَة",
+       "lang": "ar",
+       "why": {
+        "en": "'مَعْكَرُونَة' = pasta"
+       }
+      },
+      {
+       "id": "c",
+       "text": "فُلْفُل أَسْوَد",
+       "lang": "ar",
+       "why": {
+        "en": "'فُلْفُل أَسْوَد' = black pepper"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "زَبَادِي = yogurt"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "حَسَاء",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "حَسَاء",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "عَسَل",
+       "lang": "ar",
+       "why": {
+        "en": "'عَسَل' = honey"
+       }
+      },
+      {
+       "id": "c",
+       "text": "عَصِير",
+       "lang": "ar",
+       "why": {
+        "en": "'عَصِير' = juice"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "حَسَاء = soup"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "زَيْتُون",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'زَيْتُون' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "olive",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "restaurant",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مَطْعَم'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "sugar",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'سُكَّر'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "زَيْتُون = olive"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "مَعْكَرُونَة",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'مَعْكَرُونَة' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "pasta",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "food, meal",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'طَعَام'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "egg",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'بَيْضَة'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مَعْكَرُونَة = pasta"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'pasta' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مَعْكَرُونَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "حَلِيب",
+       "lang": "ar",
+       "why": {
+        "en": "'حَلِيب' = milk"
+       }
+      },
+      {
+       "id": "c",
+       "text": "لَحْم",
+       "lang": "ar",
+       "why": {
+        "en": "'لَحْم' = meat"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مَعْكَرُونَة = pasta"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "أَرُزّ, حَسَاء, سَلَطَة, زَبَادِي, زُبْدَة, عَسَل",
+     "lang": "ar",
+     "translation": {
+      "en": "rice, soup, salad, yogurt, butter, honey"
+     }
+    },
+    {
+     "text": "سُكَّر, مِلْح, فُلْفُل أَسْوَد, زَيْتُون, مَعْكَرُونَة, كَعْكَة",
+     "lang": "ar",
+     "translation": {
+      "en": "sugar, salt, black pepper, olive, pasta, cake"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'sugar' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سُكَّر",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "دَجَاج",
+       "lang": "ar",
+       "why": {
+        "en": "'دَجَاج' = chicken"
+       }
+      },
+      {
+       "id": "c",
+       "text": "عَشَاء",
+       "lang": "ar",
+       "why": {
+        "en": "'عَشَاء' = dinner"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سُكَّر = sugar"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'honey' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عَسَل",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أَرُزّ",
+       "lang": "ar",
+       "why": {
+        "en": "'أَرُزّ' = rice"
+       }
+      },
+      {
+       "id": "c",
+       "text": "كَعْكَة",
+       "lang": "ar",
+       "why": {
+        "en": "'كَعْكَة' = cake"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "عَسَل = honey"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'butter' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "زُبْدَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مَعْكَرُونَة",
+       "lang": "ar",
+       "why": {
+        "en": "'مَعْكَرُونَة' = pasta"
+       }
+      },
+      {
+       "id": "c",
+       "text": "زَيْتُون",
+       "lang": "ar",
+       "why": {
+        "en": "'زَيْتُون' = olive"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "زُبْدَة = butter"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "مِلْح",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "salt",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "زَبَادِي",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "yogurt",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "حَسَاء",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "soup",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "زَيْتُون",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "olive",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "مَعْكَرُونَة",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "pasta",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "مِلْح = salt; زَبَادِي = yogurt; حَسَاء = soup; زَيْتُون = olive; مَعْكَرُونَة = pasta"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l2.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "كَعْكَة",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'كَعْكَة' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cake",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "salt",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مِلْح'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "coffee",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'قَهْوَة'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "كَعْكَة = cake"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "سَلَطَة",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'سَلَطَة' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "salad",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "chicken",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'دَجَاج'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "lunch",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'غَدَاء'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سَلَطَة = salad"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'black pepper' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فُلْفُل أَسْوَد",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "جُبْن",
+       "lang": "ar",
+       "why": {
+        "en": "'جُبْن' = cheese"
+       }
+      },
+      {
+       "id": "c",
+       "text": "شَاي",
+       "lang": "ar",
+       "why": {
+        "en": "'شَاي' = tea"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "فُلْفُل أَسْوَد = black pepper"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'rice' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَرُزّ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مَعْكَرُونَة",
+       "lang": "ar",
+       "why": {
+        "en": "'مَعْكَرُونَة' = pasta"
+       }
+      },
+      {
+       "id": "c",
+       "text": "فُطُور",
+       "lang": "ar",
+       "why": {
+        "en": "'فُطُور' = breakfast"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "أَرُزّ = rice"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: أَرُزّ, حَسَاء, سَلَطَة, زَبَادِي, زُبْدَة, عَسَل, سُكَّر, مِلْح, فُلْفُل أَسْوَد, زَيْتُون, مَعْكَرُونَة, كَعْكَة"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

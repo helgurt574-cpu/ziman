@@ -1,0 +1,802 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.vt-school.l2",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Okul ve ders 2"
+ },
+ "objective": {
+  "tr": "Okul ve ders konusunda 12 İngilizce kelimeyi tanımak, dinlemek ve yazmak: exam, homework, grade, mark, word, sentence, language, letter, page, mathematics, history, geography, science."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri İngilizce yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-en.a1.vt-school.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.b1.exam",
+  "en.v.homework",
+  "en.v.grade-mark",
+  "en.v.word",
+  "en.v.sentence",
+  "en.a2.language",
+  "en.v.letter-of-the-alphabet",
+  "en.v.page",
+  "en.v.mathematics",
+  "en.v.history",
+  "en.v.geography",
+  "en.v.science"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Okul ve ders» konusundan 12 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.b1.exam"
+    },
+    {
+     "entryId": "en.v.homework"
+    },
+    {
+     "entryId": "en.v.grade-mark"
+    },
+    {
+     "entryId": "en.v.word"
+    },
+    {
+     "entryId": "en.v.sentence"
+    },
+    {
+     "entryId": "en.a2.language"
+    },
+    {
+     "entryId": "en.v.letter-of-the-alphabet"
+    },
+    {
+     "entryId": "en.v.page"
+    },
+    {
+     "entryId": "en.v.mathematics"
+    },
+    {
+     "entryId": "en.v.history"
+    },
+    {
+     "entryId": "en.v.geography"
+    },
+    {
+     "entryId": "en.v.science"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-school-l2.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Open your books and look at page twelve."
+      }
+     ],
+     "translations": {
+      "tr": "Kitaplarınızı açın, on ikinci sayfaya bakın."
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I didn't understand this word; could you repeat it?"
+      }
+     ],
+     "translations": {
+      "tr": "Bu kelimeyi anlamadım, tekrar eder misiniz?"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My homework wasn't easy; it was very hard."
+      }
+     ],
+     "translations": {
+      "tr": "Ödevim kolay değildi, çok zordu."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "language",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "language",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "letter",
+       "lang": "en",
+       "why": {
+        "tr": "'letter' = harf"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ruler",
+       "lang": "en",
+       "why": {
+        "tr": "'ruler' = cetvel"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "language = dil"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "grade, mark",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "grade, mark",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "board",
+       "lang": "en",
+       "why": {
+        "tr": "'board' = tahta"
+       }
+      },
+      {
+       "id": "c",
+       "text": "book",
+       "lang": "en",
+       "why": {
+        "tr": "'book' = kitap"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "grade, mark = not"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "exam",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "exam",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "homework",
+       "lang": "en",
+       "why": {
+        "tr": "'homework' = ödev"
+       }
+      },
+      {
+       "id": "c",
+       "text": "notebook",
+       "lang": "en",
+       "why": {
+        "tr": "'notebook' = defter"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "exam = sınav"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "page",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'page' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sayfa",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "cevap",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'answer' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "sınav",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'exam' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "page = sayfa"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "word",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'word' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kelime",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "ders",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'lesson' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "cevap",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'answer' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "word = kelime"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'kelime'"
+     },
+     "stimulus": {
+      "text": "kelime",
+      "lang": "tr"
+     },
+     "answers": [
+      "word"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "tr": "word = kelime"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "exam, homework, grade, mark, word, sentence, language",
+     "lang": "en",
+     "translation": {
+      "tr": "sınav, ödev, not, kelime, cümle, dil"
+     }
+    },
+    {
+     "text": "letter, page, mathematics, history, geography, science",
+     "lang": "en",
+     "translation": {
+      "tr": "harf, sayfa, matematik, tarih (ders), coğrafya, fen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → İngilizce"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'ödev' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "homework",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "exam",
+       "lang": "en",
+       "why": {
+        "tr": "'exam' = sınav"
+       }
+      },
+      {
+       "id": "c",
+       "text": "pencil",
+       "lang": "en",
+       "why": {
+        "tr": "'pencil' = kurşun kalem"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "homework = ödev"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'tarih (ders)' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "history",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "grade, mark",
+       "lang": "en",
+       "why": {
+        "tr": "'grade, mark' = not"
+       }
+      },
+      {
+       "id": "c",
+       "text": "question",
+       "lang": "en",
+       "why": {
+        "tr": "'question' = soru"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "history = tarih (ders)"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'cümle' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sentence",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "science",
+       "lang": "en",
+       "why": {
+        "tr": "'science' = fen"
+       }
+      },
+      {
+       "id": "c",
+       "text": "notebook",
+       "lang": "en",
+       "why": {
+        "tr": "'notebook' = defter"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "sentence = cümle"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizce → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "language",
+        "lang": "en"
+       },
+       "right": {
+        "text": "dil",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "grade, mark",
+        "lang": "en"
+       },
+       "right": {
+        "text": "not",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "exam",
+        "lang": "en"
+       },
+       "right": {
+        "text": "sınav",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "page",
+        "lang": "en"
+       },
+       "right": {
+        "text": "sayfa",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "word",
+        "lang": "en"
+       },
+       "right": {
+        "text": "kelime",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "language = dil; grade, mark = not; exam = sınav; page = sayfa; word = kelime"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l2.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "mathematics",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'mathematics' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "matematik",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "resim (ders)",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'art, drawing' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kelime",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'word' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "mathematics = matematik"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "science",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'science' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "fen",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "ödev",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'homework' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "resim (ders)",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'art, drawing' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "science = fen"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'coğrafya' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "geography",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "question",
+       "lang": "en",
+       "why": {
+        "tr": "'question' = soru"
+       }
+      },
+      {
+       "id": "c",
+       "text": "pencil",
+       "lang": "en",
+       "why": {
+        "tr": "'pencil' = kurşun kalem"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "geography = coğrafya"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'harf' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "letter",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "notebook",
+       "lang": "en",
+       "why": {
+        "tr": "'notebook' = defter"
+       }
+      },
+      {
+       "id": "c",
+       "text": "answer",
+       "lang": "en",
+       "why": {
+        "tr": "'answer' = cevap"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "letter = harf"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: exam, homework, grade, mark, word, sentence, language, letter, page, mathematics, history, geography, science"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

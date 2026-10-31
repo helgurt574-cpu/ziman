@@ -1,0 +1,814 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.vt-time.l1",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Zaman ve saat 1"
+ },
+ "objective": {
+  "tr": "Zaman ve saat konusunda 12 İngilizce kelimeyi tanımak, dinlemek ve yazmak: time, hour, o'clock, minute, second, half, quarter, morning, noon, afternoon, evening, night, today."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri İngilizce yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-en.a1.vt-calendar.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.b1.time",
+  "en.v.hour-o-clock",
+  "en.a2.minute",
+  "en.v.second-time",
+  "en.b1.half",
+  "en.v.quarter",
+  "en.morning",
+  "en.v.noon",
+  "en.afternoon",
+  "en.evening",
+  "en.night",
+  "en.today"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Zaman ve saat» konusundan 12 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.b1.time"
+    },
+    {
+     "entryId": "en.v.hour-o-clock"
+    },
+    {
+     "entryId": "en.a2.minute"
+    },
+    {
+     "entryId": "en.v.second-time"
+    },
+    {
+     "entryId": "en.b1.half"
+    },
+    {
+     "entryId": "en.v.quarter"
+    },
+    {
+     "entryId": "en.morning"
+    },
+    {
+     "entryId": "en.v.noon"
+    },
+    {
+     "entryId": "en.afternoon"
+    },
+    {
+     "entryId": "en.evening"
+    },
+    {
+     "entryId": "en.night"
+    },
+    {
+     "entryId": "en.today"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-time-l1.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "What time is it? — It's half past three."
+      }
+     ],
+     "translations": {
+      "tr": "Saat kaç? — Saat üç buçuk."
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Every day I get up at seven in the morning."
+      }
+     ],
+     "translations": {
+      "tr": "Her gün sabah yedide kalkarım."
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Last night I went to bed late."
+      }
+     ],
+     "translations": {
+      "tr": "Dün gece geç yattım."
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I don't have time now; I'll call later."
+      }
+     ],
+     "translations": {
+      "tr": "Şimdi zamanım yok, sonra ararım."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-time-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "hour, o'clock",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hour, o'clock",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "night",
+       "lang": "en",
+       "why": {
+        "tr": "'night' = gece"
+       }
+      },
+      {
+       "id": "c",
+       "text": "afternoon",
+       "lang": "en",
+       "why": {
+        "tr": "'afternoon' = öğleden sonra"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "hour, o'clock = saat"
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "noon",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "noon",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "second",
+       "lang": "en",
+       "why": {
+        "tr": "'second' = saniye"
+       }
+      },
+      {
+       "id": "c",
+       "text": "night",
+       "lang": "en",
+       "why": {
+        "tr": "'night' = gece"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "noon = öğle"
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "today",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "today",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "often",
+       "lang": "en",
+       "why": {
+        "tr": "'often' = sık sık"
+       }
+      },
+      {
+       "id": "c",
+       "text": "later",
+       "lang": "en",
+       "why": {
+        "tr": "'later' = sonra"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "today = bugün"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-time-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "morning",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'morning' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sabah",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "öğle",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'noon' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "saniye",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'second' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "morning = sabah"
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "time",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'time' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "zaman",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "dakika",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'minute' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "gece",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'night' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "time = zaman"
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'zaman'"
+     },
+     "stimulus": {
+      "text": "zaman",
+      "lang": "tr"
+     },
+     "answers": [
+      "time"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "tr": "time = zaman"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "time, hour, o'clock, minute, second, half, quarter",
+     "lang": "en",
+     "translation": {
+      "tr": "zaman, saat, dakika, saniye, yarım, çeyrek"
+     }
+    },
+    {
+     "text": "morning, noon, afternoon, evening, night, today",
+     "lang": "en",
+     "translation": {
+      "tr": "sabah, öğle, öğleden sonra, akşam, gece, bugün"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → İngilizce"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-time-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'akşam' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "evening",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "afternoon",
+       "lang": "en",
+       "why": {
+        "tr": "'afternoon' = öğleden sonra"
+       }
+      },
+      {
+       "id": "c",
+       "text": "time",
+       "lang": "en",
+       "why": {
+        "tr": "'time' = zaman"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "evening = akşam"
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'saniye' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "second",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "morning",
+       "lang": "en",
+       "why": {
+        "tr": "'morning' = sabah"
+       }
+      },
+      {
+       "id": "c",
+       "text": "afternoon",
+       "lang": "en",
+       "why": {
+        "tr": "'afternoon' = öğleden sonra"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "second = saniye"
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'çeyrek' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "quarter",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "morning",
+       "lang": "en",
+       "why": {
+        "tr": "'morning' = sabah"
+       }
+      },
+      {
+       "id": "c",
+       "text": "afternoon",
+       "lang": "en",
+       "why": {
+        "tr": "'afternoon' = öğleden sonra"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "quarter = çeyrek"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizce → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-time-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "hour, o'clock",
+        "lang": "en"
+       },
+       "right": {
+        "text": "saat",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "noon",
+        "lang": "en"
+       },
+       "right": {
+        "text": "öğle",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "today",
+        "lang": "en"
+       },
+       "right": {
+        "text": "bugün",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "morning",
+        "lang": "en"
+       },
+       "right": {
+        "text": "sabah",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "time",
+        "lang": "en"
+       },
+       "right": {
+        "text": "zaman",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "hour, o'clock = saat; noon = öğle; today = bugün; morning = sabah; time = zaman"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-time-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "half",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'half' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yarım",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "çeyrek",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'quarter' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "akşam",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'evening' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "half = yarım"
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "night",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'night' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "gece",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "saat",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'hour, o'clock' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "dakika",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'minute' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "night = gece"
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'dakika' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "minute",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "second",
+       "lang": "en",
+       "why": {
+        "tr": "'second' = saniye"
+       }
+      },
+      {
+       "id": "c",
+       "text": "hour, o'clock",
+       "lang": "en",
+       "why": {
+        "tr": "'hour, o'clock' = saat"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "minute = dakika"
+     }
+    },
+    {
+     "id": "a1-vt-time-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'öğleden sonra' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "afternoon",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "minute",
+       "lang": "en",
+       "why": {
+        "tr": "'minute' = dakika"
+       }
+      },
+      {
+       "id": "c",
+       "text": "noon",
+       "lang": "en",
+       "why": {
+        "tr": "'noon' = öğle"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "afternoon = öğleden sonra"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: time, hour, o'clock, minute, second, half, quarter, morning, noon, afternoon, evening, night, today"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

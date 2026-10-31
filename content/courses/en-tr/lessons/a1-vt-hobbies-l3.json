@@ -1,0 +1,578 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.vt-hobbies.l3",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Hobbies and sport 3"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 6 Turkish words about hobbies and sport: şarkı söylemek, dans etmek, çalmak, izlemek, kazanmak, kaybetmek."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Turkish."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-tr.a1.vt-hobbies.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.v.to-sing",
+  "tr.v.to-dance",
+  "tr.kz.calmak",
+  "tr.v.to-watch",
+  "tr.b1.kazanmak",
+  "tr.a2.kaybetmek"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 6 words about hobbies and sport. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.v.to-sing"
+    },
+    {
+     "entryId": "tr.v.to-dance"
+    },
+    {
+     "entryId": "tr.kz.calmak"
+    },
+    {
+     "entryId": "tr.v.to-watch"
+    },
+    {
+     "entryId": "tr.b1.kazanmak"
+    },
+    {
+     "entryId": "tr.a2.kaybetmek"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-hobbies-l3.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Satranç oynamayı seviyor musun?"
+      }
+     ],
+     "translations": {
+      "en": "Do you like playing chess?"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l3.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bu hafta sonu dedemle balık tutmaya gidiyoruz."
+      }
+     ],
+     "translations": {
+      "en": "This weekend we are going fishing with my grandfather."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-hobbies-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "kaybetmek",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kaybetmek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "çalmak",
+       "lang": "tr",
+       "why": {
+        "en": "'çalmak' = to play (an instrument)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "şarkı söylemek",
+       "lang": "tr",
+       "why": {
+        "en": "'şarkı söylemek' = to sing"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kaybetmek = to lose (a game)"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "kazanmak",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kazanmak",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kaybetmek",
+       "lang": "tr",
+       "why": {
+        "en": "'kaybetmek' = to lose (a game)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "koşmak",
+       "lang": "tr",
+       "why": {
+        "en": "'koşmak' = to run"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kazanmak = to win"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "izlemek",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "izlemek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kazanmak",
+       "lang": "tr",
+       "why": {
+        "en": "'kazanmak' = to win"
+       }
+      },
+      {
+       "id": "c",
+       "text": "oynamak",
+       "lang": "tr",
+       "why": {
+        "en": "'oynamak' = to play"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "izlemek = to watch"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-hobbies-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "şarkı söylemek",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'şarkı söylemek' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to sing",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to dance",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'dans etmek'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "to lose (a game)",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'kaybetmek'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "şarkı söylemek = to sing"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "çalmak",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'çalmak' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to play (an instrument)",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to dance",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'dans etmek'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "to swim",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'yüzmek'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "çalmak = to play (an instrument)"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l3.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: 'to play (an instrument)'"
+     },
+     "stimulus": {
+      "text": "to play (an instrument)",
+      "lang": "en"
+     },
+     "answers": [
+      "çalmak"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ç"
+     ],
+     "explanation": {
+      "en": "çalmak = to play (an instrument)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "şarkı söylemek, dans etmek, çalmak, izlemek, kazanmak, kaybetmek",
+     "lang": "tr",
+     "translation": {
+      "en": "to sing, to dance, to play (an instrument), to watch, to win, to lose (a game)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-hobbies-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'to dance' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dans etmek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "izlemek",
+       "lang": "tr",
+       "why": {
+        "en": "'izlemek' = to watch"
+       }
+      },
+      {
+       "id": "c",
+       "text": "oynamak",
+       "lang": "tr",
+       "why": {
+        "en": "'oynamak' = to play"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "dans etmek = to dance"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-hobbies-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "kaybetmek",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "to lose (a game)",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "kazanmak",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "to win",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "izlemek",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "to watch",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "şarkı söylemek",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "to sing",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "çalmak",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "to play (an instrument)",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "kaybetmek = to lose (a game); kazanmak = to win; izlemek = to watch; şarkı söylemek = to sing; çalmak = to play (an instrument)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-hobbies-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'to lose (a game)' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kaybetmek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "dans etmek",
+       "lang": "tr",
+       "why": {
+        "en": "'dans etmek' = to dance"
+       }
+      },
+      {
+       "id": "c",
+       "text": "yüzmek",
+       "lang": "tr",
+       "why": {
+        "en": "'yüzmek' = to swim"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kaybetmek = to lose (a game)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: şarkı söylemek, dans etmek, çalmak, izlemek, kazanmak, kaybetmek"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

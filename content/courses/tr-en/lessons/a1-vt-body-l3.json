@@ -1,0 +1,704 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.vt-body.l3",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Vücut ve sağlık 3"
+ },
+ "objective": {
+  "tr": "Vücut ve sağlık konusunda 9 İngilizce kelimeyi tanımak, dinlemek ve yazmak: toothache, fever, cough, cold, medicine, hospital, ill, sick, healthy, tired."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri İngilizce yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-en.a1.vt-body.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.v.toothache",
+  "en.a1.fever",
+  "en.v.cough",
+  "en.a1.cold",
+  "en.a1.medicine",
+  "en.a1.hospital",
+  "en.a1.ill",
+  "en.b1.healthy",
+  "en.a2.tired"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Vücut ve sağlık» konusundan 9 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.v.toothache"
+    },
+    {
+     "entryId": "en.a1.fever"
+    },
+    {
+     "entryId": "en.v.cough"
+    },
+    {
+     "entryId": "en.a1.cold"
+    },
+    {
+     "entryId": "en.a1.medicine"
+    },
+    {
+     "entryId": "en.a1.hospital"
+    },
+    {
+     "entryId": "en.a1.ill"
+    },
+    {
+     "entryId": "en.b1.healthy"
+    },
+    {
+     "entryId": "en.a2.tired"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-body-l3.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My father is ill; he is in hospital."
+      }
+     ],
+     "translations": {
+      "tr": "Babam hasta, hastanede."
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I have a cold and I'm coughing."
+      }
+     ],
+     "translations": {
+      "tr": "Soğuk algınlığım var, öksürüyorum."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "toothache",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "toothache",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "medicine",
+       "lang": "en",
+       "why": {
+        "tr": "'medicine' = ilaç"
+       }
+      },
+      {
+       "id": "c",
+       "text": "tooth",
+       "lang": "en",
+       "why": {
+        "tr": "'tooth' = diş"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "toothache = diş ağrısı"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "cold",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cold",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "tired",
+       "lang": "en",
+       "why": {
+        "tr": "'tired' = yorgun"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ill, sick",
+       "lang": "en",
+       "why": {
+        "tr": "'ill, sick' = hasta"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "cold = soğuk algınlığı"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "cough",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cough",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "medicine",
+       "lang": "en",
+       "why": {
+        "tr": "'medicine' = ilaç"
+       }
+      },
+      {
+       "id": "c",
+       "text": "nose",
+       "lang": "en",
+       "why": {
+        "tr": "'nose' = burun"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "cough = öksürük"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "tired",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'tired' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yorgun",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "soğuk algınlığı",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'cold' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "hasta",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'ill, sick' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "tired = yorgun"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "fever",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'fever' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ateş",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "sırt",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'back' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "öksürük",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'cough' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "fever = ateş"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'ateş'"
+     },
+     "stimulus": {
+      "text": "ateş",
+      "lang": "tr"
+     },
+     "answers": [
+      "fever"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "tr": "fever = ateş"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "toothache, fever, cough, cold, medicine, hospital",
+     "lang": "en",
+     "translation": {
+      "tr": "diş ağrısı, ateş, öksürük, soğuk algınlığı, ilaç, hastane"
+     }
+    },
+    {
+     "text": "ill, sick, healthy, tired",
+     "lang": "en",
+     "translation": {
+      "tr": "hasta, sağlıklı, yorgun"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → İngilizce"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'sağlıklı' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "healthy",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "cold",
+       "lang": "en",
+       "why": {
+        "tr": "'cold' = soğuk algınlığı"
+       }
+      },
+      {
+       "id": "c",
+       "text": "tired",
+       "lang": "en",
+       "why": {
+        "tr": "'tired' = yorgun"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "healthy = sağlıklı"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'hastane' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hospital",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "finger",
+       "lang": "en",
+       "why": {
+        "tr": "'finger' = parmak"
+       }
+      },
+      {
+       "id": "c",
+       "text": "mouth",
+       "lang": "en",
+       "why": {
+        "tr": "'mouth' = ağız"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "hospital = hastane"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'ilaç' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "medicine",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "hand",
+       "lang": "en",
+       "why": {
+        "tr": "'hand' = el"
+       }
+      },
+      {
+       "id": "c",
+       "text": "tongue",
+       "lang": "en",
+       "why": {
+        "tr": "'tongue' = dil (ağızdaki)"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "medicine = ilaç"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizce → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "toothache",
+        "lang": "en"
+       },
+       "right": {
+        "text": "diş ağrısı",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "cold",
+        "lang": "en"
+       },
+       "right": {
+        "text": "soğuk algınlığı",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "cough",
+        "lang": "en"
+       },
+       "right": {
+        "text": "öksürük",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "tired",
+        "lang": "en"
+       },
+       "right": {
+        "text": "yorgun",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "fever",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ateş",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "toothache = diş ağrısı; cold = soğuk algınlığı; cough = öksürük; tired = yorgun; fever = ateş"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l3.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "ill, sick",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'ill, sick' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hasta",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "soğuk algınlığı",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'cold' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "sağlıklı",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'healthy' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "ill, sick = hasta"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'diş ağrısı' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "toothache",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "back",
+       "lang": "en",
+       "why": {
+        "tr": "'back' = sırt"
+       }
+      },
+      {
+       "id": "c",
+       "text": "pain",
+       "lang": "en",
+       "why": {
+        "tr": "'pain' = ağrı"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "toothache = diş ağrısı"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: toothache, fever, cough, cold, medicine, hospital, ill, sick, healthy, tired"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

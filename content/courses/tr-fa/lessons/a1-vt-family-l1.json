@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-fa.a1.vt-family.l1",
+ "courseId": "tr-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Aile 1"
+ },
+ "objective": {
+  "tr": "Aile konusunda 12 Farsça kelimeyi tanımak, dinlemek ve yazmak: خانواده, مادر, پدر, والدین, خواهر, برادر, پسر, دختر, بچه, نوزاد, پدربزرگ, مادربزرگ."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri Farsça yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-fa.a1.vt-numbers.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.xanevade",
+  "fa.madar",
+  "fa.pedar",
+  "fa.v.parents",
+  "fa.xahar",
+  "fa.baradar",
+  "fa.pesar",
+  "fa.doxtar",
+  "fa.v.child",
+  "fa.v.baby",
+  "fa.b1.pedarbozorg",
+  "fa.v.grandmother"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Aile» konusundan 12 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "fa.xanevade"
+    },
+    {
+     "entryId": "fa.madar"
+    },
+    {
+     "entryId": "fa.pedar"
+    },
+    {
+     "entryId": "fa.v.parents"
+    },
+    {
+     "entryId": "fa.xahar"
+    },
+    {
+     "entryId": "fa.baradar"
+    },
+    {
+     "entryId": "fa.pesar"
+    },
+    {
+     "entryId": "fa.doxtar"
+    },
+    {
+     "entryId": "fa.v.child"
+    },
+    {
+     "entryId": "fa.v.baby"
+    },
+    {
+     "entryId": "fa.b1.pedarbozorg"
+    },
+    {
+     "entryId": "fa.v.grandmother"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-family-l1.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "خانواده‌ام بزرگ است: مادر، پدر، دو خواهر و یک برادر دارم."
+      }
+     ],
+     "translations": {
+      "tr": "Ailem büyük: annem, babam, iki kız kardeşim ve bir erkek kardeşim var."
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "پدربزرگ و مادربزرگم در روستا زندگی می‌کنند."
+      }
+     ],
+     "translations": {
+      "tr": "Dedem ve büyükannem köyde yaşıyor."
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "خواهرم متأهل است و دو بچه دارد."
+      }
+     ],
+     "translations": {
+      "tr": "Kız kardeşim evli, onun iki çocuğu var."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "مادر",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مادر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "تولد",
+       "lang": "fa",
+       "why": {
+        "tr": "'تولد' = doğum günü"
+       }
+      },
+      {
+       "id": "c",
+       "text": "همسر",
+       "lang": "fa",
+       "why": {
+        "tr": "'همسر' = eş (kadın)"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "مادر = anne"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "مادربزرگ",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مادربزرگ",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دوقلو",
+       "lang": "fa",
+       "why": {
+        "tr": "'دوقلو' = ikiz"
+       }
+      },
+      {
+       "id": "c",
+       "text": "عمه",
+       "lang": "fa",
+       "why": {
+        "tr": "'عمه' = hala"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "مادربزرگ = büyükanne"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "خانواده",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خانواده",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "عروس",
+       "lang": "fa",
+       "why": {
+        "tr": "'عروس' = gelin"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دایی",
+       "lang": "fa",
+       "why": {
+        "tr": "'دایی' = dayı"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "خانواده = aile"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "پسر",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'پسر' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "oğul",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kız (evlat)",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'دختر' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "amca",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'عمو' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "پسر = oğul"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "والدین",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'والدین' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "anne baba",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kız kardeş",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'خواهر' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kız (evlat)",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'دختر' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "والدین = anne baba"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "tr": "'anne baba' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "والدین",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سن",
+       "lang": "fa",
+       "why": {
+        "tr": "'سن' = yaş"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خواهر",
+       "lang": "fa",
+       "why": {
+        "tr": "'خواهر' = kız kardeş"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "والدین = anne baba"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "خانواده, مادر, پدر, والدین, خواهر, برادر",
+     "lang": "fa",
+     "translation": {
+      "tr": "aile, anne, baba, anne baba, kız kardeş, erkek kardeş"
+     }
+    },
+    {
+     "text": "پسر, دختر, بچه, نوزاد, پدربزرگ, مادربزرگ",
+     "lang": "fa",
+     "translation": {
+      "tr": "oğul, kız (evlat), çocuk, bebek, dede, büyükanne"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → Farsça"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'dede' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پدربزرگ",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پسر",
+       "lang": "fa",
+       "why": {
+        "tr": "'پسر' = oğul"
+       }
+      },
+      {
+       "id": "c",
+       "text": "والدین",
+       "lang": "fa",
+       "why": {
+        "tr": "'والدین' = anne baba"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "پدربزرگ = dede"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'erkek kardeş' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "برادر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دختر",
+       "lang": "fa",
+       "why": {
+        "tr": "'دختر' = kız (evlat)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تولد",
+       "lang": "fa",
+       "why": {
+        "tr": "'تولد' = doğum günü"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "برادر = erkek kardeş"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'kız kardeş' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خواهر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دایی",
+       "lang": "fa",
+       "why": {
+        "tr": "'دایی' = dayı"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پدر",
+       "lang": "fa",
+       "why": {
+        "tr": "'پدر' = baba"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "خواهر = kız kardeş"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Farsça → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "مادر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "anne",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "مادربزرگ",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "büyükanne",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "خانواده",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "aile",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "پسر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "oğul",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "والدین",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "anne baba",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "مادر = anne; مادربزرگ = büyükanne; خانواده = aile; پسر = oğul; والدین = anne baba"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "بچه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'بچه' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "çocuk",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "dede",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'پدربزرگ' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kız (evlat)",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'دختر' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "بچه = çocuk"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "نوزاد",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'نوزاد' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bebek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "dayı",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'دایی' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "erkek kardeş",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'برادر' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "نوزاد = bebek"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'baba' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پدر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "بچه",
+       "lang": "fa",
+       "why": {
+        "tr": "'بچه' = çocuk"
+       }
+      },
+      {
+       "id": "c",
+       "text": "همسایه",
+       "lang": "fa",
+       "why": {
+        "tr": "'همسایه' = komşu"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "پدر = baba"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'kız (evlat)' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دختر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سن",
+       "lang": "fa",
+       "why": {
+        "tr": "'سن' = yaş"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نوه",
+       "lang": "fa",
+       "why": {
+        "tr": "'نوه' = torun"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "دختر = kız (evlat)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: خانواده, مادر, پدر, والدین, خواهر, برادر, پسر, دختر, بچه, نوزاد, پدربزرگ, مادربزرگ"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

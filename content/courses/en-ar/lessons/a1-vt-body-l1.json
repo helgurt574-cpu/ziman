@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a1.vt-body.l1",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Body and health 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Arabic words about the body and health: جِسْم, رَأْس, شَعْر, وَجْه, عَيْن, أُذُن, أَنْف, فَم, سِنّ, لِسَان, رَقَبَة, كَتِف."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Arabic."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ar.a1.vt-jobs.l4"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.v.body",
+  "ar.a1.ras",
+  "ar.v.hair",
+  "ar.v.face",
+  "ar.v.eye",
+  "ar.v.ear",
+  "ar.v.nose",
+  "ar.v.mouth",
+  "ar.v.tooth",
+  "ar.v.tongue",
+  "ar.v.neck",
+  "ar.v.shoulder"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about the body and health. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.v.body"
+    },
+    {
+     "entryId": "ar.a1.ras"
+    },
+    {
+     "entryId": "ar.v.hair"
+    },
+    {
+     "entryId": "ar.v.face"
+    },
+    {
+     "entryId": "ar.v.eye"
+    },
+    {
+     "entryId": "ar.v.ear"
+    },
+    {
+     "entryId": "ar.v.nose"
+    },
+    {
+     "entryId": "ar.v.mouth"
+    },
+    {
+     "entryId": "ar.v.tooth"
+    },
+    {
+     "entryId": "ar.v.tongue"
+    },
+    {
+     "entryId": "ar.v.neck"
+    },
+    {
+     "entryId": "ar.v.shoulder"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-body-l1.s0",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "رَأْسِي يُؤْلِمُنِي، وَعِنْدِي حُمَّى أَيْضًا."
+      }
+     ],
+     "translations": {
+      "en": "I have a headache and a fever too."
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "اغْسِلْ يَدَيْكَ!"
+      }
+     ],
+     "translations": {
+      "en": "Wash your hands!"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.s2",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "عَيْنَا ابْنَتِي زَرْقَاوَانِ وَشَعْرُهَا أَشْقَرُ."
+      }
+     ],
+     "translations": {
+      "en": "My daughter's eyes are blue and her hair is blond."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "أَنْف",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَنْف",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "حُمَّى",
+       "lang": "ar",
+       "why": {
+        "en": "'حُمَّى' = fever"
+       }
+      },
+      {
+       "id": "c",
+       "text": "صَدْر",
+       "lang": "ar",
+       "why": {
+        "en": "'صَدْر' = chest"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "أَنْف = nose"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "فَم",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فَم",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مُسْتَشْفَى",
+       "lang": "ar",
+       "why": {
+        "en": "'مُسْتَشْفَى' = hospital"
+       }
+      },
+      {
+       "id": "c",
+       "text": "صَدْر",
+       "lang": "ar",
+       "why": {
+        "en": "'صَدْر' = chest"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "فَم = mouth"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "وَجْه",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "وَجْه",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ظَهْر",
+       "lang": "ar",
+       "why": {
+        "en": "'ظَهْر' = back (body)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دَوَاء",
+       "lang": "ar",
+       "why": {
+        "en": "'دَوَاء' = medicine"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "وَجْه = face"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "لِسَان",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'لِسَان' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "tongue",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "fever",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'حُمَّى'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "face",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'وَجْه'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "لِسَان = tongue"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "سِنّ",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'سِنّ' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "tooth",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "eye",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'عَيْن'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "mouth",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'فَم'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سِنّ = tooth"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'tooth' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سِنّ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "إِصْبَع",
+       "lang": "ar",
+       "why": {
+        "en": "'إِصْبَع' = finger"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ذِرَاع",
+       "lang": "ar",
+       "why": {
+        "en": "'ذِرَاع' = arm"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سِنّ = tooth"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "جِسْم, رَأْس, شَعْر, وَجْه, عَيْن, أُذُن",
+     "lang": "ar",
+     "translation": {
+      "en": "body, head, hair, face, eye, ear"
+     }
+    },
+    {
+     "text": "أَنْف, فَم, سِنّ, لِسَان, رَقَبَة, كَتِف",
+     "lang": "ar",
+     "translation": {
+      "en": "nose, mouth, tooth, tongue, neck, shoulder"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'body' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "جِسْم",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بَطْن",
+       "lang": "ar",
+       "why": {
+        "en": "'بَطْن' = belly, stomach"
+       }
+      },
+      {
+       "id": "c",
+       "text": "فَم",
+       "lang": "ar",
+       "why": {
+        "en": "'فَم' = mouth"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "جِسْم = body"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'head' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "رَأْس",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "فَم",
+       "lang": "ar",
+       "why": {
+        "en": "'فَم' = mouth"
+       }
+      },
+      {
+       "id": "c",
+       "text": "جِسْم",
+       "lang": "ar",
+       "why": {
+        "en": "'جِسْم' = body"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "رَأْس = head"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'neck' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "رَقَبَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ذِرَاع",
+       "lang": "ar",
+       "why": {
+        "en": "'ذِرَاع' = arm"
+       }
+      },
+      {
+       "id": "c",
+       "text": "صُدَاع",
+       "lang": "ar",
+       "why": {
+        "en": "'صُدَاع' = headache"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "رَقَبَة = neck"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "أَنْف",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "nose",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "فَم",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "mouth",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "وَجْه",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "face",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "لِسَان",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "tongue",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "سِنّ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "tooth",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "أَنْف = nose; فَم = mouth; وَجْه = face; لِسَان = tongue; سِنّ = tooth"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "شَعْر",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'شَعْر' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hair",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "arm",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ذِرَاع'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "hand",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'يَد'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "شَعْر = hair"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "أُذُن",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'أُذُن' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ear",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "leg",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'سَاق'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "finger",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'إِصْبَع'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "أُذُن = ear"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'eye' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عَيْن",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "حُمَّى",
+       "lang": "ar",
+       "why": {
+        "en": "'حُمَّى' = fever"
+       }
+      },
+      {
+       "id": "c",
+       "text": "رَقَبَة",
+       "lang": "ar",
+       "why": {
+        "en": "'رَقَبَة' = neck"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "عَيْن = eye"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'shoulder' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "كَتِف",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "عَيْن",
+       "lang": "ar",
+       "why": {
+        "en": "'عَيْن' = eye"
+       }
+      },
+      {
+       "id": "c",
+       "text": "رَأْس",
+       "lang": "ar",
+       "why": {
+        "en": "'رَأْس' = head"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "كَتِف = shoulder"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: جِسْم, رَأْس, شَعْر, وَجْه, عَيْن, أُذُن, أَنْف, فَم, سِنّ, لِسَان, رَقَبَة, كَتِف"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

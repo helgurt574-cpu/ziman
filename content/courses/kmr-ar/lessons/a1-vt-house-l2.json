@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-ar.a1.vt-house.l2",
+ "courseId": "kmr-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "kmr": "Mal û tişt 2"
+ },
+ "objective": {
+  "kmr": "Li ser mal û tiştan 12 peyvên erebî nas bike, guhdarî bike û binivîse: أَرْضِيَّة, دَرَج, مِفْتَاح, طَاوِلَة, كُرْسِيّ, سَرِير, أَرِيكَة, خِزَانَة, رَفّ, سَجَّادَة, مِصْبَاح, مِرْآة."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez wateya van peyvan dizanim."
+  },
+  {
+   "kmr": "Dema ez dibihîzim, ez peyvan nas dikim."
+  },
+  {
+   "kmr": "Ez dikarim peyvan bi erebî binivîsim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "kmr-ar.a1.vt-house.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.v.floor",
+  "ar.v.stairs",
+  "ar.a2.miftah",
+  "ar.v.table",
+  "ar.v.chair",
+  "ar.v.bed",
+  "ar.v.sofa",
+  "ar.v.cupboard-wardrobe",
+  "ar.v.shelf",
+  "ar.v.carpet",
+  "ar.v.lamp",
+  "ar.v.mirror"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû bi dengekî bilind dubare bike û li kartên dubarekirinê zêde bike."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Peyvên nû"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Di vê dersê de li ser mal û tiştan 12 peyv hene. Guh bide her peyvê û bi dengekî bilind dubare bike."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyv"
+   },
+   "words": [
+    {
+     "entryId": "ar.v.floor"
+    },
+    {
+     "entryId": "ar.v.stairs"
+    },
+    {
+     "entryId": "ar.a2.miftah"
+    },
+    {
+     "entryId": "ar.v.table"
+    },
+    {
+     "entryId": "ar.v.chair"
+    },
+    {
+     "entryId": "ar.v.bed"
+    },
+    {
+     "entryId": "ar.v.sofa"
+    },
+    {
+     "entryId": "ar.v.cupboard-wardrobe"
+    },
+    {
+     "entryId": "ar.v.shelf"
+    },
+    {
+     "entryId": "ar.v.carpet"
+    },
+    {
+     "entryId": "ar.v.lamp"
+    },
+    {
+     "entryId": "ar.v.mirror"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Hevokên mînak"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-house-l2.s0",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الْحَلِيبُ فِي الثَّلَّاجَةِ."
+      }
+     ],
+     "translations": {
+      "kmr": "Şîr di sarincê de ye."
+     }
+    },
+    {
+     "id": "a1-vt-house-l2.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "فِي غُرْفَةِ نَوْمِي سَرِيرٌ وَخِزَانَةٌ وَمِرْآةٌ."
+      }
+     ],
+     "translations": {
+      "kmr": "Di odeya min a razanê de textek, dolabek û neynikek hene."
+     }
+    },
+    {
+     "id": "a1-vt-house-l2.s2",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الْمَطْبَخُ نَظِيفٌ لَكِنَّ الْحَمَّامَ مُتَّسِخٌ."
+      }
+     ],
+     "translations": {
+      "kmr": "Metbex paqij e, lê serşok qirêj e."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-house-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "مِصْبَاح",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مِصْبَاح",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "حَمَّام",
+       "lang": "ar",
+       "why": {
+        "kmr": "'حَمَّام' = serşok"
+       }
+      },
+      {
+       "id": "c",
+       "text": "طَاوِلَة",
+       "lang": "ar",
+       "why": {
+        "kmr": "'طَاوِلَة' = mase"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "مِصْبَاح = lampa"
+     }
+    },
+    {
+     "id": "a1-vt-house-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "طَاوِلَة",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "طَاوِلَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "نَافِذَة",
+       "lang": "ar",
+       "why": {
+        "kmr": "'نَافِذَة' = pencere"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ثَلَّاجَة",
+       "lang": "ar",
+       "why": {
+        "kmr": "'ثَلَّاجَة' = sarinc"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "طَاوِلَة = mase"
+     }
+    },
+    {
+     "id": "a1-vt-house-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "مِرْآة",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مِرْآة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "سَقْف",
+       "lang": "ar",
+       "why": {
+        "kmr": "'سَقْف' = binban"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بَاب",
+       "lang": "ar",
+       "why": {
+        "kmr": "'بَاب' = derî"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "مِرْآة = neynik"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-house-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "مِفْتَاح",
+      "lang": "ar"
+     },
+     "prompt": {
+      "kmr": "'مِفْتَاح' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "mifte",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "perde",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'سِتَارَة' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ban",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'سَطْح' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "مِفْتَاح = mifte"
+     }
+    },
+    {
+     "id": "a1-vt-house-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "كُرْسِيّ",
+      "lang": "ar"
+     },
+     "prompt": {
+      "kmr": "'كُرْسِيّ' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kursî",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "apartman",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'عِمَارَة' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "perde",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'سِتَارَة' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "كُرْسِيّ = kursî"
+     }
+    },
+    {
+     "id": "a1-vt-house-l2.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "kmr": "'kursî' bi erebî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "كُرْسِيّ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بَيْت",
+       "lang": "ar",
+       "why": {
+        "kmr": "'بَيْت' = mal"
+       }
+      },
+      {
+       "id": "c",
+       "text": "غُرْفَةُ الْجُلُوس",
+       "lang": "ar",
+       "why": {
+        "kmr": "'غُرْفَةُ الْجُلُوس' = odeya rûniştinê"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "كُرْسِيّ = kursî"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Peyvan yek bi yek bi dengekî bilind bêje û xwe tomar bike."
+   },
+   "prompts": [
+    {
+     "text": "أَرْضِيَّة, دَرَج, مِفْتَاح, طَاوِلَة, كُرْسِيّ, سَرِير",
+     "lang": "ar",
+     "translation": {
+      "kmr": "erd, pêlekan, mifte, mase, kursî, text"
+     }
+    },
+    {
+     "text": "أَرِيكَة, خِزَانَة, رَفّ, سَجَّادَة, مِصْبَاح, مِرْآة",
+     "lang": "ar",
+     "translation": {
+      "kmr": "qenepe, dolab, ref, xalî, lampa, neynik"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Kurmancî → erebî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-house-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'erd' bi erebî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَرْضِيَّة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "خِزَانَة",
+       "lang": "ar",
+       "why": {
+        "kmr": "'خِزَانَة' = dolab"
+       }
+      },
+      {
+       "id": "c",
+       "text": "جِدَار",
+       "lang": "ar",
+       "why": {
+        "kmr": "'جِدَار' = dîwar"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "أَرْضِيَّة = erd"
+     }
+    },
+    {
+     "id": "a1-vt-house-l2.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'ref' bi erebî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "رَفّ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "سِتَارَة",
+       "lang": "ar",
+       "why": {
+        "kmr": "'سِتَارَة' = perde"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خِزَانَة",
+       "lang": "ar",
+       "why": {
+        "kmr": "'خِزَانَة' = dolab"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "رَفّ = ref"
+     }
+    },
+    {
+     "id": "a1-vt-house-l2.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'qenepe' bi erebî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَرِيكَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "فُرْن",
+       "lang": "ar",
+       "why": {
+        "kmr": "'فُرْن' = firne"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خِزَانَة",
+       "lang": "ar",
+       "why": {
+        "kmr": "'خِزَانَة' = dolab"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "أَرِيكَة = qenepe"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "erebî → kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-house-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "مِصْبَاح",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "lampa",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "طَاوِلَة",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "mase",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "مِرْآة",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "neynik",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "مِفْتَاح",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "mifte",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "كُرْسِيّ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "kursî",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "مِصْبَاح = lampa; طَاوِلَة = mase; مِرْآة = neynik; مِفْتَاح = mifte; كُرْسِيّ = kursî"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-house-l2.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "سَجَّادَة",
+      "lang": "ar"
+     },
+     "prompt": {
+      "kmr": "'سَجَّادَة' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "xalî",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "qenepe",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'أَرِيكَة' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "destavxane",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'مِرْحَاض' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "سَجَّادَة = xalî"
+     }
+    },
+    {
+     "id": "a1-vt-house-l2.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "دَرَج",
+      "lang": "ar"
+     },
+     "prompt": {
+      "kmr": "'دَرَج' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "pêlekan",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "metbex",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'مَطْبَخ' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "makîneya cilşûştinê",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'غَسَّالَة' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "دَرَج = pêlekan"
+     }
+    },
+    {
+     "id": "a1-vt-house-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'text' bi erebî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سَرِير",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بَاب",
+       "lang": "ar",
+       "why": {
+        "kmr": "'بَاب' = derî"
+       }
+      },
+      {
+       "id": "c",
+       "text": "شُرْفَة",
+       "lang": "ar",
+       "why": {
+        "kmr": "'شُرْفَة' = balkon"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "سَرِير = text"
+     }
+    },
+    {
+     "id": "a1-vt-house-l2.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'dolab' bi erebî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خِزَانَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "سِتَارَة",
+       "lang": "ar",
+       "why": {
+        "kmr": "'سِتَارَة' = perde"
+       }
+      },
+      {
+       "id": "c",
+       "text": "غُرْفَة",
+       "lang": "ar",
+       "why": {
+        "kmr": "'غُرْفَة' = ode"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "خِزَانَة = dolab"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû: أَرْضِيَّة, دَرَج, مِفْتَاح, طَاوِلَة, كُرْسِيّ, سَرِير, أَرِيكَة, خِزَانَة, رَفّ, سَجَّادَة, مِصْبَاح, مِرْآة"
+    },
+    {
+     "kmr": "Bi kartên dubarekirinê re berdewam bike."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Dersa peyvan ji lîsteyên mijaran (scripts/vocab) hatiye çêkirin; wate û hevok divê ji aliyê axêverekî zimanê dayikê ve werin kontrolkirin."
+ }
+}

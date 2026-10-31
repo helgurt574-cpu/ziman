@@ -1,0 +1,802 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.vt-transport.l1",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Ulaşım ve yollar 1"
+ },
+ "objective": {
+  "tr": "Ulaşım ve yollar konusunda 12 İngilizce kelimeyi tanımak, dinlemek ve yazmak: car, bus, train, plane, ship, bicycle, motorbike, taxi, metro, underground, stop, airport, port, harbour."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri İngilizce yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-en.a1.vt-time.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.a1.car",
+  "en.bus",
+  "en.a1.train",
+  "en.v.plane",
+  "en.ship",
+  "en.v.bicycle",
+  "en.v.motorbike",
+  "en.a1.taxi",
+  "en.v.metro-underground",
+  "en.v.stop-bus-stop",
+  "en.v.airport",
+  "en.v.port-harbour"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Ulaşım ve yollar» konusundan 12 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.a1.car"
+    },
+    {
+     "entryId": "en.bus"
+    },
+    {
+     "entryId": "en.a1.train"
+    },
+    {
+     "entryId": "en.v.plane"
+    },
+    {
+     "entryId": "en.ship"
+    },
+    {
+     "entryId": "en.v.bicycle"
+    },
+    {
+     "entryId": "en.v.motorbike"
+    },
+    {
+     "entryId": "en.a1.taxi"
+    },
+    {
+     "entryId": "en.v.metro-underground"
+    },
+    {
+     "entryId": "en.v.stop-bus-stop"
+    },
+    {
+     "entryId": "en.v.airport"
+    },
+    {
+     "entryId": "en.v.port-harbour"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-transport-l1.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Every day I go to work by bus."
+      }
+     ],
+     "translations": {
+      "tr": "Her gün otobüsle işe gidiyorum."
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "How can I get to the airport? — By taxi."
+      }
+     ],
+     "translations": {
+      "tr": "Havalimanına nasıl gidebilirim? — Taksiyle."
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Go straight on, then turn right."
+      }
+     ],
+     "translations": {
+      "tr": "Düz git, sonra sağa dön."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "stop",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "stop",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "traffic",
+       "lang": "en",
+       "why": {
+        "tr": "'traffic' = trafik"
+       }
+      },
+      {
+       "id": "c",
+       "text": "car",
+       "lang": "en",
+       "why": {
+        "tr": "'car' = araba"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "stop = durak"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "car",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "car",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "passenger",
+       "lang": "en",
+       "why": {
+        "tr": "'passenger' = yolcu"
+       }
+      },
+      {
+       "id": "c",
+       "text": "bicycle",
+       "lang": "en",
+       "why": {
+        "tr": "'bicycle' = bisiklet"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "car = araba"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "ship",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ship",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "petrol",
+       "lang": "en",
+       "why": {
+        "tr": "'petrol' = benzin"
+       }
+      },
+      {
+       "id": "c",
+       "text": "port, harbour",
+       "lang": "en",
+       "why": {
+        "tr": "'port, harbour' = liman"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "ship = gemi"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "metro, underground",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'metro, underground' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "metro",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yol",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'road, way' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "otobüs",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'bus' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "metro, underground = metro"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "bus",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'bus' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "otobüs",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kaza",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'accident' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "araba",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'car' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "bus = otobüs"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'otobüs'"
+     },
+     "stimulus": {
+      "text": "otobüs",
+      "lang": "tr"
+     },
+     "answers": [
+      "bus"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "tr": "bus = otobüs"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "car, bus, train, plane, ship, bicycle",
+     "lang": "en",
+     "translation": {
+      "tr": "araba, otobüs, tren, uçak, gemi, bisiklet"
+     }
+    },
+    {
+     "text": "motorbike, taxi, metro, underground, stop, airport, port, harbour",
+     "lang": "en",
+     "translation": {
+      "tr": "motosiklet, taksi, metro, durak, havalimanı, liman"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → İngilizce"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'uçak' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "plane",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "driver",
+       "lang": "en",
+       "why": {
+        "tr": "'driver' = şoför"
+       }
+      },
+      {
+       "id": "c",
+       "text": "train",
+       "lang": "en",
+       "why": {
+        "tr": "'train' = tren"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "plane = uçak"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'tren' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "train",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "bridge",
+       "lang": "en",
+       "why": {
+        "tr": "'bridge' = köprü"
+       }
+      },
+      {
+       "id": "c",
+       "text": "stop",
+       "lang": "en",
+       "why": {
+        "tr": "'stop' = durak"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "train = tren"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'bisiklet' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bicycle",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "passenger",
+       "lang": "en",
+       "why": {
+        "tr": "'passenger' = yolcu"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ship",
+       "lang": "en",
+       "why": {
+        "tr": "'ship' = gemi"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "bicycle = bisiklet"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizce → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "stop",
+        "lang": "en"
+       },
+       "right": {
+        "text": "durak",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "car",
+        "lang": "en"
+       },
+       "right": {
+        "text": "araba",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "ship",
+        "lang": "en"
+       },
+       "right": {
+        "text": "gemi",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "metro, underground",
+        "lang": "en"
+       },
+       "right": {
+        "text": "metro",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "bus",
+        "lang": "en"
+       },
+       "right": {
+        "text": "otobüs",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "stop = durak; car = araba; ship = gemi; metro, underground = metro; bus = otobüs"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "airport",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'airport' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "havalimanı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "bisiklet",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'bicycle' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "liman",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'port, harbour' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "airport = havalimanı"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "motorbike",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'motorbike' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "motosiklet",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yol",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'road, way' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "bilet",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'ticket' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "motorbike = motosiklet"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'taksi' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "taxi",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "port, harbour",
+       "lang": "en",
+       "why": {
+        "tr": "'port, harbour' = liman"
+       }
+      },
+      {
+       "id": "c",
+       "text": "road, way",
+       "lang": "en",
+       "why": {
+        "tr": "'road, way' = yol"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "taxi = taksi"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'liman' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "port, harbour",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "stop",
+       "lang": "en",
+       "why": {
+        "tr": "'stop' = durak"
+       }
+      },
+      {
+       "id": "c",
+       "text": "taxi",
+       "lang": "en",
+       "why": {
+        "tr": "'taxi' = taksi"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "port, harbour = liman"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: car, bus, train, plane, ship, bicycle, motorbike, taxi, metro, underground, stop, airport, port, harbour"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

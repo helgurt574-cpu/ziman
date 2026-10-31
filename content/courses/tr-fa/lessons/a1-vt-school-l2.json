@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-fa.a1.vt-school.l2",
+ "courseId": "tr-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Okul ve ders 2"
+ },
+ "objective": {
+  "tr": "Okul ve ders konusunda 12 Farsça kelimeyi tanımak, dinlemek ve yazmak: امتحان, تکلیف, نمره, کلمه, جمله, زبان, حرف, صفحه, ریاضی, تاریخ, جغرافیا, علوم."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri Farsça yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-fa.a1.vt-school.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.b1.emtehan",
+  "fa.v.homework",
+  "fa.ls.grade",
+  "fa.ls.word",
+  "fa.ls.sentence",
+  "fa.ls.language",
+  "fa.v.letter-of-the-alphabet",
+  "fa.v.page",
+  "fa.v.mathematics",
+  "fa.ls.history",
+  "fa.v.geography",
+  "fa.v.science"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Okul ve ders» konusundan 12 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "fa.b1.emtehan"
+    },
+    {
+     "entryId": "fa.v.homework"
+    },
+    {
+     "entryId": "fa.ls.grade"
+    },
+    {
+     "entryId": "fa.ls.word"
+    },
+    {
+     "entryId": "fa.ls.sentence"
+    },
+    {
+     "entryId": "fa.ls.language"
+    },
+    {
+     "entryId": "fa.v.letter-of-the-alphabet"
+    },
+    {
+     "entryId": "fa.v.page"
+    },
+    {
+     "entryId": "fa.v.mathematics"
+    },
+    {
+     "entryId": "fa.ls.history"
+    },
+    {
+     "entryId": "fa.v.geography"
+    },
+    {
+     "entryId": "fa.v.science"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-school-l2.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "کتاب‌هایتان را باز کنید و به صفحهٔ دوازده نگاه کنید."
+      }
+     ],
+     "translations": {
+      "tr": "Kitaplarınızı açın, on ikinci sayfaya bakın."
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این کلمه را نفهمیدم، می‌شود تکرار کنید؟"
+      }
+     ],
+     "translations": {
+      "tr": "Bu kelimeyi anlamadım, tekrar eder misiniz?"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "تکلیفم آسان نبود، خیلی سخت بود."
+      }
+     ],
+     "translations": {
+      "tr": "Ödevim kolay değildi, çok zordu."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "حرف",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "حرف",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "مداد",
+       "lang": "fa",
+       "why": {
+        "tr": "'مداد' = kurşun kalem"
+       }
+      },
+      {
+       "id": "c",
+       "text": "صفحه",
+       "lang": "fa",
+       "why": {
+        "tr": "'صفحه' = sayfa"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "حرف = harf"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "کلمه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کلمه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "زبان",
+       "lang": "fa",
+       "why": {
+        "tr": "'زبان' = dil"
+       }
+      },
+      {
+       "id": "c",
+       "text": "جغرافیا",
+       "lang": "fa",
+       "why": {
+        "tr": "'جغرافیا' = coğrafya"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "کلمه = kelime"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "جغرافیا",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "جغرافیا",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "مداد",
+       "lang": "fa",
+       "why": {
+        "tr": "'مداد' = kurşun kalem"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سؤال",
+       "lang": "fa",
+       "why": {
+        "tr": "'سؤال' = soru"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "جغرافیا = coğrafya"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "نمره",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'نمره' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "not",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yanlış",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'غلط' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "matematik",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'ریاضی' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "نمره = not"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "تکلیف",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'تکلیف' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ödev",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "tahta",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'تخته' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "defter",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'دفتر' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "تکلیف = ödev"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "tr": "'ödev' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تکلیف",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "درس",
+       "lang": "fa",
+       "why": {
+        "tr": "'درس' = ders"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نمره",
+       "lang": "fa",
+       "why": {
+        "tr": "'نمره' = not"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "تکلیف = ödev"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "امتحان, تکلیف, نمره, کلمه, جمله, زبان",
+     "lang": "fa",
+     "translation": {
+      "tr": "sınav, ödev, not, kelime, cümle, dil"
+     }
+    },
+    {
+     "text": "حرف, صفحه, ریاضی, تاریخ, جغرافیا, علوم",
+     "lang": "fa",
+     "translation": {
+      "tr": "harf, sayfa, matematik, tarih (ders), coğrafya, fen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → Farsça"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'fen' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "علوم",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ریاضی",
+       "lang": "fa",
+       "why": {
+        "tr": "'ریاضی' = matematik"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تاریخ",
+       "lang": "fa",
+       "why": {
+        "tr": "'تاریخ' = tarih (ders)"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "علوم = fen"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'tarih (ders)' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تاریخ",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دفتر",
+       "lang": "fa",
+       "why": {
+        "tr": "'دفتر' = defter"
+       }
+      },
+      {
+       "id": "c",
+       "text": "علوم",
+       "lang": "fa",
+       "why": {
+        "tr": "'علوم' = fen"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "تاریخ = tarih (ders)"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'matematik' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ریاضی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "حرف",
+       "lang": "fa",
+       "why": {
+        "tr": "'حرف' = harf"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نمره",
+       "lang": "fa",
+       "why": {
+        "tr": "'نمره' = not"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "ریاضی = matematik"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Farsça → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "حرف",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "harf",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "کلمه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "kelime",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "جغرافیا",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "coğrafya",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "نمره",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "not",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "تکلیف",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "ödev",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "حرف = harf; کلمه = kelime; جغرافیا = coğrafya; نمره = not; تکلیف = ödev"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l2.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "امتحان",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'امتحان' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sınav",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "cetvel",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'خط‌کش' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "okul",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'مدرسه' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "امتحان = sınav"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "زبان",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'زبان' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dil",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "coğrafya",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'جغرافیا' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "yanlış",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'غلط' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "زبان = dil"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'cümle' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "جمله",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "تکلیف",
+       "lang": "fa",
+       "why": {
+        "tr": "'تکلیف' = ödev"
+       }
+      },
+      {
+       "id": "c",
+       "text": "قلم",
+       "lang": "fa",
+       "why": {
+        "tr": "'قلم' = kalem"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "جمله = cümle"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'sayfa' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صفحه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "مداد",
+       "lang": "fa",
+       "why": {
+        "tr": "'مداد' = kurşun kalem"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تاریخ",
+       "lang": "fa",
+       "why": {
+        "tr": "'تاریخ' = tarih (ders)"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "صفحه = sayfa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: امتحان, تکلیف, نمره, کلمه, جمله, زبان, حرف, صفحه, ریاضی, تاریخ, جغرافیا, علوم"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

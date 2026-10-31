@@ -1,0 +1,814 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.vt-weather.l1",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Hava ve mevsimler 1"
+ },
+ "objective": {
+  "tr": "Hava ve mevsimler konusunda 12 İngilizce kelimeyi tanımak, dinlemek ve yazmak: weather, sun, rain, snow, wind, cloud, storm, fog, ice, sky, moon, star."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri İngilizce yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-en.a1.vt-clothes.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.a1.weather",
+  "en.sun",
+  "en.a2.rain",
+  "en.a1.snow",
+  "en.v.wind",
+  "en.v.cloud",
+  "en.v.storm",
+  "en.v.fog",
+  "en.v.ice",
+  "en.v.sky",
+  "en.v.moon",
+  "en.v.star"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Hava ve mevsimler» konusundan 12 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.a1.weather"
+    },
+    {
+     "entryId": "en.sun"
+    },
+    {
+     "entryId": "en.a2.rain"
+    },
+    {
+     "entryId": "en.a1.snow"
+    },
+    {
+     "entryId": "en.v.wind"
+    },
+    {
+     "entryId": "en.v.cloud"
+    },
+    {
+     "entryId": "en.v.storm"
+    },
+    {
+     "entryId": "en.v.fog"
+    },
+    {
+     "entryId": "en.v.ice"
+    },
+    {
+     "entryId": "en.v.sky"
+    },
+    {
+     "entryId": "en.v.moon"
+    },
+    {
+     "entryId": "en.v.star"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-weather-l1.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "What's the weather like today? — Hot; there are no clouds in the sky."
+      }
+     ],
+     "translations": {
+      "tr": "Bugün hava nasıl? — Sıcak, gökyüzünde hiç bulut yok."
+     }
+    },
+    {
+     "id": "a1-vt-weather-l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "It's raining; take your umbrella."
+      }
+     ],
+     "translations": {
+      "tr": "Yağmur yağıyor, şemsiyeni al."
+     }
+    },
+    {
+     "id": "a1-vt-weather-l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "In winter it snows a lot here."
+      }
+     ],
+     "translations": {
+      "tr": "Kışın burada çok kar yağar."
+     }
+    },
+    {
+     "id": "a1-vt-weather-l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My favourite season is spring."
+      }
+     ],
+     "translations": {
+      "tr": "En sevdiğim mevsim ilkbahar."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-weather-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "cloud",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cloud",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "summer",
+       "lang": "en",
+       "why": {
+        "tr": "'summer' = yaz"
+       }
+      },
+      {
+       "id": "c",
+       "text": "rain",
+       "lang": "en",
+       "why": {
+        "tr": "'rain' = yağmur"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "cloud = bulut"
+     }
+    },
+    {
+     "id": "a1-vt-weather-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "sun",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sun",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "ice",
+       "lang": "en",
+       "why": {
+        "tr": "'ice' = buz"
+       }
+      },
+      {
+       "id": "c",
+       "text": "autumn",
+       "lang": "en",
+       "why": {
+        "tr": "'autumn' = sonbahar"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "sun = güneş"
+     }
+    },
+    {
+     "id": "a1-vt-weather-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "moon",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "moon",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "sky",
+       "lang": "en",
+       "why": {
+        "tr": "'sky' = gökyüzü"
+       }
+      },
+      {
+       "id": "c",
+       "text": "wind",
+       "lang": "en",
+       "why": {
+        "tr": "'wind' = rüzgâr"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "moon = ay (gökteki)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-weather-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "ice",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'ice' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "buz",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yıldız",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'star' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "güneş",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'sun' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "ice = buz"
+     }
+    },
+    {
+     "id": "a1-vt-weather-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "storm",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'storm' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "fırtına",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "güneş",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'sun' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kış",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'winter' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "storm = fırtına"
+     }
+    },
+    {
+     "id": "a1-vt-weather-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'fırtına'"
+     },
+     "stimulus": {
+      "text": "fırtına",
+      "lang": "tr"
+     },
+     "answers": [
+      "storm"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "tr": "storm = fırtına"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "weather, sun, rain, snow, wind, cloud",
+     "lang": "en",
+     "translation": {
+      "tr": "hava, güneş, yağmur, kar, rüzgâr, bulut"
+     }
+    },
+    {
+     "text": "storm, fog, ice, sky, moon, star",
+     "lang": "en",
+     "translation": {
+      "tr": "fırtına, sis, buz, gökyüzü, ay (gökteki), yıldız"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → İngilizce"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-weather-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'sis' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "fog",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "sun",
+       "lang": "en",
+       "why": {
+        "tr": "'sun' = güneş"
+       }
+      },
+      {
+       "id": "c",
+       "text": "weather",
+       "lang": "en",
+       "why": {
+        "tr": "'weather' = hava"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "fog = sis"
+     }
+    },
+    {
+     "id": "a1-vt-weather-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'yağmur' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "rain",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "sky",
+       "lang": "en",
+       "why": {
+        "tr": "'sky' = gökyüzü"
+       }
+      },
+      {
+       "id": "c",
+       "text": "snow",
+       "lang": "en",
+       "why": {
+        "tr": "'snow' = kar"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "rain = yağmur"
+     }
+    },
+    {
+     "id": "a1-vt-weather-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'yıldız' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "star",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "storm",
+       "lang": "en",
+       "why": {
+        "tr": "'storm' = fırtına"
+       }
+      },
+      {
+       "id": "c",
+       "text": "degree",
+       "lang": "en",
+       "why": {
+        "tr": "'degree' = derece"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "star = yıldız"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizce → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-weather-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "cloud",
+        "lang": "en"
+       },
+       "right": {
+        "text": "bulut",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "sun",
+        "lang": "en"
+       },
+       "right": {
+        "text": "güneş",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "moon",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ay (gökteki)",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "ice",
+        "lang": "en"
+       },
+       "right": {
+        "text": "buz",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "storm",
+        "lang": "en"
+       },
+       "right": {
+        "text": "fırtına",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "cloud = bulut; sun = güneş; moon = ay (gökteki); ice = buz; storm = fırtına"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-weather-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "snow",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'snow' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kar",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yağmur",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'rain' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "bulut",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'cloud' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "snow = kar"
+     }
+    },
+    {
+     "id": "a1-vt-weather-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "weather",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'weather' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hava",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "rüzgâr",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'wind' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "sonbahar",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'autumn' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "weather = hava"
+     }
+    },
+    {
+     "id": "a1-vt-weather-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'gökyüzü' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sky",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "summer",
+       "lang": "en",
+       "why": {
+        "tr": "'summer' = yaz"
+       }
+      },
+      {
+       "id": "c",
+       "text": "cloud",
+       "lang": "en",
+       "why": {
+        "tr": "'cloud' = bulut"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "sky = gökyüzü"
+     }
+    },
+    {
+     "id": "a1-vt-weather-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'rüzgâr' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "wind",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "moon",
+       "lang": "en",
+       "why": {
+        "tr": "'moon' = ay (gökteki)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "season",
+       "lang": "en",
+       "why": {
+        "tr": "'season' = mevsim"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "wind = rüzgâr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: weather, sun, rain, snow, wind, cloud, storm, fog, ice, sky, moon, star"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

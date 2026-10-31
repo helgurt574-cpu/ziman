@@ -1,0 +1,818 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-ar.a1.vt-school.l3",
+ "courseId": "fa-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "fa": "مدرسه و درس 3"
+ },
+ "objective": {
+  "fa": "شناختن، شنیدن و نوشتن 14 واژهٔ عربی دربارهٔ مدرسه و درس: رَسْم, مُوسِيقَى, جَامِعَة, قَرَأَ, كَتَبَ, تَعَلَّمَ, عَلَّمَ, فَهِمَ, سَأَلَ, كَرَّرَ, سَهْل, صَعْب, صَحِيح, خَطَأ."
+ },
+ "outcomes": [
+  {
+   "fa": "معنی این واژه‌ها را می‌دانم."
+  },
+  {
+   "fa": "وقتی واژه‌ها را می‌شنوم آن‌ها را می‌شناسم."
+  },
+  {
+   "fa": "می‌توانم واژه‌ها را به عربی بنویسم."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "fa-ar.a1.vt-school.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.b1.rasm",
+  "ar.a1.musiqa",
+  "ar.b1.jamia",
+  "ar.v.to-read",
+  "ar.v.to-write",
+  "ar.v.to-learn",
+  "ar.v.to-teach",
+  "ar.v.to-understand",
+  "ar.b1.saala",
+  "ar.v.to-repeat",
+  "ar.v.easy",
+  "ar.b1.sab",
+  "ar.b1.sahih",
+  "ar.v.wrong"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های قبل"
+   },
+   "points": [
+    {
+     "fa": "واژه‌های تازه را بلند تکرار کن و به کارت‌های مرور اضافه کن."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "واژه‌های تازه"
+   },
+   "paragraphs": [
+    {
+     "fa": "در این درس 14 واژه دربارهٔ مدرسه و درس هست. به هر واژه گوش کن و بلند تکرارش کن."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌ها"
+   },
+   "words": [
+    {
+     "entryId": "ar.b1.rasm"
+    },
+    {
+     "entryId": "ar.a1.musiqa"
+    },
+    {
+     "entryId": "ar.b1.jamia"
+    },
+    {
+     "entryId": "ar.v.to-read"
+    },
+    {
+     "entryId": "ar.v.to-write"
+    },
+    {
+     "entryId": "ar.v.to-learn"
+    },
+    {
+     "entryId": "ar.v.to-teach"
+    },
+    {
+     "entryId": "ar.v.to-understand"
+    },
+    {
+     "entryId": "ar.b1.saala"
+    },
+    {
+     "entryId": "ar.v.to-repeat"
+    },
+    {
+     "entryId": "ar.v.easy"
+    },
+    {
+     "entryId": "ar.b1.sab"
+    },
+    {
+     "entryId": "ar.b1.sahih"
+    },
+    {
+     "entryId": "ar.v.wrong"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "جمله‌های نمونه"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-school-l3.s0",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "لَيْسَ عِنْدِي قَلَمٌ، هَلْ تُعْطِينِي قَلَمَ رَصَاصٍ؟"
+      }
+     ],
+     "translations": {
+      "fa": "خودکار ندارم؛ می‌شود یک مداد به من بدهی؟"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَخِي يَدْرُسُ التَّارِيخَ فِي الْجَامِعَةِ."
+      }
+     ],
+     "translations": {
+      "fa": "برادرم در دانشگاه تاریخ می‌خواند."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام واژه؟"
+     },
+     "audio": {
+      "text": "صَحِيح",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صَحِيح",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "سَهْل",
+       "lang": "ar",
+       "why": {
+        "fa": "«سَهْل» = آسان"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خَطَأ",
+       "lang": "ar",
+       "why": {
+        "fa": "«خَطَأ» = غلط"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "صَحِيح = درست"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام واژه؟"
+     },
+     "audio": {
+      "text": "صَعْب",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صَعْب",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "سَهْل",
+       "lang": "ar",
+       "why": {
+        "fa": "«سَهْل» = آسان"
+       }
+      },
+      {
+       "id": "c",
+       "text": "صَحِيح",
+       "lang": "ar",
+       "why": {
+        "fa": "«صَحِيح» = درست"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "صَعْب = سخت"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام واژه؟"
+     },
+     "audio": {
+      "text": "فَهِمَ",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فَهِمَ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "عَلَّمَ",
+       "lang": "ar",
+       "why": {
+        "fa": "«عَلَّمَ» = یاد دادن"
+       }
+      },
+      {
+       "id": "c",
+       "text": "كَتَبَ",
+       "lang": "ar",
+       "why": {
+        "fa": "«كَتَبَ» = نوشتن"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "فَهِمَ = فهمیدن"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "قَرَأَ",
+      "lang": "ar"
+     },
+     "prompt": {
+      "fa": "«قَرَأَ» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خواندن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "فهمیدن",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «فَهِمَ» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "تکرار کردن",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «كَرَّرَ» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "قَرَأَ = خواندن"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "سَهْل",
+      "lang": "ar"
+     },
+     "prompt": {
+      "fa": "«سَهْل» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "آسان",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "غلط",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «خَطَأ» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "درست",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «صَحِيح» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "سَهْل = آسان"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "fa": "«آسان» به عربی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سَهْل",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "صَعْب",
+       "lang": "ar",
+       "why": {
+        "fa": "«صَعْب» = سخت"
+       }
+      },
+      {
+       "id": "c",
+       "text": "صَحِيح",
+       "lang": "ar",
+       "why": {
+        "fa": "«صَحِيح» = درست"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "سَهْل = آسان"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "صحبت کردن"
+   },
+   "intro": {
+    "fa": "واژه‌ها را یکی‌یکی بلند بگو و صدایت را ضبط کن."
+   },
+   "prompts": [
+    {
+     "text": "رَسْم, مُوسِيقَى, جَامِعَة, قَرَأَ, كَتَبَ, تَعَلَّمَ",
+     "lang": "ar",
+     "translation": {
+      "fa": "نقاشی, موسیقی, دانشگاه, خواندن, نوشتن, یاد گرفتن"
+     }
+    },
+    {
+     "text": "عَلَّمَ, فَهِمَ, سَأَلَ, كَرَّرَ, سَهْل, صَعْب",
+     "lang": "ar",
+     "translation": {
+      "fa": "یاد دادن, فهمیدن, پرسیدن, تکرار کردن, آسان, سخت"
+     }
+    },
+    {
+     "text": "صَحِيح, خَطَأ",
+     "lang": "ar",
+     "translation": {
+      "fa": "درست, غلط"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "فارسی ← عربی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«موسیقی» به عربی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مُوسِيقَى",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "وَاجِب مَنْزِلِيّ",
+       "lang": "ar",
+       "why": {
+        "fa": "«وَاجِب مَنْزِلِيّ» = تکلیف"
+       }
+      },
+      {
+       "id": "c",
+       "text": "قَلَم",
+       "lang": "ar",
+       "why": {
+        "fa": "«قَلَم» = قلم"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "مُوسِيقَى = موسیقی"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«پرسیدن» به عربی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سَأَلَ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "فَهِمَ",
+       "lang": "ar",
+       "why": {
+        "fa": "«فَهِمَ» = فهمیدن"
+       }
+      },
+      {
+       "id": "c",
+       "text": "قَرَأَ",
+       "lang": "ar",
+       "why": {
+        "fa": "«قَرَأَ» = خواندن"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "سَأَلَ = پرسیدن"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«یاد گرفتن» به عربی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تَعَلَّمَ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "كَتَبَ",
+       "lang": "ar",
+       "why": {
+        "fa": "«كَتَبَ» = نوشتن"
+       }
+      },
+      {
+       "id": "c",
+       "text": "قَرَأَ",
+       "lang": "ar",
+       "why": {
+        "fa": "«قَرَأَ» = خواندن"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "تَعَلَّمَ = یاد گرفتن"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "عربی ← فارسی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جفت کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "صَحِيح",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "درست",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "صَعْب",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "سخت",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "فَهِمَ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "فهمیدن",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "قَرَأَ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "خواندن",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "سَهْل",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "آسان",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "صَحِيح = درست; صَعْب = سخت; فَهِمَ = فهمیدن; قَرَأَ = خواندن; سَهْل = آسان"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l3.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "كَتَبَ",
+      "lang": "ar"
+     },
+     "prompt": {
+      "fa": "«كَتَبَ» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نوشتن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "خواندن",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «قَرَأَ» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "پرسیدن",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «سَأَلَ» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "كَتَبَ = نوشتن"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "خَطَأ",
+      "lang": "ar"
+     },
+     "prompt": {
+      "fa": "«خَطَأ» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "غلط",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سخت",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «صَعْب» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "آسان",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «سَهْل» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "خَطَأ = غلط"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "«تکرار کردن» به عربی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "كَرَّرَ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "فَهِمَ",
+       "lang": "ar",
+       "why": {
+        "fa": "«فَهِمَ» = فهمیدن"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سَأَلَ",
+       "lang": "ar",
+       "why": {
+        "fa": "«سَأَلَ» = پرسیدن"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "كَرَّرَ = تکرار کردن"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "«یاد دادن» به عربی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عَلَّمَ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "تَعَلَّمَ",
+       "lang": "ar",
+       "why": {
+        "fa": "«تَعَلَّمَ» = یاد گرفتن"
+       }
+      },
+      {
+       "id": "c",
+       "text": "كَرَّرَ",
+       "lang": "ar",
+       "why": {
+        "fa": "«كَرَّرَ» = تکرار کردن"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "عَلَّمَ = یاد دادن"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "واژه‌های تازه: رَسْم, مُوسِيقَى, جَامِعَة, قَرَأَ, كَتَبَ, تَعَلَّمَ, عَلَّمَ, فَهِمَ, سَأَلَ, كَرَّرَ, سَهْل, صَعْب, صَحِيح, خَطَأ"
+    },
+    {
+     "fa": "تمرین را با کارت‌های مرور ادامه بده."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "درس واژه از فهرست‌های موضوعی (scripts/vocab) ساخته شده است؛ معنی‌ها و جمله‌ها باید به‌دست گویشور بومی بازبینی شوند."
+ }
+}

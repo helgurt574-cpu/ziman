@@ -1,0 +1,801 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.vt-food.l3",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Yiyecek ve içecekler 3"
+ },
+ "objective": {
+  "tr": "Yiyecek ve içecekler konusunda 13 İngilizce kelimeyi tanımak, dinlemek ve yazmak: juice, breakfast, lunch, dinner, restaurant, waiter, hungry, full, thirsty, delicious, tasty, sweet, sour, salty."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri İngilizce yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-en.a1.vt-food.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.v.juice",
+  "en.v.breakfast",
+  "en.v.lunch",
+  "en.v.dinner",
+  "en.v.restaurant",
+  "en.v.waiter",
+  "en.hungry",
+  "en.v.full-after-eating",
+  "en.thirsty",
+  "en.v.delicious-tasty",
+  "en.v.sweet",
+  "en.v.sour",
+  "en.v.salty"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Yiyecek ve içecekler» konusundan 13 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.v.juice"
+    },
+    {
+     "entryId": "en.v.breakfast"
+    },
+    {
+     "entryId": "en.v.lunch"
+    },
+    {
+     "entryId": "en.v.dinner"
+    },
+    {
+     "entryId": "en.v.restaurant"
+    },
+    {
+     "entryId": "en.v.waiter"
+    },
+    {
+     "entryId": "en.hungry"
+    },
+    {
+     "entryId": "en.v.full-after-eating"
+    },
+    {
+     "entryId": "en.thirsty"
+    },
+    {
+     "entryId": "en.v.delicious-tasty"
+    },
+    {
+     "entryId": "en.v.sweet"
+    },
+    {
+     "entryId": "en.v.sour"
+    },
+    {
+     "entryId": "en.v.salty"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-food-l3.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I'm thirsty; I want to drink a cold juice."
+      }
+     ],
+     "translations": {
+      "tr": "Susadım, soğuk bir meyve suyu içmek istiyorum."
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Thank you, I'm full; I ate a lot."
+      }
+     ],
+     "translations": {
+      "tr": "Teşekkürler, tokum; çok yedim."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "thirsty",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "thirsty",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "sour",
+       "lang": "en",
+       "why": {
+        "tr": "'sour' = ekşi"
+       }
+      },
+      {
+       "id": "c",
+       "text": "full",
+       "lang": "en",
+       "why": {
+        "tr": "'full' = tok"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "thirsty = susamış"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "restaurant",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "restaurant",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "waiter",
+       "lang": "en",
+       "why": {
+        "tr": "'waiter' = garson"
+       }
+      },
+      {
+       "id": "c",
+       "text": "honey",
+       "lang": "en",
+       "why": {
+        "tr": "'honey' = bal"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "restaurant = restoran"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "hungry",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hungry",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "sweet",
+       "lang": "en",
+       "why": {
+        "tr": "'sweet' = tatlı"
+       }
+      },
+      {
+       "id": "c",
+       "text": "sour",
+       "lang": "en",
+       "why": {
+        "tr": "'sour' = ekşi"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "hungry = aç"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "delicious, tasty",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'delicious, tasty' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "lezzetli",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "tuzlu",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'salty' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "susamış",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'thirsty' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "delicious, tasty = lezzetli"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "waiter",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'waiter' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "garson",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "pirinç",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'rice' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "pasta",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'cake' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "waiter = garson"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'garson'"
+     },
+     "stimulus": {
+      "text": "garson",
+      "lang": "tr"
+     },
+     "answers": [
+      "waiter"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "tr": "waiter = garson"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "juice, breakfast, lunch, dinner, restaurant, waiter",
+     "lang": "en",
+     "translation": {
+      "tr": "meyve suyu, kahvaltı, öğle yemeği, akşam yemeği, restoran, garson"
+     }
+    },
+    {
+     "text": "hungry, full, thirsty, delicious, tasty, sweet, sour",
+     "lang": "en",
+     "translation": {
+      "tr": "aç, tok, susamış, lezzetli, tatlı, ekşi"
+     }
+    },
+    {
+     "text": "salty",
+     "lang": "en",
+     "translation": {
+      "tr": "tuzlu"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → İngilizce"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'akşam yemeği' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dinner",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "restaurant",
+       "lang": "en",
+       "why": {
+        "tr": "'restaurant' = restoran"
+       }
+      },
+      {
+       "id": "c",
+       "text": "bread",
+       "lang": "en",
+       "why": {
+        "tr": "'bread' = ekmek"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "dinner = akşam yemeği"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'ekşi' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sour",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "thirsty",
+       "lang": "en",
+       "why": {
+        "tr": "'thirsty' = susamış"
+       }
+      },
+      {
+       "id": "c",
+       "text": "sweet",
+       "lang": "en",
+       "why": {
+        "tr": "'sweet' = tatlı"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "sour = ekşi"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'meyve suyu' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "juice",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "fish",
+       "lang": "en",
+       "why": {
+        "tr": "'fish' = balık"
+       }
+      },
+      {
+       "id": "c",
+       "text": "olive",
+       "lang": "en",
+       "why": {
+        "tr": "'olive' = zeytin"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "juice = meyve suyu"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizce → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "thirsty",
+        "lang": "en"
+       },
+       "right": {
+        "text": "susamış",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "restaurant",
+        "lang": "en"
+       },
+       "right": {
+        "text": "restoran",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "hungry",
+        "lang": "en"
+       },
+       "right": {
+        "text": "aç",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "delicious, tasty",
+        "lang": "en"
+       },
+       "right": {
+        "text": "lezzetli",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "waiter",
+        "lang": "en"
+       },
+       "right": {
+        "text": "garson",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "thirsty = susamış; restaurant = restoran; hungry = aç; delicious, tasty = lezzetli; waiter = garson"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l3.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "breakfast",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'breakfast' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kahvaltı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "et",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'meat' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "karabiber",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'black pepper' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "breakfast = kahvaltı"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "sweet",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'sweet' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "tatlı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "tok",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'full' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "tuzlu",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'salty' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "sweet = tatlı"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'tok' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "full",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "salty",
+       "lang": "en",
+       "why": {
+        "tr": "'salty' = tuzlu"
+       }
+      },
+      {
+       "id": "c",
+       "text": "thirsty",
+       "lang": "en",
+       "why": {
+        "tr": "'thirsty' = susamış"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "full = tok"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'öğle yemeği' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "lunch",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "fish",
+       "lang": "en",
+       "why": {
+        "tr": "'fish' = balık"
+       }
+      },
+      {
+       "id": "c",
+       "text": "honey",
+       "lang": "en",
+       "why": {
+        "tr": "'honey' = bal"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "lunch = öğle yemeği"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: juice, breakfast, lunch, dinner, restaurant, waiter, hungry, full, thirsty, delicious, tasty, sweet, sour, salty"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

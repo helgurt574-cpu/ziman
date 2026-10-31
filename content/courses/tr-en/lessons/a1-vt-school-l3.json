@@ -1,0 +1,805 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.vt-school.l3",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Okul ve ders 3"
+ },
+ "objective": {
+  "tr": "Okul ve ders konusunda 14 İngilizce kelimeyi tanımak, dinlemek ve yazmak: art, drawing, music, university, to read, to write, to learn, to teach, to understand, to ask, to repeat, easy, difficult, correct, wrong."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri İngilizce yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-en.a1.vt-school.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.v.art-drawing",
+  "en.a1.music",
+  "en.b1.university",
+  "en.v.to-read",
+  "en.v.to-write",
+  "en.b1.learn",
+  "en.v.to-teach",
+  "en.v.to-understand",
+  "en.v.to-ask",
+  "en.v.to-repeat",
+  "en.v.easy",
+  "en.b1.difficult",
+  "en.v.correct",
+  "en.v.wrong"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Okul ve ders» konusundan 14 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.v.art-drawing"
+    },
+    {
+     "entryId": "en.a1.music"
+    },
+    {
+     "entryId": "en.b1.university"
+    },
+    {
+     "entryId": "en.v.to-read"
+    },
+    {
+     "entryId": "en.v.to-write"
+    },
+    {
+     "entryId": "en.b1.learn"
+    },
+    {
+     "entryId": "en.v.to-teach"
+    },
+    {
+     "entryId": "en.v.to-understand"
+    },
+    {
+     "entryId": "en.v.to-ask"
+    },
+    {
+     "entryId": "en.v.to-repeat"
+    },
+    {
+     "entryId": "en.v.easy"
+    },
+    {
+     "entryId": "en.b1.difficult"
+    },
+    {
+     "entryId": "en.v.correct"
+    },
+    {
+     "entryId": "en.v.wrong"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-school-l3.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I don't have a pen; could you give me a pencil?"
+      }
+     ],
+     "translations": {
+      "tr": "Kalemim yok, bana bir kurşun kalem verir misin?"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My brother studies history at university."
+      }
+     ],
+     "translations": {
+      "tr": "Kardeşim üniversitede tarih okuyor."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "to teach",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to teach",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to learn",
+       "lang": "en",
+       "why": {
+        "tr": "'to learn' = öğrenmek"
+       }
+      },
+      {
+       "id": "c",
+       "text": "to ask",
+       "lang": "en",
+       "why": {
+        "tr": "'to ask' = sormak"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "to teach = öğretmek"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "to ask",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to ask",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to teach",
+       "lang": "en",
+       "why": {
+        "tr": "'to teach' = öğretmek"
+       }
+      },
+      {
+       "id": "c",
+       "text": "to read",
+       "lang": "en",
+       "why": {
+        "tr": "'to read' = okumak"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "to ask = sormak"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "art, drawing",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "art, drawing",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "lesson",
+       "lang": "en",
+       "why": {
+        "tr": "'lesson' = ders"
+       }
+      },
+      {
+       "id": "c",
+       "text": "book",
+       "lang": "en",
+       "why": {
+        "tr": "'book' = kitap"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "art, drawing = resim (ders)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "to repeat",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'to repeat' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "tekrar etmek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "öğretmek",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'to teach' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "yazmak",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'to write' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "to repeat = tekrar etmek"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "easy",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'easy' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kolay",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "doğru",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'correct' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "zor",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'difficult' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "easy = kolay"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'kolay'"
+     },
+     "stimulus": {
+      "text": "kolay",
+      "lang": "tr"
+     },
+     "answers": [
+      "easy"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "tr": "easy = kolay"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "art, drawing, music, university, to read, to write, to learn",
+     "lang": "en",
+     "translation": {
+      "tr": "resim (ders), müzik, üniversite, okumak, yazmak, öğrenmek"
+     }
+    },
+    {
+     "text": "to teach, to understand, to ask, to repeat, easy, difficult",
+     "lang": "en",
+     "translation": {
+      "tr": "öğretmek, anlamak, sormak, tekrar etmek, kolay, zor"
+     }
+    },
+    {
+     "text": "correct, wrong",
+     "lang": "en",
+     "translation": {
+      "tr": "doğru, yanlış"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → İngilizce"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'öğrenmek' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to learn",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to repeat",
+       "lang": "en",
+       "why": {
+        "tr": "'to repeat' = tekrar etmek"
+       }
+      },
+      {
+       "id": "c",
+       "text": "to understand",
+       "lang": "en",
+       "why": {
+        "tr": "'to understand' = anlamak"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "to learn = öğrenmek"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'zor' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "difficult",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "correct",
+       "lang": "en",
+       "why": {
+        "tr": "'correct' = doğru"
+       }
+      },
+      {
+       "id": "c",
+       "text": "wrong",
+       "lang": "en",
+       "why": {
+        "tr": "'wrong' = yanlış"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "difficult = zor"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'yanlış' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "wrong",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "correct",
+       "lang": "en",
+       "why": {
+        "tr": "'correct' = doğru"
+       }
+      },
+      {
+       "id": "c",
+       "text": "easy",
+       "lang": "en",
+       "why": {
+        "tr": "'easy' = kolay"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "wrong = yanlış"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizce → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "to teach",
+        "lang": "en"
+       },
+       "right": {
+        "text": "öğretmek",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "to ask",
+        "lang": "en"
+       },
+       "right": {
+        "text": "sormak",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "art, drawing",
+        "lang": "en"
+       },
+       "right": {
+        "text": "resim (ders)",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "to repeat",
+        "lang": "en"
+       },
+       "right": {
+        "text": "tekrar etmek",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "easy",
+        "lang": "en"
+       },
+       "right": {
+        "text": "kolay",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "to teach = öğretmek; to ask = sormak; art, drawing = resim (ders); to repeat = tekrar etmek; easy = kolay"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l3.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "music",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'music' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "müzik",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "silgi",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'eraser' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "tarih (ders)",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'history' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "music = müzik"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "university",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'university' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "üniversite",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "not",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'grade, mark' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "silgi",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'eraser' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "university = üniversite"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'yazmak' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to write",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to teach",
+       "lang": "en",
+       "why": {
+        "tr": "'to teach' = öğretmek"
+       }
+      },
+      {
+       "id": "c",
+       "text": "to read",
+       "lang": "en",
+       "why": {
+        "tr": "'to read' = okumak"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "to write = yazmak"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'anlamak' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to understand",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to learn",
+       "lang": "en",
+       "why": {
+        "tr": "'to learn' = öğrenmek"
+       }
+      },
+      {
+       "id": "c",
+       "text": "to write",
+       "lang": "en",
+       "why": {
+        "tr": "'to write' = yazmak"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "to understand = anlamak"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: art, drawing, music, university, to read, to write, to learn, to teach, to understand, to ask, to repeat, easy, difficult, correct, wrong"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

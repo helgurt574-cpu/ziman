@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ckb.a1.vt-family.l1",
+ "courseId": "en-ckb",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Family 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Sorani words about family: خێزان, دایک, باوک, دایک و باوک, خوشک, برا, کوڕ, کچ, منداڵ, کۆرپە, باپیر, داپیر."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Sorani."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ckb.a1.vt-numbers.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ckb.xezan",
+  "ckb.dayk",
+  "ckb.bawk",
+  "ckb.v.parents",
+  "ckb.xusk",
+  "ckb.bra",
+  "ckb.kur",
+  "ckb.kic",
+  "ckb.v.child",
+  "ckb.v.baby",
+  "ckb.b1.bapir",
+  "ckb.v.grandmother"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about family. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ckb.xezan"
+    },
+    {
+     "entryId": "ckb.dayk"
+    },
+    {
+     "entryId": "ckb.bawk"
+    },
+    {
+     "entryId": "ckb.v.parents"
+    },
+    {
+     "entryId": "ckb.xusk"
+    },
+    {
+     "entryId": "ckb.bra"
+    },
+    {
+     "entryId": "ckb.kur"
+    },
+    {
+     "entryId": "ckb.kic"
+    },
+    {
+     "entryId": "ckb.v.child"
+    },
+    {
+     "entryId": "ckb.v.baby"
+    },
+    {
+     "entryId": "ckb.b1.bapir"
+    },
+    {
+     "entryId": "ckb.v.grandmother"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-family-l1.s0",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "خێزانەکەم گەورەیە: دایک و باوکم و دوو خوشک و برایەکم هەیە."
+      }
+     ],
+     "translations": {
+      "en": "My family is big: I have a mother, a father, two sisters and a brother."
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.s1",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "باپیر و داپیرم لە گوند دەژین."
+      }
+     ],
+     "translations": {
+      "en": "My grandfather and grandmother live in the village."
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.s2",
+     "lang": "ckb",
+     "segments": [
+      {
+       "text": "خوشکەکەم خێزاندارە، دوو منداڵی هەیە."
+      }
+     ],
+     "translations": {
+      "en": "My sister is married; she has two children."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "کۆرپە",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کۆرپە",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "کوڕ",
+       "lang": "ckb",
+       "why": {
+        "en": "'کوڕ' = son"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ژن",
+       "lang": "ckb",
+       "why": {
+        "en": "'ژن' = wife"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "کۆرپە = baby"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "خوشک",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خوشک",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "نەوە",
+       "lang": "ckb",
+       "why": {
+        "en": "'نەوە' = grandchild"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کوڕ",
+       "lang": "ckb",
+       "why": {
+        "en": "'کوڕ' = son"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خوشک = sister"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "کوڕ",
+      "lang": "ckb"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کوڕ",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "باوک",
+       "lang": "ckb",
+       "why": {
+        "en": "'باوک' = father"
+       }
+      },
+      {
+       "id": "c",
+       "text": "منداڵ",
+       "lang": "ckb",
+       "why": {
+        "en": "'منداڵ' = child"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "کوڕ = son"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "کچ",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "en": "What does 'کچ' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "daughter",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "nephew, niece",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'برازا'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "uncle (mother's brother)",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'خاڵ'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "کچ = daughter"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "باپیر",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "en": "What does 'باپیر' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "grandfather",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "grandchild",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'نەوە'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "daughter",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'کچ'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "باپیر = grandfather"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'grandfather' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "باپیر",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "پوور",
+       "lang": "ckb",
+       "why": {
+        "en": "'پوور' = aunt (father's sister)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خاڵ",
+       "lang": "ckb",
+       "why": {
+        "en": "'خاڵ' = uncle (mother's brother)"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "باپیر = grandfather"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "خێزان, دایک, باوک, دایک و باوک, خوشک, برا",
+     "lang": "ckb",
+     "translation": {
+      "en": "family, mother, father, parents, sister, brother"
+     }
+    },
+    {
+     "text": "کوڕ, کچ, منداڵ, کۆرپە, باپیر, داپیر",
+     "lang": "ckb",
+     "translation": {
+      "en": "son, daughter, child, baby, grandfather, grandmother"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Sorani"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'mother' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دایک",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "نەوە",
+       "lang": "ckb",
+       "why": {
+        "en": "'نەوە' = grandchild"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کوڕ",
+       "lang": "ckb",
+       "why": {
+        "en": "'کوڕ' = son"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دایک = mother"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'child' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "منداڵ",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "دایک",
+       "lang": "ckb",
+       "why": {
+        "en": "'دایک' = mother"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کچ",
+       "lang": "ckb",
+       "why": {
+        "en": "'کچ' = daughter"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "منداڵ = child"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'grandmother' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "داپیر",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "برازا",
+       "lang": "ckb",
+       "why": {
+        "en": "'برازا' = nephew, niece"
+       }
+      },
+      {
+       "id": "c",
+       "text": "منداڵ",
+       "lang": "ckb",
+       "why": {
+        "en": "'منداڵ' = child"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "داپیر = grandmother"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Sorani → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "کۆرپە",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "baby",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "خوشک",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "sister",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "کوڕ",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "son",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "کچ",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "daughter",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "باپیر",
+        "lang": "ckb"
+       },
+       "right": {
+        "text": "grandfather",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "کۆرپە = baby; خوشک = sister; کوڕ = son; کچ = daughter; باپیر = grandfather"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "برا",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "en": "What does 'برا' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "brother",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "aunt (father's sister)",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'پوور'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "friend",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'هاوڕێ'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "برا = brother"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "دایک و باوک",
+      "lang": "ckb"
+     },
+     "prompt": {
+      "en": "What does 'دایک و باوک' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "parents",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "neighbour",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'دراوسێ'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "aunt (mother's sister)",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'خاڵە'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دایک و باوک = parents"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'family' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خێزان",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "مام",
+       "lang": "ckb",
+       "why": {
+        "en": "'مام' = uncle (father's brother)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "داپیر",
+       "lang": "ckb",
+       "why": {
+        "en": "'داپیر' = grandmother"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خێزان = family"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'father' in Sorani?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "باوک",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "نەوە",
+       "lang": "ckb",
+       "why": {
+        "en": "'نەوە' = grandchild"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خێزان",
+       "lang": "ckb",
+       "why": {
+        "en": "'خێزان' = family"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "باوک = father"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: خێزان, دایک, باوک, دایک و باوک, خوشک, برا, کوڕ, کچ, منداڵ, کۆرپە, باپیر, داپیر"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

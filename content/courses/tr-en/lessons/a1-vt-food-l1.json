@@ -1,0 +1,802 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.vt-food.l1",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Yiyecek ve içecekler 1"
+ },
+ "objective": {
+  "tr": "Yiyecek ve içecekler konusunda 12 İngilizce kelimeyi tanımak, dinlemek ve yazmak: food, meal, drink, bread, water, milk, tea, coffee, cheese, egg, meat, chicken, fish."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri İngilizce yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-en.a1.vt-colours.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.v.food-meal",
+  "en.v.drink",
+  "en.bread",
+  "en.water",
+  "en.milk",
+  "en.tea",
+  "en.v.coffee",
+  "en.cheese",
+  "en.egg",
+  "en.meat",
+  "en.v.chicken",
+  "en.fish"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Yiyecek ve içecekler» konusundan 12 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.v.food-meal"
+    },
+    {
+     "entryId": "en.v.drink"
+    },
+    {
+     "entryId": "en.bread"
+    },
+    {
+     "entryId": "en.water"
+    },
+    {
+     "entryId": "en.milk"
+    },
+    {
+     "entryId": "en.tea"
+    },
+    {
+     "entryId": "en.v.coffee"
+    },
+    {
+     "entryId": "en.cheese"
+    },
+    {
+     "entryId": "en.egg"
+    },
+    {
+     "entryId": "en.meat"
+    },
+    {
+     "entryId": "en.v.chicken"
+    },
+    {
+     "entryId": "en.fish"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-food-l1.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "For breakfast I eat bread, cheese, olives and eggs."
+      }
+     ],
+     "translations": {
+      "tr": "Kahvaltıda ekmek, peynir, zeytin ve yumurta yerim."
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I'm very hungry; I want a soup."
+      }
+     ],
+     "translations": {
+      "tr": "Çok acıktım, bir çorba istiyorum."
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Do you put sugar in your tea?"
+      }
+     ],
+     "translations": {
+      "tr": "Çayına şeker koyar mısın?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "bread",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bread",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "soup",
+       "lang": "en",
+       "why": {
+        "tr": "'soup' = çorba"
+       }
+      },
+      {
+       "id": "c",
+       "text": "cake",
+       "lang": "en",
+       "why": {
+        "tr": "'cake' = pasta"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "bread = ekmek"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "water",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "water",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "black pepper",
+       "lang": "en",
+       "why": {
+        "tr": "'black pepper' = karabiber"
+       }
+      },
+      {
+       "id": "c",
+       "text": "sugar",
+       "lang": "en",
+       "why": {
+        "tr": "'sugar' = şeker"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "water = su"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "drink",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "drink",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "pasta",
+       "lang": "en",
+       "why": {
+        "tr": "'pasta' = makarna"
+       }
+      },
+      {
+       "id": "c",
+       "text": "honey",
+       "lang": "en",
+       "why": {
+        "tr": "'honey' = bal"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "drink = içecek"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "meat",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'meat' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "et",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "karabiber",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'black pepper' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "garson",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'waiter' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "meat = et"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "egg",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'egg' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yumurta",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kahvaltı",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'breakfast' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "makarna",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'pasta' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "egg = yumurta"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'yumurta'"
+     },
+     "stimulus": {
+      "text": "yumurta",
+      "lang": "tr"
+     },
+     "answers": [
+      "egg"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "tr": "egg = yumurta"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "food, meal, drink, bread, water, milk, tea",
+     "lang": "en",
+     "translation": {
+      "tr": "yemek, içecek, ekmek, su, süt, çay"
+     }
+    },
+    {
+     "text": "coffee, cheese, egg, meat, chicken, fish",
+     "lang": "en",
+     "translation": {
+      "tr": "kahve, peynir, yumurta, et, tavuk, balık"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → İngilizce"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'yemek' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "food, meal",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "sugar",
+       "lang": "en",
+       "why": {
+        "tr": "'sugar' = şeker"
+       }
+      },
+      {
+       "id": "c",
+       "text": "black pepper",
+       "lang": "en",
+       "why": {
+        "tr": "'black pepper' = karabiber"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "food, meal = yemek"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'tavuk' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "chicken",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "rice",
+       "lang": "en",
+       "why": {
+        "tr": "'rice' = pirinç"
+       }
+      },
+      {
+       "id": "c",
+       "text": "milk",
+       "lang": "en",
+       "why": {
+        "tr": "'milk' = süt"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "chicken = tavuk"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'çay' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "tea",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "sugar",
+       "lang": "en",
+       "why": {
+        "tr": "'sugar' = şeker"
+       }
+      },
+      {
+       "id": "c",
+       "text": "butter",
+       "lang": "en",
+       "why": {
+        "tr": "'butter' = tereyağı"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "tea = çay"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizce → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "bread",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ekmek",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "water",
+        "lang": "en"
+       },
+       "right": {
+        "text": "su",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "drink",
+        "lang": "en"
+       },
+       "right": {
+        "text": "içecek",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "meat",
+        "lang": "en"
+       },
+       "right": {
+        "text": "et",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "egg",
+        "lang": "en"
+       },
+       "right": {
+        "text": "yumurta",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "bread = ekmek; water = su; drink = içecek; meat = et; egg = yumurta"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "milk",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'milk' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "süt",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kahve",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'coffee' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "meyve suyu",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'juice' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "milk = süt"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "fish",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'fish' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "balık",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yoğurt",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'yogurt' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kahvaltı",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'breakfast' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "fish = balık"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'peynir' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cheese",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "rice",
+       "lang": "en",
+       "why": {
+        "tr": "'rice' = pirinç"
+       }
+      },
+      {
+       "id": "c",
+       "text": "sugar",
+       "lang": "en",
+       "why": {
+        "tr": "'sugar' = şeker"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "cheese = peynir"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'kahve' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "coffee",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "drink",
+       "lang": "en",
+       "why": {
+        "tr": "'drink' = içecek"
+       }
+      },
+      {
+       "id": "c",
+       "text": "chicken",
+       "lang": "en",
+       "why": {
+        "tr": "'chicken' = tavuk"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "coffee = kahve"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: food, meal, drink, bread, water, milk, tea, coffee, cheese, egg, meat, chicken, fish"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

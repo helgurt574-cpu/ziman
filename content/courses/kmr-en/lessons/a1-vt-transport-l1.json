@@ -1,0 +1,802 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-en.a1.vt-transport.l1",
+ "courseId": "kmr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "kmr": "Veguhastin û rê 1"
+ },
+ "objective": {
+  "kmr": "Li ser veguhastin û rêyan 12 peyvên îngilîzî nas bike, guhdarî bike û binivîse: car, bus, train, plane, ship, bicycle, motorbike, taxi, metro, underground, stop, airport, port, harbour."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez wateya van peyvan dizanim."
+  },
+  {
+   "kmr": "Dema ez dibihîzim, ez peyvan nas dikim."
+  },
+  {
+   "kmr": "Ez dikarim peyvan bi îngilîzî binivîsim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "kmr-en.a1.vt-time.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.a1.car",
+  "en.bus",
+  "en.a1.train",
+  "en.v.plane",
+  "en.ship",
+  "en.v.bicycle",
+  "en.v.motorbike",
+  "en.a1.taxi",
+  "en.v.metro-underground",
+  "en.v.stop-bus-stop",
+  "en.v.airport",
+  "en.v.port-harbour"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû bi dengekî bilind dubare bike û li kartên dubarekirinê zêde bike."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Peyvên nû"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Di vê dersê de li ser veguhastin û rêyan 12 peyv hene. Guh bide her peyvê û bi dengekî bilind dubare bike."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyv"
+   },
+   "words": [
+    {
+     "entryId": "en.a1.car"
+    },
+    {
+     "entryId": "en.bus"
+    },
+    {
+     "entryId": "en.a1.train"
+    },
+    {
+     "entryId": "en.v.plane"
+    },
+    {
+     "entryId": "en.ship"
+    },
+    {
+     "entryId": "en.v.bicycle"
+    },
+    {
+     "entryId": "en.v.motorbike"
+    },
+    {
+     "entryId": "en.a1.taxi"
+    },
+    {
+     "entryId": "en.v.metro-underground"
+    },
+    {
+     "entryId": "en.v.stop-bus-stop"
+    },
+    {
+     "entryId": "en.v.airport"
+    },
+    {
+     "entryId": "en.v.port-harbour"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Hevokên mînak"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-transport-l1.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Every day I go to work by bus."
+      }
+     ],
+     "translations": {
+      "kmr": "Ez her roj bi otobûsê diçim kar."
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "How can I get to the airport? — By taxi."
+      }
+     ],
+     "translations": {
+      "kmr": "Ez çawa dikarim biçim balafirgehê? — Bi taksiyê."
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Go straight on, then turn right."
+      }
+     ],
+     "translations": {
+      "kmr": "Rasterast here, paşê bizivire rastê."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "bus",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bus",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "taxi",
+       "lang": "en",
+       "why": {
+        "kmr": "'taxi' = taksî"
+       }
+      },
+      {
+       "id": "c",
+       "text": "traffic",
+       "lang": "en",
+       "why": {
+        "kmr": "'traffic' = trafîk"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "bus = otobûs"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "stop",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "stop",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "petrol",
+       "lang": "en",
+       "why": {
+        "kmr": "'petrol' = benzîn"
+       }
+      },
+      {
+       "id": "c",
+       "text": "street",
+       "lang": "en",
+       "why": {
+        "kmr": "'street' = kolan"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "stop = rawestgeh"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "metro, underground",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "metro, underground",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "bridge",
+       "lang": "en",
+       "why": {
+        "kmr": "'bridge' = pir"
+       }
+      },
+      {
+       "id": "c",
+       "text": "road, way",
+       "lang": "en",
+       "why": {
+        "kmr": "'road, way' = rê"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "metro, underground = metro"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "train",
+      "lang": "en"
+     },
+     "prompt": {
+      "kmr": "'train' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "trên",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "metro",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'metro, underground' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "duçerxe",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'bicycle' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "train = trên"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "port, harbour",
+      "lang": "en"
+     },
+     "prompt": {
+      "kmr": "'port, harbour' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bender",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "trafîk",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'traffic' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "balafir",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'plane' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "port, harbour = bender"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "kmr": "Bi îngilîzî binivîse: 'bender'"
+     },
+     "stimulus": {
+      "text": "bender",
+      "lang": "kmr"
+     },
+     "answers": [
+      "port, harbour"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "kmr": "port, harbour = bender"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Peyvan yek bi yek bi dengekî bilind bêje û xwe tomar bike."
+   },
+   "prompts": [
+    {
+     "text": "car, bus, train, plane, ship, bicycle",
+     "lang": "en",
+     "translation": {
+      "kmr": "erebe, otobûs, trên, balafir, keştî, duçerxe"
+     }
+    },
+    {
+     "text": "motorbike, taxi, metro, underground, stop, airport, port, harbour",
+     "lang": "en",
+     "translation": {
+      "kmr": "motorsîklet, taksî, metro, rawestgeh, balafirgeh, bender"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Kurmancî → îngilîzî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'balafirgeh' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "airport",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "traffic",
+       "lang": "en",
+       "why": {
+        "kmr": "'traffic' = trafîk"
+       }
+      },
+      {
+       "id": "c",
+       "text": "road, way",
+       "lang": "en",
+       "why": {
+        "kmr": "'road, way' = rê"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "airport = balafirgeh"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'erebe' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "car",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "plane",
+       "lang": "en",
+       "why": {
+        "kmr": "'plane' = balafir"
+       }
+      },
+      {
+       "id": "c",
+       "text": "taxi",
+       "lang": "en",
+       "why": {
+        "kmr": "'taxi' = taksî"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "car = erebe"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'motorsîklet' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "motorbike",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "train",
+       "lang": "en",
+       "why": {
+        "kmr": "'train' = trên"
+       }
+      },
+      {
+       "id": "c",
+       "text": "street",
+       "lang": "en",
+       "why": {
+        "kmr": "'street' = kolan"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "motorbike = motorsîklet"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "îngilîzî → kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "bus",
+        "lang": "en"
+       },
+       "right": {
+        "text": "otobûs",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "stop",
+        "lang": "en"
+       },
+       "right": {
+        "text": "rawestgeh",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "metro, underground",
+        "lang": "en"
+       },
+       "right": {
+        "text": "metro",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "train",
+        "lang": "en"
+       },
+       "right": {
+        "text": "trên",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "port, harbour",
+        "lang": "en"
+       },
+       "right": {
+        "text": "bender",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "bus = otobûs; stop = rawestgeh; metro, underground = metro; train = trên; port, harbour = bender"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "taxi",
+      "lang": "en"
+     },
+     "prompt": {
+      "kmr": "'taxi' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "taksî",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "nexşe",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'map' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "qeza",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'accident' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "taxi = taksî"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "ship",
+      "lang": "en"
+     },
+     "prompt": {
+      "kmr": "'ship' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "keştî",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "pir",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'bridge' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "trafîk",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'traffic' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "ship = keştî"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'duçerxe' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bicycle",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "accident",
+       "lang": "en",
+       "why": {
+        "kmr": "'accident' = qeza"
+       }
+      },
+      {
+       "id": "c",
+       "text": "metro, underground",
+       "lang": "en",
+       "why": {
+        "kmr": "'metro, underground' = metro"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "bicycle = duçerxe"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'balafir' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "plane",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "taxi",
+       "lang": "en",
+       "why": {
+        "kmr": "'taxi' = taksî"
+       }
+      },
+      {
+       "id": "c",
+       "text": "road, way",
+       "lang": "en",
+       "why": {
+        "kmr": "'road, way' = rê"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "plane = balafir"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû: car, bus, train, plane, ship, bicycle, motorbike, taxi, metro, underground, stop, airport, port, harbour"
+    },
+    {
+     "kmr": "Bi kartên dubarekirinê re berdewam bike."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Dersa peyvan ji lîsteyên mijaran (scripts/vocab) hatiye çêkirin; wate û hevok divê ji aliyê axêverekî zimanê dayikê ve werin kontrolkirin."
+ }
+}

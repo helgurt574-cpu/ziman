@@ -1,0 +1,704 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a1.vt-body.l3",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "الْجِسْمُ وَالصِّحَّة 3"
+ },
+ "objective": {
+  "ar": "التعرّف على 9 كلمة الإنجليزيّة عن الجسم والصحة وسماعها وكتابتها: toothache, fever, cough, cold, medicine, hospital, ill, sick, healthy, tired."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف معنى هذه الكلمات."
+  },
+  {
+   "ar": "أتعرّف على الكلمات عندما أسمعها."
+  },
+  {
+   "ar": "أستطيع كتابة الكلمات بـالإنجليزيّة."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-en.a1.vt-body.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.v.toothache",
+  "en.a1.fever",
+  "en.v.cough",
+  "en.a1.cold",
+  "en.a1.medicine",
+  "en.a1.hospital",
+  "en.a1.ill",
+  "en.b1.healthy",
+  "en.a2.tired"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ردّد الكلمات الجديدة بصوت عالٍ وأضفها إلى بطاقات المراجعة."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "كلمات جديدة"
+   },
+   "paragraphs": [
+    {
+     "ar": "في هذا الدرس 9 كلمة عن الجسم والصحة. استمع إلى كلّ كلمة وردّدها بصوت عالٍ."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات"
+   },
+   "words": [
+    {
+     "entryId": "en.v.toothache"
+    },
+    {
+     "entryId": "en.a1.fever"
+    },
+    {
+     "entryId": "en.v.cough"
+    },
+    {
+     "entryId": "en.a1.cold"
+    },
+    {
+     "entryId": "en.a1.medicine"
+    },
+    {
+     "entryId": "en.a1.hospital"
+    },
+    {
+     "entryId": "en.a1.ill"
+    },
+    {
+     "entryId": "en.b1.healthy"
+    },
+    {
+     "entryId": "en.a2.tired"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "جمل أمثلة"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-body-l3.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My father is ill; he is in hospital."
+      }
+     ],
+     "translations": {
+      "ar": "أَبِي مَرِيضٌ، هُوَ فِي الْمُسْتَشْفَى."
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I have a cold and I'm coughing."
+      }
+     ],
+     "translations": {
+      "ar": "عِنْدِي زُكَامٌ وَأَنَا أَسْعُلُ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ كلمة؟"
+     },
+     "audio": {
+      "text": "cough",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cough",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "mouth",
+       "lang": "en",
+       "why": {
+        "ar": "«mouth» = فَم"
+       }
+      },
+      {
+       "id": "c",
+       "text": "tongue",
+       "lang": "en",
+       "why": {
+        "ar": "«tongue» = لِسَان"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "cough = سُعَال"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ كلمة؟"
+     },
+     "audio": {
+      "text": "hospital",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hospital",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "headache",
+       "lang": "en",
+       "why": {
+        "ar": "«headache» = صُدَاع"
+       }
+      },
+      {
+       "id": "c",
+       "text": "heart",
+       "lang": "en",
+       "why": {
+        "ar": "«heart» = قَلْب"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "hospital = مُسْتَشْفَى"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ كلمة؟"
+     },
+     "audio": {
+      "text": "tired",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "tired",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "cold",
+       "lang": "en",
+       "why": {
+        "ar": "«cold» = زُكَام"
+       }
+      },
+      {
+       "id": "c",
+       "text": "healthy",
+       "lang": "en",
+       "why": {
+        "ar": "«healthy» = سَلِيم"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "tired = مُتْعَب"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "toothache",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى «toothache»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَلَمُ الْأَسْنَان",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أَنْف",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «nose»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "جِسْم",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «body»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "toothache = أَلَمُ الْأَسْنَان"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "healthy",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى «healthy»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سَلِيم",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "زُكَام",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «cold»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "مُتْعَب",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «tired»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "healthy = سَلِيم"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ar": "اكتب بـالإنجليزيّة: «سَلِيم»"
+     },
+     "stimulus": {
+      "text": "سَلِيم",
+      "lang": "ar"
+     },
+     "answers": [
+      "healthy"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ar": "healthy = سَلِيم"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "التحدّث"
+   },
+   "intro": {
+    "ar": "قل الكلمات واحدة واحدة بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "toothache, fever, cough, cold, medicine, hospital",
+     "lang": "en",
+     "translation": {
+      "ar": "أَلَمُ الْأَسْنَان, حُمَّى, سُعَال, زُكَام, دَوَاء, مُسْتَشْفَى"
+     }
+    },
+    {
+     "text": "ill, sick, healthy, tired",
+     "lang": "en",
+     "translation": {
+      "ar": "مَرِيض, سَلِيم, مُتْعَب"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "العربيّة ← الإنجليزيّة"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "ما «دَوَاء» بـالإنجليزيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "medicine",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "back",
+       "lang": "en",
+       "why": {
+        "ar": "«back» = ظَهْر"
+       }
+      },
+      {
+       "id": "c",
+       "text": "body",
+       "lang": "en",
+       "why": {
+        "ar": "«body» = جِسْم"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "medicine = دَوَاء"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "ما «حُمَّى» بـالإنجليزيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "fever",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "tooth",
+       "lang": "en",
+       "why": {
+        "ar": "«tooth» = سِنّ"
+       }
+      },
+      {
+       "id": "c",
+       "text": "finger",
+       "lang": "en",
+       "why": {
+        "ar": "«finger» = إِصْبَع"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "fever = حُمَّى"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "ما «مَرِيض» بـالإنجليزيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ill, sick",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "healthy",
+       "lang": "en",
+       "why": {
+        "ar": "«healthy» = سَلِيم"
+       }
+      },
+      {
+       "id": "c",
+       "text": "cold",
+       "lang": "en",
+       "why": {
+        "ar": "«cold» = زُكَام"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "ill, sick = مَرِيض"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "الإنجليزيّة ← العربيّة"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "cough",
+        "lang": "en"
+       },
+       "right": {
+        "text": "سُعَال",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "hospital",
+        "lang": "en"
+       },
+       "right": {
+        "text": "مُسْتَشْفَى",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "tired",
+        "lang": "en"
+       },
+       "right": {
+        "text": "مُتْعَب",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "toothache",
+        "lang": "en"
+       },
+       "right": {
+        "text": "أَلَمُ الْأَسْنَان",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "healthy",
+        "lang": "en"
+       },
+       "right": {
+        "text": "سَلِيم",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "cough = سُعَال; hospital = مُسْتَشْفَى; tired = مُتْعَب; toothache = أَلَمُ الْأَسْنَان; healthy = سَلِيم"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l3.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "cold",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى «cold»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "زُكَام",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مُتْعَب",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «tired»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سَلِيم",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «healthy»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "cold = زُكَام"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "ما «سُعَال» بـالإنجليزيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cough",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "chest",
+       "lang": "en",
+       "why": {
+        "ar": "«chest» = صَدْر"
+       }
+      },
+      {
+       "id": "c",
+       "text": "hospital",
+       "lang": "en",
+       "why": {
+        "ar": "«hospital» = مُسْتَشْفَى"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "cough = سُعَال"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة"
+   },
+   "points": [
+    {
+     "ar": "الكلمات الجديدة: toothache, fever, cough, cold, medicine, hospital, ill, sick, healthy, tired"
+    },
+    {
+     "ar": "تابع التدرّب عليها في بطاقات المراجعة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "درس مفردات مولَّد من قوائم الموضوعات (scripts/vocab)؛ يجب أن يراجع ناطق أصليّ المعاني والجمل."
+ }
+}

@@ -1,0 +1,764 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a1.vt-family.l3",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Family 3"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 11 Arabic words about family: قَرِيب, صَدِيق, جَار, عُمْر, اِسْمُ الْعَائِلَة, عِيدُ مِيلَاد, عُرْس, مُتَزَوِّج, أَعْزَب, مُسِنّ, شَابّ."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Arabic."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ar.a1.vt-family.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.v.relative",
+  "ar.b1.sadiq",
+  "ar.v.neighbour",
+  "ar.v.age",
+  "ar.v.surname",
+  "ar.v.birthday",
+  "ar.v.wedding",
+  "ar.v.married",
+  "ar.v.single-unmarried",
+  "ar.v.old-person",
+  "ar.v.young"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 11 words about family. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.v.relative"
+    },
+    {
+     "entryId": "ar.b1.sadiq"
+    },
+    {
+     "entryId": "ar.v.neighbour"
+    },
+    {
+     "entryId": "ar.v.age"
+    },
+    {
+     "entryId": "ar.v.surname"
+    },
+    {
+     "entryId": "ar.v.birthday"
+    },
+    {
+     "entryId": "ar.v.wedding"
+    },
+    {
+     "entryId": "ar.v.married"
+    },
+    {
+     "entryId": "ar.v.single-unmarried"
+    },
+    {
+     "entryId": "ar.v.old-person"
+    },
+    {
+     "entryId": "ar.v.young"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-family-l3.s0",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "لِجَارِنَا طِفْلَانِ تَوْأَمَانِ."
+      }
+     ],
+     "translations": {
+      "en": "Our neighbour has twin babies."
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "الْيَوْمَ عِيدُ مِيلَادِ جَدَّتِي، اشْتَرَيْنَا لَهَا كَعْكَةً."
+      }
+     ],
+     "translations": {
+      "en": "Today is my grandmother's birthday; we bought her a cake."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "مُسِنّ",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مُسِنّ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "شَابّ",
+       "lang": "ar",
+       "why": {
+        "en": "'شَابّ' = young"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَعْزَب",
+       "lang": "ar",
+       "why": {
+        "en": "'أَعْزَب' = single, unmarried"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مُسِنّ = old (person)"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "جَار",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "جَار",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أَب",
+       "lang": "ar",
+       "why": {
+        "en": "'أَب' = father"
+       }
+      },
+      {
+       "id": "c",
+       "text": "عَمّ",
+       "lang": "ar",
+       "why": {
+        "en": "'عَمّ' = uncle (father's brother)"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "جَار = neighbour"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "صَدِيق",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صَدِيق",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "رَضِيع",
+       "lang": "ar",
+       "why": {
+        "en": "'رَضِيع' = baby"
+       }
+      },
+      {
+       "id": "c",
+       "text": "عُرْس",
+       "lang": "ar",
+       "why": {
+        "en": "'عُرْس' = wedding"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "صَدِيق = friend"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "مُتَزَوِّج",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'مُتَزَوِّج' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "married",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "single, unmarried",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'أَعْزَب'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "old (person)",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مُسِنّ'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مُتَزَوِّج = married"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "قَرِيب",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'قَرِيب' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "relative",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "neighbour",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'جَار'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "mother",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'أُمّ'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "قَرِيب = relative"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'relative' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "قَرِيب",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "طِفْل",
+       "lang": "ar",
+       "why": {
+        "en": "'طِفْل' = child"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أُمّ",
+       "lang": "ar",
+       "why": {
+        "en": "'أُمّ' = mother"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "قَرِيب = relative"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "قَرِيب, صَدِيق, جَار, عُمْر, اِسْمُ الْعَائِلَة, عِيدُ مِيلَاد",
+     "lang": "ar",
+     "translation": {
+      "en": "relative, friend, neighbour, age, surname, birthday"
+     }
+    },
+    {
+     "text": "عُرْس, مُتَزَوِّج, أَعْزَب, مُسِنّ, شَابّ",
+     "lang": "ar",
+     "translation": {
+      "en": "wedding, married, single, unmarried, old (person), young"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'single, unmarried' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَعْزَب",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مُتَزَوِّج",
+       "lang": "ar",
+       "why": {
+        "en": "'مُتَزَوِّج' = married"
+       }
+      },
+      {
+       "id": "c",
+       "text": "شَابّ",
+       "lang": "ar",
+       "why": {
+        "en": "'شَابّ' = young"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "أَعْزَب = single, unmarried"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'wedding' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عُرْس",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "حَفِيد",
+       "lang": "ar",
+       "why": {
+        "en": "'حَفِيد' = grandchild"
+       }
+      },
+      {
+       "id": "c",
+       "text": "عَمّ",
+       "lang": "ar",
+       "why": {
+        "en": "'عَمّ' = uncle (father's brother)"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "عُرْس = wedding"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'young' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شَابّ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مُتَزَوِّج",
+       "lang": "ar",
+       "why": {
+        "en": "'مُتَزَوِّج' = married"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَعْزَب",
+       "lang": "ar",
+       "why": {
+        "en": "'أَعْزَب' = single, unmarried"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "شَابّ = young"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "مُسِنّ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "old (person)",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "جَار",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "neighbour",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "صَدِيق",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "friend",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "مُتَزَوِّج",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "married",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "قَرِيب",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "relative",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "مُسِنّ = old (person); جَار = neighbour; صَدِيق = friend; مُتَزَوِّج = married; قَرِيب = relative"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "عُمْر",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'عُمْر' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "age",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "husband",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'زَوْج'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "uncle (father's brother)",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'عَمّ'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "عُمْر = age"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "عِيدُ مِيلَاد",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'عِيدُ مِيلَاد' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "birthday",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "mother",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'أُمّ'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "sister",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'أُخْت'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "عِيدُ مِيلَاد = birthday"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'surname' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اِسْمُ الْعَائِلَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "اِبْنُ الْأَخ",
+       "lang": "ar",
+       "why": {
+        "en": "'اِبْنُ الْأَخ' = nephew, niece"
+       }
+      },
+      {
+       "id": "c",
+       "text": "زَوْجَة",
+       "lang": "ar",
+       "why": {
+        "en": "'زَوْجَة' = wife"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "اِسْمُ الْعَائِلَة = surname"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: قَرِيب, صَدِيق, جَار, عُمْر, اِسْمُ الْعَائِلَة, عِيدُ مِيلَاد, عُرْس, مُتَزَوِّج, أَعْزَب, مُسِنّ, شَابّ"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

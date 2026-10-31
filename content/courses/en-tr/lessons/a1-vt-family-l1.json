@@ -1,0 +1,802 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.vt-family.l1",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Family 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Turkish words about family: aile, anne, baba, anne baba, kız kardeş, erkek kardeş, oğul, kız, çocuk, bebek, dede, büyükanne."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Turkish."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-tr.a1.vt-numbers.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.aile",
+  "tr.anne",
+  "tr.baba",
+  "tr.v.parents",
+  "tr.kz.kiz-kardes",
+  "tr.kz.erkek-kardes",
+  "tr.ogul",
+  "tr.kiz",
+  "tr.kz.cocuk",
+  "tr.v.baby",
+  "tr.b1.dede",
+  "tr.kz.buyukanne"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about family. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.aile"
+    },
+    {
+     "entryId": "tr.anne"
+    },
+    {
+     "entryId": "tr.baba"
+    },
+    {
+     "entryId": "tr.v.parents"
+    },
+    {
+     "entryId": "tr.kz.kiz-kardes"
+    },
+    {
+     "entryId": "tr.kz.erkek-kardes"
+    },
+    {
+     "entryId": "tr.ogul"
+    },
+    {
+     "entryId": "tr.kiz"
+    },
+    {
+     "entryId": "tr.kz.cocuk"
+    },
+    {
+     "entryId": "tr.v.baby"
+    },
+    {
+     "entryId": "tr.b1.dede"
+    },
+    {
+     "entryId": "tr.kz.buyukanne"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-family-l1.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Ailem büyük: annem, babam, iki kız kardeşim ve bir erkek kardeşim var."
+      }
+     ],
+     "translations": {
+      "en": "My family is big: I have a mother, a father, two sisters and a brother."
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Dedem ve büyükannem köyde yaşıyor."
+      }
+     ],
+     "translations": {
+      "en": "My grandfather and grandmother live in the village."
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kız kardeşim evli, onun iki çocuğu var."
+      }
+     ],
+     "translations": {
+      "en": "My sister is married; she has two children."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "bebek",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bebek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "amca",
+       "lang": "tr",
+       "why": {
+        "en": "'amca' = uncle (father's brother)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "eş",
+       "lang": "tr",
+       "why": {
+        "en": "'eş' = wife"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "bebek = baby"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "erkek kardeş",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "erkek kardeş",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "hala",
+       "lang": "tr",
+       "why": {
+        "en": "'hala' = aunt (father's sister)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "düğün",
+       "lang": "tr",
+       "why": {
+        "en": "'düğün' = wedding"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "erkek kardeş = brother"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "anne baba",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "anne baba",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "soyadı",
+       "lang": "tr",
+       "why": {
+        "en": "'soyadı' = surname"
+       }
+      },
+      {
+       "id": "c",
+       "text": "yaş",
+       "lang": "tr",
+       "why": {
+        "en": "'yaş' = age"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "anne baba = parents"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "kız",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'kız' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "daughter",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "fiancé",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'nişanlı'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "parents",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'anne baba'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kız = daughter"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "aile",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'aile' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "family",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "friend",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'arkadaş'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "grandchild",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'torun'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "aile = family"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: 'family'"
+     },
+     "stimulus": {
+      "text": "family",
+      "lang": "en"
+     },
+     "answers": [
+      "aile"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "aile = family"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "aile, anne, baba, anne baba, kız kardeş, erkek kardeş",
+     "lang": "tr",
+     "translation": {
+      "en": "family, mother, father, parents, sister, brother"
+     }
+    },
+    {
+     "text": "oğul, kız, çocuk, bebek, dede, büyükanne",
+     "lang": "tr",
+     "translation": {
+      "en": "son, daughter, child, baby, grandfather, grandmother"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'child' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "çocuk",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "erkek kardeş",
+       "lang": "tr",
+       "why": {
+        "en": "'erkek kardeş' = brother"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ikiz",
+       "lang": "tr",
+       "why": {
+        "en": "'ikiz' = twin"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "çocuk = child"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'grandfather' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dede",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yaş",
+       "lang": "tr",
+       "why": {
+        "en": "'yaş' = age"
+       }
+      },
+      {
+       "id": "c",
+       "text": "gelin",
+       "lang": "tr",
+       "why": {
+        "en": "'gelin' = bride"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "dede = grandfather"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'mother' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "anne",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "dayı",
+       "lang": "tr",
+       "why": {
+        "en": "'dayı' = uncle (mother's brother)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kız",
+       "lang": "tr",
+       "why": {
+        "en": "'kız' = daughter"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "anne = mother"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "bebek",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "baby",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "erkek kardeş",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "brother",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "anne baba",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "parents",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "kız",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "daughter",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "aile",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "family",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "bebek = baby; erkek kardeş = brother; anne baba = parents; kız = daughter; aile = family"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "büyükanne",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'büyükanne' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "grandmother",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "daughter",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'kız'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "friend",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'arkadaş'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "büyükanne = grandmother"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "oğul",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'oğul' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "son",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "father",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'baba'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "aunt (father's sister)",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'hala'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "oğul = son"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'father' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "baba",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yaş",
+       "lang": "tr",
+       "why": {
+        "en": "'yaş' = age"
+       }
+      },
+      {
+       "id": "c",
+       "text": "erkek kardeş",
+       "lang": "tr",
+       "why": {
+        "en": "'erkek kardeş' = brother"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "baba = father"
+     }
+    },
+    {
+     "id": "a1-vt-family-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'sister' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kız kardeş",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "soyadı",
+       "lang": "tr",
+       "why": {
+        "en": "'soyadı' = surname"
+       }
+      },
+      {
+       "id": "c",
+       "text": "teyze",
+       "lang": "tr",
+       "why": {
+        "en": "'teyze' = aunt (mother's sister)"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kız kardeş = sister"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: aile, anne, baba, anne baba, kız kardeş, erkek kardeş, oğul, kız, çocuk, bebek, dede, büyükanne"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

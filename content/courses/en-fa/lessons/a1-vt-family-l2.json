@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a1.vt-family.l2",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Family 2"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Persian words about family: نوه, عمو, دایی, عمه, خاله, برادرزاده, شوهر, همسر, نامزد, عروس, داماد, دوقلو."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Persian."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-fa.a1.vt-family.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.grandchild",
+  "fa.v.uncle-father-s-brother",
+  "fa.v.uncle-mother-s-brother",
+  "fa.v.aunt-father-s-sister",
+  "fa.v.aunt-mother-s-sister",
+  "fa.v.nephew-niece",
+  "fa.v.husband",
+  "fa.v.wife",
+  "fa.v.fiance",
+  "fa.v.bride",
+  "fa.v.groom",
+  "fa.v.twin"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about family. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.grandchild"
+    },
+    {
+     "entryId": "fa.v.uncle-father-s-brother"
+    },
+    {
+     "entryId": "fa.v.uncle-mother-s-brother"
+    },
+    {
+     "entryId": "fa.v.aunt-father-s-sister"
+    },
+    {
+     "entryId": "fa.v.aunt-mother-s-sister"
+    },
+    {
+     "entryId": "fa.v.nephew-niece"
+    },
+    {
+     "entryId": "fa.v.husband"
+    },
+    {
+     "entryId": "fa.v.wife"
+    },
+    {
+     "entryId": "fa.v.fiance"
+    },
+    {
+     "entryId": "fa.v.bride"
+    },
+    {
+     "entryId": "fa.v.groom"
+    },
+    {
+     "entryId": "fa.v.twin"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-family-l2.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "پسرعمویم بهترین دوستم است."
+      }
+     ],
+     "translations": {
+      "en": "My uncle's son is my best friend."
+     }
+    },
+    {
+     "id": "a1-vt-family-l2.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "چند سالت است؟ — دوازده سالم است."
+      }
+     ],
+     "translations": {
+      "en": "How old are you? — I am twelve years old."
+     }
+    },
+    {
+     "id": "a1-vt-family-l2.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "فردا عروسی برادرم است."
+      }
+     ],
+     "translations": {
+      "en": "Tomorrow is my brother's wedding."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "نوه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نوه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "بچه",
+       "lang": "fa",
+       "why": {
+        "en": "'بچه' = child"
+       }
+      },
+      {
+       "id": "c",
+       "text": "عروس",
+       "lang": "fa",
+       "why": {
+        "en": "'عروس' = bride"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نوه = grandchild"
+     }
+    },
+    {
+     "id": "a1-vt-family-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "عمو",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عمو",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "داماد",
+       "lang": "fa",
+       "why": {
+        "en": "'داماد' = groom"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دوقلو",
+       "lang": "fa",
+       "why": {
+        "en": "'دوقلو' = twin"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "عمو = uncle (father's brother)"
+     }
+    },
+    {
+     "id": "a1-vt-family-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "عمه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عمه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "همسر",
+       "lang": "fa",
+       "why": {
+        "en": "'همسر' = wife"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مادر",
+       "lang": "fa",
+       "why": {
+        "en": "'مادر' = mother"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "عمه = aunt (father's sister)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "عروس",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'عروس' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bride",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "neighbour",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'همسایه'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "wedding",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'عروسی'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "عروس = bride"
+     }
+    },
+    {
+     "id": "a1-vt-family-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "نامزد",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'نامزد' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "fiancé",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "wife",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'همسر'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "age",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'سن'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نامزد = fiancé"
+     }
+    },
+    {
+     "id": "a1-vt-family-l2.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'fiancé' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نامزد",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نام خانوادگی",
+       "lang": "fa",
+       "why": {
+        "en": "'نام خانوادگی' = surname"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سن",
+       "lang": "fa",
+       "why": {
+        "en": "'سن' = age"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "نامزد = fiancé"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "نوه, عمو, دایی, عمه, خاله, برادرزاده",
+     "lang": "fa",
+     "translation": {
+      "en": "grandchild, uncle (father's brother), uncle (mother's brother), aunt (father's sister), aunt (mother's sister), nephew, niece"
+     }
+    },
+    {
+     "text": "شوهر, همسر, نامزد, عروس, داماد, دوقلو",
+     "lang": "fa",
+     "translation": {
+      "en": "husband, wife, fiancé, bride, groom, twin"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'groom' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "داماد",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نوه",
+       "lang": "fa",
+       "why": {
+        "en": "'نوه' = grandchild"
+       }
+      },
+      {
+       "id": "c",
+       "text": "عروسی",
+       "lang": "fa",
+       "why": {
+        "en": "'عروسی' = wedding"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "داماد = groom"
+     }
+    },
+    {
+     "id": "a1-vt-family-l2.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'uncle (mother's brother)' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دایی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "عمو",
+       "lang": "fa",
+       "why": {
+        "en": "'عمو' = uncle (father's brother)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "همسر",
+       "lang": "fa",
+       "why": {
+        "en": "'همسر' = wife"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دایی = uncle (mother's brother)"
+     }
+    },
+    {
+     "id": "a1-vt-family-l2.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'aunt (mother's sister)' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خاله",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "همسر",
+       "lang": "fa",
+       "why": {
+        "en": "'همسر' = wife"
+       }
+      },
+      {
+       "id": "c",
+       "text": "والدین",
+       "lang": "fa",
+       "why": {
+        "en": "'والدین' = parents"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خاله = aunt (mother's sister)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "نوه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "grandchild",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "عمو",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "uncle (father's brother)",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "عمه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "aunt (father's sister)",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "عروس",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "bride",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "نامزد",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "fiancé",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "نوه = grandchild; عمو = uncle (father's brother); عمه = aunt (father's sister); عروس = bride; نامزد = fiancé"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l2.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "برادرزاده",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'برادرزاده' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "nephew, niece",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "groom",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'داماد'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "grandfather",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'پدربزرگ'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "برادرزاده = nephew, niece"
+     }
+    },
+    {
+     "id": "a1-vt-family-l2.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "همسر",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'همسر' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "wife",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "parents",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'والدین'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "baby",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'نوزاد'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "همسر = wife"
+     }
+    },
+    {
+     "id": "a1-vt-family-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'twin' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دوقلو",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "عروس",
+       "lang": "fa",
+       "why": {
+        "en": "'عروس' = bride"
+       }
+      },
+      {
+       "id": "c",
+       "text": "برادر",
+       "lang": "fa",
+       "why": {
+        "en": "'برادر' = brother"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دوقلو = twin"
+     }
+    },
+    {
+     "id": "a1-vt-family-l2.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'husband' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شوهر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "عروس",
+       "lang": "fa",
+       "why": {
+        "en": "'عروس' = bride"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تولد",
+       "lang": "fa",
+       "why": {
+        "en": "'تولد' = birthday"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "شوهر = husband"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: نوه, عمو, دایی, عمه, خاله, برادرزاده, شوهر, همسر, نامزد, عروس, داماد, دوقلو"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

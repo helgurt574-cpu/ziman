@@ -1,0 +1,764 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-fa.a1.vt-family.l3",
+ "courseId": "tr-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Aile 3"
+ },
+ "objective": {
+  "tr": "Aile konusunda 11 Farsça kelimeyi tanımak, dinlemek ve yazmak: فامیل, دوست, همسایه, سن, نام خانوادگی, تولد, عروسی, متأهل, مجرد, پیر, جوان."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri Farsça yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-fa.a1.vt-family.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.relative",
+  "fa.dust",
+  "fa.b1.hamsaye",
+  "fa.ls.age",
+  "fa.v.surname",
+  "fa.a1.tavallod",
+  "fa.b1.arusi",
+  "fa.v.married",
+  "fa.v.single-unmarried",
+  "fa.v.old-person",
+  "fa.ls.young"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Aile» konusundan 11 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.relative"
+    },
+    {
+     "entryId": "fa.dust"
+    },
+    {
+     "entryId": "fa.b1.hamsaye"
+    },
+    {
+     "entryId": "fa.ls.age"
+    },
+    {
+     "entryId": "fa.v.surname"
+    },
+    {
+     "entryId": "fa.a1.tavallod"
+    },
+    {
+     "entryId": "fa.b1.arusi"
+    },
+    {
+     "entryId": "fa.v.married"
+    },
+    {
+     "entryId": "fa.v.single-unmarried"
+    },
+    {
+     "entryId": "fa.v.old-person"
+    },
+    {
+     "entryId": "fa.ls.young"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-family-l3.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "همسایه‌مان دو نوزاد دوقلو دارد."
+      }
+     ],
+     "translations": {
+      "tr": "Komşumuzun ikiz bebekleri var."
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "امروز تولد مادربزرگم است؛ برایش یک کیک خریدیم."
+      }
+     ],
+     "translations": {
+      "tr": "Bugün büyükannemin doğum günü, ona bir pasta aldık."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "همسایه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "همسایه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "تولد",
+       "lang": "fa",
+       "why": {
+        "tr": "'تولد' = doğum günü"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خانواده",
+       "lang": "fa",
+       "why": {
+        "tr": "'خانواده' = aile"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "همسایه = komşu"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "سن",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پدر",
+       "lang": "fa",
+       "why": {
+        "tr": "'پدر' = baba"
+       }
+      },
+      {
+       "id": "c",
+       "text": "برادرزاده",
+       "lang": "fa",
+       "why": {
+        "tr": "'برادرزاده' = yeğen"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "سن = yaş"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "مجرد",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مجرد",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "متأهل",
+       "lang": "fa",
+       "why": {
+        "tr": "'متأهل' = evli"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پیر",
+       "lang": "fa",
+       "why": {
+        "tr": "'پیر' = yaşlı"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "مجرد = bekâr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "دوست",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'دوست' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "arkadaş",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kız (evlat)",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'دختر' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "dede",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'پدربزرگ' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "دوست = arkadaş"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "عروسی",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'عروسی' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "düğün",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "anne baba",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'والدین' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "hala",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'عمه' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "عروسی = düğün"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "tr": "'düğün' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عروسی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "خاله",
+       "lang": "fa",
+       "why": {
+        "tr": "'خاله' = teyze"
+       }
+      },
+      {
+       "id": "c",
+       "text": "داماد",
+       "lang": "fa",
+       "why": {
+        "tr": "'داماد' = damat"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "عروسی = düğün"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "فامیل, دوست, همسایه, سن, نام خانوادگی, تولد",
+     "lang": "fa",
+     "translation": {
+      "tr": "akraba, arkadaş, komşu, yaş, soyadı, doğum günü"
+     }
+    },
+    {
+     "text": "عروسی, متأهل, مجرد, پیر, جوان",
+     "lang": "fa",
+     "translation": {
+      "tr": "düğün, evli, bekâr, yaşlı, genç"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → Farsça"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'yaşlı' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پیر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "مجرد",
+       "lang": "fa",
+       "why": {
+        "tr": "'مجرد' = bekâr"
+       }
+      },
+      {
+       "id": "c",
+       "text": "متأهل",
+       "lang": "fa",
+       "why": {
+        "tr": "'متأهل' = evli"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "پیر = yaşlı"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'doğum günü' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تولد",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "عمو",
+       "lang": "fa",
+       "why": {
+        "tr": "'عمو' = amca"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نامزد",
+       "lang": "fa",
+       "why": {
+        "tr": "'نامزد' = nişanlı"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "تولد = doğum günü"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'evli' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "متأهل",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پیر",
+       "lang": "fa",
+       "why": {
+        "tr": "'پیر' = yaşlı"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مجرد",
+       "lang": "fa",
+       "why": {
+        "tr": "'مجرد' = bekâr"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "متأهل = evli"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Farsça → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "همسایه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "komşu",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "سن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "yaş",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "مجرد",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "bekâr",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "دوست",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "arkadaş",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "عروسی",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "düğün",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "همسایه = komşu; سن = yaş; مجرد = bekâr; دوست = arkadaş; عروسی = düğün"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "فامیل",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'فامیل' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "akraba",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "arkadaş",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'دوست' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "teyze",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'خاله' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "فامیل = akraba"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "نام خانوادگی",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'نام خانوادگی' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "soyadı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "arkadaş",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'دوست' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ikiz",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'دوقلو' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "نام خانوادگی = soyadı"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'genç' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "جوان",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دوست",
+       "lang": "fa",
+       "why": {
+        "tr": "'دوست' = arkadaş"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خواهر",
+       "lang": "fa",
+       "why": {
+        "tr": "'خواهر' = kız kardeş"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "جوان = genç"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: فامیل, دوست, همسایه, سن, نام خانوادگی, تولد, عروسی, متأهل, مجرد, پیر, جوان"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

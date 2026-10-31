@@ -1,0 +1,827 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a1.vt-calendar.l1",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Days and months 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Persian words about days and months: روز, هفته, ماه, سال, دوشنبه, سه‌شنبه, چهارشنبه, پنجشنبه, جمعه, شنبه, یکشنبه, ژانویه."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Persian."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-fa.a1.vt-weather.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.ruz",
+  "fa.ls.week",
+  "fa.ls.month",
+  "fa.ls.year",
+  "fa.doshanbe",
+  "fa.seshanbe",
+  "fa.chaharshanbe",
+  "fa.panjshanbe",
+  "fa.jome",
+  "fa.shanbe",
+  "fa.yekshanbe",
+  "fa.v.january"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about days and months. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.ruz"
+    },
+    {
+     "entryId": "fa.ls.week"
+    },
+    {
+     "entryId": "fa.ls.month"
+    },
+    {
+     "entryId": "fa.ls.year"
+    },
+    {
+     "entryId": "fa.doshanbe"
+    },
+    {
+     "entryId": "fa.seshanbe"
+    },
+    {
+     "entryId": "fa.chaharshanbe"
+    },
+    {
+     "entryId": "fa.panjshanbe"
+    },
+    {
+     "entryId": "fa.jome"
+    },
+    {
+     "entryId": "fa.shanbe"
+    },
+    {
+     "entryId": "fa.yekshanbe"
+    },
+    {
+     "entryId": "fa.v.january"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-calendar-l1.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "امروز چه روزی است؟ — امروز سه‌شنبه است."
+      }
+     ],
+     "translations": {
+      "en": "What day is it today? — Today is Tuesday."
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "هفته هفت روز دارد و سال دوازده ماه."
+      }
+     ],
+     "translations": {
+      "en": "There are seven days in a week and twelve months in a year."
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "تولدم پانزدهم مارس است."
+      }
+     ],
+     "translations": {
+      "en": "My birthday is on the fifteenth of March."
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.s3",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "شنبه و یکشنبه کار نمی‌کنم."
+      }
+     ],
+     "translations": {
+      "en": "I don't work on Saturday and Sunday."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-calendar-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "سه‌شنبه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سه‌شنبه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "فوریه",
+       "lang": "fa",
+       "why": {
+        "en": "'فوریه' = February"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مارس",
+       "lang": "fa",
+       "why": {
+        "en": "'مارس' = March"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سه‌شنبه = Tuesday"
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "هفته",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هفته",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نوامبر",
+       "lang": "fa",
+       "why": {
+        "en": "'نوامبر' = November"
+       }
+      },
+      {
+       "id": "c",
+       "text": "جمعه",
+       "lang": "fa",
+       "why": {
+        "en": "'جمعه' = Friday"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "هفته = week"
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "چهارشنبه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "چهارشنبه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "آوریل",
+       "lang": "fa",
+       "why": {
+        "en": "'آوریل' = April"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ژانویه",
+       "lang": "fa",
+       "why": {
+        "en": "'ژانویه' = January"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "چهارشنبه = Wednesday"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-calendar-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "شنبه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'شنبه' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Saturday",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "November",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'نوامبر'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Tuesday",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'سه‌شنبه'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "شنبه = Saturday"
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "یکشنبه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'یکشنبه' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Sunday",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "month",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ماه'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "date",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'تاریخ'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "یکشنبه = Sunday"
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'Sunday' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "یکشنبه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سپتامبر",
+       "lang": "fa",
+       "why": {
+        "en": "'سپتامبر' = September"
+       }
+      },
+      {
+       "id": "c",
+       "text": "شنبه",
+       "lang": "fa",
+       "why": {
+        "en": "'شنبه' = Saturday"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "یکشنبه = Sunday"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "روز, هفته, ماه, سال, دوشنبه, سه‌شنبه",
+     "lang": "fa",
+     "translation": {
+      "en": "day, week, month, year, Monday, Tuesday"
+     }
+    },
+    {
+     "text": "چهارشنبه, پنجشنبه, جمعه, شنبه, یکشنبه, ژانویه",
+     "lang": "fa",
+     "translation": {
+      "en": "Wednesday, Thursday, Friday, Saturday, Sunday, January"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-calendar-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'month' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ماه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سپتامبر",
+       "lang": "fa",
+       "why": {
+        "en": "'سپتامبر' = September"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تاریخ",
+       "lang": "fa",
+       "why": {
+        "en": "'تاریخ' = date"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ماه = month"
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'Thursday' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پنجشنبه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "جمعه",
+       "lang": "fa",
+       "why": {
+        "en": "'جمعه' = Friday"
+       }
+      },
+      {
+       "id": "c",
+       "text": "روز",
+       "lang": "fa",
+       "why": {
+        "en": "'روز' = day"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پنجشنبه = Thursday"
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'January' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ژانویه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "جمعه",
+       "lang": "fa",
+       "why": {
+        "en": "'جمعه' = Friday"
+       }
+      },
+      {
+       "id": "c",
+       "text": "اوت",
+       "lang": "fa",
+       "why": {
+        "en": "'اوت' = August"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ژانویه = January"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-calendar-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "سه‌شنبه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "Tuesday",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "هفته",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "week",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "چهارشنبه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "Wednesday",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "شنبه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "Saturday",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "یکشنبه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "Sunday",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "سه‌شنبه = Tuesday; هفته = week; چهارشنبه = Wednesday; شنبه = Saturday; یکشنبه = Sunday"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-calendar-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "جمعه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'جمعه' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Friday",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "March",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مارس'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "date",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'تاریخ'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "جمعه = Friday"
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "روز",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'روز' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "day",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "April",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'آوریل'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Monday",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'دوشنبه'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "روز = day"
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'Monday' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دوشنبه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "اکتبر",
+       "lang": "fa",
+       "why": {
+        "en": "'اکتبر' = October"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سپتامبر",
+       "lang": "fa",
+       "why": {
+        "en": "'سپتامبر' = September"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دوشنبه = Monday"
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'year' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سال",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "مه",
+       "lang": "fa",
+       "why": {
+        "en": "'مه' = May"
+       }
+      },
+      {
+       "id": "c",
+       "text": "یکشنبه",
+       "lang": "fa",
+       "why": {
+        "en": "'یکشنبه' = Sunday"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سال = year"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: روز, هفته, ماه, سال, دوشنبه, سه‌شنبه, چهارشنبه, پنجشنبه, جمعه, شنبه, یکشنبه, ژانویه"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

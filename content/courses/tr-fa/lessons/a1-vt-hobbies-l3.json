@@ -1,0 +1,589 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-fa.a1.vt-hobbies.l3",
+ "courseId": "tr-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Hobiler ve spor 3"
+ },
+ "objective": {
+  "tr": "Hobiler ve spor konusunda 6 Farsça kelimeyi tanımak, dinlemek ve yazmak: آواز خواندن, رقصیدن, نواختن, تماشا کردن, بردن, باختن."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri Farsça yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-fa.a1.vt-hobbies.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.to-sing",
+  "fa.v.to-dance",
+  "fa.v.to-play-an-instrument",
+  "fa.ls.watch",
+  "fa.v.to-win",
+  "fa.ls.lose"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Hobiler ve spor» konusundan 6 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.to-sing"
+    },
+    {
+     "entryId": "fa.v.to-dance"
+    },
+    {
+     "entryId": "fa.v.to-play-an-instrument"
+    },
+    {
+     "entryId": "fa.ls.watch"
+    },
+    {
+     "entryId": "fa.v.to-win"
+    },
+    {
+     "entryId": "fa.ls.lose"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-hobbies-l3.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "شطرنج بازی کردن را دوست داری؟"
+      }
+     ],
+     "translations": {
+      "tr": "Satranç oynamayı seviyor musun?"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l3.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این آخر هفته با پدربزرگم به ماهیگیری می‌رویم."
+      }
+     ],
+     "translations": {
+      "tr": "Bu hafta sonu dedemle balık tutmaya gidiyoruz."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-hobbies-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "باختن",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "باختن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "بازی کردن",
+       "lang": "fa",
+       "why": {
+        "tr": "'بازی کردن' = oynamak"
+       }
+      },
+      {
+       "id": "c",
+       "text": "رقصیدن",
+       "lang": "fa",
+       "why": {
+        "tr": "'رقصیدن' = dans etmek"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "باختن = kaybetmek (oyun)"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "بردن",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بردن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نواختن",
+       "lang": "fa",
+       "why": {
+        "tr": "'نواختن' = çalmak (çalgı)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دویدن",
+       "lang": "fa",
+       "why": {
+        "tr": "'دویدن' = koşmak"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "بردن = kazanmak"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "نواختن",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نواختن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "بازی کردن",
+       "lang": "fa",
+       "why": {
+        "tr": "'بازی کردن' = oynamak"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تماشا کردن",
+       "lang": "fa",
+       "why": {
+        "tr": "'تماشا کردن' = izlemek"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "نواختن = çalmak (çalgı)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-hobbies-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "آواز خواندن",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'آواز خواندن' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "şarkı söylemek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "koşmak",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'دویدن' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "yüzmek",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'شنا کردن' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "آواز خواندن = şarkı söylemek"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "تماشا کردن",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'تماشا کردن' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "izlemek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yüzmek",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'شنا کردن' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "çalmak (çalgı)",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'نواختن' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "تماشا کردن = izlemek"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l3.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "tr": "'izlemek' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تماشا کردن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دویدن",
+       "lang": "fa",
+       "why": {
+        "tr": "'دویدن' = koşmak"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بازی کردن",
+       "lang": "fa",
+       "why": {
+        "tr": "'بازی کردن' = oynamak"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "تماشا کردن = izlemek"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "آواز خواندن, رقصیدن, نواختن, تماشا کردن, بردن, باختن",
+     "lang": "fa",
+     "translation": {
+      "tr": "şarkı söylemek, dans etmek, çalmak (çalgı), izlemek, kazanmak, kaybetmek (oyun)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → Farsça"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-hobbies-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'dans etmek' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "رقصیدن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "بردن",
+       "lang": "fa",
+       "why": {
+        "tr": "'بردن' = kazanmak"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تماشا کردن",
+       "lang": "fa",
+       "why": {
+        "tr": "'تماشا کردن' = izlemek"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "رقصیدن = dans etmek"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Farsça → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-hobbies-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "باختن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "kaybetmek (oyun)",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "بردن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "kazanmak",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "نواختن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "çalmak (çalgı)",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "آواز خواندن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "şarkı söylemek",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "تماشا کردن",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "izlemek",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "باختن = kaybetmek (oyun); بردن = kazanmak; نواختن = çalmak (çalgı); آواز خواندن = şarkı söylemek; تماشا کردن = izlemek"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-hobbies-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'kaybetmek (oyun)' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "باختن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نواختن",
+       "lang": "fa",
+       "why": {
+        "tr": "'نواختن' = çalmak (çalgı)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "شنا کردن",
+       "lang": "fa",
+       "why": {
+        "tr": "'شنا کردن' = yüzmek"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "باختن = kaybetmek (oyun)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: آواز خواندن, رقصیدن, نواختن, تماشا کردن, بردن, باختن"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

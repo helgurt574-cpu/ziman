@@ -1,0 +1,622 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-en.a1.vt-animals.l3",
+ "courseId": "ckb-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ckb": "ئاژەڵەکان 3"
+ },
+ "objective": {
+  "ckb": "ناسین، بیستن و نووسینی 7 وشەی ئینگلیزی دەربارەی ئاژەڵەکان: elephant, monkey, frog, insect, tail, pet, zoo."
+ },
+ "outcomes": [
+  {
+   "ckb": "واتای ئەم وشانە دەزانم."
+  },
+  {
+   "ckb": "کاتێک دەیانبیستم، وشەکان دەناسمەوە."
+  },
+  {
+   "ckb": "دەتوانم وشەکان بە ئینگلیزی بنووسم."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "ckb-en.a1.vt-animals.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.v.elephant",
+  "en.v.monkey",
+  "en.v.frog",
+  "en.v.insect",
+  "en.v.tail",
+  "en.v.pet",
+  "en.zoo"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "وشە نوێیەکان بە دەنگی بەرز دووبارە بکەرەوە و بیانخەرە ناو کارتەکانی دووبارەکردنەوە."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "وشە نوێیەکان"
+   },
+   "paragraphs": [
+    {
+     "ckb": "لەم وانەیەدا 7 وشە دەربارەی ئاژەڵەکان هەیە. گوێ لە هەر وشەیەک بگرە و بە دەنگی بەرز دووبارەی بکەرەوە."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان"
+   },
+   "words": [
+    {
+     "entryId": "en.v.elephant"
+    },
+    {
+     "entryId": "en.v.monkey"
+    },
+    {
+     "entryId": "en.v.frog"
+    },
+    {
+     "entryId": "en.v.insect"
+    },
+    {
+     "entryId": "en.v.tail"
+    },
+    {
+     "entryId": "en.v.pet"
+    },
+    {
+     "entryId": "en.zoo"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "ڕستەی نموونە"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-animals-l3.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Horses run fast; donkeys walk slowly."
+      }
+     ],
+     "translations": {
+      "ckb": "ئەسپ خێرا ڕادەکات، کەر هێواش دەڕوات."
+     }
+    },
+    {
+     "id": "a1-vt-animals-l3.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My dog's tail is long and white."
+      }
+     ],
+     "translations": {
+      "ckb": "کلکی سەگەکەم درێژ و سپییە."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "insect",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "insect",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "eagle",
+       "lang": "en",
+       "why": {
+        "ckb": "'eagle' = هەڵۆ"
+       }
+      },
+      {
+       "id": "c",
+       "text": "dog",
+       "lang": "en",
+       "why": {
+        "ckb": "'dog' = سەگ"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "insect = مێروو"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "zoo",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "zoo",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "cow",
+       "lang": "en",
+       "why": {
+        "ckb": "'cow' = مانگا"
+       }
+      },
+      {
+       "id": "c",
+       "text": "mouse",
+       "lang": "en",
+       "why": {
+        "ckb": "'mouse' = مشک"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "zoo = باخچەی ئاژەڵان"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "pet",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "pet",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "cow",
+       "lang": "en",
+       "why": {
+        "ckb": "'cow' = مانگا"
+       }
+      },
+      {
+       "id": "c",
+       "text": "bear",
+       "lang": "en",
+       "why": {
+        "ckb": "'bear' = ورچ"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "pet = ئاژەڵی ماڵی"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "frog",
+      "lang": "en"
+     },
+     "prompt": {
+      "ckb": "'frog' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بۆق",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "ورچ",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'bear'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ئەسپ",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'horse'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "frog = بۆق"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "tail",
+      "lang": "en"
+     },
+     "prompt": {
+      "ckb": "'tail' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کلک",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "مار",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'snake'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "وشتر",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'camel'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "tail = کلک"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l3.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ckb": "بە ئینگلیزی بنووسە: 'کلک'"
+     },
+     "stimulus": {
+      "text": "کلک",
+      "lang": "ckb"
+     },
+     "answers": [
+      "tail"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "tail = کلک"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "وشەکان یەک بە یەک بە دەنگی بەرز بڵێ و دەنگی خۆت تۆمار بکە."
+   },
+   "prompts": [
+    {
+     "text": "elephant, monkey, frog, insect, tail, pet",
+     "lang": "en",
+     "translation": {
+      "ckb": "فیل, مەیموون, بۆق, مێروو, کلک, ئاژەڵی ماڵی"
+     }
+    },
+    {
+     "text": "zoo",
+     "lang": "en",
+     "translation": {
+      "ckb": "باخچەی ئاژەڵان"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "سۆرانی → ئینگلیزی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'مەیموون' بە ئینگلیزی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "monkey",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "camel",
+       "lang": "en",
+       "why": {
+        "ckb": "'camel' = وشتر"
+       }
+      },
+      {
+       "id": "c",
+       "text": "insect",
+       "lang": "en",
+       "why": {
+        "ckb": "'insect' = مێروو"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "monkey = مەیموون"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'فیل' بە ئینگلیزی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "elephant",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "butterfly",
+       "lang": "en",
+       "why": {
+        "ckb": "'butterfly' = پەپوولە"
+       }
+      },
+      {
+       "id": "c",
+       "text": "rooster",
+       "lang": "en",
+       "why": {
+        "ckb": "'rooster' = کەڵەشێر"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "elephant = فیل"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "ئینگلیزی → سۆرانی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "جووت بکە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "insect",
+        "lang": "en"
+       },
+       "right": {
+        "text": "مێروو",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "zoo",
+        "lang": "en"
+       },
+       "right": {
+        "text": "باخچەی ئاژەڵان",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "pet",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ئاژەڵی ماڵی",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "frog",
+        "lang": "en"
+       },
+       "right": {
+        "text": "بۆق",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "tail",
+        "lang": "en"
+       },
+       "right": {
+        "text": "کلک",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "insect = مێروو; zoo = باخچەی ئاژەڵان; pet = ئاژەڵی ماڵی; frog = بۆق; tail = کلک"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "'مێروو' بە ئینگلیزی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "insect",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "bird",
+       "lang": "en",
+       "why": {
+        "ckb": "'bird' = باڵندە"
+       }
+      },
+      {
+       "id": "c",
+       "text": "lion",
+       "lang": "en",
+       "why": {
+        "ckb": "'lion' = شێر"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "insect = مێروو"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە"
+   },
+   "points": [
+    {
+     "ckb": "وشە نوێیەکان: elephant, monkey, frog, insect, tail, pet, zoo"
+    },
+    {
+     "ckb": "بەردەوام بە لە کارتەکانی دووبارەکردنەوەدا."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "وانەی وشە لە لیستی بابەتەکانەوە (scripts/vocab) دروستکراوە؛ واتا و ڕستەکان دەبێت قسەکەرێکی زگماک پێیاندا بچێتەوە."
+ }
+}

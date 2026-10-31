@@ -1,0 +1,738 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-kmr.a1.vt-fruitveg.l3",
+ "courseId": "en-kmr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Fruit and vegetables 3"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 10 Kurmanji words about fruit and vegetables: kelem, kahû, fasûlye, nîsk, bindeq, gûz, bazar, kîlo, teze, gihîştî."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Kurmanji."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-kmr.a1.vt-fruitveg.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.v.cabbage",
+  "kmr.v.lettuce",
+  "kmr.v.beans",
+  "kmr.v.lentils",
+  "kmr.v.hazelnut",
+  "kmr.kz.guz",
+  "kmr.bazar",
+  "kmr.v.kilo",
+  "kmr.kz.teze",
+  "kmr.v.ripe"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 10 words about fruit and vegetables. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "kmr.v.cabbage"
+    },
+    {
+     "entryId": "kmr.v.lettuce"
+    },
+    {
+     "entryId": "kmr.v.beans"
+    },
+    {
+     "entryId": "kmr.v.lentils"
+    },
+    {
+     "entryId": "kmr.v.hazelnut"
+    },
+    {
+     "entryId": "kmr.kz.guz"
+    },
+    {
+     "entryId": "kmr.bazar"
+    },
+    {
+     "entryId": "kmr.v.kilo"
+    },
+    {
+     "entryId": "kmr.kz.teze"
+    },
+    {
+     "entryId": "kmr.v.ripe"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-fruitveg-l3.s0",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Lîmon tirş e, tirî şîrîn e."
+      }
+     ],
+     "translations": {
+      "en": "Lemons are sour, grapes are sweet."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-fruitveg-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "bazar",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bazar",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "bindeq",
+       "lang": "kmr",
+       "why": {
+        "en": "'bindeq' = hazelnut"
+       }
+      },
+      {
+       "id": "c",
+       "text": "hilû",
+       "lang": "kmr",
+       "why": {
+        "en": "'hilû' = plum"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "bazar = market"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "bindeq",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bindeq",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "kahû",
+       "lang": "kmr",
+       "why": {
+        "en": "'kahû' = lettuce"
+       }
+      },
+      {
+       "id": "c",
+       "text": "xox",
+       "lang": "kmr",
+       "why": {
+        "en": "'xox' = peach"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "bindeq = hazelnut"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "fasûlye",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "fasûlye",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "nîsk",
+       "lang": "kmr",
+       "why": {
+        "en": "'nîsk' = lentils"
+       }
+      },
+      {
+       "id": "c",
+       "text": "mişmiş",
+       "lang": "kmr",
+       "why": {
+        "en": "'mişmiş' = apricot"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "fasûlye = beans"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-fruitveg-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "kîlo",
+      "lang": "kmr"
+     },
+     "prompt": {
+      "en": "What does 'kîlo' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kilo",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "onion",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'pîvaz'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "watermelon",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'zebeş'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kîlo = kilo"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "gihîştî",
+      "lang": "kmr"
+     },
+     "prompt": {
+      "en": "What does 'gihîştî' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ripe",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "lemon",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'lîmon'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "cucumber",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'xiyar'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "gihîştî = ripe"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l3.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Write in Kurmanji: 'ripe'"
+     },
+     "stimulus": {
+      "text": "ripe",
+      "lang": "en"
+     },
+     "answers": [
+      "gihîştî"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "î",
+      "ş"
+     ],
+     "explanation": {
+      "en": "gihîştî = ripe"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "kelem, kahû, fasûlye, nîsk, bindeq, gûz",
+     "lang": "kmr",
+     "translation": {
+      "en": "cabbage, lettuce, beans, lentils, hazelnut, walnut"
+     }
+    },
+    {
+     "text": "bazar, kîlo, teze, gihîştî",
+     "lang": "kmr",
+     "translation": {
+      "en": "market, kilo, fresh, ripe"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-fruitveg-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'lettuce' in Kurmanji?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kahû",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "fêkî",
+       "lang": "kmr",
+       "why": {
+        "en": "'fêkî' = fruit"
+       }
+      },
+      {
+       "id": "c",
+       "text": "sebze",
+       "lang": "kmr",
+       "why": {
+        "en": "'sebze' = vegetable"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kahû = lettuce"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'fresh' in Kurmanji?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "teze",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "xiyar",
+       "lang": "kmr",
+       "why": {
+        "en": "'xiyar' = cucumber"
+       }
+      },
+      {
+       "id": "c",
+       "text": "mûz",
+       "lang": "kmr",
+       "why": {
+        "en": "'mûz' = banana"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "teze = fresh"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l3.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'lentils' in Kurmanji?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "nîsk",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "kahû",
+       "lang": "kmr",
+       "why": {
+        "en": "'kahû' = lettuce"
+       }
+      },
+      {
+       "id": "c",
+       "text": "gûz",
+       "lang": "kmr",
+       "why": {
+        "en": "'gûz' = walnut"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "nîsk = lentils"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Kurmanji → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-fruitveg-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "bazar",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "market",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "bindeq",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "hazelnut",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "fasûlye",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "beans",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "kîlo",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "kilo",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "gihîştî",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "ripe",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "bazar = market; bindeq = hazelnut; fasûlye = beans; kîlo = kilo; gihîştî = ripe"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-fruitveg-l3.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "kelem",
+      "lang": "kmr"
+     },
+     "prompt": {
+      "en": "What does 'kelem' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cabbage",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "beans",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'fasûlye'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "apricot",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'mişmiş'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kelem = cabbage"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l3.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "gûz",
+      "lang": "kmr"
+     },
+     "prompt": {
+      "en": "What does 'gûz' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "walnut",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "lettuce",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'kahû'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "carrot",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'gizer'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "gûz = walnut"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'market' in Kurmanji?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bazar",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "xox",
+       "lang": "kmr",
+       "why": {
+        "en": "'xox' = peach"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kelem",
+       "lang": "kmr",
+       "why": {
+        "en": "'kelem' = cabbage"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "bazar = market"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: kelem, kahû, fasûlye, nîsk, bindeq, gûz, bazar, kîlo, teze, gihîştî"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

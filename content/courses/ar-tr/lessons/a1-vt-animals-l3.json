@@ -1,0 +1,624 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-tr.a1.vt-animals.l3",
+ "courseId": "ar-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "الْحَيَوَانَات 3"
+ },
+ "objective": {
+  "ar": "التعرّف على 7 كلمة التركيّة عن الحيوانات وسماعها وكتابتها: fil, maymun, kurbağa, böcek, kuyruk, evcil hayvan, hayvanat bahçesi."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف معنى هذه الكلمات."
+  },
+  {
+   "ar": "أتعرّف على الكلمات عندما أسمعها."
+  },
+  {
+   "ar": "أستطيع كتابة الكلمات بـالتركيّة."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-tr.a1.vt-animals.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.fil",
+  "tr.v.monkey",
+  "tr.v.frog",
+  "tr.v.insect",
+  "tr.kz.kuyruk",
+  "tr.v.pet",
+  "tr.v.zoo"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ردّد الكلمات الجديدة بصوت عالٍ وأضفها إلى بطاقات المراجعة."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "كلمات جديدة"
+   },
+   "paragraphs": [
+    {
+     "ar": "في هذا الدرس 7 كلمة عن الحيوانات. استمع إلى كلّ كلمة وردّدها بصوت عالٍ."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.fil"
+    },
+    {
+     "entryId": "tr.v.monkey"
+    },
+    {
+     "entryId": "tr.v.frog"
+    },
+    {
+     "entryId": "tr.v.insect"
+    },
+    {
+     "entryId": "tr.kz.kuyruk"
+    },
+    {
+     "entryId": "tr.v.pet"
+    },
+    {
+     "entryId": "tr.v.zoo"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "جمل أمثلة"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-animals-l3.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Atlar hızlı koşar, eşekler yavaş yürür."
+      }
+     ],
+     "translations": {
+      "ar": "الْخُيُولُ تَرْكُضُ بِسُرْعَةٍ، وَالْحَمِيرُ تَمْشِي بِبُطْءٍ."
+     }
+    },
+    {
+     "id": "a1-vt-animals-l3.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Köpeğimin kuyruğu uzun ve beyaz."
+      }
+     ],
+     "translations": {
+      "ar": "ذَيْلُ كَلْبِي طَوِيلٌ وَأَبْيَضُ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ كلمة؟"
+     },
+     "audio": {
+      "text": "evcil hayvan",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "evcil hayvan",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kaplan",
+       "lang": "tr",
+       "why": {
+        "ar": "«kaplan» = نَمِر"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kurt",
+       "lang": "tr",
+       "why": {
+        "ar": "«kurt» = ذِئْب"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "evcil hayvan = حَيَوَانٌ أَلِيف"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ كلمة؟"
+     },
+     "audio": {
+      "text": "hayvanat bahçesi",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hayvanat bahçesi",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "deve",
+       "lang": "tr",
+       "why": {
+        "ar": "«deve» = جَمَل"
+       }
+      },
+      {
+       "id": "c",
+       "text": "horoz",
+       "lang": "tr",
+       "why": {
+        "ar": "«horoz» = دِيك"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "hayvanat bahçesi = حَدِيقَةُ الْحَيَوَانَات"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ كلمة؟"
+     },
+     "audio": {
+      "text": "kuyruk",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kuyruk",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "hayvanat bahçesi",
+       "lang": "tr",
+       "why": {
+        "ar": "«hayvanat bahçesi» = حَدِيقَةُ الْحَيَوَانَات"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ördek",
+       "lang": "tr",
+       "why": {
+        "ar": "«ördek» = بَطَّة"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "kuyruk = ذَيْل"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "böcek",
+      "lang": "tr"
+     },
+     "prompt": {
+      "ar": "ما معنى «böcek»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "حَشَرَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "ثَعْلَب",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «tilki»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ذِئْب",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «kurt»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "böcek = حَشَرَة"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "kurbağa",
+      "lang": "tr"
+     },
+     "prompt": {
+      "ar": "ما معنى «kurbağa»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ضِفْدَع",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "نَحْلَة",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «arı»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَرْنَب",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «tavşan»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "kurbağa = ضِفْدَع"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l3.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "ar": "اكتب بـالتركيّة: «ضِفْدَع»"
+     },
+     "stimulus": {
+      "text": "ضِفْدَع",
+      "lang": "ar"
+     },
+     "answers": [
+      "kurbağa"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ğ"
+     ],
+     "explanation": {
+      "ar": "kurbağa = ضِفْدَع"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "التحدّث"
+   },
+   "intro": {
+    "ar": "قل الكلمات واحدة واحدة بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "fil, maymun, kurbağa, böcek, kuyruk, evcil hayvan",
+     "lang": "tr",
+     "translation": {
+      "ar": "فِيل, قِرْد, ضِفْدَع, حَشَرَة, ذَيْل, حَيَوَانٌ أَلِيف"
+     }
+    },
+    {
+     "text": "hayvanat bahçesi",
+     "lang": "tr",
+     "translation": {
+      "ar": "حَدِيقَةُ الْحَيَوَانَات"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "العربيّة ← التركيّة"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "ما «قِرْد» بـالتركيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "maymun",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "eşek",
+       "lang": "tr",
+       "why": {
+        "ar": "«eşek» = حِمَار"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kedi",
+       "lang": "tr",
+       "why": {
+        "ar": "«kedi» = قِطَّة"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "maymun = قِرْد"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "ما «فِيل» بـالتركيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "fil",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kurt",
+       "lang": "tr",
+       "why": {
+        "ar": "«kurt» = ذِئْب"
+       }
+      },
+      {
+       "id": "c",
+       "text": "eşek",
+       "lang": "tr",
+       "why": {
+        "ar": "«eşek» = حِمَار"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "fil = فِيل"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "التركيّة ← العربيّة"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "evcil hayvan",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "حَيَوَانٌ أَلِيف",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "hayvanat bahçesi",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "حَدِيقَةُ الْحَيَوَانَات",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "kuyruk",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ذَيْل",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "böcek",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "حَشَرَة",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "kurbağa",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "ضِفْدَع",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "evcil hayvan = حَيَوَانٌ أَلِيف; hayvanat bahçesi = حَدِيقَةُ الْحَيَوَانَات; kuyruk = ذَيْل; böcek = حَشَرَة; kurbağa = ضِفْدَع"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "ما «حَيَوَانٌ أَلِيف» بـالتركيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "evcil hayvan",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kartal",
+       "lang": "tr",
+       "why": {
+        "ar": "«kartal» = نَسْر"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kuyruk",
+       "lang": "tr",
+       "why": {
+        "ar": "«kuyruk» = ذَيْل"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "evcil hayvan = حَيَوَانٌ أَلِيف"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة"
+   },
+   "points": [
+    {
+     "ar": "الكلمات الجديدة: fil, maymun, kurbağa, böcek, kuyruk, evcil hayvan, hayvanat bahçesi"
+    },
+    {
+     "ar": "تابع التدرّب عليها في بطاقات المراجعة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "درس مفردات مولَّد من قوائم الموضوعات (scripts/vocab)؛ يجب أن يراجع ناطق أصليّ المعاني والجمل."
+ }
+}

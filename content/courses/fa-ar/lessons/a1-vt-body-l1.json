@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "fa-ar.a1.vt-body.l1",
+ "courseId": "fa-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "fa": "بدن و سلامت 1"
+ },
+ "objective": {
+  "fa": "شناختن، شنیدن و نوشتن 12 واژهٔ عربی دربارهٔ بدن و سلامت: جِسْم, رَأْس, شَعْر, وَجْه, عَيْن, أُذُن, أَنْف, فَم, سِنّ, لِسَان, رَقَبَة, كَتِف."
+ },
+ "outcomes": [
+  {
+   "fa": "معنی این واژه‌ها را می‌دانم."
+  },
+  {
+   "fa": "وقتی واژه‌ها را می‌شنوم آن‌ها را می‌شناسم."
+  },
+  {
+   "fa": "می‌توانم واژه‌ها را به عربی بنویسم."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "fa-ar.a1.vt-jobs.l4"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.v.body",
+  "ar.a1.ras",
+  "ar.v.hair",
+  "ar.v.face",
+  "ar.v.eye",
+  "ar.v.ear",
+  "ar.v.nose",
+  "ar.v.mouth",
+  "ar.v.tooth",
+  "ar.v.tongue",
+  "ar.v.neck",
+  "ar.v.shoulder"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "fa": "از درس‌های قبل"
+   },
+   "points": [
+    {
+     "fa": "واژه‌های تازه را بلند تکرار کن و به کارت‌های مرور اضافه کن."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "fa": "واژه‌های تازه"
+   },
+   "paragraphs": [
+    {
+     "fa": "در این درس 12 واژه دربارهٔ بدن و سلامت هست. به هر واژه گوش کن و بلند تکرارش کن."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "fa": "واژه‌ها"
+   },
+   "words": [
+    {
+     "entryId": "ar.v.body"
+    },
+    {
+     "entryId": "ar.a1.ras"
+    },
+    {
+     "entryId": "ar.v.hair"
+    },
+    {
+     "entryId": "ar.v.face"
+    },
+    {
+     "entryId": "ar.v.eye"
+    },
+    {
+     "entryId": "ar.v.ear"
+    },
+    {
+     "entryId": "ar.v.nose"
+    },
+    {
+     "entryId": "ar.v.mouth"
+    },
+    {
+     "entryId": "ar.v.tooth"
+    },
+    {
+     "entryId": "ar.v.tongue"
+    },
+    {
+     "entryId": "ar.v.neck"
+    },
+    {
+     "entryId": "ar.v.shoulder"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "fa": "جمله‌های نمونه"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-body-l1.s0",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "رَأْسِي يُؤْلِمُنِي، وَعِنْدِي حُمَّى أَيْضًا."
+      }
+     ],
+     "translations": {
+      "fa": "سرم درد می‌کند و تب هم دارم."
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "اغْسِلْ يَدَيْكَ!"
+      }
+     ],
+     "translations": {
+      "fa": "دست‌هایت را بشور!"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.s2",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "عَيْنَا ابْنَتِي زَرْقَاوَانِ وَشَعْرُهَا أَشْقَرُ."
+      }
+     ],
+     "translations": {
+      "fa": "چشم‌های دخترم آبی است و موهایش بور است."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "fa": "شنیدن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام واژه؟"
+     },
+     "audio": {
+      "text": "أُذُن",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أُذُن",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "قَدَم",
+       "lang": "ar",
+       "why": {
+        "fa": "«قَدَم» = پا"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بَطْن",
+       "lang": "ar",
+       "why": {
+        "fa": "«بَطْن» = شکم"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "أُذُن = گوش"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام واژه؟"
+     },
+     "audio": {
+      "text": "شَعْر",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شَعْر",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "سَاق",
+       "lang": "ar",
+       "why": {
+        "fa": "«سَاق» = ساق پا"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَلَمُ الْأَسْنَان",
+       "lang": "ar",
+       "why": {
+        "fa": "«أَلَمُ الْأَسْنَان» = دندان‌درد"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "شَعْر = مو"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "fa": "گوش کن. کدام واژه؟"
+     },
+     "audio": {
+      "text": "فَم",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فَم",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أَلَمُ الْأَسْنَان",
+       "lang": "ar",
+       "why": {
+        "fa": "«أَلَمُ الْأَسْنَان» = دندان‌درد"
+       }
+      },
+      {
+       "id": "c",
+       "text": "صُدَاع",
+       "lang": "ar",
+       "why": {
+        "fa": "«صُدَاع» = سردرد"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "فَم = دهان"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "fa": "خواندن و نوشتن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "وَجْه",
+      "lang": "ar"
+     },
+     "prompt": {
+      "fa": "«وَجْه» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صورت",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "انگشت",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «إِصْبَع» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "درد",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «أَلَم» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "وَجْه = صورت"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "عَيْن",
+      "lang": "ar"
+     },
+     "prompt": {
+      "fa": "«عَيْن» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "چشم",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دندان‌درد",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «أَلَمُ الْأَسْنَان» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سینه",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «صَدْر» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "عَيْن = چشم"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "fa": "«چشم» به عربی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عَيْن",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "فَم",
+       "lang": "ar",
+       "why": {
+        "fa": "«فَم» = دهان"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَلَمُ الْأَسْنَان",
+       "lang": "ar",
+       "why": {
+        "fa": "«أَلَمُ الْأَسْنَان» = دندان‌درد"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "عَيْن = چشم"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "fa": "صحبت کردن"
+   },
+   "intro": {
+    "fa": "واژه‌ها را یکی‌یکی بلند بگو و صدایت را ضبط کن."
+   },
+   "prompts": [
+    {
+     "text": "جِسْم, رَأْس, شَعْر, وَجْه, عَيْن, أُذُن",
+     "lang": "ar",
+     "translation": {
+      "fa": "بدن, سر, مو, صورت, چشم, گوش"
+     }
+    },
+    {
+     "text": "أَنْف, فَم, سِنّ, لِسَان, رَقَبَة, كَتِف",
+     "lang": "ar",
+     "translation": {
+      "fa": "بینی, دهان, دندان, زبان, گردن, شانه"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "fa": "فارسی ← عربی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«گردن» به عربی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "رَقَبَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "قَلْب",
+       "lang": "ar",
+       "why": {
+        "fa": "«قَلْب» = قلب"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ظَهْر",
+       "lang": "ar",
+       "why": {
+        "fa": "«ظَهْر» = پشت"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "رَقَبَة = گردن"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«زبان» به عربی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "لِسَان",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "جِسْم",
+       "lang": "ar",
+       "why": {
+        "fa": "«جِسْم» = بدن"
+       }
+      },
+      {
+       "id": "c",
+       "text": "زُكَام",
+       "lang": "ar",
+       "why": {
+        "fa": "«زُكَام» = سرماخوردگی"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "لِسَان = زبان"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "fa": "«بینی» به عربی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَنْف",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "قَدَم",
+       "lang": "ar",
+       "why": {
+        "fa": "«قَدَم» = پا"
+       }
+      },
+      {
+       "id": "c",
+       "text": "فَم",
+       "lang": "ar",
+       "why": {
+        "fa": "«فَم» = دهان"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "أَنْف = بینی"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "fa": "عربی ← فارسی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "جفت کن."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "أُذُن",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "گوش",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "شَعْر",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "مو",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "فَم",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "دهان",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "وَجْه",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "صورت",
+        "lang": "fa"
+       }
+      },
+      {
+       "left": {
+        "text": "عَيْن",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "چشم",
+        "lang": "fa"
+       }
+      }
+     ],
+     "explanation": {
+      "fa": "أُذُن = گوش; شَعْر = مو; فَم = دهان; وَجْه = صورت; عَيْن = چشم"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "fa": "ارزیابی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "جِسْم",
+      "lang": "ar"
+     },
+     "prompt": {
+      "fa": "«جِسْم» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بدن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "قلب",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «قَلْب» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دندان‌درد",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «أَلَمُ الْأَسْنَان» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "جِسْم = بدن"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "سِنّ",
+      "lang": "ar"
+     },
+     "prompt": {
+      "fa": "«سِنّ» یعنی چه؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دندان",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "مو",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «شَعْر» است."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دهان",
+       "lang": "fa",
+       "why": {
+        "fa": "این معنی «فَم» است."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "سِنّ = دندان"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "«سر» به عربی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "رَأْس",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أَنْف",
+       "lang": "ar",
+       "why": {
+        "fa": "«أَنْف» = بینی"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سَاق",
+       "lang": "ar",
+       "why": {
+        "fa": "«سَاق» = ساق پا"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "رَأْس = سر"
+     }
+    },
+    {
+     "id": "a1-vt-body-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "fa": "«شانه» به عربی کدام است؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "كَتِف",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "شَعْر",
+       "lang": "ar",
+       "why": {
+        "fa": "«شَعْر» = مو"
+       }
+      },
+      {
+       "id": "c",
+       "text": "وَجْه",
+       "lang": "ar",
+       "why": {
+        "fa": "«وَجْه» = صورت"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "fa": "كَتِف = شانه"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "fa": "خلاصه"
+   },
+   "points": [
+    {
+     "fa": "واژه‌های تازه: جِسْم, رَأْس, شَعْر, وَجْه, عَيْن, أُذُن, أَنْف, فَم, سِنّ, لِسَان, رَقَبَة, كَتِف"
+    },
+    {
+     "fa": "تمرین را با کارت‌های مرور ادامه بده."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "درس واژه از فهرست‌های موضوعی (scripts/vocab) ساخته شده است؛ معنی‌ها و جمله‌ها باید به‌دست گویشور بومی بازبینی شوند."
+ }
+}

@@ -1,0 +1,827 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-fa.a1.vt-city.l1",
+ "courseId": "tr-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Şehirde yerler 1"
+ },
+ "objective": {
+  "tr": "Şehirde yerler konusunda 12 Farsça kelimeyi tanımak, dinlemek ve yazmak: شهر, روستا, محله, سوپرمارکت, مغازه, بانک, اداره پست, داروخانه, مسجد, کلیسا, پارک, موزه."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri Farsça yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-fa.a1.vt-transport.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.ls.city",
+  "fa.b1.rusta",
+  "fa.v.neighbourhood",
+  "fa.v.supermarket",
+  "fa.ls.shop",
+  "fa.ls.bank",
+  "fa.v.post-office",
+  "fa.a1.darukhane",
+  "fa.v.mosque",
+  "fa.v.church",
+  "fa.b1.park",
+  "fa.v.museum"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Şehirde yerler» konusundan 12 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "fa.ls.city"
+    },
+    {
+     "entryId": "fa.b1.rusta"
+    },
+    {
+     "entryId": "fa.v.neighbourhood"
+    },
+    {
+     "entryId": "fa.v.supermarket"
+    },
+    {
+     "entryId": "fa.ls.shop"
+    },
+    {
+     "entryId": "fa.ls.bank"
+    },
+    {
+     "entryId": "fa.v.post-office"
+    },
+    {
+     "entryId": "fa.a1.darukhane"
+    },
+    {
+     "entryId": "fa.v.mosque"
+    },
+    {
+     "entryId": "fa.v.church"
+    },
+    {
+     "entryId": "fa.b1.park"
+    },
+    {
+     "entryId": "fa.v.museum"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-city-l1.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "داروخانه کنار بانک است."
+      }
+     ],
+     "translations": {
+      "tr": "Eczane bankanın yanında."
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "هتل روبه‌روی موزه است."
+      }
+     ],
+     "translations": {
+      "tr": "Otel müzenin karşısında."
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این شهر خیلی شلوغ است؛ روستای ما ساکت‌تر است."
+      }
+     ],
+     "translations": {
+      "tr": "Bu şehir çok kalabalık, köyümüz daha sessiz."
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.s3",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "کتابخانه کجاست؟ — گوشهٔ میدان."
+      }
+     ],
+     "translations": {
+      "tr": "Kütüphane nerede? — Meydanın köşesinde."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-city-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "پارک",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پارک",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "کلیسا",
+       "lang": "fa",
+       "why": {
+        "tr": "'کلیسا' = kilise"
+       }
+      },
+      {
+       "id": "c",
+       "text": "هتل",
+       "lang": "fa",
+       "why": {
+        "tr": "'هتل' = otel"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "پارک = park"
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "محله",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "محله",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "مسجد",
+       "lang": "fa",
+       "why": {
+        "tr": "'مسجد' = cami"
+       }
+      },
+      {
+       "id": "c",
+       "text": "شهر",
+       "lang": "fa",
+       "why": {
+        "tr": "'شهر' = şehir"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "محله = mahalle"
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "مسجد",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مسجد",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سوپرمارکت",
+       "lang": "fa",
+       "why": {
+        "tr": "'سوپرمارکت' = süpermarket"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کلیسا",
+       "lang": "fa",
+       "why": {
+        "tr": "'کلیسا' = kilise"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "مسجد = cami"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-city-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "داروخانه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'داروخانه' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "eczane",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "meydan",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'میدان' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "postane",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'اداره پست' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "داروخانه = eczane"
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "مغازه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'مغازه' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dükkân",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "meydan",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'میدان' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "park",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'پارک' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "مغازه = dükkân"
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "tr": "'dükkân' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مغازه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "کافه",
+       "lang": "fa",
+       "why": {
+        "tr": "'کافه' = kafe"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ساختمان",
+       "lang": "fa",
+       "why": {
+        "tr": "'ساختمان' = bina"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "مغازه = dükkân"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "شهر, روستا, محله, سوپرمارکت, مغازه, بانک",
+     "lang": "fa",
+     "translation": {
+      "tr": "şehir, köy, mahalle, süpermarket, dükkân, banka"
+     }
+    },
+    {
+     "text": "اداره پست, داروخانه, مسجد, کلیسا, پارک, موزه",
+     "lang": "fa",
+     "translation": {
+      "tr": "postane, eczane, cami, kilise, park, müze"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → Farsça"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-city-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'müze' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "موزه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ساکت",
+       "lang": "fa",
+       "why": {
+        "tr": "'ساکت' = sessiz"
+       }
+      },
+      {
+       "id": "c",
+       "text": "اداره پست",
+       "lang": "fa",
+       "why": {
+        "tr": "'اداره پست' = postane"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "موزه = müze"
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'köy' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "روستا",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "کلانتری",
+       "lang": "fa",
+       "why": {
+        "tr": "'کلانتری' = karakol"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کافه",
+       "lang": "fa",
+       "why": {
+        "tr": "'کافه' = kafe"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "روستا = köy"
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'postane' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اداره پست",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "شهرداری",
+       "lang": "fa",
+       "why": {
+        "tr": "'شهرداری' = belediye"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ساکت",
+       "lang": "fa",
+       "why": {
+        "tr": "'ساکت' = sessiz"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "اداره پست = postane"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Farsça → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-city-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "پارک",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "park",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "محله",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "mahalle",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "مسجد",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "cami",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "داروخانه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "eczane",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "مغازه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "dükkân",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "پارک = park; محله = mahalle; مسجد = cami; داروخانه = eczane; مغازه = dükkân"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-city-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "سوپرمارکت",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'سوپرمارکت' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "süpermarket",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "karakol",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'کلانتری' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "meydan",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'میدان' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "سوپرمارکت = süpermarket"
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "شهر",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'شهر' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "şehir",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "sinema",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'سینما' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "sessiz",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'ساکت' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "شهر = şehir"
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'kilise' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کلیسا",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "مغازه",
+       "lang": "fa",
+       "why": {
+        "tr": "'مغازه' = dükkân"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مسجد",
+       "lang": "fa",
+       "why": {
+        "tr": "'مسجد' = cami"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "کلیسا = kilise"
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'banka' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بانک",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پارک",
+       "lang": "fa",
+       "why": {
+        "tr": "'پارک' = park"
+       }
+      },
+      {
+       "id": "c",
+       "text": "اداره پست",
+       "lang": "fa",
+       "why": {
+        "tr": "'اداره پست' = postane"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "بانک = banka"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: شهر, روستا, محله, سوپرمارکت, مغازه, بانک, اداره پست, داروخانه, مسجد, کلیسا, پارک, موزه"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

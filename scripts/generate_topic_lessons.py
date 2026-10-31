@@ -140,7 +140,15 @@ def load_topics():
             (rows if mode == 'rows' else sents).append(rec)
         meta['title'] = dict(kv.split('=', 1) for kv in meta['title'].split('|'))
         meta['title_l'] = dict(kv.split('=', 1) for kv in meta.get('title_lower', '').split('|') if '=' in kv)
-        topics.append({'file': f.stem, 'id': meta['topic'], 'level': meta.get('level', 'A1'), 'icon': meta.get('icon', '📚'),
+        # İsteğe bağlı kural açıklamaları: <dosya>.rules — satır başına "hedef<TAB>öğrenci dili<TAB>paragraf"
+        rules = {}
+        rf = f.with_suffix('.rules')
+        if rf.exists():
+            for raw in rf.read_text(encoding='utf-8').splitlines():
+                if raw.strip() and not raw.startswith('#'):
+                    tg, sr, text = raw.split('\t', 2)
+                    rules.setdefault((tg, sr), []).append(text.strip())
+        topics.append({'file': f.stem, 'id': meta['topic'], 'rules': rules, 'level': meta.get('level', 'A1'), 'icon': meta.get('icon', '📚'),
                        'title': meta['title'], 'title_l': meta['title_l'], 'rows': rows, 'sentences': sents})
     return topics
 
@@ -167,6 +175,10 @@ def compatible(entry, row, lang):
     return bool(set().union(*[words_of(x) for x in have]) & words_of(row[ref]))
 
 
+def bare(s):
+    return re.sub(r'\s*\([^)]*\)', '', s).strip() or s
+
+
 def build_lexicons(topics):
     lex = {l: json.loads((ROOT / f'content/lexicon/{l}.json').read_text(encoding='utf-8')) for l in LANGS}
     by_lemma = {l: {} for l in LANGS}
@@ -178,7 +190,8 @@ def build_lexicons(topics):
     for t in topics:
         for i, row in enumerate(t['rows']):
             for l in LANGS:
-                lemma = row[l]
+                # Ayraç içi yalnız anlamı ayırt eder ("ay (takvim)"); kelimenin kendisine girmez
+                lemma = bare(row[l])
                 entry = next((e for e in by_lemma[l].get(lemma, []) if compatible(e, row, l)), None)
                 if entry is None:
                     base = f'{l}.v.{slug(row["en"])}'
@@ -337,7 +350,7 @@ def make_lesson(cid, src, tgt, t, lid, n, nlessons, chunk, all_items, sentences,
     write_ex = typed(f'{tag}.type.0', w[4 % len(w)]) if tgt in ('tr', 'en', 'kmr') else mc_word(f'{tag}.write.0', w[4 % len(w)], 'writing')
     sections = [
         {'id': 'review', 'type': 'review', 'slot': 'review', 'title': L(fmt('review')), 'points': [L(fmt('rev1'))]},
-        {'id': 'intro', 'type': 'explanation', 'slot': 'explanation', 'title': L(fmt('intro')), 'paragraphs': [L(fmt('p1', count=len(words)))]},
+        {'id': 'intro', 'type': 'explanation', 'slot': 'explanation', 'title': L(fmt('intro')), 'paragraphs': [L(fmt('p1', count=len(words)))] + [L(x) for x in t['rules'].get((tgt, src), [])]},
         {'id': 'words', 'type': 'vocabulary', 'slot': 'vocabulary', 'title': L(fmt('words')), 'words': [{'entryId': it[0]['id']} for it in words]},
     ]
     if sentences:

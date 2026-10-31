@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-fa.a1.vt-food.l2",
+ "courseId": "ar-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "الطَّعَامُ وَالشَّرَاب 2"
+ },
+ "objective": {
+  "ar": "التعرّف على 12 كلمة الفارسيّة عن الطعام والشراب وسماعها وكتابتها: برنج, سوپ, سالاد, ماست, کره, عسل, شکر, نمک, فلفل سیاه, زیتون, ماکارونی, کیک."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف معنى هذه الكلمات."
+  },
+  {
+   "ar": "أتعرّف على الكلمات عندما أسمعها."
+  },
+  {
+   "ar": "أستطيع كتابة الكلمات بـالفارسيّة."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-fa.a1.vt-food.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.rice",
+  "fa.v.soup",
+  "fa.v.salad",
+  "fa.v.yogurt",
+  "fa.v.butter",
+  "fa.v.honey",
+  "fa.ls.sugar",
+  "fa.ls.salt",
+  "fa.v.black-pepper",
+  "fa.v.olive",
+  "fa.v.pasta",
+  "fa.b1.keyk"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ردّد الكلمات الجديدة بصوت عالٍ وأضفها إلى بطاقات المراجعة."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "كلمات جديدة"
+   },
+   "paragraphs": [
+    {
+     "ar": "في هذا الدرس 12 كلمة عن الطعام والشراب. استمع إلى كلّ كلمة وردّدها بصوت عالٍ."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.rice"
+    },
+    {
+     "entryId": "fa.v.soup"
+    },
+    {
+     "entryId": "fa.v.salad"
+    },
+    {
+     "entryId": "fa.v.yogurt"
+    },
+    {
+     "entryId": "fa.v.butter"
+    },
+    {
+     "entryId": "fa.v.honey"
+    },
+    {
+     "entryId": "fa.ls.sugar"
+    },
+    {
+     "entryId": "fa.ls.salt"
+    },
+    {
+     "entryId": "fa.v.black-pepper"
+    },
+    {
+     "entryId": "fa.v.olive"
+    },
+    {
+     "entryId": "fa.v.pasta"
+    },
+    {
+     "entryId": "fa.b1.keyk"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "جمل أمثلة"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-food-l2.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این غذا خیلی خوشمزه است، ولی کمی شور است."
+      }
+     ],
+     "translations": {
+      "ar": "هَذَا الطَّعَامُ لَذِيذٌ جِدًّا لَكِنَّهُ مَالِحٌ قَلِيلًا."
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "برای شام مرغ و سالاد داریم."
+      }
+     ],
+     "translations": {
+      "ar": "فِي الْعَشَاءِ دَجَاجٌ وَسَلَطَةٌ."
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "گارسون، یک آب لطفاً."
+      }
+     ],
+     "translations": {
+      "ar": "يَا نَادِلُ، مَاءً مِنْ فَضْلِكَ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ كلمة؟"
+     },
+     "audio": {
+      "text": "فلفل سیاه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فلفل سیاه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نوشیدنی",
+       "lang": "fa",
+       "why": {
+        "ar": "«نوشیدنی» = مَشْرُوب"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ناهار",
+       "lang": "fa",
+       "why": {
+        "ar": "«ناهار» = غَدَاء"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "فلفل سیاه = فُلْفُل أَسْوَد"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ كلمة؟"
+     },
+     "audio": {
+      "text": "ماکارونی",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ماکارونی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "تخم‌مرغ",
+       "lang": "fa",
+       "why": {
+        "ar": "«تخم‌مرغ» = بَيْضَة"
+       }
+      },
+      {
+       "id": "c",
+       "text": "آبمیوه",
+       "lang": "fa",
+       "why": {
+        "ar": "«آبمیوه» = عَصِير"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "ماکارونی = مَعْكَرُونَة"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ كلمة؟"
+     },
+     "audio": {
+      "text": "سوپ",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سوپ",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "شیر",
+       "lang": "fa",
+       "why": {
+        "ar": "«شیر» = حَلِيب"
+       }
+      },
+      {
+       "id": "c",
+       "text": "زیتون",
+       "lang": "fa",
+       "why": {
+        "ar": "«زیتون» = زَيْتُون"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "سوپ = حَسَاء"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "شکر",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ar": "ما معنى «شکر»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سُكَّر",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مَاء",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «آب»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "حُلْو",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «شیرین»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "شکر = سُكَّر"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "زیتون",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ar": "ما معنى «زیتون»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "زَيْتُون",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "خُبْز",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «نان»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "حَلِيب",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «شیر»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "زیتون = زَيْتُون"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "ar": "ما «زَيْتُون» بـالفارسيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "زیتون",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "رستوران",
+       "lang": "fa",
+       "why": {
+        "ar": "«رستوران» = مَطْعَم"
+       }
+      },
+      {
+       "id": "c",
+       "text": "گارسون",
+       "lang": "fa",
+       "why": {
+        "ar": "«گارسون» = نَادِل"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "زیتون = زَيْتُون"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "التحدّث"
+   },
+   "intro": {
+    "ar": "قل الكلمات واحدة واحدة بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "برنج, سوپ, سالاد, ماست, کره, عسل",
+     "lang": "fa",
+     "translation": {
+      "ar": "أَرُزّ, حَسَاء, سَلَطَة, زَبَادِي, زُبْدَة, عَسَل"
+     }
+    },
+    {
+     "text": "شکر, نمک, فلفل سیاه, زیتون, ماکارونی, کیک",
+     "lang": "fa",
+     "translation": {
+      "ar": "سُكَّر, مِلْح, فُلْفُل أَسْوَد, زَيْتُون, مَعْكَرُونَة, كَعْكَة"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "العربيّة ← الفارسيّة"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "ما «كَعْكَة» بـالفارسيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کیک",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "چای",
+       "lang": "fa",
+       "why": {
+        "ar": "«چای» = شَاي"
+       }
+      },
+      {
+       "id": "c",
+       "text": "عسل",
+       "lang": "fa",
+       "why": {
+        "ar": "«عسل» = عَسَل"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "کیک = كَعْكَة"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "ما «زَبَادِي» بـالفارسيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ماست",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "چای",
+       "lang": "fa",
+       "why": {
+        "ar": "«چای» = شَاي"
+       }
+      },
+      {
+       "id": "c",
+       "text": "صبحانه",
+       "lang": "fa",
+       "why": {
+        "ar": "«صبحانه» = فُطُور"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "ماست = زَبَادِي"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "ما «سَلَطَة» بـالفارسيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سالاد",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ماکارونی",
+       "lang": "fa",
+       "why": {
+        "ar": "«ماکارونی» = مَعْكَرُونَة"
+       }
+      },
+      {
+       "id": "c",
+       "text": "آبمیوه",
+       "lang": "fa",
+       "why": {
+        "ar": "«آبمیوه» = عَصِير"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "سالاد = سَلَطَة"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "الفارسيّة ← العربيّة"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "فلفل سیاه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "فُلْفُل أَسْوَد",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "ماکارونی",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "مَعْكَرُونَة",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "سوپ",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "حَسَاء",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "شکر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "سُكَّر",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "زیتون",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "زَيْتُون",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "فلفل سیاه = فُلْفُل أَسْوَد; ماکارونی = مَعْكَرُونَة; سوپ = حَسَاء; شکر = سُكَّر; زیتون = زَيْتُون"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l2.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "کره",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ar": "ما معنى «کره»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "زُبْدَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "جُبْن",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «پنیر»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سَلَطَة",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «سالاد»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "کره = زُبْدَة"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "نمک",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ar": "ما معنى «نمک»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مِلْح",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "عَصِير",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «آبمیوه»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "فُلْفُل أَسْوَد",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «فلفل سیاه»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "نمک = مِلْح"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "ما «عَسَل» بـالفارسيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عسل",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "رستوران",
+       "lang": "fa",
+       "why": {
+        "ar": "«رستوران» = مَطْعَم"
+       }
+      },
+      {
+       "id": "c",
+       "text": "شکر",
+       "lang": "fa",
+       "why": {
+        "ar": "«شکر» = سُكَّر"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "عسل = عَسَل"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "ما «أَرُزّ» بـالفارسيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "برنج",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "آبمیوه",
+       "lang": "fa",
+       "why": {
+        "ar": "«آبمیوه» = عَصِير"
+       }
+      },
+      {
+       "id": "c",
+       "text": "رستوران",
+       "lang": "fa",
+       "why": {
+        "ar": "«رستوران» = مَطْعَم"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "برنج = أَرُزّ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة"
+   },
+   "points": [
+    {
+     "ar": "الكلمات الجديدة: برنج, سوپ, سالاد, ماست, کره, عسل, شکر, نمک, فلفل سیاه, زیتون, ماکارونی, کیک"
+    },
+    {
+     "ar": "تابع التدرّب عليها في بطاقات المراجعة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "درس مفردات مولَّد من قوائم الموضوعات (scripts/vocab)؛ يجب أن يراجع ناطق أصليّ المعاني والجمل."
+ }
+}

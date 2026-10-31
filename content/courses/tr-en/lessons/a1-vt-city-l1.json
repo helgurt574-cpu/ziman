@@ -1,0 +1,814 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.vt-city.l1",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Şehirde yerler 1"
+ },
+ "objective": {
+  "tr": "Şehirde yerler konusunda 12 İngilizce kelimeyi tanımak, dinlemek ve yazmak: city, village, neighbourhood, supermarket, shop, bank, post office, pharmacy, mosque, church, park, museum."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri İngilizce yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-en.a1.vt-transport.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.b1.city",
+  "en.b1.village",
+  "en.v.neighbourhood",
+  "en.v.supermarket",
+  "en.a1.shop",
+  "en.v.bank",
+  "en.v.post-office",
+  "en.a1.pharmacy",
+  "en.v.mosque",
+  "en.v.church",
+  "en.b1.park",
+  "en.v.museum"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Şehirde yerler» konusundan 12 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.b1.city"
+    },
+    {
+     "entryId": "en.b1.village"
+    },
+    {
+     "entryId": "en.v.neighbourhood"
+    },
+    {
+     "entryId": "en.v.supermarket"
+    },
+    {
+     "entryId": "en.a1.shop"
+    },
+    {
+     "entryId": "en.v.bank"
+    },
+    {
+     "entryId": "en.v.post-office"
+    },
+    {
+     "entryId": "en.a1.pharmacy"
+    },
+    {
+     "entryId": "en.v.mosque"
+    },
+    {
+     "entryId": "en.v.church"
+    },
+    {
+     "entryId": "en.b1.park"
+    },
+    {
+     "entryId": "en.v.museum"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-city-l1.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The pharmacy is next to the bank."
+      }
+     ],
+     "translations": {
+      "tr": "Eczane bankanın yanında."
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The hotel is opposite the museum."
+      }
+     ],
+     "translations": {
+      "tr": "Otel müzenin karşısında."
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "This city is very crowded; our village is quieter."
+      }
+     ],
+     "translations": {
+      "tr": "Bu şehir çok kalabalık, köyümüz daha sessiz."
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Where is the library? — On the corner of the square."
+      }
+     ],
+     "translations": {
+      "tr": "Kütüphane nerede? — Meydanın köşesinde."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-city-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "park",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "park",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "village",
+       "lang": "en",
+       "why": {
+        "tr": "'village' = köy"
+       }
+      },
+      {
+       "id": "c",
+       "text": "square",
+       "lang": "en",
+       "why": {
+        "tr": "'square' = meydan"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "park = park"
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "pharmacy",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "pharmacy",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "corner",
+       "lang": "en",
+       "why": {
+        "tr": "'corner' = köşe"
+       }
+      },
+      {
+       "id": "c",
+       "text": "village",
+       "lang": "en",
+       "why": {
+        "tr": "'village' = köy"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "pharmacy = eczane"
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "supermarket",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "supermarket",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "police station",
+       "lang": "en",
+       "why": {
+        "tr": "'police station' = karakol"
+       }
+      },
+      {
+       "id": "c",
+       "text": "hotel",
+       "lang": "en",
+       "why": {
+        "tr": "'hotel' = otel"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "supermarket = süpermarket"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-city-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "city",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'city' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "şehir",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "müze",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'museum' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "mahalle",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'neighbourhood' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "city = şehir"
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "church",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'church' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kilise",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "sinema",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'cinema' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "dükkân",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'shop' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "church = kilise"
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: 'kilise'"
+     },
+     "stimulus": {
+      "text": "kilise",
+      "lang": "tr"
+     },
+     "answers": [
+      "church"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "tr": "church = kilise"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "city, village, neighbourhood, supermarket, shop, bank",
+     "lang": "en",
+     "translation": {
+      "tr": "şehir, köy, mahalle, süpermarket, dükkân, banka"
+     }
+    },
+    {
+     "text": "post office, pharmacy, mosque, church, park, museum",
+     "lang": "en",
+     "translation": {
+      "tr": "postane, eczane, cami, kilise, park, müze"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → İngilizce"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-city-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'köy' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "village",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "pharmacy",
+       "lang": "en",
+       "why": {
+        "tr": "'pharmacy' = eczane"
+       }
+      },
+      {
+       "id": "c",
+       "text": "café",
+       "lang": "en",
+       "why": {
+        "tr": "'café' = kafe"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "village = köy"
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'cami' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "mosque",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "post office",
+       "lang": "en",
+       "why": {
+        "tr": "'post office' = postane"
+       }
+      },
+      {
+       "id": "c",
+       "text": "police station",
+       "lang": "en",
+       "why": {
+        "tr": "'police station' = karakol"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "mosque = cami"
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'banka' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bank",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "police station",
+       "lang": "en",
+       "why": {
+        "tr": "'police station' = karakol"
+       }
+      },
+      {
+       "id": "c",
+       "text": "corner",
+       "lang": "en",
+       "why": {
+        "tr": "'corner' = köşe"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "bank = banka"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizce → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-city-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "park",
+        "lang": "en"
+       },
+       "right": {
+        "text": "park",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "pharmacy",
+        "lang": "en"
+       },
+       "right": {
+        "text": "eczane",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "supermarket",
+        "lang": "en"
+       },
+       "right": {
+        "text": "süpermarket",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "city",
+        "lang": "en"
+       },
+       "right": {
+        "text": "şehir",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "church",
+        "lang": "en"
+       },
+       "right": {
+        "text": "kilise",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "park = park; pharmacy = eczane; supermarket = süpermarket; city = şehir; church = kilise"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-city-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "post office",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'post office' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "postane",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "bina",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'building' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kafe",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'café' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "post office = postane"
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "museum",
+      "lang": "en"
+     },
+     "prompt": {
+      "tr": "'museum' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "müze",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "postane",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'post office' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kütüphane",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'library' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "museum = müze"
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'dükkân' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "shop",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "police station",
+       "lang": "en",
+       "why": {
+        "tr": "'police station' = karakol"
+       }
+      },
+      {
+       "id": "c",
+       "text": "hotel",
+       "lang": "en",
+       "why": {
+        "tr": "'hotel' = otel"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "shop = dükkân"
+     }
+    },
+    {
+     "id": "a1-vt-city-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'mahalle' İngilizce hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "neighbourhood",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "pharmacy",
+       "lang": "en",
+       "why": {
+        "tr": "'pharmacy' = eczane"
+       }
+      },
+      {
+       "id": "c",
+       "text": "supermarket",
+       "lang": "en",
+       "why": {
+        "tr": "'supermarket' = süpermarket"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "neighbourhood = mahalle"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: city, village, neighbourhood, supermarket, shop, bank, post office, pharmacy, mosque, church, park, museum"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

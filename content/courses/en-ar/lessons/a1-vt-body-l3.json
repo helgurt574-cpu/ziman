@@ -1,0 +1,717 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a1.vt-body.l3",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Body and health 3"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 9 Arabic words about the body and health: أَلَمُ الْأَسْنَان, حُمَّى, سُعَال, زُكَام, دَوَاء, مُسْتَشْفَى, مَرِيض, سَلِيم, مُتْعَب."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Arabic."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ar.a1.vt-body.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.v.toothache",
+  "ar.a1.humma",
+  "ar.v.cough",
+  "ar.v.cold-illness",
+  "ar.a1.dawa",
+  "ar.v.hospital",
+  "ar.a1.marid",
+  "ar.v.healthy",
+  "ar.a2.mutab"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 9 words about the body and health. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.v.toothache"
+    },
+    {
+     "entryId": "ar.a1.humma"
+    },
+    {
+     "entryId": "ar.v.cough"
+    },
+    {
+     "entryId": "ar.v.cold-illness"
+    },
+    {
+     "entryId": "ar.a1.dawa"
+    },
+    {
+     "entryId": "ar.v.hospital"
+    },
+    {
+     "entryId": "ar.a1.marid"
+    },
+    {
+     "entryId": "ar.v.healthy"
+    },
+    {
+     "entryId": "ar.a2.mutab"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-body-l3.s0",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَبِي مَرِيضٌ، هُوَ فِي الْمُسْتَشْفَى."
+      }
+     ],
+     "translations": {
+      "en": "My father is ill; he is in hospital."
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "عِنْدِي زُكَامٌ وَأَنَا أَسْعُلُ."
+      }
+     ],
+     "translations": {
+      "en": "I have a cold and I'm coughing."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "مُتْعَب",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مُتْعَب",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مَرِيض",
+       "lang": "ar",
+       "why": {
+        "en": "'مَرِيض' = ill, sick"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سَلِيم",
+       "lang": "ar",
+       "why": {
+        "en": "'سَلِيم' = healthy"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مُتْعَب = tired"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "مُسْتَشْفَى",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مُسْتَشْفَى",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "عَيْن",
+       "lang": "ar",
+       "why": {
+        "en": "'عَيْن' = eye"
+       }
+      },
+      {
+       "id": "c",
+       "text": "حُمَّى",
+       "lang": "ar",
+       "why": {
+        "en": "'حُمَّى' = fever"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مُسْتَشْفَى = hospital"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "أَلَمُ الْأَسْنَان",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "أَلَمُ الْأَسْنَان",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "إِصْبَع",
+       "lang": "ar",
+       "why": {
+        "en": "'إِصْبَع' = finger"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سَاق",
+       "lang": "ar",
+       "why": {
+        "en": "'سَاق' = leg"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "أَلَمُ الْأَسْنَان = toothache"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "حُمَّى",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'حُمَّى' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "fever",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "leg",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'سَاق'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "tooth",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'سِنّ'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "حُمَّى = fever"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "سَلِيم",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'سَلِيم' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "healthy",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "ill, sick",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مَرِيض'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "tired",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مُتْعَب'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سَلِيم = healthy"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'healthy' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سَلِيم",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مُتْعَب",
+       "lang": "ar",
+       "why": {
+        "en": "'مُتْعَب' = tired"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مَرِيض",
+       "lang": "ar",
+       "why": {
+        "en": "'مَرِيض' = ill, sick"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سَلِيم = healthy"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "أَلَمُ الْأَسْنَان, حُمَّى, سُعَال, زُكَام, دَوَاء, مُسْتَشْفَى",
+     "lang": "ar",
+     "translation": {
+      "en": "toothache, fever, cough, cold (illness), medicine, hospital"
+     }
+    },
+    {
+     "text": "مَرِيض, سَلِيم, مُتْعَب",
+     "lang": "ar",
+     "translation": {
+      "en": "ill, sick, healthy, tired"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'medicine' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دَوَاء",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "أُذُن",
+       "lang": "ar",
+       "why": {
+        "en": "'أُذُن' = ear"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَنْف",
+       "lang": "ar",
+       "why": {
+        "en": "'أَنْف' = nose"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دَوَاء = medicine"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'cold (illness)' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "زُكَام",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "فَم",
+       "lang": "ar",
+       "why": {
+        "en": "'فَم' = mouth"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سِنّ",
+       "lang": "ar",
+       "why": {
+        "en": "'سِنّ' = tooth"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "زُكَام = cold (illness)"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'cough' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سُعَال",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "شَعْر",
+       "lang": "ar",
+       "why": {
+        "en": "'شَعْر' = hair"
+       }
+      },
+      {
+       "id": "c",
+       "text": "أَنْف",
+       "lang": "ar",
+       "why": {
+        "en": "'أَنْف' = nose"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سُعَال = cough"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "مُتْعَب",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "tired",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "مُسْتَشْفَى",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "hospital",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "أَلَمُ الْأَسْنَان",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "toothache",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "حُمَّى",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "fever",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "سَلِيم",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "healthy",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "مُتْعَب = tired; مُسْتَشْفَى = hospital; أَلَمُ الْأَسْنَان = toothache; حُمَّى = fever; سَلِيم = healthy"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-body-l3.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "مَرِيض",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'مَرِيض' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ill, sick",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "healthy",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'سَلِيم'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "tired",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مُتْعَب'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مَرِيض = ill, sick"
+     }
+    },
+    {
+     "id": "a1-vt-body-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'tired' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مُتْعَب",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مَرِيض",
+       "lang": "ar",
+       "why": {
+        "en": "'مَرِيض' = ill, sick"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سَلِيم",
+       "lang": "ar",
+       "why": {
+        "en": "'سَلِيم' = healthy"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مُتْعَب = tired"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: أَلَمُ الْأَسْنَان, حُمَّى, سُعَال, زُكَام, دَوَاء, مُسْتَشْفَى, مَرِيض, سَلِيم, مُتْعَب"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

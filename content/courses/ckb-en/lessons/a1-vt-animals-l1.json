@@ -1,0 +1,802 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-en.a1.vt-animals.l1",
+ "courseId": "ckb-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ckb": "ئاژەڵەکان 1"
+ },
+ "objective": {
+  "ckb": "ناسین، بیستن و نووسینی 12 وشەی ئینگلیزی دەربارەی ئاژەڵەکان: animal, cat, dog, bird, horse, cow, sheep, goat, rooster, duck, donkey, camel."
+ },
+ "outcomes": [
+  {
+   "ckb": "واتای ئەم وشانە دەزانم."
+  },
+  {
+   "ckb": "کاتێک دەیانبیستم، وشەکان دەناسمەوە."
+  },
+  {
+   "ckb": "دەتوانم وشەکان بە ئینگلیزی بنووسم."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "ckb-en.a1.vt-city.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.v.animal",
+  "en.b1.cat",
+  "en.dog",
+  "en.v.bird",
+  "en.v.horse",
+  "en.v.cow",
+  "en.v.sheep",
+  "en.v.goat",
+  "en.v.rooster",
+  "en.v.duck",
+  "en.v.donkey",
+  "en.v.camel"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "وشە نوێیەکان بە دەنگی بەرز دووبارە بکەرەوە و بیانخەرە ناو کارتەکانی دووبارەکردنەوە."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "وشە نوێیەکان"
+   },
+   "paragraphs": [
+    {
+     "ckb": "لەم وانەیەدا 12 وشە دەربارەی ئاژەڵەکان هەیە. گوێ لە هەر وشەیەک بگرە و بە دەنگی بەرز دووبارەی بکەرەوە."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان"
+   },
+   "words": [
+    {
+     "entryId": "en.v.animal"
+    },
+    {
+     "entryId": "en.b1.cat"
+    },
+    {
+     "entryId": "en.dog"
+    },
+    {
+     "entryId": "en.v.bird"
+    },
+    {
+     "entryId": "en.v.horse"
+    },
+    {
+     "entryId": "en.v.cow"
+    },
+    {
+     "entryId": "en.v.sheep"
+    },
+    {
+     "entryId": "en.v.goat"
+    },
+    {
+     "entryId": "en.v.rooster"
+    },
+    {
+     "entryId": "en.v.duck"
+    },
+    {
+     "entryId": "en.v.donkey"
+    },
+    {
+     "entryId": "en.v.camel"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "ڕستەی نموونە"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-animals-l1.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I have a cat and a dog."
+      }
+     ],
+     "translations": {
+      "ckb": "پشیلەیەک و سەگێکم هەیە."
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "In the village there are cows, sheep and goats."
+      }
+     ],
+     "translations": {
+      "ckb": "لە گوند مانگا و مەڕ و بزن هەیە."
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The children saw the lion and the elephant at the zoo."
+      }
+     ],
+     "translations": {
+      "ckb": "منداڵەکان لە باخچەی ئاژەڵان شێر و فیلیان بینی."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "animal",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "animal",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "snake",
+       "lang": "en",
+       "why": {
+        "ckb": "'snake' = مار"
+       }
+      },
+      {
+       "id": "c",
+       "text": "cow",
+       "lang": "en",
+       "why": {
+        "ckb": "'cow' = مانگا"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "animal = ئاژەڵ"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "rooster",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "rooster",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "pet",
+       "lang": "en",
+       "why": {
+        "ckb": "'pet' = ئاژەڵی ماڵی"
+       }
+      },
+      {
+       "id": "c",
+       "text": "goat",
+       "lang": "en",
+       "why": {
+        "ckb": "'goat' = بزن"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "rooster = کەڵەشێر"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "donkey",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "donkey",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "cat",
+       "lang": "en",
+       "why": {
+        "ckb": "'cat' = پشیلە"
+       }
+      },
+      {
+       "id": "c",
+       "text": "fox",
+       "lang": "en",
+       "why": {
+        "ckb": "'fox' = ڕێوی"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "donkey = کەر"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "horse",
+      "lang": "en"
+     },
+     "prompt": {
+      "ckb": "'horse' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ئەسپ",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "وشتر",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'camel'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "باڵندە",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'bird'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "horse = ئەسپ"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "duck",
+      "lang": "en"
+     },
+     "prompt": {
+      "ckb": "'duck' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مراوی",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "کلک",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'tail'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "پڵنگ",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'tiger'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "duck = مراوی"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ckb": "بە ئینگلیزی بنووسە: 'مراوی'"
+     },
+     "stimulus": {
+      "text": "مراوی",
+      "lang": "ckb"
+     },
+     "answers": [
+      "duck"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ckb": "duck = مراوی"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "وشەکان یەک بە یەک بە دەنگی بەرز بڵێ و دەنگی خۆت تۆمار بکە."
+   },
+   "prompts": [
+    {
+     "text": "animal, cat, dog, bird, horse, cow",
+     "lang": "en",
+     "translation": {
+      "ckb": "ئاژەڵ, پشیلە, سەگ, باڵندە, ئەسپ, مانگا"
+     }
+    },
+    {
+     "text": "sheep, goat, rooster, duck, donkey, camel",
+     "lang": "en",
+     "translation": {
+      "ckb": "مەڕ, بزن, کەڵەشێر, مراوی, کەر, وشتر"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "سۆرانی → ئینگلیزی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'پشیلە' بە ئینگلیزی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cat",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "goat",
+       "lang": "en",
+       "why": {
+        "ckb": "'goat' = بزن"
+       }
+      },
+      {
+       "id": "c",
+       "text": "bee",
+       "lang": "en",
+       "why": {
+        "ckb": "'bee' = هەنگ"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "cat = پشیلە"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'مانگا' بە ئینگلیزی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cow",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "snake",
+       "lang": "en",
+       "why": {
+        "ckb": "'snake' = مار"
+       }
+      },
+      {
+       "id": "c",
+       "text": "butterfly",
+       "lang": "en",
+       "why": {
+        "ckb": "'butterfly' = پەپوولە"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "cow = مانگا"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'مەڕ' بە ئینگلیزی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sheep",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "pigeon, dove",
+       "lang": "en",
+       "why": {
+        "ckb": "'pigeon, dove' = کۆتر"
+       }
+      },
+      {
+       "id": "c",
+       "text": "animal",
+       "lang": "en",
+       "why": {
+        "ckb": "'animal' = ئاژەڵ"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "sheep = مەڕ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "ئینگلیزی → سۆرانی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "جووت بکە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "animal",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ئاژەڵ",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "rooster",
+        "lang": "en"
+       },
+       "right": {
+        "text": "کەڵەشێر",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "donkey",
+        "lang": "en"
+       },
+       "right": {
+        "text": "کەر",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "horse",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ئەسپ",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "duck",
+        "lang": "en"
+       },
+       "right": {
+        "text": "مراوی",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "animal = ئاژەڵ; rooster = کەڵەشێر; donkey = کەر; horse = ئەسپ; duck = مراوی"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "goat",
+      "lang": "en"
+     },
+     "prompt": {
+      "ckb": "'goat' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بزن",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "وشتر",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'camel'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "مەڕ",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'sheep'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "goat = بزن"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "dog",
+      "lang": "en"
+     },
+     "prompt": {
+      "ckb": "'dog' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سەگ",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "کلک",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'tail'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ڕێوی",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'fox'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "dog = سەگ"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "'وشتر' بە ئینگلیزی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "camel",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "tail",
+       "lang": "en",
+       "why": {
+        "ckb": "'tail' = کلک"
+       }
+      },
+      {
+       "id": "c",
+       "text": "insect",
+       "lang": "en",
+       "why": {
+        "ckb": "'insect' = مێروو"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "camel = وشتر"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "'باڵندە' بە ئینگلیزی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bird",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "horse",
+       "lang": "en",
+       "why": {
+        "ckb": "'horse' = ئەسپ"
+       }
+      },
+      {
+       "id": "c",
+       "text": "butterfly",
+       "lang": "en",
+       "why": {
+        "ckb": "'butterfly' = پەپوولە"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "bird = باڵندە"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە"
+   },
+   "points": [
+    {
+     "ckb": "وشە نوێیەکان: animal, cat, dog, bird, horse, cow, sheep, goat, rooster, duck, donkey, camel"
+    },
+    {
+     "ckb": "بەردەوام بە لە کارتەکانی دووبارەکردنەوەدا."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "وانەی وشە لە لیستی بابەتەکانەوە (scripts/vocab) دروستکراوە؛ واتا و ڕستەکان دەبێت قسەکەرێکی زگماک پێیاندا بچێتەوە."
+ }
+}

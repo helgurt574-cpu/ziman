@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-fa.a1.vt-food.l1",
+ "courseId": "ar-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "الطَّعَامُ وَالشَّرَاب 1"
+ },
+ "objective": {
+  "ar": "التعرّف على 12 كلمة الفارسيّة عن الطعام والشراب وسماعها وكتابتها: غذا, نوشیدنی, نان, آب, شیر, چای, قهوه, پنیر, تخم‌مرغ, گوشت, مرغ, ماهی."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف معنى هذه الكلمات."
+  },
+  {
+   "ar": "أتعرّف على الكلمات عندما أسمعها."
+  },
+  {
+   "ar": "أستطيع كتابة الكلمات بـالفارسيّة."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-fa.a1.vt-colours.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.ghaza",
+  "fa.v.drink",
+  "fa.nan",
+  "fa.ab",
+  "fa.sir-milk",
+  "fa.cay",
+  "fa.ls.coffee",
+  "fa.panir",
+  "fa.toxmemorq",
+  "fa.gusht",
+  "fa.v.chicken",
+  "fa.v.fish"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ردّد الكلمات الجديدة بصوت عالٍ وأضفها إلى بطاقات المراجعة."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "كلمات جديدة"
+   },
+   "paragraphs": [
+    {
+     "ar": "في هذا الدرس 12 كلمة عن الطعام والشراب. استمع إلى كلّ كلمة وردّدها بصوت عالٍ."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات"
+   },
+   "words": [
+    {
+     "entryId": "fa.ghaza"
+    },
+    {
+     "entryId": "fa.v.drink"
+    },
+    {
+     "entryId": "fa.nan"
+    },
+    {
+     "entryId": "fa.ab"
+    },
+    {
+     "entryId": "fa.sir-milk"
+    },
+    {
+     "entryId": "fa.cay"
+    },
+    {
+     "entryId": "fa.ls.coffee"
+    },
+    {
+     "entryId": "fa.panir"
+    },
+    {
+     "entryId": "fa.toxmemorq"
+    },
+    {
+     "entryId": "fa.gusht"
+    },
+    {
+     "entryId": "fa.v.chicken"
+    },
+    {
+     "entryId": "fa.v.fish"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "جمل أمثلة"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-food-l1.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "صبحانه نان، پنیر، زیتون و تخم‌مرغ می‌خورم."
+      }
+     ],
+     "translations": {
+      "ar": "آكُلُ فِي الْفُطُورِ خُبْزًا وَجُبْنًا وَزَيْتُونًا وَبَيْضًا."
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "خیلی گرسنه‌ام، یک سوپ می‌خواهم."
+      }
+     ],
+     "translations": {
+      "ar": "أَنَا جَائِعٌ جِدًّا، أُرِيدُ حَسَاءً."
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "توی چایت شکر می‌ریزی؟"
+      }
+     ],
+     "translations": {
+      "ar": "هَلْ تَضَعُ السُّكَّرَ فِي الشَّايِ؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ كلمة؟"
+     },
+     "audio": {
+      "text": "چای",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "چای",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "تخم‌مرغ",
+       "lang": "fa",
+       "why": {
+        "ar": "«تخم‌مرغ» = بَيْضَة"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مرغ",
+       "lang": "fa",
+       "why": {
+        "ar": "«مرغ» = دَجَاج"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "چای = شَاي"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ كلمة؟"
+     },
+     "audio": {
+      "text": "پنیر",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پنیر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "چای",
+       "lang": "fa",
+       "why": {
+        "ar": "«چای» = شَاي"
+       }
+      },
+      {
+       "id": "c",
+       "text": "زیتون",
+       "lang": "fa",
+       "why": {
+        "ar": "«زیتون» = زَيْتُون"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "پنیر = جُبْن"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ كلمة؟"
+     },
+     "audio": {
+      "text": "قهوه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "قهوه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "کره",
+       "lang": "fa",
+       "why": {
+        "ar": "«کره» = زُبْدَة"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نوشیدنی",
+       "lang": "fa",
+       "why": {
+        "ar": "«نوشیدنی» = مَشْرُوب"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "قهوه = قَهْوَة"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "گوشت",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ar": "ما معنى «گوشت»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "لَحْم",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "عَسَل",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «عسل»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "سُكَّر",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «شکر»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "گوشت = لَحْم"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "ماهی",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ar": "ما معنى «ماهی»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سَمَك",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "دَجَاج",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «مرغ»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "مَشْرُوب",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «نوشیدنی»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "ماهی = سَمَك"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "ar": "ما «سَمَك» بـالفارسيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ماهی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "قهوه",
+       "lang": "fa",
+       "why": {
+        "ar": "«قهوه» = قَهْوَة"
+       }
+      },
+      {
+       "id": "c",
+       "text": "آبمیوه",
+       "lang": "fa",
+       "why": {
+        "ar": "«آبمیوه» = عَصِير"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "ماهی = سَمَك"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "التحدّث"
+   },
+   "intro": {
+    "ar": "قل الكلمات واحدة واحدة بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "غذا, نوشیدنی, نان, آب, شیر, چای",
+     "lang": "fa",
+     "translation": {
+      "ar": "طَعَام, مَشْرُوب, خُبْز, مَاء, حَلِيب, شَاي"
+     }
+    },
+    {
+     "text": "قهوه, پنیر, تخم‌مرغ, گوشت, مرغ, ماهی",
+     "lang": "fa",
+     "translation": {
+      "ar": "قَهْوَة, جُبْن, بَيْضَة, لَحْم, دَجَاج, سَمَك"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "العربيّة ← الفارسيّة"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "ما «مَاء» بـالفارسيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "آب",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "شیرین",
+       "lang": "fa",
+       "why": {
+        "ar": "«شیرین» = حُلْو"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کره",
+       "lang": "fa",
+       "why": {
+        "ar": "«کره» = زُبْدَة"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "آب = مَاء"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "ما «بَيْضَة» بـالفارسيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تخم‌مرغ",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "کره",
+       "lang": "fa",
+       "why": {
+        "ar": "«کره» = زُبْدَة"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ناهار",
+       "lang": "fa",
+       "why": {
+        "ar": "«ناهار» = غَدَاء"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "تخم‌مرغ = بَيْضَة"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "ما «طَعَام» بـالفارسيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "غذا",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "کره",
+       "lang": "fa",
+       "why": {
+        "ar": "«کره» = زُبْدَة"
+       }
+      },
+      {
+       "id": "c",
+       "text": "آبمیوه",
+       "lang": "fa",
+       "why": {
+        "ar": "«آبمیوه» = عَصِير"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "غذا = طَعَام"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "الفارسيّة ← العربيّة"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "چای",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "شَاي",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "پنیر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "جُبْن",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "قهوه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "قَهْوَة",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "گوشت",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "لَحْم",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "ماهی",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "سَمَك",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "چای = شَاي; پنیر = جُبْن; قهوه = قَهْوَة; گوشت = لَحْم; ماهی = سَمَك"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "نان",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ar": "ما معنى «نان»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خُبْز",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "حَلِيب",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «شیر»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "كَعْكَة",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «کیک»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "نان = خُبْز"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "مرغ",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ar": "ما معنى «مرغ»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دَجَاج",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مَعْكَرُونَة",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «ماکارونی»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "خُبْز",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «نان»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "مرغ = دَجَاج"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "ما «مَشْرُوب» بـالفارسيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نوشیدنی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پنیر",
+       "lang": "fa",
+       "why": {
+        "ar": "«پنیر» = جُبْن"
+       }
+      },
+      {
+       "id": "c",
+       "text": "فلفل سیاه",
+       "lang": "fa",
+       "why": {
+        "ar": "«فلفل سیاه» = فُلْفُل أَسْوَد"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "نوشیدنی = مَشْرُوب"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "ما «حَلِيب» بـالفارسيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شیر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "غذا",
+       "lang": "fa",
+       "why": {
+        "ar": "«غذا» = طَعَام"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ماهی",
+       "lang": "fa",
+       "why": {
+        "ar": "«ماهی» = سَمَك"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "شیر = حَلِيب"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة"
+   },
+   "points": [
+    {
+     "ar": "الكلمات الجديدة: غذا, نوشیدنی, نان, آب, شیر, چای, قهوه, پنیر, تخم‌مرغ, گوشت, مرغ, ماهی"
+    },
+    {
+     "ar": "تابع التدرّب عليها في بطاقات المراجعة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "درس مفردات مولَّد من قوائم الموضوعات (scripts/vocab)؛ يجب أن يراجع ناطق أصليّ المعاني والجمل."
+ }
+}

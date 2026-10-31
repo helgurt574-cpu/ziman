@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-ar.a1.vt-school.l2",
+ "courseId": "tr-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Okul ve ders 2"
+ },
+ "objective": {
+  "tr": "Okul ve ders konusunda 12 Arapça kelimeyi tanımak, dinlemek ve yazmak: اِمْتِحَان, وَاجِب مَنْزِلِيّ, عَلَامَة, كَلِمَة, جُمْلَة, لُغَة, حَرْف, صَفْحَة, رِيَاضِيَّات, تَارِيخ, جُغْرَافِيَا, عُلُوم."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri Arapça yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-ar.a1.vt-school.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.b1.imtihan",
+  "ar.v.homework",
+  "ar.v.grade-mark",
+  "ar.v.word",
+  "ar.v.sentence",
+  "ar.a2.lugha",
+  "ar.v.letter-of-the-alphabet",
+  "ar.v.page",
+  "ar.v.mathematics",
+  "ar.v.history",
+  "ar.v.geography",
+  "ar.v.science"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Okul ve ders» konusundan 12 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "ar.b1.imtihan"
+    },
+    {
+     "entryId": "ar.v.homework"
+    },
+    {
+     "entryId": "ar.v.grade-mark"
+    },
+    {
+     "entryId": "ar.v.word"
+    },
+    {
+     "entryId": "ar.v.sentence"
+    },
+    {
+     "entryId": "ar.a2.lugha"
+    },
+    {
+     "entryId": "ar.v.letter-of-the-alphabet"
+    },
+    {
+     "entryId": "ar.v.page"
+    },
+    {
+     "entryId": "ar.v.mathematics"
+    },
+    {
+     "entryId": "ar.v.history"
+    },
+    {
+     "entryId": "ar.v.geography"
+    },
+    {
+     "entryId": "ar.v.science"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-school-l2.s0",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "افْتَحُوا كُتُبَكُمْ وَانْظُرُوا إِلَى الصَّفْحَةِ الثَّانِيَةَ عَشْرَةَ."
+      }
+     ],
+     "translations": {
+      "tr": "Kitaplarınızı açın, on ikinci sayfaya bakın."
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "لَمْ أَفْهَمْ هَذِهِ الْكَلِمَةَ، هَلْ يُمْكِنُكَ أَنْ تُكَرِّرَهَا؟"
+      }
+     ],
+     "translations": {
+      "tr": "Bu kelimeyi anlamadım, tekrar eder misiniz?"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.s2",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "لَمْ يَكُنْ وَاجِبِي سَهْلًا، كَانَ صَعْبًا جِدًّا."
+      }
+     ],
+     "translations": {
+      "tr": "Ödevim kolay değildi, çok zordu."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "جُغْرَافِيَا",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "جُغْرَافِيَا",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "سُؤَال",
+       "lang": "ar",
+       "why": {
+        "tr": "'سُؤَال' = soru"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دَفْتَر",
+       "lang": "ar",
+       "why": {
+        "tr": "'دَفْتَر' = defter"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "جُغْرَافِيَا = coğrafya"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "تَارِيخ",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تَارِيخ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "سَبُّورَة",
+       "lang": "ar",
+       "why": {
+        "tr": "'سَبُّورَة' = tahta"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دَفْتَر",
+       "lang": "ar",
+       "why": {
+        "tr": "'دَفْتَر' = defter"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "تَارِيخ = tarih (ders)"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "رِيَاضِيَّات",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "رِيَاضِيَّات",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "رَسْم",
+       "lang": "ar",
+       "why": {
+        "tr": "'رَسْم' = resim (ders)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مُوسِيقَى",
+       "lang": "ar",
+       "why": {
+        "tr": "'مُوسِيقَى' = müzik"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "رِيَاضِيَّات = matematik"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "وَاجِب مَنْزِلِيّ",
+      "lang": "ar"
+     },
+     "prompt": {
+      "tr": "'وَاجِب مَنْزِلِيّ' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ödev",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "üniversite",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'جَامِعَة' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "not",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'عَلَامَة' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "وَاجِب مَنْزِلِيّ = ödev"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "اِمْتِحَان",
+      "lang": "ar"
+     },
+     "prompt": {
+      "tr": "'اِمْتِحَان' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sınav",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "okul",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'مَدْرَسَة' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "müzik",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'مُوسِيقَى' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "اِمْتِحَان = sınav"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "tr": "'sınav' Arapça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اِمْتِحَان",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "جُمْلَة",
+       "lang": "ar",
+       "why": {
+        "tr": "'جُمْلَة' = cümle"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سُؤَال",
+       "lang": "ar",
+       "why": {
+        "tr": "'سُؤَال' = soru"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "اِمْتِحَان = sınav"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "اِمْتِحَان, وَاجِب مَنْزِلِيّ, عَلَامَة, كَلِمَة, جُمْلَة, لُغَة",
+     "lang": "ar",
+     "translation": {
+      "tr": "sınav, ödev, not, kelime, cümle, dil"
+     }
+    },
+    {
+     "text": "حَرْف, صَفْحَة, رِيَاضِيَّات, تَارِيخ, جُغْرَافِيَا, عُلُوم",
+     "lang": "ar",
+     "translation": {
+      "tr": "harf, sayfa, matematik, tarih (ders), coğrafya, fen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → Arapça"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'dil' Arapça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "لُغَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "جَوَاب",
+       "lang": "ar",
+       "why": {
+        "tr": "'جَوَاب' = cevap"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سَبُّورَة",
+       "lang": "ar",
+       "why": {
+        "tr": "'سَبُّورَة' = tahta"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "لُغَة = dil"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'not' Arapça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عَلَامَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "كَلِمَة",
+       "lang": "ar",
+       "why": {
+        "tr": "'كَلِمَة' = kelime"
+       }
+      },
+      {
+       "id": "c",
+       "text": "اِمْتِحَان",
+       "lang": "ar",
+       "why": {
+        "tr": "'اِمْتِحَان' = sınav"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "عَلَامَة = not"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'sayfa' Arapça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صَفْحَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "جَوَاب",
+       "lang": "ar",
+       "why": {
+        "tr": "'جَوَاب' = cevap"
+       }
+      },
+      {
+       "id": "c",
+       "text": "جُمْلَة",
+       "lang": "ar",
+       "why": {
+        "tr": "'جُمْلَة' = cümle"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "صَفْحَة = sayfa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Arapça → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "جُغْرَافِيَا",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "coğrafya",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "تَارِيخ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "tarih (ders)",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "رِيَاضِيَّات",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "matematik",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "وَاجِب مَنْزِلِيّ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "ödev",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "اِمْتِحَان",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "sınav",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "جُغْرَافِيَا = coğrafya; تَارِيخ = tarih (ders); رِيَاضِيَّات = matematik; وَاجِب مَنْزِلِيّ = ödev; اِمْتِحَان = sınav"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l2.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "حَرْف",
+      "lang": "ar"
+     },
+     "prompt": {
+      "tr": "'حَرْف' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "harf",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "soru",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'سُؤَال' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "not",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'عَلَامَة' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "حَرْف = harf"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "عُلُوم",
+      "lang": "ar"
+     },
+     "prompt": {
+      "tr": "'عُلُوم' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "fen",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "tarih (ders)",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'تَارِيخ' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "üniversite",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'جَامِعَة' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "عُلُوم = fen"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'kelime' Arapça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "كَلِمَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "رِيَاضِيَّات",
+       "lang": "ar",
+       "why": {
+        "tr": "'رِيَاضِيَّات' = matematik"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تَارِيخ",
+       "lang": "ar",
+       "why": {
+        "tr": "'تَارِيخ' = tarih (ders)"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "كَلِمَة = kelime"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'cümle' Arapça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "جُمْلَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "تَارِيخ",
+       "lang": "ar",
+       "why": {
+        "tr": "'تَارِيخ' = tarih (ders)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "صَفّ",
+       "lang": "ar",
+       "why": {
+        "tr": "'صَفّ' = sınıf"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "جُمْلَة = cümle"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: اِمْتِحَان, وَاجِب مَنْزِلِيّ, عَلَامَة, كَلِمَة, جُمْلَة, لُغَة, حَرْف, صَفْحَة, رِيَاضِيَّات, تَارِيخ, جُغْرَافِيَا, عُلُوم"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

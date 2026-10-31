@@ -1,0 +1,804 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-tr.a1.vt-food.l1",
+ "courseId": "kmr-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "kmr": "Xwarin û vexwarin 1"
+ },
+ "objective": {
+  "kmr": "Li ser xwarin û vexwarinê 12 peyvên tirkî nas bike, guhdarî bike û binivîse: yemek, içecek, ekmek, su, süt, çay, kahve, peynir, yumurta, et, tavuk, balık."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez wateya van peyvan dizanim."
+  },
+  {
+   "kmr": "Dema ez dibihîzim, ez peyvan nas dikim."
+  },
+  {
+   "kmr": "Ez dikarim peyvan bi tirkî binivîsim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "kmr-tr.a1.vt-colours.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.yemek",
+  "tr.v.drink",
+  "tr.ekmek",
+  "tr.su",
+  "tr.sut",
+  "tr.cay",
+  "tr.kz.kahve",
+  "tr.peynir",
+  "tr.yumurta",
+  "tr.et",
+  "tr.kz.tavuk",
+  "tr.kz.balik"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû bi dengekî bilind dubare bike û li kartên dubarekirinê zêde bike."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Peyvên nû"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Di vê dersê de li ser xwarin û vexwarinê 12 peyv hene. Guh bide her peyvê û bi dengekî bilind dubare bike."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyv"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.yemek"
+    },
+    {
+     "entryId": "tr.v.drink"
+    },
+    {
+     "entryId": "tr.ekmek"
+    },
+    {
+     "entryId": "tr.su"
+    },
+    {
+     "entryId": "tr.sut"
+    },
+    {
+     "entryId": "tr.cay"
+    },
+    {
+     "entryId": "tr.kz.kahve"
+    },
+    {
+     "entryId": "tr.peynir"
+    },
+    {
+     "entryId": "tr.yumurta"
+    },
+    {
+     "entryId": "tr.et"
+    },
+    {
+     "entryId": "tr.kz.tavuk"
+    },
+    {
+     "entryId": "tr.kz.balik"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Hevokên mînak"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-food-l1.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kahvaltıda ekmek, peynir, zeytin ve yumurta yerim."
+      }
+     ],
+     "translations": {
+      "kmr": "Ez di taştê de nan, penîr, zeytûn û hêkan dixwim."
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Çok acıktım, bir çorba istiyorum."
+      }
+     ],
+     "translations": {
+      "kmr": "Ez pir birçî me, şorbeyekê dixwazim."
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Çayına şeker koyar mısın?"
+      }
+     ],
+     "translations": {
+      "kmr": "Tu şekir dikî nav çaya xwe?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "su",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "su",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "balık",
+       "lang": "tr",
+       "why": {
+        "kmr": "'balık' = masî"
+       }
+      },
+      {
+       "id": "c",
+       "text": "şeker",
+       "lang": "tr",
+       "why": {
+        "kmr": "'şeker' = şekir"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "su = av"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "tavuk",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "tavuk",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "süt",
+       "lang": "tr",
+       "why": {
+        "kmr": "'süt' = şîr"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ekmek",
+       "lang": "tr",
+       "why": {
+        "kmr": "'ekmek' = nan"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "tavuk = mirîşk"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "ekmek",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ekmek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "et",
+       "lang": "tr",
+       "why": {
+        "kmr": "'et' = goşt"
+       }
+      },
+      {
+       "id": "c",
+       "text": "restoran",
+       "lang": "tr",
+       "why": {
+        "kmr": "'restoran' = xwaringeh"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "ekmek = nan"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "peynir",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'peynir' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "penîr",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "hingiv",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'bal' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "vexwarin",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'içecek' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "peynir = penîr"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "içecek",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'içecek' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "vexwarin",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "goşt",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'et' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "hingiv",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'bal' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "içecek = vexwarin"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Bi tirkî binivîse: 'vexwarin'"
+     },
+     "stimulus": {
+      "text": "vexwarin",
+      "lang": "kmr"
+     },
+     "answers": [
+      "içecek"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ç"
+     ],
+     "explanation": {
+      "kmr": "içecek = vexwarin"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Peyvan yek bi yek bi dengekî bilind bêje û xwe tomar bike."
+   },
+   "prompts": [
+    {
+     "text": "yemek, içecek, ekmek, su, süt, çay",
+     "lang": "tr",
+     "translation": {
+      "kmr": "xwarin, vexwarin, nan, av, şîr, çay"
+     }
+    },
+    {
+     "text": "kahve, peynir, yumurta, et, tavuk, balık",
+     "lang": "tr",
+     "translation": {
+      "kmr": "qehwe, penîr, hêk, goşt, mirîşk, masî"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Kurmancî → tirkî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'xwarin' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yemek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "ekşi",
+       "lang": "tr",
+       "why": {
+        "kmr": "'ekşi' = tirş"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kahvaltı",
+       "lang": "tr",
+       "why": {
+        "kmr": "'kahvaltı' = taştê"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "yemek = xwarin"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'qehwe' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kahve",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "çay",
+       "lang": "tr",
+       "why": {
+        "kmr": "'çay' = çay"
+       }
+      },
+      {
+       "id": "c",
+       "text": "pirinç",
+       "lang": "tr",
+       "why": {
+        "kmr": "'pirinç' = birinc"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "kahve = qehwe"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'masî' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "balık",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "bal",
+       "lang": "tr",
+       "why": {
+        "kmr": "'bal' = hingiv"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ekmek",
+       "lang": "tr",
+       "why": {
+        "kmr": "'ekmek' = nan"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "balık = masî"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "tirkî → kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "su",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "av",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "tavuk",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "mirîşk",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "ekmek",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "nan",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "peynir",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "penîr",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "içecek",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "vexwarin",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "su = av; tavuk = mirîşk; ekmek = nan; peynir = penîr; içecek = vexwarin"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "süt",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'süt' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "şîr",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "xwaringeh",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'restoran' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "selete",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'salata' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "süt = şîr"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "et",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'et' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "goşt",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "mirîşk",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'tavuk' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ava fêkiyan",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'meyve suyu' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "et = goşt"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'çay' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "çay",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "garson",
+       "lang": "tr",
+       "why": {
+        "kmr": "'garson' = garson"
+       }
+      },
+      {
+       "id": "c",
+       "text": "bal",
+       "lang": "tr",
+       "why": {
+        "kmr": "'bal' = hingiv"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "çay = çay"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'hêk' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yumurta",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "et",
+       "lang": "tr",
+       "why": {
+        "kmr": "'et' = goşt"
+       }
+      },
+      {
+       "id": "c",
+       "text": "su",
+       "lang": "tr",
+       "why": {
+        "kmr": "'su' = av"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "yumurta = hêk"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû: yemek, içecek, ekmek, su, süt, çay, kahve, peynir, yumurta, et, tavuk, balık"
+    },
+    {
+     "kmr": "Bi kartên dubarekirinê re berdewam bike."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Dersa peyvan ji lîsteyên mijaran (scripts/vocab) hatiye çêkirin; wate û hevok divê ji aliyê axêverekî zimanê dayikê ve werin kontrolkirin."
+ }
+}

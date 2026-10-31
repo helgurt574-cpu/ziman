@@ -1,0 +1,751 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-en.a1.vt-family.l3",
+ "courseId": "kmr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "kmr": "Malbat 3"
+ },
+ "objective": {
+  "kmr": "Li ser malbatê 11 peyvên îngilîzî nas bike, guhdarî bike û binivîse: relative, friend, neighbour, age, surname, birthday, wedding, married, single, unmarried, old, young."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez wateya van peyvan dizanim."
+  },
+  {
+   "kmr": "Dema ez dibihîzim, ez peyvan nas dikim."
+  },
+  {
+   "kmr": "Ez dikarim peyvan bi îngilîzî binivîsim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "kmr-en.a1.vt-family.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.b1.relative",
+  "en.b1.friend",
+  "en.b1.neighbour",
+  "en.v.age",
+  "en.v.surname",
+  "en.a1.birthday",
+  "en.b1.wedding",
+  "en.v.married",
+  "en.v.single-unmarried",
+  "en.b1.old",
+  "en.v.young"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû bi dengekî bilind dubare bike û li kartên dubarekirinê zêde bike."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Peyvên nû"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Di vê dersê de li ser malbatê 11 peyv hene. Guh bide her peyvê û bi dengekî bilind dubare bike."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyv"
+   },
+   "words": [
+    {
+     "entryId": "en.b1.relative"
+    },
+    {
+     "entryId": "en.b1.friend"
+    },
+    {
+     "entryId": "en.b1.neighbour"
+    },
+    {
+     "entryId": "en.v.age"
+    },
+    {
+     "entryId": "en.v.surname"
+    },
+    {
+     "entryId": "en.a1.birthday"
+    },
+    {
+     "entryId": "en.b1.wedding"
+    },
+    {
+     "entryId": "en.v.married"
+    },
+    {
+     "entryId": "en.v.single-unmarried"
+    },
+    {
+     "entryId": "en.b1.old"
+    },
+    {
+     "entryId": "en.v.young"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Hevokên mînak"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-family-l3.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Our neighbour has twin babies."
+      }
+     ],
+     "translations": {
+      "kmr": "Du pitikên cêwî yên cîranê me hene."
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Today is my grandmother's birthday; we bought her a cake."
+      }
+     ],
+     "translations": {
+      "kmr": "Îro rojbûna dapîra min e, me jê re pasteyek kirî."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "married",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "married",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "old",
+       "lang": "en",
+       "why": {
+        "kmr": "'old' = pîr"
+       }
+      },
+      {
+       "id": "c",
+       "text": "single, unmarried",
+       "lang": "en",
+       "why": {
+        "kmr": "'single, unmarried' = ezeb"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "married = zewicî"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "neighbour",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "neighbour",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "uncle",
+       "lang": "en",
+       "why": {
+        "kmr": "'uncle' = xal"
+       }
+      },
+      {
+       "id": "c",
+       "text": "father",
+       "lang": "en",
+       "why": {
+        "kmr": "'father' = bav"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "neighbour = cîran"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "friend",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "friend",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "birthday",
+       "lang": "en",
+       "why": {
+        "kmr": "'birthday' = rojbûn"
+       }
+      },
+      {
+       "id": "c",
+       "text": "neighbour",
+       "lang": "en",
+       "why": {
+        "kmr": "'neighbour' = cîran"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "friend = heval"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "relative",
+      "lang": "en"
+     },
+     "prompt": {
+      "kmr": "'relative' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "xizm",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "cêwî",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'twin' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "dergîstî",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'fiancé' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "relative = xizm"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "wedding",
+      "lang": "en"
+     },
+     "prompt": {
+      "kmr": "'wedding' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dawet",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "bav",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'father' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "dapîr",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'grandmother' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "wedding = dawet"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "kmr": "Bi îngilîzî binivîse: 'dawet'"
+     },
+     "stimulus": {
+      "text": "dawet",
+      "lang": "kmr"
+     },
+     "answers": [
+      "wedding"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "kmr": "wedding = dawet"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Peyvan yek bi yek bi dengekî bilind bêje û xwe tomar bike."
+   },
+   "prompts": [
+    {
+     "text": "relative, friend, neighbour, age, surname, birthday",
+     "lang": "en",
+     "translation": {
+      "kmr": "xizm, heval, cîran, temen, paşnav, rojbûn"
+     }
+    },
+    {
+     "text": "wedding, married, single, unmarried, old, young",
+     "lang": "en",
+     "translation": {
+      "kmr": "dawet, zewicî, ezeb, pîr, ciwan"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Kurmancî → îngilîzî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'ezeb' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "single, unmarried",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "young",
+       "lang": "en",
+       "why": {
+        "kmr": "'young' = ciwan"
+       }
+      },
+      {
+       "id": "c",
+       "text": "old",
+       "lang": "en",
+       "why": {
+        "kmr": "'old' = pîr"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "single, unmarried = ezeb"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'ciwan' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "young",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "old",
+       "lang": "en",
+       "why": {
+        "kmr": "'old' = pîr"
+       }
+      },
+      {
+       "id": "c",
+       "text": "single, unmarried",
+       "lang": "en",
+       "why": {
+        "kmr": "'single, unmarried' = ezeb"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "young = ciwan"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'temen' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "age",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "uncle",
+       "lang": "en",
+       "why": {
+        "kmr": "'uncle' = mam"
+       }
+      },
+      {
+       "id": "c",
+       "text": "child",
+       "lang": "en",
+       "why": {
+        "kmr": "'child' = zarok"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "age = temen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "îngilîzî → kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "married",
+        "lang": "en"
+       },
+       "right": {
+        "text": "zewicî",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "neighbour",
+        "lang": "en"
+       },
+       "right": {
+        "text": "cîran",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "friend",
+        "lang": "en"
+       },
+       "right": {
+        "text": "heval",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "relative",
+        "lang": "en"
+       },
+       "right": {
+        "text": "xizm",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "wedding",
+        "lang": "en"
+       },
+       "right": {
+        "text": "dawet",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "married = zewicî; neighbour = cîran; friend = heval; relative = xizm; wedding = dawet"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-family-l3.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "surname",
+      "lang": "en"
+     },
+     "prompt": {
+      "kmr": "'surname' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "paşnav",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "rojbûn",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'birthday' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "heval",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'friend' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "surname = paşnav"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "old",
+      "lang": "en"
+     },
+     "prompt": {
+      "kmr": "'old' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "pîr",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "ciwan",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'young' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ezeb",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'single, unmarried' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "old = pîr"
+     }
+    },
+    {
+     "id": "a1-vt-family-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'rojbûn' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "birthday",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "wife",
+       "lang": "en",
+       "why": {
+        "kmr": "'wife' = jin"
+       }
+      },
+      {
+       "id": "c",
+       "text": "age",
+       "lang": "en",
+       "why": {
+        "kmr": "'age' = temen"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "birthday = rojbûn"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû: relative, friend, neighbour, age, surname, birthday, wedding, married, single, unmarried, old, young"
+    },
+    {
+     "kmr": "Bi kartên dubarekirinê re berdewam bike."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Dersa peyvan ji lîsteyên mijaran (scripts/vocab) hatiye çêkirin; wate û hevok divê ji aliyê axêverekî zimanê dayikê ve werin kontrolkirin."
+ }
+}

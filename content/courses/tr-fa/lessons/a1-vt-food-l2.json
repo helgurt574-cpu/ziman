@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-fa.a1.vt-food.l2",
+ "courseId": "tr-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Yiyecek ve içecekler 2"
+ },
+ "objective": {
+  "tr": "Yiyecek ve içecekler konusunda 12 Farsça kelimeyi tanımak, dinlemek ve yazmak: برنج, سوپ, سالاد, ماست, کره, عسل, شکر, نمک, فلفل سیاه, زیتون, ماکارونی, کیک."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri Farsça yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-fa.a1.vt-food.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.rice",
+  "fa.v.soup",
+  "fa.v.salad",
+  "fa.v.yogurt",
+  "fa.v.butter",
+  "fa.v.honey",
+  "fa.ls.sugar",
+  "fa.ls.salt",
+  "fa.v.black-pepper",
+  "fa.v.olive",
+  "fa.v.pasta",
+  "fa.b1.keyk"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Yiyecek ve içecekler» konusundan 12 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.rice"
+    },
+    {
+     "entryId": "fa.v.soup"
+    },
+    {
+     "entryId": "fa.v.salad"
+    },
+    {
+     "entryId": "fa.v.yogurt"
+    },
+    {
+     "entryId": "fa.v.butter"
+    },
+    {
+     "entryId": "fa.v.honey"
+    },
+    {
+     "entryId": "fa.ls.sugar"
+    },
+    {
+     "entryId": "fa.ls.salt"
+    },
+    {
+     "entryId": "fa.v.black-pepper"
+    },
+    {
+     "entryId": "fa.v.olive"
+    },
+    {
+     "entryId": "fa.v.pasta"
+    },
+    {
+     "entryId": "fa.b1.keyk"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-food-l2.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "این غذا خیلی خوشمزه است، ولی کمی شور است."
+      }
+     ],
+     "translations": {
+      "tr": "Bu yemek çok lezzetli ama biraz tuzlu."
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "برای شام مرغ و سالاد داریم."
+      }
+     ],
+     "translations": {
+      "tr": "Akşam yemeğinde tavuk ve salata var."
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "گارسون، یک آب لطفاً."
+      }
+     ],
+     "translations": {
+      "tr": "Garson, bir su lütfen."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "ماست",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ماست",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "کیک",
+       "lang": "fa",
+       "why": {
+        "tr": "'کیک' = pasta"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سالاد",
+       "lang": "fa",
+       "why": {
+        "tr": "'سالاد' = salata"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "ماست = yoğurt"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "شکر",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شکر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ناهار",
+       "lang": "fa",
+       "why": {
+        "tr": "'ناهار' = öğle yemeği"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کیک",
+       "lang": "fa",
+       "why": {
+        "tr": "'کیک' = pasta"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "شکر = şeker"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "نمک",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "نمک",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سوپ",
+       "lang": "fa",
+       "why": {
+        "tr": "'سوپ' = çorba"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نان",
+       "lang": "fa",
+       "why": {
+        "tr": "'نان' = ekmek"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "نمک = tuz"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "کره",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'کره' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "tereyağı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "karabiber",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'فلفل سیاه' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "pirinç",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'برنج' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "کره = tereyağı"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "عسل",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'عسل' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bal",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "peynir",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'پنیر' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "zeytin",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'زیتون' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "عسل = bal"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "tr": "'bal' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عسل",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "غذا",
+       "lang": "fa",
+       "why": {
+        "tr": "'غذا' = yemek"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کره",
+       "lang": "fa",
+       "why": {
+        "tr": "'کره' = tereyağı"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "عسل = bal"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "برنج, سوپ, سالاد, ماست, کره, عسل",
+     "lang": "fa",
+     "translation": {
+      "tr": "pirinç, çorba, salata, yoğurt, tereyağı, bal"
+     }
+    },
+    {
+     "text": "شکر, نمک, فلفل سیاه, زیتون, ماکارونی, کیک",
+     "lang": "fa",
+     "translation": {
+      "tr": "şeker, tuz, karabiber, zeytin, makarna, pasta"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → Farsça"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'salata' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سالاد",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "کره",
+       "lang": "fa",
+       "why": {
+        "tr": "'کره' = tereyağı"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ماکارونی",
+       "lang": "fa",
+       "why": {
+        "tr": "'ماکارونی' = makarna"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "سالاد = salata"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'çorba' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سوپ",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "فلفل سیاه",
+       "lang": "fa",
+       "why": {
+        "tr": "'فلفل سیاه' = karabiber"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تخم‌مرغ",
+       "lang": "fa",
+       "why": {
+        "tr": "'تخم‌مرغ' = yumurta"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "سوپ = çorba"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'zeytin' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "زیتون",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "شیر",
+       "lang": "fa",
+       "why": {
+        "tr": "'شیر' = süt"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کره",
+       "lang": "fa",
+       "why": {
+        "tr": "'کره' = tereyağı"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "زیتون = zeytin"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Farsça → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "ماست",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "yoğurt",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "شکر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "şeker",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "نمک",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "tuz",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "کره",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "tereyağı",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "عسل",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "bal",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "ماست = yoğurt; شکر = şeker; نمک = tuz; کره = tereyağı; عسل = bal"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l2.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "فلفل سیاه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'فلفل سیاه' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "karabiber",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kahve",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'قهوه' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "yoğurt",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'ماست' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "فلفل سیاه = karabiber"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "کیک",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'کیک' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "pasta",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "peynir",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'پنیر' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ekmek",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'نان' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "کیک = pasta"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'pirinç' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "برنج",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "مرغ",
+       "lang": "fa",
+       "why": {
+        "tr": "'مرغ' = tavuk"
+       }
+      },
+      {
+       "id": "c",
+       "text": "زیتون",
+       "lang": "fa",
+       "why": {
+        "tr": "'زیتون' = zeytin"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "برنج = pirinç"
+     }
+    },
+    {
+     "id": "a1-vt-food-l2.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'makarna' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ماکارونی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ماست",
+       "lang": "fa",
+       "why": {
+        "tr": "'ماست' = yoğurt"
+       }
+      },
+      {
+       "id": "c",
+       "text": "فلفل سیاه",
+       "lang": "fa",
+       "why": {
+        "tr": "'فلفل سیاه' = karabiber"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "ماکارونی = makarna"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: برنج, سوپ, سالاد, ماست, کره, عسل, شکر, نمک, فلفل سیاه, زیتون, ماکارونی, کیک"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

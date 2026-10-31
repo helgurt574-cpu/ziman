@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a1.vt-fruitveg.l1",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Fruit and vegetables 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Persian words about fruit and vegetables: میوه, سبزی, سیب, گلابی, موز, پرتقال, لیمو, انگور, توت‌فرنگی, هندوانه, خربزه, گیلاس."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Persian."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-fa.a1.vt-food.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.ls.fruit",
+  "fa.ls.vegetable",
+  "fa.ls.apple",
+  "fa.v.pear",
+  "fa.v.banana",
+  "fa.ls.orange",
+  "fa.v.lemon",
+  "fa.v.grapes",
+  "fa.v.strawberry",
+  "fa.v.watermelon",
+  "fa.v.melon",
+  "fa.v.cherry"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about fruit and vegetables. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.ls.fruit"
+    },
+    {
+     "entryId": "fa.ls.vegetable"
+    },
+    {
+     "entryId": "fa.ls.apple"
+    },
+    {
+     "entryId": "fa.v.pear"
+    },
+    {
+     "entryId": "fa.v.banana"
+    },
+    {
+     "entryId": "fa.ls.orange"
+    },
+    {
+     "entryId": "fa.v.lemon"
+    },
+    {
+     "entryId": "fa.v.grapes"
+    },
+    {
+     "entryId": "fa.v.strawberry"
+    },
+    {
+     "entryId": "fa.v.watermelon"
+    },
+    {
+     "entryId": "fa.v.melon"
+    },
+    {
+     "entryId": "fa.v.cherry"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-fruitveg-l1.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "از بازار یک کیلو سیب و دو کیلو گوجه‌فرنگی خریدم."
+      }
+     ],
+     "translations": {
+      "en": "I bought a kilo of apples and two kilos of tomatoes at the market."
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "در تابستان هندوانه و خربزه خیلی خوشمزه‌اند."
+      }
+     ],
+     "translations": {
+      "en": "In summer watermelon and melon are very tasty."
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "برای سالاد خیار، کاهو و پیاز لازم داریم."
+      }
+     ],
+     "translations": {
+      "en": "For the salad we need cucumber, lettuce and onion."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-fruitveg-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "گیلاس",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "گیلاس",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "عدس",
+       "lang": "fa",
+       "why": {
+        "en": "'عدس' = lentils"
+       }
+      },
+      {
+       "id": "c",
+       "text": "موز",
+       "lang": "fa",
+       "why": {
+        "en": "'موز' = banana"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "گیلاس = cherry"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "خربزه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خربزه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "بازار",
+       "lang": "fa",
+       "why": {
+        "en": "'بازار' = market"
+       }
+      },
+      {
+       "id": "c",
+       "text": "هلو",
+       "lang": "fa",
+       "why": {
+        "en": "'هلو' = peach"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خربزه = melon"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "توت‌فرنگی",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "توت‌فرنگی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "زردآلو",
+       "lang": "fa",
+       "why": {
+        "en": "'زردآلو' = apricot"
+       }
+      },
+      {
+       "id": "c",
+       "text": "گیلاس",
+       "lang": "fa",
+       "why": {
+        "en": "'گیلاس' = cherry"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "توت‌فرنگی = strawberry"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-fruitveg-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "انگور",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'انگور' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "grapes",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "lemon",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'لیمو'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "apple",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'سیب'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "انگور = grapes"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "موز",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'موز' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "banana",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "peach",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'هلو'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "pomegranate",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'انار'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "موز = banana"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'banana' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "موز",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "لیمو",
+       "lang": "fa",
+       "why": {
+        "en": "'لیمو' = lemon"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سیب",
+       "lang": "fa",
+       "why": {
+        "en": "'سیب' = apple"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "موز = banana"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "میوه, سبزی, سیب, گلابی, موز, پرتقال",
+     "lang": "fa",
+     "translation": {
+      "en": "fruit, vegetable, apple, pear, banana, orange (fruit)"
+     }
+    },
+    {
+     "text": "لیمو, انگور, توت‌فرنگی, هندوانه, خربزه, گیلاس",
+     "lang": "fa",
+     "translation": {
+      "en": "lemon, grapes, strawberry, watermelon, melon, cherry"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-fruitveg-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'vegetable' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سبزی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "انگور",
+       "lang": "fa",
+       "why": {
+        "en": "'انگور' = grapes"
+       }
+      },
+      {
+       "id": "c",
+       "text": "زردآلو",
+       "lang": "fa",
+       "why": {
+        "en": "'زردآلو' = apricot"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سبزی = vegetable"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'pear' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "گلابی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "هویج",
+       "lang": "fa",
+       "why": {
+        "en": "'هویج' = carrot"
+       }
+      },
+      {
+       "id": "c",
+       "text": "لوبیا",
+       "lang": "fa",
+       "why": {
+        "en": "'لوبیا' = beans"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "گلابی = pear"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'apple' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سیب",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "هندوانه",
+       "lang": "fa",
+       "why": {
+        "en": "'هندوانه' = watermelon"
+       }
+      },
+      {
+       "id": "c",
+       "text": "زردآلو",
+       "lang": "fa",
+       "why": {
+        "en": "'زردآلو' = apricot"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سیب = apple"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-fruitveg-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "گیلاس",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "cherry",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "خربزه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "melon",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "توت‌فرنگی",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "strawberry",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "انگور",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "grapes",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "موز",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "banana",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "گیلاس = cherry; خربزه = melon; توت‌فرنگی = strawberry; انگور = grapes; موز = banana"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-fruitveg-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "هندوانه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'هندوانه' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "watermelon",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "tomato",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'گوجه‌فرنگی'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "fig",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'انجیر'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "هندوانه = watermelon"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "لیمو",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'لیمو' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "lemon",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "grapes",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'انگور'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "vegetable",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'سبزی'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "لیمو = lemon"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'orange (fruit)' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پرتقال",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "گوجه‌فرنگی",
+       "lang": "fa",
+       "why": {
+        "en": "'گوجه‌فرنگی' = tomato"
+       }
+      },
+      {
+       "id": "c",
+       "text": "انجیر",
+       "lang": "fa",
+       "why": {
+        "en": "'انجیر' = fig"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پرتقال = orange (fruit)"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'fruit' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "میوه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "بادمجان",
+       "lang": "fa",
+       "why": {
+        "en": "'بادمجان' = aubergine, eggplant"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سیب",
+       "lang": "fa",
+       "why": {
+        "en": "'سیب' = apple"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "میوه = fruit"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: میوه, سبزی, سیب, گلابی, موز, پرتقال, لیمو, انگور, توت‌فرنگی, هندوانه, خربزه, گیلاس"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

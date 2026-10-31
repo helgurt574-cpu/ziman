@@ -1,0 +1,814 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-fa.a1.vt-food.l3",
+ "courseId": "ckb-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ckb": "خواردن و خواردنەوە 3"
+ },
+ "objective": {
+  "ckb": "ناسین، بیستن و نووسینی 13 وشەی فارسی دەربارەی خواردن و خواردنەوە: آبمیوه, صبحانه, ناهار, شام, رستوران, گارسون, گرسنه, سیر, تشنه, خوشمزه, شیرین, ترش, شور."
+ },
+ "outcomes": [
+  {
+   "ckb": "واتای ئەم وشانە دەزانم."
+  },
+  {
+   "ckb": "کاتێک دەیانبیستم، وشەکان دەناسمەوە."
+  },
+  {
+   "ckb": "دەتوانم وشەکان بە فارسی بنووسم."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "ckb-fa.a1.vt-food.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.juice",
+  "fa.v.breakfast",
+  "fa.v.lunch",
+  "fa.v.dinner",
+  "fa.v.restaurant",
+  "fa.v.waiter",
+  "fa.ls.hungry",
+  "fa.v.full-after-eating",
+  "fa.v.thirsty",
+  "fa.v.delicious-tasty",
+  "fa.ls.sweet",
+  "fa.ls.sour",
+  "fa.ls.salty"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "وشە نوێیەکان بە دەنگی بەرز دووبارە بکەرەوە و بیانخەرە ناو کارتەکانی دووبارەکردنەوە."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "وشە نوێیەکان"
+   },
+   "paragraphs": [
+    {
+     "ckb": "لەم وانەیەدا 13 وشە دەربارەی خواردن و خواردنەوە هەیە. گوێ لە هەر وشەیەک بگرە و بە دەنگی بەرز دووبارەی بکەرەوە."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.juice"
+    },
+    {
+     "entryId": "fa.v.breakfast"
+    },
+    {
+     "entryId": "fa.v.lunch"
+    },
+    {
+     "entryId": "fa.v.dinner"
+    },
+    {
+     "entryId": "fa.v.restaurant"
+    },
+    {
+     "entryId": "fa.v.waiter"
+    },
+    {
+     "entryId": "fa.ls.hungry"
+    },
+    {
+     "entryId": "fa.v.full-after-eating"
+    },
+    {
+     "entryId": "fa.v.thirsty"
+    },
+    {
+     "entryId": "fa.v.delicious-tasty"
+    },
+    {
+     "entryId": "fa.ls.sweet"
+    },
+    {
+     "entryId": "fa.ls.sour"
+    },
+    {
+     "entryId": "fa.ls.salty"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "ڕستەی نموونە"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-food-l3.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "تشنه‌ام، می‌خواهم یک آبمیوهٔ خنک بنوشم."
+      }
+     ],
+     "translations": {
+      "ckb": "تینووم، دەمەوێت ئاوی میوەیەکی سارد بخۆمەوە."
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "ممنون، سیرم؛ زیاد خوردم."
+      }
+     ],
+     "translations": {
+      "ckb": "سوپاس، تێرم؛ زۆرم خوارد."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "صبحانه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "صبحانه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "چای",
+       "lang": "fa",
+       "why": {
+        "ckb": "'چای' = چا"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کره",
+       "lang": "fa",
+       "why": {
+        "ckb": "'کره' = کەرە"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "صبحانه = نانی بەیانی"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "ناهار",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ناهار",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "فلفل سیاه",
+       "lang": "fa",
+       "why": {
+        "ckb": "'فلفل سیاه' = بیبەری ڕەش"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نوشیدنی",
+       "lang": "fa",
+       "why": {
+        "ckb": "'نوشیدنی' = خواردنەوە"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "ناهار = نانی نیوەڕۆ"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "تشنه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تشنه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سیر",
+       "lang": "fa",
+       "why": {
+        "ckb": "'سیر' = تێر"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خوشمزه",
+       "lang": "fa",
+       "why": {
+        "ckb": "'خوشمزه' = بەتام"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "تشنه = تینوو"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "آبمیوه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ckb": "'آبمیوه' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ئاوی میوە",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "خوێ",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'نمک'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "مریشک",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'مرغ'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "آبمیوه = ئاوی میوە"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "خوشمزه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ckb": "'خوشمزه' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بەتام",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "تینوو",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'تشنه'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "تێر",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'سیر'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "خوشمزه = بەتام"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "ckb": "'بەتام' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خوشمزه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "سیر",
+       "lang": "fa",
+       "why": {
+        "ckb": "'سیر' = تێر"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تشنه",
+       "lang": "fa",
+       "why": {
+        "ckb": "'تشنه' = تینوو"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "خوشمزه = بەتام"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "وشەکان یەک بە یەک بە دەنگی بەرز بڵێ و دەنگی خۆت تۆمار بکە."
+   },
+   "prompts": [
+    {
+     "text": "آبمیوه, صبحانه, ناهار, شام, رستوران, گارسون",
+     "lang": "fa",
+     "translation": {
+      "ckb": "ئاوی میوە, نانی بەیانی, نانی نیوەڕۆ, نانی ئێوارە, ڕێستۆرانت, گارسۆن"
+     }
+    },
+    {
+     "text": "گرسنه, سیر, تشنه, خوشمزه, شیرین, ترش",
+     "lang": "fa",
+     "translation": {
+      "ckb": "برسی, تێر, تینوو, بەتام, شیرین, ترش"
+     }
+    },
+    {
+     "text": "شور",
+     "lang": "fa",
+     "translation": {
+      "ckb": "سوێر"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "سۆرانی → فارسی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'نانی ئێوارە' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شام",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ماست",
+       "lang": "fa",
+       "why": {
+        "ckb": "'ماست' = ماست"
+       }
+      },
+      {
+       "id": "c",
+       "text": "فلفل سیاه",
+       "lang": "fa",
+       "why": {
+        "ckb": "'فلفل سیاه' = بیبەری ڕەش"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "شام = نانی ئێوارە"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'تێر' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سیر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "تشنه",
+       "lang": "fa",
+       "why": {
+        "ckb": "'تشنه' = تینوو"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خوشمزه",
+       "lang": "fa",
+       "why": {
+        "ckb": "'خوشمزه' = بەتام"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "سیر = تێر"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'ڕێستۆرانت' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "رستوران",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "کیک",
+       "lang": "fa",
+       "why": {
+        "ckb": "'کیک' = کێک"
+       }
+      },
+      {
+       "id": "c",
+       "text": "گارسون",
+       "lang": "fa",
+       "why": {
+        "ckb": "'گارسون' = گارسۆن"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "رستوران = ڕێستۆرانت"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "فارسی → سۆرانی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "جووت بکە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "صبحانه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "نانی بەیانی",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "ناهار",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "نانی نیوەڕۆ",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "تشنه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "تینوو",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "آبمیوه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "ئاوی میوە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "خوشمزه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "بەتام",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "صبحانه = نانی بەیانی; ناهار = نانی نیوەڕۆ; تشنه = تینوو; آبمیوه = ئاوی میوە; خوشمزه = بەتام"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l3.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "ترش",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ckb": "'ترش' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ترش",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "پەنیر",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'پنیر'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ماست",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'ماست'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "ترش = ترش"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "گرسنه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ckb": "'گرسنه' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "برسی",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "خواردنەوە",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'نوشیدنی'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "تینوو",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'تشنه'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "گرسنه = برسی"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "'شیرین' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شیرین",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "نوشیدنی",
+       "lang": "fa",
+       "why": {
+        "ckb": "'نوشیدنی' = خواردنەوە"
+       }
+      },
+      {
+       "id": "c",
+       "text": "گوشت",
+       "lang": "fa",
+       "why": {
+        "ckb": "'گوشت' = گۆشت"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "شیرین = شیرین"
+     }
+    },
+    {
+     "id": "a1-vt-food-l3.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "'سوێر' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شور",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "عسل",
+       "lang": "fa",
+       "why": {
+        "ckb": "'عسل' = هەنگوین"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نوشیدنی",
+       "lang": "fa",
+       "why": {
+        "ckb": "'نوشیدنی' = خواردنەوە"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "شور = سوێر"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە"
+   },
+   "points": [
+    {
+     "ckb": "وشە نوێیەکان: آبمیوه, صبحانه, ناهار, شام, رستوران, گارسون, گرسنه, سیر, تشنه, خوشمزه, شیرین, ترش, شور"
+    },
+    {
+     "ckb": "بەردەوام بە لە کارتەکانی دووبارەکردنەوەدا."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "وانەی وشە لە لیستی بابەتەکانەوە (scripts/vocab) دروستکراوە؛ واتا و ڕستەکان دەبێت قسەکەرێکی زگماک پێیاندا بچێتەوە."
+ }
+}

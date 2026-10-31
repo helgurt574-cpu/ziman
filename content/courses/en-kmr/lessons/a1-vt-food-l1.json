@@ -1,0 +1,804 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-kmr.a1.vt-food.l1",
+ "courseId": "en-kmr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Food and drinks 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Kurmanji words about food and drinks: xwarin, vexwarin, nan, av, şîr, çay, qehwe, penîr, hêk, goşt, mirîşk, masî."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Kurmanji."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-kmr.a1.vt-colours.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.xwarin",
+  "kmr.kz.vexwarin",
+  "kmr.nan",
+  "kmr.av",
+  "kmr.sir",
+  "kmr.cay",
+  "kmr.qehwe",
+  "kmr.penir",
+  "kmr.hek",
+  "kmr.gost",
+  "kmr.kz.mirisk",
+  "kmr.kz.masi"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about food and drinks. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "kmr.xwarin"
+    },
+    {
+     "entryId": "kmr.kz.vexwarin"
+    },
+    {
+     "entryId": "kmr.nan"
+    },
+    {
+     "entryId": "kmr.av"
+    },
+    {
+     "entryId": "kmr.sir"
+    },
+    {
+     "entryId": "kmr.cay"
+    },
+    {
+     "entryId": "kmr.qehwe"
+    },
+    {
+     "entryId": "kmr.penir"
+    },
+    {
+     "entryId": "kmr.hek"
+    },
+    {
+     "entryId": "kmr.gost"
+    },
+    {
+     "entryId": "kmr.kz.mirisk"
+    },
+    {
+     "entryId": "kmr.kz.masi"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-food-l1.s0",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Ez di taştê de nan, penîr, zeytûn û hêkan dixwim."
+      }
+     ],
+     "translations": {
+      "en": "For breakfast I eat bread, cheese, olives and eggs."
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.s1",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Ez pir birçî me, şorbeyekê dixwazim."
+      }
+     ],
+     "translations": {
+      "en": "I'm very hungry; I want a soup."
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.s2",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Tu şekir dikî nav çaya xwe?"
+      }
+     ],
+     "translations": {
+      "en": "Do you put sugar in your tea?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "qehwe",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "qehwe",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "garson",
+       "lang": "kmr",
+       "why": {
+        "en": "'garson' = waiter"
+       }
+      },
+      {
+       "id": "c",
+       "text": "av",
+       "lang": "kmr",
+       "why": {
+        "en": "'av' = water"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "qehwe = coffee"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "mirîşk",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "mirîşk",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "penîr",
+       "lang": "kmr",
+       "why": {
+        "en": "'penîr' = cheese"
+       }
+      },
+      {
+       "id": "c",
+       "text": "av",
+       "lang": "kmr",
+       "why": {
+        "en": "'av' = water"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "mirîşk = chicken"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "hêk",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hêk",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "nan",
+       "lang": "kmr",
+       "why": {
+        "en": "'nan' = bread"
+       }
+      },
+      {
+       "id": "c",
+       "text": "bîbera reş",
+       "lang": "kmr",
+       "why": {
+        "en": "'bîbera reş' = black pepper"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "hêk = egg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "av",
+      "lang": "kmr"
+     },
+     "prompt": {
+      "en": "What does 'av' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "water",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "honey",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'hingiv'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "yogurt",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'mast'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "av = water"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "goşt",
+      "lang": "kmr"
+     },
+     "prompt": {
+      "en": "What does 'goşt' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "meat",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "pasta",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'makarna'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "coffee",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'qehwe'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "goşt = meat"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Write in Kurmanji: 'meat'"
+     },
+     "stimulus": {
+      "text": "meat",
+      "lang": "en"
+     },
+     "answers": [
+      "goşt"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ş"
+     ],
+     "explanation": {
+      "en": "goşt = meat"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "xwarin, vexwarin, nan, av, şîr, çay",
+     "lang": "kmr",
+     "translation": {
+      "en": "food, meal, drink, bread, water, milk, tea"
+     }
+    },
+    {
+     "text": "qehwe, penîr, hêk, goşt, mirîşk, masî",
+     "lang": "kmr",
+     "translation": {
+      "en": "coffee, cheese, egg, meat, chicken, fish"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'drink' in Kurmanji?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "vexwarin",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "garson",
+       "lang": "kmr",
+       "why": {
+        "en": "'garson' = waiter"
+       }
+      },
+      {
+       "id": "c",
+       "text": "selete",
+       "lang": "kmr",
+       "why": {
+        "en": "'selete' = salad"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "vexwarin = drink"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'cheese' in Kurmanji?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "penîr",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "hingiv",
+       "lang": "kmr",
+       "why": {
+        "en": "'hingiv' = honey"
+       }
+      },
+      {
+       "id": "c",
+       "text": "goşt",
+       "lang": "kmr",
+       "why": {
+        "en": "'goşt' = meat"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "penîr = cheese"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'milk' in Kurmanji?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "şîr",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "makarna",
+       "lang": "kmr",
+       "why": {
+        "en": "'makarna' = pasta"
+       }
+      },
+      {
+       "id": "c",
+       "text": "hingiv",
+       "lang": "kmr",
+       "why": {
+        "en": "'hingiv' = honey"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "şîr = milk"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Kurmanji → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "qehwe",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "coffee",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "mirîşk",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "chicken",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "hêk",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "egg",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "av",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "water",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "goşt",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "meat",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "qehwe = coffee; mirîşk = chicken; hêk = egg; av = water; goşt = meat"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "masî",
+      "lang": "kmr"
+     },
+     "prompt": {
+      "en": "What does 'masî' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "fish",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "salt",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'xwê'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "restaurant",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'xwaringeh'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "masî = fish"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "çay",
+      "lang": "kmr"
+     },
+     "prompt": {
+      "en": "What does 'çay' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "tea",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "salad",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'selete'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "juice",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ava fêkiyan'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "çay = tea"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'food, meal' in Kurmanji?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "xwarin",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "nivîşk",
+       "lang": "kmr",
+       "why": {
+        "en": "'nivîşk' = butter"
+       }
+      },
+      {
+       "id": "c",
+       "text": "şekir",
+       "lang": "kmr",
+       "why": {
+        "en": "'şekir' = sugar"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "xwarin = food, meal"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'bread' in Kurmanji?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "nan",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "şîr",
+       "lang": "kmr",
+       "why": {
+        "en": "'şîr' = milk"
+       }
+      },
+      {
+       "id": "c",
+       "text": "goşt",
+       "lang": "kmr",
+       "why": {
+        "en": "'goşt' = meat"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "nan = bread"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: xwarin, vexwarin, nan, av, şîr, çay, qehwe, penîr, hêk, goşt, mirîşk, masî"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

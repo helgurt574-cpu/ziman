@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a1.vt-house.l1",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "House and furniture 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Persian words about the house and furniture: خانه, آپارتمان, اتاق, آشپزخانه, حمام, دستشویی, اتاق خواب, اتاق نشیمن, در, پنجره, دیوار, سقف."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Persian."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-fa.a1.vt-fruitveg.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.ls.house",
+  "fa.a2.aparteman",
+  "fa.ls.room",
+  "fa.a1.ashpazkhane",
+  "fa.v.bathroom",
+  "fa.v.toilet",
+  "fa.a1.otagh-khab",
+  "fa.v.living-room",
+  "fa.v.door",
+  "fa.ls.window",
+  "fa.ls.wall",
+  "fa.v.ceiling"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about the house and furniture. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.ls.house"
+    },
+    {
+     "entryId": "fa.a2.aparteman"
+    },
+    {
+     "entryId": "fa.ls.room"
+    },
+    {
+     "entryId": "fa.a1.ashpazkhane"
+    },
+    {
+     "entryId": "fa.v.bathroom"
+    },
+    {
+     "entryId": "fa.v.toilet"
+    },
+    {
+     "entryId": "fa.a1.otagh-khab"
+    },
+    {
+     "entryId": "fa.v.living-room"
+    },
+    {
+     "entryId": "fa.v.door"
+    },
+    {
+     "entryId": "fa.ls.window"
+    },
+    {
+     "entryId": "fa.ls.wall"
+    },
+    {
+     "entryId": "fa.v.ceiling"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-house-l1.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "خانهٔ ما سه اتاق، یک آشپزخانه و یک حمام دارد."
+      }
+     ],
+     "translations": {
+      "en": "Our house has three rooms, a kitchen and a bathroom."
+     }
+    },
+    {
+     "id": "a1-vt-house-l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "کلیدها روی میز هستند."
+      }
+     ],
+     "translations": {
+      "en": "The keys are on the table."
+     }
+    },
+    {
+     "id": "a1-vt-house-l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "لطفاً پنجره را باز کن، اتاق خیلی گرم است."
+      }
+     ],
+     "translations": {
+      "en": "Please open the window; the room is very hot."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-house-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "آپارتمان",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "آپارتمان",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پله",
+       "lang": "fa",
+       "why": {
+        "en": "'پله' = stairs"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پرده",
+       "lang": "fa",
+       "why": {
+        "en": "'پرده' = curtain"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "آپارتمان = apartment building"
+     }
+    },
+    {
+     "id": "a1-vt-house-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "اتاق خواب",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اتاق خواب",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پشت‌بام",
+       "lang": "fa",
+       "why": {
+        "en": "'پشت‌بام' = roof"
+       }
+      },
+      {
+       "id": "c",
+       "text": "حمام",
+       "lang": "fa",
+       "why": {
+        "en": "'حمام' = bathroom"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "اتاق خواب = bedroom"
+     }
+    },
+    {
+     "id": "a1-vt-house-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "دیوار",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دیوار",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "باغچه",
+       "lang": "fa",
+       "why": {
+        "en": "'باغچه' = garden"
+       }
+      },
+      {
+       "id": "c",
+       "text": "اتاق",
+       "lang": "fa",
+       "why": {
+        "en": "'اتاق' = room"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دیوار = wall"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-house-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "سقف",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'سقف' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ceiling",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "floor",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'کف'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "pillow",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'بالش'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سقف = ceiling"
+     }
+    },
+    {
+     "id": "a1-vt-house-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "در",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'در' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "door",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "toilet",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'دستشویی'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "room",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'اتاق'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "در = door"
+     }
+    },
+    {
+     "id": "a1-vt-house-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'door' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "در",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "آشپزخانه",
+       "lang": "fa",
+       "why": {
+        "en": "'آشپزخانه' = kitchen"
+       }
+      },
+      {
+       "id": "c",
+       "text": "یخچال",
+       "lang": "fa",
+       "why": {
+        "en": "'یخچال' = fridge"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "در = door"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "خانه, آپارتمان, اتاق, آشپزخانه, حمام, دستشویی",
+     "lang": "fa",
+     "translation": {
+      "en": "house, home, apartment building, room, kitchen, bathroom, toilet"
+     }
+    },
+    {
+     "text": "اتاق خواب, اتاق نشیمن, در, پنجره, دیوار, سقف",
+     "lang": "fa",
+     "translation": {
+      "en": "bedroom, living room, door, window, wall, ceiling"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-house-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'living room' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اتاق نشیمن",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پشت‌بام",
+       "lang": "fa",
+       "why": {
+        "en": "'پشت‌بام' = roof"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خانه",
+       "lang": "fa",
+       "why": {
+        "en": "'خانه' = house, home"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "اتاق نشیمن = living room"
+     }
+    },
+    {
+     "id": "a1-vt-house-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'window' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پنجره",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "فرش",
+       "lang": "fa",
+       "why": {
+        "en": "'فرش' = carpet"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کلید",
+       "lang": "fa",
+       "why": {
+        "en": "'کلید' = key"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پنجره = window"
+     }
+    },
+    {
+     "id": "a1-vt-house-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'toilet' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دستشویی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "چراغ",
+       "lang": "fa",
+       "why": {
+        "en": "'چراغ' = lamp"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خانه",
+       "lang": "fa",
+       "why": {
+        "en": "'خانه' = house, home"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دستشویی = toilet"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-house-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "آپارتمان",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "apartment building",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "اتاق خواب",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "bedroom",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "دیوار",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "wall",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "سقف",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "ceiling",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "در",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "door",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "آپارتمان = apartment building; اتاق خواب = bedroom; دیوار = wall; سقف = ceiling; در = door"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-house-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "اتاق",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'اتاق' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "room",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "sofa",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'کاناپه'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "television",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'تلویزیون'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "اتاق = room"
+     }
+    },
+    {
+     "id": "a1-vt-house-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "آشپزخانه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'آشپزخانه' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kitchen",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "mirror",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'آینه'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ceiling",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'سقف'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "آشپزخانه = kitchen"
+     }
+    },
+    {
+     "id": "a1-vt-house-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'bathroom' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "حمام",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پرده",
+       "lang": "fa",
+       "why": {
+        "en": "'پرده' = curtain"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پتو",
+       "lang": "fa",
+       "why": {
+        "en": "'پتو' = blanket"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "حمام = bathroom"
+     }
+    },
+    {
+     "id": "a1-vt-house-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'house, home' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خانه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "تخت",
+       "lang": "fa",
+       "why": {
+        "en": "'تخت' = bed"
+       }
+      },
+      {
+       "id": "c",
+       "text": "آپارتمان",
+       "lang": "fa",
+       "why": {
+        "en": "'آپارتمان' = apartment building"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "خانه = house, home"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: خانه, آپارتمان, اتاق, آشپزخانه, حمام, دستشویی, اتاق خواب, اتاق نشیمن, در, پنجره, دیوار, سقف"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

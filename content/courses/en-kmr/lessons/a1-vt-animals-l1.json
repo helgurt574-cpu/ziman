@@ -1,0 +1,804 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-kmr.a1.vt-animals.l1",
+ "courseId": "en-kmr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Animals 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Kurmanji words about animals: heywan, pisîk, kûçik, çûk, hesp, çêlek, mih, bizin, dîk, werdek, ker, hêştir."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Kurmanji."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-kmr.a1.vt-city.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "kmr.v.animal",
+  "kmr.kz.pisik",
+  "kmr.kz.kucik",
+  "kmr.kz.cuk",
+  "kmr.hesp",
+  "kmr.kz.celek",
+  "kmr.v.sheep",
+  "kmr.kz.bizin",
+  "kmr.kz.dik",
+  "kmr.v.duck",
+  "kmr.kz.ker-2",
+  "kmr.v.camel"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about animals. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "kmr.v.animal"
+    },
+    {
+     "entryId": "kmr.kz.pisik"
+    },
+    {
+     "entryId": "kmr.kz.kucik"
+    },
+    {
+     "entryId": "kmr.kz.cuk"
+    },
+    {
+     "entryId": "kmr.hesp"
+    },
+    {
+     "entryId": "kmr.kz.celek"
+    },
+    {
+     "entryId": "kmr.v.sheep"
+    },
+    {
+     "entryId": "kmr.kz.bizin"
+    },
+    {
+     "entryId": "kmr.kz.dik"
+    },
+    {
+     "entryId": "kmr.v.duck"
+    },
+    {
+     "entryId": "kmr.kz.ker-2"
+    },
+    {
+     "entryId": "kmr.v.camel"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-animals-l1.s0",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Pisîkek û kûçikek min hene."
+      }
+     ],
+     "translations": {
+      "en": "I have a cat and a dog."
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.s1",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Li gund çêlek, mih û bizin hene."
+      }
+     ],
+     "translations": {
+      "en": "In the village there are cows, sheep and goats."
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.s2",
+     "lang": "kmr",
+     "segments": [
+      {
+       "text": "Zarokan li baxçeya heywanan şêr û fîl dîtin."
+      }
+     ],
+     "translations": {
+      "en": "The children saw the lion and the elephant at the zoo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "çûk",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "çûk",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "pisîk",
+       "lang": "kmr",
+       "why": {
+        "en": "'pisîk' = cat"
+       }
+      },
+      {
+       "id": "c",
+       "text": "şêr",
+       "lang": "kmr",
+       "why": {
+        "en": "'şêr' = lion"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "çûk = bird"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "heywan",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "heywan",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "meymûn",
+       "lang": "kmr",
+       "why": {
+        "en": "'meymûn' = monkey"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kevok",
+       "lang": "kmr",
+       "why": {
+        "en": "'kevok' = pigeon, dove"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "heywan = animal"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "ker",
+      "lang": "kmr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ker",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "dûv",
+       "lang": "kmr",
+       "why": {
+        "en": "'dûv' = tail"
+       }
+      },
+      {
+       "id": "c",
+       "text": "dîk",
+       "lang": "kmr",
+       "why": {
+        "en": "'dîk' = rooster"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ker = donkey"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "mih",
+      "lang": "kmr"
+     },
+     "prompt": {
+      "en": "What does 'mih' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sheep",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "wolf",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'gur'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "donkey",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ker'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "mih = sheep"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "pisîk",
+      "lang": "kmr"
+     },
+     "prompt": {
+      "en": "What does 'pisîk' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cat",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "monkey",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'meymûn'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "bear",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'hirç'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "pisîk = cat"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "kmr",
+     "prompt": {
+      "en": "Write in Kurmanji: 'cat'"
+     },
+     "stimulus": {
+      "text": "cat",
+      "lang": "en"
+     },
+     "answers": [
+      "pisîk"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "î"
+     ],
+     "explanation": {
+      "en": "pisîk = cat"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "heywan, pisîk, kûçik, çûk, hesp, çêlek",
+     "lang": "kmr",
+     "translation": {
+      "en": "animal, cat, dog, bird, horse, cow"
+     }
+    },
+    {
+     "text": "mih, bizin, dîk, werdek, ker, hêştir",
+     "lang": "kmr",
+     "translation": {
+      "en": "sheep, goat, rooster, duck, donkey, camel"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Kurmanji"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'goat' in Kurmanji?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "bizin",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "dûv",
+       "lang": "kmr",
+       "why": {
+        "en": "'dûv' = tail"
+       }
+      },
+      {
+       "id": "c",
+       "text": "rovî",
+       "lang": "kmr",
+       "why": {
+        "en": "'rovî' = fox"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "bizin = goat"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'camel' in Kurmanji?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hêştir",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "çêlek",
+       "lang": "kmr",
+       "why": {
+        "en": "'çêlek' = cow"
+       }
+      },
+      {
+       "id": "c",
+       "text": "mih",
+       "lang": "kmr",
+       "why": {
+        "en": "'mih' = sheep"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "hêştir = camel"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'duck' in Kurmanji?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "werdek",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "heywanê malê",
+       "lang": "kmr",
+       "why": {
+        "en": "'heywanê malê' = pet"
+       }
+      },
+      {
+       "id": "c",
+       "text": "mêşa hingiv",
+       "lang": "kmr",
+       "why": {
+        "en": "'mêşa hingiv' = bee"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "werdek = duck"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Kurmanji → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "çûk",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "bird",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "heywan",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "animal",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "ker",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "donkey",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "mih",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "sheep",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "pisîk",
+        "lang": "kmr"
+       },
+       "right": {
+        "text": "cat",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "çûk = bird; heywan = animal; ker = donkey; mih = sheep; pisîk = cat"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "kûçik",
+      "lang": "kmr"
+     },
+     "prompt": {
+      "en": "What does 'kûçik' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dog",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "insect",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'kêzik'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "donkey",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ker'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kûçik = dog"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "dîk",
+      "lang": "kmr"
+     },
+     "prompt": {
+      "en": "What does 'dîk' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "rooster",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "eagle",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'elih'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "fox",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'rovî'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "dîk = rooster"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'horse' in Kurmanji?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hesp",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "hêştir",
+       "lang": "kmr",
+       "why": {
+        "en": "'hêştir' = camel"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kêvroşk",
+       "lang": "kmr",
+       "why": {
+        "en": "'kêvroşk' = rabbit"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "hesp = horse"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'cow' in Kurmanji?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "çêlek",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "beq",
+       "lang": "kmr",
+       "why": {
+        "en": "'beq' = frog"
+       }
+      },
+      {
+       "id": "c",
+       "text": "heywanê malê",
+       "lang": "kmr",
+       "why": {
+        "en": "'heywanê malê' = pet"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "çêlek = cow"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: heywan, pisîk, kûçik, çûk, hesp, çêlek, mih, bizin, dîk, werdek, ker, hêştir"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

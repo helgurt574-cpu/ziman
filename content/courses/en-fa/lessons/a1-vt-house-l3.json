@@ -1,0 +1,814 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a1.vt-house.l3",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "House and furniture 3"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 13 Persian words about the house and furniture: یخچال, فر, ماشین لباسشویی, تلویزیون, پرده, باغچه, بالکن, پشت‌بام, بالش, پتو, اجاره, تمیز, کثیف."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Persian."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-fa.a1.vt-house.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.fridge",
+  "fa.v.oven",
+  "fa.v.washing-machine",
+  "fa.v.television",
+  "fa.v.curtain",
+  "fa.v.garden",
+  "fa.a2.balkon",
+  "fa.v.roof",
+  "fa.v.pillow",
+  "fa.v.blanket",
+  "fa.a2.ejare",
+  "fa.ls.clean",
+  "fa.ls.dirty"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 13 words about the house and furniture. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.fridge"
+    },
+    {
+     "entryId": "fa.v.oven"
+    },
+    {
+     "entryId": "fa.v.washing-machine"
+    },
+    {
+     "entryId": "fa.v.television"
+    },
+    {
+     "entryId": "fa.v.curtain"
+    },
+    {
+     "entryId": "fa.v.garden"
+    },
+    {
+     "entryId": "fa.a2.balkon"
+    },
+    {
+     "entryId": "fa.v.roof"
+    },
+    {
+     "entryId": "fa.v.pillow"
+    },
+    {
+     "entryId": "fa.v.blanket"
+    },
+    {
+     "entryId": "fa.a2.ejare"
+    },
+    {
+     "entryId": "fa.ls.clean"
+    },
+    {
+     "entryId": "fa.ls.dirty"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-house-l3.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "عصرها در بالکن چای می‌نوشیم."
+      }
+     ],
+     "translations": {
+      "en": "In the evenings we drink tea on the balcony."
+     }
+    },
+    {
+     "id": "a1-vt-house-l3.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "گربه زیر کاناپه خوابیده است."
+      }
+     ],
+     "translations": {
+      "en": "The cat is sleeping under the sofa."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-house-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "ماشین لباسشویی",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ماشین لباسشویی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "میز",
+       "lang": "fa",
+       "why": {
+        "en": "'میز' = table"
+       }
+      },
+      {
+       "id": "c",
+       "text": "باغچه",
+       "lang": "fa",
+       "why": {
+        "en": "'باغچه' = garden"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ماشین لباسشویی = washing machine"
+     }
+    },
+    {
+     "id": "a1-vt-house-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "پرده",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پرده",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "چراغ",
+       "lang": "fa",
+       "why": {
+        "en": "'چراغ' = lamp"
+       }
+      },
+      {
+       "id": "c",
+       "text": "حمام",
+       "lang": "fa",
+       "why": {
+        "en": "'حمام' = bathroom"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پرده = curtain"
+     }
+    },
+    {
+     "id": "a1-vt-house-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "تمیز",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تمیز",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "یخچال",
+       "lang": "fa",
+       "why": {
+        "en": "'یخچال' = fridge"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بالش",
+       "lang": "fa",
+       "why": {
+        "en": "'بالش' = pillow"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "تمیز = clean"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-house-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "باغچه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'باغچه' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "garden",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "toilet",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'دستشویی'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "chair",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'صندلی'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "باغچه = garden"
+     }
+    },
+    {
+     "id": "a1-vt-house-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "تلویزیون",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'تلویزیون' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "television",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "toilet",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'دستشویی'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "garden",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'باغچه'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "تلویزیون = television"
+     }
+    },
+    {
+     "id": "a1-vt-house-l3.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'television' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تلویزیون",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پنجره",
+       "lang": "fa",
+       "why": {
+        "en": "'پنجره' = window"
+       }
+      },
+      {
+       "id": "c",
+       "text": "قفسه",
+       "lang": "fa",
+       "why": {
+        "en": "'قفسه' = shelf"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "تلویزیون = television"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "یخچال, فر, ماشین لباسشویی, تلویزیون, پرده, باغچه",
+     "lang": "fa",
+     "translation": {
+      "en": "fridge, oven, washing machine, television, curtain, garden"
+     }
+    },
+    {
+     "text": "بالکن, پشت‌بام, بالش, پتو, اجاره, تمیز",
+     "lang": "fa",
+     "translation": {
+      "en": "balcony, roof, pillow, blanket, rent, clean"
+     }
+    },
+    {
+     "text": "کثیف",
+     "lang": "fa",
+     "translation": {
+      "en": "dirty"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-house-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'oven' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "چراغ",
+       "lang": "fa",
+       "why": {
+        "en": "'چراغ' = lamp"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بالکن",
+       "lang": "fa",
+       "why": {
+        "en": "'بالکن' = balcony"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "فر = oven"
+     }
+    },
+    {
+     "id": "a1-vt-house-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'rent' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اجاره",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "چراغ",
+       "lang": "fa",
+       "why": {
+        "en": "'چراغ' = lamp"
+       }
+      },
+      {
+       "id": "c",
+       "text": "باغچه",
+       "lang": "fa",
+       "why": {
+        "en": "'باغچه' = garden"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "اجاره = rent"
+     }
+    },
+    {
+     "id": "a1-vt-house-l3.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'fridge' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "یخچال",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "کف",
+       "lang": "fa",
+       "why": {
+        "en": "'کف' = floor"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دیوار",
+       "lang": "fa",
+       "why": {
+        "en": "'دیوار' = wall"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "یخچال = fridge"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-house-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "ماشین لباسشویی",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "washing machine",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "پرده",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "curtain",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "تمیز",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "clean",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "باغچه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "garden",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "تلویزیون",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "television",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "ماشین لباسشویی = washing machine; پرده = curtain; تمیز = clean; باغچه = garden; تلویزیون = television"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-house-l3.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "پشت‌بام",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'پشت‌بام' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "roof",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "television",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'تلویزیون'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "toilet",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'دستشویی'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پشت‌بام = roof"
+     }
+    },
+    {
+     "id": "a1-vt-house-l3.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "بالش",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'بالش' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "pillow",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "rent",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'اجاره'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "cupboard, wardrobe",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'کمد'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بالش = pillow"
+     }
+    },
+    {
+     "id": "a1-vt-house-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'dirty' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کثیف",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "یخچال",
+       "lang": "fa",
+       "why": {
+        "en": "'یخچال' = fridge"
+       }
+      },
+      {
+       "id": "c",
+       "text": "کمد",
+       "lang": "fa",
+       "why": {
+        "en": "'کمد' = cupboard, wardrobe"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "کثیف = dirty"
+     }
+    },
+    {
+     "id": "a1-vt-house-l3.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'blanket' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پتو",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "تلویزیون",
+       "lang": "fa",
+       "why": {
+        "en": "'تلویزیون' = television"
+       }
+      },
+      {
+       "id": "c",
+       "text": "آینه",
+       "lang": "fa",
+       "why": {
+        "en": "'آینه' = mirror"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "پتو = blanket"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: یخچال, فر, ماشین لباسشویی, تلویزیون, پرده, باغچه, بالکن, پشت‌بام, بالش, پتو, اجاره, تمیز, کثیف"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

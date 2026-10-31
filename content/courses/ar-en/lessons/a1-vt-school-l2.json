@@ -1,0 +1,802 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a1.vt-school.l2",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "الْمَدْرَسَةُ وَالدُّرُوس 2"
+ },
+ "objective": {
+  "ar": "التعرّف على 12 كلمة الإنجليزيّة عن المدرسة والدروس وسماعها وكتابتها: exam, homework, grade, mark, word, sentence, language, letter, page, mathematics, history, geography, science."
+ },
+ "outcomes": [
+  {
+   "ar": "أعرف معنى هذه الكلمات."
+  },
+  {
+   "ar": "أتعرّف على الكلمات عندما أسمعها."
+  },
+  {
+   "ar": "أستطيع كتابة الكلمات بـالإنجليزيّة."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-en.a1.vt-school.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.b1.exam",
+  "en.v.homework",
+  "en.v.grade-mark",
+  "en.v.word",
+  "en.v.sentence",
+  "en.a2.language",
+  "en.v.letter-of-the-alphabet",
+  "en.v.page",
+  "en.v.mathematics",
+  "en.v.history",
+  "en.v.geography",
+  "en.v.science"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "ردّد الكلمات الجديدة بصوت عالٍ وأضفها إلى بطاقات المراجعة."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "كلمات جديدة"
+   },
+   "paragraphs": [
+    {
+     "ar": "في هذا الدرس 12 كلمة عن المدرسة والدروس. استمع إلى كلّ كلمة وردّدها بصوت عالٍ."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات"
+   },
+   "words": [
+    {
+     "entryId": "en.b1.exam"
+    },
+    {
+     "entryId": "en.v.homework"
+    },
+    {
+     "entryId": "en.v.grade-mark"
+    },
+    {
+     "entryId": "en.v.word"
+    },
+    {
+     "entryId": "en.v.sentence"
+    },
+    {
+     "entryId": "en.a2.language"
+    },
+    {
+     "entryId": "en.v.letter-of-the-alphabet"
+    },
+    {
+     "entryId": "en.v.page"
+    },
+    {
+     "entryId": "en.v.mathematics"
+    },
+    {
+     "entryId": "en.v.history"
+    },
+    {
+     "entryId": "en.v.geography"
+    },
+    {
+     "entryId": "en.v.science"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "جمل أمثلة"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-school-l2.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Open your books and look at page twelve."
+      }
+     ],
+     "translations": {
+      "ar": "افْتَحُوا كُتُبَكُمْ وَانْظُرُوا إِلَى الصَّفْحَةِ الثَّانِيَةَ عَشْرَةَ."
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I didn't understand this word; could you repeat it?"
+      }
+     ],
+     "translations": {
+      "ar": "لَمْ أَفْهَمْ هَذِهِ الْكَلِمَةَ، هَلْ يُمْكِنُكَ أَنْ تُكَرِّرَهَا؟"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "My homework wasn't easy; it was very hard."
+      }
+     ],
+     "translations": {
+      "ar": "لَمْ يَكُنْ وَاجِبِي سَهْلًا، كَانَ صَعْبًا جِدًّا."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l2.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ كلمة؟"
+     },
+     "audio": {
+      "text": "language",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "language",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "grade, mark",
+       "lang": "en",
+       "why": {
+        "ar": "«grade, mark» = عَلَامَة"
+       }
+      },
+      {
+       "id": "c",
+       "text": "university",
+       "lang": "en",
+       "why": {
+        "ar": "«university» = جَامِعَة"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "language = لُغَة"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ كلمة؟"
+     },
+     "audio": {
+      "text": "science",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "science",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "book",
+       "lang": "en",
+       "why": {
+        "ar": "«book» = كِتَاب"
+       }
+      },
+      {
+       "id": "c",
+       "text": "eraser",
+       "lang": "en",
+       "why": {
+        "ar": "«eraser» = مِمْحَاة"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "science = عُلُوم"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ كلمة؟"
+     },
+     "audio": {
+      "text": "word",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "word",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "eraser",
+       "lang": "en",
+       "why": {
+        "ar": "«eraser» = مِمْحَاة"
+       }
+      },
+      {
+       "id": "c",
+       "text": "pen",
+       "lang": "en",
+       "why": {
+        "ar": "«pen» = قَلَم"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "word = كَلِمَة"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l2.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "geography",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى «geography»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "جُغْرَافِيَا",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "حَرْف",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «letter»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "دَفْتَر",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «notebook»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "geography = جُغْرَافِيَا"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "exam",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى «exam»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اِمْتِحَان",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "قَلَمُ رَصَاص",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «pencil»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "مِمْحَاة",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «eraser»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "exam = اِمْتِحَان"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ar": "اكتب بـالإنجليزيّة: «اِمْتِحَان»"
+     },
+     "stimulus": {
+      "text": "اِمْتِحَان",
+      "lang": "ar"
+     },
+     "answers": [
+      "exam"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "ar": "exam = اِمْتِحَان"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "التحدّث"
+   },
+   "intro": {
+    "ar": "قل الكلمات واحدة واحدة بصوت عالٍ وسجّل صوتك."
+   },
+   "prompts": [
+    {
+     "text": "exam, homework, grade, mark, word, sentence, language",
+     "lang": "en",
+     "translation": {
+      "ar": "اِمْتِحَان, وَاجِب مَنْزِلِيّ, عَلَامَة, كَلِمَة, جُمْلَة, لُغَة"
+     }
+    },
+    {
+     "text": "letter, page, mathematics, history, geography, science",
+     "lang": "en",
+     "translation": {
+      "ar": "حَرْف, صَفْحَة, رِيَاضِيَّات, تَارِيخ, جُغْرَافِيَا, عُلُوم"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "العربيّة ← الإنجليزيّة"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l2.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "ما «تَارِيخ» بـالإنجليزيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "history",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "exam",
+       "lang": "en",
+       "why": {
+        "ar": "«exam» = اِمْتِحَان"
+       }
+      },
+      {
+       "id": "c",
+       "text": "class, classroom",
+       "lang": "en",
+       "why": {
+        "ar": "«class, classroom» = صَفّ"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "history = تَارِيخ"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "ما «حَرْف» بـالإنجليزيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "letter",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "book",
+       "lang": "en",
+       "why": {
+        "ar": "«book» = كِتَاب"
+       }
+      },
+      {
+       "id": "c",
+       "text": "question",
+       "lang": "en",
+       "why": {
+        "ar": "«question» = سُؤَال"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "letter = حَرْف"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ar": "ما «رِيَاضِيَّات» بـالإنجليزيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "mathematics",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "geography",
+       "lang": "en",
+       "why": {
+        "ar": "«geography» = جُغْرَافِيَا"
+       }
+      },
+      {
+       "id": "c",
+       "text": "page",
+       "lang": "en",
+       "why": {
+        "ar": "«page» = صَفْحَة"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "mathematics = رِيَاضِيَّات"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "الإنجليزيّة ← العربيّة"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l2.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "صِل."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "language",
+        "lang": "en"
+       },
+       "right": {
+        "text": "لُغَة",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "science",
+        "lang": "en"
+       },
+       "right": {
+        "text": "عُلُوم",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "word",
+        "lang": "en"
+       },
+       "right": {
+        "text": "كَلِمَة",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "geography",
+        "lang": "en"
+       },
+       "right": {
+        "text": "جُغْرَافِيَا",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "exam",
+        "lang": "en"
+       },
+       "right": {
+        "text": "اِمْتِحَان",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "language = لُغَة; science = عُلُوم; word = كَلِمَة; geography = جُغْرَافِيَا; exam = اِمْتِحَان"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ar": "التقييم"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l2.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "grade, mark",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى «grade, mark»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عَلَامَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "رِيَاضِيَّات",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «mathematics»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "جُغْرَافِيَا",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «geography»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "grade, mark = عَلَامَة"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "sentence",
+      "lang": "en"
+     },
+     "prompt": {
+      "ar": "ما معنى «sentence»؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "جُمْلَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "رَسْم",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «art, drawing»."
+       }
+      },
+      {
+       "id": "c",
+       "text": "عَلَامَة",
+       "lang": "ar",
+       "why": {
+        "ar": "هذا معنى «grade, mark»."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "sentence = جُمْلَة"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "ما «صَفْحَة» بـالإنجليزيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "page",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "book",
+       "lang": "en",
+       "why": {
+        "ar": "«book» = كِتَاب"
+       }
+      },
+      {
+       "id": "c",
+       "text": "letter",
+       "lang": "en",
+       "why": {
+        "ar": "«letter» = حَرْف"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "page = صَفْحَة"
+     }
+    },
+    {
+     "id": "a1-vt-school-l2.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "ما «وَاجِب مَنْزِلِيّ» بـالإنجليزيّة؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "homework",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "mathematics",
+       "lang": "en",
+       "why": {
+        "ar": "«mathematics» = رِيَاضِيَّات"
+       }
+      },
+      {
+       "id": "c",
+       "text": "language",
+       "lang": "en",
+       "why": {
+        "ar": "«language» = لُغَة"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "homework = وَاجِب مَنْزِلِيّ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة"
+   },
+   "points": [
+    {
+     "ar": "الكلمات الجديدة: exam, homework, grade, mark, word, sentence, language, letter, page, mathematics, history, geography, science"
+    },
+    {
+     "ar": "تابع التدرّب عليها في بطاقات المراجعة."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "درس مفردات مولَّد من قوائم الموضوعات (scripts/vocab)؛ يجب أن يراجع ناطق أصليّ المعاني والجمل."
+ }
+}

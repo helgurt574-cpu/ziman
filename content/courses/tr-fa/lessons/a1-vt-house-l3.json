@@ -1,0 +1,814 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-fa.a1.vt-house.l3",
+ "courseId": "tr-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Ev ve eşyalar 3"
+ },
+ "objective": {
+  "tr": "Ev ve eşyalar konusunda 13 Farsça kelimeyi tanımak, dinlemek ve yazmak: یخچال, فر, ماشین لباسشویی, تلویزیون, پرده, باغچه, بالکن, پشت‌بام, بالش, پتو, اجاره, تمیز, کثیف."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri Farsça yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-fa.a1.vt-house.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.v.fridge",
+  "fa.v.oven",
+  "fa.v.washing-machine",
+  "fa.v.television",
+  "fa.v.curtain",
+  "fa.v.garden",
+  "fa.a2.balkon",
+  "fa.v.roof",
+  "fa.v.pillow",
+  "fa.v.blanket",
+  "fa.a2.ejare",
+  "fa.ls.clean",
+  "fa.ls.dirty"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Ev ve eşyalar» konusundan 13 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "fa.v.fridge"
+    },
+    {
+     "entryId": "fa.v.oven"
+    },
+    {
+     "entryId": "fa.v.washing-machine"
+    },
+    {
+     "entryId": "fa.v.television"
+    },
+    {
+     "entryId": "fa.v.curtain"
+    },
+    {
+     "entryId": "fa.v.garden"
+    },
+    {
+     "entryId": "fa.a2.balkon"
+    },
+    {
+     "entryId": "fa.v.roof"
+    },
+    {
+     "entryId": "fa.v.pillow"
+    },
+    {
+     "entryId": "fa.v.blanket"
+    },
+    {
+     "entryId": "fa.a2.ejare"
+    },
+    {
+     "entryId": "fa.ls.clean"
+    },
+    {
+     "entryId": "fa.ls.dirty"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-house-l3.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "عصرها در بالکن چای می‌نوشیم."
+      }
+     ],
+     "translations": {
+      "tr": "Akşamları balkonda çay içiyoruz."
+     }
+    },
+    {
+     "id": "a1-vt-house-l3.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "گربه زیر کاناپه خوابیده است."
+      }
+     ],
+     "translations": {
+      "tr": "Kedi kanepenin altında uyuyor."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-house-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "باغچه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "باغچه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دیوار",
+       "lang": "fa",
+       "why": {
+        "tr": "'دیوار' = duvar"
+       }
+      },
+      {
+       "id": "c",
+       "text": "اجاره",
+       "lang": "fa",
+       "why": {
+        "tr": "'اجاره' = kira"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "باغچه = bahçe"
+     }
+    },
+    {
+     "id": "a1-vt-house-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "فر",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فر",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "یخچال",
+       "lang": "fa",
+       "why": {
+        "tr": "'یخچال' = buzdolabı"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دیوار",
+       "lang": "fa",
+       "why": {
+        "tr": "'دیوار' = duvar"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "فر = fırın"
+     }
+    },
+    {
+     "id": "a1-vt-house-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "تلویزیون",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تلویزیون",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پشت‌بام",
+       "lang": "fa",
+       "why": {
+        "tr": "'پشت‌بام' = çatı"
+       }
+      },
+      {
+       "id": "c",
+       "text": "اتاق نشیمن",
+       "lang": "fa",
+       "why": {
+        "tr": "'اتاق نشیمن' = oturma odası"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "تلویزیون = televizyon"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-house-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "اجاره",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'اجاره' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kira",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yer (zemin)",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'کف' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "halı",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'فرش' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "اجاره = kira"
+     }
+    },
+    {
+     "id": "a1-vt-house-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "یخچال",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'یخچال' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "buzdolabı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "banyo",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'حمام' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kira",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'اجاره' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "یخچال = buzdolabı"
+     }
+    },
+    {
+     "id": "a1-vt-house-l3.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "tr": "'buzdolabı' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "یخچال",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "صندلی",
+       "lang": "fa",
+       "why": {
+        "tr": "'صندلی' = sandalye"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بالکن",
+       "lang": "fa",
+       "why": {
+        "tr": "'بالکن' = balkon"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "یخچال = buzdolabı"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "یخچال, فر, ماشین لباسشویی, تلویزیون, پرده, باغچه",
+     "lang": "fa",
+     "translation": {
+      "tr": "buzdolabı, fırın, çamaşır makinesi, televizyon, perde, bahçe"
+     }
+    },
+    {
+     "text": "بالکن, پشت‌بام, بالش, پتو, اجاره, تمیز",
+     "lang": "fa",
+     "translation": {
+      "tr": "balkon, çatı, yastık, battaniye, kira, temiz"
+     }
+    },
+    {
+     "text": "کثیف",
+     "lang": "fa",
+     "translation": {
+      "tr": "kirli"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → Farsça"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-house-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'battaniye' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پتو",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "اتاق نشیمن",
+       "lang": "fa",
+       "why": {
+        "tr": "'اتاق نشیمن' = oturma odası"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بالش",
+       "lang": "fa",
+       "why": {
+        "tr": "'بالش' = yastık"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "پتو = battaniye"
+     }
+    },
+    {
+     "id": "a1-vt-house-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'kirli' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "کثیف",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پله",
+       "lang": "fa",
+       "why": {
+        "tr": "'پله' = merdiven"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تخت",
+       "lang": "fa",
+       "why": {
+        "tr": "'تخت' = yatak"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "کثیف = kirli"
+     }
+    },
+    {
+     "id": "a1-vt-house-l3.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'çatı' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پشت‌بام",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "چراغ",
+       "lang": "fa",
+       "why": {
+        "tr": "'چراغ' = lamba"
+       }
+      },
+      {
+       "id": "c",
+       "text": "در",
+       "lang": "fa",
+       "why": {
+        "tr": "'در' = kapı"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "پشت‌بام = çatı"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Farsça → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-house-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "باغچه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "bahçe",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "فر",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "fırın",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "تلویزیون",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "televizyon",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "اجاره",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "kira",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "یخچال",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "buzdolabı",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "باغچه = bahçe; فر = fırın; تلویزیون = televizyon; اجاره = kira; یخچال = buzdolabı"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-house-l3.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "بالکن",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'بالکن' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "balkon",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "yer (zemin)",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'کف' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "kapı",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'در' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "بالکن = balkon"
+     }
+    },
+    {
+     "id": "a1-vt-house-l3.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "ماشین لباسشویی",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'ماشین لباسشویی' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "çamaşır makinesi",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "tuvalet",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'دستشویی' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "dolap",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'کمد' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "ماشین لباسشویی = çamaşır makinesi"
+     }
+    },
+    {
+     "id": "a1-vt-house-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'perde' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پرده",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "آشپزخانه",
+       "lang": "fa",
+       "why": {
+        "tr": "'آشپزخانه' = mutfak"
+       }
+      },
+      {
+       "id": "c",
+       "text": "اتاق",
+       "lang": "fa",
+       "why": {
+        "tr": "'اتاق' = oda"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "پرده = perde"
+     }
+    },
+    {
+     "id": "a1-vt-house-l3.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'temiz' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تمیز",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پتو",
+       "lang": "fa",
+       "why": {
+        "tr": "'پتو' = battaniye"
+       }
+      },
+      {
+       "id": "c",
+       "text": "اتاق نشیمن",
+       "lang": "fa",
+       "why": {
+        "tr": "'اتاق نشیمن' = oturma odası"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "تمیز = temiz"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: یخچال, فر, ماشین لباسشویی, تلویزیون, پرده, باغچه, بالکن, پشت‌بام, بالش, پتو, اجاره, تمیز, کثیف"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

@@ -1,0 +1,808 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.vt-school.l3",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "School and lessons 3"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 14 Turkish words about school and lessons: resim, müzik, üniversite, okumak, yazmak, öğrenmek, öğretmek, anlamak, sormak, tekrar etmek, kolay, zor, doğru, yanlış."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Turkish."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-tr.a1.vt-school.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.v.art-drawing",
+  "tr.kz.muzik",
+  "tr.kz.universite",
+  "tr.kz.okumak",
+  "tr.kz.yazmak",
+  "tr.b1.ogrenmek",
+  "tr.v.to-teach",
+  "tr.kz.anlamak",
+  "tr.kz.sormak",
+  "tr.v.to-repeat",
+  "tr.kz.kolay",
+  "tr.kz.zor",
+  "tr.kz.dogru",
+  "tr.kz.yanlis"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 14 words about school and lessons. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.v.art-drawing"
+    },
+    {
+     "entryId": "tr.kz.muzik"
+    },
+    {
+     "entryId": "tr.kz.universite"
+    },
+    {
+     "entryId": "tr.kz.okumak"
+    },
+    {
+     "entryId": "tr.kz.yazmak"
+    },
+    {
+     "entryId": "tr.b1.ogrenmek"
+    },
+    {
+     "entryId": "tr.v.to-teach"
+    },
+    {
+     "entryId": "tr.kz.anlamak"
+    },
+    {
+     "entryId": "tr.kz.sormak"
+    },
+    {
+     "entryId": "tr.v.to-repeat"
+    },
+    {
+     "entryId": "tr.kz.kolay"
+    },
+    {
+     "entryId": "tr.kz.zor"
+    },
+    {
+     "entryId": "tr.kz.dogru"
+    },
+    {
+     "entryId": "tr.kz.yanlis"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-school-l3.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kalemim yok, bana bir kurşun kalem verir misin?"
+      }
+     ],
+     "translations": {
+      "en": "I don't have a pen; could you give me a pencil?"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Kardeşim üniversitede tarih okuyor."
+      }
+     ],
+     "translations": {
+      "en": "My brother studies history at university."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "zor",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "zor",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "doğru",
+       "lang": "tr",
+       "why": {
+        "en": "'doğru' = correct"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kolay",
+       "lang": "tr",
+       "why": {
+        "en": "'kolay' = easy"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "zor = difficult"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "yazmak",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yazmak",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "öğretmek",
+       "lang": "tr",
+       "why": {
+        "en": "'öğretmek' = to teach"
+       }
+      },
+      {
+       "id": "c",
+       "text": "okumak",
+       "lang": "tr",
+       "why": {
+        "en": "'okumak' = to read"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "yazmak = to write"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "sormak",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sormak",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "öğretmek",
+       "lang": "tr",
+       "why": {
+        "en": "'öğretmek' = to teach"
+       }
+      },
+      {
+       "id": "c",
+       "text": "öğrenmek",
+       "lang": "tr",
+       "why": {
+        "en": "'öğrenmek' = to learn"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "sormak = to ask"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "öğretmek",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'öğretmek' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to teach",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to write",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'yazmak'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "to understand",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'anlamak'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "öğretmek = to teach"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "yanlış",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'yanlış' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "wrong",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "easy",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'kolay'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "correct",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'doğru'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "yanlış = wrong"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: 'wrong'"
+     },
+     "stimulus": {
+      "text": "wrong",
+      "lang": "en"
+     },
+     "answers": [
+      "yanlış"
+     ],
+     "nearMisses": [],
+     "keyboard": [
+      "ı",
+      "ş"
+     ],
+     "explanation": {
+      "en": "yanlış = wrong"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "resim, müzik, üniversite, okumak, yazmak, öğrenmek",
+     "lang": "tr",
+     "translation": {
+      "en": "art, drawing, music, university, to read, to write, to learn"
+     }
+    },
+    {
+     "text": "öğretmek, anlamak, sormak, tekrar etmek, kolay, zor",
+     "lang": "tr",
+     "translation": {
+      "en": "to teach, to understand, to ask, to repeat, easy, difficult"
+     }
+    },
+    {
+     "text": "doğru, yanlış",
+     "lang": "tr",
+     "translation": {
+      "en": "correct, wrong"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'easy' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kolay",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "zor",
+       "lang": "tr",
+       "why": {
+        "en": "'zor' = difficult"
+       }
+      },
+      {
+       "id": "c",
+       "text": "doğru",
+       "lang": "tr",
+       "why": {
+        "en": "'doğru' = correct"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kolay = easy"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'music' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "müzik",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "defter",
+       "lang": "tr",
+       "why": {
+        "en": "'defter' = notebook"
+       }
+      },
+      {
+       "id": "c",
+       "text": "sınav",
+       "lang": "tr",
+       "why": {
+        "en": "'sınav' = exam"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "müzik = music"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'to read' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "okumak",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "öğrenmek",
+       "lang": "tr",
+       "why": {
+        "en": "'öğrenmek' = to learn"
+       }
+      },
+      {
+       "id": "c",
+       "text": "sormak",
+       "lang": "tr",
+       "why": {
+        "en": "'sormak' = to ask"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "okumak = to read"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "zor",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "difficult",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "yazmak",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "to write",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "sormak",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "to ask",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "öğretmek",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "to teach",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "yanlış",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "wrong",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "zor = difficult; yazmak = to write; sormak = to ask; öğretmek = to teach; yanlış = wrong"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-school-l3.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "anlamak",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'anlamak' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to understand",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to read",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'okumak'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "to learn",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'öğrenmek'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "anlamak = to understand"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "öğrenmek",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'öğrenmek' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "to learn",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "to write",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'yazmak'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "to ask",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'sormak'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "öğrenmek = to learn"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'art, drawing' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "resim",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "ödev",
+       "lang": "tr",
+       "why": {
+        "en": "'ödev' = homework"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ders",
+       "lang": "tr",
+       "why": {
+        "en": "'ders' = lesson"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "resim = art, drawing"
+     }
+    },
+    {
+     "id": "a1-vt-school-l3.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'university' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "üniversite",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "resim",
+       "lang": "tr",
+       "why": {
+        "en": "'resim' = art, drawing"
+       }
+      },
+      {
+       "id": "c",
+       "text": "coğrafya",
+       "lang": "tr",
+       "why": {
+        "en": "'coğrafya' = geography"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "üniversite = university"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: resim, müzik, üniversite, okumak, yazmak, öğrenmek, öğretmek, anlamak, sormak, tekrar etmek, kolay, zor, doğru, yanlış"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

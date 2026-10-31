@@ -1,0 +1,802 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-tr.a1.vt-transport.l1",
+ "courseId": "kmr-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "kmr": "Veguhastin û rê 1"
+ },
+ "objective": {
+  "kmr": "Li ser veguhastin û rêyan 12 peyvên tirkî nas bike, guhdarî bike û binivîse: araba, otobüs, tren, uçak, gemi, bisiklet, motosiklet, taksi, metro, durak, havalimanı, liman."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez wateya van peyvan dizanim."
+  },
+  {
+   "kmr": "Dema ez dibihîzim, ez peyvan nas dikim."
+  },
+  {
+   "kmr": "Ez dikarim peyvan bi tirkî binivîsim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "kmr-tr.a1.vt-time.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.araba",
+  "tr.kz.otobus",
+  "tr.kz.tren",
+  "tr.v.plane",
+  "tr.v.ship",
+  "tr.kz.bisiklet",
+  "tr.v.motorbike",
+  "tr.a1.taksi",
+  "tr.b1.metro",
+  "tr.kz.durak",
+  "tr.kz.havalimani",
+  "tr.v.port-harbour"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû bi dengekî bilind dubare bike û li kartên dubarekirinê zêde bike."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Peyvên nû"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Di vê dersê de li ser veguhastin û rêyan 12 peyv hene. Guh bide her peyvê û bi dengekî bilind dubare bike."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyv"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.araba"
+    },
+    {
+     "entryId": "tr.kz.otobus"
+    },
+    {
+     "entryId": "tr.kz.tren"
+    },
+    {
+     "entryId": "tr.v.plane"
+    },
+    {
+     "entryId": "tr.v.ship"
+    },
+    {
+     "entryId": "tr.kz.bisiklet"
+    },
+    {
+     "entryId": "tr.v.motorbike"
+    },
+    {
+     "entryId": "tr.a1.taksi"
+    },
+    {
+     "entryId": "tr.b1.metro"
+    },
+    {
+     "entryId": "tr.kz.durak"
+    },
+    {
+     "entryId": "tr.kz.havalimani"
+    },
+    {
+     "entryId": "tr.v.port-harbour"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Hevokên mînak"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-transport-l1.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Her gün otobüsle işe gidiyorum."
+      }
+     ],
+     "translations": {
+      "kmr": "Ez her roj bi otobûsê diçim kar."
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Havalimanına nasıl gidebilirim? — Taksiyle."
+      }
+     ],
+     "translations": {
+      "kmr": "Ez çawa dikarim biçim balafirgehê? — Bi taksiyê."
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Düz git, sonra sağa dön."
+      }
+     ],
+     "translations": {
+      "kmr": "Rasterast here, paşê bizivire rastê."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "araba",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "araba",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "benzin",
+       "lang": "tr",
+       "why": {
+        "kmr": "'benzin' = benzîn"
+       }
+      },
+      {
+       "id": "c",
+       "text": "şoför",
+       "lang": "tr",
+       "why": {
+        "kmr": "'şoför' = ajovan"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "araba = erebe"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "metro",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "metro",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "liman",
+       "lang": "tr",
+       "why": {
+        "kmr": "'liman' = bender"
+       }
+      },
+      {
+       "id": "c",
+       "text": "motosiklet",
+       "lang": "tr",
+       "why": {
+        "kmr": "'motosiklet' = motorsîklet"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "metro = metro"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "gemi",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "gemi",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "havalimanı",
+       "lang": "tr",
+       "why": {
+        "kmr": "'havalimanı' = balafirgeh"
+       }
+      },
+      {
+       "id": "c",
+       "text": "taksi",
+       "lang": "tr",
+       "why": {
+        "kmr": "'taksi' = taksî"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "gemi = keştî"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "durak",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'durak' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "rawestgeh",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "keştî",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'gemi' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "erebe",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'araba' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "durak = rawestgeh"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "tren",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'tren' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "trên",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "taksî",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'taksi' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "keştî",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'gemi' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "tren = trên"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "kmr": "Bi tirkî binivîse: 'trên'"
+     },
+     "stimulus": {
+      "text": "trên",
+      "lang": "kmr"
+     },
+     "answers": [
+      "tren"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "kmr": "tren = trên"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Peyvan yek bi yek bi dengekî bilind bêje û xwe tomar bike."
+   },
+   "prompts": [
+    {
+     "text": "araba, otobüs, tren, uçak, gemi, bisiklet",
+     "lang": "tr",
+     "translation": {
+      "kmr": "erebe, otobûs, trên, balafir, keştî, duçerxe"
+     }
+    },
+    {
+     "text": "motosiklet, taksi, metro, durak, havalimanı, liman",
+     "lang": "tr",
+     "translation": {
+      "kmr": "motorsîklet, taksî, metro, rawestgeh, balafirgeh, bender"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Kurmancî → tirkî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'balafirgeh' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "havalimanı",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "durak",
+       "lang": "tr",
+       "why": {
+        "kmr": "'durak' = rawestgeh"
+       }
+      },
+      {
+       "id": "c",
+       "text": "metro",
+       "lang": "tr",
+       "why": {
+        "kmr": "'metro' = metro"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "havalimanı = balafirgeh"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'bender' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "liman",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "benzin",
+       "lang": "tr",
+       "why": {
+        "kmr": "'benzin' = benzîn"
+       }
+      },
+      {
+       "id": "c",
+       "text": "yol",
+       "lang": "tr",
+       "why": {
+        "kmr": "'yol' = rê"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "liman = bender"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'otobûs' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "otobüs",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "tren",
+       "lang": "tr",
+       "why": {
+        "kmr": "'tren' = trên"
+       }
+      },
+      {
+       "id": "c",
+       "text": "araba",
+       "lang": "tr",
+       "why": {
+        "kmr": "'araba' = erebe"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "otobüs = otobûs"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "tirkî → kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "araba",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "erebe",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "metro",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "metro",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "gemi",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "keştî",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "durak",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "rawestgeh",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "tren",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "trên",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "araba = erebe; metro = metro; gemi = keştî; durak = rawestgeh; tren = trên"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "motosiklet",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'motosiklet' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "motorsîklet",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "trafîk",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'trafik' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "qeza",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'kaza' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "motosiklet = motorsîklet"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "bisiklet",
+      "lang": "tr"
+     },
+     "prompt": {
+      "kmr": "'bisiklet' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "duçerxe",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "keştî",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'gemi' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "qeza",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'kaza' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "bisiklet = duçerxe"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'balafir' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "uçak",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "bilet",
+       "lang": "tr",
+       "why": {
+        "kmr": "'bilet' = bilêt"
+       }
+      },
+      {
+       "id": "c",
+       "text": "tren",
+       "lang": "tr",
+       "why": {
+        "kmr": "'tren' = trên"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "uçak = balafir"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'taksî' bi tirkî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "taksi",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "otobüs",
+       "lang": "tr",
+       "why": {
+        "kmr": "'otobüs' = otobûs"
+       }
+      },
+      {
+       "id": "c",
+       "text": "motosiklet",
+       "lang": "tr",
+       "why": {
+        "kmr": "'motosiklet' = motorsîklet"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "taksi = taksî"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû: araba, otobüs, tren, uçak, gemi, bisiklet, motosiklet, taksi, metro, durak, havalimanı, liman"
+    },
+    {
+     "kmr": "Bi kartên dubarekirinê re berdewam bike."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Dersa peyvan ji lîsteyên mijaran (scripts/vocab) hatiye çêkirin; wate û hevok divê ji aliyê axêverekî zimanê dayikê ve werin kontrolkirin."
+ }
+}

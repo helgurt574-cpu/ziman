@@ -1,0 +1,827 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-fa.a1.vt-calendar.l1",
+ "courseId": "tr-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Günler ve aylar 1"
+ },
+ "objective": {
+  "tr": "Günler ve aylar konusunda 12 Farsça kelimeyi tanımak, dinlemek ve yazmak: روز, هفته, ماه, سال, دوشنبه, سه‌شنبه, چهارشنبه, پنجشنبه, جمعه, شنبه, یکشنبه, ژانویه."
+ },
+ "outcomes": [
+  {
+   "tr": "Bu kelimelerin anlamını bilirim."
+  },
+  {
+   "tr": "Kelimeleri duyduğumda tanırım."
+  },
+  {
+   "tr": "Kelimeleri Farsça yazabilirim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-fa.a1.vt-weather.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.ruz",
+  "fa.ls.week",
+  "fa.ls.month",
+  "fa.ls.year",
+  "fa.doshanbe",
+  "fa.seshanbe",
+  "fa.chaharshanbe",
+  "fa.panjshanbe",
+  "fa.jome",
+  "fa.shanbe",
+  "fa.yekshanbe",
+  "fa.v.january"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeleri sesli tekrar et ve tekrar kartlarına ekle."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Yeni kelimeler"
+   },
+   "paragraphs": [
+    {
+     "tr": "Bu derste «Günler ve aylar» konusundan 12 kelime var. Her kelimeyi dinle ve sesli tekrar et."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "fa.ruz"
+    },
+    {
+     "entryId": "fa.ls.week"
+    },
+    {
+     "entryId": "fa.ls.month"
+    },
+    {
+     "entryId": "fa.ls.year"
+    },
+    {
+     "entryId": "fa.doshanbe"
+    },
+    {
+     "entryId": "fa.seshanbe"
+    },
+    {
+     "entryId": "fa.chaharshanbe"
+    },
+    {
+     "entryId": "fa.panjshanbe"
+    },
+    {
+     "entryId": "fa.jome"
+    },
+    {
+     "entryId": "fa.shanbe"
+    },
+    {
+     "entryId": "fa.yekshanbe"
+    },
+    {
+     "entryId": "fa.v.january"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnek cümleler"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-calendar-l1.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "امروز چه روزی است؟ — امروز سه‌شنبه است."
+      }
+     ],
+     "translations": {
+      "tr": "Bugün günlerden ne? — Bugün salı."
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "هفته هفت روز دارد و سال دوازده ماه."
+      }
+     ],
+     "translations": {
+      "tr": "Bir haftada yedi gün, bir yılda on iki ay var."
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "تولدم پانزدهم مارس است."
+      }
+     ],
+     "translations": {
+      "tr": "Doğum günüm on beş martta."
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.s3",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "شنبه و یکشنبه کار نمی‌کنم."
+      }
+     ],
+     "translations": {
+      "tr": "Cumartesi ve pazar çalışmıyorum."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-calendar-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "چهارشنبه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "چهارشنبه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "دسامبر",
+       "lang": "fa",
+       "why": {
+        "tr": "'دسامبر' = aralık"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سه‌شنبه",
+       "lang": "fa",
+       "why": {
+        "tr": "'سه‌شنبه' = salı"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "چهارشنبه = çarşamba"
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "شنبه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شنبه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "چهارشنبه",
+       "lang": "fa",
+       "why": {
+        "tr": "'چهارشنبه' = çarşamba"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ماه",
+       "lang": "fa",
+       "why": {
+        "tr": "'ماه' = ay (takvim)"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "شنبه = cumartesi"
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi kelime?"
+     },
+     "audio": {
+      "text": "دوشنبه",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دوشنبه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ماه",
+       "lang": "fa",
+       "why": {
+        "tr": "'ماه' = ay (takvim)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تعطیلات",
+       "lang": "fa",
+       "why": {
+        "tr": "'تعطیلات' = tatil"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "دوشنبه = pazartesi"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-calendar-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "سال",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'سال' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "yıl",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "ağustos",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'اوت' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "cuma",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'جمعه' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "سال = yıl"
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "هفته",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'هفته' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hafta",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "aralık",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'دسامبر' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "nisan",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'آوریل' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "هفته = hafta"
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "tr": "'hafta' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "هفته",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ژوئن",
+       "lang": "fa",
+       "why": {
+        "tr": "'ژوئن' = haziran"
+       }
+      },
+      {
+       "id": "c",
+       "text": "نوامبر",
+       "lang": "fa",
+       "why": {
+        "tr": "'نوامبر' = kasım"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "هفته = hafta"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Kelimeleri sırayla sesli söyle ve kendini kaydet."
+   },
+   "prompts": [
+    {
+     "text": "روز, هفته, ماه, سال, دوشنبه, سه‌شنبه",
+     "lang": "fa",
+     "translation": {
+      "tr": "gün, hafta, ay (takvim), yıl, pazartesi, salı"
+     }
+    },
+    {
+     "text": "چهارشنبه, پنجشنبه, جمعه, شنبه, یکشنبه, ژانویه",
+     "lang": "fa",
+     "translation": {
+      "tr": "çarşamba, perşembe, cuma, cumartesi, pazar (gün), ocak"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçe → Farsça"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-calendar-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'cuma' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "جمعه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ژانویه",
+       "lang": "fa",
+       "why": {
+        "tr": "'ژانویه' = ocak"
+       }
+      },
+      {
+       "id": "c",
+       "text": "شنبه",
+       "lang": "fa",
+       "why": {
+        "tr": "'شنبه' = cumartesi"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "جمعه = cuma"
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'ay (takvim)' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ماه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "یکشنبه",
+       "lang": "fa",
+       "why": {
+        "tr": "'یکشنبه' = pazar (gün)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تعطیلات",
+       "lang": "fa",
+       "why": {
+        "tr": "'تعطیلات' = tatil"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "ماه = ay (takvim)"
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "tr": "'salı' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سه‌شنبه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "چهارشنبه",
+       "lang": "fa",
+       "why": {
+        "tr": "'چهارشنبه' = çarşamba"
+       }
+      },
+      {
+       "id": "c",
+       "text": "اکتبر",
+       "lang": "fa",
+       "why": {
+        "tr": "'اکتبر' = ekim"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "سه‌شنبه = salı"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "Farsça → Türkçe"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-calendar-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "چهارشنبه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "çarşamba",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "شنبه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "cumartesi",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "دوشنبه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "pazartesi",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "سال",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "yıl",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "هفته",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "hafta",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "چهارشنبه = çarşamba; شنبه = cumartesi; دوشنبه = pazartesi; سال = yıl; هفته = hafta"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-calendar-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "ژانویه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'ژانویه' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ocak",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "pazartesi",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'دوشنبه' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "eylül",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'سپتامبر' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "ژانویه = ocak"
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "روز",
+      "lang": "fa"
+     },
+     "prompt": {
+      "tr": "'روز' ne demek?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "gün",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "takvim",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'تقویم' kelimesinin anlamı."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ağustos",
+       "lang": "tr",
+       "why": {
+        "tr": "Bu, 'اوت' kelimesinin anlamı."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "روز = gün"
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'pazar (gün)' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "یکشنبه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "مه",
+       "lang": "fa",
+       "why": {
+        "tr": "'مه' = mayıs"
+       }
+      },
+      {
+       "id": "c",
+       "text": "دسامبر",
+       "lang": "fa",
+       "why": {
+        "tr": "'دسامبر' = aralık"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "یکشنبه = pazar (gün)"
+     }
+    },
+    {
+     "id": "a1-vt-calendar-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "'perşembe' Farsça hangisi?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پنجشنبه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ماه",
+       "lang": "fa",
+       "why": {
+        "tr": "'ماه' = ay (takvim)"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سال",
+       "lang": "fa",
+       "why": {
+        "tr": "'سال' = yıl"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "پنجشنبه = perşembe"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Yeni kelimeler: روز, هفته, ماه, سال, دوشنبه, سه‌شنبه, چهارشنبه, پنجشنبه, جمعه, شنبه, یکشنبه, ژانویه"
+    },
+    {
+     "tr": "Kelimeleri tekrar kartlarında çalışmaya devam et."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Konu sözlüğünden (scripts/vocab) üretilmiş kelime dersi; karşılıklar ve örnek cümleler anadili konuşurunca gözden geçirilmeli."
+ }
+}

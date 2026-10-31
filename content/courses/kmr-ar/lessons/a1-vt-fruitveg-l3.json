@@ -1,0 +1,748 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-ar.a1.vt-fruitveg.l3",
+ "courseId": "kmr-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "kmr": "Fêkî û sebze 3"
+ },
+ "objective": {
+  "kmr": "Li ser fêkî û sebzeyan 10 peyvên erebî nas bike, guhdarî bike û binivîse: مَلْفُوف, خَسّ, فَاصُولْيَاء, عَدَس, بُنْدُق, جَوْز, سُوق, كِيلُو, طَازَج, نَاضِج."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez wateya van peyvan dizanim."
+  },
+  {
+   "kmr": "Dema ez dibihîzim, ez peyvan nas dikim."
+  },
+  {
+   "kmr": "Ez dikarim peyvan bi erebî binivîsim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "kmr-ar.a1.vt-fruitveg.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.v.cabbage",
+  "ar.v.lettuce",
+  "ar.v.beans",
+  "ar.v.lentils",
+  "ar.v.hazelnut",
+  "ar.v.walnut",
+  "ar.v.market",
+  "ar.v.kilo",
+  "ar.v.fresh",
+  "ar.v.ripe"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû bi dengekî bilind dubare bike û li kartên dubarekirinê zêde bike."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Peyvên nû"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Di vê dersê de li ser fêkî û sebzeyan 10 peyv hene. Guh bide her peyvê û bi dengekî bilind dubare bike."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyv"
+   },
+   "words": [
+    {
+     "entryId": "ar.v.cabbage"
+    },
+    {
+     "entryId": "ar.v.lettuce"
+    },
+    {
+     "entryId": "ar.v.beans"
+    },
+    {
+     "entryId": "ar.v.lentils"
+    },
+    {
+     "entryId": "ar.v.hazelnut"
+    },
+    {
+     "entryId": "ar.v.walnut"
+    },
+    {
+     "entryId": "ar.v.market"
+    },
+    {
+     "entryId": "ar.v.kilo"
+    },
+    {
+     "entryId": "ar.v.fresh"
+    },
+    {
+     "entryId": "ar.v.ripe"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Hevokên mînak"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-fruitveg-l3.s0",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "اللَّيْمُونُ حَامِضٌ وَالْعِنَبُ حُلْوٌ."
+      }
+     ],
+     "translations": {
+      "kmr": "Lîmon tirş e, tirî şîrîn e."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-fruitveg-l3.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "مَلْفُوف",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مَلْفُوف",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "عَدَس",
+       "lang": "ar",
+       "why": {
+        "kmr": "'عَدَس' = nîsk"
+       }
+      },
+      {
+       "id": "c",
+       "text": "فَاصُولْيَاء",
+       "lang": "ar",
+       "why": {
+        "kmr": "'فَاصُولْيَاء' = fasûlye"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "مَلْفُوف = kelem"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l3.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "عَدَس",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "عَدَس",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "جَوْز",
+       "lang": "ar",
+       "why": {
+        "kmr": "'جَوْز' = gûz"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مَلْفُوف",
+       "lang": "ar",
+       "why": {
+        "kmr": "'مَلْفُوف' = kelem"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "عَدَس = nîsk"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l3.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "سُوق",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سُوق",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "كُمَّثْرَى",
+       "lang": "ar",
+       "why": {
+        "kmr": "'كُمَّثْرَى' = hirmî"
+       }
+      },
+      {
+       "id": "c",
+       "text": "فَاصُولْيَاء",
+       "lang": "ar",
+       "why": {
+        "kmr": "'فَاصُولْيَاء' = fasûlye"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "سُوق = bazar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-fruitveg-l3.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "جَوْز",
+      "lang": "ar"
+     },
+     "prompt": {
+      "kmr": "'جَوْز' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "gûz",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "sîr",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'ثُوم' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "gizer",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'جَزَر' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "جَوْز = gûz"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l3.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "خَسّ",
+      "lang": "ar"
+     },
+     "prompt": {
+      "kmr": "'خَسّ' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kahû",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "hinar",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'رُمَّان' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "fêkî",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'فَاكِهَة' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "خَسّ = kahû"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l3.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "kmr": "'kahû' bi erebî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خَسّ",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بَصَل",
+       "lang": "ar",
+       "why": {
+        "kmr": "'بَصَل' = pîvaz"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سُوق",
+       "lang": "ar",
+       "why": {
+        "kmr": "'سُوق' = bazar"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "خَسّ = kahû"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Peyvan yek bi yek bi dengekî bilind bêje û xwe tomar bike."
+   },
+   "prompts": [
+    {
+     "text": "مَلْفُوف, خَسّ, فَاصُولْيَاء, عَدَس, بُنْدُق, جَوْز",
+     "lang": "ar",
+     "translation": {
+      "kmr": "kelem, kahû, fasûlye, nîsk, bindeq, gûz"
+     }
+    },
+    {
+     "text": "سُوق, كِيلُو, طَازَج, نَاضِج",
+     "lang": "ar",
+     "translation": {
+      "kmr": "bazar, kîlo, teze, gihîştî"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Kurmancî → erebî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-fruitveg-l3.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'bindeq' bi erebî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بُنْدُق",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "جَزَر",
+       "lang": "ar",
+       "why": {
+        "kmr": "'جَزَر' = gizer"
+       }
+      },
+      {
+       "id": "c",
+       "text": "كُمَّثْرَى",
+       "lang": "ar",
+       "why": {
+        "kmr": "'كُمَّثْرَى' = hirmî"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "بُنْدُق = bindeq"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l3.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'fasûlye' bi erebî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فَاصُولْيَاء",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بُنْدُق",
+       "lang": "ar",
+       "why": {
+        "kmr": "'بُنْدُق' = bindeq"
+       }
+      },
+      {
+       "id": "c",
+       "text": "عِنَب",
+       "lang": "ar",
+       "why": {
+        "kmr": "'عِنَب' = tirî"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "فَاصُولْيَاء = fasûlye"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l3.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'kîlo' bi erebî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "كِيلُو",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "تِين",
+       "lang": "ar",
+       "why": {
+        "kmr": "'تِين' = hejîr"
+       }
+      },
+      {
+       "id": "c",
+       "text": "فَاكِهَة",
+       "lang": "ar",
+       "why": {
+        "kmr": "'فَاكِهَة' = fêkî"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "كِيلُو = kîlo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "erebî → kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-fruitveg-l3.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "مَلْفُوف",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "kelem",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "عَدَس",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "nîsk",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "سُوق",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "bazar",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "جَوْز",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "gûz",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "خَسّ",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "kahû",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "مَلْفُوف = kelem; عَدَس = nîsk; سُوق = bazar; جَوْز = gûz; خَسّ = kahû"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-fruitveg-l3.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "طَازَج",
+      "lang": "ar"
+     },
+     "prompt": {
+      "kmr": "'طَازَج' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "teze",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "gûz",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'جَوْز' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "sîr",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'ثُوم' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "طَازَج = teze"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l3.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "نَاضِج",
+      "lang": "ar"
+     },
+     "prompt": {
+      "kmr": "'نَاضِج' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "gihîştî",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "lîmon",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'لَيْمُون' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "hirmî",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'كُمَّثْرَى' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "نَاضِج = gihîştî"
+     }
+    },
+    {
+     "id": "a1-vt-fruitveg-l3.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'kelem' bi erebî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مَلْفُوف",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "جَوْز",
+       "lang": "ar",
+       "why": {
+        "kmr": "'جَوْز' = gûz"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خَوْخ",
+       "lang": "ar",
+       "why": {
+        "kmr": "'خَوْخ' = xox"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "مَلْفُوف = kelem"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû: مَلْفُوف, خَسّ, فَاصُولْيَاء, عَدَس, بُنْدُق, جَوْز, سُوق, كِيلُو, طَازَج, نَاضِج"
+    },
+    {
+     "kmr": "Bi kartên dubarekirinê re berdewam bike."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Dersa peyvan ji lîsteyên mijaran (scripts/vocab) hatiye çêkirin; wate û hevok divê ji aliyê axêverekî zimanê dayikê ve werin kontrolkirin."
+ }
+}

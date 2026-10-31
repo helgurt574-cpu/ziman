@@ -1,0 +1,802 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "kmr-en.a1.vt-food.l1",
+ "courseId": "kmr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "kmr": "Xwarin û vexwarin 1"
+ },
+ "objective": {
+  "kmr": "Li ser xwarin û vexwarinê 12 peyvên îngilîzî nas bike, guhdarî bike û binivîse: food, meal, drink, bread, water, milk, tea, coffee, cheese, egg, meat, chicken, fish."
+ },
+ "outcomes": [
+  {
+   "kmr": "Ez wateya van peyvan dizanim."
+  },
+  {
+   "kmr": "Dema ez dibihîzim, ez peyvan nas dikim."
+  },
+  {
+   "kmr": "Ez dikarim peyvan bi îngilîzî binivîsim."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "kmr-en.a1.vt-colours.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.v.food-meal",
+  "en.v.drink",
+  "en.bread",
+  "en.water",
+  "en.milk",
+  "en.tea",
+  "en.v.coffee",
+  "en.cheese",
+  "en.egg",
+  "en.meat",
+  "en.v.chicken",
+  "en.fish"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "kmr": "Ji dersên berê"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû bi dengekî bilind dubare bike û li kartên dubarekirinê zêde bike."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "kmr": "Peyvên nû"
+   },
+   "paragraphs": [
+    {
+     "kmr": "Di vê dersê de li ser xwarin û vexwarinê 12 peyv hene. Guh bide her peyvê û bi dengekî bilind dubare bike."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "kmr": "Peyv"
+   },
+   "words": [
+    {
+     "entryId": "en.v.food-meal"
+    },
+    {
+     "entryId": "en.v.drink"
+    },
+    {
+     "entryId": "en.bread"
+    },
+    {
+     "entryId": "en.water"
+    },
+    {
+     "entryId": "en.milk"
+    },
+    {
+     "entryId": "en.tea"
+    },
+    {
+     "entryId": "en.v.coffee"
+    },
+    {
+     "entryId": "en.cheese"
+    },
+    {
+     "entryId": "en.egg"
+    },
+    {
+     "entryId": "en.meat"
+    },
+    {
+     "entryId": "en.v.chicken"
+    },
+    {
+     "entryId": "en.fish"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "kmr": "Hevokên mînak"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-food-l1.s0",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "For breakfast I eat bread, cheese, olives and eggs."
+      }
+     ],
+     "translations": {
+      "kmr": "Ez di taştê de nan, penîr, zeytûn û hêkan dixwim."
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I'm very hungry; I want a soup."
+      }
+     ],
+     "translations": {
+      "kmr": "Ez pir birçî me, şorbeyekê dixwazim."
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Do you put sugar in your tea?"
+      }
+     ],
+     "translations": {
+      "kmr": "Tu şekir dikî nav çaya xwe?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "kmr": "Guhdarî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "milk",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "milk",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "cheese",
+       "lang": "en",
+       "why": {
+        "kmr": "'cheese' = penîr"
+       }
+      },
+      {
+       "id": "c",
+       "text": "black pepper",
+       "lang": "en",
+       "why": {
+        "kmr": "'black pepper' = bîbera reş"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "milk = şîr"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "egg",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "egg",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "cake",
+       "lang": "en",
+       "why": {
+        "kmr": "'cake' = pasta"
+       }
+      },
+      {
+       "id": "c",
+       "text": "cheese",
+       "lang": "en",
+       "why": {
+        "kmr": "'cheese' = penîr"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "egg = hêk"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "kmr": "Guhdarî bike. Kîjan peyv?"
+     },
+     "audio": {
+      "text": "coffee",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "coffee",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "olive",
+       "lang": "en",
+       "why": {
+        "kmr": "'olive' = zeytûn"
+       }
+      },
+      {
+       "id": "c",
+       "text": "fish",
+       "lang": "en",
+       "why": {
+        "kmr": "'fish' = masî"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "coffee = qehwe"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "kmr": "Xwendin û nivîsandin"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "water",
+      "lang": "en"
+     },
+     "prompt": {
+      "kmr": "'water' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "av",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "birinc",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'rice' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "vexwarin",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'drink' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "water = av"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "fish",
+      "lang": "en"
+     },
+     "prompt": {
+      "kmr": "'fish' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "masî",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "goşt",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'meat' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şîr",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'milk' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "fish = masî"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "kmr": "Bi îngilîzî binivîse: 'masî'"
+     },
+     "stimulus": {
+      "text": "masî",
+      "lang": "kmr"
+     },
+     "answers": [
+      "fish"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "kmr": "fish = masî"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "kmr": "Axaftin"
+   },
+   "intro": {
+    "kmr": "Peyvan yek bi yek bi dengekî bilind bêje û xwe tomar bike."
+   },
+   "prompts": [
+    {
+     "text": "food, meal, drink, bread, water, milk, tea",
+     "lang": "en",
+     "translation": {
+      "kmr": "xwarin, vexwarin, nan, av, şîr, çay"
+     }
+    },
+    {
+     "text": "coffee, cheese, egg, meat, chicken, fish",
+     "lang": "en",
+     "translation": {
+      "kmr": "qehwe, penîr, hêk, goşt, mirîşk, masî"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "kmr": "Kurmancî → îngilîzî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'çay' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "tea",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "water",
+       "lang": "en",
+       "why": {
+        "kmr": "'water' = av"
+       }
+      },
+      {
+       "id": "c",
+       "text": "restaurant",
+       "lang": "en",
+       "why": {
+        "kmr": "'restaurant' = xwaringeh"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "tea = çay"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'vexwarin' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "drink",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "waiter",
+       "lang": "en",
+       "why": {
+        "kmr": "'waiter' = garson"
+       }
+      },
+      {
+       "id": "c",
+       "text": "restaurant",
+       "lang": "en",
+       "why": {
+        "kmr": "'restaurant' = xwaringeh"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "drink = vexwarin"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "kmr": "'mirîşk' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "chicken",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "waiter",
+       "lang": "en",
+       "why": {
+        "kmr": "'waiter' = garson"
+       }
+      },
+      {
+       "id": "c",
+       "text": "tea",
+       "lang": "en",
+       "why": {
+        "kmr": "'tea' = çay"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "chicken = mirîşk"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "kmr": "îngilîzî → kurmancî"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "Li hev bîne."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "milk",
+        "lang": "en"
+       },
+       "right": {
+        "text": "şîr",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "egg",
+        "lang": "en"
+       },
+       "right": {
+        "text": "hêk",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "coffee",
+        "lang": "en"
+       },
+       "right": {
+        "text": "qehwe",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "water",
+        "lang": "en"
+       },
+       "right": {
+        "text": "av",
+        "lang": "kmr"
+       }
+      },
+      {
+       "left": {
+        "text": "fish",
+        "lang": "en"
+       },
+       "right": {
+        "text": "masî",
+        "lang": "kmr"
+       }
+      }
+     ],
+     "explanation": {
+      "kmr": "milk = şîr; egg = hêk; coffee = qehwe; water = av; fish = masî"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "kmr": "Nirxandin"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-food-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "bread",
+      "lang": "en"
+     },
+     "prompt": {
+      "kmr": "'bread' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "nan",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "zeytûn",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'olive' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "şîv",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'dinner' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "bread = nan"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "meat",
+      "lang": "en"
+     },
+     "prompt": {
+      "kmr": "'meat' çi ye?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "goşt",
+       "lang": "kmr"
+      },
+      {
+       "id": "b",
+       "text": "masî",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'fish' ye."
+       }
+      },
+      {
+       "id": "c",
+       "text": "mirîşk",
+       "lang": "kmr",
+       "why": {
+        "kmr": "Ev wateya 'chicken' ye."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "meat = goşt"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'xwarin' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "food, meal",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "cheese",
+       "lang": "en",
+       "why": {
+        "kmr": "'cheese' = penîr"
+       }
+      },
+      {
+       "id": "c",
+       "text": "lunch",
+       "lang": "en",
+       "why": {
+        "kmr": "'lunch' = firavîn"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "food, meal = xwarin"
+     }
+    },
+    {
+     "id": "a1-vt-food-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "kmr": "'penîr' bi îngilîzî kîjan e?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cheese",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "milk",
+       "lang": "en",
+       "why": {
+        "kmr": "'milk' = şîr"
+       }
+      },
+      {
+       "id": "c",
+       "text": "butter",
+       "lang": "en",
+       "why": {
+        "kmr": "'butter' = nivîşk"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "kmr": "cheese = penîr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "kmr": "Kurte"
+   },
+   "points": [
+    {
+     "kmr": "Peyvên nû: food, meal, drink, bread, water, milk, tea, coffee, cheese, egg, meat, chicken, fish"
+    },
+    {
+     "kmr": "Bi kartên dubarekirinê re berdewam bike."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Dersa peyvan ji lîsteyên mijaran (scripts/vocab) hatiye çêkirin; wate û hevok divê ji aliyê axêverekî zimanê dayikê ve werin kontrolkirin."
+ }
+}

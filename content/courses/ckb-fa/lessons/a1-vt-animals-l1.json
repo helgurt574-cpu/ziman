@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-fa.a1.vt-animals.l1",
+ "courseId": "ckb-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ckb": "ئاژەڵەکان 1"
+ },
+ "objective": {
+  "ckb": "ناسین، بیستن و نووسینی 12 وشەی فارسی دەربارەی ئاژەڵەکان: حیوان, گربه, سگ, پرنده, اسب, گاو, گوسفند, بز, خروس, اردک, الاغ, شتر."
+ },
+ "outcomes": [
+  {
+   "ckb": "واتای ئەم وشانە دەزانم."
+  },
+  {
+   "ckb": "کاتێک دەیانبیستم، وشەکان دەناسمەوە."
+  },
+  {
+   "ckb": "دەتوانم وشەکان بە فارسی بنووسم."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "ckb-fa.a1.vt-city.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.ls.animal",
+  "fa.ls.cat",
+  "fa.ls.dog",
+  "fa.v.bird",
+  "fa.v.horse",
+  "fa.v.cow",
+  "fa.v.sheep",
+  "fa.v.goat",
+  "fa.v.rooster",
+  "fa.v.duck",
+  "fa.v.donkey",
+  "fa.v.camel"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "وشە نوێیەکان بە دەنگی بەرز دووبارە بکەرەوە و بیانخەرە ناو کارتەکانی دووبارەکردنەوە."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "وشە نوێیەکان"
+   },
+   "paragraphs": [
+    {
+     "ckb": "لەم وانەیەدا 12 وشە دەربارەی ئاژەڵەکان هەیە. گوێ لە هەر وشەیەک بگرە و بە دەنگی بەرز دووبارەی بکەرەوە."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان"
+   },
+   "words": [
+    {
+     "entryId": "fa.ls.animal"
+    },
+    {
+     "entryId": "fa.ls.cat"
+    },
+    {
+     "entryId": "fa.ls.dog"
+    },
+    {
+     "entryId": "fa.v.bird"
+    },
+    {
+     "entryId": "fa.v.horse"
+    },
+    {
+     "entryId": "fa.v.cow"
+    },
+    {
+     "entryId": "fa.v.sheep"
+    },
+    {
+     "entryId": "fa.v.goat"
+    },
+    {
+     "entryId": "fa.v.rooster"
+    },
+    {
+     "entryId": "fa.v.duck"
+    },
+    {
+     "entryId": "fa.v.donkey"
+    },
+    {
+     "entryId": "fa.v.camel"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "ڕستەی نموونە"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-animals-l1.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "یک گربه و یک سگ دارم."
+      }
+     ],
+     "translations": {
+      "ckb": "پشیلەیەک و سەگێکم هەیە."
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "در روستا گاو، گوسفند و بز هست."
+      }
+     ],
+     "translations": {
+      "ckb": "لە گوند مانگا و مەڕ و بزن هەیە."
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "بچه‌ها در باغ‌وحش شیر و فیل را دیدند."
+      }
+     ],
+     "translations": {
+      "ckb": "منداڵەکان لە باخچەی ئاژەڵان شێر و فیلیان بینی."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "اسب",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اسب",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "پروانه",
+       "lang": "fa",
+       "why": {
+        "ckb": "'پروانه' = پەپوولە"
+       }
+      },
+      {
+       "id": "c",
+       "text": "حیوان",
+       "lang": "fa",
+       "why": {
+        "ckb": "'حیوان' = ئاژەڵ"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "اسب = ئەسپ"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "خروس",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "خروس",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "اردک",
+       "lang": "fa",
+       "why": {
+        "ckb": "'اردک' = مراوی"
+       }
+      },
+      {
+       "id": "c",
+       "text": "گرگ",
+       "lang": "fa",
+       "why": {
+        "ckb": "'گرگ' = گورگ"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "خروس = کەڵەشێر"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام وشە؟"
+     },
+     "audio": {
+      "text": "سگ",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سگ",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "خروس",
+       "lang": "fa",
+       "why": {
+        "ckb": "'خروس' = کەڵەشێر"
+       }
+      },
+      {
+       "id": "c",
+       "text": "الاغ",
+       "lang": "fa",
+       "why": {
+        "ckb": "'الاغ' = کەر"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "سگ = سەگ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "گربه",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ckb": "'گربه' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پشیلە",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "کەر",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'الاغ'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "پەپوولە",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'پروانه'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "گربه = پشیلە"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "پرنده",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ckb": "'پرنده' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "باڵندە",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "مەڕ",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'گوسفند'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "مێروو",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'حشره'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "پرنده = باڵندە"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "ckb": "'باڵندە' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "پرنده",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "بز",
+       "lang": "fa",
+       "why": {
+        "ckb": "'بز' = بزن"
+       }
+      },
+      {
+       "id": "c",
+       "text": "ببر",
+       "lang": "fa",
+       "why": {
+        "ckb": "'ببر' = پڵنگ"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "پرنده = باڵندە"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "وشەکان یەک بە یەک بە دەنگی بەرز بڵێ و دەنگی خۆت تۆمار بکە."
+   },
+   "prompts": [
+    {
+     "text": "حیوان, گربه, سگ, پرنده, اسب, گاو",
+     "lang": "fa",
+     "translation": {
+      "ckb": "ئاژەڵ, پشیلە, سەگ, باڵندە, ئەسپ, مانگا"
+     }
+    },
+    {
+     "text": "گوسفند, بز, خروس, اردک, الاغ, شتر",
+     "lang": "fa",
+     "translation": {
+      "ckb": "مەڕ, بزن, کەڵەشێر, مراوی, کەر, وشتر"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "سۆرانی → فارسی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'ئاژەڵ' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "حیوان",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "شیر",
+       "lang": "fa",
+       "why": {
+        "ckb": "'شیر' = شێر"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پرنده",
+       "lang": "fa",
+       "why": {
+        "ckb": "'پرنده' = باڵندە"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "حیوان = ئاژەڵ"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'بزن' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بز",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "اردک",
+       "lang": "fa",
+       "why": {
+        "ckb": "'اردک' = مراوی"
+       }
+      },
+      {
+       "id": "c",
+       "text": "فیل",
+       "lang": "fa",
+       "why": {
+        "ckb": "'فیل' = فیل"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "بز = بزن"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "ckb": "'کەر' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "الاغ",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "اسب",
+       "lang": "fa",
+       "why": {
+        "ckb": "'اسب' = ئەسپ"
+       }
+      },
+      {
+       "id": "c",
+       "text": "گوسفند",
+       "lang": "fa",
+       "why": {
+        "ckb": "'گوسفند' = مەڕ"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "الاغ = کەر"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "فارسی → سۆرانی"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "جووت بکە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "اسب",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "ئەسپ",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "خروس",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "کەڵەشێر",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "سگ",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "سەگ",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "گربه",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "پشیلە",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "پرنده",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "باڵندە",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "اسب = ئەسپ; خروس = کەڵەشێر; سگ = سەگ; گربه = پشیلە; پرنده = باڵندە"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "گاو",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ckb": "'گاو' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مانگا",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "هەنگ",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'زنبور عسل'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "کۆتر",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'کبوتر'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "گاو = مانگا"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "شتر",
+      "lang": "fa"
+     },
+     "prompt": {
+      "ckb": "'شتر' واتای چییە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "وشتر",
+       "lang": "ckb"
+      },
+      {
+       "id": "b",
+       "text": "باخچەی ئاژەڵان",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'باغ‌وحش'ـە."
+       }
+      },
+      {
+       "id": "c",
+       "text": "ڕێوی",
+       "lang": "ckb",
+       "why": {
+        "ckb": "ئەمە واتای 'روباه'ـە."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "شتر = وشتر"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "'مراوی' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "اردک",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "اسب",
+       "lang": "fa",
+       "why": {
+        "ckb": "'اسب' = ئەسپ"
+       }
+      },
+      {
+       "id": "c",
+       "text": "قورباغه",
+       "lang": "fa",
+       "why": {
+        "ckb": "'قورباغه' = بۆق"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "اردک = مراوی"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "'مەڕ' بە فارسی کامەیە؟"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "گوسفند",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "گاو",
+       "lang": "fa",
+       "why": {
+        "ckb": "'گاو' = مانگا"
+       }
+      },
+      {
+       "id": "c",
+       "text": "خرگوش",
+       "lang": "fa",
+       "why": {
+        "ckb": "'خرگوش' = کەروێشک"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "گوسفند = مەڕ"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە"
+   },
+   "points": [
+    {
+     "ckb": "وشە نوێیەکان: حیوان, گربه, سگ, پرنده, اسب, گاو, گوسفند, بز, خروس, اردک, الاغ, شتر"
+    },
+    {
+     "ckb": "بەردەوام بە لە کارتەکانی دووبارەکردنەوەدا."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "وانەی وشە لە لیستی بابەتەکانەوە (scripts/vocab) دروستکراوە؛ واتا و ڕستەکان دەبێت قسەکەرێکی زگماک پێیاندا بچێتەوە."
+ }
+}

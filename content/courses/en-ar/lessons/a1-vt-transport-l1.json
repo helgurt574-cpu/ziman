@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-ar.a1.vt-transport.l1",
+ "courseId": "en-ar",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Transport and directions 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Arabic words about transport and directions: سَيَّارَة, حَافِلَة, قِطَار, طَائِرَة, سَفِينَة, دَرَّاجَة, دَرَّاجَة نَارِيَّة, سَيَّارَةُ أُجْرَة, مِتْرُو, مَوْقِف, مَطَار, مِينَاء."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Arabic."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-ar.a1.vt-time.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "ar.a1.sayyara",
+  "ar.a1.hafila",
+  "ar.a1.qitar",
+  "ar.v.plane",
+  "ar.v.ship",
+  "ar.v.bicycle",
+  "ar.v.motorbike",
+  "ar.v.taxi",
+  "ar.b1.mitro",
+  "ar.a1.mawqif",
+  "ar.v.airport",
+  "ar.v.port-harbour"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about transport and directions. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "ar.a1.sayyara"
+    },
+    {
+     "entryId": "ar.a1.hafila"
+    },
+    {
+     "entryId": "ar.a1.qitar"
+    },
+    {
+     "entryId": "ar.v.plane"
+    },
+    {
+     "entryId": "ar.v.ship"
+    },
+    {
+     "entryId": "ar.v.bicycle"
+    },
+    {
+     "entryId": "ar.v.motorbike"
+    },
+    {
+     "entryId": "ar.v.taxi"
+    },
+    {
+     "entryId": "ar.b1.mitro"
+    },
+    {
+     "entryId": "ar.a1.mawqif"
+    },
+    {
+     "entryId": "ar.v.airport"
+    },
+    {
+     "entryId": "ar.v.port-harbour"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-transport-l1.s0",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "أَذْهَبُ إِلَى الْعَمَلِ بِالْحَافِلَةِ كُلَّ يَوْمٍ."
+      }
+     ],
+     "translations": {
+      "en": "Every day I go to work by bus."
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.s1",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "كَيْفَ أَصِلُ إِلَى الْمَطَارِ؟ — بِسَيَّارَةِ الْأُجْرَةِ."
+      }
+     ],
+     "translations": {
+      "en": "How can I get to the airport? — By taxi."
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.s2",
+     "lang": "ar",
+     "segments": [
+      {
+       "text": "اذْهَبْ مُبَاشَرَةً، ثُمَّ انْعَطِفْ يَمِينًا."
+      }
+     ],
+     "translations": {
+      "en": "Go straight on, then turn right."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "دَرَّاجَة نَارِيَّة",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دَرَّاجَة نَارِيَّة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "حَافِلَة",
+       "lang": "ar",
+       "why": {
+        "en": "'حَافِلَة' = bus"
+       }
+      },
+      {
+       "id": "c",
+       "text": "حَرَكَةُ الْمُرُور",
+       "lang": "ar",
+       "why": {
+        "en": "'حَرَكَةُ الْمُرُور' = traffic"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دَرَّاجَة نَارِيَّة = motorbike"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "مَوْقِف",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مَوْقِف",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مِينَاء",
+       "lang": "ar",
+       "why": {
+        "en": "'مِينَاء' = port, harbour"
+       }
+      },
+      {
+       "id": "c",
+       "text": "حَادِث",
+       "lang": "ar",
+       "why": {
+        "en": "'حَادِث' = accident"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مَوْقِف = stop (bus stop)"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "مِتْرُو",
+      "lang": "ar"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مِتْرُو",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مَطَار",
+       "lang": "ar",
+       "why": {
+        "en": "'مَطَار' = airport"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تَذْكِرَة",
+       "lang": "ar",
+       "why": {
+        "en": "'تَذْكِرَة' = ticket"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مِتْرُو = metro, underground"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "طَائِرَة",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'طَائِرَة' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "plane",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "airport",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مَطَار'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "accident",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'حَادِث'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "طَائِرَة = plane"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "قِطَار",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'قِطَار' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "train",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "metro, underground",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'مِتْرُو'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "map",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'خَرِيطَة'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "قِطَار = train"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'train' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "قِطَار",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "رَاكِب",
+       "lang": "ar",
+       "why": {
+        "en": "'رَاكِب' = passenger"
+       }
+      },
+      {
+       "id": "c",
+       "text": "حَرَكَةُ الْمُرُور",
+       "lang": "ar",
+       "why": {
+        "en": "'حَرَكَةُ الْمُرُور' = traffic"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "قِطَار = train"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "سَيَّارَة, حَافِلَة, قِطَار, طَائِرَة, سَفِينَة, دَرَّاجَة",
+     "lang": "ar",
+     "translation": {
+      "en": "car, bus, train, plane, ship, bicycle"
+     }
+    },
+    {
+     "text": "دَرَّاجَة نَارِيَّة, سَيَّارَةُ أُجْرَة, مِتْرُو, مَوْقِف, مَطَار, مِينَاء",
+     "lang": "ar",
+     "translation": {
+      "en": "motorbike, taxi, metro, underground, stop (bus stop), airport, port, harbour"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Arabic"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'bus' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "حَافِلَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "سَفِينَة",
+       "lang": "ar",
+       "why": {
+        "en": "'سَفِينَة' = ship"
+       }
+      },
+      {
+       "id": "c",
+       "text": "مِينَاء",
+       "lang": "ar",
+       "why": {
+        "en": "'مِينَاء' = port, harbour"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "حَافِلَة = bus"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'ship' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سَفِينَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "بَنْزِين",
+       "lang": "ar",
+       "why": {
+        "en": "'بَنْزِين' = petrol"
+       }
+      },
+      {
+       "id": "c",
+       "text": "حَادِث",
+       "lang": "ar",
+       "why": {
+        "en": "'حَادِث' = accident"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سَفِينَة = ship"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'port, harbour' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مِينَاء",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "سَيَّارَةُ أُجْرَة",
+       "lang": "ar",
+       "why": {
+        "en": "'سَيَّارَةُ أُجْرَة' = taxi"
+       }
+      },
+      {
+       "id": "c",
+       "text": "سَائِق",
+       "lang": "ar",
+       "why": {
+        "en": "'سَائِق' = driver"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مِينَاء = port, harbour"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Arabic → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "دَرَّاجَة نَارِيَّة",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "motorbike",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "مَوْقِف",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "stop (bus stop)",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "مِتْرُو",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "metro, underground",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "طَائِرَة",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "plane",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "قِطَار",
+        "lang": "ar"
+       },
+       "right": {
+        "text": "train",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "دَرَّاجَة نَارِيَّة = motorbike; مَوْقِف = stop (bus stop); مِتْرُو = metro, underground; طَائِرَة = plane; قِطَار = train"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-transport-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "سَيَّارَةُ أُجْرَة",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'سَيَّارَةُ أُجْرَة' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "taxi",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "passenger",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'رَاكِب'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "driver",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'سَائِق'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سَيَّارَةُ أُجْرَة = taxi"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "مَطَار",
+      "lang": "ar"
+     },
+     "prompt": {
+      "en": "What does 'مَطَار' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "airport",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "train",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'قِطَار'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "map",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'خَرِيطَة'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مَطَار = airport"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'bicycle' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "دَرَّاجَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "مِينَاء",
+       "lang": "ar",
+       "why": {
+        "en": "'مِينَاء' = port, harbour"
+       }
+      },
+      {
+       "id": "c",
+       "text": "تَذْكِرَة",
+       "lang": "ar",
+       "why": {
+        "en": "'تَذْكِرَة' = ticket"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "دَرَّاجَة = bicycle"
+     }
+    },
+    {
+     "id": "a1-vt-transport-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'car' in Arabic?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سَيَّارَة",
+       "lang": "ar"
+      },
+      {
+       "id": "b",
+       "text": "رَاكِب",
+       "lang": "ar",
+       "why": {
+        "en": "'رَاكِب' = passenger"
+       }
+      },
+      {
+       "id": "c",
+       "text": "حَادِث",
+       "lang": "ar",
+       "why": {
+        "en": "'حَادِث' = accident"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سَيَّارَة = car"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: سَيَّارَة, حَافِلَة, قِطَار, طَائِرَة, سَفِينَة, دَرَّاجَة, دَرَّاجَة نَارِيَّة, سَيَّارَةُ أُجْرَة, مِتْرُو, مَوْقِف, مَطَار, مِينَاء"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

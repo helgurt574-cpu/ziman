@@ -1,0 +1,802 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-tr.a1.vt-animals.l1",
+ "courseId": "en-tr",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Animals 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Turkish words about animals: hayvan, kedi, köpek, kuş, at, inek, koyun, keçi, horoz, ördek, eşek, deve."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Turkish."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-tr.a1.vt-city.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "tr.kz.hayvan",
+  "tr.kz.kedi",
+  "tr.kz.kopek",
+  "tr.kz.kus",
+  "tr.kz.at",
+  "tr.kz.inek",
+  "tr.kz.koyun",
+  "tr.kz.keci",
+  "tr.kz.horoz",
+  "tr.v.duck",
+  "tr.kz.esek",
+  "tr.v.camel"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about animals. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "tr.kz.hayvan"
+    },
+    {
+     "entryId": "tr.kz.kedi"
+    },
+    {
+     "entryId": "tr.kz.kopek"
+    },
+    {
+     "entryId": "tr.kz.kus"
+    },
+    {
+     "entryId": "tr.kz.at"
+    },
+    {
+     "entryId": "tr.kz.inek"
+    },
+    {
+     "entryId": "tr.kz.koyun"
+    },
+    {
+     "entryId": "tr.kz.keci"
+    },
+    {
+     "entryId": "tr.kz.horoz"
+    },
+    {
+     "entryId": "tr.v.duck"
+    },
+    {
+     "entryId": "tr.kz.esek"
+    },
+    {
+     "entryId": "tr.v.camel"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-animals-l1.s0",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Bir kedim ve bir köpeğim var."
+      }
+     ],
+     "translations": {
+      "en": "I have a cat and a dog."
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.s1",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Köyde inekler, koyunlar ve keçiler var."
+      }
+     ],
+     "translations": {
+      "en": "In the village there are cows, sheep and goats."
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.s2",
+     "lang": "tr",
+     "segments": [
+      {
+       "text": "Çocuklar hayvanat bahçesinde aslanı ve fili gördü."
+      }
+     ],
+     "translations": {
+      "en": "The children saw the lion and the elephant at the zoo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "eşek",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "eşek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "hayvan",
+       "lang": "tr",
+       "why": {
+        "en": "'hayvan' = animal"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kurt",
+       "lang": "tr",
+       "why": {
+        "en": "'kurt' = wolf"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "eşek = donkey"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "horoz",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "horoz",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kuyruk",
+       "lang": "tr",
+       "why": {
+        "en": "'kuyruk' = tail"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kuş",
+       "lang": "tr",
+       "why": {
+        "en": "'kuş' = bird"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "horoz = rooster"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "keçi",
+      "lang": "tr"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "keçi",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "kartal",
+       "lang": "tr",
+       "why": {
+        "en": "'kartal' = eagle"
+       }
+      },
+      {
+       "id": "c",
+       "text": "at",
+       "lang": "tr",
+       "why": {
+        "en": "'at' = horse"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "keçi = goat"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "koyun",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'koyun' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sheep",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "fox",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'tilki'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "bird",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'kuş'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "koyun = sheep"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "deve",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'deve' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "camel",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "rooster",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'horoz'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "lion",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'aslan'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "deve = camel"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.type.0",
+     "type": "type_answer",
+     "skill": "writing",
+     "mode": "translate_to_target",
+     "lang": "tr",
+     "prompt": {
+      "en": "Write in Turkish: 'camel'"
+     },
+     "stimulus": {
+      "text": "camel",
+      "lang": "en"
+     },
+     "answers": [
+      "deve"
+     ],
+     "nearMisses": [],
+     "keyboard": [],
+     "explanation": {
+      "en": "deve = camel"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "hayvan, kedi, köpek, kuş, at, inek",
+     "lang": "tr",
+     "translation": {
+      "en": "animal, cat, dog, bird, horse, cow"
+     }
+    },
+    {
+     "text": "koyun, keçi, horoz, ördek, eşek, deve",
+     "lang": "tr",
+     "translation": {
+      "en": "sheep, goat, rooster, duck, donkey, camel"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Turkish"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'horse' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "at",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "fare",
+       "lang": "tr",
+       "why": {
+        "en": "'fare' = mouse"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kelebek",
+       "lang": "tr",
+       "why": {
+        "en": "'kelebek' = butterfly"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "at = horse"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'cow' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "inek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "tavşan",
+       "lang": "tr",
+       "why": {
+        "en": "'tavşan' = rabbit"
+       }
+      },
+      {
+       "id": "c",
+       "text": "kurt",
+       "lang": "tr",
+       "why": {
+        "en": "'kurt' = wolf"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "inek = cow"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'bird' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "kuş",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "ördek",
+       "lang": "tr",
+       "why": {
+        "en": "'ördek' = duck"
+       }
+      },
+      {
+       "id": "c",
+       "text": "tavşan",
+       "lang": "tr",
+       "why": {
+        "en": "'tavşan' = rabbit"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kuş = bird"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Turkish → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "eşek",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "donkey",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "horoz",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "rooster",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "keçi",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "goat",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "koyun",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "sheep",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "deve",
+        "lang": "tr"
+       },
+       "right": {
+        "text": "camel",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "eşek = donkey; horoz = rooster; keçi = goat; koyun = sheep; deve = camel"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-animals-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "kedi",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'kedi' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "cat",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "dog",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'köpek'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "frog",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'kurbağa'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "kedi = cat"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "köpek",
+      "lang": "tr"
+     },
+     "prompt": {
+      "en": "What does 'köpek' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "dog",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "bee",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'arı'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "cow",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'inek'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "köpek = dog"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'duck' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ördek",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "eşek",
+       "lang": "tr",
+       "why": {
+        "en": "'eşek' = donkey"
+       }
+      },
+      {
+       "id": "c",
+       "text": "keçi",
+       "lang": "tr",
+       "why": {
+        "en": "'keçi' = goat"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ördek = duck"
+     }
+    },
+    {
+     "id": "a1-vt-animals-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'animal' in Turkish?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "hayvan",
+       "lang": "tr"
+      },
+      {
+       "id": "b",
+       "text": "ördek",
+       "lang": "tr",
+       "why": {
+        "en": "'ördek' = duck"
+       }
+      },
+      {
+       "id": "c",
+       "text": "deve",
+       "lang": "tr",
+       "why": {
+        "en": "'deve' = camel"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "hayvan = animal"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: hayvan, kedi, köpek, kuş, at, inek, koyun, keçi, horoz, ördek, eşek, deve"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}

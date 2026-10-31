@@ -1,0 +1,815 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "en-fa.a1.vt-hobbies.l1",
+ "courseId": "en-fa",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "en": "Hobbies and sport 1"
+ },
+ "objective": {
+  "en": "Recognise, hear and write 12 Persian words about hobbies and sport: سرگرمی, ورزش, فوتبال, بسکتبال, والیبال, شنا, شطرنج, توپ, تیم, مسابقه, بازی, آهنگ."
+ },
+ "outcomes": [
+  {
+   "en": "I know the meaning of these words."
+  },
+  {
+   "en": "I recognise the words when I hear them."
+  },
+  {
+   "en": "I can write the words in Persian."
+  }
+ ],
+ "estimatedMinutes": 15,
+ "difficulty": 2,
+ "prerequisites": [
+  "en-fa.a1.vt-school.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "fa.b1.sargarmi",
+  "fa.ls.sport",
+  "fa.a1.futbal",
+  "fa.v.basketball",
+  "fa.v.volleyball",
+  "fa.a1.shena",
+  "fa.v.chess",
+  "fa.v.ball",
+  "fa.b1.tim",
+  "fa.b1.mosabeqe",
+  "fa.ls.game",
+  "fa.v.song"
+ ],
+ "grammarTopics": [],
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "en": "From earlier lessons"
+   },
+   "points": [
+    {
+     "en": "Say the new words aloud and add them to your review cards."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "en": "New words"
+   },
+   "paragraphs": [
+    {
+     "en": "This lesson has 12 words about hobbies and sport. Listen to each word and repeat it aloud."
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "en": "Words"
+   },
+   "words": [
+    {
+     "entryId": "fa.b1.sargarmi"
+    },
+    {
+     "entryId": "fa.ls.sport"
+    },
+    {
+     "entryId": "fa.a1.futbal"
+    },
+    {
+     "entryId": "fa.v.basketball"
+    },
+    {
+     "entryId": "fa.v.volleyball"
+    },
+    {
+     "entryId": "fa.a1.shena"
+    },
+    {
+     "entryId": "fa.v.chess"
+    },
+    {
+     "entryId": "fa.v.ball"
+    },
+    {
+     "entryId": "fa.b1.tim"
+    },
+    {
+     "entryId": "fa.b1.mosabeqe"
+    },
+    {
+     "entryId": "fa.ls.game"
+    },
+    {
+     "entryId": "fa.v.song"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "en": "Example sentences"
+   },
+   "sentences": [
+    {
+     "id": "a1-vt-hobbies-l1.s0",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "در وقت آزادم کتاب می‌خوانم و موسیقی گوش می‌دهم."
+      }
+     ],
+     "translations": {
+      "en": "In my free time I read books and listen to music."
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l1.s1",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "آخر هفته با دوستان فوتبال بازی می‌کنیم."
+      }
+     ],
+     "translations": {
+      "en": "At the weekend we play football with friends."
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l1.s2",
+     "lang": "fa",
+     "segments": [
+      {
+       "text": "شنا بلدی؟ — بله، هر تابستان در دریا شنا می‌کنم."
+      }
+     ],
+     "translations": {
+      "en": "Can you swim? — Yes, I swim in the sea every summer."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "en": "Listening"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-hobbies-l1.listen.0",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "شنا",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "شنا",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "فوتبال",
+       "lang": "fa",
+       "why": {
+        "en": "'فوتبال' = football"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بسکتبال",
+       "lang": "fa",
+       "why": {
+        "en": "'بسکتبال' = basketball"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "شنا = swimming"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l1.listen.1",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "سرگرمی",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "سرگرمی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "فیلم",
+       "lang": "fa",
+       "why": {
+        "en": "'فیلم' = film"
+       }
+      },
+      {
+       "id": "c",
+       "text": "بسکتبال",
+       "lang": "fa",
+       "why": {
+        "en": "'بسکتبال' = basketball"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "سرگرمی = hobby"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l1.listen.2",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "en": "Listen. Which word?"
+     },
+     "audio": {
+      "text": "تیم",
+      "lang": "fa"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "تیم",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "وقت آزاد",
+       "lang": "fa",
+       "why": {
+        "en": "'وقت آزاد' = free time"
+       }
+      },
+      {
+       "id": "c",
+       "text": "شطرنج",
+       "lang": "fa",
+       "why": {
+        "en": "'شطرنج' = chess"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "تیم = team"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "en": "Reading and writing"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-hobbies-l1.read.0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "آهنگ",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'آهنگ' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "song",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "team",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'تیم'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "swimming",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'شنا'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "آهنگ = song"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l1.read.1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "ورزش",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'ورزش' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "sport",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "song",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'آهنگ'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "piano",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'پیانو'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ورزش = sport"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l1.write.0",
+     "type": "multiple_choice",
+     "skill": "writing",
+     "prompt": {
+      "en": "Which is 'sport' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "ورزش",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "وقت آزاد",
+       "lang": "fa",
+       "why": {
+        "en": "'وقت آزاد' = free time"
+       }
+      },
+      {
+       "id": "c",
+       "text": "شنا",
+       "lang": "fa",
+       "why": {
+        "en": "'شنا' = swimming"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "ورزش = sport"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "en": "Speaking"
+   },
+   "intro": {
+    "en": "Say the words aloud one by one and record yourself."
+   },
+   "prompts": [
+    {
+     "text": "سرگرمی, ورزش, فوتبال, بسکتبال, والیبال, شنا",
+     "lang": "fa",
+     "translation": {
+      "en": "hobby, sport, football, basketball, volleyball, swimming"
+     }
+    },
+    {
+     "text": "شطرنج, توپ, تیم, مسابقه, بازی, آهنگ",
+     "lang": "fa",
+     "translation": {
+      "en": "chess, ball, team, match, game, song"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "en": "English → Persian"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-hobbies-l1.tt.0",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'football' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "فوتبال",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "توپ",
+       "lang": "fa",
+       "why": {
+        "en": "'توپ' = ball"
+       }
+      },
+      {
+       "id": "c",
+       "text": "عکس",
+       "lang": "fa",
+       "why": {
+        "en": "'عکس' = photo"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "فوتبال = football"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l1.tt.1",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'ball' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "توپ",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "مسابقه",
+       "lang": "fa",
+       "why": {
+        "en": "'مسابقه' = match"
+       }
+      },
+      {
+       "id": "c",
+       "text": "پیانو",
+       "lang": "fa",
+       "why": {
+        "en": "'پیانو' = piano"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "توپ = ball"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l1.tt.2",
+     "type": "multiple_choice",
+     "skill": "translation",
+     "prompt": {
+      "en": "Which is 'volleyball' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "والیبال",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "بسکتبال",
+       "lang": "fa",
+       "why": {
+        "en": "'بسکتبال' = basketball"
+       }
+      },
+      {
+       "id": "c",
+       "text": "فوتبال",
+       "lang": "fa",
+       "why": {
+        "en": "'فوتبال' = football"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "والیبال = volleyball"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "en": "Persian → English"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-hobbies-l1.ts.match",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Match."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "شنا",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "swimming",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "سرگرمی",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "hobby",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "تیم",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "team",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "آهنگ",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "song",
+        "lang": "en"
+       }
+      },
+      {
+       "left": {
+        "text": "ورزش",
+        "lang": "fa"
+       },
+       "right": {
+        "text": "sport",
+        "lang": "en"
+       }
+      }
+     ],
+     "explanation": {
+      "en": "شنا = swimming; سرگرمی = hobby; تیم = team; آهنگ = song; ورزش = sport"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "assessment": true,
+   "title": {
+    "en": "Assessment"
+   },
+   "exercises": [
+    {
+     "id": "a1-vt-hobbies-l1.a.g0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "بسکتبال",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'بسکتبال' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "basketball",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "swimming",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'شنا'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "chess",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'شطرنج'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بسکتبال = basketball"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l1.a.g1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "stimulus": {
+      "text": "شطرنج",
+      "lang": "fa"
+     },
+     "prompt": {
+      "en": "What does 'شطرنج' mean?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "chess",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "sport",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'ورزش'."
+       }
+      },
+      {
+       "id": "c",
+       "text": "volleyball",
+       "lang": "en",
+       "why": {
+        "en": "That is the meaning of 'والیبال'."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "شطرنج = chess"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l1.a.w0",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'game' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "بازی",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ورزش",
+       "lang": "fa",
+       "why": {
+        "en": "'ورزش' = sport"
+       }
+      },
+      {
+       "id": "c",
+       "text": "گیتار",
+       "lang": "fa",
+       "why": {
+        "en": "'گیتار' = guitar"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "بازی = game"
+     }
+    },
+    {
+     "id": "a1-vt-hobbies-l1.a.w1",
+     "type": "multiple_choice",
+     "skill": "vocabulary",
+     "prompt": {
+      "en": "Which is 'match' in Persian?"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "مسابقه",
+       "lang": "fa"
+      },
+      {
+       "id": "b",
+       "text": "ورزشگاه",
+       "lang": "fa",
+       "why": {
+        "en": "'ورزشگاه' = stadium"
+       }
+      },
+      {
+       "id": "c",
+       "text": "شطرنج",
+       "lang": "fa",
+       "why": {
+        "en": "'شطرنج' = chess"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "en": "مسابقه = match"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "en": "Summary"
+   },
+   "points": [
+    {
+     "en": "New words: سرگرمی, ورزش, فوتبال, بسکتبال, والیبال, شنا, شطرنج, توپ, تیم, مسابقه, بازی, آهنگ"
+    },
+    {
+     "en": "Keep practising them in your review cards."
+    }
+   ]
+  }
+ ],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "Vocabulary lesson generated from the topic word lists (scripts/vocab); glosses and example sentences should be reviewed by a native speaker."
+ }
+}
