@@ -270,6 +270,9 @@ ANCHOR = {
     'services': 'a2.u7', 'actions': 'a1.u8', 'materials': 'a1.u10', 'village': 'a1.u9', 'geography': 'a1.u12',
     'quantities': 'a1.u3', 'problems': 'b1.u8', 'housing': 'b1.u6', 'hospital': 'b1.u9', 'digital': 'b1.u10',
     'economy': 'b1.u28', 'abstract': 'b1.u4', 'communication': 'b1.u18', 'driving': 'b1.u23',
+    'morefood': 'a0.u4', 'sports': 'a1.u8', 'body2': 'a1.u4', 'accessories': 'a1.u10', 'tools': 'a1.u9',
+    'animals2': 'a0.u3', 'plants': 'a1.u5', 'character': 'b1.u24', 'emotions2': 'b1.u5', 'arts': 'b1.u27',
+    'migration': 'b1.u7', 'timewords': 'b1.u13', 'adverbs': 'b1.u4', 'verbs2': 'b1.u4', 'adjectives2': 'b1.u4',
 }
 
 

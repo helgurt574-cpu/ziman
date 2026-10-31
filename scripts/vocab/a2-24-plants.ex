@@ -1,0 +1,22 @@
+# tr kelime	tr	en	kmr	ckb	ar	fa
+kök	Bitkinin kökleri suyu topraktan alır.	A plant's roots take water from the soil.	Rehên riwekê avê ji axê digirin.	ڕەگەکانی ڕووەک ئاو لە خۆڵەوە وەردەگرن.	تَأْخُذُ جُذُورُ النَّبَاتِ الْمَاءَ مِنَ التُّرْبَةِ.	ریشه‌های گیاه آب را از خاک می‌گیرند.
+dal	Rüzgâr bir dalı kırdı.	The wind broke a branch.	Bayê şaxek şikand.	باکە لقێکی شکاند.	كَسَرَتِ الرِّيحُ غُصْنًا.	باد یک شاخه را شکست.
+gövde	Ağacın gövdesi çok kalın.	The tree's trunk is very thick.	Qurmê darê pir stûr e.	قەدی دارەکە زۆر ئەستوورە.	جِذْعُ الشَّجَرَةِ سَمِيكٌ جِدًّا.	تنهٔ درخت خیلی کلفت است.
+meşe	Köyün yanında yaşlı bir meşe ağacı var.	There's an old oak tree next to the village.	Li kêleka gund dareke berûyê ya kevn heye.	دارە بەڕوویەکی کۆن لە تەنیشت گوندەکەیە.	بِجَانِبِ الْقَرْيَةِ شَجَرَةُ بَلُّوطٍ قَدِيمَةٌ.	کنار روستا یک درخت بلوط کهنسال هست.
+çam	Kışın çam ağaçları yeşil kalır.	Pine trees stay green in winter.	Darên sinewberê zivistanê kesk dimînin.	دارە کاجەکان لە زستاندا سەوز دەمێننەوە.	تَبْقَى أَشْجَارُ الصَّنَوْبَرِ خَضْرَاءَ فِي الشِّتَاءِ.	درختان کاج زمستان سبز می‌مانند.
+söğüt	Nehrin kenarında söğütler var.	There are willows along the river.	Li qeraxa çem bî hene.	دارە بی لە کەناری ڕووبارەکەدا هەیە.	هُنَاكَ أَشْجَارُ صَفْصَافٍ عَلَى ضِفَّةِ النَّهْرِ.	کنار رودخانه درختان بید هست.
+kavak	Kavaklar çok hızlı büyür.	Poplars grow very fast.	Spîndar pir bilez mezin dibin.	سپیندارەکان زۆر خێرا گەورە دەبن.	تَنْمُو أَشْجَارُ الْحَوْرِ بِسُرْعَةٍ كَبِيرَةٍ.	سپیدارها خیلی سریع رشد می‌کنند.
+gül	Anneme kırmızı güller aldım.	I bought my mother red roses.	Min ji dayika xwe re gulên sor kirîn.	گوڵەباخی سوورم بۆ دایکم کڕی.	اشْتَرَيْتُ وُرُودًا حَمْرَاءَ لِأُمِّي.	برای مادرم گل‌های سرخ خریدم.
+lale	Laleler nisanda açar.	Tulips bloom in April.	Lale di Nîsanê de vedibin.	لالەکان لە نیساندا دەپشکوون.	تَتَفَتَّحُ الْخُزَامَى فِي أَبْرِيلَ.	لاله‌ها در آوریل باز می‌شوند.
+papatya	Tarlada beyaz papatyalar var.	There are white daisies in the field.	Li zeviyê beybûnên spî hene.	بەیبوونی سپی لە کێڵگەکەدا هەیە.	فِي الْحَقْلِ أَزْهَارُ بَابُونَجٍ بَيْضَاءُ.	در مزرعه بابونه‌های سفید هست.
+menekşe	Menekşe küçük ama çok güzel bir çiçek.	The violet is a small but very pretty flower.	Binefş kulîlkeke biçûk lê pir xweşik e.	وەنەوشە گوڵێکی بچووک بەڵام زۆر جوانە.	الْبَنَفْسَجُ زَهْرَةٌ صَغِيرَةٌ لَكِنَّهَا جَمِيلَةٌ جِدًّا.	بنفشه گل کوچک ولی خیلی قشنگی است.
+diken	Elime bir diken battı.	A thorn went into my hand.	Striyek di destê min de çû.	دڕکێک چووە دەستمەوە.	دَخَلَتْ شَوْكَةٌ فِي يَدِي.	خاری در دستم فرو رفت.
+tomurcuk	Gül ağacında yeni tomurcuklar var.	There are new buds on the rose bush.	Li ser dara gulê bişkojên nû hene.	خونچەی نوێ لەسەر دارە گوڵەباخەکەدا هەیە.	هُنَاكَ بَرَاعِمُ جَدِيدَةٌ عَلَى شُجَيْرَةِ الْوَرْدِ.	روی بوتهٔ گل سرخ غنچه‌های تازه هست.
+saksı	Saksıdaki çiçeği pencereye koy.	Put the potted flower by the window.	Kulîlka di guldanê de deyne ber pencereyê.	گوڵەکەی ناو گوڵدانەکە دابنێ لە بەر پەنجەرەکە.	ضَعِ الزَّهْرَةَ الَّتِي فِي الْأَصِيصِ عِنْدَ النَّافِذَةِ.	گل گلدان را کنار پنجره بگذار.
+bahçıvan	Bahçıvan ağaçları budadı.	The gardener pruned the trees.	Baxçevan dar birîn.	باخەوانەکە دارەکانی بڕییەوە.	قَلَّمَ الْبُسْتَانِيُّ الْأَشْجَارَ.	باغبان درختان را هرس کرد.
+sera	Seralarda kışın da domates yetişiyor.	Tomatoes grow in greenhouses in winter too.	Di serayan de zivistanê jî bacanê sor tê çandin.	لە گوڵخانەکاندا لە زستانیشدا تەماتە دەڕوێت.	تُزْرَعُ الطَّمَاطِمُ فِي الدَّفِيئَاتِ شِتَاءً أَيْضًا.	در گلخانه‌ها زمستان هم گوجه‌فرنگی می‌روید.
+koku	Mutfaktan güzel bir koku geliyor.	A lovely smell is coming from the kitchen.	Bêhneke xweş ji metbexê tê.	بۆنێکی خۆش لە چێشتخانەکەوە دێت.	تَأْتِي رَائِحَةٌ طَيِّبَةٌ مِنَ الْمَطْبَخِ.	بوی خوبی از آشپزخانه می‌آید.
+güzel kokulu	Bahçe güzel kokulu çiçeklerle dolu.	The garden is full of fragrant flowers.	Baxçe bi kulîlkên bêhnxweş tije ye.	باخچەکە پڕە لە گوڵی بۆنخۆش.	الْحَدِيقَةُ مَلِيئَةٌ بِالزُّهُورِ الْعَطِرَةِ.	باغچه پر از گل‌های خوشبوست.
+çiçek açmak	Elma ağaçları çiçek açtı.	The apple trees have blossomed.	Darên sêvan kulîlk vedan.	دارە سێوەکان گوڵیان کرد.	أَزْهَرَتْ أَشْجَارُ التُّفَّاحِ.	درختان سیب شکوفه دادند.
+solmak	Çiçekler sıcakta çabuk solar.	Flowers wither quickly in the heat.	Kulîlk di germê de zû diçilmisin.	گوڵەکان لە گەرمادا زوو سیس دەبن.	تَذْبُلُ الزُّهُورُ بِسُرْعَةٍ فِي الْحَرِّ.	گل‌ها در گرما زود پژمرده می‌شوند.
+toplamak (meyve)	Bahçeden kiraz topladık.	We picked cherries in the garden.	Me ji baxçeyê gilyaz çinîn.	گێلاسمان لە باخچەکە چنییەوە.	قَطَفْنَا الْكَرَزَ مِنَ الْحَدِيقَةِ.	از باغچه گیلاس چیدیم.

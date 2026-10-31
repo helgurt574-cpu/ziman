@@ -76,6 +76,6 @@ export default defineConfig({
     testTimeout: 20_000,
     hookTimeout: 30_000,
     // ~7.000 ders ve 6.000 sözlük kaydıyla sözlük ekranı + axe taraması varsayılan V8 yığınını aşıyor
-    execArgv: ['--max-old-space-size=6144'],
+    execArgv: ['--max-old-space-size=8192'],
   },
 });
