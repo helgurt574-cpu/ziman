@@ -1,0 +1,26 @@
+# tr kelime	tr	en	kmr	ckb	ar	fa
+mağaza	Bu mağaza saat onda kapanıyor.	This store closes at ten.	Ev firoşgeh saet dehan tê girtin.	ئەم فرۆشگایە کاتژمێر دە دادەخرێت.	يُغْلَقُ هَذَا الْمَتْجَرُ فِي السَّاعَةِ الْعَاشِرَةِ.	این فروشگاه ساعت ده بسته می‌شود.
+alışveriş merkezi	Hafta sonu alışveriş merkezi çok kalabalık.	The shopping centre is very crowded at the weekend.	Dawiya hefteyê navenda bazirganiyê pir qelebalix e.	کۆتایی هەفتە مۆڵەکە زۆر قەرەباڵغە.	الْمَرْكَزُ التِّجَارِيُّ مُزْدَحِمٌ جِدًّا فِي عُطْلَةِ نِهَايَةِ الْأُسْبُوعِ.	آخر هفته مرکز خرید خیلی شلوغ است.
+müşteri	Müşteri her zaman haklıdır.	The customer is always right.	Kiryar her dem mafdar e.	کڕیار هەمیشە لەسەر هەقە.	الزَّبُونُ دَائِمًا عَلَى حَقٍّ.	حق همیشه با مشتری است.
+satıcı	Satıcıya bir indirim olup olmadığını sordum.	I asked the shop assistant if there was a discount.	Min ji firoşkar pirsî ka daxistin heye an na.	لە فرۆشیارەکەم پرسی داشکاندن هەیە یان نا.	سَأَلْتُ الْبَائِعَ إِنْ كَانَ هُنَاكَ تَخْفِيضٌ.	از فروشنده پرسیدم آیا تخفیف هست.
+indirim	Kışlık montlarda büyük indirim var.	There's a big discount on winter coats.	Li ser qapûtên zivistanê daxistineke mezin heye.	داشکاندنێکی گەورە لەسەر پاڵتۆی زستانە هەیە.	هُنَاكَ تَخْفِيضٌ كَبِيرٌ عَلَى الْمَعَاطِفِ الشَّتْوِيَّةِ.	روی پالتوهای زمستانی تخفیف زیادی هست.
+beden	Bedeniniz kaç?	What size are you?	Bedena we çend e?	قەبارەت چەندە؟	مَا مَقَاسُكَ؟	سایزتان چند است؟
+kredi kartı	Kredi kartıyla ödeyebilir miyim?	Can I pay by credit card?	Ez dikarim bi karta krediyê bidim?	دەتوانم بە کارتی بانکی پارە بدەم؟	هَلْ يُمْكِنُنِي الدَّفْعُ بِبِطَاقَةِ الِائْتِمَانِ؟	می‌توانم با کارت اعتباری پرداخت کنم؟
+nakit	Pazarda nakit ödemek daha kolay.	It's easier to pay cash at the market.	Li bazarê dayîna bi pereyê nexd hêsantir e.	لە بازاڕدا پارەدان بە نەقد ئاسانترە.	الدَّفْعُ نَقْدًا أَسْهَلُ فِي السُّوقِ.	در بازار پرداخت نقدی آسان‌تر است.
+bozuk para	Otobüs için bozuk paran var mı?	Do you have change for the bus?	Pereyê te yê hûr ji bo otobûsê heye?	پارەی وردت بۆ پاس هەیە؟	هَلْ عِنْدَكَ فَكَّةٌ لِلْحَافِلَةِ؟	برای اتوبوس پول خرد داری؟
+fiş	Fişi atma, belki lazım olur.	Don't throw away the receipt; you might need it.	Fîşê neavêje, belkî lazim bibe.	پسوولەکە فڕێ مەدە، لەوانەیە پێویست بێت.	لَا تَرْمِ الْإِيصَالَ، فَقَدْ تَحْتَاجُهُ.	رسید را دور نینداز؛ شاید لازم شود.
+poşet	Poşet ister misiniz?	Would you like a bag?	Hûn tûrikekî dixwazin?	کیسەتان دەوێت؟	هَلْ تُرِيدُ كِيسًا؟	کیسه می‌خواهید؟
+liste	Listede süt, yumurta ve ekmek var.	Milk, eggs and bread are on the list.	Di lîsteyê de şîr, hêk û nan hene.	شیر و هێلکە و نان لە لیستەکەدان.	فِي الْقَائِمَةِ حَلِيبٌ وَبَيْضٌ وَخُبْزٌ.	در فهرست شیر، تخم‌مرغ و نان هست.
+paket	Bir paket çay aldım.	I bought a packet of tea.	Min pakêtek çay kirî.	پاکەتێک چام کڕی.	اشْتَرَيْتُ عُلْبَةَ شَايٍ.	یک پاکت چای خریدم.
+şişe	Bir şişe zeytinyağı lütfen.	A bottle of olive oil, please.	Şûşeyek rûnê zeytûnê, ji kerema xwe.	بوتڵێک ڕۆنی زەیتوون، تکایە.	زُجَاجَةُ زَيْتِ زَيْتُونٍ مِنْ فَضْلِكَ.	یک بطری روغن زیتون لطفاً.
+kutu	Ayakkabılar kutunun içinde.	The shoes are in the box.	Sol di nav qutiyê de ne.	پێڵاوەکان لەناو قوتووەکەدان.	الْحِذَاءُ فِي الصُّنْدُوقِ.	کفش‌ها داخل جعبه است.
+litre	İki litre süt aldım.	I bought two litres of milk.	Min du lître şîr kirîn.	دوو لیتر شیرم کڕی.	اشْتَرَيْتُ لِتْرَيْنِ مِنَ الْحَلِيبِ.	دو لیتر شیر خریدم.
+yarım kilo	Yarım kilo peynir lütfen.	Half a kilo of cheese, please.	Nîv kîlo penîr, ji kerema xwe.	نیو کیلۆ پەنیر، تکایە.	نِصْفُ كِيلُو جُبْنٍ مِنْ فَضْلِكَ.	نیم کیلو پنیر لطفاً.
+bedava	İkinci kahve bedava.	The second coffee is free.	Qehweya duyem belaş e.	قاوەی دووەم بەخۆڕاییە.	الْقَهْوَةُ الثَّانِيَةُ مَجَّانِيَّةٌ.	قهوهٔ دوم رایگان است.
+denemek	Bu ayakkabıları deneyebilir miyim?	Can I try on these shoes?	Ez dikarim van solan biceribînim?	دەتوانم ئەم پێڵاوانە تاقی بکەمەوە؟	هَلْ يُمْكِنُنِي تَجْرِبَةُ هَذَا الْحِذَاءِ؟	می‌توانم این کفش‌ها را پرو کنم؟
+ödemek	Hesabı ben ödeyeceğim.	I'll pay the bill.	Ez ê hesabê bidim.	من حیسابەکە دەدەم.	سَأَدْفَعُ الْحِسَابَ.	من حساب را می‌پردازم.
+değiştirmek	Bu gömleği büyük bedenle değiştirmek istiyorum.	I'd like to exchange this shirt for a bigger size.	Ez dixwazim vî kirasî bi bedeneke mezintir biguherim.	دەمەوێت ئەم کراسە بە قەبارەیەکی گەورەتر بگۆڕمەوە.	أُرِيدُ أَنْ أَسْتَبْدِلَ هَذَا الْقَمِيصَ بِمَقَاسٍ أَكْبَرَ.	می‌خواهم این پیراهن را با سایز بزرگ‌تر عوض کنم.
+iade etmek	Bozuk çıkan telefonu iade ettim.	I returned the phone because it was faulty.	Min telefona xerabûyî vegerand.	مۆبایلە تێکچووەکەم گەڕاندەوە.	أَرْجَعْتُ الْهَاتِفَ الْمُعَطَّلَ.	گوشی خراب را پس دادم.
+seçmek	Hangisini seçeceğime karar veremedim.	I couldn't decide which one to choose.	Min nikarî biryar bidim ka kîjanê hilbijêrim.	نەمتوانی بڕیار بدەم کامیان هەڵبژێرم.	لَمْ أَسْتَطِعْ أَنْ أُقَرِّرَ أَيَّهَا أَخْتَارُ.	نتوانستم تصمیم بگیرم کدام را انتخاب کنم.
+harcamak	Bu ay çok para harcadım.	I spent a lot of money this month.	Vê mehê min gelek pere xerc kirin.	ئەم مانگە پارەی زۆرم خەرج کرد.	أَنْفَقْتُ مَالًا كَثِيرًا هَذَا الشَّهْرَ.	این ماه پول زیادی خرج کردم.
+pazarlık etmek	Annem pazarda her zaman pazarlık eder.	My mother always bargains at the market.	Dayika min li bazarê her dem bazar dike.	دایکم لە بازاڕ هەمیشە مامەڵە دەکات.	تُسَاوِمُ أُمِّي دَائِمًا فِي السُّوقِ.	مادرم در بازار همیشه چانه می‌زند.

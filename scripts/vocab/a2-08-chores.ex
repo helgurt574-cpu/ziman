@@ -1,0 +1,23 @@
+# tr kelime	tr	en	kmr	ckb	ar	fa
+ev işi	Ev işlerinden en çok ütüyü sevmiyorum.	Of all the housework I like ironing least.	Ji karên malê ez herî kêm ji ûtiyê hez dikim.	لە کارەکانی ماڵ کەمتر حەزم لە ئوتووکردنە.	مِنْ بَيْنِ أَعْمَالِ الْمَنْزِلِ أَكْرَهُ الْكَيَّ أَكْثَرَ شَيْءٍ.	از کارهای خانه، اتو کردن را از همه کمتر دوست دارم.
+süpürge	Süpürge kapının arkasında.	The broom is behind the door.	Gêzik li pişt derî ye.	گسکەکە لە پشت دەرگاکەیە.	الْمِكْنَسَةُ خَلْفَ الْبَابِ.	جارو پشت در است.
+elektrik süpürgesi	Elektrik süpürgesi çok gürültülü.	The vacuum cleaner is very noisy.	Gêzika elektrîkê pir bi deng e.	گسکی کارەباییەکە زۆر دەنگی هەیە.	الْمِكْنَسَةُ الْكَهْرَبَائِيَّةُ مُزْعِجَةٌ جِدًّا.	جاروبرقی خیلی پرسروصداست.
+ütü	Ütü çok sıcak, dokunma!	The iron is very hot; don't touch it!	Ûtî pir germ e, dest nede!	ئوتووەکە زۆر گەرمە، دەستی لێ مەدە!	الْمِكْوَاةُ سَاخِنَةٌ جِدًّا، لَا تَلْمِسْهَا!	اتو خیلی داغ است؛ دست نزن!
+sabun	Ellerini sabunla yıka.	Wash your hands with soap.	Destên xwe bi sabûnê bişo.	دەستەکانت بە سابوون بشۆ.	اغْسِلْ يَدَيْكَ بِالصَّابُونِ.	دست‌هایت را با صابون بشور.
+havlu	Temiz havlular dolapta.	The clean towels are in the cupboard.	Xawliyên paqij di dolabê de ne.	خاولییە پاکەکان لە دۆڵابەکەدان.	الْمَنَاشِفُ النَّظِيفَةُ فِي الْخِزَانَةِ.	حوله‌های تمیز در کمد است.
+toz	Masanın üstü toz içinde.	The table is covered in dust.	Ser maseyê bi tozê ve hatiye girtin.	سەر مێزەکە پڕە لە تۆز.	الطَّاوِلَةُ مُغَطَّاةٌ بِالْغُبَارِ.	روی میز پر از گرد و خاک است.
+leke	Gömleğinde bir kahve lekesi var.	There's a coffee stain on your shirt.	Li ser kirasê te lekeyeke qehweyê heye.	پەڵەیەکی قاوە لەسەر کراسەکەتە.	عَلَى قَمِيصِكَ بُقْعَةُ قَهْوَةٍ.	روی پیراهنت لکهٔ قهوه هست.
+çamaşır	Bugün çamaşır yıkayacağım.	I'm going to do the laundry today.	Ez ê îro cilên şûştinê bişom.	ئەمڕۆ جلی شوشتن دەشۆم.	سَأَغْسِلُ الْغَسِيلَ الْيَوْمَ.	امروز رخت‌ها را می‌شویم.
+kova	Kovayı suyla doldur.	Fill the bucket with water.	Satilê bi avê tije bike.	سەتڵەکە پڕ بکە لە ئاو.	امْلَأِ الدَّلْوَ بِالْمَاءِ.	سطل را از آب پر کن.
+süpürmek	Mutfağı süpürdüm.	I swept the kitchen.	Min metbex gêzî kir.	چێشتخانەکەم گسک دا.	كَنَسْتُ الْمَطْبَخَ.	آشپزخانه را جارو کردم.
+ütülemek	Pantolonumu ütüledim.	I ironed my trousers.	Min pantolê xwe ûtî kir.	پانتۆڵەکەمم ئوتوو کرد.	كَوَيْتُ بَنْطَلُونِي.	شلوارم را اتو کردم.
+toz almak	Annem her cumartesi toz alır.	My mother dusts every Saturday.	Dayika min her şemî tozê paqij dike.	دایکم هەموو شەممەیەک تۆز پاک دەکاتەوە.	تُزِيلُ أُمِّي الْغُبَارَ كُلَّ سَبْتٍ.	مادرم هر شنبه گردگیری می‌کند.
+toplamak (oda)	Misafirler gelmeden salonu topla.	Tidy the living room before the guests come.	Berî ku mêvan bên, odeya rûniştinê rêkûpêk bike.	پێش هاتنی میوانەکان ژووری دانیشتن ڕێکبخە.	رَتِّبْ غُرْفَةَ الْجُلُوسِ قَبْلَ وُصُولِ الضُّيُوفِ.	قبل از آمدن مهمان‌ها اتاق نشیمن را مرتب کن.
+katlamak	Havluları katlayıp dolaba koydum.	I folded the towels and put them in the cupboard.	Min xawlî qat kirin û kirin dolabê.	خاولییەکانم قەد کرد و خستمە ناو دۆڵابەکە.	طَوَيْتُ الْمَنَاشِفَ وَوَضَعْتُهَا فِي الْخِزَانَةِ.	حوله‌ها را تا کردم و در کمد گذاشتم.
+asmak	Ceketini askıya as.	Hang your jacket on the hanger.	Çaketê xwe bi darlefkê ve daleqîne.	چاکەتەکەت بە هەڵواسەرەکەوە هەڵواسە.	عَلِّقْ سُتْرَتَكَ عَلَى الشَّمَّاعَةِ.	کتت را به چوب‌لباسی آویزان کن.
+sulamak	Tatildeyken çiçekleri kim sulayacak?	Who will water the flowers while we're on holiday?	Dema em di betlaneyê de bin kî dê av bide kulîlkan?	کاتێک لە پشووداین کێ ئاو دەداتە گوڵەکان؟	مَنْ سَيَسْقِي الزُّهُورَ وَنَحْنُ فِي الْعُطْلَةِ؟	وقتی در تعطیلات هستیم، چه کسی به گل‌ها آب می‌دهد؟
+boyamak	Odamın duvarlarını maviye boyadık.	We painted the walls of my room blue.	Me dîwarên odeya min şîn boyax kirin.	دیوارەکانی ژوورەکەمان بە شین بۆیە کرد.	دَهَنَّا جُدْرَانَ غُرْفَتِي بِالْأَزْرَقِ.	دیوارهای اتاقم را آبی رنگ کردیم.
+tamir etmek	Babam bisikletimi tamir etti.	My father repaired my bicycle.	Bavê min duçerxeya min çêkir.	باوکم پاسکیلەکەمی چاک کردەوە.	أَصْلَحَ أَبِي دَرَّاجَتِي.	پدرم دوچرخه‌ام را تعمیر کرد.
+taşınmak	Geçen yıl şehir merkezine taşındık.	Last year we moved to the city centre.	Sala borî em bar kirin navenda bajêr.	ساڵی ڕابردوو گواستینەوە بۆ ناوەندی شار.	انْتَقَلْنَا إِلَى وَسَطِ الْمَدِينَةِ فِي السَّنَةِ الْمَاضِيَةِ.	سال گذشته به مرکز شهر اسباب‌کشی کردیم.
+dağınık	Masam her zaman dağınık.	My desk is always messy.	Maseya min her dem tevlihev e.	مێزەکەم هەمیشە شێواوە.	مَكْتَبِي فَوْضَوِيٌّ دَائِمًا.	میزم همیشه نامرتب است.
+düzenli	Kız kardeşim çok düzenli biri.	My sister is a very tidy person.	Xwişka min kesekî pir rêkûpêk e.	خوشکەکەم کەسێکی زۆر ڕێکوپێکە.	أُخْتِي شَخْصٌ مُرَتَّبٌ جِدًّا.	خواهرم آدم خیلی مرتبی است.

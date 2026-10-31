@@ -1,0 +1,16 @@
+# tr kelime	tr	en	kmr	ckb	ar	fa
+menü	Menüde balık var mı?	Is there fish on the menu?	Di menûyê de masî heye?	ماسی لە لیستی خواردنەکەدا هەیە؟	هَلْ يُوجَدُ سَمَكٌ فِي قَائِمَةِ الطَّعَامِ؟	در منو ماهی هست؟
+hesap (restoran)	Hesabı ikiye bölelim.	Let's split the bill in two.	Werin em hesabê bikin du par.	با حیسابەکە بکەین بە دوو بەش.	لِنَقْسِمِ الْحِسَابَ بَيْنَنَا.	صورت‌حساب را نصف کنیم.
+bahşiş	Garsona bahşiş bırakmayı unutma.	Don't forget to leave the waiter a tip.	Hiştina bexşîşê ji garson re ji bîr neke.	بەخشیش دانان بۆ گارسۆنەکە لەبیر مەکە.	لَا تَنْسَ أَنْ تَتْرُكَ بَقْشِيشًا لِلنَّادِلِ.	انعام برای گارسون را فراموش نکن.
+ana yemek	Ana yemekten önce çorba içtik.	We had soup before the main course.	Berî xwarina sereke me şorbe vexwar.	پێش خواردنی سەرەکی شۆربامان خوارد.	تَنَاوَلْنَا الْحَسَاءَ قَبْلَ الطَّبَقِ الرَّئِيسِيِّ.	قبل از غذای اصلی سوپ خوردیم.
+tatlı (yemek)	Tatlı olarak ne var?	What is there for dessert?	Ji bo şîraniyê çi heye?	چ شیرینییەک هەیە؟	مَاذَا يُوجَدُ لِلْحَلْوَى؟	برای دسر چه دارید؟
+kebap	Bu restoranın kebabı çok meşhur.	This restaurant's kebab is very famous.	Kebaba vê xwaringehê pir navdar e.	کەبابی ئەم ڕێستۆرانتە زۆر بەناوبانگە.	كَبَابُ هَذَا الْمَطْعَمِ مَشْهُورٌ جِدًّا.	کباب این رستوران خیلی معروف است.
+aşçı	Aşçı mutfaktan çıkıp bizi selamladı.	The chef came out of the kitchen and greeted us.	Aşpêj ji metbexê derket û silav da me.	چێشتلێنەرەکە لە چێشتخانەکە هاتە دەرەوە و سڵاوی لێکردین.	خَرَجَ الطَّبَّاخُ مِنَ الْمَطْبَخِ وَحَيَّانَا.	آشپز از آشپزخانه بیرون آمد و به ما سلام کرد.
+servis	Bu restoranda servis biraz yavaş.	The service in this restaurant is a bit slow.	Li vê xwaringehê xizmet hinekî hêdî ye.	خزمەتگوزاری لەم ڕێستۆرانتەدا کەمێک هێواشە.	الْخِدْمَةُ فِي هَذَا الْمَطْعَمِ بَطِيئَةٌ قَلِيلًا.	سرویس این رستوران کمی کند است.
+vejetaryen	Vejetaryen yemekleriniz var mı?	Do you have vegetarian dishes?	Xwarinên we yên goştnexwer hene?	خواردنی ڕووەکخۆرتان هەیە؟	هَلْ عِنْدَكُمْ أَطْبَاقٌ نَبَاتِيَّةٌ؟	غذای گیاه‌خواری دارید؟
+ızgara	Izgara tavuk ve salata istiyorum.	I'd like grilled chicken and a salad.	Ez mirîşka biraştî û selete dixwazim.	مریشکی برژاو و زەڵاتەم دەوێت.	أُرِيدُ دَجَاجًا مَشْوِيًّا وَسَلَطَةً.	مرغ کبابی و سالاد می‌خواهم.
+acı	Acı biber sever misin?	Do you like hot peppers?	Tu ji îsotên tûj hez dikî?	حەزت لە بیبەری تیژە؟	هَلْ تُحِبُّ الْفُلْفُلَ الْحَارَّ؟	فلفل تند دوست داری؟
+çiğ	Eti çiğ yeme, iyi pişir.	Don't eat the meat raw; cook it well.	Goşt xav nexwe, baş bipêje.	گۆشتەکە بە خاوی مەخۆ، باش لێی بنێ.	لَا تَأْكُلِ اللَّحْمَ نِيئًا، اطْبُخْهُ جَيِّدًا.	گوشت را خام نخور؛ خوب بپزش.
+sipariş vermek	Sipariş vermeye hazır mısınız?	Are you ready to order?	Hûn amade ne ku sîparîş bikin?	ئامادەن داوای خواردن بکەن؟	هَلْ أَنْتُمْ مُسْتَعِدُّونَ لِلطَّلَبِ؟	آماده‌اید سفارش بدهید؟
+tavsiye etmek	Garson bize balığı tavsiye etti.	The waiter recommended the fish to us.	Garson masî ji me re pêşniyar kir.	گارسۆنەکە ماسی پێشنیار کرد بۆمان.	اقْتَرَحَ عَلَيْنَا النَّادِلُ السَّمَكَ.	گارسون ماهی را به ما پیشنهاد کرد.
+paylaşmak	Pizzayı dörde böldük ve paylaştık.	We cut the pizza into four and shared it.	Me pîtza kir çar parçe û parve kir.	پیتزاکەمان کرد بە چوار بەش و بەشمان کرد.	قَسَمْنَا الْبِيتْزَا إِلَى أَرْبَعِ قِطَعٍ وَتَقَاسَمْنَاهَا.	پیتزا را چهار تکه کردیم و تقسیم کردیم.

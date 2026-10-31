@@ -1,0 +1,21 @@
+# tr kelime	tr	en	kmr	ckb	ar	fa
+günlük rutin	Günlük rutinim sabah altıda başlar.	My daily routine starts at six in the morning.	Rûtîna min a rojane saet şeşê sibê dest pê dike.	کاری ڕۆژانەم کاتژمێر شەشی بەیانی دەست پێدەکات.	يَبْدَأُ رُوتِينِي الْيَوْمِيُّ فِي السَّادِسَةِ صَبَاحًا.	برنامهٔ روزانه‌ام ساعت شش صبح شروع می‌شود.
+çalar saat	Çalar saati yedide kurdum.	I set the alarm clock for seven.	Min zengil ji bo saet heftan danî.	زەنگی کاتژمێرەکەم بۆ حەوت ڕێکخست.	ضَبَطْتُ الْمُنَبِّهَ عَلَى السَّابِعَةِ.	ساعت زنگ‌دار را برای هفت کوک کردم.
+diş fırçası	Yeni bir diş fırçası aldım.	I bought a new toothbrush.	Min firçeyeke diranan a nû kirî.	فڵچەیەکی ددانی نوێم کڕی.	اشْتَرَيْتُ فُرْشَاةَ أَسْنَانٍ جَدِيدَةً.	یک مسواک نو خریدم.
+diş macunu	Diş macunu bitmiş.	The toothpaste has run out.	Macûna diranan qediyaye.	هەویری ددانەکە تەواو بووە.	نَفِدَ مَعْجُونُ الْأَسْنَانِ.	خمیردندان تمام شده است.
+tarak	Tarağımı göremiyorum.	I can't find my comb.	Ez şeyê xwe nabînim.	شانەکەمم نابینم.	لَا أَجِدُ مُشْطِي.	شانه‌ام را پیدا نمی‌کنم.
+dişlerini fırçalamak	Çocuklar yatmadan önce dişlerini fırçalar.	The children brush their teeth before bed.	Zarok berî razanê diranên xwe firçe dikin.	منداڵەکان پێش نووستن ددانەکانیان فڵچە دەکەن.	يُنَظِّفُ الْأَطْفَالُ أَسْنَانَهُمْ قَبْلَ النَّوْمِ.	بچه‌ها قبل از خواب مسواک می‌زنند.
+duş almak	Spordan sonra duş aldım.	I had a shower after sport.	Piştî werzişê min dûş girt.	دوای وەرزش خۆم شۆرد.	اسْتَحْمَمْتُ بَعْدَ الرِّيَاضَةِ.	بعد از ورزش دوش گرفتم.
+giyinmek	Çabuk giyin, geç kalıyoruz!	Get dressed quickly; we're late!	Zû xwe cil bike, em dereng dimînin!	خێرا جل لەبەر بکە، دوا دەکەوین!	ارْتَدِ مَلَابِسَكَ بِسُرْعَةٍ، سَنَتَأَخَّرُ!	زود لباس بپوش؛ دیرمان می‌شود!
+yüzünü yıkamak	Uyanınca yüzümü soğuk suyla yıkarım.	When I wake up I wash my face with cold water.	Gava şiyar dibim, rûyê xwe bi ava sar dişom.	کاتێک بەئاگا دێم دەموچاوم بە ئاوی سارد دەشۆم.	عِنْدَمَا أَسْتَيْقِظُ أَغْسِلُ وَجْهِي بِالْمَاءِ الْبَارِدِ.	وقتی بیدار می‌شوم صورتم را با آب سرد می‌شویم.
+tıraş olmak	Bugün tıraş olmadım.	I didn't shave today.	Îro min xwe kur nekir.	ئەمڕۆ ڕیشم نەتاشی.	لَمْ أَحْلِقْ الْيَوْمَ.	امروز صورتم را اصلاح نکردم.
+saçını taramak	Saçını tara, dağınık görünüyor.	Comb your hair; it looks messy.	Porê xwe şe bike, tevlihev xuya dike.	قژت دابهێنە، شێواو دیارە.	مَشِّطْ شَعْرَكَ، يَبْدُو فَوْضَوِيًّا.	موهایت را شانه کن؛ نامرتب به نظر می‌رسد.
+evden çıkmak	Evden çıkmadan önce ışıkları kapat.	Turn off the lights before you leave home.	Berî ku ji malê derkevî, ronahiyan vemirîne.	پێش ئەوەی لە ماڵ دەرچیت گڵۆپەکان بکوژێنەوە.	أَطْفِئِ الْأَنْوَارَ قَبْلَ أَنْ تَخْرُجَ مِنَ الْبَيْتِ.	قبل از بیرون رفتن از خانه چراغ‌ها را خاموش کن.
+eve dönmek	Babam genellikle yedide eve döner.	My father usually comes home at seven.	Bavê min bi gelemperî saet heftan vedigere malê.	باوکم زۆربەی جار کاتژمێر حەوت دەگەڕێتەوە ماڵەوە.	يَعُودُ أَبِي إِلَى الْبَيْتِ عَادَةً فِي السَّابِعَةِ.	پدرم معمولاً ساعت هفت به خانه برمی‌گردد.
+yatmak	Dün gece erken yattım.	I went to bed early last night.	Duh şevê ez zû raketim.	دوێنێ شەو زوو چوومە ناو جێگا.	ذَهَبْتُ إِلَى الْفِرَاشِ مُبَكِّرًا لَيْلَةَ أَمْسِ.	دیشب زود به رختخواب رفتم.
+acele etmek	Acele etme, vaktimiz var.	Don't rush; we have time.	Lez neke, dema me heye.	پەلە مەکە، کاتمان هەیە.	لَا تَسْتَعْجِلْ، عِنْدَنَا وَقْتٌ.	عجله نکن؛ وقت داریم.
+geç kalmak	Bugün işe geç kaldım.	I was late for work today.	Îro ez li kar dereng mam.	ئەمڕۆ بۆ سەر کار دواکەوتم.	تَأَخَّرْتُ عَنِ الْعَمَلِ الْيَوْمَ.	امروز سر کار دیر کردم.
+genellikle	Genellikle akşamları kitap okurum.	I usually read in the evenings.	Bi gelemperî êvaran ez pirtûkan dixwînim.	زۆربەی جار ئێواران کتێب دەخوێنمەوە.	عَادَةً أَقْرَأُ فِي الْمَسَاءِ.	معمولاً عصرها کتاب می‌خوانم.
+hemen	Hemen gel, yemek soğuyor!	Come at once; the food is getting cold!	Yekser were, xwarin sar dibe!	دەستبەجێ وەرە، خواردنەکە سارد دەبێتەوە!	تَعَالَ فَوْرًا، الطَّعَامُ يَبْرُدُ!	فوراً بیا؛ غذا سرد می‌شود!
+ilk önce	İlk önce ellerini yıka.	First of all, wash your hands.	Pêşî destên xwe bişo.	سەرەتا دەستەکانت بشۆ.	أَوَّلًا اغْسِلْ يَدَيْكَ.	اول دست‌هایت را بشور.
+en sonunda	En sonunda otobüs geldi.	At last the bus came.	Di dawiyê de otobûs hat.	لە کۆتاییدا پاسەکە هات.	أَخِيرًا وَصَلَتِ الْحَافِلَةُ.	در آخر اتوبوس آمد.
