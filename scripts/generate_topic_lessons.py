@@ -234,7 +234,7 @@ def courses():
 # Konu ünitesi ilgili ünitenin hemen ardından açılır (kursun sonunda kilitli kalmasın).
 # Değer: o ünitenin son dersi ön koşul olur; ünite kursta yoksa seviyenin ilk dersi.
 ANCHOR = {
-    'numbers': 'a0.u5', 'family': 'a0.u3', 'colours': 'a0.u3', 'house': 'a0.u3', 'animals': 'a0.u3',
+    'numbers': 'a0.u2', 'family': 'a0.u3', 'colours': 'a0.u3', 'house': 'a0.u3', 'animals': 'a0.u3',
     'adjectives': 'a0.u3', 'food': 'a0.u4', 'fruitveg': 'a0.u4', 'time': 'a0.u5', 'countries': 'a0.u2',
     'smallwords': 'a0.u2', 'calendar': 'a1.u11', 'weather': 'a1.u5', 'jobs': 'a1.u6', 'body': 'a1.u4',
     'clothes': 'a1.u10', 'transport': 'a1.u7', 'city': 'a1.u3', 'hobbies': 'a1.u8', 'school': 'a1.u1',
@@ -418,12 +418,85 @@ def make_lesson(cid, src, tgt, t, lid, n, nlessons, chunk, all_items, sentences,
                            'reviewStatus': 'needs_native_review', 'reviewers': [], 'reviewNotes': fmt('notes')}}
 
 
+MORE = {
+    'tr': ('Daha fazla kelime: {topic}', 'Daha fazla örnek cümle: {topic}'),
+    'en': ('More words: {topic}', 'More example sentences: {topic}'),
+    'kmr': ('Bêtir peyv: {topic}', 'Bêtir hevokên mînak: {topic}'),
+    'ckb': ('وشەی زیاتر: {topic}', 'ڕستەی نموونەی زیاتر: {topic}'),
+    'ar': ('كلمات أكثر: {topic}', 'جمل أمثلة أكثر: {topic}'),
+    'fa': ('واژه‌های بیشتر: {topic}', 'جمله‌های نمونهٔ بیشتر: {topic}'),
+}
+MORE_WORDS, MORE_SENTS, MAX_TOPICS = 24, 3, 2
+
+
+def enrich_old_lessons(cid, src, tgt, topics, resolved):
+    """Eski (elle yazılmış) tematik derslere ilgili konudan ek kelime ve örnek cümle ekler."""
+    cdir = ROOT / 'content/courses' / cid
+    course = json.loads((cdir / 'course.json').read_text(encoding='utf-8'))
+    units = {u['id']: u for lvl in course['levels'] for u in lvl['units']}
+    files = {}
+    for f in (cdir / 'lessons').glob('*.json'):
+        if '-vt-' in f.name:
+            continue
+        d = json.loads(f.read_text(encoding='utf-8'))
+        if d.get('kind') == 'lesson':
+            d['sections'] = [x for x in d['sections'] if not str(x.get('id', '')).startswith('more-')]
+            files[d['id']] = (f, d)
+    rank = {'A0': 0, 'A1': 1, 'A2': 2, 'B1': 3, 'B2': 4}
+    used = {}  # ders kimliği -> eklenen konu sayısı (en çok MAX_TOPICS)
+    for t in topics:
+        u = units.get(f'{cid}.{ANCHOR.get(t["id"], "")}')
+        cands = [files[x['id']] for x in u['lessons'] if x['id'] in files] if u else []
+        if not cands:
+            continue
+        ids = [resolved[(t['id'], i, tgt)]['id'] for i in range(len(t['rows']))]
+        def have(d):
+            hs = set(d.get('targetWords', []))
+            for sec in d['sections']:
+                hs |= {w.get('entryId') for w in sec.get('words', [])}
+            return hs
+        # Üst seviye konular alt seviye derse girmez (A0 derslerine yalnız A1 konuları)
+        cands = [c for c in cands if rank[t['level']] <= max(rank.get(c[1].get('level'), 1), 1)
+                 and used.get(c[1]['id'], 0) < MAX_TOPICS]
+        if not cands:
+            continue
+        f, d = max(cands, key=lambda c: (len(set(ids) & have(c[1])), -used.get(c[1]['id'], 0), cands.index(c)))
+        used[d['id']] = used.get(d['id'], 0) + 1
+        extra = [i for i in dict.fromkeys(ids) if i not in have(d)][:MORE_WORDS]
+        if not extra:
+            continue
+        topic = t['title'][src]
+        wt, st = (x.format(topic=topic) for x in MORE[src])
+        new = [{'id': f'more-{t["id"]}', 'type': 'vocabulary', 'slot': 'vocabulary', 'title': {src: wt},
+                'words': [{'entryId': i} for i in extra]}]
+        sents = t['sentences'][:MORE_SENTS]
+        if sents:
+            new.append({'id': f'more-{t["id"]}-s', 'type': 'sentences', 'slot': 'sentences', 'title': {src: st},
+                        'sentences': [{'id': f'{d["id"]}.more-{t["id"]}.s{i}', 'lang': tgt, 'segments': [{'text': x[tgt]}],
+                                       'translations': {src: x[src]}} for i, x in enumerate(sents)]})
+        secs = d['sections']
+        pos = max((k for k, x in enumerate(secs) if x.get('type') in ('vocabulary', 'sentences')), default=None)
+        if pos is None:
+            pos = next((k for k, x in enumerate(secs) if x.get('type') == 'summary'), len(secs)) - 1
+        d['sections'] = secs[:pos + 1] + new + secs[pos + 1:]
+    n = 0
+    for f, d in files.values():
+        old = f.read_text(encoding='utf-8')
+        out = json.dumps(d, ensure_ascii=False, indent=1) + '\n'
+        if out != old and json.loads(old) != d:
+            f.write_text(out, encoding='utf-8')
+            n += 1
+    return n
+
+
 def main():
     topics = load_topics()
     resolved = build_lexicons(topics)
-    total = 0
+    total = enriched = 0
     for cid, src, tgt in courses():
         total += build_course(cid, src, tgt, topics, resolved)
+        enriched += enrich_old_lessons(cid, src, tgt, topics, resolved)
+    print(f'{enriched} eski derse ek kelime ve cümle eklendi')
     print(f'{len(topics)} konu, {sum(len(t["rows"]) for t in topics)} kavram, {total} ders')
 
 
