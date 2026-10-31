@@ -1,0 +1,20 @@
+# tr kelime	tr	en	kmr	ckb	ar	fa
+hesap (banka)	Hesabımda yeterli para yok.	There isn't enough money in my account.	Di hesabê min de têra xwe pere tune.	پارەی پێویست لە هەژمارەکەمدا نییە.	لَا يُوجَدُ مَالٌ كَافٍ فِي حِسَابِي.	در حسابم پول کافی نیست.
+borç	Bütün borçlarımı ödedim.	I've paid off all my debts.	Min hemû deynên xwe dan.	هەموو قەرزەکانمم دایەوە.	سَدَّدْتُ جَمِيعَ دُيُونِي.	همهٔ بدهی‌هایم را پرداختم.
+kredi	Araba almak için kredi çektik.	We took out a loan to buy a car.	Me ji bo kirîna erebeyê kredî girt.	بۆ کڕینی ئۆتۆمبێل قەرزی بانکیمان وەرگرت.	أَخَذْنَا قَرْضًا لِشِرَاءِ سَيَّارَةٍ.	برای خرید ماشین وام گرفتیم.
+faiz	Bu kredinin faizi çok yüksek.	The interest on this loan is very high.	Faîza vê kredîyê pir bilind e.	سووی ئەم قەرزە زۆر بەرزە.	فَائِدَةُ هَذَا الْقَرْضِ مُرْتَفِعَةٌ جِدًّا.	سود این وام خیلی بالاست.
+fatura	Su faturasını ödemeyi unuttum.	I forgot to pay the water bill.	Min dayîna fatûreya avê ji bîr kir.	دانی پسوولەی ئاوم لەبیر کرد.	نَسِيتُ دَفْعَ فَاتُورَةِ الْمَاءِ.	پرداخت قبض آب را فراموش کردم.
+bütçe	Tatil için küçük bir bütçemiz var.	We have a small budget for the holiday.	Budçeyeke me ya biçûk ji bo betlaneyê heye.	بودجەیەکی بچووکمان بۆ پشوو هەیە.	لَدَيْنَا مِيزَانِيَّةٌ صَغِيرَةٌ لِلْعُطْلَةِ.	برای تعطیلات بودجهٔ کمی داریم.
+birikim	Birikimimle bir bilgisayar aldım.	I bought a computer with my savings.	Min bi pereyê xwe yê berhevkirî kompûterek kirî.	بە پاشەکەوتەکەم کۆمپیوتەرێکم کڕی.	اشْتَرَيْتُ حَاسُوبًا بِمُدَّخَرَاتِي.	با پس‌اندازم یک کامپیوتر خریدم.
+gelir	Ailenin geliri yeterli değil.	The family's income isn't enough.	Dahata malbatê têra xwe nake.	داهاتی خێزانەکە بەس نییە.	دَخْلُ الْعَائِلَةِ غَيْرُ كَافٍ.	درآمد خانواده کافی نیست.
+gider	Bu ay giderlerimiz çok arttı.	Our expenses went up a lot this month.	Vê mehê lêçûnên me pir zêde bûn.	ئەم مانگە خەرجییەکانمان زۆر زیادیان کرد.	ارْتَفَعَتْ مَصْرُوفَاتُنَا كَثِيرًا هَذَا الشَّهْرَ.	این ماه هزینه‌هایمان خیلی بالا رفت.
+bankamatik	En yakın bankamatik nerede?	Where is the nearest cash machine?	Bankamatîka herî nêzîk li ku ye?	نزیکترین ئەی تی ئێم لە کوێیە؟	أَيْنَ أَقْرَبُ صَرَّافٍ آلِيٍّ؟	نزدیک‌ترین خودپرداز کجاست؟
+cüzdan	Cüzdanında ne kadar para var?	How much money is in your wallet?	Çiqas pere di cizdanê te de heye?	چەند پارە لە جزدانەکەتدایە؟	كَمْ مِنَ الْمَالِ فِي مَحْفَظَتِكَ؟	چقدر پول در کیف پولت هست؟
+yatırım	Ev almak iyi bir yatırımdır.	Buying a house is a good investment.	Kirîna xaniyekî veberhênaneke baş e.	کڕینی ماڵ وەبەرهێنانێکی باشە.	شِرَاءُ بَيْتٍ اسْتِثْمَارٌ جَيِّدٌ.	خرید خانه سرمایه‌گذاری خوبی است.
+borçlu	Bankaya çok borçluyuz.	We owe the bank a lot.	Em ji bankê re pir deyndar in.	زۆر قەرزداری بانکین.	نَحْنُ مَدِينُونَ لِلْبَنْكِ كَثِيرًا.	به بانک خیلی بدهکاریم.
+biriktirmek	Tatil için para biriktiriyorum.	I'm saving up money for a holiday.	Ez ji bo betlaneyê pere berhev dikim.	بۆ پشوو پارە کۆ دەکەمەوە.	أَدَّخِرُ الْمَالَ لِلْعُطْلَةِ.	برای تعطیلات پول پس‌انداز می‌کنم.
+borç almak	Kardeşimden biraz para borç aldım.	I borrowed some money from my brother.	Min hinek pere ji birayê xwe deyn kir.	کەمێک پارەم لە براکەم قەرز کرد.	اقْتَرَضْتُ بَعْضَ الْمَالِ مِنْ أَخِي.	از برادرم کمی پول قرض گرفتم.
+ödünç vermek	Bana yüz lira ödünç verir misin?	Could you lend me a hundred lira?	Tu dikarî sed lîreyan deyn bidî min?	دەتوانیت سەد لیرەم بە قەرز بدەیتێ؟	هَلْ تُقْرِضُنِي مِئَةَ لِيرَةٍ؟	می‌توانی صد لیر به من قرض بدهی؟
+para çekmek	Günde en fazla iki bin lira çekebilirsin.	You can withdraw at most two thousand lira a day.	Tu dikarî rojê herî zêde du hezar lîre bikişînî.	ڕۆژانە زۆرترین دوو هەزار لیرە دەتوانیت ڕابکێشیت.	يُمْكِنُكَ أَنْ تَسْحَبَ أَلْفَيْ لِيرَةٍ فِي الْيَوْمِ عَلَى الْأَكْثَرِ.	روزانه حداکثر دو هزار لیر می‌توانی برداشت کنی.
+para yatırmak	Maaşımı bankaya yatırdım.	I paid my salary into the bank.	Min meaşê xwe xist hesabê bankê.	مووچەکەمم لە بانک دانا.	أَوْدَعْتُ رَاتِبِي فِي الْبَنْكِ.	حقوقم را به بانک واریز کردم.
+bozdurmak	Dolarları liraya bozdurdum.	I changed the dollars into lira.	Min dolar bi lîreyan pere hûr kirin.	دۆلارەکانم بە لیرە وردکردەوە.	صَرَفْتُ الدُّولَارَاتِ بِاللِّيرَةِ.	دلارها را به لیر تبدیل کردم.
