@@ -1,6 +1,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { AudioService, desktopAudioUrl } from './AudioService';
 import { audioKey, type ContentBundle, type ResolvedAudio } from '../content/bundle';
+import { resetPackedAudio } from './packedAudio';
 
 const asset = { file: 'ckb/abc.mp3', origin: 'synthetic', language: 'ckb', origin_package: 'builtin' } as unknown as ResolvedAudio;
 const bundle = {
@@ -26,6 +27,7 @@ function fakeAudio() {
 afterEach(() => {
   vi.unstubAllGlobals();
   vi.restoreAllMocks();
+  resetPackedAudio();
 });
 
 describe('AudioService yerleşik sesler', () => {
@@ -61,6 +63,35 @@ describe('AudioService yerleşik sesler', () => {
     vi.spyOn(URL, 'createObjectURL').mockReturnValue('blob:ziman/2');
     expect(await new AudioService(bundle, true).play('silav', 'ckb')).toBe(true);
     expect(fetchSpy.mock.calls.map((c) => c[0])).toEqual(['zaudio://localhost/ckb/abc.mp3', `${import.meta.env.BASE_URL}audio/ckb/abc.mp3`]);
+  });
+
+  it('Android\'de sesi paket dosyasından keserek çalar; dizin ve paket bir kez okunur', async () => {
+    const srcs = fakeAudio();
+    vi.stubGlobal('Capacitor', { isNativePlatform: () => true });
+    const base = import.meta.env.BASE_URL;
+    const fetchSpy = vi.fn(async (u: string) => {
+      if (u === `${base}audio-packs/ckb/index.json`) return new Response(JSON.stringify({ v: 1, files: { 'abc.mp3': [3, 2, 3] } }));
+      if (u === `${base}audio-packs/ckb/3.bin`) return new Response('xxSESyy');
+      return new Response(null, { status: 404 });
+    });
+    vi.stubGlobal('fetch', fetchSpy);
+    const blobs: Blob[] = [];
+    vi.spyOn(URL, 'createObjectURL').mockImplementation((b) => { blobs.push(b as Blob); return 'blob:ziman/3'; });
+    const service = new AudioService(bundle, true);
+    expect(await service.play('silav', 'ckb')).toBe(true);
+    expect(await service.play('silav', 'ckb')).toBe(true);
+    expect(fetchSpy).toHaveBeenCalledTimes(2);
+    expect(blobs).toHaveLength(1);
+    expect(await blobs[0].text()).toBe('SES');
+    expect(blobs[0].type).toBe('audio/mpeg');
+    expect(srcs).toEqual(['blob:ziman/3', 'blob:ziman/3']);
+  });
+
+  it('Android\'de ses pakette yoksa çalmaz', async () => {
+    fakeAudio();
+    vi.stubGlobal('Capacitor', { isNativePlatform: () => true });
+    vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify({ v: 1, files: {} }))));
+    expect(await new AudioService(bundle, true).play('silav', 'ckb')).toBe(false);
   });
 
   it('Windows masaüstünde zaudio adresi http://zaudio.localhost biçimindedir', () => {

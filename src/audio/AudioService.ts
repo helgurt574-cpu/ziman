@@ -9,6 +9,7 @@
 import { audioKey, type ContentBundle, type ResolvedAudio } from '../content/bundle';
 import { db } from '../db/db';
 import { detectPlatform } from '../platform/platform';
+import { packedAudioBlob } from './packedAudio';
 
 export type AudioSource =
   | { kind: 'asset'; asset: ResolvedAudio }
@@ -132,7 +133,16 @@ export class AudioService {
     if (cached) return cached;
     if (a.origin_package === 'builtin') {
       const url = `${import.meta.env.BASE_URL}audio/${a.file}`;
-      if (detectPlatform() !== 'tauri') return url;
+      const platform = detectPlatform();
+      if (platform === 'capacitor') {
+        // Android'de sesler paket dosyalarında birleşik durur (bkz. packedAudio.ts)
+        const blob = await packedAudioBlob(a.file, import.meta.env.BASE_URL);
+        if (!blob) return undefined;
+        const blobUrl = URL.createObjectURL(blob);
+        this.blobUrls.set(key, blobUrl);
+        return blobUrl;
+      }
+      if (platform !== 'tauri') return url;
       // Masaüstünde sesler paketin kaynak klasöründedir ve "zaudio" adresinden okunur
       // (geliştirme modunda ise Vite'ın sunduğu adresten). Linux'ta (WebKitGTK) <audio>
       // özel adresten okuyamadığı için dosya fetch ile alınıp blob adresiyle çalınır.

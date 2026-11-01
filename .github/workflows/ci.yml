@@ -57,6 +57,7 @@ jobs:
           java-version: 21
       - run: npm ci
       - run: npm run build
+      - run: node scripts/android-dist.mjs
       - run: npx cap sync android
       - run: ./gradlew assembleDebug --no-daemon
         working-directory: android
