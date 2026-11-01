@@ -154,7 +154,7 @@ try {
       if (!existsSync(out) && pre) {
         const wav = preWavs.get(text);
         if (!wav) { preMissing++; missingTexts.push(text); continue; }
-        execFileSync('lame', ['--quiet', '-m', 'm', '-b', '48', '--resample', '22.05', wav, out]);
+        execFileSync('lame', ['--quiet', '-m', 'm', '-b', '32', '--resample', '22.05', wav, out]);
       } else if (!existsSync(out)) {
         const wav = join(tmp, `${hash}.wav`);
         const single = [...key].length <= 3;
@@ -165,7 +165,7 @@ try {
           piperJobs.push({ text, wav, out, speaker: speakerIndex(piper, text, key), length_scale: single ? 1.25 : 1.05 });
         } else {
           execFileSync(espeak, ['-v', VOICES[lang], '-s', single ? '110' : '135', '-w', wav, text]);
-          execFileSync('lame', ['--quiet', '-m', 'm', '-b', '40', '--resample', '22.05', wav, out]);
+          execFileSync('lame', ['--quiet', '-m', 'm', '-b', '32', '--resample', '22.05', wav, out]);
         }
       }
       const speaker = piper?.speakers?.[speakerIndex(piper, text, key)];
@@ -176,7 +176,7 @@ try {
       writeFileSync(jobsFile, piperJobs.map(({ text, wav, length_scale }) => JSON.stringify({ text, wav, speed: 1 / length_scale })).join('\n') + '\n');
       console.log(`${lang}: ${piperJobs.length} yeni ses sentezleniyor (Nabra)…`);
       execFileSync(join(dirname(piperBin!), 'python'), [join(import.meta.dirname, 'nabra_batch.py'), nabraDir!, jobsFile], { stdio: ['ignore', 'inherit', 'inherit'] });
-      for (const j of piperJobs) execFileSync('lame', ['--quiet', '-m', 'm', '-b', '48', '--resample', '22.05', j.wav, j.out]);
+      for (const j of piperJobs) execFileSync('lame', ['--quiet', '-m', 'm', '-b', '32', '--resample', '22.05', j.wav, j.out]);
     }
     if (piper && piperJobs.length) {
       const jobsFile = join(tmp, `${lang}-jobs.jsonl`);
@@ -184,7 +184,7 @@ try {
       const python = join(dirname(piperBin!), 'python');
       console.log(`${lang}: ${piperJobs.length} yeni ses sentezleniyor…`);
       execFileSync(python, [join(import.meta.dirname, 'piper_batch.py'), piper.path, jobsFile], { stdio: ['ignore', 'ignore', 'inherit'] });
-      for (const j of piperJobs) execFileSync('lame', ['--quiet', '-m', 'm', '-b', '48', '--resample', '22.05', j.wav, j.out]);
+      for (const j of piperJobs) execFileSync('lame', ['--quiet', '-m', 'm', '-b', '32', '--resample', '22.05', j.wav, j.out]);
     }
     const manifest: AudioManifest = {
       kind: 'audio', formatVersion: 1, language: lang, assets,

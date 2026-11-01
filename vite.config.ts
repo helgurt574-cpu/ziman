@@ -77,5 +77,7 @@ export default defineConfig({
     hookTimeout: 30_000,
     // ~7.000 ders ve 6.000 sözlük kaydıyla sözlük ekranı + axe taraması varsayılan V8 yığınını aşıyor
     execArgv: ['--max-old-space-size=8192'],
+    // 30 GB'lık geliştirme bilgisayarı birden çok 8 GB'lık işçiyle dondu (2026-11-01): tek işçi
+    maxWorkers: 1,
   },
 });
