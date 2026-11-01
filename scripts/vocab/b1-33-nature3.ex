@@ -1,0 +1,23 @@
+# tr kelime	tr	en	kmr	ckb	ar	fa
+alev	Mumun alevi rüzgârda titriyordu.	The candle's flame flickered in the wind.	Alava mûmê li ber bayê dilerizî.	بڵێسەی مۆمەکە لە بەر باکەدا دەلەرزی.	كَانَ لَهَبُ الشَّمْعَةِ يَرْتَجِفُ فِي الرِّيحِ.	شعلهٔ شمع در باد می‌لرزید.
+kül	Sobanın külünü bahçeye döktük.	We emptied the ash from the stove into the garden.	Me xweliya sobeyê rijand nav baxçe.	خۆڵەمێشی سۆپاکەمان ڕشتە ناو باخچەکە.	أَفْرَغْنَا رَمَادَ الْمِدْفَأَةِ فِي الْحَدِيقَةِ.	خاکستر بخاری را در باغچه ریختیم.
+buhar	Çaydanlıktan buhar çıkıyor.	Steam is coming out of the teapot.	Hilm ji çaydankê derdikeve.	هەڵم لە قۆرییەکەوە دەردەچێت.	يَخْرُجُ الْبُخَارُ مِنْ إِبْرِيقِ الشَّايِ.	از کتری بخار بیرون می‌آید.
+gaz	Gaz kokusu var, pencereyi aç!	There's a smell of gas; open the window!	Bîhna gazê tê, pencereyê veke!	بۆنی غاز دێت، پەنجەرەکە بکەرەوە!	هُنَاكَ رَائِحَةُ غَازٍ، افْتَحِ النَّافِذَةَ!	بوی گاز می‌آید، پنجره را باز کن!
+sıvı	Uçağa sıvı götüremezsin.	You can't take liquids on the plane.	Tu nikarî şileyan bibî nav balafirê.	ناتوانیت شلە ببەیتە ناو فڕۆکەکە.	لَا يُمْكِنُكَ أَخْذُ السَّوَائِلِ إِلَى الطَّائِرَةِ.	نمی‌توانی مایعات را به هواپیما ببری.
+çamur	Yağmurdan sonra yol çamur oldu.	After the rain the road turned to mud.	Piştî baranê rê bû herî.	دوای باران ڕێگاکە بوو بە قوڕ.	بَعْدَ الْمَطَرِ صَارَ الطَّرِيقُ طِينًا.	بعد از باران جاده پر از گل‌ولای شد.
+kaya	Çocuklar büyük bir kayanın üstüne çıktı.	The children climbed onto a big rock.	Zarok derketin ser zinarekî mezin.	منداڵەکان چوونە سەر تاشەبەردێکی گەورە.	صَعِدَ الْأَطْفَالُ فَوْقَ صَخْرَةٍ كَبِيرَةٍ.	بچه‌ها روی یک صخرهٔ بزرگ رفتند.
+gölge	Ağacın gölgesinde dinlendik.	We rested in the shade of the tree.	Me di bin siya darê de bêhna xwe veda.	لە سێبەری دارەکەدا پشوومان دا.	اسْتَرَحْنَا فِي ظِلِّ الشَّجَرَةِ.	در سایهٔ درخت استراحت کردیم.
+volkan	Bu dağ eski bir volkan.	This mountain is an old volcano.	Ev çiya volkaneke kevn e.	ئەم شاخە بورکانێکی کۆنە.	هَذَا الْجَبَلُ بُرْكَانٌ قَدِيمٌ.	این کوه یک آتشفشان قدیمی است.
+yıldırım	Yıldırım ağaca düştü.	Lightning struck the tree.	Birûsk li darê ket.	هەورەبرووسکە لە دارەکەی دا.	ضَرَبَ الْبَرْقُ الشَّجَرَةَ.	آذرخش به درخت خورد.
+gök gürültüsü	Gök gürültüsünden korktum.	I was frightened by the thunder.	Ez ji gurmîna ewran tirsiyam.	لە هەورەگرمەکە ترسام.	خِفْتُ مِنَ الرَّعْدِ.	از رعد ترسیدم.
+kırağı	Sabah çimenlerin üstünde kırağı vardı.	There was frost on the grass in the morning.	Serê sibê li ser giyayî qirav hebû.	بەیانی زوقم لەسەر گیاکان بوو.	كَانَ هُنَاكَ صَقِيعٌ عَلَى الْعُشْبِ صَبَاحًا.	صبح روی چمن‌ها یخبندان بود.
+heyelan	Heyelan yüzünden yol kapandı.	The road was closed because of a landslide.	Ji ber herifîna axê rê hate girtin.	بەهۆی خلیسکانی زەوییەوە ڕێگاکە داخرا.	أُغْلِقَ الطَّرِيقُ بِسَبَبِ انْهِيَارٍ أَرْضِيٍّ.	به خاطر رانش زمین جاده بسته شد.
+çığ	Dağda çığ tehlikesi var.	There's a danger of avalanches in the mountains.	Li çiyê metirsiya şapeyê heye.	مەترسی ڕنوو لە شاخەکەدا هەیە.	هُنَاكَ خَطَرُ انْهِيَارٍ ثَلْجِيٍّ فِي الْجَبَلِ.	در کوه خطر بهمن هست.
+kasırga	Kasırga evlerin çatılarını uçurdu.	The hurricane blew the roofs off the houses.	Gerdelûlê banên xaniyan firandin.	گەردەلوولەکە سەربانی ماڵەکانی هەڵگرت.	اقْتَلَعَ الْإِعْصَارُ أَسْطُحَ الْبُيُوتِ.	گردباد سقف خانه‌ها را کند.
+dalga	Bugün denizde büyük dalgalar var.	There are big waves on the sea today.	Îro li deryayê pêlên mezin hene.	ئەمڕۆ شەپۆلی گەورە لە دەریادا هەیە.	هُنَاكَ أَمْوَاجٌ كَبِيرَةٌ فِي الْبَحْرِ الْيَوْمَ.	امروز در دریا موج‌های بزرگی هست.
+akıntı	Nehirde akıntı çok güçlü.	The current in the river is very strong.	Herikîna çem pir bi hêz e.	تەوژمی ڕووبارەکە زۆر بەهێزە.	التَّيَّارُ فِي النَّهْرِ قَوِيٌّ جِدًّا.	جریان آب رودخانه خیلی قوی است.
+yarımada	Kırım bir yarımadadır.	Crimea is a peninsula.	Qirim nîvgiravek e.	کریم نیمچەدوورگەیەکە.	الْقِرْمُ شِبْهُ جَزِيرَةٍ.	کریمه یک شبه‌جزیره است.
+ışık	Odada yeterince ışık yok.	There isn't enough light in the room.	Di odeyê de têra xwe ronahî tune.	ڕووناکی پێویست لە ژوورەکەدا نییە.	لَا يُوجَدُ ضَوْءٌ كَافٍ فِي الْغُرْفَةِ.	در اتاق نور کافی نیست.
+petrol	Irak'ta çok petrol var.	There's a lot of oil in Iraq.	Li Iraqê gelek petrol heye.	لە عێراق نەوتێکی زۆر هەیە.	فِي الْعِرَاقِ نِفْطٌ كَثِيرٌ.	در عراق نفت زیادی هست.
+kömür	Eskiden evleri kömürle ısıtırdık.	We used to heat our homes with coal.	Berê me xaniyên xwe bi komirê germ dikirin.	پێشتر ماڵەکانمان بە خەڵوز گەرم دەکردەوە.	كُنَّا نُدَفِّئُ بُيُوتَنَا بِالْفَحْمِ فِي الْمَاضِي.	قبلاً خانه‌هایمان را با زغال‌سنگ گرم می‌کردیم.
+bakır	Annemin bakır bir tenceresi var.	My mother has a copper pot.	Beroşeke sifir a dayika min heye.	دایکم مەنجەڵێکی مسی هەیە.	لِأُمِّي قِدْرٌ مِنَ النُّحَاسِ.	مادرم یک قابلمهٔ مسی دارد.

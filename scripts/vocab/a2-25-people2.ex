@@ -1,0 +1,23 @@
+# tr kelime	tr	en	kmr	ckb	ar	fa
+yetişkin	Bilet yetişkinler için on lira.	Tickets are ten lira for adults.	Bilêt ji bo kesên mezin deh lîre ye.	بلیت بۆ گەورەساڵان دە لیرەیە.	التَّذْكِرَةُ لِلْبَالِغِينَ بِعَشْرِ لِيرَاتٍ.	بلیت برای بزرگسالان ده لیر است.
+kadın	Yan masadaki kadın benim öğretmenim.	The woman at the next table is my teacher.	Jina li ser maseya kêlekê mamosteya min e.	ئەو ئافرەتەی لەسەر مێزی تەنیشتە مامۆستاکەمە.	الْمَرْأَةُ عَلَى الطَّاوِلَةِ الْمُجَاوِرَةِ مُعَلِّمَتِي.	زنی که سر میز کناری است معلم من است.
+erkek	Kapıda uzun boylu bir erkek bekliyor.	A tall man is waiting at the door.	Mêrekî bejindirêj li ber derî li bendê ye.	پیاوێکی باڵابەرز لە بەر دەرگا چاوەڕێ دەکات.	رَجُلٌ طَوِيلٌ يَنْتَظِرُ عِنْدَ الْبَابِ.	مرد قدبلندی دم در منتظر است.
+hanımefendi	Buyurun hanımefendi, oturun.	Here you are, madam, have a seat.	Fermo xanim, rûnin.	فەرموو خاتوو، دابنیشە.	تَفَضَّلِي يَا سَيِّدَةُ، اجْلِسِي.	بفرمایید خانم، بنشینید.
+beyefendi	Beyefendi, biletinizi görebilir miyim?	Sir, may I see your ticket?	Birêz, ez dikarim bilêta we bibînim?	بەڕێز، دەتوانم بلیتەکەت ببینم؟	يَا سَيِّدُ، هَلْ يُمْكِنُنِي رُؤْيَةُ تَذْكِرَتِكَ؟	آقا، می‌توانم بلیتتان را ببینم؟
+kuzen	Kuzenim benimle aynı sınıfta.	My cousin is in the same class as me.	Pismamê min bi min re di heman polê de ye.	ئامۆزاکەم لە هەمان پۆلی مندایە.	ابْنُ عَمِّي فِي صَفِّي نَفْسِهِ.	پسرعمویم با من در یک کلاس است.
+karı koca	Yaşlı karı koca her akşam parkta yürüyor.	The elderly couple walk in the park every evening.	Jin û mêrê pîr her êvar li parkê dimeşin.	ژن و مێردە پیرەکە هەموو ئێوارەیەک لە پارکەکەدا پیاسە دەکەن.	يَمْشِي الزَّوْجَانِ الْمُسِنَّانِ فِي الْحَدِيقَةِ كُلَّ مَسَاءٍ.	زن و شوهر پیر هر عصر در پارک قدم می‌زنند.
+üye	Kütüphaneye üye oldum.	I've become a member of the library.	Ez bûm endamê pirtûkxaneyê.	بووم بە ئەندامی کتێبخانەکە.	أَصْبَحْتُ عُضْوًا فِي الْمَكْتَبَةِ.	عضو کتابخانه شدم.
+sahip	Bu köpeğin sahibi kim?	Who is the owner of this dog?	Xwediyê vî kûçikî kî ye?	خاوەنی ئەم سەگە کێیە؟	مَنْ صَاحِبُ هَذَا الْكَلْبِ؟	صاحب این سگ کیست؟
+patron	Patronum bugün bana izin verdi.	My boss gave me the day off today.	Patronê min îro destûr da min.	خاوەنکارەکەم ئەمڕۆ مۆڵەتی دامێ.	أَعْطَانِي رَئِيسُ الْعَمَلِ إِجَازَةً الْيَوْمَ.	رئیسم امروز به من مرخصی داد.
+kişi	Masa dört kişilik.	The table is for four people.	Mase ji bo çar kesan e.	مێزەکە بۆ چوار کەسە.	الطَّاوِلَةُ لِأَرْبَعَةِ أَشْخَاصٍ.	میز برای چهار نفر است.
+insan	Her insan saygıyı hak eder.	Every human being deserves respect.	Her mirov heqê rêzê ye.	هەموو مرۆڤێک شایەنی ڕێزە.	كُلُّ إِنْسَانٍ يَسْتَحِقُّ الِاحْتِرَامَ.	هر انسانی سزاوار احترام است.
+kral	Kral sarayda yaşıyordu.	The king lived in the palace.	Qral li qesrê dijiya.	پاشاکە لە کۆشکدا دەژیا.	كَانَ الْمَلِكُ يَعِيشُ فِي الْقَصْرِ.	پادشاه در کاخ زندگی می‌کرد.
+kraliçe	Kraliçe halkı selamladı.	The queen greeted the people.	Şahbanûyê silav da gel.	شاژنەکە سڵاوی لە خەڵک کرد.	حَيَّتِ الْمَلِكَةُ الشَّعْبَ.	ملکه به مردم سلام کرد.
+prens	Masalda prens fakir bir kızla evlendi.	In the fairy tale the prince married a poor girl.	Di çîrokê de mîr bi keçeke feqîr re zewicî.	لە چیرۆکەکەدا شازادەکە لەگەڵ کچێکی هەژار هاوسەرگیری کرد.	فِي الْحِكَايَةِ تَزَوَّجَ الْأَمِيرُ فَتَاةً فَقِيرَةً.	در قصه شاهزاده با دختری فقیر ازدواج کرد.
+kaptan	Kaptan gemiyi limana getirdi.	The captain brought the ship into port.	Kaptan keştî anî benderê.	کاپتنەکە کەشتییەکەی هێنایە بەندەرەکە.	أَدْخَلَ الْقُبْطَانُ السَّفِينَةَ إِلَى الْمِينَاءِ.	ناخدا کشتی را به بندر آورد.
+kahraman	Babam benim kahramanım.	My father is my hero.	Bavê min qehremanê min e.	باوکم پاڵەوانی منە.	أَبِي بَطَلِي.	پدرم قهرمان من است.
+düşman	Eski düşmanlar sonunda barıştı.	The old enemies finally made peace.	Dijminên kevn di dawiyê de li hev hatin.	دوژمنە کۆنەکان لە کۆتاییدا ئاشت بوونەوە.	تَصَالَحَ الْأَعْدَاءُ الْقُدَامَى أَخِيرًا.	دشمنان قدیمی سرانجام آشتی کردند.
+bekçi	Gece bekçisi kapıları kontrol etti.	The night guard checked the doors.	Nobedarê şevê derî kontrol kirin.	پاسەوانی شەو دەرگاکانی پشکنی.	تَفَقَّدَ الْحَارِسُ اللَّيْلِيُّ الْأَبْوَابَ.	نگهبان شب درها را بررسی کرد.
+grup	Öğrenciler üç gruba ayrıldı.	The students split into three groups.	Xwendekar bûn sê kom.	قوتابییەکان بوون بە سێ گرووپ.	انْقَسَمَ الطُّلَّابُ إِلَى ثَلَاثِ مَجْمُوعَاتٍ.	دانش‌آموزان به سه گروه تقسیم شدند.
+millet	Her milletin kendi kültürü var.	Every nation has its own culture.	Her neteweyekê çanda xwe heye.	هەر نەتەوەیەک کولتووری خۆی هەیە.	لِكُلِّ أُمَّةٍ ثَقَافَتُهَا الْخَاصَّةُ.	هر ملتی فرهنگ خودش را دارد.
+lider	Takımın lideri çok tecrübeli.	The team's leader is very experienced.	Serokê tîmê pir bi tecrûbe ye.	سەرکردەی تیمەکە زۆر بە ئەزموونە.	قَائِدُ الْفَرِيقِ ذُو خِبْرَةٍ كَبِيرَةٍ.	رهبر تیم خیلی باتجربه است.

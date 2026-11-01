@@ -1,0 +1,23 @@
+# tr kelime	tr	en	kmr	ckb	ar	fa
+iş insanı	Babam başarılı bir iş insanı.	My father is a successful businessman.	Bavê min karsazekî serkeftî ye.	باوکم بازرگانێکی سەرکەوتووە.	أَبِي رَجُلُ أَعْمَالٍ نَاجِحٌ.	پدرم یک تاجر موفق است.
+anlaşma	İki şirket bir anlaşma imzaladı.	The two companies signed an agreement.	Her du şirketan peymanek îmze kir.	هەردوو کۆمپانیاکە ڕێککەوتنێکیان واژۆ کرد.	وَقَّعَتِ الشَّرِكَتَانِ اتِّفَاقًا.	دو شرکت یک توافق امضا کردند.
+maliyet	Yeni binanın maliyeti çok yüksek.	The cost of the new building is very high.	Lêçûna avahiya nû pir zêde ye.	تێچوونی بینا نوێیەکە زۆر بەرزە.	تَكْلِفَةُ الْمَبْنَى الْجَدِيدِ مُرْتَفِعَةٌ جِدًّا.	هزینهٔ ساختمان جدید خیلی بالاست.
+tedarikçi	Tedarikçi malları geç gönderdi.	The supplier sent the goods late.	Dabînker kelûpel dereng şandin.	دابینکەرەکە کاڵاکانی درەنگ نارد.	أَرْسَلَ الْمُوَرِّدُ الْبَضَائِعَ مُتَأَخِّرًا.	تأمین‌کننده کالاها را دیر فرستاد.
+sipariş	İnternetten bir sipariş verdim.	I placed an order online.	Min li ser înternetê sîparîşek da.	داواکارییەکم لە ئینتەرنێتەوە کرد.	قَدَّمْتُ طَلَبِيَّةً عَبْرَ الْإِنْتَرْنِتِ.	یک سفارش اینترنتی دادم.
+marka	Bu marka çok pahalı.	This brand is very expensive.	Ev marke pir biha ye.	ئەم براندە زۆر گرانە.	هَذِهِ الْعَلَامَةُ التِّجَارِيَّةُ غَالِيَةٌ جِدًّا.	این برند خیلی گران است.
+şube	Bankanın köyde de bir şubesi var.	The bank also has a branch in the village.	Şaxeke bankê li gund jî heye.	بانکەکە لە گوندەکەشدا لقێکی هەیە.	لِلْبَنْكِ فَرْعٌ فِي الْقَرْيَةِ أَيْضًا.	بانک در روستا هم یک شعبه دارد.
+üretim	Fabrikada üretim durdu.	Production stopped at the factory.	Hilberîn li fabrîqeyê rawestiya.	بەرهەمهێنان لە کارگەکەدا وەستا.	تَوَقَّفَ الْإِنْتَاجُ فِي الْمَصْنَعِ.	تولید در کارخانه متوقف شد.
+satış	Bu ay satışlar arttı.	Sales went up this month.	Vê mehê firotan zêde bû.	ئەم مانگە فرۆش زیادی کرد.	ارْتَفَعَتِ الْمَبِيعَاتُ هَذَا الشَّهْرَ.	این ماه فروش بالا رفت.
+rakip	Rakip takım çok güçlü.	The rival team is very strong.	Tîma reqîb pir bi hêz e.	تیمی ڕکابەر زۆر بەهێزە.	الْفَرِيقُ الْمُنَافِسُ قَوِيٌّ جِدًّا.	تیم رقیب خیلی قوی است.
+terfi	Ablam işte terfi aldı.	My older sister got a promotion at work.	Xwişka min a mezin li kar bilindbûna pileyê girt.	خوشکە گەورەکەم لە کارەکەیدا پلەی بەرز کرایەوە.	حَصَلَتْ أُخْتِي الْكُبْرَى عَلَى تَرْقِيَةٍ فِي الْعَمَلِ.	خواهر بزرگم در کار ترفیع گرفت.
+istifa	Müdür dün istifasını verdi.	The manager handed in his resignation yesterday.	Rêvebir duh îstifaya xwe da.	بەڕێوەبەرەکە دوێنێ دەستی لەکار کێشایەوە.	قَدَّمَ الْمُدِيرُ اسْتِقَالَتَهُ أَمْسِ.	مدیر دیروز استعفا داد.
+mesai	Mesai saat dokuzda başlıyor.	Working hours start at nine.	Demjimêrên kar saet di nehan de dest pê dikin.	کاتی کار کاتژمێر نۆ دەست پێدەکات.	تَبْدَأُ سَاعَاتُ الْعَمَلِ فِي السَّاعَةِ التَّاسِعَةِ.	ساعت کاری از ساعت نه شروع می‌شود.
+fazla mesai	Bu hafta fazla mesai yaptım.	I worked overtime this week.	Vê hefteyê min karê zêde kir.	ئەم هەفتەیە کاری زیادەم کرد.	قُمْتُ بِعَمَلٍ إِضَافِيٍّ هَذَا الْأُسْبُوعَ.	این هفته اضافه‌کاری کردم.
+stajyer	Şirkete iki yeni stajyer geldi.	Two new interns have joined the company.	Du stajkerên nû hatin şirketê.	دوو ڕاهێنراوی نوێ هاتنە کۆمپانیاکە.	انْضَمَّ مُتَدَرِّبَانِ جَدِيدَانِ إِلَى الشَّرِكَةِ.	دو کارآموز جدید به شرکت آمدند.
+işveren	İşveren maaşları zamanında ödüyor.	The employer pays the salaries on time.	Karder mûçeyan di wextê xwe de dide.	دامەزرێنەرەکە مووچەکان لە کاتی خۆیدا دەدات.	يَدْفَعُ صَاحِبُ الْعَمَلِ الرَّوَاتِبَ فِي مَوْعِدِهَا.	کارفرما حقوق‌ها را به‌موقع پرداخت می‌کند.
+çalışan	Şirketin yüz çalışanı var.	The company has a hundred employees.	Sed xebatkarên şirketê hene.	کۆمپانیاکە سەد کارمەندی هەیە.	لِلشَّرِكَةِ مِئَةُ مُسْتَخْدَمٍ.	شرکت صد کارکن دارد.
+sendika	İşçiler sendikaya üye oldu.	The workers joined the union.	Karker bûn endamên sendîkayê.	کرێکارەکان بوونە ئەندامی سەندیکاکە.	انْضَمَّ الْعُمَّالُ إِلَى النِّقَابَةِ.	کارگرها عضو اتحادیه شدند.
+grev	Öğretmenler bugün grevde.	The teachers are on strike today.	Mamoste îro di grevê de ne.	مامۆستاکان ئەمڕۆ لە مانگرتندان.	الْمُعَلِّمُونَ فِي إِضْرَابٍ الْيَوْمَ.	معلم‌ها امروز اعتصاب کرده‌اند.
+kampanya	Mağazada indirim kampanyası başladı.	A sales campaign has started in the store.	Li firotgehê kampanyaya daxistinê dest pê kir.	کەمپەینی داشکاندن لە فرۆشگاکەدا دەستی پێکرد.	بَدَأَتْ حَمْلَةُ تَخْفِيضَاتٍ فِي الْمَتْجَرِ.	کمپین تخفیف در فروشگاه شروع شد.
+rapor	Raporu cumaya kadar bitirmeliyim.	I have to finish the report by Friday.	Divê ez raporê heta înê biqedînim.	دەبێت ڕاپۆرتەکە تا هەینی تەواو بکەم.	يَجِبُ أَنْ أُنْهِيَ التَّقْرِيرَ قَبْلَ الْجُمُعَةِ.	باید گزارش را تا جمعه تمام کنم.
+departman	Hangi departmanda çalışıyorsun?	Which department do you work in?	Tu di kîjan departmanê de dixebitî?	لە کام بەشدا کار دەکەیت؟	فِي أَيِّ قِسْمٍ تَعْمَلُ؟	در کدام بخش کار می‌کنی؟

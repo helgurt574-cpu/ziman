@@ -1,0 +1,21 @@
+# tr kelime	tr	en	kmr	ckb	ar	fa
+dostluk	Dostluğumuz yirmi yıldır sürüyor.	Our friendship has lasted twenty years.	Dostaniya me bîst sal in dom dike.	هاوڕێیەتیمان بیست ساڵە بەردەوامە.	تَسْتَمِرُّ صَدَاقَتُنَا مُنْذُ عِشْرِينَ عَامًا.	دوستی ما بیست سال است ادامه دارد.
+düşmanlık	İki aile arasındaki düşmanlık bitti.	The hostility between the two families has ended.	Dijminahiya di navbera her du malbatan de qediya.	دوژمنایەتی نێوان هەردوو خێزانەکە کۆتایی هات.	انْتَهَتِ الْعَدَاوَةُ بَيْنَ الْعَائِلَتَيْنِ.	دشمنی بین دو خانواده تمام شد.
+güvenmek	Sana tamamen güveniyorum.	I trust you completely.	Ez bi tevahî bawerî bi te dikim.	بە تەواوی متمانەت پێ دەکەم.	أَثِقُ بِكَ تَمَامًا.	کاملاً به تو اعتماد می‌کنم.
+kandırmak	Satıcı bizi kandırdı.	The seller fooled us.	Firoşkar em xapandin.	فرۆشیارەکە فریوی داین.	خَدَعَنَا الْبَائِعُ.	فروشنده ما را فریب داد.
+yalan söylemek	Bana asla yalan söyleme.	Never lie to me.	Qet derewan li min neke.	هەرگیز درۆم لەگەڵ مەکە.	لَا تَكْذِبْ عَلَيَّ أَبَدًا.	هرگز به من دروغ نگو.
+söz tutmak	O her zaman sözünü tutar.	She always keeps her promise.	Ew her dem soza xwe bi cih tîne.	ئەو هەمیشە بەڵێنەکەی بەجێدەگەیەنێت.	هِيَ تَفِي بِوَعْدِهَا دَائِمًا.	او همیشه به قولش وفا می‌کند.
+küsmek	Kardeşimle iki gündür küsüz.	My brother and I haven't been speaking for two days.	Ez û birayê xwe du roj in xeyidî ne.	من و براکەم دوو ڕۆژە زیزین.	أَنَا وَأَخِي مُتَخَاصِمَانِ مُنْذُ يَوْمَيْنِ.	من و برادرم دو روز است قهریم.
+tartışma	Toplantıda büyük bir tartışma çıktı.	A big argument broke out at the meeting.	Di civînê de nîqaşeke mezin derket.	لە کۆبوونەوەکەدا مشتومڕێکی گەورە ڕوویدا.	نَشَبَ جِدَالٌ كَبِيرٌ فِي الِاجْتِمَاعِ.	در جلسه بحث بزرگی پیش آمد.
+anlaşmazlık	Aralarında küçük bir anlaşmazlık var.	There's a small disagreement between them.	Di navbera wan de nakokiyeke biçûk heye.	ناکۆکییەکی بچووک لە نێوانیاندا هەیە.	بَيْنَهُمَا خِلَافٌ صَغِيرٌ.	بین آن‌ها اختلاف کوچکی هست.
+yardımlaşma	Köyde yardımlaşma çok önemlidir.	Mutual help is very important in the village.	Li gund alîkariya hevdu pir girîng e.	لە گونددا هاوکاری زۆر گرنگە.	التَّعَاوُنُ مُهِمٌّ جِدًّا فِي الْقَرْيَةِ.	در روستا همیاری خیلی مهم است.
+sadakat	Köpekler sadakatleriyle bilinir.	Dogs are known for their loyalty.	Kûçik bi dilsoziya xwe têne naskirin.	سەگەکان بە دڵسۆزییان ناسراون.	تُعْرَفُ الْكِلَابُ بِالْوَفَاءِ.	سگ‌ها به وفاداری معروف‌اند.
+ihanet	Arkadaşının ihaneti onu çok üzdü.	His friend's betrayal upset him a lot.	Xiyaneta hevalê wî ew pir xemgîn kir.	خیانەتی هاوڕێکەی زۆری خەمبار کرد.	أَحْزَنَتْهُ خِيَانَةُ صَدِيقِهِ كَثِيرًا.	خیانت دوستش او را خیلی ناراحت کرد.
+evlilik teklifi	Restoranda evlilik teklifi etti.	He proposed at the restaurant.	Wî li xwaringehê pêşniyara zewacê kir.	لە ڕێستۆرانتەکەدا داوای هاوسەرگیری کرد.	قَدَّمَ طَلَبَ الزَّوَاجِ فِي الْمَطْعَمِ.	در رستوران خواستگاری کرد.
+ayrılık	Ayrılık herkes için zordur.	Parting is hard for everyone.	Veqetîn ji bo her kesî zehmet e.	جیابوونەوە بۆ هەمووان قورسە.	الْفِرَاقُ صَعْبٌ عَلَى الْجَمِيعِ.	جدایی برای همه سخت است.
+dedikodu	Dedikodu yapmayı sevmem.	I don't like gossiping.	Ez ji gotegotê hez nakim.	حەزم لە قسەی پاشملە نییە.	لَا أُحِبُّ النَّمِيمَةَ.	غیبت کردن را دوست ندارم.
+kırılmak	Sözlerine çok kırıldım.	I was very hurt by your words.	Dilê min ji gotinên te pir şikest.	دڵم زۆر بە قسەکانت شکا.	تَأَذَّيْتُ كَثِيرًا مِنْ كَلَامِكَ.	از حرف‌هایت خیلی دلخور شدم.
+gönül almak	Annemin gönlünü almak için çiçek aldım.	I bought flowers to make it up to my mother.	Min ji bo ku dilê dayika xwe xweş bikim kulîlk kirîn.	بۆ دڵدانەوەی دایکم گوڵم کڕی.	اشْتَرَيْتُ زُهُورًا لِأَسْتَرْضِيَ أُمِّي.	برای دلجویی از مادرم گل خریدم.
+özür dilemek	Hatasını anlayıp özür diledi.	He realised his mistake and apologised.	Wî şaşiya xwe fêm kir û lêborîn xwest.	هەڵەکەی تێگەیشت و داوای لێبوردنی کرد.	فَهِمَ خَطَأَهُ وَاعْتَذَرَ.	اشتباهش را فهمید و عذرخواهی کرد.
+kıskanmak	Küçük kardeşi bebeği kıskanıyor.	Her little brother is jealous of the baby.	Birayê wê yê biçûk çavnebariyê li pitikê dike.	برا بچووکەکەی ئیرەیی بە کۆرپەکە دەبات.	يَغَارُ أَخُوهَا الصَّغِيرُ مِنَ الرَّضِيعِ.	برادر کوچکش به نوزاد حسادت می‌کند.
+nişan	Nişanları geçen hafta yapıldı.	Their engagement party was last week.	Nîşana wan hefteya borî hat kirin.	دەستگیرانییەکەیان هەفتەی ڕابردوو کرا.	أُقِيمَتْ خُطُوبَتُهُمَا الْأُسْبُوعَ الْمَاضِيَ.	مراسم نامزدی‌شان هفتهٔ پیش برگزار شد.

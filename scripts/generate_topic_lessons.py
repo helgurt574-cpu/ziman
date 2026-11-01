@@ -151,22 +151,24 @@ def load_topics():
                 if raw.strip() and not raw.startswith('#'):
                     tg, sr, text = raw.split('\t', 2)
                     rules.setdefault((tg, sr), []).append(text.strip())
-        # İsteğe bağlı kelime başına örnek cümle: <dosya>.ex — "tr kelime<TAB>tr<TAB>en<TAB>kmr<TAB>ckb<TAB>ar<TAB>fa"
-        ex = {}
-        ef = f.with_suffix('.ex')
-        if ef.exists():
-            for raw in ef.read_text(encoding='utf-8').splitlines():
-                if raw.strip() and not raw.startswith('#'):
-                    cells = [c.strip() for c in raw.split('\t')]
-                    if len(cells) != 7 or not all(cells):
-                        raise SystemExit(f'{ef.name}: 7 sütun gerekli: {raw}')
-                    ex[cells[0]] = dict(zip(LANGS_EX, cells[1:]))
-            keys = {r['tr'] for r in rows}
-            bad = [k for k in ex if k not in keys]
-            if bad:
-                raise SystemExit(f'{ef.name}: listede olmayan kelime: {bad}')
-        for r in rows:
-            r['_ex'] = ex.get(r['tr'])
+        # İsteğe bağlı kelime başına örnek cümle: <dosya>.ex — "tr kelime<TAB>tr<TAB>en<TAB>kmr<TAB>ckb<TAB>ar<TAB>fa";
+        # <dosya>.ex2 aynı biçimde ikinci örnek (sık kelimeler için)
+        keys = {r['tr'] for r in rows}
+        for suffix, field in (('.ex', '_ex'), ('.ex2', '_ex2')):
+            ex = {}
+            ef = f.with_suffix(suffix)
+            if ef.exists():
+                for raw in ef.read_text(encoding='utf-8').splitlines():
+                    if raw.strip() and not raw.startswith('#'):
+                        cells = [c.strip() for c in raw.split('\t')]
+                        if len(cells) != 7 or not all(cells):
+                            raise SystemExit(f'{ef.name}: 7 sütun gerekli: {raw}')
+                        ex[cells[0]] = dict(zip(LANGS_EX, cells[1:]))
+                bad = [k for k in ex if k not in keys]
+                if bad:
+                    raise SystemExit(f'{ef.name}: listede olmayan kelime: {bad}')
+            for r in rows:
+                r[field] = ex.get(r['tr'])
         topics.append({'file': f.stem, 'id': meta['topic'], 'rules': rules, 'level': meta.get('level', 'A1'), 'icon': meta.get('icon', '📚'),
                        'title': meta['title'], 'title_l': meta['title_l'], 'rows': rows, 'sentences': sents})
     return topics
@@ -235,9 +237,9 @@ def build_lexicons(topics):
                         entry['tags'].append(tag)
                 if row.get('img') and not entry.get('image'):
                     entry['image'] = row['img']
-                x = row.get('_ex')
-                if x and not any(e.get('text') == x[l] for e in entry.setdefault('examples', [])):
-                    entry['examples'].append({'text': x[l], 'translations': {o: x[o] for o in LANGS if o != l}})
+                for x in (row.get('_ex'), row.get('_ex2')):
+                    if x and not any(e.get('text') == x[l] for e in entry.setdefault('examples', [])):
+                        entry['examples'].append({'text': x[l], 'translations': {o: x[o] for o in LANGS if o != l}})
                 resolved[(t['id'], i, l)] = entry
     for l in LANGS:
         (ROOT / f'content/lexicon/{l}.json').write_text(json.dumps(lex[l], ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
@@ -273,6 +275,10 @@ ANCHOR = {
     'morefood': 'a0.u4', 'sports': 'a1.u8', 'body2': 'a1.u4', 'accessories': 'a1.u10', 'tools': 'a1.u9',
     'animals2': 'a0.u3', 'plants': 'a1.u5', 'character': 'b1.u24', 'emotions2': 'b1.u5', 'arts': 'b1.u27',
     'migration': 'b1.u7', 'timewords': 'b1.u13', 'adverbs': 'b1.u4', 'verbs2': 'b1.u4', 'adjectives2': 'b1.u4',
+    'people2': 'a1.u6', 'home2': 'a1.u9', 'verbs3': 'a1.u8', 'senses': 'a1.u4', 'history': 'b1.u25',
+    'abstract2': 'b1.u4', 'adjectives3': 'b1.u24', 'verbs4': 'b1.u18', 'phrases': 'a1.u1', 'shops': 'a1.u3',
+    'fun': 'a1.u12', 'music': 'a1.u8', 'traditions': 'b1.u25', 'transport2': 'a1.u7', 'nature3': 'b1.u11',
+    'business': 'b1.u28', 'food3': 'a0.u4', 'linkers': 'b1.u18', 'city2': 'a1.u3', 'relations': 'b1.u24',
 }
 
 
@@ -417,7 +423,7 @@ def make_lesson(cid, src, tgt, t, lid, n, nlessons, chunk, all_items, sentences,
         sections.append({'id': 'sentences', 'type': 'sentences', 'slot': 'sentences', 'title': L(fmt('sentences')),
                          'sentences': [{'id': f'{tag}.s{i}', 'lang': tgt, 'segments': [{'text': s[tgt]}], 'translations': L(s[src])}
                                        for i, s in enumerate(sentences)]})
-    wex = [(it, it[1]['_ex']) for it in words if it[1].get('_ex')]
+    wex = [(it, it[1][k]) for it in words for k in ('_ex', '_ex2') if it[1].get(k)]
     if wex:
         sections.append({'id': 'word-sentences', 'type': 'sentences', 'slot': 'sentences', 'title': L(fmt('wordsent')),
                          'sentences': [{'id': f'{tag}.w{i}', 'lang': tgt, 'segments': [{'text': x[tgt]}], 'translations': L(x[src])}
