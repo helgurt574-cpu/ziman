@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { Link, useNavigate } from 'react-router-dom';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useApp } from '../../state/AppContext';
+import type { CkbScript } from '../ckbScript';
 import { db } from '../../db/db';
 import { deleteProfile, saveSetting, unenroll, updateProfile } from '../../db/repo';
 import { exportBackup, parseBackup, restoreBackup } from '../../db/backup';
@@ -154,8 +155,8 @@ export function SettingsPage() {
         </label>
         <label className="check"><input type="checkbox" checked={settings.reduceMotion} onChange={(e) => setSetting('reduceMotion', e.target.checked)} /> {t('settings.reduceMotion')}</label>
         <label className="field"><span>{t('settings.ckbScript.label')}</span>
-          <select className="text-input" value={settings.ckbScript} onChange={(e) => setSetting('ckbScript', e.target.value as 'both')}>
-            {(['both', 'latin', 'arab'] as const).map((x) => <option key={x} value={x}>{t(`settings.ckbScript.${x}`)}</option>)}
+          <select className="text-input" value={settings.ckbScript} onChange={(e) => setSetting('ckbScript', e.target.value as CkbScript)}>
+            {(['arabLatin', 'both', 'latin', 'arab'] as const).map((x) => <option key={x} value={x}>{t(`settings.ckbScript.${x}`)}</option>)}
           </select>
         </label>
         <p className="small muted">{t('settings.ckbScript.help')}</p>

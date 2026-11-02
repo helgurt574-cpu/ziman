@@ -5,7 +5,7 @@ import { directionOf } from '../../lib/text';
 import { useAudioVersion, useLText } from '../hooks';
 import type { LText } from '../../content/schema';
 import { arabicLetterCount, ckbSentenceCase, ckbToLatin, hasArabicScript } from '../../lib/ckbLatin';
-import { isCkb, useCkbEmbed, useCkbScript } from '../ckbScript';
+import { isCkb, useCkbEmbed, useCkbScript, type CkbScript } from '../ckbScript';
 
 /** Arap harfli kelime dizisi (aralarındaki boşluk ve Arap noktalamasıyla birlikte). */
 const CKB_RUN = /([ؠ-ْٮ-ۓە-ۥۮ-ۯۺ-ۿ‌]+(?:[\s،؛؟]+[ؠ-ْٮ-ۓە-ۥۮ-ۯۺ-ۿ‌]+)*[؟]?)/;
@@ -13,21 +13,21 @@ const CKB_RUN = /([ؠ-ْٮ-ۓە-ۥۮ-ۯۺ-ۿ‌]+(?:[\s،؛؟]+[ؠ-ْٮ-ۓە-ۥ�
 const BLOCK_TAGS = new Set(['p', 'div', 'li', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'figcaption', 'blockquote']);
 
 /** Belirli dildeki metin: doğru `lang`, `dir` ve yazı tipi sınıfıyla.
- *  Soranî: ayara göre Latin harfle öne, Arap harfli yazım altta küçük (ya da yalnız biri). */
+ *  Soranî: ayara göre Arap harfli yazım önde ve Latin okunuş altta küçük (varsayılan), tersi ya da yalnız biri. */
 export function Txt({ text, lang, as: As = 'span', className = '' }: { text: string; lang: string; as?: ElementType; className?: string }) {
   const ckbScript = useCkbScript();
   const ckbEmbed = useCkbEmbed();
   if (isCkb(lang) && ckbScript !== 'arab' && hasArabicScript(text)) {
-    return <CkbDual text={text} as={As} className={className} latinOnly={ckbScript === 'latin'} />;
+    return <CkbDual text={text} as={As} className={className} mode={ckbScript} />;
   }
   const dir = directionOf(lang);
   if (ckbEmbed && ckbScript !== 'arab' && dir === 'ltr' && hasArabicScript(text)) {
-    // Türkçe/İngilizce … açıklamanın içindeki Soranî parçalar: Latin üstte, Arap harfli altta
+    // Türkçe/İngilizce … açıklamanın içindeki Soranî parçalar iki yazıyla
     const parts = text.split(CKB_RUN);
     return (
       <As lang={lang === 'und' ? undefined : lang} dir={dir} className={className || undefined}>
         {parts.map((p, i) => (i % 2 === 1
-          ? <CkbDual key={i} text={p} latinOnly={ckbScript === 'latin'} />
+          ? <CkbDual key={i} text={p} mode={ckbScript} />
           : p))}
       </As>
     );
@@ -36,15 +36,32 @@ export function Txt({ text, lang, as: As = 'span', className = '' }: { text: str
   return <As lang={lang === 'und' ? undefined : lang} dir={dir} className={`${script} ${className}`.trim()}>{text}</As>;
 }
 
-/** Soranî: Latin harfli yazım üstte; Arap harfli asıl yazım altta küçük (satır içinde ruby ile). */
-export function CkbDual({ text, as: As = 'span', className = '', latinOnly = false }: { text: string; as?: ElementType; className?: string; latinOnly?: boolean }) {
+/** Soranî iki yazıyla: biri önde, öteki altta küçük (satır içinde ruby ile).
+ *  arabLatin: Arap harfli asıl yazım önde, Latin okunuş altta; both: Latin önde, Arap harfli altta. */
+export function CkbDual({ text, as: As = 'span', className = '', mode = 'arabLatin' }: { text: string; as?: ElementType; className?: string; mode?: Exclude<CkbScript, 'arab'> }) {
   const latin = ckbSentenceCase(ckbToLatin(text));
   // Hiçbir kelime çevrilmediyse (tamamı Arapça/Farsça alıntı) metni bir kez, olduğu gibi göster
   if (arabicLetterCount(latin) === arabicLetterCount(text)) {
     return <As lang="ar" dir="rtl" className={`script-arab ${className}`.trim()}>{text}</As>;
   }
-  if (latinOnly) return <As lang="ckb-Latn" dir="ltr" className={className} title={text}>{latin}</As>;
-  if (typeof As === 'string' && BLOCK_TAGS.has(As)) {
+  if (mode === 'latin') return <As lang="ckb-Latn" dir="ltr" className={className} title={text}>{latin}</As>;
+  const block = typeof As === 'string' && BLOCK_TAGS.has(As);
+  if (mode === 'arabLatin') {
+    if (block) {
+      return (
+        <As lang="ckb" dir="rtl" className={`ckb-dual-block script-arab ${className}`.trim()}>
+          <span className="ckb-arab-main">{text}</span>
+          <span className="ckb-latin-sub" lang="ckb-Latn" dir="ltr">{latin}</span>
+        </As>
+      );
+    }
+    return (
+      <As className={`ckb-dual ${className}`.trim()} dir="rtl">
+        <ruby className="script-arab" lang="ckb" dir="rtl">{text}<rt lang="ckb-Latn" dir="ltr">{latin}</rt></ruby>
+      </As>
+    );
+  }
+  if (block) {
     return (
       <As lang="ckb-Latn" dir="ltr" className={`ckb-dual-block ${className}`.trim()}>
         <span className="ckb-latin">{latin}</span>

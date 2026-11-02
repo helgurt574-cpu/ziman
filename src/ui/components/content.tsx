@@ -7,7 +7,7 @@ import { addWordToReview } from '../../db/repo';
 import { db } from '../../db/db';
 import { AudioButton, LBlock, Txt } from './common';
 import { ckbToLatin, isSentence, upperFirst } from '../../lib/ckbLatin';
-import { isCkb, useCkbScript } from '../ckbScript';
+import { ckbLatinPrimary, isCkb, useCkbScript } from '../ckbScript';
 import { useLText } from '../hooks';
 import type { AlphabetCharacter, GrammarTopic, Language, LText, Sentence, VocabularyEntry } from '../../content/schema';
 
@@ -166,7 +166,7 @@ export function SentenceView({ sentence, showLegend = false }: { sentence: Sente
   const lit = sentence.literal ? resolve(sentence.literal) : undefined;
   const roles = [...new Set(sentence.segments.map((s) => s.role).filter(Boolean))];
   const ckbScript = useCkbScript();
-  const latin = isCkb(sentence.lang) && ckbScript !== 'arab';
+  const latin = isCkb(sentence.lang) && ckbLatinPrimary(ckbScript);
   const lang = latin ? 'ckb-Latn' : sentence.lang;
   const dir = latin ? 'ltr' : directionOf(sentence.lang);
   return (
@@ -181,6 +181,7 @@ export function SentenceView({ sentence, showLegend = false }: { sentence: Sente
             </bdi>
           </p>
           {latin && ckbScript === 'both' && <p className="sentence-arab script-arab small muted" lang="ckb" dir="rtl">{text}</p>}
+          {isCkb(sentence.lang) && ckbScript === 'arabLatin' && <p className="sentence-latin small muted" lang="ckb-Latn" dir="ltr">{isSentence(text) ? upperFirst(ckbToLatin(text)) : ckbToLatin(text)}</p>}
         </div>
         <AudioButton text={text} lang={sentence.lang} slowToggle />
       </div>

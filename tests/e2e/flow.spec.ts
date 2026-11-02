@@ -47,12 +47,14 @@ test('Kurmancî ve Soranî farklı yazı sistemleriyle doğru görüntülenir', 
   expect(await page.evaluate(() => document.fonts.check('32px "Noto Sans Arabic"', 'ڕۆژ'))).toBe(true);
   await expect(page.locator('.letter-card')).toHaveCount(33);
 
-  // Derslerde Soranî Latin harfle öne, Arap harfli yazım altta (kullanıcı kararı)
+  // Derslerde Soranî Arap harfli asıl yazımla önde, Latin okunuş altta (kullanıcı kararı, 2026-11-02)
   await page.goto('/#/lesson/tr-ckb.a1.u7.l1');
   const dual = page.locator('.ckb-dual').first();
   await expect(dual).toBeVisible();
-  await expect(dual.locator('rt')).toHaveAttribute('dir', 'rtl');
-  expect(await dual.locator('ruby').evaluate((e) => e.firstChild?.textContent ?? '')).toMatch(/^[\p{Script=Latin}\s.,?!:]+$/u);
+  await expect(dual.locator('ruby')).toHaveAttribute('dir', 'rtl');
+  await expect(dual.locator('rt')).toHaveAttribute('dir', 'ltr');
+  expect(await dual.locator('ruby').evaluate((e) => e.firstChild?.textContent ?? '')).toMatch(/^[\p{Script=Arabic}\s.,?!:،؟]+$/u);
+  expect(await dual.locator('rt').textContent()).toMatch(/^[\p{Script=Latin}\s.,?!:]+$/u);
 
   await page.goto('/#/alphabet/kmr');
   const kmr = page.locator('.letter-glyph').first();

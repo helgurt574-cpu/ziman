@@ -160,7 +160,7 @@ const en: Messages = {
     profile: 'Profile', uiLanguage: 'Interface language', nativeLanguage: 'Language I know (explanations)', extraExplanation: 'Extra explanation language (optional)', none: 'None',
     myCourses: 'My courses', addCourse: 'Add a course', unenroll: 'Leave course', confirmUnenroll: 'Leave this course? Your progress is kept.',
     profiles: 'Learner profiles', active: 'active', switch: 'Switch', newProfile: 'New profile', confirmDeleteProfile: 'Delete profile "{{name}}" and all its progress?',
-    ckbScript: { label: 'Sorani script', both: 'Latin letters, Arabic script below', latin: 'Latin letters only', arab: 'Arabic script only', help: 'The Latin spelling is generated automatically from the Arabic script; the unwritten short "i" is inferred, so it may occasionally be wrong.' }, appearance: 'Appearance', theme: 'Theme', themes: { system: 'System', light: 'Light', dark: 'Dark' }, fontSize: 'Text size', reduceMotion: 'Reduce motion',
+    ckbScript: { label: 'Sorani script', arabLatin: 'Arabic script, Latin reading below', both: 'Latin letters, Arabic script below', latin: 'Latin letters only', arab: 'Arabic script only', help: 'The Latin spelling is generated automatically from the Arabic script; the unwritten short "i" is inferred, so it may occasionally be wrong.' }, appearance: 'Appearance', theme: 'Theme', themes: { system: 'System', light: 'Light', dark: 'Dark' }, fontSize: 'Text size', reduceMotion: 'Reduce motion',
     motivation: 'Motivation', gamification: 'Show points, badges and daily goal', streaks: 'Show streak counter', dailyGoal: 'Daily exercise goal',
     noNotifications: 'The app never sends notifications.',
     audio: 'Audio', syntheticAudio: 'Use synthetic voices (Piper, eSpeak and offline device TTS)',

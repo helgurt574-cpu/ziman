@@ -14,11 +14,16 @@ function exercisesById(lesson: Lesson) {
   return m;
 }
 
-/** Düğmedeki asıl metin: Soranî Latin + Arap harfli gösterimde asıl yazım alttaki (rt / .ckb-arab) metindir. */
+/** Düğmedeki asıl (Arap harfli) metin: Soranî iki yazıyla gösterilir; Latin okunuş (ruby'de rt ya da
+ *  ruby tabanı, blokta .ckb-latin / .ckb-latin-sub) çıkarılır. */
 function originalText(b: Element) {
   const c = b.cloneNode(true) as Element;
-  c.querySelectorAll('ruby').forEach((r) => r.replaceWith(r.querySelector('rt')?.textContent ?? ''));
-  c.querySelectorAll('.ckb-latin').forEach((x) => x.remove());
+  c.querySelectorAll('ruby').forEach((r) => {
+    const rt = r.querySelector('rt');
+    if (rt?.getAttribute('lang') === 'ckb-Latn') { rt.remove(); r.replaceWith(r.textContent ?? ''); }
+    else r.replaceWith(rt?.textContent ?? '');
+  });
+  c.querySelectorAll('.ckb-latin, .ckb-latin-sub').forEach((x) => x.remove());
   return (c.textContent ?? '').trim();
 }
 

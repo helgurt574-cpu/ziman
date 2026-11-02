@@ -1,9 +1,14 @@
 import { createContext, useContext } from 'react';
 
-export type CkbScript = 'both' | 'latin' | 'arab';
+/** arabLatin: Arap harfli asıl yazım önde, Latin okunuş altta küçük (varsayılan; Soranî resmi olarak
+ *  Arap harfleriyle yazılır). both: Latin önde, Arap harfli altta. latin / arab: yalnız biri. */
+export type CkbScript = 'arabLatin' | 'both' | 'latin' | 'arab';
 
-/** Soranî metinlerin hangi yazıyla gösterileceği (ayarlardan; sağlayıcı yoksa Latin + Arap). */
-export const CkbScriptContext = createContext<CkbScript>('both');
+/** Soranî metinlerin hangi yazıyla gösterileceği (ayarlardan; sağlayıcı yoksa Arap + Latin). */
+export const CkbScriptContext = createContext<CkbScript>('arabLatin');
+
+/** Soranî metin Latin harfle mi öne çıkıyor (soldan sağa yazılıyor)? */
+export const ckbLatinPrimary = (s: CkbScript) => s === 'both' || s === 'latin';
 
 export const useCkbScript = () => useContext(CkbScriptContext);
 

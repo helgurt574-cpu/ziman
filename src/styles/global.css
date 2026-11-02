@@ -174,7 +174,8 @@ a { color: var(--primary); }
 .lang-endonym { font-size: 1.15rem; font-weight: 700; }
 .lang-btn .ckb-dual-block, .pair-btn .ckb-dual-block { text-align: center; }
 .lang-btn .ckb-dual-block .ckb-arab, .pair-btn .ckb-dual-block .ckb-arab { text-align: center; }
-.lang-endonym .ckb-latin::first-letter { text-transform: uppercase; }
+.lang-btn .ckb-dual-block .ckb-latin-sub, .pair-btn .ckb-dual-block .ckb-latin-sub { text-align: center; }
+.lang-endonym .ckb-latin::first-letter, .lang-endonym .ckb-latin-sub::first-letter { text-transform: uppercase; }
 .pair-list { list-style: none; padding: 0; display: grid; gap: 0.5rem; }
 .pair-btn { inline-size: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; cursor: pointer; font: inherit; color: var(--text); text-align: start; margin: 0; }
 
@@ -363,9 +364,15 @@ a { color: var(--primary); }
 .coverage .progress { max-inline-size: 16rem; }
 
 /* Soranî: Latin üstte, Arap harfli yazım altta küçük */
+.ckb-dual { unicode-bidi: isolate; }
 .ckb-dual ruby { ruby-position: under; ruby-align: center; }
 .ckb-dual rt { font-size: 0.72em; line-height: 1.2; color: var(--muted); font-weight: normal; }
 .ckb-dual-block { display: block; }
 .ckb-dual-block .ckb-latin { display: block; }
 .ckb-dual-block .ckb-arab { display: block; font-size: 0.8em; color: var(--muted); text-align: end; margin-top: 0.15em; }
 .sentence-arab { margin: 0.1rem 0 0; }
+/* Varsayılan Soranî görünümü: Arap harfli asıl yazım önde, Latin okunuş altta küçük */
+.ckb-dual-block .ckb-arab-main { display: block; }
+.ckb-dual-block .ckb-latin-sub { display: block; font-size: 0.72em; color: var(--muted); text-align: end; margin-top: 0.15em; }
+.ckb-latin-sub, .ckb-dual rt[lang='ckb-Latn'] { font-family: var(--font-latin); }
+.sentence-latin { margin: 0.1rem 0 0; }

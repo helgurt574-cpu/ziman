@@ -2,6 +2,7 @@
 import { db, type AttemptRecord, type Enrollment, type LearnerProfile, type LessonProgress, type ReviewCard } from './db';
 import { sm2, type Grade } from '../lib/srs';
 import type { Lesson, Skill } from '../content/schema';
+import type { CkbScript } from '../ui/ckbScript';
 
 export const newId = () =>
   (globalThis.crypto?.randomUUID?.() ?? `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`);
@@ -19,8 +20,9 @@ export interface AppSettings {
   reduceMotion: boolean;
   /** İnceleme modu: bütün hazır dersler kilitsiz açılır (öğretmen/uzman incelemesi için). */
   unlockAll: boolean;
-  /** Soranî yazısı: Latin önde + Arap harfli altta (varsayılan), yalnız Latin ya da yalnız Arap harfli. */
-  ckbScript: 'both' | 'latin' | 'arab';
+  /** Soranî yazısı: Arap harfli önde + Latin okunuş altta (varsayılan), Latin önde + Arap harfli altta,
+   *  yalnız Latin ya da yalnız Arap harfli. */
+  ckbScript: CkbScript;
 }
 
 export const DEFAULT_SETTINGS: AppSettings = {
@@ -28,8 +30,9 @@ export const DEFAULT_SETTINGS: AppSettings = {
   syntheticAudio: true, reduceMotion: false,
   // İçerik inceleme aşamasında kilitler kapalı (proje sahibinin isteği, 2026-10-27)
   unlockAll: true,
-  // Soranî Latin harfle öne, Arap harfli altta (proje sahibinin isteği, 2026-10-28)
-  ckbScript: 'both',
+  // Soranî Arap harfli asıl yazımla önde, Latin okunuş altta (proje sahibinin isteği, 2026-11-02;
+  // önceki karar 2026-10-28: Latin önde)
+  ckbScript: 'arabLatin',
 };
 
 export async function loadSettings(): Promise<AppSettings> {

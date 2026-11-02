@@ -8,7 +8,7 @@ import { useTranslation } from 'react-i18next';
 import { useApp } from '../../state/AppContext';
 import { checkTypedAnswer, directionOf, sequenceEquals, shuffle } from '../../lib/text';
 import { AudioButton, LBlock, LetterKeys, Notice, Txt } from '../components/common';
-import { isCkb, useCkbScript } from '../ckbScript';
+import { ckbLatinPrimary, isCkb, useCkbScript } from '../ckbScript';
 
 /** Soranî Latin yazımında standart klavyede olmayan harfler (Arap harfiyle yazmak da kabul edilir). */
 const CKB_LATIN_KEYS = ['ê', 'î', 'û', 'ç', 'ş', 'ř', 'ł', 'ḧ', 'ẍ'];
@@ -172,7 +172,7 @@ function Build({ exercise, locked, onChecked }: Props<Extract<Exercise, { type: 
   const [picked, setPicked] = useState<number[]>([]);
   const sep = exercise.unit === 'words' ? ' ' : '';
   const ckbScript = useCkbScript();
-  const dir = isCkb(exercise.lang) && ckbScript !== 'arab' ? 'ltr' : directionOf(exercise.lang);
+  const dir = isCkb(exercise.lang) && ckbLatinPrimary(ckbScript) ? 'ltr' : directionOf(exercise.lang);
   const built = picked.map((i) => exercise.tiles[i]);
   const joined = built.join(sep);
   const check = () => {
@@ -211,7 +211,7 @@ function TypeAnswer({ exercise, locked, onChecked }: Props<Extract<Exercise, { t
   const input = useRef<HTMLInputElement>(null);
   const baseLang = exercise.lang.split('-')[0];
   const ckbScript = useCkbScript();
-  const ckbLatin = isCkb(exercise.lang) && ckbScript !== 'arab';
+  const ckbLatin = isCkb(exercise.lang) && ckbLatinPrimary(ckbScript);
   const dir = ckbLatin ? 'auto' : directionOf(exercise.lang);
   const keys = ckbLatin ? CKB_LATIN_KEYS : exercise.keyboard;
   if (exercise.mode === 'dictation' && exercise.audio && !audio.canPlay(exercise.audio.text, exercise.audio.lang)) {

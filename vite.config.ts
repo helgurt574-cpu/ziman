@@ -10,6 +10,13 @@ export default defineConfig({
   // Ders içerikleri pakete gömülü olduğu için ana paket büyüktür; bilinçli bir tercih.
   // İçerik JSON'u JSON.parse("…") olarak gömülür (büyük nesne değişmezinden çok daha hızlı ayrıştırılır)
   json: { stringify: true },
+  // Derleme klasörleri ve sesler (on binlerce dosya) izlenmez: aksi halde dosya izleme sınırı dolar
+  // ve geliştirme sunucusu değişiklikleri görmez.
+  server: {
+    watch: {
+      ignored: ['**/src-tauri/target/**', '**/android/**', '**/dist*/**', '**/release/**', '**/packaging/**', '**/public/audio/**'],
+    },
+  },
   build: {
     chunkSizeWarningLimit: 1500,
     rollupOptions: {

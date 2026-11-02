@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { CkbEmbedContext, isCkb, useCkbEmbed, useCkbScript } from '../ckbScript';
+import { CkbEmbedContext, ckbLatinPrimary, isCkb, useCkbEmbed, useCkbScript } from '../ckbScript';
 import { ckbToLatin } from '../../lib/ckbLatin';
 import { useApp, useCourseLessons } from '../../state/AppContext';
 import { completeLesson, enroll, recordAttempt } from '../../db/repo';
@@ -96,10 +96,10 @@ function LessonRun({ lesson }: { lesson: Lesson }) {
   const label = (s: Step) => resolve(s.kind === 'intro' ? lesson.title : s.section.title);
   const ckbScript = useCkbScript();
   const ckbEmbed = useCkbEmbed();
-  // Açılır listede ruby gösterilemez: Soranî parçalar yalnız Latin harfle
+  // Açılır listede ruby gösterilemez: Soranî parçalar yalnız öndeki yazıyla
   const plainLabel = (s: Step) => {
     const l = label(s);
-    return ckbScript !== 'arab' && (isCkb(l.lang) || ckbEmbed) ? ckbToLatin(l.text) : l.text;
+    return ckbLatinPrimary(ckbScript) && (isCkb(l.lang) || ckbEmbed) ? ckbToLatin(l.text) : l.text;
   };
 
   const go = (i: number) => {
@@ -172,7 +172,7 @@ function LessonRun({ lesson }: { lesson: Lesson }) {
           {step.kind === 'exercise' && step.retry ? `↻ ${t('lesson.retry')} · ` : ''}
           {step.kind !== 'intro' && t(`slots.${step.section.slot}`)}
         </div>
-        <h1 id="step-title" ref={headingRef} tabIndex={-1} lang={label(step).lang} dir={isCkb(label(step).lang) && ckbScript !== 'arab' ? 'ltr' : directionOf(label(step).lang)}><Txt text={label(step).text} lang={label(step).lang} /></h1>
+        <h1 id="step-title" ref={headingRef} tabIndex={-1} lang={label(step).lang} dir={isCkb(label(step).lang) && ckbLatinPrimary(ckbScript) ? 'ltr' : directionOf(label(step).lang)}><Txt text={label(step).text} lang={label(step).lang} /></h1>
 
         {step.kind === 'intro' && <LessonIntro lesson={lesson} />}
         {step.kind === 'section' && <SectionView section={step.section} course={course} />}
