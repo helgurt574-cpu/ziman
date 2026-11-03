@@ -6,6 +6,7 @@ import { useAudioVersion, useLText } from '../hooks';
 import type { LText } from '../../content/schema';
 import { arabicLetterCount, ckbSentenceCase, ckbToLatin, hasArabicScript } from '../../lib/ckbLatin';
 import { isCkb, useCkbEmbed, useCkbScript, type CkbScript } from '../ckbScript';
+import { startWavRecording, wavRecordingSupported, type WavRecording } from '../../audio/wavRecorder';
 
 /** Arap harfli kelime dizisi (aralarındaki boşluk ve Arap noktalamasıyla birlikte). */
 const CKB_RUN = /([ؠ-ْٮ-ۓە-ۥۮ-ۯۺ-ۿ‌]+(?:[\s،؛؟]+[ؠ-ْٮ-ۓە-ۥۮ-ۯۺ-ۿ‌]+)*[؟]?)/;
@@ -164,41 +165,60 @@ export function LetterKeys({ keys, onKey, lang }: { keys: string[]; onKey: (k: s
  */
 export function Recorder() {
   const { t } = useTranslation();
-  const [state, setState] = useState<'idle' | 'recording' | 'ready' | 'unsupported' | 'denied'>(
-    typeof MediaRecorder === 'undefined' || !navigator.mediaDevices?.getUserMedia ? 'unsupported' : 'idle',
+  const [state, setState] = useState<'idle' | 'recording' | 'ready' | 'unsupported' | 'denied' | 'failed'>(
+    wavRecordingSupported() ? 'idle' : 'unsupported',
   );
   const [url, setUrl] = useState<string>();
-  const rec = useRef<MediaRecorder | null>(null);
+  const rec = useRef<WavRecording | null>(null);
 
   useEffect(() => () => { if (url) URL.revokeObjectURL(url); }, [url]);
 
   const start = async () => {
+    let stream: MediaStream;
     try {
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      const chunks: Blob[] = [];
-      const r = new MediaRecorder(stream);
-      r.ondataavailable = (e) => chunks.push(e.data);
-      r.onstop = () => {
-        stream.getTracks().forEach((tr) => tr.stop());
-        setUrl(URL.createObjectURL(new Blob(chunks, { type: r.mimeType })));
-        setState('ready');
-      };
-      rec.current = r;
-      r.start();
-      setState('recording');
+      stream = await navigator.mediaDevices.getUserMedia({ audio: true });
     } catch {
       setState('denied');
+      return;
+    }
+    try {
+      rec.current = await startWavRecording(stream);
+      setState('recording');
+    } catch {
+      stream.getTracks().forEach((tr) => tr.stop());
+      setState('failed');
+    }
+  };
+
+  const stop = async () => {
+    const r = rec.current;
+    rec.current = null;
+    if (!r) return;
+    try {
+      const blob = await r.stop();
+      setUrl(URL.createObjectURL(blob));
+      setState('ready');
+    } catch {
+      setState('failed');
     }
   };
 
   if (state === 'unsupported') return <p className="muted small">{t('speaking.unsupported')}</p>;
-  if (state === 'denied') return <p className="muted small">{t('speaking.denied')}</p>;
+  if (state === 'denied' || state === 'failed') {
+    // İzin sonradan verilebilir (ör. sistem ayarlarından): yeniden deneme düğmesi kalır
+    return (
+      <div className="recorder">
+        <p className="muted small">{t(state === 'denied' ? 'speaking.denied' : 'speaking.unsupported')}</p>
+        <button type="button" className="btn btn-secondary" onClick={start}>🎙️ {t('speaking.record')}</button>
+      </div>
+    );
+  }
   return (
     <div className="recorder">
       {state !== 'recording' ? (
         <button type="button" className="btn btn-secondary" onClick={start}>🎙️ {state === 'ready' ? t('speaking.again') : t('speaking.record')}</button>
       ) : (
-        <button type="button" className="btn btn-danger" onClick={() => rec.current?.stop()}>⏹ {t('speaking.stop')}</button>
+        <button type="button" className="btn btn-danger" onClick={stop}>⏹ {t('speaking.stop')}</button>
       )}
       {url && state === 'ready' && <audio controls src={url} aria-label={t('speaking.yourRecording')} />}
     </div>

@@ -24,9 +24,40 @@ fn content_type(path: &str) -> &'static str {
     }
 }
 
+/// Linux (WebKitGTK): mikrofon akışı varsayılan olarak kapalıdır ve izin istekleri yanıtsız kalınca
+/// reddedilir; konuşma alıştırmaları "mikrofon izni verilmedi" der. Burada akış açılır ve yalnız
+/// ses aygıtı (mikrofon) isteklerine izin verilir; kamera ve ekran paylaşımı reddedilir.
+#[cfg(target_os = "linux")]
+fn allow_microphone(window: &tauri::WebviewWindow) {
+    use webkit2gtk::{
+        glib::prelude::Cast, PermissionRequestExt, SettingsExt, UserMediaPermissionRequest,
+        UserMediaPermissionRequestExt, WebViewExt,
+    };
+    let _ = window.with_webview(|webview| {
+        let view = webview.inner();
+        if let Some(settings) = view.settings() {
+            settings.set_enable_media_stream(true);
+        }
+        view.connect_permission_request(|_, request| {
+            match request.downcast_ref::<UserMediaPermissionRequest>() {
+                Some(media) if media.is_for_audio_device() && !media.is_for_video_device() => request.allow(),
+                _ => request.deny(),
+            }
+            true
+        });
+    });
+}
+
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
+        .setup(|_app| {
+            #[cfg(target_os = "linux")]
+            if let Some(window) = _app.get_webview_window("main") {
+                allow_microphone(&window);
+            }
+            Ok(())
+        })
         .register_uri_scheme_protocol("zaudio", |ctx, request| {
             let respond = |status: StatusCode, mime: &str, body: Vec<u8>| {
                 Response::builder()
