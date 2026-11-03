@@ -8,7 +8,8 @@
  * "recorded") otomatik olarak bunların önüne geçer. eSpeak'in desteklemediği
  * diller için ses üretilmez — yanlış dilin sesi asla kullanılmaz.
  * Soranî: RegaLabs-TTS "Aran" sesiyle önceden üretilmiş WAV dosyaları kullanılır
- * (REGA_AUDIO = metin → wav eşlemesi içeren JSON). Arapça için şimdilik ses yok.
+ * (REGA_AUDIO = metin → wav eşlemesi içeren JSON). Arapça: Coqui XTTS-v2 ile önceden üretilmiş WAV'lar
+ * (XTTS_AUDIO, bkz. scripts/xtts_batch.py).
  */
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
@@ -34,6 +35,14 @@ const PRERENDERED: Record<string, { voice: string; license: string; credit: stri
     voice: 'regalabs:aran', license: 'regalabs-tts',
     credit: 'Voice synthesized using RegaLabs-TTS by RegaLabs (Aran) · Powered by RegaLabs',
     env: 'REGA_AUDIO',
+  },
+  // Arapça: Coqui XTTS-v2, "Claribel Dervla" kadın sesi (scripts/xtts_batch.py, ekran kartıyla).
+  // Coqui Public Model License: yalnız ticari olmayan kullanım; proje sahibi 2026-11-03'te kabul etti.
+  // Önceki Nabra-82M sesi küçük hoparlörlerde titreşimli duyuluyordu (80 Hz altı uğultu).
+  ar: {
+    voice: 'coqui:xtts-v2:claribel-dervla', license: 'coqui-cpml',
+    credit: 'Coqui XTTS-v2 (Coqui Public Model License, ticari olmayan kullanım)',
+    env: 'XTTS_AUDIO',
   },
 };
 const prerenderedWavs = (lang: string): Map<string, string> => {
@@ -129,7 +138,11 @@ for (const lesson of bundle.lessons.values()) for (const s of lesson.sections) {
 const publicDir = join(import.meta.dirname, '..', 'public', 'audio');
 const tmp = mkdtempSync(join(tmpdir(), 'ziman-audio-'));
 try {
+  // AUDIO_LANGS=ar gibi: yalnız bu diller işlenir, ötekilerin sesleri ve kayıtları olduğu gibi kalır
+  // (araçları kurulu olmayan bir dilin seslerinin yanlışlıkla eSpeak'e dönmesini önler).
+  const only = process.env.AUDIO_LANGS?.split(',').map((x) => x.trim()).filter(Boolean);
   for (const [lang, set] of texts) {
+    if (only?.length && !only.includes(lang)) continue;
     const dir = join(publicDir, lang);
     mkdirSync(dir, { recursive: true });
     const seen = new Set<string>();

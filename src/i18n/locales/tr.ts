@@ -181,7 +181,7 @@ const tr = {
     },
     about: 'Hakkında ve lisanslar',
     aboutText: 'Ziman özgür ve açık kaynaklı bir dil okuludur. Kod GPL-3.0-or-later, içerik CC BY-SA 4.0 lisanslıdır. İçeriklerin çoğu yapay zekâ destekli taslaktır ve uzman incelemesi bekler.',
-    audioNote: 'Derslerdeki sesler yapay sestir (bilgisayarla üretildi; anadili konuşuru kaydı değildir): Soranî RegaLabs-TTS «Aran», Arapça Nabra, diğer diller Piper. Telaffuz yaklaşıktır; anadili kayıtları eklendikçe değiştirilecek. Hikâyelerdeki bazı sesler ise anadili kaydıdır (LIDA, Global ASP).',
+    audioNote: 'Derslerdeki sesler yapay sestir (bilgisayarla üretildi; anadili konuşuru kaydı değildir): Soranî RegaLabs-TTS «Aran», Arapça Coqui XTTS-v2, diğer diller Piper. Telaffuz yaklaşıktır; anadili kayıtları eklendikçe değiştirilecek. Hikâyelerdeki bazı sesler ise anadili kaydıdır (LIDA, Global ASP).',
   },
 };
 

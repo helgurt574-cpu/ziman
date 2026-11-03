@@ -114,7 +114,7 @@ describe('yerleşik içerik', { timeout: 60_000 }, () => {
   it('yapay sesler dilin kendi sesi; anadili kayıtları yalnız hikâye kaynaklarından (LIDA, Global ASP)', () => {
     const all = (l: string) => [...(bundle.audio.get(l)?.values() ?? [])];
     expect(all('ckb').filter((a) => a.origin === 'synthetic').every((a) => a.voice === 'regalabs:aran')).toBe(true);
-    expect(all('ar').filter((a) => a.origin === 'synthetic').every((a) => a.voice === 'nabra-82m')).toBe(true);
+    expect(all('ar').filter((a) => a.origin === 'synthetic').every((a) => a.voice === 'coqui:xtts-v2:claribel-dervla')).toBe(true);
     for (const l of ['kmr', 'ckb', 'tr', 'ar', 'fa', 'en']) {
       expect(all(l).filter((a) => a.origin === 'recorded').every((a) =>
         (a.voice === 'lida-stories' && a.file.startsWith(`lida/${l}/`)) || (a.voice === 'global-asp' && a.file.startsWith(`sbc/${l}/`)))).toBe(true);

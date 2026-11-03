@@ -183,7 +183,7 @@ const en: Messages = {
     },
     about: 'About & licences',
     aboutText: 'Ziman is a free and open-source language school. Code is GPL-3.0-or-later, content CC BY-SA 4.0. Most content is AI-assisted draft material awaiting expert review.',
-    audioNote: 'The voices in the lessons are synthetic (computer-generated, not native-speaker recordings): Sorani RegaLabs-TTS “Aran”, Arabic Nabra, other languages Piper. Pronunciation is approximate; they will be replaced as native recordings are added. Some story audio is recorded by native speakers (LIDA, Global ASP).',
+    audioNote: 'The voices in the lessons are synthetic (computer-generated, not native-speaker recordings): Sorani RegaLabs-TTS “Aran”, Arabic Coqui XTTS-v2, other languages Piper. Pronunciation is approximate; they will be replaced as native recordings are added. Some story audio is recorded by native speakers (LIDA, Global ASP).',
   },
 };
 

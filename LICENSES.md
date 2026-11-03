@@ -80,7 +80,16 @@ Okuma dersleri (`*.lida.s<no>`) ve `public/audio/lida/` altındaki sesler [LIDA 
 
 Resimli hikâye dersleri (`*.sbc.s<no>`) [Storybooks Canada](https://storybookscanada.ca) çevirilerinden alınmıştır; metinler projenin açık deposu [global-asp/sbc-source](https://github.com/global-asp/sbc-source) üzerinden indirildi (2026-10-27). Hikâyelerin aslı [African Storybook](https://africanstorybook.org)'tandır; lisans her hikâye için ASP ana listesine göre ([MASTER.md](https://github.com/global-asp/global-asp/blob/master/MASTER.md)) **CC BY 3.0** (29 hikâye) ya da **CC BY-NC 3.0** (11 hikâye). Yazar, resimleyen ve çevirmen adları her dersin `provenance` alanındadır. Arapça sayfa sesleri [global-asp/gasp-audio](https://github.com/global-asp/gasp-audio) deposundaki gönüllü kayıtlardır (aynı lisanslar; `public/audio/sbc/ar/`, `content/audio/ar.sbc.json`). Üretim: `python3 -I scripts/import_storybooks.py <sbc-source> <MASTER.md> <gasp-audio> <sbc.json>` ve `python3 -I scripts/generate_story_lessons.py <sbc.json> <gasp-audio> sbc`.
 
-## Arapça yapay ses: Nabra-82M
+## Arapça yapay ses: Coqui XTTS-v2 (2026-11-03'ten beri)
+
+Arapça yapay sesler [Coqui XTTS-v2](https://huggingface.co/coqui/XTTS-v2) ile, hazır "Claribel Dervla" kadın sesiyle üretildi (`scripts/xtts_batch.py`, proje sahibinin bilgisayarında ekran kartıyla; internet kullanılmadı).
+
+- Lisans: **Coqui Public Model License (CPML)** — model ve ürettiği çıktılar **yalnız ticari olmayan** amaçla kullanılabilir. Ziman ücretsizdir ve satılmayacaktır; proje sahibi sözleşmeyi 2026-11-03'te açıkça kabul etti ("ticari değil, satmak yok"). Uygulama ticari kullanılırsa Arapça sesler değiştirilmelidir.
+- Atıf: ses kaydı bilgisinde (`provenance.authors`), Ayarlar → Hakkında'daki ses notunda ve lisanslar bölümünde (`content/licenses.json`, kimlik `coqui-cpml`).
+- Neden değişti: önceki Nabra-82M seslerinde DC kayması ve 80 Hz altı uğultu vardı (enerjinin ~%8'i); dizüstü hoparlörlerinde titreşimli duyuluyordu. Proje sahibi üç seçeneği (Piper Kareem, Meta MMS, XTTS-v2) dinleyip XTTS-v2 kadın sesini seçti.
+- Yeniden üretim: `COQUI_TOS_AGREED=1 TTS_HOME=<model> <xtts-venv>/bin/python scripts/xtts_batch.py ar.missing.json <klasör>` → `XTTS_AUDIO=<klasör>/results.json npm run generate:audio`.
+
+## Arapça yapay ses: Nabra-82M (2026-11-03'e kadar; artık kullanılmıyor)
 
 Arapça yapay sesler [Nabra-82M](https://huggingface.co/oddadmix/Nabra-82M-v0.1) (oddadmix; Kokoro-82M ince ayarı, **Apache-2.0**) ile üretildi; ONNX dosyaları [marwanelamami/nabra-82m-sherpa-onnx](https://huggingface.co/marwanelamami/nabra-82m-sherpa-onnx) (Apache-2.0). Ön işleme (hareke tamamlama ve fonemleme) Piper paketindeki libtashkeel ve espeak-ng ile `scripts/nabra_batch.py` içinde yapılır; Nabra'nın eğitim hattındaki fonem temizliği bu betikte yeniden yazıldı (yayımcının G2P betiği çalıştırılmadı). Kalite denetimi: 25 cümlelik örnekte Whisper-small ile gidiş-dönüş harf hata oranı Nabra'da ~0,19, LIDA anadili kayıtlarında ~0,12 (Whisper yalnız denetim için kullanıldı, uygulamaya girmez). Üretim: `NABRA_DIR=<nabra> PIPER_BIN=… npm run generate:audio`.
 
