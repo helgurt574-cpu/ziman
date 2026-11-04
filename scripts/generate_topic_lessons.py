@@ -257,6 +257,10 @@ def courses():
 
 # Konu ünitesi ilgili ünitenin hemen ardından açılır (kursun sonunda kilitli kalmasın).
 # Değer: o ünitenin son dersi ön koşul olur; ünite kursta yoksa seviyenin ilk dersi.
+# Bağlandığı ünite önceki seviyedeyse bu konular yeni seviyenin EN BAŞINA konur: ör. 11'den milyona
+# sayılar, A0'daki 1–10 sayılarının hemen arkasından gelsin (proje sahibinin isteği, 2026-11-04).
+FIRST_IN_LEVEL = {'numbers'}
+
 ANCHOR = {
     'numbers': 'a0.u2', 'family': 'a0.u3', 'colours': 'a0.u3', 'house': 'a0.u3', 'animals': 'a0.u3',
     'adjectives': 'a0.u3', 'food': 'a0.u4', 'fruitveg': 'a0.u4', 'time': 'a0.u5', 'countries': 'a0.u2',
@@ -289,6 +293,9 @@ def build_course(cid, src, tgt, topics, resolved):
         f.unlink()
     for lvl in course['levels']:
         lvl['units'] = [u for u in lvl['units'] if '.vt-' not in u['id']]
+        # Önceki üretimde asıl ünitelere katılmış konu dersleri de çıkarılır
+        for u in lvl['units']:
+            u['lessons'] = [x for x in u['lessons'] if '.vt-' not in x['id']]
     total = 0
     units = {u['id']: (lvl, u) for lvl in course['levels'] for u in lvl['units']}
     first_by_level = {}
@@ -297,6 +304,7 @@ def build_course(cid, src, tgt, topics, resolved):
         if avail:
             first_by_level[lvl['code']] = avail[0]
     after = {}  # bağlanan ünite kimliği -> o seviyede en son eklenen konu ünitesi (sıra korunur)
+    groups = {}  # (seviye, bağ noktası) -> önceki seviyeye bağlı konuların toplandığı ünite
     for t in topics:
         level = next(l for l in course['levels'] if l['code'] == t['level'])
         anchor = f'{cid}.{ANCHOR.get(t["id"], "")}'
@@ -321,20 +329,58 @@ def build_course(cid, src, tgt, topics, resolved):
             prev, total = lid, total + 1
         T = UI[src]
         topic = t['title'][src]
+        # Duolingo tarzı büyük üniteler (proje sahibinin isteği, 2026-11-04): ünitelerin çoğu 2 dersten
+        # oluşuyordu. Konu aynı seviyedeki asıl üniteye bağlıysa derslerini o ünitenin içine kat.
+        if alvl is level and au is not None:
+            au['lessons'].extend(lessons)
+            continue
+        # Önceki seviyedeki bir üniteye bağlı konular aynı bağ noktasında tek ünitede toplanır
+        gkey = (t['level'], anchor)
+        if t['id'] not in FIRST_IN_LEVEL and gkey in groups:
+            g = groups[gkey]
+            g['lessons'].extend(lessons)
+            g['_topics'].append((topic, topic_lower(t, src)))
+            g['_count'] += len(items)
+            continue
         unit = {'id': uid, 'icon': t['icon'], 'title': {src: T['unit'].format(topic=topic)},
                 'description': {src: T['unit_desc'].format(topic=topic, topic_l=topic_lower(t, src), count=len(items))},
                 'lessons': lessons}
+        if t['id'] not in FIRST_IN_LEVEL:
+            unit.update({'_topics': [(topic, topic_lower(t, src))], '_count': len(items)})
+            groups[gkey] = unit
         ids = [u['id'] for u in level['units']]
-        key = (t['level'], anchor if alvl is level else '')
-        ref = after.get(key) or (anchor if alvl is level else None)
-        if ref in ids:
-            pos = ids.index(ref) + 1
-        else:  # bağlanan ünite başka seviyede: seviyenin ilk ünitesinden sonra
-            pos = min(1, len(ids))
+        key = (t['level'], '')
+        if t['id'] in FIRST_IN_LEVEL:  # önceki seviyedeki konunun devamı: seviyenin en başına
+            pos = 0
+        else:  # bağlanan ünite başka seviyede: seviyenin ilk (asıl) ünitesinden sonra
+            lead = sum(1 for i in ids if i.rsplit('.vt-', 1)[-1] in FIRST_IN_LEVEL and '.vt-' in i)
+            pos = min(lead + 1, len(ids))
             if after.get(key) in ids:
                 pos = ids.index(after[key]) + 1
         level['units'].insert(pos, unit)
-        after[key] = uid
+        if t['id'] not in FIRST_IN_LEVEL:
+            after[key] = uid
+    # Toplanan ünitelerin başlığı: konu adları (en çok üç, sonra "…")
+    T = UI[src]
+    for g in groups.values():
+        tps = g.pop('_topics')
+        names = [n for n, _ in tps]
+        lows = ', '.join(lw for _, lw in tps)
+        count = g.pop('_count')
+        label = ', '.join(names[:3]) + ('…' if len(names) > 3 else '')
+        g['title'] = {src: T['unit'].format(topic=label)}
+        g['description'] = {src: T['unit_desc'].format(topic=label, topic_l=lows, count=count)}
+    # Hâlâ çok küçük kalan konu ünitelerini (3 dersten az) bir önceki üniteye kat (hikâye/Kurdîzan hariç)
+    for lvl in course['levels']:
+        kept = []
+        for u in lvl['units']:
+            small = '.vt-' in u['id'] and len(u['lessons']) < 3 and u['id'].rsplit('.vt-', 1)[-1] not in FIRST_IN_LEVEL
+            prev_ok = kept and not any(k in kept[-1]['id'] for k in ('.lida', '.sbc', '.kz'))
+            if small and prev_ok:
+                kept[-1]['lessons'].extend(u['lessons'])
+            else:
+                kept.append(u)
+        lvl['units'] = kept
     (cdir / 'course.json').write_text(json.dumps(course, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     return total
 
