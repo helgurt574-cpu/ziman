@@ -15,15 +15,35 @@ const OFFSETS = [0, 1, 2, 1, 0, -1, -2, -1];
  * Düğmeler `lesson-link <durum>` sınıfını korur (testler ve erişilebilirlik için); sıradaki ders
  * büyük ve "Başla" balonuyla gösterilir, açılışta ekranın ortasına kaydırılır.
  */
-export function LessonPath({ course, bundle, states, current, scrollToCurrent = false }: {
+export function LessonPath({ course, bundle, states, current, scrollToCurrent = false, scrollKey }: {
   course: Course; bundle: ContentBundle; states: Map<string, MapLesson>; current?: string; scrollToCurrent?: boolean;
+  /** Kaydırma yerinin hangi sayfa için saklanacağı (ana sayfa ve kurs sayfası ayrı) */
+  scrollKey?: string;
 }) {
   const { t } = useTranslation();
   const { l } = useLText();
   const currentRef = useRef<HTMLAnchorElement>(null);
+  // Kaydırma yeri sayfa başına hatırlanır: derse girip dönünce öğrenci kaldığı yerde olur.
+  // Kayıt yoksa (uygulama yeni açıldıysa) sıradaki derse kaydırılır.
   useEffect(() => {
-    if (scrollToCurrent) currentRef.current?.scrollIntoView?.({ block: 'center' });
-  }, [scrollToCurrent, current]);
+    const key = `ziman-path-scroll:${scrollKey ?? course.id}`;
+    const saved = sessionStorage.getItem(key);
+    if (saved !== null) {
+      const y = Number(saved);
+      // Yol çizildikten sonra (iki kare) geri yükle
+      requestAnimationFrame(() => requestAnimationFrame(() => window.scrollTo(0, y)));
+    } else if (scrollToCurrent) {
+      currentRef.current?.scrollIntoView?.({ block: 'center' });
+    }
+    let t: ReturnType<typeof setTimeout> | undefined;
+    const save = () => sessionStorage.setItem(key, String(Math.round(window.scrollY)));
+    const onScroll = () => { clearTimeout(t); t = setTimeout(save, 150); };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    // Ayrılırken kaydetmeyiz: o anda yeni sayfa çizilmiş ve kaydırma sıfırlanmış olur
+    return () => { window.removeEventListener('scroll', onScroll); clearTimeout(t); };
+    // Yalnız sayfa açılışında: ilerleme yüklenince "sıradaki ders" değişse de kaydırma sıçramasın
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [course.id, scrollKey]);
 
   let unitIndex = 0;
   return (

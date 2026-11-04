@@ -133,7 +133,7 @@ function CourseMapInner() {
           )}
         </div>
       )}
-      <LessonPath course={course} bundle={bundle} states={states} current={activeCourseId === courseId ? nextLessonId(course, states) : undefined} />
+      <LessonPath course={course} bundle={bundle} states={states} current={activeCourseId === courseId ? nextLessonId(course, states) : undefined} scrollToCurrent scrollKey={`course:${courseId}`} />
       <p className="small muted"><Txt text={bundle.languages.get(target)!.endonym} lang={target} /> · {t('courses.honesty')}</p>
     </div>
   );

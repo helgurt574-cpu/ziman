@@ -61,6 +61,20 @@ export function markUnanswered(lesson: Lesson, outcomes: Map<string, Outcome>): 
   return n;
 }
 
+/**
+ * Dersten çıkış: öğrenci dersi hangi sayfadan açtıysa oraya döner (ders yolu orada kaldığı yeri
+ * hatırlar). Uygulama doğrudan derste açıldıysa (geçmiş yok) kurs sayfasına gider.
+ */
+function useLeaveLesson(courseId: string) {
+  const navigate = useNavigate();
+  return (e?: { preventDefault: () => void }) => {
+    e?.preventDefault();
+    const idx = (window.history.state as { idx?: number } | null)?.idx ?? 0;
+    if (idx > 0) navigate(-1);
+    else navigate(`/course/${courseId}`);
+  };
+}
+
 export function LessonPlayer() {
   const { t } = useTranslation();
   const { lessonId = '' } = useParams();
@@ -90,6 +104,7 @@ function LessonRun({ lesson }: { lesson: Lesson }) {
   const [outcomes] = useState(() => new Map<string, Outcome>());
   const [result, setResult] = useState<{ progress: LessonProgress; score: number; points: number; counted: number; unanswered: number }>();
   const headingRef = useRef<HTMLHeadingElement>(null);
+  const leave = useLeaveLesson(course.id);
 
   const step = steps[index];
   const isLast = index === steps.length - 1;
@@ -151,7 +166,7 @@ function LessonRun({ lesson }: { lesson: Lesson }) {
   return (
     <div className="lesson">
       <div className="lesson-top">
-        <Link to={`/course/${course.id}`} className="btn btn-small btn-exit" aria-label={t('lesson.exit')}><span aria-hidden="true">✕</span> {t('lesson.exit')}</Link>
+        <Link to={`/course/${course.id}`} onClick={leave} className="btn btn-small btn-exit" aria-label={t('lesson.exit')}><span aria-hidden="true">✕</span> {t('lesson.exit')}</Link>
         <ProgressBar value={progressValue} label={t('lesson.progress', { current: index + 1, total: steps.length })} />
         <label className="page-jump small">
           <span className="sr-only">{t('lesson.jumpTo')}</span>
@@ -254,6 +269,7 @@ function LessonResults({ lesson, result, outcomes, gamification, onRetry }: {
   outcomes: Map<string, Outcome>; gamification: boolean; onRetry: () => void;
 }) {
   const { t } = useTranslation();
+  const leave = useLeaveLesson(lesson.courseId);
   const passed = result.score >= lesson.passThreshold;
   const skipped = [...outcomes.values()].filter((o) => o.skipped).length;
   const bySkill = new Map<Skill, { ok: number; n: number }>();
@@ -280,7 +296,7 @@ function LessonResults({ lesson, result, outcomes, gamification, onRetry }: {
       </ul>
       <p className="small muted">{t('results.cardsAdded')}</p>
       <div className="row gap wrap">
-        <Link className="btn btn-primary" to={`/course/${lesson.courseId}`}>{t('results.backToMap')}</Link>
+        <Link className="btn btn-primary" to={`/course/${lesson.courseId}`} onClick={leave}>{t('results.backToMap')}</Link>
         <Link className="btn btn-secondary" to="/review">{t('results.goReview')}</Link>
         <button type="button" className="btn btn-ghost" onClick={onRetry}>{t('results.retry')}</button>
       </div>

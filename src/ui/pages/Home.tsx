@@ -75,7 +75,7 @@ export function Home() {
       {course && lessonsReady && (
         <ExplanationLang.Provider value={course.source}>
           <CkbEmbedContext.Provider value={course.target === 'ckb'}>
-            <LessonPath course={course} bundle={bundle} states={states} current={next} scrollToCurrent />
+            <LessonPath course={course} bundle={bundle} states={states} current={next} scrollToCurrent scrollKey={`home:${course.id}`} />
           </CkbEmbedContext.Provider>
         </ExplanationLang.Provider>
       )}

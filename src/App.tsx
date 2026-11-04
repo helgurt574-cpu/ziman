@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { HashRouter, NavLink, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { AppProvider, useApp } from './state/AppContext';
@@ -29,6 +30,8 @@ function Shell() {
   const { ready, profile, activeCourseId } = useApp();
   const langName = useLanguageName();
   const location = useLocation();
+  // Yeni sayfa en üstten açılır (ders yolu kendi kaydırma yerini ayrıca geri yükler, bkz. LessonPath)
+  useEffect(() => { window.scrollTo(0, 0); }, [location.pathname]);
   if (!ready) return <div className="loading" role="status">{t('common.loading')}</div>;
   if (!profile && location.pathname !== '/welcome') return <Navigate to="/welcome" replace />;
   if (location.pathname === '/welcome') return <Onboarding mode="new" />;
