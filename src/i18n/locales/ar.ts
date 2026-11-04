@@ -12,6 +12,7 @@ const ar: PartialMessages = {
   path: { start: 'ابدأ', unitProgress: '{{done}}/{{total}} دروس' },
   practiceHub: { title: 'تدريب', intro: 'درّب أي مهارة تريدها خارج الدروس.' },
   areas: {
+    endless: 'تدريب بلا نهاية',
     practice: 'تدريب',
     home: 'الرئيسية', lessons: 'الدروس', alphabet: 'الحروف والنطق', grammar: 'القواعد', words: 'الكلمات',
     listening: 'الاستماع', speaking: 'المحادثة', reading: 'القراءة', writing: 'الكتابة', translation: 'الترجمة',
@@ -151,7 +152,9 @@ const ar: PartialMessages = {
     listening: 'فهم المسموع', writing: 'الكتابة', speaking: 'المحادثة', translation: 'الترجمة', retention: 'التذكّر طويل المدى',
   },
   practice: {
+    again: 'جولة أخرى',
     intro: {
+      endless: 'في كل مرة 15 سؤالًا جديدًا ومختلطًا من الدروس التي أنهيتها. العب ما شئت من الجولات.',
       listening: 'تمارين الاستماع من الدروس التي فتحتها. تأتي أولًا التمارين التي تخطئ فيها كثيرًا.',
       reading: 'تمارين التعرّف على الحروف والقراءة.', writing: 'تمارين الكتابة والإملاء وترتيب الحروف.',
       translation: 'تمارين ترجمة في الاتجاهين.', exams: 'اختبار مختلط من أسئلة التقييم في الدروس.',

@@ -12,6 +12,7 @@ const fa: PartialMessages = {
   path: { start: 'شروع', unitProgress: '{{done}}/{{total}} درس' },
   practiceHub: { title: 'تمرین', intro: 'بیرون از درس‌ها، هر مهارتی را که می‌خواهی تمرین کن.' },
   areas: {
+    endless: 'تمرین بی‌پایان',
     practice: 'تمرین',
     home: 'خانه', lessons: 'درس‌ها', alphabet: 'الفبا و تلفظ', grammar: 'دستور زبان', words: 'واژه‌ها',
     listening: 'شنیدن', speaking: 'گفتار', reading: 'خواندن', writing: 'نوشتن', translation: 'ترجمه',
@@ -145,7 +146,9 @@ const fa: PartialMessages = {
     listening: 'درک شنیداری', writing: 'نوشتن', speaking: 'گفتار', translation: 'ترجمه', retention: 'یادسپاری بلندمدت',
   },
   practice: {
+    again: 'یک دور دیگر',
     intro: {
+      endless: 'هر بار ۱۵ پرسش تازه و ترکیبی از درس‌هایی که تمام کرده‌ای. هر چند دور که بخواهی بزن.',
       listening: 'تمرین‌های شنیداری درس‌هایی که باز کرده‌اید. آن‌هایی که بیشتر اشتباه می‌کنید اول می‌آیند.',
       reading: 'تمرین‌های شناخت حروف و خواندن.', writing: 'تمرین‌های نوشتن، املا و مرتب کردن حروف.',
       translation: 'تمرین‌های ترجمهٔ دوسویه.', exams: 'آزمونی ترکیبی از پرسش‌های ارزیابی درس‌ها.',

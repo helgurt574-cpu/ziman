@@ -282,6 +282,8 @@ a { color: var(--primary); }
 .path-node.available .node { background: var(--surface); color: var(--u-dark); border: 3px solid var(--u); border-block-end-width: 6px; }
 .path-node.current .node { inline-size: 5.4rem; block-size: 5.4rem; font-size: 2rem; background: var(--u); color: #fff; border: 0; border-block-end: 7px solid var(--u-shade); box-shadow: 0 0 0 6px var(--surface), 0 0 0 10px color-mix(in srgb, var(--u) 35%, transparent); }
 .path-node.current .lesson-title { color: var(--text); font-size: 0.95rem; }
+.path-node.kind-practice .node, .path-node.kind-review .node { font-size: 1.5rem; }
+.path-node.kind-checkpoint .node { inline-size: 5rem; block-size: 5rem; font-size: 2rem; border-radius: 22px; }
 .path-node.locked .node, .path-node.planned .node { background: var(--surface-2); color: var(--muted); border-block-end: 6px solid var(--border); }
 .path-node.locked, .path-node.planned { opacity: 1; }
 .path-node:hover .node { filter: brightness(1.05); }

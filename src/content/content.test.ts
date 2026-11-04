@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { loadAllBuiltinLessons } from './builtin';
+import { loadAllBuiltinLessons, setPracticeExpansion } from './builtin';
+import { expandPracticeLessons, isGeneratedLesson } from './practice';
 import { validateBundle } from './validate';
 import { cloneBundle } from './packages';
 import { bundleToPackage, emptyBundle, mergePackage } from './bundle';
@@ -8,6 +9,9 @@ import { checkPackage, readPackageBytes } from './packages';
 import { strToU8, zipSync } from 'fflate';
 import type { Lesson } from './schema';
 
+// Otomatik pratik dersleri (~15.000) bütün kurslarda birden üretilirse test işçisi bellek sınırını aşıyor;
+// hepsi `npm run validate:content` ile denetlenir. Burada yalnız birkaç kursta üretilip denetlenir.
+setPracticeExpansion(false);
 const { bundle, issues } = await loadAllBuiltinLessons();
 
 // Bu testler 4.000+ dersin tamamını tarar; yük altında 5 sn varsayılanı yetmez.
@@ -184,5 +188,28 @@ describe('içerik paketleri', { timeout: 60_000 }, () => {
     const { pkg: raw, assets } = readPackageBytes(zip);
     expect(checkPackage(raw).issues.filter((i) => i.severity === 'error')).toEqual([]);
     expect([...assets.keys()]).toEqual([file]);
+  });
+});
+
+describe('otomatik pratik dersleri', { timeout: 120_000 }, () => {
+  it('örnek kurslarda üretilir, ünitelerdeki dersleri yaklaşık ikiye katlar ve doğrulamadan geçer', () => {
+    const b = cloneBundle(bundle);
+    const ids = ['tr-kmr', 'tr-ckb', 'tr-ar', 'ar-en', 'en-tr'];
+    const before = new Map(ids.map((id) => [id, b.courses.get(id)!.levels.flatMap((l) => l.units).reduce((n, u) => n + u.lessons.length, 0)]));
+    for (const id of ids) expect(expandPracticeLessons(b, id)).toBeGreaterThan(100);
+    for (const id of ids) {
+      const after = b.courses.get(id)!.levels.flatMap((l) => l.units).reduce((n, u) => n + u.lessons.length, 0);
+      expect(after).toBeGreaterThan(before.get(id)! * 1.8);
+    }
+    // Aynı kurs ikinci kez genişletilmez; üretilen dersler belirlenimci (aynı girdi → aynı çıktı)
+    expect(expandPracticeLessons(b, 'tr-kmr')).toBe(0);
+    const again = cloneBundle(bundle);
+    expandPracticeLessons(again, 'tr-kmr');
+    const sample = [...b.lessons.values()].filter((l) => l.courseId === 'tr-kmr' && isGeneratedLesson(l.id)).slice(0, 50);
+    for (const l of sample) expect(JSON.stringify(again.lessons.get(l.id))).toBe(JSON.stringify(l));
+    const problems = validateBundle(b).filter((i) => i.severity === 'error');
+    expect(problems).toEqual([]);
+    // Hiçbiri uzman onaylı görünmez; her biri ana dilde yönergeli
+    for (const l of b.lessons.values()) if (isGeneratedLesson(l.id)) expect(l.provenance.reviewStatus).not.toBe('expert_verified');
   });
 });

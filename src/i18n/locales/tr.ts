@@ -7,6 +7,7 @@ const tr = {
   path: { start: 'Başla', unitProgress: '{{done}}/{{total}} ders' },
   practiceHub: { title: 'Pratik', intro: 'Derslerin dışında dilediğin becerini çalıştır.' },
   areas: {
+    endless: 'Sonsuz pratik',
     practice: 'Pratik',
     home: 'Ana sayfa', lessons: 'Dersler', alphabet: 'Alfabe ve Telaffuz', grammar: 'Dilbilgisi', words: 'Kelimeler',
     listening: 'Dinleme', speaking: 'Konuşma', reading: 'Okuma', writing: 'Yazma', translation: 'Çeviri',
@@ -125,7 +126,9 @@ const tr = {
     listening: 'Dinlediğini anlama', writing: 'Yazılı anlatım', speaking: 'Konuşma', translation: 'Çeviri', retention: 'Uzun süreli hatırlama',
   },
   practice: {
+    again: 'Bir tur daha',
     intro: {
+      endless: 'Bitirdiğin derslerden her seferinde yeni, karışık 15 soru. İstediğin kadar tur at.',
       listening: 'Açtığın derslerdeki dinleme alıştırmaları. Sık yanlış yaptıkların önce gelir.',
       reading: 'Harf tanıma ve okuma alıştırmaları.', writing: 'Yazma, dikte ve harf sıralama alıştırmaları.',
       translation: 'İki yönlü çeviri alıştırmaları.', exams: 'Derslerin değerlendirme sorularından oluşan karma sınav.',

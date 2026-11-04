@@ -9,6 +9,7 @@ const en: Messages = {
   path: { start: 'Start', unitProgress: '{{done}}/{{total}} lessons' },
   practiceHub: { title: 'Practice', intro: 'Train any skill you like, outside the lessons.' },
   areas: {
+    endless: 'Endless practice',
     practice: 'Practice',
     home: 'Home', lessons: 'Lessons', alphabet: 'Alphabet & Pronunciation', grammar: 'Grammar', words: 'Words',
     listening: 'Listening', speaking: 'Speaking', reading: 'Reading', writing: 'Writing', translation: 'Translation',
@@ -127,7 +128,9 @@ const en: Messages = {
     listening: 'Listening comprehension', writing: 'Writing', speaking: 'Speaking', translation: 'Translation', retention: 'Long-term retention',
   },
   practice: {
+    again: 'One more round',
     intro: {
+      endless: 'A fresh mix of 15 questions from the lessons you finished, every time. Play as many rounds as you like.',
       listening: 'Listening exercises from your unlocked lessons. Ones you often miss come first.',
       reading: 'Letter recognition and reading exercises.', writing: 'Writing, dictation and letter-ordering exercises.',
       translation: 'Translation exercises in both directions.', exams: 'A mixed exam built from lesson assessment questions.',

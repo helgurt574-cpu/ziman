@@ -9,6 +9,7 @@
  * ayrıştırmak telefonlarda açılışı yavaşlatıyordu.
  */
 import { addDocument, emptyBundle, type ContentBundle, type LoadIssue } from './bundle';
+import { expandPracticeLessons } from './practice';
 
 const coreModules = import.meta.glob(
   ['../../content/**/*.json', '!../../content/courses/*/lessons/*.json'],
@@ -26,6 +27,9 @@ for (const [file, load] of Object.entries(lessonModules)) {
 }
 
 let cached: { bundle: ContentBundle; issues: LoadIssue[] } | undefined;
+/** Otomatik pratik dersleri üretilsin mi? Bütün kursları birden yükleyen ağır testler kapatır (bellek). */
+let practiceExpansion = true;
+export const setPracticeExpansion = (on: boolean) => { practiceExpansion = on; };
 const loadedCourses = new Set<string>();
 const pending = new Map<string, Promise<void>>();
 
@@ -54,6 +58,8 @@ export function loadBuiltinCourseLessons(courseId: string): Promise<void> {
     const { bundle, issues } = loadBuiltinContent();
     p = Promise.all(lessonLoaders.get(courseId)!.map(async ([file, load]) => [file, await load()] as const)).then((docs) => {
       for (const [file, raw] of docs.sort((a, b) => a[0].localeCompare(b[0]))) issues.push(...addDocument(bundle, file, raw));
+      // Otomatik pratik, ünite tekrarı ve seviye sınavı dersleri (bellekte üretilir, bkz. practice.ts)
+      if (practiceExpansion) expandPracticeLessons(bundle, courseId);
       loadedCourses.add(courseId);
       pending.delete(courseId);
     });

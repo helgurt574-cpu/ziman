@@ -14,8 +14,9 @@ import { ExplanationLang } from '../hooks';
 
 /** Pratik sayfasındaki alanlar (derslerin dışındaki beceri çalışmaları). Her biri kendi rengiyle. */
 const PRACTICE_AREAS = [
+  { key: 'endless', icon: '♾️', to: '/practice/endless', color: 1 },
   { key: 'alphabet', icon: '🔤', to: '/alphabet', color: 2 },
-  { key: 'words', icon: '📚', to: '/words', color: 1 },
+  { key: 'words', icon: '📚', to: '/words', color: 4 },
   { key: 'grammar', icon: '🧩', to: '/grammar', color: 3 },
   { key: 'listening', icon: '🎧', to: '/practice/listening', color: 6 },
   { key: 'speaking', icon: '🎙️', to: '/speaking', color: 5 },

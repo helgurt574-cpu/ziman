@@ -17,7 +17,10 @@ const MODES: Record<string, (ex: Exercise, assessment: boolean) => boolean> = {
   writing: (ex) => ex.skill === 'writing',
   translation: (ex) => ex.skill === 'translation',
   exams: (_ex, assessment) => assessment,
+  // Sonsuz pratik: bitirdiğin derslerin bütün alıştırmaları, her turda yeni karışım
+  endless: () => true,
 };
+const ENDLESS_ROUND = 15;
 const EXAM_SECONDS = 180;
 
 interface Item { exercise: Exercise; lessonId: string }
@@ -46,8 +49,16 @@ export function PracticePage() {
     const filter = MODES[mode];
     if (!filter) return [];
     const items: Item[] = [];
+    // Sonsuz pratikte yalnız bitirilen dersler; henüz hiç ders bitmediyse yoldaki ilk üç ders
+    const endlessIds = mode === 'endless'
+      ? (() => {
+        const done = [...states.values()].filter((st) => st.state === 'completed').map((st) => st.id);
+        return new Set(done.length ? done : [...states.values()].filter((st) => st.state === 'available').slice(0, 3).map((st) => st.id));
+      })()
+      : undefined;
     for (const [id, st] of states) {
       if (st.state !== 'available' && st.state !== 'completed') continue;
+      if (endlessIds && !endlessIds.has(id)) continue;
       const lesson = bundle.lessons.get(id)!;
       for (const s of lesson.sections) if (s.type === 'exercises') for (const ex of s.exercises) if (filter(ex, s.assessment)) items.push({ exercise: ex, lessonId: id });
     }
@@ -60,10 +71,16 @@ export function PracticePage() {
   const start = () => {
     const weakIds = new Set((weak ?? []).map((w) => w.exerciseId));
     const prioritized = [...shuffle(pool.filter((i) => weakIds.has(i.exercise.id))), ...shuffle(pool.filter((i) => !weakIds.has(i.exercise.id)))];
-    setSession(prioritized.slice(0, 10));
+    setSession(prioritized.slice(0, mode === 'endless' ? ENDLESS_ROUND : 10));
   };
 
-  if (session) return <Session items={session} courseId={course.id} timeLimit={mode === 'exams' && timed ? EXAM_SECONDS : undefined} onExit={() => setSession(undefined)} />;
+  if (session) {
+    return (
+      <Session key={session.map((x) => x.exercise.id).join()} items={session} courseId={course.id}
+        timeLimit={mode === 'exams' && timed ? EXAM_SECONDS : undefined} onExit={() => setSession(undefined)}
+        onAgain={mode === 'endless' ? start : undefined} />
+    );
+  }
 
   return (
     <div>
@@ -85,7 +102,7 @@ export function PracticePage() {
   );
 }
 
-function Session({ items, courseId, timeLimit, onExit }: { items: Item[]; courseId: string; timeLimit?: number; onExit: () => void }) {
+function Session({ items, courseId, timeLimit, onExit, onAgain }: { items: Item[]; courseId: string; timeLimit?: number; onExit: () => void; onAgain?: () => void }) {
   const { t } = useTranslation();
   const { profile } = useApp();
   const [i, setI] = useState(0);
@@ -109,7 +126,10 @@ function Session({ items, courseId, timeLimit, onExit }: { items: Item[]; course
         <p className="score">{score.n ? Math.round((score.ok / score.n) * 100) : 0}%</p>
         <p>{t('practice.result', { ok: score.ok, n: score.n })}</p>
         {score.skipped > 0 && <p className="small muted">{t('results.skipped', { count: score.skipped })}</p>}
-        <button type="button" className="btn btn-primary" onClick={onExit}>{t('common.back')}</button>
+        <div className="row gap wrap" style={{ justifyContent: 'center' }}>
+          {onAgain && <button type="button" className="btn btn-primary" onClick={onAgain}>♾️ {t('practice.again')}</button>}
+          <button type="button" className={onAgain ? 'btn btn-ghost' : 'btn btn-primary'} onClick={onExit}>{t('common.back')}</button>
+        </div>
       </section>
     );
   }

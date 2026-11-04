@@ -1,6 +1,7 @@
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { addDocument, emptyBundle, type LoadIssue } from '../src/content/bundle';
+import { expandPracticeLessons } from '../src/content/practice';
 
 export const CONTENT_DIR = join(import.meta.dirname, '..', 'content');
 
@@ -26,5 +27,7 @@ export function loadContentFromDisk(dir = CONTENT_DIR) {
     }
     issues.push(...addDocument(bundle, rel, raw));
   }
+  // Otomatik pratik dersleri uygulamadaki gibi bellekte üretilir (doğrulama ve ses üretimi de görsün)
+  for (const id of bundle.courses.keys()) expandPracticeLessons(bundle, id);
   return { bundle, issues };
 }

@@ -12,6 +12,7 @@ const kmr: PartialMessages = {
   path: { start: 'Dest pê bike', unitProgress: '{{done}}/{{total}} ders' },
   practiceHub: { title: 'Pratîk', intro: 'Ji derveyî dersan, kîjan jêhatîbûnê bixwazî bixebitîne.' },
   areas: {
+    endless: 'Pratîka bêdawî',
     practice: 'Pratîk',
     home: 'Destpêk', lessons: 'Ders', alphabet: 'Alfabe û bilêvkirin', grammar: 'Rêziman', words: 'Peyv',
     listening: 'Guhdarî', speaking: 'Axaftin', reading: 'Xwendin', writing: 'Nivîsandin', translation: 'Werger',
@@ -144,7 +145,9 @@ const kmr: PartialMessages = {
     listening: 'Têgihîştina guhdariyê', writing: 'Nivîsandin', speaking: 'Axaftin', translation: 'Werger', retention: 'Bîranîna demdirêj',
   },
   practice: {
+    again: 'Dorek din',
     intro: {
+      endless: 'Her carê 15 pirsên nû û tevlihev ji dersên ku te qedandine. Çiqas bixwazî dor bilîze.',
       listening: 'Derbasbûnên guhdariyê yên ji dersên ku te vekirine. Yên ku tu pir şaş dikî pêşî tên.',
       reading: 'Derbasbûnên naskirina tîpan û xwendinê.', writing: 'Derbasbûnên nivîsandin, dîktê û rêzkirina tîpan.',
       translation: 'Derbasbûnên wergerê yên du alî.', exams: 'Azmûneke tevlihev ji pirsên nirxandinê yên dersan.',

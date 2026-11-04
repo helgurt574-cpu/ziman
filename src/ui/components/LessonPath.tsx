@@ -50,11 +50,15 @@ export function LessonPath({ course, bundle, states, current, scrollToCurrent = 
                 </header>
                 <ol className="lesson-path">
                   {unit.lessons.map((ref, i) => {
+                    // Otomatik pratik/tekrar/sınav dersleri kendi simgesiyle; numara yalnız asıl dersleri sayar
+                    const kind = /\.p$/.test(ref.id) ? 'practice' : /\.rv$/.test(ref.id) ? 'review' : /\.ck\.l1$/.test(ref.id) ? 'checkpoint' : 'lesson';
+                    const num = unit.lessons.slice(0, i + 1).filter((r) => !/\.(p|rv)$|\.ck\.l1$/.test(r.id)).length;
                     const st = states.get(ref.id)!;
                     const lesson = bundle.lessons.get(ref.id);
                     const title = lesson ? l(lesson.title) : l(ref.title);
                     const isCurrent = ref.id === current;
-                    const icon = isCurrent ? '★' : { completed: '✓', available: String(i + 1), locked: '🔒', planned: '…' }[st.state];
+                    const kindIcon = { practice: '💪', review: '🔁', checkpoint: '🏆', lesson: String(num) }[kind];
+                    const icon = isCurrent ? '★' : { completed: '✓', available: kindIcon, locked: '🔒', planned: '…' }[st.state];
                     const stateText = t(`courses.lessonState.${st.state}`)
                       + (st.progress ? ` · ${Math.round(st.progress.bestScore * 100)}%` : '')
                       + (st.updated ? ` · ${t('courses.updated')}` : '');
@@ -66,7 +70,7 @@ export function LessonPath({ course, bundle, states, current, scrollToCurrent = 
                         <span className="sr-only">{stateText}</span>
                       </>
                     );
-                    const cls = `lesson-link path-node ${st.state}${isCurrent ? ' current' : ''}`;
+                    const cls = `lesson-link path-node ${st.state} kind-${kind}${isCurrent ? ' current' : ''}`;
                     const style = { '--off': OFFSETS[i % OFFSETS.length] } as React.CSSProperties;
                     return (
                       <li key={ref.id} style={style}>
