@@ -4,7 +4,10 @@ const tr = {
     loading: 'Yükleniyor…', continue: 'Devam', back: 'Geri', delete: 'Sil', more: 'Ayrıntılar', less: 'Gizle',
     skip: 'İçeriğe geç', mainNav: 'Ana gezinme', chooseCourse: 'Önce bir kurs seç.',
   },
+  path: { start: 'Başla', unitProgress: '{{done}}/{{total}} ders' },
+  practiceHub: { title: 'Pratik', intro: 'Derslerin dışında dilediğin becerini çalıştır.' },
   areas: {
+    practice: 'Pratik',
     home: 'Ana sayfa', lessons: 'Dersler', alphabet: 'Alfabe ve Telaffuz', grammar: 'Dilbilgisi', words: 'Kelimeler',
     listening: 'Dinleme', speaking: 'Konuşma', reading: 'Okuma', writing: 'Yazma', translation: 'Çeviri',
     library: 'Kütüphane', review: 'Tekrarlar', exams: 'Sınavlar', progress: 'İlerlemem', settings: 'Ayarlar',

@@ -9,7 +9,10 @@ const ar: PartialMessages = {
     loading: 'جارٍ التحميل…', continue: 'متابعة', back: 'رجوع', delete: 'حذف', more: 'تفاصيل', less: 'إخفاء',
     skip: 'انتقل إلى المحتوى', mainNav: 'التنقل الرئيسي', chooseCourse: 'اختر دورة أولًا.',
   },
+  path: { start: 'ابدأ', unitProgress: '{{done}}/{{total}} دروس' },
+  practiceHub: { title: 'تدريب', intro: 'درّب أي مهارة تريدها خارج الدروس.' },
   areas: {
+    practice: 'تدريب',
     home: 'الرئيسية', lessons: 'الدروس', alphabet: 'الحروف والنطق', grammar: 'القواعد', words: 'الكلمات',
     listening: 'الاستماع', speaking: 'المحادثة', reading: 'القراءة', writing: 'الكتابة', translation: 'الترجمة',
     library: 'المكتبة', review: 'المراجعة', exams: 'الاختبارات', progress: 'تقدّمي', settings: 'الإعدادات',

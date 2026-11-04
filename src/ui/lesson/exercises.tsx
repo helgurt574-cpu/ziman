@@ -64,7 +64,7 @@ function ExerciseHeader({ exercise }: { exercise: Exercise }) {
 
 function CheckButton({ disabled, onClick }: { disabled: boolean; onClick: () => void }) {
   const { t } = useTranslation();
-  return <button type="button" className="btn btn-primary" disabled={disabled} onClick={onClick}>{t('exercise.check')}</button>;
+  return <button type="button" className="btn btn-primary btn-check" disabled={disabled} onClick={onClick}>{t('exercise.check')}</button>;
 }
 
 function Choices({ options, correct, locked, selected, onSelect }: {
@@ -250,7 +250,7 @@ function TypeAnswer({ exercise, locked, onChecked }: Props<Extract<Exercise, { t
           value={value} onChange={(e) => setValue(e.target.value)} disabled={locked}
           autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck={false} placeholder={t('exercise.typeHere')} />
         {!locked && <LetterKeys keys={keys} onKey={insert} lang={ckbLatin ? 'ckb-Latn' : baseLang} />}
-        {!locked && <button type="submit" className="btn btn-primary" disabled={!value.trim()}>{t('exercise.check')}</button>}
+        {!locked && <button type="submit" className="btn btn-primary btn-check" disabled={!value.trim()}>{t('exercise.check')}</button>}
       </form>
     </>
   );

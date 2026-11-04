@@ -6,7 +6,10 @@ const en: Messages = {
     loading: 'Loading…', continue: 'Continue', back: 'Back', delete: 'Delete', more: 'Details', less: 'Hide',
     skip: 'Skip to content', mainNav: 'Main navigation', chooseCourse: 'Choose a course first.',
   },
+  path: { start: 'Start', unitProgress: '{{done}}/{{total}} lessons' },
+  practiceHub: { title: 'Practice', intro: 'Train any skill you like, outside the lessons.' },
   areas: {
+    practice: 'Practice',
     home: 'Home', lessons: 'Lessons', alphabet: 'Alphabet & Pronunciation', grammar: 'Grammar', words: 'Words',
     listening: 'Listening', speaking: 'Speaking', reading: 'Reading', writing: 'Writing', translation: 'Translation',
     library: 'Library', review: 'Reviews', exams: 'Exams', progress: 'My progress', settings: 'Settings',

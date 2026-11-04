@@ -190,7 +190,7 @@ function LessonRun({ lesson }: { lesson: Lesson }) {
           <button type="button" className="btn btn-ghost" disabled={index === 0} onClick={() => go(index - 1)}><span className="arrow" aria-hidden="true">←</span> {t('common.back')}</button>
           {isLast
             ? <button type="button" className="btn btn-secondary" onClick={finish}>{t('lesson.finish')}</button>
-            : <button type="button" className="btn btn-secondary" onClick={() => go(index + 1)}>{t('lesson.skipExercise')} <span className="arrow" aria-hidden="true">→</span></button>}
+            : <button type="button" className="btn btn-ghost" onClick={() => go(index + 1)}>{t('lesson.skipExercise')} <span className="arrow" aria-hidden="true">→</span></button>}
         </nav>
       )}
 

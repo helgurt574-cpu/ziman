@@ -9,7 +9,10 @@ const fa: PartialMessages = {
     loading: 'در حال بارگذاری…', continue: 'ادامه', back: 'بازگشت', delete: 'حذف', more: 'جزئیات', less: 'پنهان کردن',
     skip: 'رفتن به محتوا', mainNav: 'ناوبری اصلی', chooseCourse: 'ابتدا یک دوره انتخاب کنید.',
   },
+  path: { start: 'شروع', unitProgress: '{{done}}/{{total}} درس' },
+  practiceHub: { title: 'تمرین', intro: 'بیرون از درس‌ها، هر مهارتی را که می‌خواهی تمرین کن.' },
   areas: {
+    practice: 'تمرین',
     home: 'خانه', lessons: 'درس‌ها', alphabet: 'الفبا و تلفظ', grammar: 'دستور زبان', words: 'واژه‌ها',
     listening: 'شنیدن', speaking: 'گفتار', reading: 'خواندن', writing: 'نوشتن', translation: 'ترجمه',
     library: 'کتابخانه', review: 'مرور', exams: 'آزمون‌ها', progress: 'پیشرفت من', settings: 'تنظیمات',

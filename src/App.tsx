@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { AppProvider, useApp } from './state/AppContext';
 import { useLanguageName } from './ui/hooks';
 import { Onboarding } from './ui/pages/Onboarding';
-import { Home } from './ui/pages/Home';
+import { Home, PracticeHub, TopStats } from './ui/pages/Home';
 import { CourseMap, CoursesPage } from './ui/pages/Courses';
 import { LessonPlayer } from './ui/lesson/LessonPlayer';
 import { AlphabetPage, GrammarPage, SpeakingPage, WordsPage } from './ui/pages/Study';
@@ -48,7 +48,8 @@ function Shell() {
           )}
           <NavLink to="/courses" className="btn btn-small btn-ghost">{t('courses.all')}</NavLink>
           <span className="spacer" />
-          <span className="small muted" aria-label={t('settings.profile')}>👤 {profile?.name}</span>
+          <TopStats />
+          <NavLink to="/settings" className="profile-chip" aria-label={`${t('settings.profile')}: ${profile?.name ?? ''}`}><span aria-hidden="true">👤</span> {profile?.name}</NavLink>
         </header>
       )}
       <main id="main" className="main" tabIndex={-1}>
@@ -63,6 +64,7 @@ function Shell() {
           <Route path="/grammar" element={<GrammarPage />} />
           <Route path="/words" element={<WordsPage />} />
           <Route path="/speaking" element={<SpeakingPage />} />
+          <Route path="/practice" element={<PracticeHub />} />
           <Route path="/practice/:mode" element={<PracticePage />} />
           <Route path="/review" element={<ReviewPage />} />
           <Route path="/progress" element={<ProgressPage />} />
@@ -74,7 +76,7 @@ function Shell() {
       {!inLesson && (
         <nav className="bottom-nav" aria-label={t('common.mainNav')}>
           <NavLink to="/" end><span aria-hidden="true">🏠</span>{t('areas.home')}</NavLink>
-          <NavLink to={activeCourseId ? `/course/${activeCourseId}` : '/courses'}><span aria-hidden="true">🗺️</span>{t('areas.lessons')}</NavLink>
+          <NavLink to="/practice" end><span aria-hidden="true">🏋️</span>{t('areas.practice')}</NavLink>
           <NavLink to="/review"><span aria-hidden="true">🃏</span>{t('areas.review')}</NavLink>
           <NavLink to="/progress"><span aria-hidden="true">📈</span>{t('areas.progress')}</NavLink>
           <NavLink to="/settings"><span aria-hidden="true">⚙️</span>{t('areas.settings')}</NavLink>

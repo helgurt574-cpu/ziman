@@ -9,7 +9,10 @@ const kmr: PartialMessages = {
     loading: 'Tê barkirin…', continue: 'Bidomîne', back: 'Paş', delete: 'Jê bibe', more: 'Hûrgilî', less: 'Veşêre',
     skip: 'Here naverokê', mainNav: 'Navîgasyona sereke', chooseCourse: 'Pêşî kursekê hilbijêre.',
   },
+  path: { start: 'Dest pê bike', unitProgress: '{{done}}/{{total}} ders' },
+  practiceHub: { title: 'Pratîk', intro: 'Ji derveyî dersan, kîjan jêhatîbûnê bixwazî bixebitîne.' },
   areas: {
+    practice: 'Pratîk',
     home: 'Destpêk', lessons: 'Ders', alphabet: 'Alfabe û bilêvkirin', grammar: 'Rêziman', words: 'Peyv',
     listening: 'Guhdarî', speaking: 'Axaftin', reading: 'Xwendin', writing: 'Nivîsandin', translation: 'Werger',
     library: 'Pirtûkxane', review: 'Dubarekirin', exams: 'Azmûn', progress: 'Pêşketina min', settings: 'Mîheng',

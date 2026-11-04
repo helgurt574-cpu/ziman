@@ -9,7 +9,10 @@ const ckb: PartialMessages = {
     loading: 'بارکردن…', continue: 'بەردەوام بە', back: 'گەڕانەوە', delete: 'سڕینەوە', more: 'وردەکاری', less: 'شاردنەوە',
     skip: 'بڕۆ بۆ ناوەڕۆک', mainNav: 'ڕێنیشاندەری سەرەکی', chooseCourse: 'سەرەتا خولێک هەڵبژێرە.',
   },
+  path: { start: 'دەستپێبکە', unitProgress: '{{done}}/{{total}} وانە' },
+  practiceHub: { title: 'ڕاهێنان', intro: 'لە دەرەوەی وانەکان، هەر کارامەییەک کە دەتەوێت ڕاهێنانی لەسەر بکە.' },
   areas: {
+    practice: 'ڕاهێنان',
     home: 'سەرەکی', lessons: 'وانەکان', alphabet: 'ئەلفوبێ و دەربڕین', grammar: 'ڕێزمان', words: 'وشەکان',
     listening: 'گوێگرتن', speaking: 'قسەکردن', reading: 'خوێندنەوە', writing: 'نووسین', translation: 'وەرگێڕان',
     library: 'کتێبخانە', review: 'پێداچوونەوە', exams: 'تاقیکردنەوەکان', progress: 'پێشکەوتنی من', settings: 'ڕێکخستنەکان',

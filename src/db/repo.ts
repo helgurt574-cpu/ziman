@@ -26,7 +26,8 @@ export interface AppSettings {
 }
 
 export const DEFAULT_SETTINGS: AppSettings = {
-  theme: 'system', fontScale: 1, gamification: true, streaks: true, dailyGoal: 20,
+  // Varsayılan açık, renkli tema (proje sahibinin isteği, 2026-11-04); koyu tema Ayarlar'da
+  theme: 'light', fontScale: 1, gamification: true, streaks: true, dailyGoal: 20,
   syntheticAudio: true, reduceMotion: false,
   // İçerik inceleme aşamasında kilitler kapalı (proje sahibinin isteği, 2026-10-27)
   unlockAll: true,

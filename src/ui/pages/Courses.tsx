@@ -5,7 +5,8 @@ import { useApp, useCourseLessons } from '../../state/AppContext';
 import { db, type LessonProgress } from '../../db/db';
 import { enroll } from '../../db/repo';
 import { languagePairs, orderedLanguageCodes } from '../../lib/pairs';
-import { lessonStates } from './progressModel';
+import { lessonStates, nextLessonId } from './progressModel';
+import { LessonPath } from '../components/LessonPath';
 import { alphabetCoverage } from '../../lib/coverage';
 import { CkbEmbedContext } from '../ckbScript';
 import { ExplanationLang, useLanguageName, useLText } from '../hooks';
@@ -132,49 +133,7 @@ function CourseMapInner() {
           )}
         </div>
       )}
-      <ol className="level-list">
-        {course.levels.map((level) => (
-          <li key={level.code} className={`level level-${level.status}`}>
-            <h2>
-              <span className="level-code">{level.code}</span>{' '}
-              {level.status === 'planned' && <span className="tag tag-muted">{t('courses.levelStatus.planned')}</span>}
-            </h2>
-            {level.units.length === 0 && <p className="muted small">{t('courses.levelEmpty')}</p>}
-            {level.units.map((unit) => (
-              <section key={unit.id} className="unit card" aria-labelledby={`u-${unit.id}`}>
-                <h3 id={`u-${unit.id}`}><span aria-hidden="true">{unit.icon} </span><Txt text={l(unit.title)} lang={source} /></h3>
-                <LBlock value={unit.description} className="small muted" />
-                <ol className="lesson-path">
-                  {unit.lessons.map((ref, i) => {
-                    const st = states.get(ref.id)!;
-                    const lesson = bundle.lessons.get(ref.id);
-                    const title = lesson ? l(lesson.title) : l(ref.title);
-                    const icon = { completed: '✓', available: String(i + 1), locked: '🔒', planned: '…' }[st.state];
-                    const inner = (
-                      <>
-                        <span className={`node node-${st.state}`} aria-hidden="true">{icon}</span>
-                        <Txt className="lesson-title" text={title} lang={source} />
-                        <span className="small muted">
-                          {t(`courses.lessonState.${st.state}`)}
-                          {st.progress && ` · ${Math.round(st.progress.bestScore * 100)}%`}
-                          {st.updated && ` · ${t('courses.updated')}`}
-                        </span>
-                      </>
-                    );
-                    return (
-                      <li key={ref.id}>
-                        {st.state === 'available' || st.state === 'completed'
-                          ? <Link className={`lesson-link ${st.state}`} to={`/lesson/${ref.id}`}>{inner}</Link>
-                          : <div className={`lesson-link ${st.state}`} aria-disabled="true">{inner}</div>}
-                      </li>
-                    );
-                  })}
-                </ol>
-              </section>
-            ))}
-          </li>
-        ))}
-      </ol>
+      <LessonPath course={course} bundle={bundle} states={states} current={activeCourseId === courseId ? nextLessonId(course, states) : undefined} />
       <p className="small muted"><Txt text={bundle.languages.get(target)!.endonym} lang={target} /> · {t('courses.honesty')}</p>
     </div>
   );
