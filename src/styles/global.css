@@ -90,7 +90,10 @@
 :root[data-theme='light'] { color-scheme: light; }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { font-size: calc(100% * var(--font-scale)); }
+/* Yazı ve bütün ölçüler (rem) ekran genişliğine bağlı: 390 pikselden dar ekranlarda orantılı küçülür.
+   Telefonun "ekran yakınlaştırma" ayarı büyükse uygulama ~280 piksel genişlik görür; sabit 16 px yazı
+   orada dev görünüyordu (kullanıcı bildirdi, 2026-11-05). Uygulamanın kendi yazı boyutu ayarı üstüne çarpılır. */
+html { font-size: calc(min(100%, 4.1vw) * var(--font-scale)); }
 body {
   margin: 0; background: var(--bg); color: var(--text);
   font-family: var(--font-latin); line-height: 1.55; -webkit-text-size-adjust: 100%;
