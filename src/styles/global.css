@@ -121,7 +121,8 @@ a { color: var(--primary); }
 .ipa { font-family: 'Noto Sans', 'DejaVu Sans', sans-serif; }
 
 /* Kabuk */
-.shell { min-block-size: 100dvh; display: flex; flex-direction: column; }
+.shell { min-block-size: 100dvh; display: flex; flex-direction: column; overflow-x: clip; }
+h1, h2, h3, .lesson-title, .area-name { overflow-wrap: anywhere; }
 .topbar {
   display: flex; align-items: center; gap: 0.6rem; padding: 0.6rem 1rem; background: var(--surface);
   border-block-end: 1px solid var(--border); position: sticky; inset-block-start: 0; z-index: 5; flex-wrap: wrap;
@@ -138,11 +139,12 @@ a { color: var(--primary); }
 .main { flex: 1; inline-size: 100%; max-inline-size: 64rem; margin-inline: auto; padding: 1rem 1rem 6rem; }
 .main:focus { outline: none; }
 .bottom-nav {
-  position: fixed; inset-block-end: 0; inset-inline: 0; display: grid; grid-template-columns: repeat(5, 1fr);
+  position: fixed; inset-block-end: 0; inset-inline: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
   background: var(--surface); border-block-start: 1px solid var(--border); padding-block-end: env(safe-area-inset-bottom); z-index: 5;
 }
 .bottom-nav a { display: flex; flex-direction: column; align-items: center; padding: 0.4rem 0.2rem; margin: 0.25rem; font-size: 0.78rem; font-weight: 700; color: var(--muted); text-decoration: none; border: 2px solid transparent; border-radius: 12px; }
 .bottom-nav a span { font-size: 1.45rem; }
+.bottom-nav a .nav-label { font-size: 0.78rem; }
 .bottom-nav a.active { color: var(--blue); background: var(--blue-soft); border-color: var(--blue); }
 
 /* Kartlar ve düğmeler */
@@ -274,8 +276,8 @@ a { color: var(--primary); }
 .unit-desc, .unit-desc p { font-size: 0.9rem; margin: 0; color: #fff; }
 .unit-icon { font-size: 2.4rem; }
 .path .lesson-path { display: flex; flex-direction: column; align-items: center; gap: 1.1rem; padding-block: 1.2rem 0.4rem; }
-.path .lesson-path > li { transform: translateX(calc(var(--off, 0) * 3.4rem)); }
-.path-node { position: relative; display: flex; flex-direction: column; align-items: center; gap: 0.35rem; text-decoration: none; color: var(--text); background: none; padding: 0; inline-size: 9rem; text-align: center; }
+.path .lesson-path > li { transform: translateX(calc(var(--off, 0) * min(3.4rem, 10vw))); }
+.path-node { position: relative; display: flex; flex-direction: column; align-items: center; gap: 0.35rem; text-decoration: none; color: var(--text); background: none; padding: 0; inline-size: min(9rem, 40vw); text-align: center; }
 .path-node .node { inline-size: 4.4rem; block-size: 4.4rem; font-size: 1.6rem; font-weight: 900; border: 0; border-block-end: 6px solid transparent; transition: transform 0.06s; }
 .path-node .lesson-title { font-size: 0.85rem; font-weight: 700; line-height: 1.25; color: var(--muted); }
 .path-node.completed .node { background: var(--u); color: #fff; border-block-end-color: var(--u-shade); }
@@ -447,6 +449,26 @@ a { color: var(--primary); }
   .bottom-nav a { padding-block: 0.9rem; }
 }
 @media (max-width: 520px) {
+  /* Telefon: üst çubuk tek satır, alt menü beş sekme sığsın; hiçbir şey yana taşmasın */
+  .main { padding-inline: 0.75rem; }
+  .lesson-top { gap: 0.5rem; }
+  .lesson-top .btn-exit { padding-inline: 0.6rem; }
+  .page-jump select { max-inline-size: 5.5rem; font-size: 0.85rem; }
+  .topbar { flex-wrap: nowrap; gap: 0.45rem; padding: 0.45rem 0.7rem; }
+  .brand-link { font-size: 1.15rem; }
+  .course-pill { font-size: 0.78rem; padding: 0.15rem 0.55rem; min-inline-size: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .topbar > .btn-small, .profile-chip { display: none; }
+  .top-stats { gap: 0.5rem; font-size: 0.9rem; flex-shrink: 0; }
+  .bottom-nav a { margin: 0.2rem 0.1rem; padding: 0.3rem 0; font-size: 0.68rem; min-inline-size: 0; }
+  .bottom-nav a span[aria-hidden] { font-size: 1.25rem; }
+  .bottom-nav .nav-label { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-inline-size: 100%; font-size: 0.68rem; }
+  h1 { font-size: 1.35rem; }
+  .unit-banner { padding: 0.7rem 0.85rem; }
+  .unit-icon { font-size: 1.9rem; }
+  .area { min-block-size: 6.2rem; padding: 0.75rem; }
+  .area-icon { font-size: 1.8rem; }
+  .area-name { font-size: 0.95rem; }
+  .area-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
   .match { grid-template-columns: 1fr 1fr; gap: 0.4rem; }
   .choice { font-size: 1rem; }
   .grade-row { grid-template-columns: 1fr 1fr; }

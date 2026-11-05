@@ -78,11 +78,11 @@ function Shell() {
       </main>
       {!inLesson && (
         <nav className="bottom-nav" aria-label={t('common.mainNav')}>
-          <NavLink to="/" end><span aria-hidden="true">🏠</span>{t('areas.home')}</NavLink>
-          <NavLink to="/practice" end><span aria-hidden="true">🏋️</span>{t('areas.practice')}</NavLink>
-          <NavLink to="/review"><span aria-hidden="true">🃏</span>{t('areas.review')}</NavLink>
-          <NavLink to="/progress"><span aria-hidden="true">📈</span>{t('areas.progress')}</NavLink>
-          <NavLink to="/settings"><span aria-hidden="true">⚙️</span>{t('areas.settings')}</NavLink>
+          <NavLink to="/" end><span aria-hidden="true">🏠</span><span className="nav-label">{t('areas.home')}</span></NavLink>
+          <NavLink to="/practice" end><span aria-hidden="true">🏋️</span><span className="nav-label">{t('areas.practice')}</span></NavLink>
+          <NavLink to="/review"><span aria-hidden="true">🃏</span><span className="nav-label">{t('areas.review')}</span></NavLink>
+          <NavLink to="/progress"><span aria-hidden="true">📈</span><span className="nav-label">{t('areas.progress')}</span></NavLink>
+          <NavLink to="/settings"><span aria-hidden="true">⚙️</span><span className="nav-label">{t('areas.settings')}</span></NavLink>
         </nav>
       )}
     </div>
