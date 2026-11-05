@@ -5,7 +5,7 @@ import { useLiveQuery } from 'dexie-react-hooks';
 import { useApp } from '../../state/AppContext';
 import type { CkbScript } from '../ckbScript';
 import { db } from '../../db/db';
-import { deleteProfile, saveSetting, unenroll, updateProfile } from '../../db/repo';
+import { deleteProfile, MAX_FONT_SCALE, MIN_FONT_SCALE, saveSetting, unenroll, updateProfile } from '../../db/repo';
 import { exportBackup, parseBackup, restoreBackup } from '../../db/backup';
 import { cloneBundle, importPackage, removePackage } from '../../content/packages';
 import { bundleToPackage } from '../../content/bundle';
@@ -151,7 +151,7 @@ export function SettingsPage() {
           </select>
         </label>
         <label className="field"><span>{t('settings.fontSize')}: {Math.round(settings.fontScale * 100)}%</span>
-          <input type="range" min={0.85} max={1.6} step={0.05} value={settings.fontScale} onChange={(e) => setSetting('fontScale', Number(e.target.value))} />
+          <input type="range" min={MIN_FONT_SCALE} max={MAX_FONT_SCALE} step={0.05} value={settings.fontScale} onChange={(e) => setSetting('fontScale', Number(e.target.value))} />
         </label>
         <label className="check"><input type="checkbox" checked={settings.reduceMotion} onChange={(e) => setSetting('reduceMotion', e.target.checked)} /> {t('settings.reduceMotion')}</label>
         <label className="field"><span>{t('settings.ckbScript.label')}</span>

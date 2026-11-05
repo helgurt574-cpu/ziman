@@ -104,3 +104,14 @@ describe('yedekleme', () => {
     expect(() => parseBackup({ format: 'ziman-backup', version: 99, exportedAt: '', tables: {} })).toThrow();
   });
 });
+
+describe('yazı boyutu', () => {
+  it('kayıtlı %150 bir kereliğine %100 olur; sonra seçilen değer korunur, en çok %130', async () => {
+    await db.settings.put({ key: 'fontScale', value: 1.5 });
+    expect((await loadSettings()).fontScale).toBe(1);
+    await saveSetting('fontScale', 1.2);
+    expect((await loadSettings()).fontScale).toBe(1.2);
+    await saveSetting('fontScale', 1.6);
+    expect((await loadSettings()).fontScale).toBe(1.3);
+  });
+});

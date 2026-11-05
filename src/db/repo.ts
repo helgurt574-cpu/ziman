@@ -12,7 +12,7 @@ export const newId = () =>
 export interface AppSettings {
   activeProfileId?: string;
   theme: 'system' | 'light' | 'dark';
-  fontScale: number; // 0.85 - 1.6
+  fontScale: number; // 0.85 - 1.3
   gamification: boolean; // puan, rozet, günlük hedef
   streaks: boolean; // seri göstergesi
   dailyGoal: number; // günlük alıştırma hedefi
@@ -40,11 +40,24 @@ export async function loadSettings(): Promise<AppSettings> {
   const rows = await db.settings.toArray();
   const out: Record<string, unknown> = { ...DEFAULT_SETTINGS };
   for (const r of rows) out[r.key] = r.value;
+  // Bir kerelik: yazı boyutu %100'e döner (2026-11-05). Bazı cihazlarda %150 kayıtlı kalmıştı ve yeni
+  // ölçekli düzende ekrana sığmıyordu; öğrenci isterse yeniden değiştirebilir (en çok %130).
+  if (!rows.some((r) => r.key === FONT_RESET_KEY)) {
+    out.fontScale = DEFAULT_SETTINGS.fontScale;
+    await db.settings.bulkPut([{ key: 'fontScale', value: DEFAULT_SETTINGS.fontScale }, { key: FONT_RESET_KEY, value: true }]);
+  }
+  out.fontScale = Math.min(MAX_FONT_SCALE, Math.max(MIN_FONT_SCALE, Number(out.fontScale) || 1));
   return out as unknown as AppSettings;
 }
 
+const FONT_RESET_KEY = 'fontScaleReset-2026-11-05';
+export const MIN_FONT_SCALE = 0.85;
+export const MAX_FONT_SCALE = 1.3;
+
 export async function saveSetting<K extends keyof AppSettings>(key: K, value: AppSettings[K]) {
   await db.settings.put({ key, value });
+  // Öğrencinin kendi seçtiği yazı boyutu bir kerelik sıfırlamadan etkilenmez
+  if (key === 'fontScale') await db.settings.put({ key: FONT_RESET_KEY, value: true });
 }
 
 // --- Profiller ve kurslar --------------------------------------------------
