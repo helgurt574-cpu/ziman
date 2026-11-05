@@ -282,7 +282,9 @@ h1, h2, h3, .lesson-title, .area-name { overflow-wrap: anywhere; }
 .unit-desc, .unit-desc p { font-size: 0.9rem; margin: 0; color: #fff; }
 .unit-icon { font-size: 2.4rem; }
 .path .lesson-path { display: flex; flex-direction: column; align-items: center; gap: 1.1rem; padding-block: 1.2rem 0.4rem; }
-.path .lesson-path > li { transform: translateX(calc(var(--off, 0) * min(3.4rem, 10vw))); }
+/* Zikzak transform ile DEĞİL göreli konumla: Samsung WebView transform'lu öğelerin yazılarını yapışkan
+   üst çubuğun üstüne çiziyordu (kullanıcı ekran görüntüsü, 2026-11-05) */
+.path .lesson-path > li { position: relative; inset-inline-start: calc(var(--off, 0) * min(3.4rem, 10vw)); }
 .path-node { position: relative; display: flex; flex-direction: column; align-items: center; gap: 0.35rem; text-decoration: none; color: var(--text); background: none; padding: 0; inline-size: min(9rem, 40vw); text-align: center; }
 .path-node .node { inline-size: 4.4rem; block-size: 4.4rem; font-size: 1.6rem; font-weight: 900; border: 0; border-block-end: 6px solid transparent; transition: transform 0.06s; }
 .path-node .lesson-title { font-size: 0.85rem; font-weight: 700; line-height: 1.25; color: var(--muted); }
@@ -296,8 +298,7 @@ h1, h2, h3, .lesson-title, .area-name { overflow-wrap: anywhere; }
 .path-node.locked, .path-node.planned { opacity: 1; }
 .path-node:hover .node { filter: brightness(1.05); }
 .path-node:active .node { transform: translateY(3px); border-block-end-width: 3px; }
-.path-start { position: absolute; inset-block-start: -2.1rem; background: var(--surface); color: var(--u-dark); border: 2px solid var(--border); border-radius: 12px; padding: 0.15rem 0.7rem; font-weight: 900; font-size: 0.85rem; text-transform: uppercase; animation: bob 1.4s ease-in-out infinite; }
-@keyframes bob { 50% { transform: translateY(-4px); } }
+.path-start { position: absolute; inset-block-start: -2.1rem; background: var(--surface); color: var(--u-dark); border: 2px solid var(--border); border-radius: 12px; padding: 0.15rem 0.7rem; font-weight: 900; font-size: 0.85rem; text-transform: uppercase; }
 .path .lesson-path > li:has(.current) { margin-block-start: 1.6rem; }
 
 /* Ders */
