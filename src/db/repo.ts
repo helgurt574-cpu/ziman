@@ -129,6 +129,8 @@ export async function completeLesson(r: LessonResult): Promise<LessonProgress> {
       points: Math.max(prev?.points ?? 0, r.points),
       completedAt: passed ? (prev?.completedAt ?? now) : prev?.completedAt,
       updatedAt: now,
+      // Yeniden geçilen ders tekrar listesinden çıkar
+      ...(prev?.relearnAt !== undefined && !passed ? { relearnAt: prev.relearnAt } : {}),
     };
     await db.lessonProgress.put(progress);
     await db.enrollments.update(`${r.profileId}:${r.courseId}`, { lastLessonId: r.lesson.id, lastActiveAt: now });
@@ -138,6 +140,23 @@ export async function completeLesson(r: LessonResult): Promise<LessonProgress> {
     ]);
     return progress;
   });
+}
+
+/** Kaç ders sonra "tam öğrenemedim" dersi yeniden önüne gelsin */
+export const RELEARN_AFTER_LESSONS = 3;
+
+/** "Tam öğrenemedim, sonra tekrar göster": birkaç ders sonra ana sayfada yeniden önerilir. */
+export async function markRelearn(profileId: string, courseId: string, lessonId: string) {
+  const done = await db.lessonProgress.where('[profileId+courseId]').equals([profileId, courseId]).filter((p) => p.status === 'completed').count();
+  await db.lessonProgress.update(`${profileId}:${lessonId}`, { relearnAt: done + RELEARN_AFTER_LESSONS });
+}
+
+export async function clearRelearn(profileId: string, lessonId: string) {
+  const p = await db.lessonProgress.get(`${profileId}:${lessonId}`);
+  if (p && p.relearnAt !== undefined) {
+    const { relearnAt: _drop, ...rest } = p;
+    await db.lessonProgress.put(rest);
+  }
 }
 
 export async function ensureReviewCards(profileId: string, courseId: string, refs: { kind: 'word' | 'letter'; refId: string }[]) {

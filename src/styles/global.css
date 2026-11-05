@@ -305,6 +305,12 @@ h1, h2, h3, .lesson-title, .area-name { overflow-wrap: anywhere; }
 .path-node.kind-checkpoint .node { inline-size: 5rem; block-size: 5rem; font-size: 2rem; border-radius: 22px; }
 .path-node.locked .node, .path-node.planned .node { background: var(--surface-2); color: var(--muted); border-block-end: 6px solid var(--border); }
 .path-node.locked, .path-node.planned { opacity: 1; }
+.path-node.attempted:not(.current) .node { border-style: dashed; }
+.path-score { font-size: 0.75rem; font-weight: 800; color: var(--warn); background: var(--warn-soft); border-radius: 999px; padding: 0 0.5rem; }
+.path-relearn { position: absolute; inset-block-start: -0.3rem; inset-inline-end: 1.6rem; font-size: 1.1rem; }
+.relearn-card { border-color: var(--unit-4); }
+.relearn-card h2 { margin-block-start: 0; }
+.relearn-card .plain-list { display: grid; gap: 0.5rem; }
 .path-node:hover .node { filter: brightness(1.05); }
 .path-node:active .node { transform: translateY(3px); border-block-end-width: 3px; }
 .path-start { position: absolute; inset-block-start: -2.1rem; background: var(--surface); color: var(--u-dark); border: 2px solid var(--border); border-radius: 12px; padding: 0.15rem 0.7rem; font-weight: 900; font-size: 0.85rem; text-transform: uppercase; }
@@ -508,3 +514,10 @@ h1, h2, h3, .lesson-title, .area-name { overflow-wrap: anywhere; }
 .ckb-dual-block .ckb-latin-sub { display: block; font-size: 0.72em; color: var(--muted); text-align: end; margin-top: 0.15em; }
 .ckb-latin-sub, .ckb-dual rt[lang='ckb-Latn'] { font-family: var(--font-latin); }
 .sentence-latin { margin: 0.1rem 0 0; }
+/* Uzun Soranî metin satır içinde: iki ayrı, kırılabilir satır (ruby satır kıramıyor) */
+.ckb-dual-stack { display: inline-block; max-inline-size: 100%; vertical-align: top; overflow-wrap: anywhere; }
+.ckb-dual-stack > span { display: block; }
+.ckb-dual-stack .ckb-latin-sub, .ckb-dual-stack .ckb-arab { font-size: 0.72em; color: var(--muted); margin-top: 0.15em; font-weight: normal; }
+/* Alıştırma uyaranı ve seçenekler: uzun metin kutudan taşmasın */
+.stimulus > *, .choice, .statement, .exercise-prompt { min-inline-size: 0; overflow-wrap: anywhere; }
+.stimulus { flex-wrap: wrap; }

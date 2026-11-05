@@ -1,10 +1,10 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { CkbEmbedContext, ckbLatinPrimary, isCkb, useCkbEmbed, useCkbScript } from '../ckbScript';
 import { ckbToLatin } from '../../lib/ckbLatin';
 import { useApp, useCourseLessons } from '../../state/AppContext';
-import { completeLesson, enroll, recordAttempt } from '../../db/repo';
+import { completeLesson, enroll, markRelearn, recordAttempt, RELEARN_AFTER_LESSONS } from '../../db/repo';
 import { LBlock, Notice, ProgressBar, Txt } from '../components/common';
 import { ExerciseView, Feedback, type Verdict } from './exercises';
 import { SectionView } from './sections';
@@ -61,6 +61,43 @@ export function markUnanswered(lesson: Lesson, outcomes: Map<string, Outcome>): 
   return n;
 }
 
+/** Adımın kalıcı anahtarı (yarım kalan dersi kaydedip geri yüklemek için) */
+const stepKey = (s: Step) => (s.kind === 'intro' ? 'i' : s.kind === 'section' ? `s:${s.section.id}` : `e:${s.section.id}:${s.exercise.id}:${s.retry ? 1 : 0}`);
+
+function stepsFromKeys(lesson: Lesson, keys: string[]): Step[] | undefined {
+  const out: Step[] = [];
+  for (const k of keys) {
+    if (k === 'i') { out.push({ kind: 'intro' }); continue; }
+    const [kind, secId, exId, retry] = k.split(':');
+    const section = lesson.sections.find((x) => x.id === secId);
+    if (!section) return undefined;
+    if (kind === 's' && section.type !== 'exercises') out.push({ kind: 'section', section });
+    else if (kind === 'e' && section.type === 'exercises') {
+      const exercise = section.exercises.find((e) => e.id === exId);
+      if (!exercise) return undefined;
+      out.push({ kind: 'exercise', section, exercise, retry: retry === '1' });
+    } else return undefined;
+  }
+  return out;
+}
+
+/** Yarım kalan ders: adım sırası, nerede kalındığı ve verilen cevaplar (cihazda, ders sürümüne bağlı). */
+interface SavedRun { keys: string[]; index: number; outcomes: [string, Outcome][] }
+const runKey = (profileId: string, lesson: Lesson) => `ziman-lesson-run:${profileId}:${lesson.id}:v${lesson.version}`;
+function loadRun(profileId: string | undefined, lesson: Lesson): { steps: Step[]; index: number; outcomes: Map<string, Outcome> } | undefined {
+  if (!profileId) return undefined;
+  try {
+    const raw = localStorage.getItem(runKey(profileId, lesson));
+    if (!raw) return undefined;
+    const r = JSON.parse(raw) as SavedRun;
+    const steps = stepsFromKeys(lesson, r.keys);
+    if (!steps || r.index <= 0 || r.index >= steps.length) return undefined;
+    return { steps, index: r.index, outcomes: new Map(r.outcomes) };
+  } catch {
+    return undefined;
+  }
+}
+
 /**
  * Dersten çıkış: öğrenci dersi hangi sayfadan açtıysa oraya döner (ders yolu orada kaldığı yeri
  * hatırlar). Uygulama doğrudan derste açıldıysa (geçmiş yok) kurs sayfasına gider.
@@ -98,11 +135,27 @@ function LessonRun({ lesson }: { lesson: Lesson }) {
   const { bundle, profile, settings } = useApp();
   const { resolve } = useLText();
   const course = bundle.courses.get(lesson.courseId)!;
-  const [steps, setSteps] = useState<Step[]>(() => buildSteps(lesson));
-  const [index, setIndex] = useState(0);
+  // Yarım kalan ders kaldığı yerden sürer (öğrenci "ilerleme kaydedilmiyor" demişti, 2026-11-05)
+  const [saved] = useState(() => loadRun(profile?.id, lesson));
+  const [steps, setSteps] = useState<Step[]>(() => saved?.steps ?? buildSteps(lesson));
+  const [index, setIndex] = useState(saved?.index ?? 0);
+  const [resumed, setResumed] = useState(!!saved);
   const [verdict, setVerdict] = useState<Verdict>();
-  const [outcomes] = useState(() => new Map<string, Outcome>());
+  const [outcomes] = useState(() => saved?.outcomes ?? new Map<string, Outcome>());
   const [result, setResult] = useState<{ progress: LessonProgress; score: number; points: number; counted: number; unanswered: number }>();
+  const [answered, setAnswered] = useState(0);
+  useEffect(() => {
+    if (!profile || result) return;
+    const key = runKey(profile.id, lesson);
+    if (index === 0 && outcomes.size === 0) { localStorage.removeItem(key); return; }
+    const run: SavedRun = { keys: steps.map(stepKey), index, outcomes: [...outcomes.entries()] };
+    try { localStorage.setItem(key, JSON.stringify(run)); } catch { /* depolama dolu: sessizce geç */ }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [index, steps, answered, profile?.id]);
+  const restart = () => {
+    if (profile) localStorage.removeItem(runKey(profile.id, lesson));
+    navigate(0);
+  };
   const headingRef = useRef<HTMLHeadingElement>(null);
   const leave = useLeaveLesson(course.id);
 
@@ -119,6 +172,7 @@ function LessonRun({ lesson }: { lesson: Lesson }) {
 
   const go = (i: number) => {
     setVerdict(undefined);
+    setResumed(false);
     setIndex(i);
     requestAnimationFrame(() => headingRef.current?.focus());
   };
@@ -129,12 +183,14 @@ function LessonRun({ lesson }: { lesson: Lesson }) {
     const unanswered = markUnanswered(lesson, outcomes);
     const { score, points, counted } = computeScore(outcomes);
     const progress = await completeLesson({ profileId: profile.id, courseId: course.id, lesson, score, points, attempts: [] });
+    localStorage.removeItem(runKey(profile.id, lesson));
     setResult({ progress, score, points, counted, unanswered });
   };
 
   const onChecked = async (v: Verdict) => {
     if (step.kind !== 'exercise' || !profile) return;
     setVerdict(v);
+    setAnswered((n) => n + 1);
     const { exercise, section, retry } = step;
     if (v.skipped) {
       outcomes.set(exercise.id, { firstTry: null, skipped: true, assessment: section.assessment, skill: exercise.skill });
@@ -182,6 +238,12 @@ function LessonRun({ lesson }: { lesson: Lesson }) {
         </label>
       </div>
 
+      {resumed && (
+        <Notice kind="info">
+          {t('lesson.resumed')}{' '}
+          <button type="button" className="link-btn" onClick={restart}>{t('lesson.restart')}</button>
+        </Notice>
+      )}
       <section className="lesson-step" aria-labelledby="step-title">
         <div className="step-kicker small muted">
           {step.kind === 'exercise' && step.retry ? `↻ ${t('lesson.retry')} · ` : ''}
@@ -269,7 +331,9 @@ function LessonResults({ lesson, result, outcomes, gamification, onRetry }: {
   outcomes: Map<string, Outcome>; gamification: boolean; onRetry: () => void;
 }) {
   const { t } = useTranslation();
+  const { profile } = useApp();
   const leave = useLeaveLesson(lesson.courseId);
+  const [relearn, setRelearn] = useState(false);
   const passed = result.score >= lesson.passThreshold;
   const skipped = [...outcomes.values()].filter((o) => o.skipped).length;
   const bySkill = new Map<Skill, { ok: number; n: number }>();
@@ -295,6 +359,18 @@ function LessonResults({ lesson, result, outcomes, gamification, onRetry }: {
         ))}
       </ul>
       <p className="small muted">{t('results.cardsAdded')}</p>
+      {/* Öğrenci dersi tam öğrenemediğini söyleyebilir: birkaç ders sonra ana sayfada yeniden önüne gelir */}
+      {relearn
+        ? <Notice kind="ok">{t('results.relearnDone', { count: RELEARN_AFTER_LESSONS })}</Notice>
+        : (
+          <p>
+            <button type="button" className="btn btn-ghost" onClick={async () => {
+              if (!profile) return;
+              await markRelearn(profile.id, lesson.courseId, lesson.id);
+              setRelearn(true);
+            }}>🔁 {t('results.relearn')}</button>
+          </p>
+        )}
       <div className="row gap wrap">
         <Link className="btn btn-primary" to={`/course/${lesson.courseId}`} onClick={leave}>{t('results.backToMap')}</Link>
         <Link className="btn btn-secondary" to="/review">{t('results.goReview')}</Link>

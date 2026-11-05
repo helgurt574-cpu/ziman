@@ -9,7 +9,7 @@
 | Uygulama kodu (`src/`, `scripts/`, `tests/`) | **GPL-3.0-or-later** ([LICENSE](LICENSE)) | Uygulamanın ve türevlerinin özgür kalmasını sağlar. Kullanılan bütün bağımlılıklar (MIT, Apache-2.0, MPL-2.0, OFL-1.1) GPL-3.0 ile uyumludur |
 | Ders içerikleri (`content/courses`, `content/lexicon`) | **CC BY-SA 4.0** | Wikimedia/Wiktionary ile aynı lisans; öğretmenler içeriği uyarlayıp paylaşabilir, türevler de açık kalır. CC BY-SA 4.0, GPL-3.0 ile tek yönlü uyumludur |
 | Dil verileri (alfabe, harf adları) | **CC0 1.0** | Standart alfabeler olgusal bilgidir; serbestçe kullanılabilmeli |
-| Yapay sesler (`public/audio`) | Dile göre değişir | İngilizce (Piper ljspeech) ve Farsça (Piper amir): **CC0**. Kurmancî (Piper berfin_renas): **CC BY-NC 4.0**. Türkçe (Piper dfki): **CC BY-NC-SA 4.0**. Her ses listesi (`content/audio/*.json`) kendi lisansını taşır |
+| Yapay sesler (`public/audio`) | Dile göre değişir | İngilizce (Piper ljspeech): **CC0**. Farsça (Piper gyro, 2026-11-05'ten beri): lisansı tam belirtilmemiş, ücretsiz dağıtımda kullanılıyor, ticari kullanımda değiştirilmeli. Kurmancî (Piper berfin_renas): **CC BY-NC 4.0**. Türkçe (Piper dfki): **CC BY-NC-SA 4.0**. Her ses listesi (`content/audio/*.json`) kendi lisansını taşır |
 
 Uygulama Google Play'e konacaksa GPL-3.0 bir engel değildir. App Store dağıtımında GPL ile ilgili bilinen uyumsuzluklar nedeniyle bu karar yeniden değerlendirilmelidir. Daha esnek bir kod lisansı istenirse (ör. MPL-2.0 ya da Apache-2.0), bütün kod şimdilik tek bir yazara ait olduğundan değişiklik hâlâ kolaydır.
 
@@ -38,7 +38,8 @@ TypeScript (Apache-2.0), Vite, Vitest, ESLint, typescript-eslint, @vitejs/plugin
 | Dil | Ses | Lisans | Kullanım |
 |---|---|---|---|
 | İngilizce | en_US-ljspeech-medium | Kamu malı (LJ Speech) | ✅ Kullanılıyor |
-| Farsça | fa_IR-amir-medium | CC0 | ✅ Kullanılıyor |
+| Farsça | fa_IR-gyro-medium | Belirtilmemiş: Piper resmi ses deposu; kaynak model "Persian TTS Male" VITS (OpenRAIL), veri setinin lisansı yazılmamış | ✅ Kullanılıyor (2026-11-05, proje sahibi seçti; ticari kullanımda değiştirilmeli) |
+| Farsça (eski) | fa_IR-amir-medium | CC0 | Artık kullanılmıyor (anlaşılmaz bulundu) |
 | Kurmancî | ku_TR-berfin_renas-medium (Berfin & Renas) | CC BY-NC 4.0 (temel model Blizzard 2013 lisanslı) | ✅ Kullanılıyor — proje sahibinin onayıyla (2026-10-27) |
 | Türkçe | tr_TR-dfki-medium | CC BY-NC-SA 4.0 | ✅ Kullanılıyor — proje sahibinin onayıyla (2026-10-27) |
 | Türkçe | fahrettin, fettah | — | ❌ Piper deposundan kaldırılmış |

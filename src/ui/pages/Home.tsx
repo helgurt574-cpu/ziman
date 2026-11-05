@@ -6,7 +6,7 @@ import { db, type LessonProgress } from '../../db/db';
 import { activitySummary } from '../../db/repo';
 import { courseIdFor } from '../../lib/pairs';
 import { lessonStates, nextLessonId } from './progressModel';
-import { useLanguageName } from '../hooks';
+import { useLanguageName, useLText } from '../hooks';
 import { Notice, ProgressBar } from '../components/common';
 import { LessonPath } from '../components/LessonPath';
 import { CkbEmbedContext } from '../ckbScript';
@@ -36,6 +36,7 @@ export function Home() {
   const { course } = useActiveCourse();
   const lessonsReady = useCourseLessons(course?.id);
   const langName = useLanguageName();
+  const { l } = useLText();
   const progress = useLiveQuery(
     () => (profile && activeCourseId ? db.lessonProgress.where('[profileId+courseId]').equals([profile.id, activeCourseId]).toArray() : Promise.resolve([] as LessonProgress[])),
     [profile?.id, activeCourseId], [],
@@ -43,6 +44,9 @@ export function Home() {
   const activity = useLiveQuery(() => (profile ? activitySummary(profile.id) : Promise.resolve({ todayCount: 0, streak: 0 })), [profile?.id], { todayCount: 0, streak: 0 });
 
   const states = course && lessonsReady ? lessonStates(course, bundle, progress, settings.unlockAll) : new Map();
+  // "Tam öğrenemedim" denilen ve zamanı gelen dersler (kurstaki tamamlanmış ders sayısına göre)
+  const doneCount = progress.filter((p) => p.status === 'completed').length;
+  const relearnDue = progress.filter((p) => p.relearnAt !== undefined && doneCount >= p.relearnAt);
   const next = course ? nextLessonId(course, states) : undefined;
   const available = [...states.values()].filter((s) => s.state !== 'planned').length;
   const [src, tgt] = activeCourseId?.split('-') ?? [];
@@ -72,6 +76,18 @@ export function Home() {
 
       {course && !lessonsReady && <p role="status" className="muted">{t('common.loading')}</p>}
       {course && lessonsReady && !next && available > 0 && <Notice kind="ok">{t('home.allDone')}</Notice>}
+      {relearnDue.length > 0 && (
+        <section className="relearn-card card" aria-labelledby="relearn-title">
+          <h2 id="relearn-title">🔁 {t('home.relearnTitle')}</h2>
+          <p className="small muted">{t('home.relearnHint')}</p>
+          <ul className="plain-list">
+            {relearnDue.map((p) => {
+              const lesson = bundle.lessons.get(p.lessonId);
+              return lesson ? <li key={p.id}><Link className="btn btn-primary" to={`/lesson/${lesson.id}`}>{l(lesson.title)}</Link></li> : null;
+            })}
+          </ul>
+        </section>
+      )}
       {course && lessonsReady && (
         <ExplanationLang.Provider value={course.source}>
           <CkbEmbedContext.Provider value={course.target === 'ckb'}>

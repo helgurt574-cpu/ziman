@@ -46,7 +46,11 @@ export function CkbDual({ text, as: As = 'span', className = '', mode = 'arabLat
     return <As lang="ar" dir="rtl" className={`script-arab ${className}`.trim()}>{text}</As>;
   }
   if (mode === 'latin') return <As lang="ckb-Latn" dir="ltr" className={className} title={text}>{latin}</As>;
+  // Uzun metin (cümle) ruby içinde satır kıramıyor, dar ekranda ya da büyük yazıda yana taşıyordu
+  // (kullanıcı bildirdi, 2026-11-05): uzun metinler satır içinde de iki ayrı, kırılabilir satır olur.
+  const long = text.length > 24 || (text.match(/\s/g)?.length ?? 0) >= 3;
   const block = typeof As === 'string' && BLOCK_TAGS.has(As);
+  const stacked = !block && long;
   if (mode === 'arabLatin') {
     if (block) {
       return (
@@ -56,9 +60,25 @@ export function CkbDual({ text, as: As = 'span', className = '', mode = 'arabLat
         </As>
       );
     }
+    if (stacked) {
+      return (
+        <As lang="ckb" dir="rtl" className={`ckb-dual-stack script-arab ${className}`.trim()}>
+          <span className="ckb-arab-main">{text}</span>
+          <span className="ckb-latin-sub" lang="ckb-Latn" dir="ltr">{latin}</span>
+        </As>
+      );
+    }
     return (
       <As className={`ckb-dual ${className}`.trim()} dir="rtl">
         <ruby className="script-arab" lang="ckb" dir="rtl">{text}<rt lang="ckb-Latn" dir="ltr">{latin}</rt></ruby>
+      </As>
+    );
+  }
+  if (stacked) {
+    return (
+      <As lang="ckb-Latn" dir="ltr" className={`ckb-dual-stack ${className}`.trim()}>
+        <span className="ckb-latin">{latin}</span>
+        <span className="ckb-arab script-arab" lang="ckb" dir="rtl">{text}</span>
       </As>
     );
   }

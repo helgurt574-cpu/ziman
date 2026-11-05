@@ -25,6 +25,7 @@ const en: Messages = {
     plannedNote: 'Every direction can be chosen. Courses marked "Content in preparation" have no lessons yet, but the alphabet board works.',
   },
   home: {
+    relearnTitle: 'Time to review', relearnHint: 'Lessons you said you didn\'t fully learn are waiting for you.',
     hello: 'Hello, {{name}}!', learning: 'You are learning {{target}} through {{source}}.',
     continue: 'Continue where you left off', start: 'Start the first lesson', allDone: 'You have completed every ready lesson in this course. New lessons will appear here.',
     lessonsDone: 'lessons completed', dueCards: 'review cards due', dailyGoal: "today's goal", streak: 'day streak', areas: 'Learning areas',
@@ -47,6 +48,7 @@ const en: Messages = {
     updated: 'lesson updated', honesty: 'Levels without content never count as completed.',
   },
   lesson: {
+    resumed: 'You are continuing where you left off.', restart: 'Start over',
     exit: 'Exit', jumpTo: 'Go to page', skipExercise: 'Skip', answered: 'answered', progress: 'Step {{current}} of {{total}}', navigation: 'Lesson navigation', start: 'Start lesson', finish: 'Finish lesson',
     retry: 'Retry', outcomes: 'By the end of this lesson', level: 'Level', duration: 'Duration', difficulty: 'Difficulty', contentStatus: 'Content status',
     minutes_one: '{{count}} minute', minutes_other: '{{count}} minutes',
@@ -72,6 +74,7 @@ const en: Messages = {
     skip: 'Skip this exercise', skipped: 'Exercise skipped; it does not count towards your score.',
   },
   results: {
+    relearn: 'I didn\'t really learn this, show it again later', relearnDone: 'OK: this lesson will come back after {{count}} lessons.',
     passed: 'Lesson passed!', notPassed: 'Lesson saved — let’s practise a bit more',
     basis: 'Score is based on first attempts at {{count}} assessment questions (pass mark {{threshold}}%).',
     skipped_one: '{{count}} audio exercise was skipped and not scored.', skipped_other: '{{count}} audio exercises were skipped and not scored.',

@@ -43,6 +43,11 @@ export interface LessonProgress {
   points: number;
   completedAt?: number;
   updatedAt: number;
+  /**
+   * "Tam öğrenemedim": öğrenci bu dersi yeniden görmek istedi. Kurstaki tamamlanmış ders sayısı bu
+   * değere ulaşınca ders ana sayfada "Tekrar zamanı" olarak öne çıkar; ders yeniden geçilince silinir.
+   */
+  relearnAt?: number;
 }
 
 export interface AttemptRecord {

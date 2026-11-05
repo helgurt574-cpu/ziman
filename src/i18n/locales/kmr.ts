@@ -28,6 +28,7 @@ const kmr: PartialMessages = {
     plannedNote: 'Hemû alî dikarin bên hilbijartin. Di kursên "Naverok tê amadekirin" de hîn ders tune ne, lê tabloya alfabeyê dixebite.',
   },
   home: {
+    relearnTitle: 'Dema dubarekirinê', relearnHint: 'Dersên ku te got baş hîn nebûn li benda te ne.',
     hello: 'Silav, {{name}}!', learning: 'Tu bi {{source}} {{target}} hîn dibî.',
     continue: 'Ji cihê ku te hiştî bidomîne', start: 'Dersa yekem dest pê bike',
     allDone: 'Te hemû dersên amade yên vê kursê qedandin. Dema dersên nû bên zêdekirin, ew ê li vir xuya bibin.',
@@ -51,6 +52,7 @@ const kmr: PartialMessages = {
     updated: 'ders hate nûkirin', honesty: 'Astên bê naverok wek temamkirî nayên hesibandin.',
   },
   lesson: {
+    resumed: 'Tu ji cihê ku lê mayî berdewam dikî.', restart: 'Ji serî ve dest pê bike',
     exit: 'Derkeve', jumpTo: 'Here rûpelê', skipExercise: 'Derbas bike', answered: 'hate bersivandin', progress: 'Gav {{current}} / {{total}}',
     navigation: 'Navîgasyona dersê', start: 'Dersê dest pê bike', finish: 'Dersê biqedîne',
     retry: 'Dîsa', outcomes: 'Di dawiya vê dersê de', level: 'Ast', duration: 'Dem', difficulty: 'Dijwarî', contentStatus: 'Rewşa naverokê',
@@ -77,6 +79,7 @@ const kmr: PartialMessages = {
     skip: 'Vê derbasbûnê derbas bike', skipped: 'Hate derbaskirin; di pûanê de nayê hesibandin.',
   },
   results: {
+    relearn: 'Min baş hîn nebû, paşê dîsa nîşan bide', relearnDone: 'Baş e: ev ders piştî {{count}} dersan dê dîsa were pêşiya te.',
     passed: 'Te ders derbas kir!', notPassed: 'Ders hate tomarkirin — em hinekî din pratîk bikin',
     basis: 'Pûan li gorî hewldana yekem a {{count}} pirsên beşa nirxandinê hate hesibandin (sînorê derbasbûnê %{{threshold}}).',
     skipped_one: '{{count}} derbasbûna bi deng hate derbaskirin û nehate hesibandin.', skipped_other: '{{count}} derbasbûnên bi deng hatin derbaskirin û nehatin hesibandin.',

@@ -77,6 +77,8 @@ export function LessonPath({ course, bundle, states, current, scrollToCurrent = 
                     const lesson = bundle.lessons.get(ref.id);
                     const title = lesson ? l(lesson.title) : l(ref.title);
                     const isCurrent = ref.id === current;
+                    // Denenmiş ama geçilmemiş ders: kesikli halka ve en iyi puan
+                    const attempted = st.state === 'available' && !!st.progress;
                     const kindIcon = { practice: '💪', review: '🔁', checkpoint: '🏆', lesson: String(num) }[kind];
                     const icon = isCurrent ? '★' : { completed: '✓', available: kindIcon, locked: '🔒', planned: '…' }[st.state];
                     const stateText = t(`courses.lessonState.${st.state}`)
@@ -87,10 +89,12 @@ export function LessonPath({ course, bundle, states, current, scrollToCurrent = 
                         {isCurrent && <span className="path-start" aria-hidden="true">{t('path.start')}</span>}
                         <span className={`node node-${st.state}`} aria-hidden="true">{icon}</span>
                         <Txt className="lesson-title" text={title} lang={course.source} />
+                        {attempted && <span className="path-score">%{Math.round(st.progress!.bestScore * 100)}</span>}
+                        {st.progress?.relearnAt !== undefined && <span className="path-relearn" aria-hidden="true">🔁</span>}
                         <span className="sr-only">{stateText}</span>
                       </>
                     );
-                    const cls = `lesson-link path-node ${st.state} kind-${kind}${isCurrent ? ' current' : ''}`;
+                    const cls = `lesson-link path-node ${st.state} kind-${kind}${isCurrent ? ' current' : ''}${attempted ? ' attempted' : ''}${st.progress?.relearnAt !== undefined ? ' relearn' : ''}`;
                     const style = { '--off': OFFSETS[i % OFFSETS.length] } as React.CSSProperties;
                     return (
                       <li key={ref.id} style={style}>

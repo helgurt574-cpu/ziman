@@ -62,7 +62,9 @@ const prerenderedWavs = (lang: string): Map<string, string> => {
  */
 const PIPER_VOICES: Record<string, { model: string; license: string; credit: string; speakers?: string[] }> = {
   en: { model: 'en_US-ljspeech-medium', license: 'cc0-1.0', credit: 'Piper en_US-ljspeech-medium (LJ Speech, public domain)' },
-  fa: { model: 'fa_IR-amir-medium', license: 'cc0-1.0', credit: 'Piper fa_IR-amir-medium (dataset CC0)' },
+  // Farsça: proje sahibi 2026-11-05'te gyro sesini seçti (amir anlaşılmaz bulundu). Lisansı tam belli değil:
+  // Piper'ın resmi ses deposunda dağıtılıyor; "Persian TTS Male" VITS (OpenRAIL) üzerine ince ayar. Bkz. LICENSES.md.
+  fa: { model: 'fa_IR-gyro-medium', license: 'piper-fa-gyro', credit: 'Piper fa_IR-gyro-medium (gyroing; Persian TTS Male VITS, OpenRAIL)' },
   // Ticari olmayan lisanslı sesler: proje sahibi 2026-10-27'de onayladı (uygulama ücretsiz ve ticari değil).
   // Uygulama ticari kullanılırsa bu iki ses değiştirilmelidir (bkz. LICENSES.md).
   kmr: { model: 'ku_TR-berfin_renas-medium', license: 'cc-by-nc-4.0', credit: 'Piper ku_TR-berfin_renas-medium (speakers Berfin & Renas, CC BY-NC 4.0)', speakers: ['Berfin', 'Renas'] },

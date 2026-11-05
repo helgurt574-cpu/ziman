@@ -23,6 +23,7 @@ const tr = {
     plannedNote: 'Bütün dil yönleri seçilebilir. "İçerik hazırlanıyor" yazan kurslarda henüz ders yoktur; yine de alfabe panosu kullanılabilir.',
   },
   home: {
+    relearnTitle: 'Tekrar zamanı', relearnHint: 'Tam öğrenemediğini söylediğin dersler yeniden seni bekliyor.',
     hello: 'Merhaba, {{name}}!', learning: '{{source}} üzerinden {{target}} öğreniyorsun.',
     continue: 'Kaldığın yerden devam et', start: 'İlk derse başla', allDone: 'Bu kurstaki hazır derslerin hepsini tamamladın. Yeni dersler eklendikçe burada görünecek.',
     lessonsDone: 'tamamlanan ders', dueCards: 'bekleyen tekrar kartı', dailyGoal: 'bugünkü hedef', streak: 'gün üst üste', areas: 'Öğrenme alanları',
@@ -45,6 +46,7 @@ const tr = {
     updated: 'ders güncellendi', honesty: 'İçerik bulunmayan seviyeler tamamlanmış sayılmaz.',
   },
   lesson: {
+    resumed: 'Kaldığın yerden devam ediyorsun.', restart: 'Baştan başla',
     exit: 'Çık', jumpTo: 'Sayfaya git', skipExercise: 'Atla', answered: 'cevaplandı', progress: 'Adım {{current}} / {{total}}', navigation: 'Ders gezinmesi', start: 'Derse başla', finish: 'Dersi bitir',
     retry: 'Tekrar', outcomes: 'Bu dersin sonunda', level: 'Seviye', duration: 'Süre', difficulty: 'Zorluk', contentStatus: 'İçerik durumu',
     minutes_one: '{{count}} dakika', minutes_other: '{{count}} dakika',
@@ -70,6 +72,7 @@ const tr = {
     skip: 'Bu alıştırmayı atla', skipped: 'Alıştırma atlandı; puana sayılmadı.',
   },
   results: {
+    relearn: 'Tam öğrenemedim, sonra tekrar göster', relearnDone: 'Tamam: {{count}} ders sonra bu ders yeniden önüne gelecek.',
     passed: 'Dersi geçtin!', notPassed: 'Ders kaydedildi — biraz daha pratik yapalım',
     basis: 'Puan, değerlendirme bölümündeki {{count}} sorunun ilk denemesine göre hesaplandı (geçme sınırı %{{threshold}}).',
     skipped_one: 'Ses gerektiren {{count}} alıştırma atlandı ve puana katılmadı.', skipped_other: 'Ses gerektiren {{count}} alıştırma atlandı ve puana katılmadı.',

@@ -2,7 +2,7 @@ import { beforeEach, describe, expect, it } from 'vitest';
 import { ZimanDB, useDatabase, db } from './db';
 import {
   activitySummary, completeLesson, createProfile, dueCards, enroll, gradeCard, loadSettings,
-  recordAttempt, saveSetting, skillStats, weakExercises,
+  recordAttempt, saveSetting, skillStats, weakExercises, markRelearn, RELEARN_AFTER_LESSONS,
 } from './repo';
 import { exportBackup, parseBackup, restoreBackup } from './backup';
 import { loadAllBuiltinLessons } from '../content/builtin';
@@ -113,5 +113,20 @@ describe('yazı boyutu', () => {
     expect((await loadSettings()).fontScale).toBe(1.2);
     await saveSetting('fontScale', 1.6);
     expect((await loadSettings()).fontScale).toBe(1.3);
+  });
+});
+
+describe('tam öğrenemedim', () => {
+  it('işaretlenen ders birkaç ders sonra zamanı gelir; yeniden geçilince listeden çıkar', async () => {
+    const p = await setup();
+    await completeLesson({ profileId: p.id, courseId: 'tr-kmr', lesson: lessonKmr, score: 1, points: 10, attempts: [] });
+    await markRelearn(p.id, 'tr-kmr', lessonKmr.id);
+    const marked = await db.lessonProgress.get(`${p.id}:${lessonKmr.id}`);
+    expect(marked?.relearnAt).toBe(1 + RELEARN_AFTER_LESSONS);
+    // Başarısız yeni deneme işareti silmez; geçilen deneme siler
+    await completeLesson({ profileId: p.id, courseId: 'tr-kmr', lesson: lessonKmr, score: 0.1, points: 0, attempts: [] });
+    expect((await db.lessonProgress.get(`${p.id}:${lessonKmr.id}`))?.relearnAt).toBe(1 + RELEARN_AFTER_LESSONS);
+    await completeLesson({ profileId: p.id, courseId: 'tr-kmr', lesson: lessonKmr, score: 1, points: 10, attempts: [] });
+    expect((await db.lessonProgress.get(`${p.id}:${lessonKmr.id}`))?.relearnAt).toBeUndefined();
   });
 });
