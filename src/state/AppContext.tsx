@@ -9,6 +9,8 @@ import { addLoadedBuiltinLessons, builtinLessonsLoaded, loadBuiltinContent, load
 import { cloneBundle } from '../content/packages';
 import { loadAllContent } from '../content/packages';
 import { AudioService } from '../audio/AudioService';
+import { detectPlatform } from '../platform/platform';
+import { SystemBars, SystemBarsStyle } from '@capacitor/core';
 import { applyUiLanguage, pickInitialUiLanguage } from '../i18n';
 
 interface AppState {
@@ -99,6 +101,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
     root.style.setProperty('--font-scale', String(settings.fontScale));
     root.dataset.theme = settings.theme;
     root.dataset.reduceMotion = String(settings.reduceMotion);
+    // Android: durum çubuğu simgeleri temaya uysun (açık temada koyu simgeler). Telefon gece modundayken
+    // simgeler beyaz kalıp açık renkli üst çubukta okunmuyordu.
+    if (detectPlatform() === 'capacitor') {
+      const dark = settings.theme === 'dark' || (settings.theme === 'system' && !!window.matchMedia?.('(prefers-color-scheme: dark)').matches);
+      void SystemBars.setStyle({ style: dark ? SystemBarsStyle.Dark : SystemBarsStyle.Light }).catch(() => undefined);
+    }
   }, [settings.fontScale, settings.theme, settings.reduceMotion]);
 
   const setSetting = useCallback(async <K extends keyof AppSettings>(key: K, value: AppSettings[K]) => {
