@@ -3,7 +3,7 @@
 // Mac için yerel (Tauri) derleme Apple araçları gerektirdiğinden Linux'ta yapılamıyor.
 // Bu küçük program Ziman.app'in içindeki web uygulamasını (Contents/Resources/web) yalnızca
 // bu bilgisayara açık bir adreste (127.0.0.1) sunar ve onu ayrı bir uygulama penceresi olarak
-// açar: Chrome / Edge / Brave varsa "--app" penceresiyle, yoksa varsayılan tarayıcıda.
+// açar: Chrome / Edge / Brave varsa "--app" penceresiyle, yoksa Firefox'ta, o da yoksa varsayılan tarayıcıda.
 // İnternet kullanılmaz. Sabit port, ilerleme kayıtlarının (IndexedDB) her açılışta aynı
 // yerde kalmasını sağlar.
 //
@@ -114,6 +114,14 @@ func openWindow(url string) {
 			cmd := exec.Command("open", "-na", app, "--args",
 				"--app="+url, "--user-data-dir="+profile, "--no-first-run", "--no-default-browser-check")
 			if cmd.Run() == nil {
+				return
+			}
+		}
+	}
+	// Safari'de uygulama boş sayfa olarak kalıyor (M5, 2026-11-30); Firefox varsa onu tercih et
+	for _, app := range []string{"Firefox", "Firefox Developer Edition", "Firefox Nightly"} {
+		if _, err := os.Stat(filepath.Join("/Applications", app+".app")); err == nil {
+			if exec.Command("open", "-a", app, url).Run() == nil {
 				return
 			}
 		}
