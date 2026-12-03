@@ -82,8 +82,9 @@ export default defineConfig({
     // 4.000+ ders taranırken ve arka planda ses üretilirken 5 sn / 10 sn sınırları yük altında aşılabiliyor
     testTimeout: 20_000,
     hookTimeout: 30_000,
-    // ~7.000 ders ve 6.000 sözlük kaydıyla sözlük ekranı + axe taraması varsayılan V8 yığınını aşıyor
-    execArgv: ['--max-old-space-size=8192'],
+    // ~7.000 ders ve 6.000 sözlük kaydıyla sözlük ekranı + axe taraması varsayılan V8 yığınını aşıyor;
+    // 8 GB'ta işçi sınıra dayanıp çöp toplamada takıldı (2026-12-03, 240 İngilizce dilbilgisi dersiyle) → 12 GB
+    execArgv: ['--max-old-space-size=12288'],
     // 30 GB'lık geliştirme bilgisayarı birden çok 8 GB'lık işçiyle dondu (2026-11-01): tek işçi
     maxWorkers: 1,
   },

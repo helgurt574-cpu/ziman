@@ -120,6 +120,7 @@ function speechText(lang: string, text: string): string {
     .replace(/([A-Za-z])\((s|es)\)/g, '$1$2') // time(s) → times
     .replace(/\band\/or\b/g, 'and or')
     .replace(/(\p{L})\/(\p{L})/gu, '$1 or $2') // he/she, petrol/gas
+    .replace(/\s+\/\s+/g, ', ') // "arrived / to arrive" → kısa duraklama ("slash" okunmasın)
     .replace(/^\s*\(([^()]*)\)\s*/, '$1 ') // "(bus) stop" → "bus stop"
     .replace(/\s*\(([^()]*)\)(?=\s*[,.!?;:]|\s*$)/g, ', $1') // "month (winter)" → "month, winter"
     .replace(/\s*\(([^()]*)\)\s*/g, ', $1, ') // ara sözü virgüllerle: kısa duraklama
