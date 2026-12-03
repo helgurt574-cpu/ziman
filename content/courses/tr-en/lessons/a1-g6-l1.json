@@ -1,0 +1,593 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.g6.l1",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "Where did you go?: geçmişte sorular"
+ },
+ "objective": {
+  "tr": "Geçmişle ilgili soru sorar, kısa cevap veririm: Did you see it? — Yes, I did. Where did you go?"
+ },
+ "outcomes": [
+  {
+   "tr": "Did you see Ali? — Yes, I did. / No, I didn't."
+  },
+  {
+   "tr": "Where did you go? · What did you eat?"
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-en.a1.g5.l3"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.yesterday",
+  "en.where",
+  "en.gr.ago"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "İngilizce dilbilgisi ek dersi (2026-12-03, yapay zekâ destekli taslak), Türkçe açıklamalarla. Açıklamalar ve çeviriler bir anadili öğretmenince, İngilizce örnekler bir İngilizce öğretmenince gözden geçirilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "I worked · I went · I saw · I ate"
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Gittin mi? Nereye gittin?"
+   },
+   "paragraphs": [
+    {
+     "tr": "Geçmişte soru: Did + özne + yalın fiil: Did you see Ali? (Ali'yi gördün mü?). Fiil yalın kalır: 'Did you saw' yanlıştır. Kısa cevap: Yes, I did. / No, I didn't."
+    },
+    {
+     "tr": "Soru kelimesi başa gelir: Where did you go? (Nereye gittin?) — What did you eat? (Ne yedin?) — When did they arrive? (Ne zaman geldiler?)"
+    },
+    {
+     "tr": "Dikkat: was/were ile did kullanılmaz: Were you tired? (Yorgun muydun?) — Was it good? (İyi miydi?)"
+    }
+   ],
+   "callout": {
+    "tr": "Did you + verb? — Yes, I did. / No, I didn't. · Where / What / When did you + verb?"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.yesterday"
+    },
+    {
+     "entryId": "en.where"
+    },
+    {
+     "entryId": "en.gr.ago"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "tren.a1g6l1.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Did"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "you"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "see"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "Ali"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yesterday?"
+      }
+     ],
+     "translations": {
+      "tr": "Dün Ali'yi gördün mü?"
+     }
+    },
+    {
+     "id": "tren.a1g6l1.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Where"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "did"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "you"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "go"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "last"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "weekend?"
+      }
+     ],
+     "translations": {
+      "tr": "Geçen hafta sonu nereye gittin?"
+     }
+    },
+    {
+     "id": "tren.a1g6l1.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "What"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "did"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "you"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "eat"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "for"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "lunch?"
+      }
+     ],
+     "translations": {
+      "tr": "Öğle yemeğinde ne yedin?"
+     }
+    },
+    {
+     "id": "tren.a1g6l1.s4",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "No,"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "I"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "didn't"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "call"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "her."
+      }
+     ],
+     "translations": {
+      "tr": "Hayır, onu aramadım."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1g6l1.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi cümle?"
+     },
+     "audio": {
+      "text": "Where did you go last weekend?",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Where did you go last weekend?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Where do you go at the weekend?",
+       "lang": "en",
+       "why": {
+        "tr": "do you go = (genellikle) gidersin; duyduğun did you go (gittin)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Where did you go last night?",
+       "lang": "en",
+       "why": {
+        "tr": "last night = dün gece; duyduğun last weekend."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "Where + did you + go?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1g6l1.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Öğle yemeğinde ne yedin?\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "What did you eat for lunch?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "What did you ate for lunch?",
+       "lang": "en",
+       "why": {
+        "tr": "did + eat (base verb)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "What you did eat for lunch?",
+       "lang": "en",
+       "why": {
+        "tr": "What + did + you + eat?"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "What did you + eat?"
+     }
+    },
+    {
+     "id": "tren.a1g6l1.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "\"Hayır, onu aramadım.\" cümlesini kur."
+     },
+     "tiles": [
+      "not",
+      "I",
+      "didn't",
+      "her",
+      "call",
+      "No"
+     ],
+     "answers": [
+      [
+       "No",
+       "I",
+       "didn't",
+       "call",
+       "her"
+      ]
+     ],
+     "explanation": {
+      "tr": "didn't + call"
+     },
+     "stimulus": {
+      "text": "Hayır, onu aramadım.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Dün ne yaptığını sor ve cevap ver."
+   },
+   "prompts": [
+    {
+     "text": "What did you do yesterday? — I went to the market. I bought some fruit.",
+     "lang": "en",
+     "translation": {
+      "tr": "Dün ne yaptın? — Pazara gittim. Biraz meyve aldım."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden İngilizceye"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1g6l1.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: \"Dün Ali'yi gördün mü?\""
+     },
+     "answers": [
+      "Did you see Ali yesterday?",
+      "Did you see Ali yesterday",
+      "Yesterday did you see Ali?"
+     ],
+     "explanation": {
+      "tr": "Did you + see"
+     },
+     "stimulus": {
+      "text": "Dün Ali'yi gördün mü?",
+      "lang": "tr"
+     },
+     "nearMisses": [
+      {
+       "answer": "Did you saw Ali yesterday?",
+       "why": {
+        "tr": "did + see (not saw)."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizceden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1g6l1.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Did you…?",
+        "lang": "en"
+       },
+       "right": {
+        "text": "…dın mı?",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "Yes, I did.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Evet.",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "No, I didn't.",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Hayır.",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "Where did you go?",
+        "lang": "en"
+       },
+       "right": {
+        "text": "Nereye gittin?",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "Did you + verb? — Yes, I did. / No, I didn't. · Where / What / When did you + verb?"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.a1g6l1.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Film ne zaman başladı?\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "When did the film start?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "When did the film started?",
+       "lang": "en",
+       "why": {
+        "tr": "did + start (base verb)."
+       }
+      },
+      {
+       "id": "c",
+       "text": "When the film did start?",
+       "lang": "en",
+       "why": {
+        "tr": "When + did + the film + start?"
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "When did + subject + verb?"
+     }
+    },
+    {
+     "id": "tren.a1g6l1.a2",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "'Were you tired?' sorusunda did kullanmak gerekir."
+     },
+     "answer": false,
+     "explanation": {
+      "tr": "was / were → no did"
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "Did + subject + verb? — Yes, I did. / No, I didn't."
+    },
+    {
+     "tr": "Where / What / When + did + subject + verb?"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,654 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ckb-en.b1.g11.l3",
+ "courseId": "ckb-en",
+ "version": 1,
+ "level": "B1",
+ "title": {
+  "ckb": "Can you tell me where…?: پرسیاری ناڕاستەوخۆ"
+ },
+ "objective": {
+  "ckb": "پرسیاری ناڕاستەوخۆی بەڕێزانە دەکەم: Can you tell me where the station is?"
+ },
+ "outcomes": [
+  {
+   "ckb": "Can you tell me where the station is?"
+  },
+  {
+   "ckb": "Do you know if the shop is open? · I wonder why she left."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 3,
+ "prerequisites": [
+  "ckb-en.b1.g11.l2"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.gr.wonder",
+  "en.gr.whether",
+  "en.gr.station"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "İngilizce dilbilgisi ek dersi (2026-12-03, yapay zekâ destekli taslak), Soranî açıklamalarla. Açıklamalar ve çeviriler bir anadili öğretmenince, İngilizce örnekler bir İngilizce öğretmenince gözden geçirilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ckb": "لە وانەکانی پێشوو"
+   },
+   "points": [
+    {
+     "ckb": "Where is the station? · What time does it start?"
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ckb": "دەتوانن پێم بڵێن…؟"
+   },
+   "paragraphs": [
+    {
+     "ckb": "بۆ پرسیاری بەڕێزانە پرسیارەکە دەخەینە ناو قاڵبێک: Can you tell me…? / Do you know…? / Could you tell me…? ئەو کاتە ڕیزەکە وەک ڕستەی ئاساییە: Where is the station? → Can you tell me where the station is?"
+    },
+    {
+     "ckb": "do/does/did لادەچێت: What time does the film start? → Do you know what time the film starts? (-s دەچێتە سەر کردار)."
+    },
+    {
+     "ckb": "لە پرسیاری بەڵێ/نەخێر if یان whether: Is the shop open? → Do you know if the shop is open? پرسیار لە خۆ: I wonder why she left (ئایا بۆچی ڕۆیشت)."
+    }
+   ],
+   "callout": {
+    "ckb": "Can you tell me / Do you know + question word + subject + verb · if / whether (yes-no)"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ckb": "وشەکان"
+   },
+   "words": [
+    {
+     "entryId": "en.gr.wonder"
+    },
+    {
+     "entryId": "en.gr.whether"
+    },
+    {
+     "entryId": "en.gr.station"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ckb": "نموونەکان"
+   },
+   "sentences": [
+    {
+     "id": "ckben.b1g11l3.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Can"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "you"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tell"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "me"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "where"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "station"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is?"
+      }
+     ],
+     "translations": {
+      "ckb": "دەتوانن پێم بڵێن وێستگەکە لە کوێیە؟"
+     }
+    },
+    {
+     "id": "ckben.b1g11l3.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Do"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "you"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "know"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "what"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "time"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "film"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "starts?"
+      }
+     ],
+     "translations": {
+      "ckb": "دەزانیت فیلمەکە کاتژمێر چەند دەست پێدەکات؟"
+     }
+    },
+    {
+     "id": "ckben.b1g11l3.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "Do"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "you"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "know"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "if"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "shop"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "open"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "today?"
+      }
+     ],
+     "translations": {
+      "ckb": "دەزانیت ئایا دووکانەکە ئەمڕۆ کراوەیە؟"
+     }
+    },
+    {
+     "id": "ckben.b1g11l3.s4",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "wonder"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "why"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "she"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "didn't"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "come."
+      }
+     ],
+     "translations": {
+      "ckb": "ئایا بۆچی نەهات."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ckb": "گوێگرتن"
+   },
+   "exercises": [
+    {
+     "id": "ckben.b1g11l3.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ckb": "گوێ بگرە. کام ڕستەیە؟"
+     },
+     "audio": {
+      "text": "Can you tell me where the station is?",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Can you tell me where the station is?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Can you tell me where the hospital is?",
+       "lang": "en",
+       "why": {
+        "ckb": "hospital = نەخۆشخانە؛ ئەوەی بیستت station (وێستگە) بوو."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Can you tell me when the station opens?",
+       "lang": "en",
+       "why": {
+        "ckb": "when … opens = کەی دەکرێتەوە؛ ئەوەی بیستت where … is بوو."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "where the station is (subject + verb)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ckb": "خوێندنەوە و نووسین"
+   },
+   "exercises": [
+    {
+     "id": "ckben.b1g11l3.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«دەزانیت فیلمەکە کاتژمێر چەند دەست پێدەکات؟»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Do you know what time the film starts?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Do you know what time does the film start?",
+       "lang": "en",
+       "why": {
+        "ckb": "no does: what time the film starts."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Do you know what time starts the film?",
+       "lang": "en",
+       "why": {
+        "ckb": "subject + verb: the film starts."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "what time + the film + starts"
+     }
+    },
+    {
+     "id": "ckben.b1g11l3.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ckb": "ڕستەی «دەتوانن پێم بڵێن وێستگەکە لە کوێیە؟» دروست بکە."
+     },
+     "tiles": [
+      "you",
+      "where",
+      "me",
+      "the",
+      "tell",
+      "does",
+      "Can",
+      "is",
+      "station"
+     ],
+     "answers": [
+      [
+       "Can",
+       "you",
+       "tell",
+       "me",
+       "where",
+       "the",
+       "station",
+       "is"
+      ]
+     ],
+     "explanation": {
+      "ckb": "where + the station + is"
+     },
+     "stimulus": {
+      "text": "دەتوانن پێم بڵێن وێستگەکە لە کوێیە؟",
+      "lang": "ckb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ckb": "قسەکردن"
+   },
+   "intro": {
+    "ckb": "لە شارێکی نامۆیت. بە ڕێزەوە ڕێگا و کات لە کەسێک بپرسە."
+   },
+   "prompts": [
+    {
+     "text": "Excuse me, could you tell me where the museum is? Do you know if it's open now?",
+     "lang": "en",
+     "translation": {
+      "ckb": "ببورە، دەتوانیت پێم بڵێیت مۆزەخانەکە لە کوێیە؟ دەزانیت ئایا ئێستا کراوەیە؟"
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ckb": "لە سۆرانییەوە بۆ ئینگلیزی"
+   },
+   "exercises": [
+    {
+     "id": "ckben.b1g11l3.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ckb": "بە ئینگلیزی بنووسە: «دەزانیت ئایا دووکانەکە ئەمڕۆ کراوەیە؟»"
+     },
+     "answers": [
+      "Do you know if the shop is open today?",
+      "Do you know whether the shop is open today?",
+      "Do you know if the shop is open today",
+      "Do you know if the store is open today?"
+     ],
+     "explanation": {
+      "ckb": "Do you know if + subject + verb"
+     },
+     "stimulus": {
+      "text": "دەزانیت ئایا دووکانەکە ئەمڕۆ کراوەیە؟",
+      "lang": "ckb"
+     },
+     "nearMisses": [
+      {
+       "answer": "Do you know is the shop open today?",
+       "why": {
+        "ckb": "yes/no → if: if the shop is open."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ckb": "لە ئینگلیزییەوە بۆ سۆرانی"
+   },
+   "exercises": [
+    {
+     "id": "ckben.b1g11l3.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ckb": "بیانگونجێنە."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "Can you tell me…?",
+        "lang": "en"
+       },
+       "right": {
+        "text": "دەتوانن پێم بڵێن…؟",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "Do you know…?",
+        "lang": "en"
+       },
+       "right": {
+        "text": "دەزانن…؟",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "whether",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ئایا",
+        "lang": "ckb"
+       }
+      },
+      {
+       "left": {
+        "text": "I wonder…",
+        "lang": "en"
+       },
+       "right": {
+        "text": "ئایا…",
+        "lang": "ckb"
+       }
+      }
+     ],
+     "explanation": {
+      "ckb": "Can you tell me / Do you know + question word + subject + verb · if / whether (yes-no)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ckb": "هەڵسەنگاندن"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "ckben.b1g11l3.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "«دەزانن کاتژمێر چەندە؟»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "Do you know what time it is?",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "Do you know what time is it?",
+       "lang": "en",
+       "why": {
+        "ckb": "indirect: what time it is."
+       }
+      },
+      {
+       "id": "c",
+       "text": "Do you know what time does it is?",
+       "lang": "en",
+       "why": {
+        "ckb": "no does: what time it is."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ckb": "what time + it + is"
+     }
+    },
+    {
+     "id": "ckben.b1g11l3.a2",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ckb": "ڕاستە یان هەڵە؟"
+     },
+     "statement": {
+      "ckb": "لە پرسیاری ناڕاستەوخۆدا ڕیزی پرسیار (is it / does it) دەمێنێتەوە."
+     },
+     "answer": false,
+     "explanation": {
+      "ckb": "ڕیزی ڕستەی ئاسایی: where it is، what time it starts."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ckb": "کورتە"
+   },
+   "points": [
+    {
+     "ckb": "Can you tell me / Do you know + where / what / when + subject + verb"
+    },
+    {
+     "ckb": "do/does/did لادەچێت · بەڵێ/نەخێر: if / whether · I wonder…"
+    }
+   ]
+  }
+ ]
+}
