@@ -400,3 +400,9 @@
 4. Dosya adaptörleri için Capacitor Filesystem / Tauri fs eklentileri.
 5. e2e'ye axe ile renk kontrastı denetimi.
 6. Dil uzmanı incelemesi (bkz. CURRICULUM.md → "Dil uzmanı incelemesi gereken noktalar").
+
+## İngilizce ek dilbilgisi ve ses düzeltmesi (2026-12-03)
+- **Yeni dersler:** `scripts/generate_english_grammar.py` İngilizce hedefli beş kursa (tr/kmr/ckb/ar/fa-en) aynı tanımdan, öğrencinin dilinde açıklamalı 6'şar ders yazar (30 ders): A1 `a1.g2` (there is/are; a/an/the ve çoğul; in/on/at), A2 `a2.g3` (Present Perfect + for/since; some/any, much/many; phrasal verbs). Sözlükte 12 yeni/tamamlanan kayıt (`en.gr.*`). Hepsi needs_native_review.
+- **Bozuk İngilizce sesler:** Piper yazı çözücüsü "/"yi "slash", "time(s)"ı "time S", "1 000 000"ı "one zero zero zero", Arap harflerini "Arabic letter sheen…" diye okuyordu. `generate-audio.ts` → `speechText()`: okunacak metin ekrandakinden ayrı (ayraç → virgüllü duraklama, a/b → a or b, sayı grupları birleşir; Arap harfli parça varsa ses üretilmez). Değişen metnin dosya adı da değişir: 403 ses yeniden üretildi, 8 metin sessiz. en-fa ve tr-fa a1-u11-l1'de Farsça ay adları yanlışlıkla 'en'/'tr' etiketliydi → 'fa'. eSpeak artık yalnız Piper sesi olmayan dilde gerekiyor.
+- Ses taraması (faster-whisper ile her sesi metinle karşılaştırma) başlatıldı, bitmedi; araç `~/.cache/zb-tts/work/asr.py`. /tmp tmpfs: kalıcı işler `~/.cache/zb-tts/` altında.
+- Bilgisayar değişti (2026-11-08): Lenovo Legion Pro 7 16IAX10H, RTX 5080 (Blackwell). Kali'nin 550 sürücüsü desteklemiyor → NVIDIA deposundan `nvidia-open` 620.70.10 kuruldu (Debian `nvidia-cuda-toolkit` kaldırıldı); Lenovo GPU modu "Dynamic" olmalı ("Hybrid-iGPU only" kartı kapatıyor).

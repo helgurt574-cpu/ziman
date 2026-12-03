@@ -1,0 +1,634 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "tr-en.a1.g2.l2",
+ "courseId": "tr-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "tr": "a, an, the ve çoğul"
+ },
+ "objective": {
+  "tr": "a/an ile \"bir\", the ile \"belli olan\" şeyi söylerim; çoğul isimleri doğru kurarım."
+ },
+ "outcomes": [
+  {
+   "tr": "a book, an apple, an hour derim."
+  },
+  {
+   "tr": "men, women, children gibi düzensiz çoğulları tanırım."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "tr-en.a1.g2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.b1.man",
+  "en.v.woman",
+  "en.v.child",
+  "en.v.apple",
+  "en.egg",
+  "en.b1.hour"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "İngilizce dilbilgisi ek dersi (2026-12-03, yapay zekâ destekli taslak), Türkçe açıklamalarla. Açıklamalar ve çeviriler bir anadili öğretmenince, İngilizce örnekler bir İngilizce öğretmenince gözden geçirilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "tr": "Önceki derslerden"
+   },
+   "points": [
+    {
+     "tr": "There is a cat. There are two cats."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "tr": "Bir, belli ve çok"
+   },
+   "paragraphs": [
+    {
+     "tr": "Tekil sayılabilen isimden önce a/an gelir: a book, a car. Ünlü SESLE başlayan kelimeden önce an: an apple, an egg, an hour (h okunmaz). Kural yazıya değil sese bakar: a university (yu- diye okunur)."
+    },
+    {
+     "tr": "the \"belli olan, bilinen\" şeydir: I have a cat. The cat is black. (Bir kedim var. Kedi siyah.) Türkçede bunu çoğu zaman hiçbir şey ya da -ı eki karşılar."
+    },
+    {
+     "tr": "Çoğul çoğunlukla -s: book → books; -s, -sh, -ch, -x ile biten kelimede -es: box → boxes. Düzensizler ezberlenir: man → men, woman → women, child → children, foot → feet, tooth → teeth. Sayıdan sonra çoğul gelir: two books (\"iki kitap\")."
+    }
+   ],
+   "callout": {
+    "tr": "a book · an apple · the book · two books · children"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "tr": "Kelimeler"
+   },
+   "words": [
+    {
+     "entryId": "en.b1.man"
+    },
+    {
+     "entryId": "en.v.woman"
+    },
+    {
+     "entryId": "en.v.child"
+    },
+    {
+     "entryId": "en.v.apple"
+    },
+    {
+     "entryId": "en.egg"
+    },
+    {
+     "entryId": "en.b1.hour"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "tr": "Örnekler"
+   },
+   "sentences": [
+    {
+     "id": "tren.a1g2l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "have"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "a"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "cat."
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "The"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "cat"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "black."
+      }
+     ],
+     "translations": {
+      "tr": "Bir kedim var. Kedi siyah."
+     }
+    },
+    {
+     "id": "tren.a1g2l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "She"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "eats"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "an"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "apple"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "every"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "day."
+      }
+     ],
+     "translations": {
+      "tr": "Her gün bir elma yer."
+     }
+    },
+    {
+     "id": "tren.a1g2l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "There"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "are"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "two"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "children"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "in"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "park."
+      }
+     ],
+     "translations": {
+      "tr": "Parkta iki çocuk var."
+     }
+    },
+    {
+     "id": "tren.a1g2l2.s4",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "women"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "are"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "at"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "work."
+      }
+     ],
+     "translations": {
+      "tr": "Kadınlar işte."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "tr": "Dinleme"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1g2l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "tr": "Dinle. Hangi cümle?"
+     },
+     "audio": {
+      "text": "I need an egg.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I need an egg.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I need a egg.",
+       "lang": "en",
+       "why": {
+        "tr": "egg ünlü sesle başlar: an egg."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I need two egg.",
+       "lang": "en",
+       "why": {
+        "tr": "Sayıdan sonra çoğul: two eggs."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "an + ünlü ses: an egg."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "tr": "Okuma ve yazma"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1g2l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"Her gün bir elma yer.\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "She eats an apple every day.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "She eats a apple every day.",
+       "lang": "en",
+       "why": {
+        "tr": "apple ünlü sesle başlar: an."
+       }
+      },
+      {
+       "id": "c",
+       "text": "She eats apple every day.",
+       "lang": "en",
+       "why": {
+        "tr": "Tekil sayılabilen isimde a/an gerekir."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "an apple."
+     }
+    },
+    {
+     "id": "tren.a1g2l2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "tr": "\"Parkta iki çocuk var.\" cümlesini kur."
+     },
+     "tiles": [
+      "children",
+      "There",
+      "park",
+      "childs",
+      "two",
+      "the",
+      "are",
+      "in"
+     ],
+     "answers": [
+      [
+       "There",
+       "are",
+       "two",
+       "children",
+       "in",
+       "the",
+       "park"
+      ]
+     ],
+     "explanation": {
+      "tr": "child → children (düzensiz)."
+     },
+     "stimulus": {
+      "text": "Parkta iki çocuk var.",
+      "lang": "tr"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "tr": "Konuşma"
+   },
+   "intro": {
+    "tr": "Ailende kaç kişi var? Söyle."
+   },
+   "prompts": [
+    {
+     "text": "I have two brothers and a sister. The children are at school.",
+     "lang": "en",
+     "translation": {
+      "tr": "İki erkek kardeşim ve bir kız kardeşim var. Çocuklar okulda."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "tr": "Türkçeden İngilizceye"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1g2l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "tr": "İngilizce yaz: \"Kadınlar işte.\""
+     },
+     "answers": [
+      "The women are at work.",
+      "The women are at work",
+      "Women are at work.",
+      "The women are at work!"
+     ],
+     "explanation": {
+      "tr": "woman → women."
+     },
+     "stimulus": {
+      "text": "Kadınlar işte.",
+      "lang": "tr"
+     },
+     "nearMisses": [
+      {
+       "answer": "The womans are at work.",
+       "why": {
+        "tr": "woman → women (düzensiz çoğul)."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "tr": "İngilizceden Türkçeye"
+   },
+   "exercises": [
+    {
+     "id": "tren.a1g2l2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "tr": "Eşleştir."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "a man",
+        "lang": "en"
+       },
+       "right": {
+        "text": "bir adam",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "two men",
+        "lang": "en"
+       },
+       "right": {
+        "text": "iki adam",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "a child",
+        "lang": "en"
+       },
+       "right": {
+        "text": "bir çocuk",
+        "lang": "tr"
+       }
+      },
+      {
+       "left": {
+        "text": "children",
+        "lang": "en"
+       },
+       "right": {
+        "text": "çocuklar",
+        "lang": "tr"
+       }
+      }
+     ],
+     "explanation": {
+      "tr": "a book · an apple · the book · two books · children"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "tr": "Değerlendirme"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "tren.a1g2l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "\"bir saat (60 dakika)\""
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "an hour",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "a hour",
+       "lang": "en",
+       "why": {
+        "tr": "h okunmaz, kelime ünlü sesle başlar: an hour."
+       }
+      },
+      {
+       "id": "c",
+       "text": "the hours",
+       "lang": "en",
+       "why": {
+        "tr": "Bu çoğul ve belli: \"saatler\"."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "tr": "an hour: h okunmaz."
+     }
+    },
+    {
+     "id": "tren.a1g2l2.a2",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "tr": "Doğru mu, yanlış mı?"
+     },
+     "statement": {
+      "tr": "İngilizcede \"two book\" denir."
+     },
+     "answer": false,
+     "explanation": {
+      "tr": "Yanlış: sayıdan sonra çoğul, two books."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "tr": "Özet"
+   },
+   "points": [
+    {
+     "tr": "a + ünsüz sesi · an + ünlü sesi · the = belli olan"
+    },
+    {
+     "tr": "Çoğul -s/-es · men, women, children, feet, teeth"
+    }
+   ]
+  }
+ ]
+}

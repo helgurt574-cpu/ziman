@@ -100,8 +100,36 @@ const piperFor = (lang: string) => {
 const espeak = ['espeak-ng', 'espeak'].find((bin) => {
   try { execFileSync(bin, ['--version'], { stdio: 'ignore' }); return true; } catch { return false; }
 });
-if (!espeak) { console.error('espeak-ng ya da espeak bulunamadı.'); process.exit(1); }
-const espeakVersion = execFileSync(espeak, ['--version']).toString().match(/\d+\.\d+(\.\d+)?/)?.[0] ?? '?';
+// eSpeak yalnız Piper sesi olmayan dillerde gerekir (bkz. aşağıdaki denetim)
+const espeakVersion = espeak ? execFileSync(espeak, ['--version']).toString().match(/\d+\.\d+(\.\d+)?/)?.[0] ?? '?' : '?';
+
+/**
+ * Ekranda görünen metinden seslendirilecek metni çıkarır (yalnız İngilizce için).
+ * Piper'ın yazı çözücüsü "/" işaretini "slash", "time(s)"ı "time S", "1 000 000"ı
+ * "one zero zero zero…", Arap harflerini "Arabic letter sheen…" diye okuyordu.
+ * Değişen metinlerin dosya adı da değişir (karma), böylece yalnız onlar yeniden üretilir.
+ * Boş dönerse metin seslendirilmez (ör. İngilizce kurs içinde yalnız Farsça bir kelime).
+ */
+function speechText(lang: string, text: string): string {
+  if (lang !== 'en') return text;
+  const arab = /[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/u;
+  let s = text.replace(/\s*\([^()]*\)/g, (m) => (arab.test(m) ? '' : m)); // "Saturday (شەممە)" → "Saturday"
+  if (arab.test(s)) return ''; // cümle içinde Arap harfli parça: yanlış okunmaktansa sessiz kalsın
+  s = s
+    .replace(/(\d)[\s\u00A0\u202F](?=\d{3}\b)/g, '$1') // 1 000 000 → 1000000
+    .replace(/([A-Za-z])\((s|es)\)/g, '$1$2') // time(s) → times
+    .replace(/\band\/or\b/g, 'and or')
+    .replace(/(\p{L})\/(\p{L})/gu, '$1 or $2') // he/she, petrol/gas
+    .replace(/^\s*\(([^()]*)\)\s*/, '$1 ') // "(bus) stop" → "bus stop"
+    .replace(/\s*\(([^()]*)\)(?=\s*[,.!?;:]|\s*$)/g, ', $1') // "month (winter)" → "month, winter"
+    .replace(/\s*\(([^()]*)\)\s*/g, ', $1, ') // ara sözü virgüllerle: kısa duraklama
+    .replace(/[()[\]{}]/g, '')
+    .replace(/\s+([,.!?;:])/g, '$1')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+  if (/^[\s\p{P}]*$/u.test(s)) s = '';
+  return s;
+}
 
 const { bundle } = loadContentFromDisk();
 const texts = new Map<string, Set<string>>();
@@ -162,8 +190,10 @@ try {
       const key = audioKey(text);
       if (!key || seen.has(key)) continue;
       seen.add(key);
-      // Ses motoru dosya adına dahildir: motor değişince eski dosyalar temizlenir
-      const hash = createHash('sha1').update(`${voiceId}:${lang}:${key}`).digest('hex').slice(0, 12);
+      const spoken = pre ? text : speechText(lang, text);
+      if (!spoken) continue;
+      // Ses motoru (ve görünen metinden farklıysa okunan metin) dosya adına dahildir: değişince eski dosyalar temizlenir
+      const hash = createHash('sha1').update(`${voiceId}:${lang}:${key}${spoken !== text ? `:${spoken}` : ''}`).digest('hex').slice(0, 12);
       const file = `${lang}/${hash}.mp3`;
       const out = join(publicDir, file);
       if (!existsSync(out) && pre) {
@@ -177,8 +207,9 @@ try {
           piperJobs.push({ text, wav, out, speaker: 0, length_scale: single ? 1.25 : 1 });
         } else if (piper) {
           // Tek harf/hece için biraz yavaş konuş (length_scale > 1)
-          piperJobs.push({ text, wav, out, speaker: speakerIndex(piper, text, key), length_scale: single ? 1.25 : 1.05 });
+          piperJobs.push({ text: spoken, wav, out, speaker: speakerIndex(piper, text, key), length_scale: single ? 1.25 : 1.05 });
         } else {
+          if (!espeak) throw new Error(`${lang}: Piper sesi yok ve espeak-ng bulunamadı`);
           execFileSync(espeak, ['-v', VOICES[lang], '-s', single ? '110' : '135', '-w', wav, text]);
           execFileSync('lame', ['--quiet', '-m', 'm', '-b', '32', '--resample', '22.05', wav, out]);
         }

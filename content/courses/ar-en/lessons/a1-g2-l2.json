@@ -1,0 +1,634 @@
+{
+ "kind": "lesson",
+ "formatVersion": 1,
+ "id": "ar-en.a1.g2.l2",
+ "courseId": "ar-en",
+ "version": 1,
+ "level": "A1",
+ "title": {
+  "ar": "a وan وthe والجمع"
+ },
+ "objective": {
+  "ar": "أستخدم a/an لـ«واحد» وthe للشيء «المعروف»، وأكوّن الجمع بشكل صحيح."
+ },
+ "outcomes": [
+  {
+   "ar": "أقول a book وan apple وan hour."
+  },
+  {
+   "ar": "أعرف الجموع الشاذة مثل men وwomen وchildren."
+  }
+ ],
+ "estimatedMinutes": 20,
+ "difficulty": 2,
+ "prerequisites": [
+  "ar-en.a1.g2.l1"
+ ],
+ "targetLetters": [],
+ "targetWords": [
+  "en.b1.man",
+  "en.v.woman",
+  "en.v.child",
+  "en.v.apple",
+  "en.egg",
+  "en.b1.hour"
+ ],
+ "grammarTopics": [],
+ "provenance": {
+  "authors": [
+   "Ziman içerik ekibi (yapay zekâ destekli taslak)"
+  ],
+  "license": "cc-by-sa-4.0",
+  "reviewStatus": "needs_native_review",
+  "reviewers": [],
+  "reviewNotes": "İngilizce dilbilgisi ek dersi (2026-12-03, yapay zekâ destekli taslak), Arapça açıklamalarla. Açıklamalar ve çeviriler bir anadili öğretmenince, İngilizce örnekler bir İngilizce öğretmenince gözden geçirilmeli."
+ },
+ "sections": [
+  {
+   "id": "review",
+   "type": "review",
+   "slot": "review",
+   "title": {
+    "ar": "من الدروس السابقة"
+   },
+   "points": [
+    {
+     "ar": "There is a cat. There are two cats."
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "type": "explanation",
+   "slot": "explanation",
+   "title": {
+    "ar": "واحد ومعروف وكثير"
+   },
+   "paragraphs": [
+    {
+     "ar": "تأتي a/an قبل الاسم المفرد المعدود: a book وa car. وقبل الكلمة التي تبدأ بصوت علّة نستخدم an: an apple وan egg وan hour (لا تُنطق h). القاعدة تتبع النطق لا الكتابة: a university (تُنطق yu-)."
+    },
+    {
+     "ar": "the تشبه «ال» التعريف: I have a cat. The cat is black. (عندي قطة. القطة سوداء.)"
+    },
+    {
+     "ar": "الجمع غالبًا بـ -s: book → books، والكلمات المنتهية بـ -s و-sh و-ch و-x تأخذ -es: box → boxes. الجموع الشاذة تُحفظ: man → men وwoman → women وchild → children وfoot → feet وtooth → teeth. بعد العدد يأتي الجمع: two books."
+    }
+   ],
+   "callout": {
+    "ar": "a book · an apple · the book · two books · children"
+   }
+  },
+  {
+   "id": "words",
+   "type": "vocabulary",
+   "slot": "vocabulary",
+   "title": {
+    "ar": "الكلمات"
+   },
+   "words": [
+    {
+     "entryId": "en.b1.man"
+    },
+    {
+     "entryId": "en.v.woman"
+    },
+    {
+     "entryId": "en.v.child"
+    },
+    {
+     "entryId": "en.v.apple"
+    },
+    {
+     "entryId": "en.egg"
+    },
+    {
+     "entryId": "en.b1.hour"
+    }
+   ]
+  },
+  {
+   "id": "sentences",
+   "type": "sentences",
+   "slot": "sentences",
+   "title": {
+    "ar": "أمثلة"
+   },
+   "sentences": [
+    {
+     "id": "aren.a1g2l2.s1",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "I"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "have"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "a"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "cat."
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "The"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "cat"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "is"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "black."
+      }
+     ],
+     "translations": {
+      "ar": "عندي قطة. القطة سوداء."
+     }
+    },
+    {
+     "id": "aren.a1g2l2.s2",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "She"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "eats"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "an"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "apple"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "every"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "day."
+      }
+     ],
+     "translations": {
+      "ar": "هي تأكل تفاحة كل يوم."
+     }
+    },
+    {
+     "id": "aren.a1g2l2.s3",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "There"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "are"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "two"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "children"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "in"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "the"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "park."
+      }
+     ],
+     "translations": {
+      "ar": "يوجد طفلان في المنتزه."
+     }
+    },
+    {
+     "id": "aren.a1g2l2.s4",
+     "lang": "en",
+     "segments": [
+      {
+       "text": "The"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "women"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "are"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "at"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "work."
+      }
+     ],
+     "translations": {
+      "ar": "النساء في العمل."
+     }
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "type": "exercises",
+   "slot": "listening",
+   "title": {
+    "ar": "الاستماع"
+   },
+   "exercises": [
+    {
+     "id": "aren.a1g2l2.listen",
+     "type": "listen_choose",
+     "skill": "listening",
+     "prompt": {
+      "ar": "استمع. أيّ جملة؟"
+     },
+     "audio": {
+      "text": "I need an egg.",
+      "lang": "en"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "I need an egg.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "I need a egg.",
+       "lang": "en",
+       "why": {
+        "ar": "egg تبدأ بصوت علّة: an egg."
+       }
+      },
+      {
+       "id": "c",
+       "text": "I need two egg.",
+       "lang": "en",
+       "why": {
+        "ar": "بعد العدد جمع: two eggs."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "an + صوت علّة: an egg."
+     }
+    }
+   ]
+  },
+  {
+   "id": "rw",
+   "type": "exercises",
+   "slot": "reading_writing",
+   "title": {
+    "ar": "القراءة والكتابة"
+   },
+   "exercises": [
+    {
+     "id": "aren.a1g2l2.read",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«هي تأكل تفاحة كل يوم.»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "She eats an apple every day.",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "She eats a apple every day.",
+       "lang": "en",
+       "why": {
+        "ar": "apple تبدأ بصوت علّة: an."
+       }
+      },
+      {
+       "id": "c",
+       "text": "She eats apple every day.",
+       "lang": "en",
+       "why": {
+        "ar": "الاسم المفرد المعدود يحتاج a/an."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "an apple."
+     }
+    },
+    {
+     "id": "aren.a1g2l2.build",
+     "type": "build",
+     "skill": "grammar",
+     "unit": "words",
+     "lang": "en",
+     "prompt": {
+      "ar": "كوّن جملة «يوجد طفلان في المنتزه.»"
+     },
+     "tiles": [
+      "There",
+      "are",
+      "children",
+      "in",
+      "park",
+      "the",
+      "two",
+      "childs"
+     ],
+     "answers": [
+      [
+       "There",
+       "are",
+       "two",
+       "children",
+       "in",
+       "the",
+       "park"
+      ]
+     ],
+     "explanation": {
+      "ar": "child → children (جمع شاذ)."
+     },
+     "stimulus": {
+      "text": "يوجد طفلان في المنتزه.",
+      "lang": "ar"
+     }
+    }
+   ]
+  },
+  {
+   "id": "speaking",
+   "type": "speaking",
+   "slot": "speaking",
+   "title": {
+    "ar": "المحادثة"
+   },
+   "intro": {
+    "ar": "كم شخصًا في عائلتك؟ قل ذلك."
+   },
+   "prompts": [
+    {
+     "text": "I have two brothers and a sister. The children are at school.",
+     "lang": "en",
+     "translation": {
+      "ar": "لي أخوان وأخت. الأطفال في المدرسة."
+     }
+    }
+   ]
+  },
+  {
+   "id": "to-target",
+   "type": "exercises",
+   "slot": "translate_to_target",
+   "title": {
+    "ar": "من العربية إلى الإنجليزية"
+   },
+   "exercises": [
+    {
+     "id": "aren.a1g2l2.tt",
+     "type": "type_answer",
+     "skill": "translation",
+     "mode": "translate_to_target",
+     "lang": "en",
+     "prompt": {
+      "ar": "اكتب بالإنجليزية: «النساء في العمل.»"
+     },
+     "answers": [
+      "The women are at work.",
+      "The women are at work",
+      "Women are at work.",
+      "The women are at work!"
+     ],
+     "explanation": {
+      "ar": "woman → women."
+     },
+     "stimulus": {
+      "text": "النساء في العمل.",
+      "lang": "ar"
+     },
+     "nearMisses": [
+      {
+       "answer": "The womans are at work.",
+       "why": {
+        "ar": "woman → women (جمع شاذ)."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "to-source",
+   "type": "exercises",
+   "slot": "translate_to_source",
+   "title": {
+    "ar": "من الإنجليزية إلى العربية"
+   },
+   "exercises": [
+    {
+     "id": "aren.a1g2l2.ts",
+     "type": "match_pairs",
+     "skill": "vocabulary",
+     "prompt": {
+      "ar": "طابِق."
+     },
+     "pairs": [
+      {
+       "left": {
+        "text": "a man",
+        "lang": "en"
+       },
+       "right": {
+        "text": "رجل",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "two men",
+        "lang": "en"
+       },
+       "right": {
+        "text": "رجلان",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "a child",
+        "lang": "en"
+       },
+       "right": {
+        "text": "طفل",
+        "lang": "ar"
+       }
+      },
+      {
+       "left": {
+        "text": "children",
+        "lang": "en"
+       },
+       "right": {
+        "text": "أطفال",
+        "lang": "ar"
+       }
+      }
+     ],
+     "explanation": {
+      "ar": "a book · an apple · the book · two books · children"
+     }
+    }
+   ]
+  },
+  {
+   "id": "assessment",
+   "type": "exercises",
+   "slot": "assessment",
+   "title": {
+    "ar": "التقييم"
+   },
+   "assessment": true,
+   "exercises": [
+    {
+     "id": "aren.a1g2l2.a1",
+     "type": "multiple_choice",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "«ساعة (60 دقيقة)»"
+     },
+     "options": [
+      {
+       "id": "a",
+       "text": "an hour",
+       "lang": "en"
+      },
+      {
+       "id": "b",
+       "text": "a hour",
+       "lang": "en",
+       "why": {
+        "ar": "لا تُنطق h فتبدأ الكلمة بصوت علّة: an hour."
+       }
+      },
+      {
+       "id": "c",
+       "text": "the hours",
+       "lang": "en",
+       "why": {
+        "ar": "هذا جمع ومعرّف."
+       }
+      }
+     ],
+     "correct": "a",
+     "explanation": {
+      "ar": "an hour: لا تُنطق h."
+     }
+    },
+    {
+     "id": "aren.a1g2l2.a2",
+     "type": "true_false",
+     "skill": "grammar",
+     "prompt": {
+      "ar": "صح أم خطأ؟"
+     },
+     "statement": {
+      "ar": "في الإنجليزية نقول «two book»."
+     },
+     "answer": false,
+     "explanation": {
+      "ar": "خطأ: بعد العدد جمع، two books."
+     }
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "type": "summary",
+   "slot": "summary",
+   "title": {
+    "ar": "الخلاصة"
+   },
+   "points": [
+    {
+     "ar": "a + صوت ساكن · an + صوت علّة · the = المعرّف"
+    },
+    {
+     "ar": "الجمع -s/-es · men وwomen وchildren وfeet وteeth"
+    }
+   ]
+  }
+ ]
+}
