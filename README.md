@@ -13,7 +13,7 @@ En güncel kurulum dosyaları **[Releases (Sürümler)](https://github.com/helgu
 | macOS (Apple Silicon ve Intel) | `Ziman_<sürüm>_macos.zip` | Aç, `Ziman.app`'i Uygulamalar'a taşı; ilk açılışta engellenirse Terminal'de `xattr -cr /Applications/Ziman.app` |
 | Android | `Ziman_<sürüm>_android.apk` | Play Store sürümü hazırlanıyor |
 
-Kurulumdan sonra internet gerekmez. Ayrıntılı kurulum rehberi: `Ziman_Kurulum_Rehberi.pdf` (aynı sayfada). Gizlilik: [PRIVACY.md](PRIVACY.md).
+Kurulumdan sonra internet gerekmez. Ayrıntılı kurulum rehberi: `Ziman_Kurulum_Rehberi.pdf` (aynı sayfada). Gizlilik: [PRIVACY.md](PRIVACY.md) · https://helgurt574-cpu.github.io/ziman/privacy.html
 
 - **Diller:** Türkçe (tr), İngilizce (en), Kurmancî (kmr), Soranî (ckb), Arapça (ar, Modern Standart), Farsça (fa)
 - **Yönler:** 6 dil × 5 hedef = **30 öğrenme yönü**. Hepsi seçilebilir ve hepsinde içerik var (en az A0–A1 + hikâyeler); henüz yazılmamış seviyeler açıkça "planlanıyor" olarak gösterilir.
