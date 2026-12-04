@@ -1,5 +1,12 @@
 apply plugin: 'com.android.application'
 
+// Play Store yükleme imzası: android/keystore.properties (git dışı; parolaları kullanıcı yazar)
+//   storeFile=/home/…/ziman-upload.jks  storePassword=…  keyAlias=ziman  keyPassword=…
+// ya da ZIMAN_KEYSTORE_PROPS ile başka bir projenin keystore.properties dosyası (storeFile ona göre çözülür)
+def keystorePropsFile = System.getenv('ZIMAN_KEYSTORE_PROPS') ? new File(System.getenv('ZIMAN_KEYSTORE_PROPS')) : rootProject.file('keystore.properties')
+def keystoreProps = new Properties()
+if (keystorePropsFile.exists()) { keystorePropsFile.withInputStream { keystoreProps.load(it) } }
+
 android {
     namespace = "org.ziman.dilokulu"
     compileSdk = rootProject.ext.compileSdkVersion
@@ -16,8 +23,23 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    signingConfigs {
+        if (keystorePropsFile.exists()) {
+            release {
+                storeFile { def f = new File(keystoreProps['storeFile']); f.absolute ? f : new File(keystorePropsFile.parentFile, keystoreProps['storeFile']) }()
+                storePassword keystoreProps['storePassword']
+                keyAlias keystoreProps['keyAlias']
+                keyPassword keystoreProps['keyPassword']
+            }
+        }
+    }
+    // Play Store paketi: sesler kurulumla inen ek paketlerde (bkz. settings.gradle, scripts/android-play-bundle.mjs)
+    if (System.getenv('ZIMAN_PLAY')) {
+        assetPacks = [':audio_pack_1', ':audio_pack_2', ':audio_pack_3']
+    }
     buildTypes {
         release {
+            if (keystorePropsFile.exists()) { signingConfig signingConfigs.release }
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }

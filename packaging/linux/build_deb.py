@@ -61,7 +61,8 @@ def main(arch: str, native: Path):
     for need in (native, dist / 'audio', desk / 'index.html'):
         if not need.exists():
             sys.exit(f'eksik: {need}')
-    work = ROOT / 'packaging' / 'linux' / f'build-{arch}'
+    # NTFS'de izinler 777 görünür ve dpkg-deb reddeder: hazırlık klasörü Linux dosya sisteminde
+    work = Path(os.environ.get('ZIMAN_DEB_WORK', str(Path.home() / '.cache' / 'ziman-deb'))) / f'build-{arch}'
     if work.exists():
         shutil.rmtree(work)
     lib = work / 'usr' / 'lib' / 'Ziman'
@@ -78,8 +79,11 @@ def main(arch: str, native: Path):
         cwd=ROOT / 'packaging' / 'macos' / 'launcher', env=env)
 
     # Sesler bir kez: yerel pencere /usr/lib/Ziman/audio'dan okur, tarayıcı kipi web/audio bağlantısından
-    shutil.copytree(dist / 'audio', lib / 'audio', copy_function=os.link)
-    shutil.copytree(desk, lib / 'web', copy_function=os.link)
+    # Aynı diskteyse sabit bağlantı (hızlı), değilse kopya
+    same = os.stat(dist).st_dev == os.stat(work).st_dev
+    cp = os.link if same else shutil.copy2
+    shutil.copytree(dist / 'audio', lib / 'audio', copy_function=cp)
+    shutil.copytree(desk, lib / 'web', copy_function=cp)
     (lib / 'web' / 'audio').symlink_to('../audio')
 
     apps = work / 'usr' / 'share' / 'applications'

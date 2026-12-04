@@ -3,3 +3,7 @@ include ':capacitor-cordova-android-plugins'
 project(':capacitor-cordova-android-plugins').projectDir = new File('./capacitor-cordova-android-plugins/')
 
 apply from: 'capacitor.settings.gradle'
+// Play Store paketi (AAB): sesler kurulumla inen ek paketlerde (ZIMAN_PLAY=1, scripts/android-play-bundle.mjs)
+if (System.getenv('ZIMAN_PLAY')) {
+    include ':audio_pack_1', ':audio_pack_2', ':audio_pack_3'
+}

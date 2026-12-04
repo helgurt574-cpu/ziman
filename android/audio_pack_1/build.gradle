@@ -1,0 +1,12 @@
+// Play Store derlemesi: ses paketlerinin bir bölümü kurulumla birlikte iner (install-time asset pack).
+// İçerik scripts/android-play-bundle.mjs ile geçici olarak buraya taşınır; git'e girmez.
+plugins {
+    id 'com.android.asset-pack'
+}
+
+assetPack {
+    packName = "audio_pack_1"
+    dynamicDelivery {
+        deliveryType = "install-time"
+    }
+}
