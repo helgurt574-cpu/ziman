@@ -28,8 +28,6 @@ Ziman, bir dili bildiğin dil üzerinden sıfırdan ve sistemli biçimde öğren
 • Aralıklı tekrar, sözlük, alfabe panosu, kısa hikâyeler.
 • Reklam yok, hesap yok, veri toplama yok. İlerlemen yalnızca cihazında kalır.
 
-Not: Ders içeriklerinin önemli bir kısmı yapay zekâ destekli taslaktır ve uygulamada "İnceleme bekliyor" olarak işaretlenmiştir. Hata bulursan GitHub üzerinden bildirebilirsin.
-
 ## Full description (en)
 Ziman is a free, open-source language school that teaches a new language through the language you already speak, step by step. Once installed it works without the internet.
 
@@ -40,8 +38,6 @@ Ziman is a free, open-source language school that teaches a new language through
 • Feedback that explains why an answer is wrong; mistakes come back at the end of each lesson.
 • Spaced repetition, dictionary, alphabet board, short stories.
 • No ads, no account, no data collection. Your progress stays on your device.
-
-Note: much of the lesson content is AI-assisted draft material and is marked "awaiting review" in the app. You can report mistakes on GitHub.
 
 ## Görseller
 - Simge: store/play/icon-512.png (512×512)
