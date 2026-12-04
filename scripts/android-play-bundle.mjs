@@ -17,7 +17,7 @@ const PACKS = ['audio_pack_1', 'audio_pack_2', 'audio_pack_3'];
 const LIMIT = 1.4e9; // Play: tek asset pack en fazla 1,5 GB (sıkıştırılmış)
 
 if (!existsSync(packsDir)) throw new Error('Önce: npm run android:sync (audio-packs bulunamadı)');
-if (!process.env.ZIMAN_KEYSTORE_PROPS && !existsSync(join(root, 'android/keystore.properties'))) throw new Error('android/keystore.properties yok (yükleme anahtarı)');
+if (!process.env.ZIMAN_UNSIGNED && !process.env.ZIMAN_KEYSTORE_PROPS && !existsSync(join(root, 'android/keystore.properties'))) throw new Error('android/keystore.properties yok (yükleme anahtarı)');
 const version = JSON.parse((await import('node:fs')).readFileSync(join(root, 'package.json'), 'utf8')).version;
 
 const size = (p) => statSync(p).isDirectory() ? readdirSync(p).reduce((s, f) => s + size(join(p, f)), 0) : statSync(p).size;
@@ -38,7 +38,7 @@ try {
     for (const d of plan[i]) { renameSync(join(packsDir, d), join(dst, d)); moved.push([join(packsDir, d), join(dst, d)]); }
     console.log(`${p}: ${(load[i] / 1e6).toFixed(0)} MB — ${plan[i].join(', ')}`);
   });
-  execFileSync('./gradlew', ['bundleRelease', '--no-daemon', '-q'], {
+  execFileSync('./gradlew', ['bundleRelease', '--no-daemon', '--stacktrace'], {
     cwd: join(root, 'android'), stdio: 'inherit',
     env: { ...process.env, ZIMAN_PLAY: '1', JAVA_HOME: process.env.JAVA_HOME ?? '/usr/lib/jvm/java-21-openjdk-amd64', ANDROID_HOME: process.env.ANDROID_HOME ?? `${process.env.HOME}/Android/Sdk` },
   });
@@ -47,5 +47,6 @@ try {
   PACKS.forEach((p) => rmSync(join(root, 'android', p, 'src'), { recursive: true, force: true }));
 }
 const out = join(root, 'release', `Ziman_${version}_play.aab`);
-copyFileSync(join(root, 'android/app/build/outputs/bundle/release/app-release.aab'), out);
-console.log('AAB:', out, (statSync(out).size / 1e9).toFixed(2), 'GB');
+copyFileSync(join(root, 'android/app/build/outputs/bundle/release/app-release.aab'), process.env.ZIMAN_UNSIGNED ? out.replace('.aab', '-unsigned.aab') : out);
+const final = process.env.ZIMAN_UNSIGNED ? out.replace('.aab', '-unsigned.aab') : out;
+console.log('AAB:', final, (statSync(final).size / 1e9).toFixed(2), 'GB');

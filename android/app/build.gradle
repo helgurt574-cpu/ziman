@@ -6,6 +6,11 @@ apply plugin: 'com.android.application'
 def keystorePropsFile = System.getenv('ZIMAN_KEYSTORE_PROPS') ? new File(System.getenv('ZIMAN_KEYSTORE_PROPS')) : rootProject.file('keystore.properties')
 def keystoreProps = new Properties()
 if (keystorePropsFile.exists()) { keystorePropsFile.withInputStream { keystoreProps.load(it) } }
+def keystoreStoreFile = null
+if (keystoreProps['storeFile']) {
+    keystoreStoreFile = new File(keystoreProps['storeFile'])
+    if (!keystoreStoreFile.absolute) { keystoreStoreFile = new File(keystorePropsFile.parentFile, keystoreProps['storeFile']) }
+}
 
 android {
     namespace = "org.ziman.dilokulu"
@@ -26,7 +31,7 @@ android {
     signingConfigs {
         if (keystorePropsFile.exists()) {
             release {
-                storeFile { def f = new File(keystoreProps['storeFile']); f.absolute ? f : new File(keystorePropsFile.parentFile, keystoreProps['storeFile']) }()
+                storeFile keystoreStoreFile
                 storePassword keystoreProps['storePassword']
                 keyAlias keystoreProps['keyAlias']
                 keyPassword keystoreProps['keyPassword']
