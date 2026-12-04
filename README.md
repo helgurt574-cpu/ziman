@@ -2,6 +2,20 @@
 
 Ziman, bir dili **bildiğin dil üzerinden, sıfırdan ve sistemli biçimde** öğrenmek için geliştirilen özgür, açık kaynaklı ve **çevrimdışı çalışan** bir dil okuludur. Yalnızca bir sözlük ya da oyun değildir: harf ve seslerden başlayıp kelime, cümle, dilbilgisi ve dört temel beceriye uzanan, okul mantığıyla ilerleyen bir müfredat sunar.
 
+## Ekran görüntüleri
+
+<p align="center">
+  <img src="store/play/screenshots/tr/2-courses.png" width="250" alt="Kurs seçimi">
+  <img src="store/play/screenshots/tr/1-course.png" width="250" alt="Kurs sayfası">
+  <img src="store/play/screenshots/tr/3-alphabet.png" width="250" alt="Alfabe">
+</p>
+
+<p align="center">
+  <img src="store/play/screenshots/tr/4-lesson.png" width="250" alt="Ders">
+  <img src="store/play/screenshots/tr/5-lesson-2.png" width="250" alt="Ders alıştırması">
+  <img src="store/play/screenshots/tr/6-words.png" width="250" alt="Kelimeler">
+</p>
+
 ## İndir
 
 En güncel kurulum dosyaları **[Releases (Sürümler)](https://github.com/helgurt574-cpu/ziman/releases/latest)** sayfasında:
