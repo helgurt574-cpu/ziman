@@ -10,7 +10,7 @@ Bu dosya Play Console'a girilen metinlerin ve beyanların kaynağıdır.
 - **Ücretli mi:** Ücretsiz (reklam yok, uygulama içi satın alma yok)
 - **Kategori:** Eğitim (Education)
 - **Etiketler:** Dil öğrenme
-- **Web sitesi:** https://github.com/helgurt574-cpu/ziman
+- **Web sitesi:** https://cybergah.com/
 - **Gizlilik politikası:** https://helgurt574-cpu.github.io/ziman/privacy.html
 
 ## Kısa açıklama (en fazla 80 karakter)
